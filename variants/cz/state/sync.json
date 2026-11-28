@@ -314645,17 +314645,19 @@
       }
     },
     "6207": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33736135",
+          "target_video_id": "31513204",
+          "permanent": false,
+          "attempted_at": "2026-11-28T21:42:30.445666+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33736135",
         "display_name": "Asterix & Obelix Take On Caesar (Astérix & Obélix contre César) 1080p CZ Dabing",
         "planned_at": "2026-11-28T21:37:29.038994+00:00"
-      },
-      "claim": {
-        "worker_id": "e28cf1425b9c43fc975cf3e60d837589-shard-0",
-        "claimed_at": "2026-11-28T21:37:29.598809+00:00",
-        "lease_expires_at": "2026-11-29T03:37:29.598809+00:00",
-        "run_id": "46171783214"
       },
       "previous_target_id": "31513204",
       "prepared": {
@@ -333141,5 +333143,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T21:40:19.958951+00:00"
+  "updated_at": "2026-11-28T21:42:30.445685+00:00"
 }
