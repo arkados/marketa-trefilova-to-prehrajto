@@ -316422,17 +316422,19 @@
       }
     },
     "20768": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "9946199",
+          "target_video_id": "31516186",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:41:42.473203+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "9946199",
         "display_name": "Be Somebody 1080p CZ Dabing",
         "planned_at": "2026-11-28T23:39:26.541598+00:00"
-      },
-      "claim": {
-        "worker_id": "5aff151c4d7545d586d72835beb3ccaa-shard-0",
-        "claimed_at": "2026-11-28T23:39:27.278095+00:00",
-        "lease_expires_at": "2026-11-29T05:39:27.278095+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31516186",
       "prepared": {
@@ -334552,5 +334554,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:39:32.126060+00:00"
+  "updated_at": "2026-11-28T23:41:42.473219+00:00"
 }
