@@ -316129,17 +316129,19 @@
       }
     },
     "11893": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29574469",
+          "target_video_id": "31515720",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:25:55.926416+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29574469",
         "display_name": "Heart Condition 1080p CZ Dabing",
         "planned_at": "2026-11-28T23:23:25.150073+00:00"
-      },
-      "claim": {
-        "worker_id": "ed11bf680a6349f084cdf5eaf6e16fa9-shard-0",
-        "claimed_at": "2026-11-28T23:23:25.898963+00:00",
-        "lease_expires_at": "2026-11-29T05:23:25.898963+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515720",
       "prepared": {
@@ -334339,5 +334341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:25:49.013356+00:00"
+  "updated_at": "2026-11-28T23:25:55.926432+00:00"
 }
