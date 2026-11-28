@@ -314215,17 +314215,19 @@
       }
     },
     "6491": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28212054",
+          "target_video_id": "31512274",
+          "permanent": false,
+          "attempted_at": "2026-11-28T21:03:01.243998+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28212054",
         "display_name": "Genie 1080p CZ Dabing",
         "planned_at": "2026-11-28T20:56:52.936158+00:00"
-      },
-      "claim": {
-        "worker_id": "5fe797dfa7034be4899f399e6a54dacd-shard-0",
-        "claimed_at": "2026-11-28T20:56:53.485149+00:00",
-        "lease_expires_at": "2026-11-29T02:56:53.485149+00:00",
-        "run_id": "46171783214"
       },
       "previous_target_id": "31512274",
       "prepared": {
@@ -332801,5 +332803,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T20:57:40.140453+00:00"
+  "updated_at": "2026-11-28T21:03:01.244018+00:00"
 }
