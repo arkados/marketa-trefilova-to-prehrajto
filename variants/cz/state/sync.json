@@ -315648,17 +315648,19 @@
       }
     },
     "6307": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33710642",
+          "target_video_id": "31515123",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:01:43.751769+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33710642",
         "display_name": "Mimic 4K CZ Dabing",
         "planned_at": "2026-11-28T22:55:41.912912+00:00"
-      },
-      "claim": {
-        "worker_id": "818b3d8b0d2544378590c1890692a7f2-shard-0",
-        "claimed_at": "2026-11-28T22:55:45.635541+00:00",
-        "lease_expires_at": "2026-11-29T04:55:45.635541+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515123",
       "prepared": {
@@ -333975,5 +333977,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:00:37.439343+00:00"
+  "updated_at": "2026-11-28T23:01:43.751788+00:00"
 }
