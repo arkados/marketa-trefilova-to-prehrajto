@@ -315677,17 +315677,19 @@
       "attempts": []
     },
     "14600": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27783016",
+          "target_video_id": "31515126",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:04:35.232252+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27783016",
         "display_name": "Triassic Hunt 1080p CZ Dabing",
         "planned_at": "2026-11-28T22:55:55.238095+00:00"
-      },
-      "claim": {
-        "worker_id": "ad691118bb8b44bd84fe7b933bc7ffcb-shard-0",
-        "claimed_at": "2026-11-28T22:55:55.935097+00:00",
-        "lease_expires_at": "2026-11-29T04:55:55.935097+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515126",
       "prepared": {
@@ -334032,5 +334034,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:04:16.473114+00:00"
+  "updated_at": "2026-11-28T23:04:35.232267+00:00"
 }
