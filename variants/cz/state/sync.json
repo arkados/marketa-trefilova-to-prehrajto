@@ -316106,17 +316106,19 @@
       }
     },
     "21099": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33654062",
+          "target_video_id": "31515710",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:25:45.412287+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33654062",
         "display_name": "The Lodger 1080p CZ Dabing",
         "planned_at": "2026-11-28T23:23:08.188183+00:00"
-      },
-      "claim": {
-        "worker_id": "ee6bc951f1824f8daa1c4c31ab4cb6dd-shard-0",
-        "claimed_at": "2026-11-28T23:23:09.218021+00:00",
-        "lease_expires_at": "2026-11-29T05:23:09.218021+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515710",
       "prepared": {
@@ -334332,5 +334334,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:24:55.136067+00:00"
+  "updated_at": "2026-11-28T23:25:45.412304+00:00"
 }
