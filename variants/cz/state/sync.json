@@ -315625,17 +315625,19 @@
       }
     },
     "34750": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34084905",
+          "target_video_id": "31515120",
+          "permanent": false,
+          "attempted_at": "2026-11-28T22:57:14.706232+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34084905",
         "display_name": "Pure Luck SD CZ Dabing",
         "planned_at": "2026-11-28T22:55:25.114925+00:00"
-      },
-      "claim": {
-        "worker_id": "5a599315b0a44079826c64288315f6a1-shard-0",
-        "claimed_at": "2026-11-28T22:55:28.700914+00:00",
-        "lease_expires_at": "2026-11-29T04:55:28.700914+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515120",
       "prepared": {
@@ -333935,5 +333937,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T22:56:00.023965+00:00"
+  "updated_at": "2026-11-28T22:57:14.706248+00:00"
 }
