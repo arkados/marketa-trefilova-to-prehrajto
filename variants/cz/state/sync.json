@@ -316344,17 +316344,19 @@
       }
     },
     "30066": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27304635",
+          "target_video_id": "31515970",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:36:00.116629+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27304635",
         "display_name": "If Looks Could Kill 720p CZ Dabing",
         "planned_at": "2026-11-28T23:33:07.613077+00:00"
-      },
-      "claim": {
-        "worker_id": "00e5a9c9f8be4caba6c154e23fb55c6c-shard-0",
-        "claimed_at": "2026-11-28T23:33:08.353334+00:00",
-        "lease_expires_at": "2026-11-29T05:33:08.353334+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515970",
       "prepared": {
@@ -334492,5 +334494,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:33:12.818164+00:00"
+  "updated_at": "2026-11-28T23:36:00.116669+00:00"
 }
