@@ -315550,17 +315550,19 @@
       }
     },
     "28292": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27240074",
+          "target_video_id": "31515068",
+          "permanent": false,
+          "attempted_at": "2026-11-28T22:55:37.813301+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27240074",
         "display_name": "Walk of Shame 720p CZ Dabing",
         "planned_at": "2026-11-28T22:51:50.913973+00:00"
-      },
-      "claim": {
-        "worker_id": "9ed202d02d73480ba6e288080fe146a9-shard-0",
-        "claimed_at": "2026-11-28T22:51:51.652393+00:00",
-        "lease_expires_at": "2026-11-29T04:51:51.652393+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515068",
       "prepared": {
@@ -333902,5 +333904,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T22:55:35.087343+00:00"
+  "updated_at": "2026-11-28T22:55:37.813315+00:00"
 }
