@@ -316501,17 +316501,23 @@
       }
     },
     "5739": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34477489",
+          "reason": "Source detail has no authenticated download link; source_id=34477489",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:50:34.385879+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34477489",
         "display_name": "Black Phone 2 4K CZ Dabing",
         "planned_at": "2026-11-28T23:50:27.594325+00:00"
       },
-      "claim": {
-        "worker_id": "a84d7b6412f24f6eba850a2231ae14a4-shard-0",
-        "claimed_at": "2026-11-28T23:50:28.849468+00:00",
-        "lease_expires_at": "2026-11-29T05:50:28.849468+00:00",
-        "run_id": "46188982544"
+      "source_repair_requested": {
+        "source_id": "34477489",
+        "requested_at": "2026-11-28T23:50:34.385864+00:00"
       }
     },
     "8216": {
@@ -334619,5 +334625,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:50:31.125965+00:00"
+  "updated_at": "2026-11-28T23:50:34.385887+00:00"
 }
