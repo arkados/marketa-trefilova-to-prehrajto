@@ -316152,17 +316152,19 @@
       }
     },
     "18722": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "10570474",
+          "target_video_id": "31515755",
+          "permanent": false,
+          "attempted_at": "2026-11-28T23:26:23.049443+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "10570474",
         "display_name": "Zipper SD CZ Dabing",
         "planned_at": "2026-11-28T23:24:49.335527+00:00"
-      },
-      "claim": {
-        "worker_id": "96f75dcfdd5648e3bd9e4b42fe7ce2fe-shard-0",
-        "claimed_at": "2026-11-28T23:24:50.092667+00:00",
-        "lease_expires_at": "2026-11-29T05:24:50.092667+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515755",
       "prepared": {
@@ -334372,5 +334374,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:26:17.089295+00:00"
+  "updated_at": "2026-11-28T23:26:23.049459+00:00"
 }
