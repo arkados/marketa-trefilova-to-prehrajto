@@ -315477,17 +315477,19 @@
       "attempts": []
     },
     "11404": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "6400994",
+          "target_video_id": "31515015",
+          "permanent": false,
+          "attempted_at": "2026-11-28T22:50:42.841053+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "6400994",
         "display_name": "The Prowler 720p CZ Dabing",
         "planned_at": "2026-11-28T22:48:38.580861+00:00"
-      },
-      "claim": {
-        "worker_id": "a45e2583f95647de93903ce0ded3c237-shard-0",
-        "claimed_at": "2026-11-28T22:48:39.314576+00:00",
-        "lease_expires_at": "2026-11-29T04:48:39.314576+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31515015",
       "prepared": {
@@ -333775,5 +333777,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T22:48:44.344130+00:00"
+  "updated_at": "2026-11-28T22:50:42.841069+00:00"
 }
