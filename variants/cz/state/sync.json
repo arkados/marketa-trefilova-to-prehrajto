@@ -314797,17 +314797,19 @@
       }
     },
     "23299": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26098401",
+          "target_video_id": "31513694",
+          "permanent": false,
+          "attempted_at": "2026-11-28T22:08:04.205051+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26098401",
         "display_name": "Live Wire 1080p CZ Dabing",
         "planned_at": "2026-11-28T21:58:29.414510+00:00"
-      },
-      "claim": {
-        "worker_id": "34e46aa3f0974a05811348aa5d33947b-shard-0",
-        "claimed_at": "2026-11-28T21:58:30.107881+00:00",
-        "lease_expires_at": "2026-11-29T03:58:30.107881+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31513694",
       "prepared": {
@@ -333298,5 +333300,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T22:00:59.466270+00:00"
+  "updated_at": "2026-11-28T22:08:04.205067+00:00"
 }
