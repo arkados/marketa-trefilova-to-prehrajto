@@ -314295,17 +314295,19 @@
       }
     },
     "6380": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27447157",
+          "target_video_id": "31512477",
+          "permanent": false,
+          "attempted_at": "2026-11-28T21:10:28.100600+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27447157",
         "display_name": "Arthur and the Minimoys (Arthur et les Minimoys) 1080p CZ Dabing",
         "planned_at": "2026-11-28T21:04:14.891184+00:00"
-      },
-      "claim": {
-        "worker_id": "32e9961b67a94423a05f50cee2136507-shard-0",
-        "claimed_at": "2026-11-28T21:04:15.386220+00:00",
-        "lease_expires_at": "2026-11-29T03:04:15.386220+00:00",
-        "run_id": "46171783214"
       },
       "previous_target_id": "31512477",
       "prepared": {
@@ -332881,5 +332883,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T21:08:41.136234+00:00"
+  "updated_at": "2026-11-28T21:10:28.100623+00:00"
 }
