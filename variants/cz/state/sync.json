@@ -314925,17 +314925,19 @@
       "attempts": []
     },
     "11870": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33766207",
+          "target_video_id": "31514036",
+          "permanent": false,
+          "attempted_at": "2026-11-28T22:19:33.543263+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33766207",
         "display_name": "Bird on a Wire 1080p CZ Dabing",
         "planned_at": "2026-11-28T22:09:44.690430+00:00"
-      },
-      "claim": {
-        "worker_id": "cd24c3d8186a4e389efcb2b77b3bdeb4-shard-0",
-        "claimed_at": "2026-11-28T22:09:45.387172+00:00",
-        "lease_expires_at": "2026-11-29T04:09:45.387172+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31514036",
       "prepared": {
@@ -333358,5 +333360,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T22:17:18.770465+00:00"
+  "updated_at": "2026-11-28T22:19:33.543278+00:00"
 }
