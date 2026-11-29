@@ -317513,17 +317513,19 @@
       }
     },
     "11832": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32876895",
+          "target_video_id": "31518015",
+          "permanent": false,
+          "attempted_at": "2026-11-29T00:52:15.006714+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32876895",
         "display_name": "Look Who's Talking 4K CZ Dabing",
         "planned_at": "2026-11-29T00:47:21.290223+00:00"
-      },
-      "claim": {
-        "worker_id": "1dad9e774b7143e283409e29681cf646-shard-0",
-        "claimed_at": "2026-11-29T00:47:22.036233+00:00",
-        "lease_expires_at": "2026-11-29T06:47:22.036233+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31518015",
       "prepared": {
@@ -335469,5 +335471,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:50:58.522188+00:00"
+  "updated_at": "2026-11-29T00:52:15.006731+00:00"
 }
