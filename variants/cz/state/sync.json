@@ -329696,17 +329696,19 @@
       "attempts": []
     },
     "6602": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33745186",
+          "target_video_id": "31534764",
+          "permanent": false,
+          "attempted_at": "2026-11-29T12:27:46.289166+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33745186",
         "display_name": "Premonition 1080p CZ Dabing",
         "planned_at": "2026-11-29T12:25:21.537337+00:00"
-      },
-      "claim": {
-        "worker_id": "df06a704ada0403889a3cc1ebda169f7-shard-0",
-        "claimed_at": "2026-11-29T12:25:22.417757+00:00",
-        "lease_expires_at": "2026-11-29T18:25:22.417757+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31534764",
       "prepared": {
@@ -345063,5 +345065,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:27:01.399591+00:00"
+  "updated_at": "2026-11-29T12:27:46.289184+00:00"
 }
