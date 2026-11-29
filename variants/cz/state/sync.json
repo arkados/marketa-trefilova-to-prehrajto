@@ -320297,17 +320297,19 @@
       "attempts": []
     },
     "16883": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31163232",
+          "target_video_id": "31522868",
+          "permanent": false,
+          "attempted_at": "2026-11-29T03:28:52.773489+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31163232",
         "display_name": "Raid dingue 1080p CZ Dabing",
         "planned_at": "2026-11-29T03:26:13.845856+00:00"
-      },
-      "claim": {
-        "worker_id": "5909909f3e1642b186c640599ebe9f1c-shard-0",
-        "claimed_at": "2026-11-29T03:26:14.911987+00:00",
-        "lease_expires_at": "2026-11-29T09:26:14.911987+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31522868",
       "prepared": {
@@ -337701,5 +337703,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:28:48.439988+00:00"
+  "updated_at": "2026-11-29T03:28:52.773506+00:00"
 }
