@@ -332553,17 +332553,19 @@
       "attempts": []
     },
     "10451": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27746259",
+          "target_video_id": "31542269",
+          "permanent": false,
+          "attempted_at": "2026-11-29T18:21:10.554839+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27746259",
         "display_name": "Triassic World 1080p CZ Dabing",
         "planned_at": "2026-11-29T18:04:08.884316+00:00"
-      },
-      "claim": {
-        "worker_id": "1ed2afe54df34c45b0533d136942f3b0-shard-0",
-        "claimed_at": "2026-11-29T18:04:09.816174+00:00",
-        "lease_expires_at": "2026-11-30T00:04:09.816174+00:00",
-        "run_id": "46275300642"
       },
       "previous_target_id": "31542269",
       "prepared": {
@@ -347362,5 +347364,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:21:07.761478+00:00"
+  "updated_at": "2026-11-29T18:21:10.554854+00:00"
 }
