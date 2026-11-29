@@ -326526,17 +326526,19 @@
       }
     },
     "26465": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34922956",
+          "target_video_id": "31530782",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:10:22.112232+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34922956",
         "display_name": "Amelia 720p CZ Dabing",
         "planned_at": "2026-11-29T09:06:55.680943+00:00"
-      },
-      "claim": {
-        "worker_id": "0ebfa8aa38a546518b05f5f0c7dec3a1-shard-0",
-        "claimed_at": "2026-11-29T09:06:56.646100+00:00",
-        "lease_expires_at": "2026-11-29T15:06:56.646100+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31530782",
       "prepared": {
@@ -342526,5 +342528,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:09:16.467521+00:00"
+  "updated_at": "2026-11-29T09:10:22.112247+00:00"
 }
