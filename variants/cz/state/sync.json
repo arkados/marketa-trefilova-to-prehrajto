@@ -331836,17 +331836,19 @@
       }
     },
     "14307": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30046982",
+          "target_video_id": "31539276",
+          "permanent": false,
+          "attempted_at": "2026-11-29T16:34:56.051056+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30046982",
         "display_name": "Santana 720p CZ Dabing",
         "planned_at": "2026-11-29T16:21:44.108044+00:00"
-      },
-      "claim": {
-        "worker_id": "8f9ad10d7ae240c5b828632929df6d3d-shard-0",
-        "claimed_at": "2026-11-29T16:21:44.969591+00:00",
-        "lease_expires_at": "2026-11-29T22:21:44.969591+00:00",
-        "run_id": "46275300642"
       },
       "previous_target_id": "31539276",
       "prepared": {
@@ -346823,5 +346825,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T16:31:22.752485+00:00"
+  "updated_at": "2026-11-29T16:34:56.051072+00:00"
 }
