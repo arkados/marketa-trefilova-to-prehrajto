@@ -316795,17 +316795,19 @@
       }
     },
     "6340": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32250762",
+          "target_video_id": "31516942",
+          "permanent": false,
+          "attempted_at": "2026-11-29T00:07:44.583594+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32250762",
         "display_name": "Sisters 720p CZ Dabing",
         "planned_at": "2026-11-29T00:04:47.591408+00:00"
-      },
-      "claim": {
-        "worker_id": "382a2eb426c14b68afd012abb384e094-shard-0",
-        "claimed_at": "2026-11-29T00:04:51.103732+00:00",
-        "lease_expires_at": "2026-11-29T06:04:51.103732+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31516942",
       "prepared": {
@@ -334896,5 +334898,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:07:38.474604+00:00"
+  "updated_at": "2026-11-29T00:07:44.583612+00:00"
 }
