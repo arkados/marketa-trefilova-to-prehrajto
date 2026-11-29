@@ -328530,17 +328530,19 @@
       "attempts": []
     },
     "13093": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34252349",
+          "target_video_id": "31533424",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:14:22.617653+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34252349",
         "display_name": "Duplex 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:11:36.227621+00:00"
-      },
-      "claim": {
-        "worker_id": "0f317c66c1824be38f9ff277e1e2771c-shard-0",
-        "claimed_at": "2026-11-29T11:11:37.159355+00:00",
-        "lease_expires_at": "2026-11-29T17:11:37.159355+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31533424",
       "prepared": {
@@ -344143,5 +344145,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:14:15.812585+00:00"
+  "updated_at": "2026-11-29T11:14:22.617674+00:00"
 }
