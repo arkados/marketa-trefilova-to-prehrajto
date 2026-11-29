@@ -321336,17 +321336,19 @@
       }
     },
     "6889": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34822054",
+          "target_video_id": "31523864",
+          "permanent": false,
+          "attempted_at": "2026-11-29T04:15:39.949110+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34822054",
         "display_name": "Time Freak SD CZ Dabing",
         "planned_at": "2026-11-29T04:14:02.633955+00:00"
-      },
-      "claim": {
-        "worker_id": "058941a7abc3487a87e024367477a7f3-shard-0",
-        "claimed_at": "2026-11-29T04:14:03.598605+00:00",
-        "lease_expires_at": "2026-11-29T10:14:03.598605+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31523864",
       "prepared": {
@@ -338461,5 +338463,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T04:14:07.589436+00:00"
+  "updated_at": "2026-11-29T04:15:39.949135+00:00"
 }
