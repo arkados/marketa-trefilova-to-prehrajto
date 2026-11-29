@@ -332776,17 +332776,19 @@
       }
     },
     "7043": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24930829",
+          "target_video_id": "31545604",
+          "permanent": false,
+          "attempted_at": "2026-11-29T18:44:48.277177+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24930829",
         "display_name": "Absentia SD CZ Dabing",
         "planned_at": "2026-11-29T18:39:29.649593+00:00"
-      },
-      "claim": {
-        "worker_id": "63a7a32bbcfc415ab4452ff1e3686a76-shard-0",
-        "claimed_at": "2026-11-29T18:39:30.503877+00:00",
-        "lease_expires_at": "2026-11-30T00:39:30.503877+00:00",
-        "run_id": "46275300642"
       },
       "previous_target_id": "31545604",
       "prepared": {
@@ -347500,5 +347502,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:41:30.150363+00:00"
+  "updated_at": "2026-11-29T18:44:48.277194+00:00"
 }
