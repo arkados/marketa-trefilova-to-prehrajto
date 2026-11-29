@@ -325150,17 +325150,19 @@
       }
     },
     "9191": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34670207",
+          "target_video_id": "31528877",
+          "permanent": false,
+          "attempted_at": "2026-11-29T07:39:01.804819+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34670207",
         "display_name": "Sneakerella 1080p CZ Dabing",
         "planned_at": "2026-11-29T07:30:02.120636+00:00"
-      },
-      "claim": {
-        "worker_id": "341aec8043c24a799d1ca7f5244af1e2-shard-0",
-        "claimed_at": "2026-11-29T07:30:03.035745+00:00",
-        "lease_expires_at": "2026-11-29T13:30:03.035745+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31528877",
       "prepared": {
@@ -341529,5 +341531,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:36:48.880768+00:00"
+  "updated_at": "2026-11-29T07:39:01.804834+00:00"
 }
