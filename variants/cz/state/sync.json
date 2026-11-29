@@ -329096,17 +329096,19 @@
       }
     },
     "6689": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "20971321",
+          "target_video_id": "31534233",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:52:26.958133+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "20971321",
         "display_name": "Keeping Up with the Joneses 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:49:31.481543+00:00"
-      },
-      "claim": {
-        "worker_id": "6785db28408249ad805fd882c1addac7-shard-0",
-        "claimed_at": "2026-11-29T11:49:32.937375+00:00",
-        "lease_expires_at": "2026-11-29T17:49:32.937375+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31534233",
       "prepared": {
@@ -344583,5 +344585,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:50:25.795351+00:00"
+  "updated_at": "2026-11-29T11:52:26.958151+00:00"
 }
