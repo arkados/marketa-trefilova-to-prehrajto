@@ -319446,17 +319446,19 @@
       "attempts": []
     },
     "6418": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34923176",
+          "target_video_id": "31522375",
+          "permanent": false,
+          "attempted_at": "2026-11-29T02:55:51.446895+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34923176",
         "display_name": "The Tourist 720p CZ Dabing",
         "planned_at": "2026-11-29T02:53:56.646028+00:00"
-      },
-      "claim": {
-        "worker_id": "2a4cca055d6e4d1b9866a33f828b9f02-shard-0",
-        "claimed_at": "2026-11-29T02:53:57.701405+00:00",
-        "lease_expires_at": "2026-11-29T08:53:57.701405+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31522375",
       "prepared": {
@@ -336994,5 +336996,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T02:54:53.420457+00:00"
+  "updated_at": "2026-11-29T02:55:51.446911+00:00"
 }
