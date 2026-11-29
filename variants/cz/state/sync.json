@@ -327218,17 +327218,19 @@
       }
     },
     "10503": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33250877",
+          "target_video_id": "31531527",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:57:01.326646+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33250877",
         "display_name": "The Twisters 1080p CZ Dabing",
         "planned_at": "2026-11-29T09:52:10.723764+00:00"
-      },
-      "claim": {
-        "worker_id": "e3c6faa720ca447683210a4426fe2a26-shard-0",
-        "claimed_at": "2026-11-29T09:52:11.724136+00:00",
-        "lease_expires_at": "2026-11-29T15:52:11.724136+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531527",
       "prepared": {
@@ -343123,5 +343125,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:56:43.391419+00:00"
+  "updated_at": "2026-11-29T09:57:01.326663+00:00"
 }
