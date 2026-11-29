@@ -328667,17 +328667,19 @@
       }
     },
     "7027": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "14820986",
+          "target_video_id": "31533539",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:20:27.158258+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14820986",
         "display_name": "Masterminds 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:17:48.824844+00:00"
-      },
-      "claim": {
-        "worker_id": "64c20d7b92a74639a7a4e15620ef45c2-shard-0",
-        "claimed_at": "2026-11-29T11:17:49.728392+00:00",
-        "lease_expires_at": "2026-11-29T17:17:49.728392+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31533539",
       "prepared": {
@@ -344223,5 +344225,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:17:54.244465+00:00"
+  "updated_at": "2026-11-29T11:20:27.158276+00:00"
 }
