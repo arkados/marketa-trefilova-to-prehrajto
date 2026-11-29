@@ -334410,17 +334410,19 @@
       "attempts": []
     },
     "8175": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26239497",
+          "target_video_id": "31550811",
+          "permanent": false,
+          "attempted_at": "2026-11-29T21:55:50.274221+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26239497",
         "display_name": "Crater 1080p CZ Dabing",
         "planned_at": "2026-11-29T21:50:27.399486+00:00"
-      },
-      "claim": {
-        "worker_id": "5e7d9371161346caabd190bdb0ef1cce-shard-0",
-        "claimed_at": "2026-11-29T21:50:28.186185+00:00",
-        "lease_expires_at": "2026-11-30T03:50:28.186185+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31550811",
       "prepared": {
@@ -348717,5 +348719,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T21:55:47.114688+00:00"
+  "updated_at": "2026-11-29T21:55:50.274242+00:00"
 }
