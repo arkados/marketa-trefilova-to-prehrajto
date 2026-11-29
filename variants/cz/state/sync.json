@@ -327553,17 +327553,19 @@
       }
     },
     "12109": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23663930",
+          "target_video_id": "31531948",
+          "permanent": false,
+          "attempted_at": "2026-11-29T10:13:23.072089+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23663930",
         "display_name": "Striking Distance 1080p CZ Dabing",
         "planned_at": "2026-11-29T10:10:00.737708+00:00"
-      },
-      "claim": {
-        "worker_id": "9a895ad6860f451e9bad7b35699cb3af-shard-0",
-        "claimed_at": "2026-11-29T10:10:01.791138+00:00",
-        "lease_expires_at": "2026-11-29T16:10:01.791138+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531948",
       "prepared": {
@@ -343345,5 +343347,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:13:20.338035+00:00"
+  "updated_at": "2026-11-29T10:13:23.072105+00:00"
 }
