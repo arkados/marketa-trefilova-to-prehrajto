@@ -331453,17 +331453,19 @@
       }
     },
     "9210": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "21416643",
+          "target_video_id": "31538415",
+          "permanent": false,
+          "attempted_at": "2026-11-29T15:55:13.362325+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21416643",
         "display_name": "Witch Hunt 1080p CZ Dabing",
         "planned_at": "2026-11-29T15:41:21.954999+00:00"
-      },
-      "claim": {
-        "worker_id": "6fd4f0540f154ab288008b34c4c3e46c-shard-0",
-        "claimed_at": "2026-11-29T15:41:22.837072+00:00",
-        "lease_expires_at": "2026-11-29T21:41:22.837072+00:00",
-        "run_id": "46275300642"
       },
       "previous_target_id": "31538415",
       "prepared": {
@@ -346509,5 +346511,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T15:55:06.002309+00:00"
+  "updated_at": "2026-11-29T15:55:13.362341+00:00"
 }
