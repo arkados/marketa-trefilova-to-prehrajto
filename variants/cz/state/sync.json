@@ -324809,17 +324809,19 @@
       "attempts": []
     },
     "7508": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33900622",
+          "target_video_id": "31528644",
+          "permanent": false,
+          "attempted_at": "2026-11-29T07:14:05.225111+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33900622",
         "display_name": "Muzzle 1080p CZ Dabing",
         "planned_at": "2026-11-29T07:12:01.643160+00:00"
-      },
-      "claim": {
-        "worker_id": "82691f27126848faa8b631695dc3aa65-shard-0",
-        "claimed_at": "2026-11-29T07:12:02.508066+00:00",
-        "lease_expires_at": "2026-11-29T13:12:02.508066+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31528644",
       "prepared": {
@@ -341199,5 +341201,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:13:08.495665+00:00"
+  "updated_at": "2026-11-29T07:14:05.225126+00:00"
 }
