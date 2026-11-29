@@ -323988,17 +323988,19 @@
       }
     },
     "7150": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34665166",
+          "target_video_id": "31527903",
+          "permanent": false,
+          "attempted_at": "2026-11-29T06:33:05.510819+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34665166",
         "display_name": "Pawn 1080p CZ Dabing",
         "planned_at": "2026-11-29T06:29:49.738790+00:00"
-      },
-      "claim": {
-        "worker_id": "95892dab531941dfa665bfd56c361ed6-shard-0",
-        "claimed_at": "2026-11-29T06:29:54.398855+00:00",
-        "lease_expires_at": "2026-11-29T12:29:54.398855+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31527903",
       "prepared": {
@@ -340528,5 +340530,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T06:30:08.813145+00:00"
+  "updated_at": "2026-11-29T06:33:05.510834+00:00"
 }
