@@ -327262,17 +327262,19 @@
       }
     },
     "6655": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "6794784",
+          "target_video_id": "31531562",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:56:27.139349+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "6794784",
         "display_name": "Morgan 1080p CZ Dabing",
         "planned_at": "2026-11-29T09:53:34.689593+00:00"
-      },
-      "claim": {
-        "worker_id": "57dd2e97a7da4cb18dc82e5c165efc98-shard-0",
-        "claimed_at": "2026-11-29T09:53:35.554123+00:00",
-        "lease_expires_at": "2026-11-29T15:53:35.554123+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531562",
       "prepared": {
@@ -343103,5 +343105,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:55:16.049954+00:00"
+  "updated_at": "2026-11-29T09:56:27.139372+00:00"
 }
