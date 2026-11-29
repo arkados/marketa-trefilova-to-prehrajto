@@ -319688,17 +319688,19 @@
       }
     },
     "25053": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28185874",
+          "target_video_id": "31522477",
+          "permanent": false,
+          "attempted_at": "2026-11-29T03:04:44.895896+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28185874",
         "display_name": "Dead & Breakfast 1080p CZ Dabing",
         "planned_at": "2026-11-29T03:03:17.246148+00:00"
-      },
-      "claim": {
-        "worker_id": "eb8d2b344c00467a8a32910cf3c112fa-shard-0",
-        "claimed_at": "2026-11-29T03:03:18.169321+00:00",
-        "lease_expires_at": "2026-11-29T09:03:18.169321+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31522477",
       "prepared": {
@@ -337191,5 +337193,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:04:18.052931+00:00"
+  "updated_at": "2026-11-29T03:04:44.895911+00:00"
 }
