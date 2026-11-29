@@ -322246,17 +322246,19 @@
       }
     },
     "8738": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31783328",
+          "target_video_id": "31525187",
+          "permanent": false,
+          "attempted_at": "2026-11-29T04:57:13.380788+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31783328",
         "display_name": "StarDog and TurboCat 1080p CZ Dabing",
         "planned_at": "2026-11-29T04:54:08.837661+00:00"
-      },
-      "claim": {
-        "worker_id": "b5a5a7eecdc644e680849060e511fbad-shard-0",
-        "claimed_at": "2026-11-29T04:54:09.802181+00:00",
-        "lease_expires_at": "2026-11-29T10:54:09.802181+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31525187",
       "prepared": {
@@ -339215,5 +339217,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T04:57:08.700267+00:00"
+  "updated_at": "2026-11-29T04:57:13.380804+00:00"
 }
