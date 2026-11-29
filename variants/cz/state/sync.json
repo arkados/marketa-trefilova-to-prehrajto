@@ -335041,17 +335041,19 @@
       "attempts": []
     },
     "23754": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "18812606",
+          "target_video_id": "31553489",
+          "permanent": false,
+          "attempted_at": "2026-11-29T23:28:33.112844+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "18812606",
         "display_name": "Silent Trigger 1080p CZ Dabing",
         "planned_at": "2026-11-29T23:14:21.216266+00:00"
-      },
-      "claim": {
-        "worker_id": "e4ef95b291184593a7b54163dedf1dcd-shard-0",
-        "claimed_at": "2026-11-29T23:14:21.904393+00:00",
-        "lease_expires_at": "2026-11-30T05:14:21.904393+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31553489",
       "prepared": {
@@ -349259,5 +349261,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T23:28:30.468549+00:00"
+  "updated_at": "2026-11-29T23:28:33.112863+00:00"
 }
