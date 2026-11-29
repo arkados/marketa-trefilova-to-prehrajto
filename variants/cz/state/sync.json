@@ -327463,17 +327463,19 @@
       "attempts": []
     },
     "11230": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34673523",
+          "target_video_id": "31531844",
+          "permanent": false,
+          "attempted_at": "2026-11-29T10:10:59.091750+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34673523",
         "display_name": "Herbie Goes to Monte Carlo 1080p CZ Dabing",
         "planned_at": "2026-11-29T10:05:06.009174+00:00"
-      },
-      "claim": {
-        "worker_id": "bc2a0739592d4ecc848bcdd07c301855-shard-0",
-        "claimed_at": "2026-11-29T10:05:07.093282+00:00",
-        "lease_expires_at": "2026-11-29T16:05:07.093282+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531844",
       "prepared": {
@@ -343323,5 +343325,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:10:06.000932+00:00"
+  "updated_at": "2026-11-29T10:10:59.091765+00:00"
 }
