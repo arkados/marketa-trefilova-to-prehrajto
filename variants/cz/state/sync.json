@@ -330460,17 +330460,19 @@
       }
     },
     "25596": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "10774678",
+          "target_video_id": "31535730",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:23:36.089658+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "10774678",
         "display_name": "Nacho Libre SD CZ Dabing",
         "planned_at": "2026-11-29T13:20:28.572591+00:00"
-      },
-      "claim": {
-        "worker_id": "bfdbb8af05cb4747a082f29c8ec65b06-shard-0",
-        "claimed_at": "2026-11-29T13:20:29.832208+00:00",
-        "lease_expires_at": "2026-11-29T19:20:29.832208+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535730",
       "prepared": {
@@ -345638,5 +345640,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:20:34.973058+00:00"
+  "updated_at": "2026-11-29T13:23:36.089679+00:00"
 }
