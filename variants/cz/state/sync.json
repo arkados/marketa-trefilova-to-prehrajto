@@ -335195,17 +335195,19 @@
       "attempts": []
     },
     "7183": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34697181",
+          "target_video_id": "31554055",
+          "permanent": false,
+          "attempted_at": "2026-11-29T23:42:51.337667+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34697181",
         "display_name": "Players 1080p CZ Dabing",
         "planned_at": "2026-11-29T23:30:18.198255+00:00"
-      },
-      "claim": {
-        "worker_id": "a7dc5d971d9146718a1a692082a0077a-shard-0",
-        "claimed_at": "2026-11-29T23:30:19.010126+00:00",
-        "lease_expires_at": "2026-11-30T05:30:19.010126+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31554055",
       "prepared": {
@@ -349319,5 +349321,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T23:35:59.766503+00:00"
+  "updated_at": "2026-11-29T23:42:51.337684+00:00"
 }
