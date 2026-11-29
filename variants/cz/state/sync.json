@@ -320404,17 +320404,19 @@
       "attempts": []
     },
     "12275": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26082383",
+          "target_video_id": "31522944",
+          "permanent": false,
+          "attempted_at": "2026-11-29T03:34:44.109736+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26082383",
         "display_name": "Bad Moon 1080p CZ Dabing",
         "planned_at": "2026-11-29T03:30:35.615553+00:00"
-      },
-      "claim": {
-        "worker_id": "be63d8681abf4553a820aa80daf76835-shard-0",
-        "claimed_at": "2026-11-29T03:30:39.231125+00:00",
-        "lease_expires_at": "2026-11-29T09:30:39.231125+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31522944",
       "prepared": {
@@ -337801,5 +337803,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:34:21.559081+00:00"
+  "updated_at": "2026-11-29T03:34:44.109751+00:00"
 }
