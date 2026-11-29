@@ -322728,17 +322728,19 @@
       }
     },
     "15130": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35396879",
+          "target_video_id": "31526198",
+          "permanent": false,
+          "attempted_at": "2026-11-29T05:20:43.991192+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35396879",
         "display_name": "Repeaters 1080p CZ Dabing",
         "planned_at": "2026-11-29T05:18:16.916176+00:00"
-      },
-      "claim": {
-        "worker_id": "dda96f5551cd4d10801fb20b47a208e1-shard-0",
-        "claimed_at": "2026-11-29T05:18:17.961247+00:00",
-        "lease_expires_at": "2026-11-29T11:18:17.961247+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31526198",
       "prepared": {
@@ -339582,5 +339584,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T05:20:09.405137+00:00"
+  "updated_at": "2026-11-29T05:20:43.991208+00:00"
 }
