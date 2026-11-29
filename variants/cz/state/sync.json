@@ -326602,17 +326602,19 @@
       }
     },
     "14034": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26138727",
+          "target_video_id": "31530917",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:19:24.955802+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26138727",
         "display_name": "Hero Mode 1080p CZ Dabing",
         "planned_at": "2026-11-29T09:14:47.424843+00:00"
-      },
-      "claim": {
-        "worker_id": "7c7184a331d348f79d575f30720f1b8c-shard-0",
-        "claimed_at": "2026-11-29T09:14:48.457136+00:00",
-        "lease_expires_at": "2026-11-29T15:14:48.457136+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31530917",
       "prepared": {
@@ -342566,5 +342568,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:14:52.243756+00:00"
+  "updated_at": "2026-11-29T09:19:24.955816+00:00"
 }
