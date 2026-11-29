@@ -328576,17 +328576,19 @@
       }
     },
     "17150": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27874666",
+          "target_video_id": "31533471",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:21:13.284953+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27874666",
         "display_name": "Les Tuche 3 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:14:10.791001+00:00"
-      },
-      "claim": {
-        "worker_id": "9622e4caa4454c6f89e9d84cc4f9da6a-shard-0",
-        "claimed_at": "2026-11-29T11:14:11.709740+00:00",
-        "lease_expires_at": "2026-11-29T17:14:11.709740+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31533471",
       "prepared": {
@@ -344243,5 +344245,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:20:42.998099+00:00"
+  "updated_at": "2026-11-29T11:21:13.284972+00:00"
 }
