@@ -327716,17 +327716,19 @@
       }
     },
     "6484": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29836351",
+          "target_video_id": "31532073",
+          "permanent": false,
+          "attempted_at": "2026-11-29T10:19:42.235918+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29836351",
         "display_name": "The Boogeyman 1080p CZ Dabing",
         "planned_at": "2026-11-29T10:17:49.409884+00:00"
-      },
-      "claim": {
-        "worker_id": "270aa80867c84dcea158f508e2a5706a-shard-0",
-        "claimed_at": "2026-11-29T10:17:50.472128+00:00",
-        "lease_expires_at": "2026-11-29T16:17:50.472128+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31532073",
       "prepared": {
@@ -343490,5 +343492,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:19:36.258752+00:00"
+  "updated_at": "2026-11-29T10:19:42.235935+00:00"
 }
