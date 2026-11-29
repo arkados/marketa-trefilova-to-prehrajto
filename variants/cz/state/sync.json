@@ -329001,17 +329001,19 @@
       }
     },
     "23730": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29062312",
+          "target_video_id": "31534007",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:47:20.716465+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29062312",
         "display_name": "Mary Reilly 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:36:16.058437+00:00"
-      },
-      "claim": {
-        "worker_id": "94c5164bd048414fab4ab4ac422b821a-shard-0",
-        "claimed_at": "2026-11-29T11:36:16.953831+00:00",
-        "lease_expires_at": "2026-11-29T17:36:16.953831+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31534007",
       "prepared": {
@@ -344523,5 +344525,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:43:58.870234+00:00"
+  "updated_at": "2026-11-29T11:47:20.716485+00:00"
 }
