@@ -320948,17 +320948,19 @@
       }
     },
     "32090": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29849349",
+          "target_video_id": "31523401",
+          "permanent": false,
+          "attempted_at": "2026-11-29T03:55:00.966300+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29849349",
         "display_name": "Paris Can Wait 1080p CZ Dabing",
         "planned_at": "2026-11-29T03:53:19.286382+00:00"
-      },
-      "claim": {
-        "worker_id": "460777754ae349f18312d049a0f17800-shard-0",
-        "claimed_at": "2026-11-29T03:53:22.999413+00:00",
-        "lease_expires_at": "2026-11-29T09:53:22.999413+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31523401",
       "prepared": {
@@ -338181,5 +338183,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:53:37.636044+00:00"
+  "updated_at": "2026-11-29T03:55:00.966317+00:00"
 }
