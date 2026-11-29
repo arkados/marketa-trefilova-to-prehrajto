@@ -324555,17 +324555,19 @@
       "attempts": []
     },
     "23381": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34704340",
+          "target_video_id": "31528422",
+          "permanent": false,
+          "attempted_at": "2026-11-29T07:00:49.503353+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34704340",
         "display_name": "Fortress 1080p CZ Dabing",
         "planned_at": "2026-11-29T06:58:56.888303+00:00"
-      },
-      "claim": {
-        "worker_id": "f725dace0a3d400bad0e20f7bae7aa4e-shard-0",
-        "claimed_at": "2026-11-29T06:58:57.881643+00:00",
-        "lease_expires_at": "2026-11-29T12:58:57.881643+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31528422",
       "prepared": {
@@ -340999,5 +341001,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:00:19.600739+00:00"
+  "updated_at": "2026-11-29T07:00:49.503368+00:00"
 }
