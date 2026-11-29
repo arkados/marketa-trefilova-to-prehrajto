@@ -325993,17 +325993,19 @@
       "attempts": []
     },
     "6680": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13446365",
+          "target_video_id": "31530000",
+          "permanent": false,
+          "attempted_at": "2026-11-29T08:32:48.620289+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13446365",
         "display_name": "P2 SD CZ Dabing",
         "planned_at": "2026-11-29T08:28:32.272161+00:00"
-      },
-      "claim": {
-        "worker_id": "825e173f6d8343b1a60564baae45f077-shard-0",
-        "claimed_at": "2026-11-29T08:28:33.173041+00:00",
-        "lease_expires_at": "2026-11-29T14:28:33.173041+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31530000",
       "prepared": {
@@ -342113,5 +342115,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:32:46.192488+00:00"
+  "updated_at": "2026-11-29T08:32:48.620306+00:00"
 }
