@@ -327834,17 +327834,19 @@
       }
     },
     "23704": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28036828",
+          "target_video_id": "31532175",
+          "permanent": false,
+          "attempted_at": "2026-11-29T10:24:42.906374+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28036828",
         "display_name": "The Fan 1080p CZ Dabing",
         "planned_at": "2026-11-29T10:22:36.365524+00:00"
-      },
-      "claim": {
-        "worker_id": "258e6f956ef94771bf2bbc747dc66437-shard-0",
-        "claimed_at": "2026-11-29T10:22:37.388145+00:00",
-        "lease_expires_at": "2026-11-29T16:22:37.388145+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31532175",
       "prepared": {
@@ -343585,5 +343587,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:24:11.785720+00:00"
+  "updated_at": "2026-11-29T10:24:42.906389+00:00"
 }
