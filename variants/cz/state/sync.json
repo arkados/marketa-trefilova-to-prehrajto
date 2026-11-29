@@ -320900,17 +320900,19 @@
       }
     },
     "12060": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12184896",
+          "target_video_id": "31523329",
+          "permanent": false,
+          "attempted_at": "2026-11-29T03:52:47.746255+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12184896",
         "display_name": "Joshua Tree 1080p CZ Dabing",
         "planned_at": "2026-11-29T03:50:39.713137+00:00"
-      },
-      "claim": {
-        "worker_id": "16de168cae504a9dba1929d0a73cb3c0-shard-0",
-        "claimed_at": "2026-11-29T03:50:40.751130+00:00",
-        "lease_expires_at": "2026-11-29T09:50:40.751130+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31523329",
       "prepared": {
@@ -338121,5 +338123,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:50:44.944805+00:00"
+  "updated_at": "2026-11-29T03:52:47.746275+00:00"
 }
