@@ -482,13 +482,9 @@ class SdilejProvider:
                         matched_by_rank.setdefault(rank, []).append(candidate)
 
         for minimum_tier_rank in sorted(matched_by_rank, reverse=True):
-            ordered = sorted(
-                matched_by_rank[minimum_tier_rank],
-                key=lambda item: (
-                    item.size_bytes or 0,
-                    item.source_id,
-                ),
-            )
+            ordered = matched_by_rank[minimum_tier_rank]
+            if len(ordered) > 1:
+                ordered = sorted(ordered, key=lambda item: (item.size_bytes or 0, item.source_id))
             unresolved_in_tier = False
             for candidate in ordered:
                 if time.monotonic() >= deadline:

@@ -63,6 +63,8 @@ def choose_english(candidates: list[Candidate], variant=None) -> Candidate | Non
                   and c.match_tier in {MatchTier.STRONG, MatchTier.SOLID}
                   and quality_acceptable(c)
                   and (variant is None or has_subtitles(c) == (variant == "en"))]
+    if len(acceptable) < 2:
+        return next(iter(acceptable), None)
     return min(acceptable, key=lambda c: (
         not has_subtitles(c) if variant is None else False,
         -resolution_rank(c.width, c.height),
@@ -225,10 +227,13 @@ class EnglishProvider(SdilejProvider):
         cached = self.cache.setdefault(str(film.cr_film_id), {})
         # Visit unchecked candidates before retrying failures from a previous
         # run. A broken high-resolution file must not hide all later sources.
-        for candidate in sorted(candidates.values(), key=lambda c: (
-            not bool(cached.get(c.source_id, {}).get("candidate")),
-            bool(cached.get(c.source_id, {}).get("error")),
-            -resolution_rank(c.width, c.height), c.size_bytes or 0, c.source_id)):
+        ordered = list(candidates.values())
+        if len(ordered) > 1:
+            ordered.sort(key=lambda c: (
+                not bool(cached.get(c.source_id, {}).get("candidate")),
+                bool(cached.get(c.source_id, {}).get("error")),
+                -resolution_rank(c.width, c.height), c.size_bytes or 0, c.source_id))
+        for candidate in ordered:
             if time.monotonic() >= deadline:
                 incomplete = True
                 break
@@ -283,8 +288,10 @@ class EnglishProvider(SdilejProvider):
     def discover(self, film: Film) -> list[Candidate]:
         resolved = self.discover_all(film)
         if self.czech_audio:
+            if len(resolved) < 2:
+                return resolved
             selected = min(resolved, key=lambda c: (-resolution_rank(c.width, c.height),
-                                                    c.size_bytes or 0, c.source_id), default=None)
+                                                    c.size_bytes or 0, c.source_id))
         else:
             selected = choose_english(resolved)
         return [selected] if selected else []
