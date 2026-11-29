@@ -781,3 +781,39 @@ def test_cached_bitmap_metadata_cannot_bypass_visual_verification(monkeypatch):
     selected = provider.discover(film)[0]
     assert calls == ["bitmap"]
     assert display_name("The Film", "en", selected) == "The Film 1080p"
+
+
+def test_single_original_reaches_the_upload_plan_after_deduplication(tmp_path, monkeypatch):
+    from marketa_sync.producer import prepare_films
+
+    film = Film(1, "film", "The Film", None, 2000, 120, "en")
+    provider = EnglishProvider(None, None, english_titles={1: "The Film"})
+    matched = candidate()
+    wrong_year = replace(matched, source_id="456", title="The Film 2001")
+    probes = []
+
+    def verify(_film, item):
+        probes.append(item.source_id)
+        return item
+
+    def ranking_key(*args):
+        pytest.fail("A single eligible candidate should skip comparative ranking")
+
+    monkeypatch.setattr(provider, "search_by_quality", lambda query: [matched, wrong_year, matched])
+    monkeypatch.setattr(provider, "verify_english", verify)
+    monkeypatch.setattr("marketa_sync.discovery.resolution_rank", ranking_key)
+    names = {1: "The Film"}
+    pipelines = {lane: make_pipeline(tmp_path, lane, names) for lane in ("cz", "en", "en_plain")}
+    for pipeline in pipelines.values():
+        pipeline.state.save("fixture")
+    pipelines["cz"].state.record_success(1, {"target_video_id": "700"})
+
+    assert prepare_films(tmp_path, [film], names, None, limit=1, runtime_minutes=1,
+                         providers={"original": provider}) == 1
+    assert probes == [matched.source_id]
+    reloaded = {lane: make_pipeline(tmp_path, lane, names) for lane in pipelines}
+    plan = ordered_plans(reloaded, [film], 10)
+    assert [(lane, row["selected"]["source_id"]) for lane, row in plan] == [("en_plain", "123")]
+    state = reloaded["en_plain"].state
+    assert state.claim_upload(1, "first-worker")
+    assert not make_pipeline(tmp_path, "en_plain", names).state.claim_upload(1, "second-worker")
