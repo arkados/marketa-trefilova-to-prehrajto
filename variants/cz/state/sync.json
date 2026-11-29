@@ -322923,17 +322923,19 @@
       "attempts": []
     },
     "32258": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33795646",
+          "target_video_id": "31526374",
+          "permanent": false,
+          "attempted_at": "2026-11-29T05:27:25.721183+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33795646",
         "display_name": "The Exterminator 1080p CZ Dabing",
         "planned_at": "2026-11-29T05:24:20.141244+00:00"
-      },
-      "claim": {
-        "worker_id": "25a1ee97053641139f901f0384252bfe-shard-0",
-        "claimed_at": "2026-11-29T05:24:21.035588+00:00",
-        "lease_expires_at": "2026-11-29T11:24:21.035588+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31526374",
       "prepared": {
@@ -339682,5 +339684,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T05:24:25.067816+00:00"
+  "updated_at": "2026-11-29T05:27:25.721200+00:00"
 }
