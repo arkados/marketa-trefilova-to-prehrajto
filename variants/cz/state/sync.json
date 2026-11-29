@@ -322405,17 +322405,19 @@
       "attempts": []
     },
     "23264": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29682630",
+          "target_video_id": "31525449",
+          "permanent": false,
+          "attempted_at": "2026-11-29T05:04:15.821778+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29682630",
         "display_name": "Captain Ron 1080p CZ Dabing",
         "planned_at": "2026-11-29T05:00:59.176744+00:00"
-      },
-      "claim": {
-        "worker_id": "da33a57dc5424856a857cc2a3b343574-shard-0",
-        "claimed_at": "2026-11-29T05:01:00.226628+00:00",
-        "lease_expires_at": "2026-11-29T11:01:00.226628+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31525449",
       "prepared": {
@@ -339335,5 +339337,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T05:03:38.731726+00:00"
+  "updated_at": "2026-11-29T05:04:15.821792+00:00"
 }
