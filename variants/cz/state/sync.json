@@ -328901,17 +328901,19 @@
       "attempts": []
     },
     "24147": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32955030",
+          "target_video_id": "31533843",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:31:13.979216+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32955030",
         "display_name": "Interceptors 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:28:09.462409+00:00"
-      },
-      "claim": {
-        "worker_id": "86785303ccfe46e6a146fea6949a7c99-shard-0",
-        "claimed_at": "2026-11-29T11:28:10.404100+00:00",
-        "lease_expires_at": "2026-11-29T17:28:10.404100+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31533843",
       "prepared": {
@@ -344403,5 +344405,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:28:15.271960+00:00"
+  "updated_at": "2026-11-29T11:31:13.979234+00:00"
 }
