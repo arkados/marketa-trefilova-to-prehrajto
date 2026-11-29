@@ -318658,17 +318658,19 @@
       }
     },
     "7232": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22534020",
+          "target_video_id": "31521686",
+          "permanent": false,
+          "attempted_at": "2026-11-29T02:22:09.226975+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22534020",
         "display_name": "Monday 1080p CZ Dabing",
         "planned_at": "2026-11-29T02:19:09.562072+00:00"
-      },
-      "claim": {
-        "worker_id": "6446f299ddf845258f74add7e2590f41-shard-0",
-        "claimed_at": "2026-11-29T02:19:10.580616+00:00",
-        "lease_expires_at": "2026-11-29T08:19:10.580616+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31521686",
       "prepared": {
@@ -336377,5 +336379,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T02:21:11.400246+00:00"
+  "updated_at": "2026-11-29T02:22:09.226991+00:00"
 }
