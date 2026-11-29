@@ -330536,17 +330536,19 @@
       }
     },
     "6701": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26645682",
+          "target_video_id": "31535768",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:27:27.872470+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26645682",
         "display_name": "Teenage Mutant Ninja Turtles: Out of the Shadows 1080p CZ Dabing",
         "planned_at": "2026-11-29T13:24:15.370150+00:00"
-      },
-      "claim": {
-        "worker_id": "c2a4378177e842eabdf7c25a66b8b172-shard-0",
-        "claimed_at": "2026-11-29T13:24:16.250372+00:00",
-        "lease_expires_at": "2026-11-29T19:24:16.250372+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535768",
       "prepared": {
@@ -345735,5 +345737,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:26:52.965735+00:00"
+  "updated_at": "2026-11-29T13:27:27.872488+00:00"
 }
