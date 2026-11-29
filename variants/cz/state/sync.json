@@ -330086,17 +330086,19 @@
       }
     },
     "34398": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32099427",
+          "target_video_id": "31535271",
+          "permanent": false,
+          "attempted_at": "2026-11-29T12:56:07.906407+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32099427",
         "display_name": "Analyze That 720p CZ Dabing",
         "planned_at": "2026-11-29T12:53:08.649938+00:00"
-      },
-      "claim": {
-        "worker_id": "5ad9ed970aeb48b6a585374877f8a381-shard-0",
-        "claimed_at": "2026-11-29T12:53:09.532781+00:00",
-        "lease_expires_at": "2026-11-29T18:53:09.532781+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535271",
       "prepared": {
@@ -345378,5 +345380,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:55:49.846184+00:00"
+  "updated_at": "2026-11-29T12:56:07.906456+00:00"
 }
