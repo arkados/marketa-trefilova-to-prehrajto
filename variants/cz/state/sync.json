@@ -330183,17 +330183,19 @@
       }
     },
     "33910": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32795858",
+          "target_video_id": "31535349",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:00:32.245064+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32795858",
         "display_name": "The Defender 720p CZ Dabing",
         "planned_at": "2026-11-29T12:57:19.349877+00:00"
-      },
-      "claim": {
-        "worker_id": "7c0bcefc865f4a45ac473ffe64564b87-shard-0",
-        "claimed_at": "2026-11-29T12:57:20.227311+00:00",
-        "lease_expires_at": "2026-11-29T18:57:20.227311+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535349",
       "prepared": {
@@ -345418,5 +345420,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:57:24.515132+00:00"
+  "updated_at": "2026-11-29T13:00:32.245086+00:00"
 }
