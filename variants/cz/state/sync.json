@@ -325083,25 +325083,22 @@
       }
     },
     "27340": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "upload_failed",
+          "source_id": "30973167",
+          "reason": "PrehrajtoError",
+          "permanent": false,
+          "target_video_id": "31528794",
+          "attempted_at": "2026-11-29T07:31:33.443806+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30973167",
         "display_name": "Black Lightning SD CZ Dabing",
         "planned_at": "2026-11-29T07:23:40.164555+00:00"
       },
-      "claim": {
-        "worker_id": "fe8aa2e56d5247c28481cbcbedcec10d-shard-0",
-        "claimed_at": "2026-11-29T07:23:41.119663+00:00",
-        "lease_expires_at": "2026-11-29T13:23:41.119663+00:00",
-        "run_id": "46233219519"
-      },
-      "previous_target_id": "31528794",
-      "prepared": {
-        "target_video_id": "31528794",
-        "size_bytes": 1666403498,
-        "prepared_at": "2026-11-29T07:23:44.959555+00:00",
-        "relay_source_id": "30973167"
-      }
+      "previous_target_id": "31528794"
     },
     "18158": {
       "attempts": [
@@ -341474,5 +341471,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:30:24.820955+00:00"
+  "updated_at": "2026-11-29T07:31:33.443822+00:00"
 }
