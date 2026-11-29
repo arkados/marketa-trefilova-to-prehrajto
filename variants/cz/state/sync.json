@@ -330162,17 +330162,19 @@
       "attempts": []
     },
     "6451": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33171560",
+          "target_video_id": "31535328",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:00:38.942583+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33171560",
         "display_name": "The Monkey 1080p CZ Dabing",
         "planned_at": "2026-11-29T12:56:19.714050+00:00"
-      },
-      "claim": {
-        "worker_id": "f30ad19c45994f5b9dc2a232e8bcfecb-shard-0",
-        "claimed_at": "2026-11-29T12:56:20.619803+00:00",
-        "lease_expires_at": "2026-11-29T18:56:20.619803+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535328",
       "prepared": {
@@ -345420,5 +345422,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:00:32.245086+00:00"
+  "updated_at": "2026-11-29T13:00:38.942608+00:00"
 }
