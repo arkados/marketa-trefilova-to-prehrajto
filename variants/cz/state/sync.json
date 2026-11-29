@@ -328553,17 +328553,19 @@
       }
     },
     "6480": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32083374",
+          "target_video_id": "31533445",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:15:19.009896+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32083374",
         "display_name": "Over the Top 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:12:46.163262+00:00"
-      },
-      "claim": {
-        "worker_id": "36c2c2f46b874db597ff45de225fd8ee-shard-0",
-        "claimed_at": "2026-11-29T11:12:47.024863+00:00",
-        "lease_expires_at": "2026-11-29T17:12:47.024863+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31533445",
       "prepared": {
@@ -344163,5 +344165,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:14:40.163653+00:00"
+  "updated_at": "2026-11-29T11:15:19.009915+00:00"
 }
