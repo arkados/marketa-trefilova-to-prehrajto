@@ -318149,17 +318149,19 @@
       }
     },
     "6316": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33506311",
+          "target_video_id": "31518878",
+          "permanent": false,
+          "attempted_at": "2026-11-29T01:29:05.041121+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33506311",
         "display_name": "Jobs 1080p CZ Dabing",
         "planned_at": "2026-11-29T01:25:28.101596+00:00"
-      },
-      "claim": {
-        "worker_id": "36d8b609ba95489ab0acf1813490c40d-shard-0",
-        "claimed_at": "2026-11-29T01:25:28.846453+00:00",
-        "lease_expires_at": "2026-11-29T07:25:28.846453+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31518878",
       "prepared": {
@@ -335982,5 +335984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T01:26:46.794317+00:00"
+  "updated_at": "2026-11-29T01:29:05.041137+00:00"
 }
