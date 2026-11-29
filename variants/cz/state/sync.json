@@ -323728,17 +323728,19 @@
       }
     },
     "26321": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25800767",
+          "target_video_id": "31527415",
+          "permanent": false,
+          "attempted_at": "2026-11-29T06:13:14.037537+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25800767",
         "display_name": "Transit (2012) 1080p CZ Dabing",
         "planned_at": "2026-11-29T06:07:07.670732+00:00"
-      },
-      "claim": {
-        "worker_id": "fa73c75d721f470099311cd54e289dda-shard-0",
-        "claimed_at": "2026-11-29T06:07:08.689036+00:00",
-        "lease_expires_at": "2026-11-29T12:07:08.689036+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31527415",
       "prepared": {
@@ -340342,5 +340344,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T06:09:51.206111+00:00"
+  "updated_at": "2026-11-29T06:13:14.037588+00:00"
 }
