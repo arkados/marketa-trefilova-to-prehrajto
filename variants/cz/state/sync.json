@@ -327385,17 +327385,19 @@
       }
     },
     "11236": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34908899",
+          "target_video_id": "31531701",
+          "permanent": false,
+          "attempted_at": "2026-11-29T10:05:50.330308+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34908899",
         "display_name": "Orca (1977) 4K CZ Dabing",
         "planned_at": "2026-11-29T09:59:09.433369+00:00"
-      },
-      "claim": {
-        "worker_id": "79a22ad8bca14a428072a84f7efc2be7-shard-0",
-        "claimed_at": "2026-11-29T09:59:10.420480+00:00",
-        "lease_expires_at": "2026-11-29T15:59:10.420480+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531701",
       "prepared": {
@@ -343263,5 +343265,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:05:47.142090+00:00"
+  "updated_at": "2026-11-29T10:05:50.330325+00:00"
 }
