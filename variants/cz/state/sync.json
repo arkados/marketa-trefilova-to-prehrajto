@@ -324457,17 +324457,19 @@
       }
     },
     "27993": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34850388",
+          "target_video_id": "31528359",
+          "permanent": false,
+          "attempted_at": "2026-11-29T06:57:42.335235+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34850388",
         "display_name": "Playing It Cool 720p CZ Dabing",
         "planned_at": "2026-11-29T06:56:00.356244+00:00"
-      },
-      "claim": {
-        "worker_id": "1946ebd5dcea4f1f89b3733394046fe1-shard-0",
-        "claimed_at": "2026-11-29T06:56:01.303145+00:00",
-        "lease_expires_at": "2026-11-29T12:56:01.303145+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31528359",
       "prepared": {
@@ -340919,5 +340921,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T06:56:41.591127+00:00"
+  "updated_at": "2026-11-29T06:57:42.335251+00:00"
 }
