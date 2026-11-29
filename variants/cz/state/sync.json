@@ -330565,17 +330565,19 @@
       "attempts": []
     },
     "6608": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33820011",
+          "target_video_id": "31535778",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:31:19.931836+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33820011",
         "display_name": "Underwater 4K CZ Dabing",
         "planned_at": "2026-11-29T13:24:41.202295+00:00"
-      },
-      "claim": {
-        "worker_id": "7120977820614ce9af29a9b744817c52-shard-0",
-        "claimed_at": "2026-11-29T13:24:42.111095+00:00",
-        "lease_expires_at": "2026-11-29T19:24:42.111095+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535778",
       "prepared": {
@@ -345775,5 +345777,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:29:47.986117+00:00"
+  "updated_at": "2026-11-29T13:31:19.931860+00:00"
 }
