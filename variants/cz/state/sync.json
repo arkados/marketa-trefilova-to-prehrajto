@@ -330363,17 +330363,19 @@
       }
     },
     "11925": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32990447",
+          "target_video_id": "31535623",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:20:05.031074+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32990447",
         "display_name": "RoboCop 2 4K CZ Dabing",
         "planned_at": "2026-11-29T13:12:39.793228+00:00"
-      },
-      "claim": {
-        "worker_id": "9cbb95d8049b412095f118216d32d240-shard-0",
-        "claimed_at": "2026-11-29T13:12:40.670541+00:00",
-        "lease_expires_at": "2026-11-29T19:12:40.670541+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535623",
       "prepared": {
@@ -345598,5 +345600,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:16:03.973767+00:00"
+  "updated_at": "2026-11-29T13:20:05.031093+00:00"
 }
