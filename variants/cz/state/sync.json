@@ -329049,17 +329049,19 @@
       }
     },
     "6677": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31625021",
+          "target_video_id": "31534103",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:59:12.251725+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31625021",
         "display_name": "Punisher: War Zone 4K CZ Dabing",
         "planned_at": "2026-11-29T11:43:53.572496+00:00"
-      },
-      "claim": {
-        "worker_id": "7067bc6a2e764a4ba92361995d3ce907-shard-0",
-        "claimed_at": "2026-11-29T11:43:54.454433+00:00",
-        "lease_expires_at": "2026-11-29T17:43:54.454433+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31534103",
       "prepared": {
@@ -344663,5 +344665,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:57:34.556151+00:00"
+  "updated_at": "2026-11-29T11:59:12.251750+00:00"
 }
