@@ -332236,17 +332236,19 @@
       "attempts": []
     },
     "15493": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13353993",
+          "target_video_id": "31540569",
+          "permanent": false,
+          "attempted_at": "2026-11-29T17:21:35.693088+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13353993",
         "display_name": "AWOL-72 SD CZ Dabing",
         "planned_at": "2026-11-29T17:16:15.608445+00:00"
-      },
-      "claim": {
-        "worker_id": "2603b4bf9c4342a2a9ba01d1a032a696-shard-0",
-        "claimed_at": "2026-11-29T17:16:16.526957+00:00",
-        "lease_expires_at": "2026-11-29T23:16:16.526957+00:00",
-        "run_id": "46275300642"
       },
       "previous_target_id": "31540569",
       "prepared": {
@@ -347083,5 +347085,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T17:18:17.860593+00:00"
+  "updated_at": "2026-11-29T17:21:35.693104+00:00"
 }
