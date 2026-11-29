@@ -321240,17 +321240,19 @@
       "attempts": []
     },
     "11666": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33767445",
+          "target_video_id": "31523762",
+          "permanent": false,
+          "attempted_at": "2026-11-29T04:12:45.255343+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33767445",
         "display_name": "The Wraith 1080p CZ Dabing",
         "planned_at": "2026-11-29T04:09:39.301663+00:00"
-      },
-      "claim": {
-        "worker_id": "817dba4f8e1943d0bdf9310a01ebe185-shard-0",
-        "claimed_at": "2026-11-29T04:09:40.630556+00:00",
-        "lease_expires_at": "2026-11-29T10:09:40.630556+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31523762",
       "prepared": {
@@ -338401,5 +338403,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T04:11:18.367441+00:00"
+  "updated_at": "2026-11-29T04:12:45.255360+00:00"
 }
