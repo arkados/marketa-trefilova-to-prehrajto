@@ -327310,17 +327310,19 @@
       }
     },
     "6610": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13071308",
+          "target_video_id": "31531630",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:58:58.570897+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13071308",
         "display_name": "The Addams Family (2019) 1080p CZ Dabing",
         "planned_at": "2026-11-29T09:56:38.697229+00:00"
-      },
-      "claim": {
-        "worker_id": "33265cd5cfed44a9bdfbf89a10d90d7e-shard-0",
-        "claimed_at": "2026-11-29T09:56:39.681182+00:00",
-        "lease_expires_at": "2026-11-29T15:56:39.681182+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531630",
       "prepared": {
@@ -343163,5 +343165,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:58:36.430315+00:00"
+  "updated_at": "2026-11-29T09:58:58.570911+00:00"
 }
