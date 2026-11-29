@@ -327765,17 +327765,19 @@
       }
     },
     "6599": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29547902",
+          "target_video_id": "31532114",
+          "permanent": false,
+          "attempted_at": "2026-11-29T10:22:25.079119+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29547902",
         "display_name": "Without a Paddle 1080p CZ Dabing",
         "planned_at": "2026-11-29T10:19:46.918391+00:00"
-      },
-      "claim": {
-        "worker_id": "f88b7b17b57343fea66471b35da3640d-shard-0",
-        "claimed_at": "2026-11-29T10:19:50.578779+00:00",
-        "lease_expires_at": "2026-11-29T16:19:50.578779+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31532114",
       "prepared": {
@@ -343543,5 +343545,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:21:01.546571+00:00"
+  "updated_at": "2026-11-29T10:22:25.079135+00:00"
 }
