@@ -321382,17 +321382,19 @@
       }
     },
     "18157": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30146983",
+          "target_video_id": "31523918",
+          "permanent": false,
+          "attempted_at": "2026-11-29T04:19:04.143737+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30146983",
         "display_name": "Khumba 1080p CZ Dabing",
         "planned_at": "2026-11-29T04:16:14.271109+00:00"
-      },
-      "claim": {
-        "worker_id": "85851b2655b2462695ce29e626ee1d62-shard-0",
-        "claimed_at": "2026-11-29T04:16:15.294686+00:00",
-        "lease_expires_at": "2026-11-29T10:16:15.294686+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31523918",
       "prepared": {
@@ -338501,5 +338503,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T04:16:19.107890+00:00"
+  "updated_at": "2026-11-29T04:19:04.143754+00:00"
 }
