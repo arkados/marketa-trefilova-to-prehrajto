@@ -333875,17 +333875,19 @@
       "attempts": []
     },
     "32513": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31969220",
+          "target_video_id": "31549497",
+          "permanent": false,
+          "attempted_at": "2026-11-29T21:02:09.667021+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31969220",
         "display_name": "Rampart 1080p CZ Dabing",
         "planned_at": "2026-11-29T20:50:52.267888+00:00"
-      },
-      "claim": {
-        "worker_id": "28123c30a0584209b983eb28661f660a-shard-0",
-        "claimed_at": "2026-11-29T20:50:53.081788+00:00",
-        "lease_expires_at": "2026-11-30T02:50:53.081788+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31549497",
       "prepared": {
@@ -348360,5 +348362,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T20:57:18.335628+00:00"
+  "updated_at": "2026-11-29T21:02:09.667040+00:00"
 }
