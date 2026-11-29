@@ -325060,17 +325060,19 @@
       "attempts": []
     },
     "19394": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34040990",
+          "target_video_id": "31528786",
+          "permanent": false,
+          "attempted_at": "2026-11-29T07:29:50.389065+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34040990",
         "display_name": "Up the Creek 1080p CZ Dabing",
         "planned_at": "2026-11-29T07:23:04.527460+00:00"
-      },
-      "claim": {
-        "worker_id": "40fe0cedc0af431c84de9ad969870067-shard-0",
-        "claimed_at": "2026-11-29T07:23:05.673229+00:00",
-        "lease_expires_at": "2026-11-29T13:23:05.673229+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31528786",
       "prepared": {
@@ -341434,5 +341436,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:27:48.939427+00:00"
+  "updated_at": "2026-11-29T07:29:50.389081+00:00"
 }
