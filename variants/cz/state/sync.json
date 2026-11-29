@@ -333028,17 +333028,19 @@
       }
     },
     "24310": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32223830",
+          "target_video_id": "31547942",
+          "permanent": false,
+          "attempted_at": "2026-11-29T19:47:26.367345+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32223830",
         "display_name": "Bounce SD CZ Dabing",
         "planned_at": "2026-11-29T19:44:44.780738+00:00"
-      },
-      "claim": {
-        "worker_id": "0fb09a01a3cb46b695a73284546e94a0-shard-0",
-        "claimed_at": "2026-11-29T19:44:45.766611+00:00",
-        "lease_expires_at": "2026-11-30T01:44:45.766611+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31547942",
       "prepared": {
@@ -347680,5 +347682,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T19:44:50.946545+00:00"
+  "updated_at": "2026-11-29T19:47:26.367366+00:00"
 }
