@@ -324832,17 +324832,19 @@
       }
     },
     "16804": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13167542",
+          "target_video_id": "31528660",
+          "permanent": false,
+          "attempted_at": "2026-11-29T07:14:25.947840+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13167542",
         "display_name": "Dead Ant SD CZ Dabing",
         "planned_at": "2026-11-29T07:13:03.716869+00:00"
-      },
-      "claim": {
-        "worker_id": "d39b3c2e2c5c47f6b847edb939c556f9-shard-0",
-        "claimed_at": "2026-11-29T07:13:04.810327+00:00",
-        "lease_expires_at": "2026-11-29T13:13:04.810327+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31528660",
       "prepared": {
@@ -341219,5 +341221,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:14:21.561190+00:00"
+  "updated_at": "2026-11-29T07:14:25.947856+00:00"
 }
