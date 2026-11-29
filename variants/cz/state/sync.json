@@ -333923,17 +333923,19 @@
       }
     },
     "24839": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34706443",
+          "target_video_id": "31549518",
+          "permanent": false,
+          "attempted_at": "2026-11-29T20:54:59.932135+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34706443",
         "display_name": "Michel Vaillant 720p CZ Dabing",
         "planned_at": "2026-11-29T20:51:52.028769+00:00"
-      },
-      "claim": {
-        "worker_id": "f8681067d70749b49115aade1cf61c8e-shard-0",
-        "claimed_at": "2026-11-29T20:51:52.843468+00:00",
-        "lease_expires_at": "2026-11-30T02:51:52.843468+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31549518",
       "prepared": {
@@ -348320,5 +348322,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T20:51:57.547409+00:00"
+  "updated_at": "2026-11-29T20:54:59.932152+00:00"
 }
