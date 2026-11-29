@@ -322197,17 +322197,19 @@
       }
     },
     "32070": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34721046",
+          "target_video_id": "31525102",
+          "permanent": false,
+          "attempted_at": "2026-11-29T04:56:52.073656+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34721046",
         "display_name": "Ablaze 4K CZ Dabing",
         "planned_at": "2026-11-29T04:51:37.800033+00:00"
-      },
-      "claim": {
-        "worker_id": "3f85e223a00542c1a6b234aecebb88d7-shard-0",
-        "claimed_at": "2026-11-29T04:51:38.871984+00:00",
-        "lease_expires_at": "2026-11-29T10:51:38.871984+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31525102",
       "prepared": {
@@ -339195,5 +339197,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T04:56:01.742152+00:00"
+  "updated_at": "2026-11-29T04:56:52.073675+00:00"
 }
