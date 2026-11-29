@@ -333606,17 +333606,19 @@
       }
     },
     "6942": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31012695",
+          "target_video_id": "31548989",
+          "permanent": false,
+          "attempted_at": "2026-11-29T20:38:56.226396+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31012695",
         "display_name": "Security (2017) 1080p CZ Dabing",
         "planned_at": "2026-11-29T20:26:56.972342+00:00"
-      },
-      "claim": {
-        "worker_id": "5ab36ee2b2714cb8a66eae30ab364d75-shard-0",
-        "claimed_at": "2026-11-29T20:26:58.027720+00:00",
-        "lease_expires_at": "2026-11-30T02:26:58.027720+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31548989",
       "prepared": {
@@ -348162,5 +348164,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T20:38:52.989225+00:00"
+  "updated_at": "2026-11-29T20:38:56.226413+00:00"
 }
