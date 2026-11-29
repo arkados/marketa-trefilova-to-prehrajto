@@ -334735,17 +334735,19 @@
       }
     },
     "26331": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24634479",
+          "target_video_id": "31552126",
+          "permanent": false,
+          "attempted_at": "2026-11-29T22:45:11.306620+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24634479",
         "display_name": "From Within 1080p CZ Dabing",
         "planned_at": "2026-11-29T22:32:50.198283+00:00"
-      },
-      "claim": {
-        "worker_id": "fefa68fc1e7642539664e772ae4bdb3d-shard-0",
-        "claimed_at": "2026-11-29T22:32:50.970066+00:00",
-        "lease_expires_at": "2026-11-30T04:32:50.970066+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31552126",
       "prepared": {
@@ -348997,5 +348999,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T22:42:54.313912+00:00"
+  "updated_at": "2026-11-29T22:45:11.306654+00:00"
 }
