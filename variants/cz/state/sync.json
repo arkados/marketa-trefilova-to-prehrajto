@@ -320215,17 +320215,19 @@
       }
     },
     "16518": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13394981",
+          "target_video_id": "31522778",
+          "permanent": false,
+          "attempted_at": "2026-11-29T03:24:17.922552+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13394981",
         "display_name": "Grey Lady 1080p CZ Dabing",
         "planned_at": "2026-11-29T03:22:10.328827+00:00"
-      },
-      "claim": {
-        "worker_id": "d4a56a06882d4586bd91b7454c69c61c-shard-0",
-        "claimed_at": "2026-11-29T03:22:11.329329+00:00",
-        "lease_expires_at": "2026-11-29T09:22:11.329329+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31522778",
       "prepared": {
@@ -337601,5 +337603,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:22:15.525851+00:00"
+  "updated_at": "2026-11-29T03:24:17.922592+00:00"
 }
