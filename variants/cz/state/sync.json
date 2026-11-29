@@ -326797,17 +326797,19 @@
       "attempts": []
     },
     "6868": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22935734",
+          "target_video_id": "31531132",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:33:11.970755+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22935734",
         "display_name": "Last Looks 1080p CZ Dabing",
         "planned_at": "2026-11-29T09:27:42.528145+00:00"
-      },
-      "claim": {
-        "worker_id": "8789d4864b1a4b9c9c3e1a499f41ae92-shard-0",
-        "claimed_at": "2026-11-29T09:27:43.489882+00:00",
-        "lease_expires_at": "2026-11-29T15:27:43.489882+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531132",
       "prepared": {
@@ -342766,5 +342768,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:33:08.879636+00:00"
+  "updated_at": "2026-11-29T09:33:11.970770+00:00"
 }
