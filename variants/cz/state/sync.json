@@ -325387,17 +325387,19 @@
       "attempts": []
     },
     "8467": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34668443",
+          "target_video_id": "31529262",
+          "permanent": false,
+          "attempted_at": "2026-11-29T07:52:51.073717+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34668443",
         "display_name": "Dakota 1080p CZ Dabing",
         "planned_at": "2026-11-29T07:49:18.271259+00:00"
-      },
-      "claim": {
-        "worker_id": "95e8a0ec8db2435699777dd022c53864-shard-0",
-        "claimed_at": "2026-11-29T07:49:19.230386+00:00",
-        "lease_expires_at": "2026-11-29T13:49:19.230386+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31529262",
       "prepared": {
@@ -341689,5 +341691,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:52:41.952336+00:00"
+  "updated_at": "2026-11-29T07:52:51.073735+00:00"
 }
