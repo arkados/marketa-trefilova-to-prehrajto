@@ -334115,17 +334115,19 @@
       }
     },
     "19880": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34157768",
+          "target_video_id": "31550067",
+          "permanent": false,
+          "attempted_at": "2026-11-29T21:22:31.114367+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34157768",
         "display_name": "A Single Shot 1080p CZ Dabing",
         "planned_at": "2026-11-29T21:17:21.408328+00:00"
-      },
-      "claim": {
-        "worker_id": "f3cf475162854ec49739d9fc9da9f7bc-shard-0",
-        "claimed_at": "2026-11-29T21:17:22.128669+00:00",
-        "lease_expires_at": "2026-11-30T03:17:22.128669+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31550067",
       "prepared": {
@@ -348482,5 +348484,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T21:22:27.596030+00:00"
+  "updated_at": "2026-11-29T21:22:31.114387+00:00"
 }
