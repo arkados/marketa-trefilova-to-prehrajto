@@ -326433,17 +326433,19 @@
       }
     },
     "13782": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22626873",
+          "target_video_id": "31530575",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:09:00.133714+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22626873",
         "display_name": "After.Life 1080p CZ Dabing",
         "planned_at": "2026-11-29T08:57:52.851547+00:00"
-      },
-      "claim": {
-        "worker_id": "ded6b2db10e145ff92720820182f5081-shard-0",
-        "claimed_at": "2026-11-29T08:57:53.882495+00:00",
-        "lease_expires_at": "2026-11-29T14:57:53.882495+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31530575",
       "prepared": {
@@ -342506,5 +342508,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:07:00.379148+00:00"
+  "updated_at": "2026-11-29T09:09:00.133730+00:00"
 }
