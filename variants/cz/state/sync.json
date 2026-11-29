@@ -317112,17 +317112,19 @@
       }
     },
     "35292": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34925118",
+          "target_video_id": "31517391",
+          "permanent": false,
+          "attempted_at": "2026-11-29T00:22:53.089467+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34925118",
         "display_name": "The Job 1080p CZ Dabing",
         "planned_at": "2026-11-29T00:18:11.332688+00:00"
-      },
-      "claim": {
-        "worker_id": "6eb070577e92400f9ea24c2686fb74b2-shard-0",
-        "claimed_at": "2026-11-29T00:18:12.064700+00:00",
-        "lease_expires_at": "2026-11-29T06:18:12.064700+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31517391",
       "prepared": {
@@ -335149,5 +335151,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:21:38.418662+00:00"
+  "updated_at": "2026-11-29T00:22:53.089483+00:00"
 }
