@@ -328403,17 +328403,19 @@
       }
     },
     "12412": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33911318",
+          "target_video_id": "31533257",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:09:54.372865+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33911318",
         "display_name": "Star Kid 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:04:52.119528+00:00"
-      },
-      "claim": {
-        "worker_id": "da573d28011b459d8abe5e8f83c1cd7c-shard-0",
-        "claimed_at": "2026-11-29T11:04:53.030378+00:00",
-        "lease_expires_at": "2026-11-29T17:04:53.030378+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31533257",
       "prepared": {
@@ -344043,5 +344045,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:05:33.332612+00:00"
+  "updated_at": "2026-11-29T11:09:54.372889+00:00"
 }
