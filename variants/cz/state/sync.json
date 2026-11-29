@@ -325967,17 +325967,19 @@
       }
     },
     "32422": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32816904",
+          "target_video_id": "31529978",
+          "permanent": false,
+          "attempted_at": "2026-11-29T08:32:46.192471+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32816904",
         "display_name": "Larger than Life 1080p CZ Dabing",
         "planned_at": "2026-11-29T08:27:00.268088+00:00"
-      },
-      "claim": {
-        "worker_id": "7d696127eda2437eab96f2a383107eed-shard-0",
-        "claimed_at": "2026-11-29T08:27:01.234457+00:00",
-        "lease_expires_at": "2026-11-29T14:27:01.234457+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31529978",
       "prepared": {
@@ -342111,5 +342113,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:32:43.291332+00:00"
+  "updated_at": "2026-11-29T08:32:46.192488+00:00"
 }
