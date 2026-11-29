@@ -330821,17 +330821,19 @@
       }
     },
     "13545": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "21853070",
+          "target_video_id": "31536055",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:50:51.453900+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21853070",
         "display_name": "Dinner for Schmucks 720p CZ Dabing",
         "planned_at": "2026-11-29T13:47:27.728253+00:00"
-      },
-      "claim": {
-        "worker_id": "15d214a1b7c74cea890403bc1ed16933-shard-0",
-        "claimed_at": "2026-11-29T13:47:28.611945+00:00",
-        "lease_expires_at": "2026-11-29T19:47:28.611945+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31536055",
       "prepared": {
@@ -345975,5 +345977,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:49:32.692934+00:00"
+  "updated_at": "2026-11-29T13:50:51.453920+00:00"
 }
