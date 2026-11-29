@@ -331272,17 +331272,19 @@
       "attempts": []
     },
     "14096": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "20249098",
+          "target_video_id": "31537518",
+          "permanent": false,
+          "attempted_at": "2026-11-29T15:12:32.834711+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "20249098",
         "display_name": "Management 1080p CZ Dabing",
         "planned_at": "2026-11-29T14:54:52.292757+00:00"
-      },
-      "claim": {
-        "worker_id": "117c24c38d8a4a9b99f81de9530db101-shard-0",
-        "claimed_at": "2026-11-29T14:54:53.767414+00:00",
-        "lease_expires_at": "2026-11-29T20:54:53.767414+00:00",
-        "run_id": "46275300642"
       },
       "previous_target_id": "31537518",
       "prepared": {
@@ -346309,5 +346311,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:57:55.180506+00:00"
+  "updated_at": "2026-11-29T15:12:32.834728+00:00"
 }
