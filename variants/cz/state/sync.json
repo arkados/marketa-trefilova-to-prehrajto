@@ -324221,17 +324221,19 @@
       }
     },
     "15368": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "6659758",
+          "target_video_id": "31528180",
+          "permanent": false,
+          "attempted_at": "2026-11-29T06:50:03.956686+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "6659758",
         "display_name": "Last Passenger SD CZ Dabing",
         "planned_at": "2026-11-29T06:46:53.678137+00:00"
-      },
-      "claim": {
-        "worker_id": "2850768d58df4d54aa957e88d3af62e0-shard-0",
-        "claimed_at": "2026-11-29T06:46:54.705133+00:00",
-        "lease_expires_at": "2026-11-29T12:46:54.705133+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31528180",
       "prepared": {
@@ -340742,5 +340744,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T06:48:01.649268+00:00"
+  "updated_at": "2026-11-29T06:50:03.956700+00:00"
 }
