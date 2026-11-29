@@ -334378,17 +334378,19 @@
       }
     },
     "7090": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30829627",
+          "target_video_id": "31550670",
+          "permanent": false,
+          "attempted_at": "2026-11-29T21:55:26.949741+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30829627",
         "display_name": "Escape from Planet Earth 1080p CZ Dabing",
         "planned_at": "2026-11-29T21:45:12.179599+00:00"
-      },
-      "claim": {
-        "worker_id": "cabe7341931541fc875bc3c6d07e7732-shard-0",
-        "claimed_at": "2026-11-29T21:45:12.932339+00:00",
-        "lease_expires_at": "2026-11-30T03:45:12.932339+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31550670",
       "prepared": {
@@ -348697,5 +348699,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T21:50:32.513733+00:00"
+  "updated_at": "2026-11-29T21:55:26.949757+00:00"
 }
