@@ -331014,17 +331014,19 @@
       "attempts": []
     },
     "7100": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34665019",
+          "target_video_id": "31536386",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:59:38.318581+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34665019",
         "display_name": "Outpost 1080p CZ Dabing",
         "planned_at": "2026-11-29T13:57:01.794320+00:00"
-      },
-      "claim": {
-        "worker_id": "3d508e7d695f46ce8cfa3bab5100e0df-shard-0",
-        "claimed_at": "2026-11-29T13:57:02.682704+00:00",
-        "lease_expires_at": "2026-11-29T19:57:02.682704+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31536386",
       "prepared": {
@@ -346111,5 +346113,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:59:34.944657+00:00"
+  "updated_at": "2026-11-29T13:59:38.318603+00:00"
 }
