@@ -331087,17 +331087,19 @@
       }
     },
     "8514": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30433067",
+          "target_video_id": "31536481",
+          "permanent": false,
+          "attempted_at": "2026-11-29T14:09:58.930933+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30433067",
         "display_name": "Seized 1080p CZ Dabing",
         "planned_at": "2026-11-29T14:00:00.448546+00:00"
-      },
-      "claim": {
-        "worker_id": "eff36f6c102546d9a50c7022f7bbcaff-shard-0",
-        "claimed_at": "2026-11-29T14:00:01.330695+00:00",
-        "lease_expires_at": "2026-11-29T20:00:01.330695+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31536481",
       "prepared": {
@@ -346169,5 +346171,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:06:52.840806+00:00"
+  "updated_at": "2026-11-29T14:09:58.930955+00:00"
 }
