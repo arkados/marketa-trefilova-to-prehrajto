@@ -317376,17 +317376,19 @@
       "attempts": []
     },
     "14097": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33029921",
+          "target_video_id": "31517846",
+          "permanent": false,
+          "attempted_at": "2026-11-29T00:41:53.247737+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33029921",
         "display_name": "Quarantine 1080p CZ Dabing",
         "planned_at": "2026-11-29T00:38:19.013015+00:00"
-      },
-      "claim": {
-        "worker_id": "6b3b13b92f564179bf5aab7d78ebe9a6-shard-0",
-        "claimed_at": "2026-11-29T00:38:19.710850+00:00",
-        "lease_expires_at": "2026-11-29T06:38:19.710850+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31517846",
       "prepared": {
@@ -335329,5 +335331,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:38:23.902365+00:00"
+  "updated_at": "2026-11-29T00:41:53.247753+00:00"
 }
