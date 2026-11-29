@@ -319908,17 +319908,19 @@
       }
     },
     "6870": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35008150",
+          "target_video_id": "31522577",
+          "permanent": false,
+          "attempted_at": "2026-11-29T03:14:35.290794+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35008150",
         "display_name": "The Takedown (Loin du périph) 1080p CZ Dabing",
         "planned_at": "2026-11-29T03:10:40.763849+00:00"
-      },
-      "claim": {
-        "worker_id": "4fdf8338b13f4eae894084fe27a2fc19-shard-0",
-        "claimed_at": "2026-11-29T03:10:41.800602+00:00",
-        "lease_expires_at": "2026-11-29T09:10:41.800602+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31522577",
       "prepared": {
@@ -337391,5 +337393,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:14:32.162657+00:00"
+  "updated_at": "2026-11-29T03:14:35.290818+00:00"
 }
