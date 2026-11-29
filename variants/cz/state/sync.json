@@ -328246,17 +328246,19 @@
       }
     },
     "15655": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29033221",
+          "target_video_id": "31532989",
+          "permanent": false,
+          "attempted_at": "2026-11-29T10:54:58.148367+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29033221",
         "display_name": "Englemageren 1080p CZ Dabing",
         "planned_at": "2026-11-29T10:52:52.521530+00:00"
-      },
-      "claim": {
-        "worker_id": "123d374dd2f74bb3ba87da65ad74d4f4-shard-0",
-        "claimed_at": "2026-11-29T10:52:53.440170+00:00",
-        "lease_expires_at": "2026-11-29T16:52:53.440170+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31532989",
       "prepared": {
@@ -343883,5 +343885,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:52:59.378173+00:00"
+  "updated_at": "2026-11-29T10:54:58.148387+00:00"
 }
