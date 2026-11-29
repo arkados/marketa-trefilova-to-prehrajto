@@ -318101,17 +318101,19 @@
       }
     },
     "6404": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26247522",
+          "target_video_id": "31518819",
+          "permanent": false,
+          "attempted_at": "2026-11-29T01:25:14.995276+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26247522",
         "display_name": "Bedtime Stories 1080p CZ Dabing",
         "planned_at": "2026-11-29T01:22:21.759298+00:00"
-      },
-      "claim": {
-        "worker_id": "ecc2384eca074120926efbc0fc570bdf-shard-0",
-        "claimed_at": "2026-11-29T01:22:22.477963+00:00",
-        "lease_expires_at": "2026-11-29T07:22:22.477963+00:00",
-        "run_id": "46188982544"
       },
       "previous_target_id": "31518819",
       "prepared": {
@@ -335922,5 +335924,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T01:22:44.975970+00:00"
+  "updated_at": "2026-11-29T01:25:14.995292+00:00"
 }
