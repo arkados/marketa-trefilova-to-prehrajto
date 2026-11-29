@@ -328743,17 +328743,19 @@
       "attempts": []
     },
     "6867": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29474103",
+          "target_video_id": "31533694",
+          "permanent": false,
+          "attempted_at": "2026-11-29T11:25:08.518574+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29474103",
         "display_name": "The Man from Toronto 1080p CZ Dabing",
         "planned_at": "2026-11-29T11:21:45.622145+00:00"
-      },
-      "claim": {
-        "worker_id": "0a1f6a79a1774f7c965e5c75266a860f-shard-0",
-        "claimed_at": "2026-11-29T11:21:46.505366+00:00",
-        "lease_expires_at": "2026-11-29T17:21:46.505366+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31533694",
       "prepared": {
@@ -344323,5 +344325,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:24:59.944329+00:00"
+  "updated_at": "2026-11-29T11:25:08.518593+00:00"
 }
