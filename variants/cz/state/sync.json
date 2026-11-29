@@ -326843,17 +326843,19 @@
       }
     },
     "24509": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35072800",
+          "target_video_id": "31531209",
+          "permanent": false,
+          "attempted_at": "2026-11-29T09:41:50.493019+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35072800",
         "display_name": "Saving Silverman 1080p CZ Dabing",
         "planned_at": "2026-11-29T09:31:08.750127+00:00"
-      },
-      "claim": {
-        "worker_id": "3ec9c427c6a74775b2563bd0ff58ed17-shard-0",
-        "claimed_at": "2026-11-29T09:31:09.639281+00:00",
-        "lease_expires_at": "2026-11-29T15:31:09.639281+00:00",
-        "run_id": "46233219519"
       },
       "previous_target_id": "31531209",
       "prepared": {
@@ -342863,5 +342865,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:39:52.860677+00:00"
+  "updated_at": "2026-11-29T09:41:50.493034+00:00"
 }
