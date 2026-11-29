@@ -330655,17 +330655,19 @@
       }
     },
     "7128": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32557873",
+          "target_video_id": "31535851",
+          "permanent": false,
+          "attempted_at": "2026-11-29T13:34:41.163577+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32557873",
         "display_name": "My Secret Santa 1080p CZ Dabing",
         "planned_at": "2026-11-29T13:31:33.807000+00:00"
-      },
-      "claim": {
-        "worker_id": "fcd29942728c4bc493add1fe11c315b4-shard-0",
-        "claimed_at": "2026-11-29T13:31:34.722689+00:00",
-        "lease_expires_at": "2026-11-29T19:31:34.722689+00:00",
-        "run_id": "46252392110"
       },
       "previous_target_id": "31535851",
       "prepared": {
@@ -345815,5 +345817,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:33:42.404406+00:00"
+  "updated_at": "2026-11-29T13:34:41.163594+00:00"
 }
