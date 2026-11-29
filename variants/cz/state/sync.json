@@ -322841,17 +322841,19 @@
       }
     },
     "7151": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30696929",
+          "target_video_id": "31526291",
+          "permanent": false,
+          "attempted_at": "2026-11-29T05:24:09.191851+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30696929",
         "display_name": "Weekend in Taipei 1080p CZ Dabing",
         "planned_at": "2026-11-29T05:21:12.947064+00:00"
-      },
-      "claim": {
-        "worker_id": "f634a22c3b5443f582b4cec4802d23a0-shard-0",
-        "claimed_at": "2026-11-29T05:21:13.934559+00:00",
-        "lease_expires_at": "2026-11-29T11:21:13.934559+00:00",
-        "run_id": "46214224827"
       },
       "previous_target_id": "31526291",
       "prepared": {
@@ -339662,5 +339664,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T05:24:00.538891+00:00"
+  "updated_at": "2026-11-29T05:24:09.191867+00:00"
 }
