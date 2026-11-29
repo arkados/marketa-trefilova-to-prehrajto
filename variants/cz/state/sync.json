@@ -333581,17 +333581,19 @@
       "attempts": []
     },
     "32164": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23520569",
+          "target_video_id": "31548897",
+          "permanent": false,
+          "attempted_at": "2026-11-29T20:26:53.064815+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23520569",
         "display_name": "Mindwarp 1080p CZ Dabing",
         "planned_at": "2026-11-29T20:23:41.181502+00:00"
-      },
-      "claim": {
-        "worker_id": "70c110ef6dd84aba8cdb649c9f70a653-shard-0",
-        "claimed_at": "2026-11-29T20:23:41.972316+00:00",
-        "lease_expires_at": "2026-11-30T02:23:41.972316+00:00",
-        "run_id": "46301458362"
       },
       "previous_target_id": "31548897",
       "prepared": {
@@ -348062,5 +348064,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T20:26:50.285706+00:00"
+  "updated_at": "2026-11-29T20:26:53.064834+00:00"
 }
