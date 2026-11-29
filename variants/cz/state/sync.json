@@ -332824,17 +332824,19 @@
       }
     },
     "7073": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12594389",
+          "target_video_id": "31546298",
+          "permanent": false,
+          "attempted_at": "2026-11-29T19:27:46.933366+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12594389",
         "display_name": "Extinction (2015) 1080p CZ Dabing",
         "planned_at": "2026-11-29T18:45:02.783171+00:00"
-      },
-      "claim": {
-        "worker_id": "178dcab16b234d19b8edba022de7d647-shard-0",
-        "claimed_at": "2026-11-29T18:45:03.677735+00:00",
-        "lease_expires_at": "2026-11-30T00:45:03.677735+00:00",
-        "run_id": "46275300642"
       },
       "previous_target_id": "31546298",
       "prepared": {
@@ -347544,5 +347546,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T19:22:10.651384+00:00"
+  "updated_at": "2026-11-29T19:27:46.933384+00:00"
 }
