@@ -349661,17 +349661,19 @@
       }
     },
     "7617": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34083655",
+          "target_video_id": "31575242",
+          "permanent": false,
+          "attempted_at": "2026-11-30T15:20:53.796401+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34083655",
         "display_name": "Love, Guaranteed 1080p CZ Dabing",
         "planned_at": "2026-11-30T15:19:11.056525+00:00"
-      },
-      "claim": {
-        "worker_id": "e859b16002724fb4ada11d3e72286cdc-shard-0",
-        "claimed_at": "2026-11-30T15:19:11.930973+00:00",
-        "lease_expires_at": "2026-11-30T21:19:11.930973+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31575242",
       "prepared": {
@@ -360728,5 +360730,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T15:19:15.422311+00:00"
+  "updated_at": "2026-11-30T15:20:53.796421+00:00"
 }
