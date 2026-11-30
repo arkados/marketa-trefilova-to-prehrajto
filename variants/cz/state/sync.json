@@ -338802,17 +338802,19 @@
       }
     },
     "13490": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32586937",
+          "target_video_id": "31562314",
+          "permanent": false,
+          "attempted_at": "2026-11-30T04:23:56.074366+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32586937",
         "display_name": "Firewall 1080p CZ Dabing",
         "planned_at": "2026-11-30T04:20:54.249511+00:00"
-      },
-      "claim": {
-        "worker_id": "46c26a6b2f9a4811aa8613f1c937c5ea-shard-0",
-        "claimed_at": "2026-11-30T04:20:55.325135+00:00",
-        "lease_expires_at": "2026-11-30T10:20:55.325135+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31562314",
       "prepared": {
@@ -352140,5 +352142,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T04:22:30.374036+00:00"
+  "updated_at": "2026-11-30T04:23:56.074381+00:00"
 }
