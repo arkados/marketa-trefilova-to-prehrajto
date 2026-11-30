@@ -348717,17 +348717,19 @@
       }
     },
     "8924": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27036588",
+          "target_video_id": "31574269",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:12:12.395982+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27036588",
         "display_name": "Only SD CZ Dabing",
         "planned_at": "2026-11-30T14:10:28.447367+00:00"
-      },
-      "claim": {
-        "worker_id": "b98804e4ef314d40baa5d94a301a987d-shard-0",
-        "claimed_at": "2026-11-30T14:10:29.328356+00:00",
-        "lease_expires_at": "2026-11-30T20:10:29.328356+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574269",
       "prepared": {
@@ -359978,5 +359980,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:12:05.151032+00:00"
+  "updated_at": "2026-11-30T14:12:12.396001+00:00"
 }
