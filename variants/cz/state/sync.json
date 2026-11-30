@@ -339628,17 +339628,19 @@
       "attempts": []
     },
     "35234": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32874484",
+          "target_video_id": "31563777",
+          "permanent": false,
+          "attempted_at": "2026-11-30T05:24:49.430425+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32874484",
         "display_name": "Julia (2015) 1080p CZ Dabing",
         "planned_at": "2026-11-30T05:14:59.544016+00:00"
-      },
-      "claim": {
-        "worker_id": "864e092bff5040549e6b145bdece45f4-shard-0",
-        "claimed_at": "2026-11-30T05:15:00.542287+00:00",
-        "lease_expires_at": "2026-11-30T11:15:00.542287+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31563777",
       "prepared": {
@@ -352851,5 +352853,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:22:33.672543+00:00"
+  "updated_at": "2026-11-30T05:24:49.430441+00:00"
 }
