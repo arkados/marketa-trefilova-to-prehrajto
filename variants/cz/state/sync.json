@@ -351501,17 +351501,19 @@
       }
     },
     "7511": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27602591",
+          "target_video_id": "31577064",
+          "permanent": false,
+          "attempted_at": "2026-11-30T17:36:00.900590+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27602591",
         "display_name": "Candy Cane Lane 1080p CZ Dabing",
         "planned_at": "2026-11-30T17:27:20.997319+00:00"
-      },
-      "claim": {
-        "worker_id": "960c4dc21b33479ea56b9a853c7a4159-shard-0",
-        "claimed_at": "2026-11-30T17:27:22.004985+00:00",
-        "lease_expires_at": "2026-11-30T23:27:22.004985+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31577064",
       "prepared": {
@@ -362276,5 +362278,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:33:57.126402+00:00"
+  "updated_at": "2026-11-30T17:36:00.900606+00:00"
 }
