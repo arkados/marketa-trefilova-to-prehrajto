@@ -341508,17 +341508,19 @@
       }
     },
     "13591": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33490402",
+          "target_video_id": "31566505",
+          "permanent": false,
+          "attempted_at": "2026-11-30T07:18:16.379843+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33490402",
         "display_name": "Deal 1080p CZ Dabing",
         "planned_at": "2026-11-30T07:16:10.724149+00:00"
-      },
-      "claim": {
-        "worker_id": "54ab7cb044d745aaa64d0e9659510e91-shard-0",
-        "claimed_at": "2026-11-30T07:16:12.234904+00:00",
-        "lease_expires_at": "2026-11-30T13:16:12.234904+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31566505",
       "prepared": {
@@ -354339,5 +354341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:18:10.540637+00:00"
+  "updated_at": "2026-11-30T07:18:16.379858+00:00"
 }
