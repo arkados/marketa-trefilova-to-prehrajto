@@ -343577,17 +343577,19 @@
       }
     },
     "7152": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30171743",
+          "target_video_id": "31568538",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:18:15.493282+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30171743",
         "display_name": "Our Little Secret 1080p CZ Dabing",
         "planned_at": "2026-11-30T09:15:46.718843+00:00"
-      },
-      "claim": {
-        "worker_id": "5bcd1df622d24be7a2a900b5d27bb88c-shard-0",
-        "claimed_at": "2026-11-30T09:15:47.698130+00:00",
-        "lease_expires_at": "2026-11-30T15:15:47.698130+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568538",
       "prepared": {
@@ -355943,5 +355945,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:17:25.234146+00:00"
+  "updated_at": "2026-11-30T09:18:15.493299+00:00"
 }
