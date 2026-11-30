@@ -348696,17 +348696,19 @@
       }
     },
     "9353": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25353632",
+          "target_video_id": "31574242",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:13:01.213724+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25353632",
         "display_name": "Blasted (Hessdalen) 1080p CZ Dabing",
         "planned_at": "2026-11-30T14:08:23.235771+00:00"
-      },
-      "claim": {
-        "worker_id": "68862fdca6b2447b97cddacdee3fa566-shard-0",
-        "claimed_at": "2026-11-30T14:08:24.129808+00:00",
-        "lease_expires_at": "2026-11-30T20:08:24.129808+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574242",
       "prepared": {
@@ -360011,5 +360013,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:12:42.619022+00:00"
+  "updated_at": "2026-11-30T14:13:01.213745+00:00"
 }
