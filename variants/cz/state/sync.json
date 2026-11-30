@@ -344853,17 +344853,19 @@
       }
     },
     "19879": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32192989",
+          "target_video_id": "31569763",
+          "permanent": false,
+          "attempted_at": "2026-11-30T10:24:46.700305+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32192989",
         "display_name": "Playing the Field (Playing for Keeps) 1080p CZ Dabing",
         "planned_at": "2026-11-30T10:21:25.339884+00:00"
-      },
-      "claim": {
-        "worker_id": "0d0f694ad11049a083d222de09e73c58-shard-0",
-        "claimed_at": "2026-11-30T10:21:26.414536+00:00",
-        "lease_expires_at": "2026-11-30T16:21:26.414536+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31569763",
       "prepared": {
@@ -356940,5 +356942,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T10:23:19.742147+00:00"
+  "updated_at": "2026-11-30T10:24:46.700323+00:00"
 }
