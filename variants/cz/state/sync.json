@@ -342647,17 +342647,19 @@
       }
     },
     "15261": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "16635837",
+          "target_video_id": "31567651",
+          "permanent": false,
+          "attempted_at": "2026-11-30T08:28:01.408101+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "16635837",
         "display_name": "Darling Companion SD CZ Dabing",
         "planned_at": "2026-11-30T08:26:46.588409+00:00"
-      },
-      "claim": {
-        "worker_id": "66504d3bdf5b4fc7b342cde53242eb3e-shard-0",
-        "claimed_at": "2026-11-30T08:26:47.471948+00:00",
-        "lease_expires_at": "2026-11-30T14:26:47.471948+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31567651",
       "prepared": {
@@ -355226,5 +355228,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:27:28.513998+00:00"
+  "updated_at": "2026-11-30T08:28:01.408118+00:00"
 }
