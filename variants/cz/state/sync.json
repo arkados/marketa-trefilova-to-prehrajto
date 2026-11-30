@@ -336840,17 +336840,19 @@
       "attempts": []
     },
     "17765": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24002983",
+          "target_video_id": "31557865",
+          "permanent": false,
+          "attempted_at": "2026-11-30T02:07:00.818822+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24002983",
         "display_name": "The Ringer 1080p CZ Dabing",
         "planned_at": "2026-11-30T01:58:20.132262+00:00"
-      },
-      "claim": {
-        "worker_id": "6a497e61db374f159b09a283a697e465-shard-0",
-        "claimed_at": "2026-11-30T01:58:20.850508+00:00",
-        "lease_expires_at": "2026-11-30T07:58:20.850508+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31557865",
       "prepared": {
@@ -350640,5 +350642,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T02:03:19.246944+00:00"
+  "updated_at": "2026-11-30T02:07:00.818842+00:00"
 }
