@@ -346207,17 +346207,19 @@
       }
     },
     "8023": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34696641",
+          "target_video_id": "31571885",
+          "permanent": false,
+          "attempted_at": "2026-11-30T12:13:42.621930+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34696641",
         "display_name": "Science Fiction Volume One: The Osiris Child 1080p CZ Dabing",
         "planned_at": "2026-11-30T12:10:23.770560+00:00"
-      },
-      "claim": {
-        "worker_id": "7459e98a4cff4e759777b6b7735b86a0-shard-0",
-        "claimed_at": "2026-11-30T12:10:25.142396+00:00",
-        "lease_expires_at": "2026-11-30T18:10:25.142396+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31571885",
       "prepared": {
@@ -358000,5 +358002,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T12:13:34.632886+00:00"
+  "updated_at": "2026-11-30T12:13:42.621948+00:00"
 }
