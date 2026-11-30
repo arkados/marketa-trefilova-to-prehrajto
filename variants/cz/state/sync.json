@@ -335409,17 +335409,19 @@
       }
     },
     "11865": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27448989",
+          "target_video_id": "31555196",
+          "permanent": false,
+          "attempted_at": "2026-11-30T00:18:38.843227+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27448989",
         "display_name": "Air America 1080p CZ Dabing",
         "planned_at": "2026-11-30T00:14:01.784439+00:00"
-      },
-      "claim": {
-        "worker_id": "557c42e07de34f9a93898b4feb91cec3-shard-0",
-        "claimed_at": "2026-11-30T00:14:02.496258+00:00",
-        "lease_expires_at": "2026-11-30T06:14:02.496258+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31555196",
       "prepared": {
@@ -349497,5 +349499,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T00:18:35.715887+00:00"
+  "updated_at": "2026-11-30T00:18:38.843242+00:00"
 }
