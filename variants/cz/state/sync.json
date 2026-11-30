@@ -339456,17 +339456,19 @@
       "attempts": []
     },
     "16669": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26615662",
+          "target_video_id": "31563388",
+          "permanent": false,
+          "attempted_at": "2026-11-30T05:06:27.508221+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26615662",
         "display_name": "Supercon 1080p CZ Dabing",
         "planned_at": "2026-11-30T05:00:52.911134+00:00"
-      },
-      "claim": {
-        "worker_id": "52bca9607e634adda74dbcc2f5b8f348-shard-0",
-        "claimed_at": "2026-11-30T05:00:53.855959+00:00",
-        "lease_expires_at": "2026-11-30T11:00:53.855959+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31563388",
       "prepared": {
@@ -352671,5 +352673,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:02:21.990533+00:00"
+  "updated_at": "2026-11-30T05:06:27.508237+00:00"
 }
