@@ -347660,17 +347660,19 @@
       "attempts": []
     },
     "7395": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22250894",
+          "target_video_id": "31573314",
+          "permanent": false,
+          "attempted_at": "2026-11-30T13:18:52.967180+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22250894",
         "display_name": "Planes 1080p CZ Dabing",
         "planned_at": "2026-11-30T13:16:55.000116+00:00"
-      },
-      "claim": {
-        "worker_id": "bd9253eb2b4d4f1db200f3e41c40a22a-shard-0",
-        "claimed_at": "2026-11-30T13:16:55.808801+00:00",
-        "lease_expires_at": "2026-11-30T19:16:55.808801+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31573314",
       "prepared": {
@@ -359177,5 +359179,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:18:14.601987+00:00"
+  "updated_at": "2026-11-30T13:18:52.967231+00:00"
 }
