@@ -342524,17 +342524,19 @@
       }
     },
     "8511": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27797627",
+          "target_video_id": "31567522",
+          "permanent": false,
+          "attempted_at": "2026-11-30T08:21:23.223431+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27797627",
         "display_name": "Skyfire (Tian-Huo) SD CZ Dabing",
         "planned_at": "2026-11-30T08:18:58.680292+00:00"
-      },
-      "claim": {
-        "worker_id": "21557c5a2b8e483fad573b258d65aa56-shard-0",
-        "claimed_at": "2026-11-30T08:18:59.713102+00:00",
-        "lease_expires_at": "2026-11-30T14:18:59.713102+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31567522",
       "prepared": {
@@ -355106,5 +355108,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:19:04.258403+00:00"
+  "updated_at": "2026-11-30T08:21:23.223448+00:00"
 }
