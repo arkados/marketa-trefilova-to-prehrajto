@@ -347034,17 +347034,19 @@
       }
     },
     "7853": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32778166",
+          "target_video_id": "31572759",
+          "permanent": false,
+          "attempted_at": "2026-11-30T12:51:39.507049+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32778166",
         "display_name": "The Kill Room 1080p CZ Dabing",
         "planned_at": "2026-11-30T12:47:44.368671+00:00"
-      },
-      "claim": {
-        "worker_id": "4a2bfdce7a2c4732a36ef89d2b3ac15b-shard-0",
-        "claimed_at": "2026-11-30T12:47:45.231160+00:00",
-        "lease_expires_at": "2026-11-30T18:47:45.231160+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31572759",
       "prepared": {
@@ -358700,5 +358702,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T12:51:07.364615+00:00"
+  "updated_at": "2026-11-30T12:51:39.507068+00:00"
 }
