@@ -349997,17 +349997,19 @@
       "attempts": []
     },
     "30975": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34772945",
+          "target_video_id": "31575451",
+          "permanent": false,
+          "attempted_at": "2026-11-30T15:43:39.581022+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772945",
         "display_name": "Seance 1080p CZ Dabing",
         "planned_at": "2026-11-30T15:37:11.423059+00:00"
-      },
-      "claim": {
-        "worker_id": "e2fd8b80e562465b912533b3c2caa9fd-shard-0",
-        "claimed_at": "2026-11-30T15:37:12.258806+00:00",
-        "lease_expires_at": "2026-11-30T21:37:12.258806+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31575451",
       "prepared": {
@@ -361025,5 +361027,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T15:40:18.149418+00:00"
+  "updated_at": "2026-11-30T15:43:39.581040+00:00"
 }
