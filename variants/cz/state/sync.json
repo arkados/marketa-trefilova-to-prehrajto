@@ -343070,17 +343070,19 @@
       "attempts": []
     },
     "8133": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29296638",
+          "target_video_id": "31568097",
+          "permanent": false,
+          "attempted_at": "2026-11-30T08:56:51.423893+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29296638",
         "display_name": "Blame the Game (Spieleabend) 1080p CZ Dabing",
         "planned_at": "2026-11-30T08:54:16.854218+00:00"
-      },
-      "claim": {
-        "worker_id": "6e1c13813b3f4d96934b6b1f0b5d231b-shard-0",
-        "claimed_at": "2026-11-30T08:54:18.472561+00:00",
-        "lease_expires_at": "2026-11-30T14:54:18.472561+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568097",
       "prepared": {
@@ -355583,5 +355585,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:55:49.007488+00:00"
+  "updated_at": "2026-11-30T08:56:51.423909+00:00"
 }
