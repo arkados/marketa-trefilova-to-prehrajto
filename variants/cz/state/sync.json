@@ -354458,17 +354458,19 @@
       }
     },
     "20708": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12287408",
+          "target_video_id": "31583093",
+          "permanent": false,
+          "attempted_at": "2026-11-30T23:14:21.688763+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12287408",
         "display_name": "Wildling 1080p CZ Dabing",
         "planned_at": "2026-11-30T22:47:10.217796+00:00"
-      },
-      "claim": {
-        "worker_id": "eae0ac894ac54b4d8b4710c421e6ed00-shard-0",
-        "claimed_at": "2026-11-30T22:47:10.763087+00:00",
-        "lease_expires_at": "2026-12-01T04:47:10.763087+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31583093",
       "prepared": {
@@ -364840,5 +364842,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:12:02.118884+00:00"
+  "updated_at": "2026-11-30T23:14:21.688807+00:00"
 }
