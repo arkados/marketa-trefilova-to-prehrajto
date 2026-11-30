@@ -352512,17 +352512,19 @@
       }
     },
     "23330": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30830212",
+          "target_video_id": "31578746",
+          "permanent": false,
+          "attempted_at": "2026-11-30T19:04:28.887342+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30830212",
         "display_name": "Tom and Jerry: The Movie 1080p CZ Dabing",
         "planned_at": "2026-11-30T18:57:51.821049+00:00"
-      },
-      "claim": {
-        "worker_id": "17495851644e42308819aae2b54baca7-shard-0",
-        "claimed_at": "2026-11-30T18:57:53.151896+00:00",
-        "lease_expires_at": "2026-12-01T00:57:53.151896+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31578746",
       "prepared": {
@@ -363071,5 +363073,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:02:31.427867+00:00"
+  "updated_at": "2026-11-30T19:04:28.887359+00:00"
 }
