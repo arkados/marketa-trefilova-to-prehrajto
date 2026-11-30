@@ -335844,17 +335844,19 @@
       }
     },
     "11892": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26598139",
+          "target_video_id": "31556057",
+          "permanent": false,
+          "attempted_at": "2026-11-30T00:47:34.814395+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26598139",
         "display_name": "Hard to Kill 1080p CZ Dabing",
         "planned_at": "2026-11-30T00:45:10.756852+00:00"
-      },
-      "claim": {
-        "worker_id": "2f87b98269604b51912cd13d0bace58d-shard-0",
-        "claimed_at": "2026-11-30T00:45:11.449420+00:00",
-        "lease_expires_at": "2026-11-30T06:45:11.449420+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31556057",
       "prepared": {
@@ -349832,5 +349834,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T00:47:26.219995+00:00"
+  "updated_at": "2026-11-30T00:47:34.814411+00:00"
 }
