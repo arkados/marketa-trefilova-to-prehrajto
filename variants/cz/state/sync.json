@@ -341938,17 +341938,19 @@
       }
     },
     "32046": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25528959",
+          "target_video_id": "31566868",
+          "permanent": false,
+          "attempted_at": "2026-11-30T07:42:23.508395+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25528959",
         "display_name": "The Cutter 1080p CZ Dabing",
         "planned_at": "2026-11-30T07:40:24.842530+00:00"
-      },
-      "claim": {
-        "worker_id": "aee361c313cf4ec4a79bdeb96e50fa0e-shard-0",
-        "claimed_at": "2026-11-30T07:40:25.841452+00:00",
-        "lease_expires_at": "2026-11-30T13:40:25.841452+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31566868",
       "prepared": {
@@ -354681,5 +354683,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:42:19.915514+00:00"
+  "updated_at": "2026-11-30T07:42:23.508413+00:00"
 }
