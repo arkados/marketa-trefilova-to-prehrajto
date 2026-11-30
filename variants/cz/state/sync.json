@@ -342551,17 +342551,19 @@
       }
     },
     "8301": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11380606",
+          "target_video_id": "31567570",
+          "permanent": false,
+          "attempted_at": "2026-11-30T08:26:22.439163+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11380606",
         "display_name": "The Warriors Gate 1080p CZ Dabing",
         "planned_at": "2026-11-30T08:21:36.492341+00:00"
-      },
-      "claim": {
-        "worker_id": "95d237b1c47a4c09a2da7794418f1bd9-shard-0",
-        "claimed_at": "2026-11-30T08:21:37.500051+00:00",
-        "lease_expires_at": "2026-11-30T14:21:37.500051+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31567570",
       "prepared": {
@@ -355173,5 +355175,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:26:15.694872+00:00"
+  "updated_at": "2026-11-30T08:26:22.439205+00:00"
 }
