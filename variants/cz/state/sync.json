@@ -337081,17 +337081,19 @@
       }
     },
     "24443": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34450179",
+          "target_video_id": "31558446",
+          "permanent": false,
+          "attempted_at": "2026-11-30T02:25:17.075786+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34450179",
         "display_name": "Waking Up in Reno SD CZ Dabing",
         "planned_at": "2026-11-30T02:21:09.158256+00:00"
-      },
-      "claim": {
-        "worker_id": "19de7e083d3c42a1935c984abaf95d79-shard-0",
-        "claimed_at": "2026-11-30T02:21:10.207004+00:00",
-        "lease_expires_at": "2026-11-30T08:21:10.207004+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31558446",
       "prepared": {
@@ -350800,5 +350802,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T02:21:14.906675+00:00"
+  "updated_at": "2026-11-30T02:25:17.075802+00:00"
 }
