@@ -343331,17 +343331,19 @@
       }
     },
     "16468": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "20673289",
+          "target_video_id": "31568285",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:08:28.909920+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "20673289",
         "display_name": "Cross Wars 1080p CZ Dabing",
         "planned_at": "2026-11-30T09:03:11.003605+00:00"
-      },
-      "claim": {
-        "worker_id": "30f0e19a7e2f4f3b80ce7058cb1fc140-shard-0",
-        "claimed_at": "2026-11-30T09:03:12.028618+00:00",
-        "lease_expires_at": "2026-11-30T15:03:12.028618+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568285",
       "prepared": {
@@ -355763,5 +355765,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:07:37.916444+00:00"
+  "updated_at": "2026-11-30T09:08:28.909936+00:00"
 }
