@@ -337846,17 +337846,19 @@
       "attempts": []
     },
     "10282": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34671320",
+          "target_video_id": "31560198",
+          "permanent": false,
+          "attempted_at": "2026-11-30T03:10:07.776802+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671320",
         "display_name": "Fall Down Dead 1080p CZ Dabing",
         "planned_at": "2026-11-30T03:07:10.706195+00:00"
-      },
-      "claim": {
-        "worker_id": "aab9aa3e58c34f8aa955b2e0fd9044fc-shard-0",
-        "claimed_at": "2026-11-30T03:07:11.420175+00:00",
-        "lease_expires_at": "2026-11-30T09:07:11.420175+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31560198",
       "prepared": {
@@ -351400,5 +351402,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:09:23.029679+00:00"
+  "updated_at": "2026-11-30T03:10:07.776820+00:00"
 }
