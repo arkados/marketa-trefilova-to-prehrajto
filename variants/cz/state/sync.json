@@ -353506,17 +353506,19 @@
       }
     },
     "13703": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "18703352",
+          "target_video_id": "31579875",
+          "permanent": false,
+          "attempted_at": "2026-11-30T20:30:12.090643+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "18703352",
         "display_name": "What Just Happened 1080p CZ Dabing",
         "planned_at": "2026-11-30T20:01:31.994751+00:00"
-      },
-      "claim": {
-        "worker_id": "c1ff8ed6da6d4e86a8e0ff798d517b52-shard-0",
-        "claimed_at": "2026-11-30T20:01:33.055053+00:00",
-        "lease_expires_at": "2026-12-01T02:01:33.055053+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31579875",
       "prepared": {
@@ -363881,5 +363883,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T20:29:43.143137+00:00"
+  "updated_at": "2026-11-30T20:30:12.090658+00:00"
 }
