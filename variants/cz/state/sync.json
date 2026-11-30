@@ -336326,17 +336326,19 @@
       }
     },
     "12339": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34552462",
+          "target_video_id": "31556902",
+          "permanent": false,
+          "attempted_at": "2026-11-30T01:25:52.491575+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34552462",
         "display_name": "Thinner 1080p CZ Dabing",
         "planned_at": "2026-11-30T01:20:55.956180+00:00"
-      },
-      "claim": {
-        "worker_id": "322dc5a8320b4cd69be2124aad60c3f1-shard-0",
-        "claimed_at": "2026-11-30T01:20:56.775070+00:00",
-        "lease_expires_at": "2026-11-30T07:20:56.775070+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31556902",
       "prepared": {
@@ -350240,5 +350242,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T01:23:47.934343+00:00"
+  "updated_at": "2026-11-30T01:25:52.491592+00:00"
 }
