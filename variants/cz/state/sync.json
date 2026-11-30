@@ -350749,17 +350749,19 @@
       }
     },
     "9948": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34671050",
+          "target_video_id": "31576048",
+          "permanent": false,
+          "attempted_at": "2026-11-30T16:28:31.806203+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671050",
         "display_name": "Biônicos 1080p CZ Dabing",
         "planned_at": "2026-11-30T16:22:54.827565+00:00"
-      },
-      "claim": {
-        "worker_id": "ee417a0692a948ab80f47ee90384756e-shard-0",
-        "claimed_at": "2026-11-30T16:22:55.822055+00:00",
-        "lease_expires_at": "2026-11-30T22:22:55.822055+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31576048",
       "prepared": {
@@ -361676,5 +361678,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T16:26:43.604219+00:00"
+  "updated_at": "2026-11-30T16:28:31.806217+00:00"
 }
