@@ -341283,17 +341283,19 @@
       }
     },
     "7103": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26229190",
+          "target_video_id": "31566361",
+          "permanent": false,
+          "attempted_at": "2026-11-30T07:09:57.690783+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26229190",
         "display_name": "Saw V 1080p CZ Dabing",
         "planned_at": "2026-11-30T07:07:02.089221+00:00"
-      },
-      "claim": {
-        "worker_id": "9466bcd9e45d43289c6f302e69cf4ce8-shard-0",
-        "claimed_at": "2026-11-30T07:07:03.142970+00:00",
-        "lease_expires_at": "2026-11-30T13:07:03.142970+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31566361",
       "prepared": {
@@ -354159,5 +354161,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:09:17.350985+00:00"
+  "updated_at": "2026-11-30T07:09:57.690799+00:00"
 }
