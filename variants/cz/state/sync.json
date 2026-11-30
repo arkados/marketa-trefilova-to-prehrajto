@@ -343813,17 +343813,19 @@
       "attempts": []
     },
     "7299": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34419353",
+          "target_video_id": "31568723",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:29:56.454080+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34419353",
         "display_name": "2:22 1080p CZ Dabing",
         "planned_at": "2026-11-30T09:24:46.182745+00:00"
-      },
-      "claim": {
-        "worker_id": "1c7b1281060145b88c5e21b178ed53be-shard-0",
-        "claimed_at": "2026-11-30T09:24:47.669576+00:00",
-        "lease_expires_at": "2026-11-30T15:24:47.669576+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568723",
       "prepared": {
@@ -356160,5 +356162,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:29:14.440036+00:00"
+  "updated_at": "2026-11-30T09:29:56.454098+00:00"
 }
