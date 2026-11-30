@@ -339259,17 +339259,19 @@
       }
     },
     "12534": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32323661",
+          "target_video_id": "31563101",
+          "permanent": false,
+          "attempted_at": "2026-11-30T04:55:32.546950+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32323661",
         "display_name": "Lake Placid 4K CZ Dabing",
         "planned_at": "2026-11-30T04:50:54.348857+00:00"
-      },
-      "claim": {
-        "worker_id": "53400693c15546ed9dd2158d71b8cc0b-shard-0",
-        "claimed_at": "2026-11-30T04:50:55.412715+00:00",
-        "lease_expires_at": "2026-11-30T10:50:55.412715+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31563101",
       "prepared": {
@@ -352571,5 +352573,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T04:55:26.225388+00:00"
+  "updated_at": "2026-11-30T04:55:32.546965+00:00"
 }
