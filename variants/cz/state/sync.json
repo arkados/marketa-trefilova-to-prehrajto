@@ -340700,17 +340700,19 @@
       "attempts": []
     },
     "27010": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25543642",
+          "target_video_id": "31565720",
+          "permanent": false,
+          "attempted_at": "2026-11-30T06:28:39.856882+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25543642",
         "display_name": "The Adventurer: The Curse of the Midas Box SD CZ Dabing",
         "planned_at": "2026-11-30T06:27:33.475784+00:00"
-      },
-      "claim": {
-        "worker_id": "7bd78f72ab954d09b6d4f09ef73ff340-shard-0",
-        "claimed_at": "2026-11-30T06:27:34.541265+00:00",
-        "lease_expires_at": "2026-11-30T12:27:34.541265+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31565720",
       "prepared": {
@@ -353642,5 +353644,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T06:27:39.050227+00:00"
+  "updated_at": "2026-11-30T06:28:39.856899+00:00"
 }
