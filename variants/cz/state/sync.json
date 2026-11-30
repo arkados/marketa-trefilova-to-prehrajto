@@ -340168,17 +340168,19 @@
       }
     },
     "30123": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26375437",
+          "target_video_id": "31565085",
+          "permanent": false,
+          "attempted_at": "2026-11-30T06:01:23.915513+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26375437",
         "display_name": "Watchers 720p CZ Dabing",
         "planned_at": "2026-11-30T05:58:24.397020+00:00"
-      },
-      "claim": {
-        "worker_id": "e1541f03336f462888cf49f229b44382-shard-0",
-        "claimed_at": "2026-11-30T05:58:25.393941+00:00",
-        "lease_expires_at": "2026-11-30T11:58:25.393941+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31565085",
       "prepared": {
@@ -353251,5 +353253,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:59:19.360988+00:00"
+  "updated_at": "2026-11-30T06:01:23.915542+00:00"
 }
