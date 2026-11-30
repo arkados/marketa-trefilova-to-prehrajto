@@ -349809,17 +349809,19 @@
       }
     },
     "7288": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31604948",
+          "target_video_id": "31575338",
+          "permanent": false,
+          "attempted_at": "2026-11-30T15:53:47.545654+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31604948",
         "display_name": "Bloodshot 4K CZ Dabing",
         "planned_at": "2026-11-30T15:27:18.123547+00:00"
-      },
-      "claim": {
-        "worker_id": "46e6c1391abe465c8e60b52e6e156e67-shard-0",
-        "claimed_at": "2026-11-30T15:27:18.974010+00:00",
-        "lease_expires_at": "2026-11-30T21:27:18.974010+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31575338",
       "prepared": {
@@ -361085,5 +361087,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T15:51:47.163045+00:00"
+  "updated_at": "2026-11-30T15:53:47.545676+00:00"
 }
