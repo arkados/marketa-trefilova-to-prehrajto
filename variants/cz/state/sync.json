@@ -336644,17 +336644,19 @@
       }
     },
     "12991": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33231495",
+          "target_video_id": "31557511",
+          "permanent": false,
+          "attempted_at": "2026-11-30T01:47:54.856552+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33231495",
         "display_name": "The New Guy 1080p CZ Dabing",
         "planned_at": "2026-11-30T01:43:56.640505+00:00"
-      },
-      "claim": {
-        "worker_id": "d94ec58042c343e29b498fe3b84f87f6-shard-0",
-        "claimed_at": "2026-11-30T01:43:57.310111+00:00",
-        "lease_expires_at": "2026-11-30T07:43:57.310111+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31557511",
       "prepared": {
@@ -350480,5 +350482,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T01:47:49.306457+00:00"
+  "updated_at": "2026-11-30T01:47:54.856568+00:00"
 }
