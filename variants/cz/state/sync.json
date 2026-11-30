@@ -339830,17 +339830,19 @@
       "attempts": []
     },
     "11999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29645032",
+          "target_video_id": "31564421",
+          "permanent": false,
+          "attempted_at": "2026-11-30T05:43:05.947346+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29645032",
         "display_name": "Beethoven 1080p CZ Dabing",
         "planned_at": "2026-11-30T05:37:58.653239+00:00"
-      },
-      "claim": {
-        "worker_id": "43202e32271d445d95fca830c74acf7b-shard-0",
-        "claimed_at": "2026-11-30T05:38:02.719517+00:00",
-        "lease_expires_at": "2026-11-30T11:38:02.719517+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31564421",
       "prepared": {
@@ -352998,5 +353000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:42:59.954301+00:00"
+  "updated_at": "2026-11-30T05:43:05.947367+00:00"
 }
