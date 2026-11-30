@@ -345597,17 +345597,19 @@
       }
     },
     "7268": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "16815850",
+          "target_video_id": "31570604",
+          "permanent": false,
+          "attempted_at": "2026-11-30T11:14:03.951273+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "16815850",
         "display_name": "Yes Day 1080p CZ Dabing",
         "planned_at": "2026-11-30T11:10:12.875281+00:00"
-      },
-      "claim": {
-        "worker_id": "a0d9365f71df4138a4deacdee8843575-shard-0",
-        "claimed_at": "2026-11-30T11:10:13.821963+00:00",
-        "lease_expires_at": "2026-11-30T17:10:13.821963+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31570604",
       "prepared": {
@@ -357552,5 +357554,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T11:12:23.446648+00:00"
+  "updated_at": "2026-11-30T11:14:03.951291+00:00"
 }
