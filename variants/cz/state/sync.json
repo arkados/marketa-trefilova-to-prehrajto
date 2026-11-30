@@ -343727,17 +343727,19 @@
       "attempts": []
     },
     "8372": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32130918",
+          "target_video_id": "31568668",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:24:29.469661+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32130918",
         "display_name": "Maintenance Required 1080p CZ Dabing",
         "planned_at": "2026-11-30T09:21:57.982608+00:00"
-      },
-      "claim": {
-        "worker_id": "76d16d59d51544a39a4b2764d711edb1-shard-0",
-        "claimed_at": "2026-11-30T09:21:58.978309+00:00",
-        "lease_expires_at": "2026-11-30T15:21:58.978309+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568668",
       "prepared": {
@@ -356083,5 +356085,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:23:53.289182+00:00"
+  "updated_at": "2026-11-30T09:24:29.469680+00:00"
 }
