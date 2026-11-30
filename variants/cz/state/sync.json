@@ -354693,17 +354693,19 @@
       }
     },
     "23868": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34832030",
+          "target_video_id": "31583435",
+          "permanent": false,
+          "attempted_at": "2026-11-30T23:30:49.701349+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34832030",
         "display_name": "Space Truckers 1080p CZ Dabing",
         "planned_at": "2026-11-30T23:11:45.394336+00:00"
-      },
-      "claim": {
-        "worker_id": "302db943f47946e1a4320ce7bed21f65-shard-0",
-        "claimed_at": "2026-11-30T23:11:48.741332+00:00",
-        "lease_expires_at": "2026-12-01T05:11:48.741332+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31583435",
       "prepared": {
@@ -365000,5 +365002,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:28:54.069274+00:00"
+  "updated_at": "2026-11-30T23:30:49.701363+00:00"
 }
