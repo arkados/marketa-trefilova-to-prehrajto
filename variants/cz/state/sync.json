@@ -338334,17 +338334,19 @@
       "attempts": []
     },
     "13303": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29588338",
+          "target_video_id": "31561387",
+          "permanent": false,
+          "attempted_at": "2026-11-30T03:50:08.177595+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29588338",
         "display_name": "Stuck on You 1080p CZ Dabing",
         "planned_at": "2026-11-30T03:43:32.455563+00:00"
-      },
-      "claim": {
-        "worker_id": "f6a18a0455674857b31c8ce5d3485965-shard-0",
-        "claimed_at": "2026-11-30T03:43:33.160293+00:00",
-        "lease_expires_at": "2026-11-30T09:43:33.160293+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31561387",
       "prepared": {
@@ -351807,5 +351809,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:49:32.333380+00:00"
+  "updated_at": "2026-11-30T03:50:08.177612+00:00"
 }
