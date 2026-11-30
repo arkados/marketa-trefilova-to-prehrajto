@@ -337869,17 +337869,19 @@
       }
     },
     "13301": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22322209",
+          "target_video_id": "31560246",
+          "permanent": false,
+          "attempted_at": "2026-11-30T03:11:22.710741+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22322209",
         "display_name": "Paparazzi SD CZ Dabing",
         "planned_at": "2026-11-30T03:09:18.001848+00:00"
-      },
-      "claim": {
-        "worker_id": "eae8359f7e7242a3b888fed1f05daf73-shard-0",
-        "claimed_at": "2026-11-30T03:09:18.694230+00:00",
-        "lease_expires_at": "2026-11-30T09:09:18.694230+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31560246",
       "prepared": {
@@ -351420,5 +351422,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:10:24.339256+00:00"
+  "updated_at": "2026-11-30T03:11:22.710760+00:00"
 }
