@@ -347567,17 +347567,19 @@
       }
     },
     "23420": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25891409",
+          "target_video_id": "31573251",
+          "permanent": false,
+          "attempted_at": "2026-11-30T13:17:18.839329+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25891409",
         "display_name": "The Real McCoy 720p CZ Dabing",
         "planned_at": "2026-11-30T13:14:18.716964+00:00"
-      },
-      "claim": {
-        "worker_id": "fed9b4c49c45413bb14d48fdb06d0a2f-shard-0",
-        "claimed_at": "2026-11-30T13:14:19.576925+00:00",
-        "lease_expires_at": "2026-11-30T19:14:19.576925+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31573251",
       "prepared": {
@@ -359137,5 +359139,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:17:00.108667+00:00"
+  "updated_at": "2026-11-30T13:17:18.839349+00:00"
 }
