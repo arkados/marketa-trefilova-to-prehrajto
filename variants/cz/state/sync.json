@@ -338606,17 +338606,19 @@
       "attempts": []
     },
     "8024": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "7872352",
+          "target_video_id": "31561886",
+          "permanent": false,
+          "attempted_at": "2026-11-30T04:03:42.946611+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "7872352",
         "display_name": "Starship Troopers: Traitor of Mars 1080p CZ Dabing",
         "planned_at": "2026-11-30T04:00:40.202053+00:00"
-      },
-      "claim": {
-        "worker_id": "df9574abad8a423c8ae578fbce6d2592-shard-0",
-        "claimed_at": "2026-11-30T04:00:41.106853+00:00",
-        "lease_expires_at": "2026-11-30T10:00:41.106853+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31561886",
       "prepared": {
@@ -351962,5 +351964,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T04:03:39.559534+00:00"
+  "updated_at": "2026-11-30T04:03:42.946628+00:00"
 }
