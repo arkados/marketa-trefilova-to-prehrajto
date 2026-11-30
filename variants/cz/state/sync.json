@@ -337956,17 +337956,19 @@
       "attempts": []
     },
     "7391": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26555925",
+          "target_video_id": "31560313",
+          "permanent": false,
+          "attempted_at": "2026-11-30T03:17:12.876506+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26555925",
         "display_name": "Kill Command 1080p CZ Dabing",
         "planned_at": "2026-11-30T03:11:52.770718+00:00"
-      },
-      "claim": {
-        "worker_id": "fba68ba98a4d4ef28f281a32630bb2e7-shard-0",
-        "claimed_at": "2026-11-30T03:11:53.476134+00:00",
-        "lease_expires_at": "2026-11-30T09:11:53.476134+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31560313",
       "prepared": {
@@ -351462,5 +351464,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:17:06.099892+00:00"
+  "updated_at": "2026-11-30T03:17:12.876526+00:00"
 }
