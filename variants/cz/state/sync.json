@@ -342192,17 +342192,19 @@
       }
     },
     "7110": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24037951",
+          "target_video_id": "31566982",
+          "permanent": false,
+          "attempted_at": "2026-11-30T07:59:20.419265+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24037951",
         "display_name": "Noah 4K CZ Dabing",
         "planned_at": "2026-11-30T07:49:21.964301+00:00"
-      },
-      "claim": {
-        "worker_id": "4bd332bc2b774455944433292bd0e266-shard-0",
-        "claimed_at": "2026-11-30T07:49:23.004867+00:00",
-        "lease_expires_at": "2026-11-30T13:49:23.004867+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31566982",
       "prepared": {
@@ -354885,5 +354887,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:58:01.937269+00:00"
+  "updated_at": "2026-11-30T07:59:20.419281+00:00"
 }
