@@ -349786,17 +349786,19 @@
       }
     },
     "14019": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32953332",
+          "target_video_id": "31575327",
+          "permanent": false,
+          "attempted_at": "2026-11-30T15:28:36.455545+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32953332",
         "display_name": "Warbirds 1080p CZ Dabing",
         "planned_at": "2026-11-30T15:26:50.731837+00:00"
-      },
-      "claim": {
-        "worker_id": "91737d1e05fa4d0cad80f0416ed573cf-shard-0",
-        "claimed_at": "2026-11-30T15:26:51.611165+00:00",
-        "lease_expires_at": "2026-11-30T21:26:51.611165+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31575327",
       "prepared": {
@@ -360872,5 +360874,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T15:28:30.590686+00:00"
+  "updated_at": "2026-11-30T15:28:36.455569+00:00"
 }
