@@ -339374,17 +339374,19 @@
       }
     },
     "6910": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24205733",
+          "target_video_id": "31563250",
+          "permanent": false,
+          "attempted_at": "2026-11-30T05:12:16.886188+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24205733",
         "display_name": "Without Remorse (Tom Clancy's Without Remorse) 4K CZ Dabing",
         "planned_at": "2026-11-30T04:55:47.802473+00:00"
-      },
-      "claim": {
-        "worker_id": "499e182f4e5e4b7db676ae602ad4bb16-shard-0",
-        "claimed_at": "2026-11-30T04:55:48.955856+00:00",
-        "lease_expires_at": "2026-11-30T10:55:48.955856+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31563250",
       "prepared": {
@@ -352731,5 +352733,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:10:46.736953+00:00"
+  "updated_at": "2026-11-30T05:12:16.886205+00:00"
 }
