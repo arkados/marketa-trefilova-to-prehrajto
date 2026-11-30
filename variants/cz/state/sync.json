@@ -335555,17 +335555,19 @@
       }
     },
     "34945": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34967520",
+          "target_video_id": "31555503",
+          "permanent": false,
+          "attempted_at": "2026-11-30T00:37:31.470875+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34967520",
         "display_name": "Isolation 1080p CZ Dabing",
         "planned_at": "2026-11-30T00:26:34.544306+00:00"
-      },
-      "claim": {
-        "worker_id": "accb76bc5938453d8cdc662fe676ae3b-shard-0",
-        "claimed_at": "2026-11-30T00:26:35.220112+00:00",
-        "lease_expires_at": "2026-11-30T06:26:35.220112+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31555503",
       "prepared": {
@@ -349697,5 +349699,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T00:36:42.478015+00:00"
+  "updated_at": "2026-11-30T00:37:31.470893+00:00"
 }
