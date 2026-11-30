@@ -345808,17 +345808,19 @@
       }
     },
     "7255": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "19059185",
+          "target_video_id": "31570922",
+          "permanent": false,
+          "attempted_at": "2026-11-30T12:00:32.124001+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "19059185",
         "display_name": "Cry Macho 4K CZ Dabing",
         "planned_at": "2026-11-30T11:29:03.116459+00:00"
-      },
-      "claim": {
-        "worker_id": "2c6184b1f28a4b93a30e3e1a50b01919-shard-0",
-        "claimed_at": "2026-11-30T11:29:04.061716+00:00",
-        "lease_expires_at": "2026-11-30T17:29:04.061716+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31570922",
       "prepared": {
@@ -357867,5 +357869,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T11:59:40.171094+00:00"
+  "updated_at": "2026-11-30T12:00:32.124015+00:00"
 }
