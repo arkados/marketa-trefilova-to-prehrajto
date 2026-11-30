@@ -351860,17 +351860,19 @@
       "attempts": []
     },
     "28884": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "10159795",
+          "target_video_id": "31578097",
+          "permanent": false,
+          "attempted_at": "2026-11-30T18:14:09.329672+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "10159795",
         "display_name": "Earthfall SD CZ Dabing",
         "planned_at": "2026-11-30T18:13:18.144320+00:00"
-      },
-      "claim": {
-        "worker_id": "db773f83bc49457daaecdeb100da65ba-shard-0",
-        "claimed_at": "2026-11-30T18:13:19.161936+00:00",
-        "lease_expires_at": "2026-12-01T00:13:19.161936+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31578097",
       "prepared": {
@@ -362513,5 +362515,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T18:13:23.231621+00:00"
+  "updated_at": "2026-11-30T18:14:09.329688+00:00"
 }
