@@ -341583,17 +341583,19 @@
       "attempts": []
     },
     "19582": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26745691",
+          "target_video_id": "31566541",
+          "permanent": false,
+          "attempted_at": "2026-11-30T07:22:26.119501+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26745691",
         "display_name": "The Green Hornet 1080p CZ Dabing",
         "planned_at": "2026-11-30T07:18:28.876962+00:00"
-      },
-      "claim": {
-        "worker_id": "5329d9bbba994dfd96624b29e12807fd-shard-0",
-        "claimed_at": "2026-11-30T07:18:29.977251+00:00",
-        "lease_expires_at": "2026-11-30T13:18:29.977251+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31566541",
       "prepared": {
@@ -354419,5 +354421,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:22:11.037489+00:00"
+  "updated_at": "2026-11-30T07:22:26.119517+00:00"
 }
