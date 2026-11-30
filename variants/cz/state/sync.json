@@ -342721,17 +342721,19 @@
       }
     },
     "11983": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32453010",
+          "target_video_id": "31567699",
+          "permanent": false,
+          "attempted_at": "2026-11-30T08:55:03.879047+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32453010",
         "display_name": "Robot Jox 4K CZ Dabing",
         "planned_at": "2026-11-30T08:29:39.618563+00:00"
-      },
-      "claim": {
-        "worker_id": "dd50e1244dd24f659780103407c0a0bc-shard-0",
-        "claimed_at": "2026-11-30T08:29:40.590907+00:00",
-        "lease_expires_at": "2026-11-30T14:29:40.590907+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31567699",
       "prepared": {
@@ -355543,5 +355545,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:54:23.216387+00:00"
+  "updated_at": "2026-11-30T08:55:03.879064+00:00"
 }
