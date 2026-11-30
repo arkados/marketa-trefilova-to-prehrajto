@@ -337611,17 +337611,19 @@
       }
     },
     "6804": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31240331",
+          "target_video_id": "31559758",
+          "permanent": false,
+          "attempted_at": "2026-11-30T03:05:14.721715+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31240331",
         "display_name": "I Saw the TV Glow 1080p CZ Dabing",
         "planned_at": "2026-11-30T02:56:25.488565+00:00"
-      },
-      "claim": {
-        "worker_id": "4514d2be23b14765b76b405199dc0013-shard-0",
-        "claimed_at": "2026-11-30T02:56:26.216189+00:00",
-        "lease_expires_at": "2026-11-30T08:56:26.216189+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31559758",
       "prepared": {
@@ -351300,5 +351302,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:03:01.265921+00:00"
+  "updated_at": "2026-11-30T03:05:14.721732+00:00"
 }
