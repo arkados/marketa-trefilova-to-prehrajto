@@ -351522,17 +351522,19 @@
       }
     },
     "27744": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34839006",
+          "target_video_id": "31577148",
+          "permanent": false,
+          "attempted_at": "2026-11-30T17:33:40.516578+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34839006",
         "display_name": "Snowmageddon SD CZ Dabing",
         "planned_at": "2026-11-30T17:32:10.679218+00:00"
-      },
-      "claim": {
-        "worker_id": "9ff48e13410b4059857aeae29e0794ea-shard-0",
-        "claimed_at": "2026-11-30T17:32:11.626409+00:00",
-        "lease_expires_at": "2026-11-30T23:32:11.626409+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31577148",
       "prepared": {
@@ -362256,5 +362258,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:33:00.866721+00:00"
+  "updated_at": "2026-11-30T17:33:40.516594+00:00"
 }
