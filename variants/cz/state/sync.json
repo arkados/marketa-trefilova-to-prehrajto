@@ -348857,17 +348857,19 @@
       }
     },
     "7200": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26696736",
+          "target_video_id": "31574358",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:42:04.332019+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26696736",
         "display_name": "Heart of Stone 4K CZ Dabing",
         "planned_at": "2026-11-30T14:16:35.082334+00:00"
-      },
-      "claim": {
-        "worker_id": "630349bfcecb46a68b0b47ebbff6ad4b-shard-0",
-        "claimed_at": "2026-11-30T14:16:35.960771+00:00",
-        "lease_expires_at": "2026-11-30T20:16:35.960771+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574358",
       "prepared": {
@@ -360291,5 +360293,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:38:05.278314+00:00"
+  "updated_at": "2026-11-30T14:42:04.332040+00:00"
 }
