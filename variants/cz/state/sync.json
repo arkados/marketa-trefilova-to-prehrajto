@@ -348508,17 +348508,19 @@
       }
     },
     "36882": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34993388",
+          "target_video_id": "31574120",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:05:19.836088+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34993388",
         "display_name": "Love Me 1080p CZ Dabing",
         "planned_at": "2026-11-30T14:01:30.944738+00:00"
-      },
-      "claim": {
-        "worker_id": "622610d56b8f4a5a8ccc3d2b26f79e21-shard-0",
-        "claimed_at": "2026-11-30T14:01:32.062379+00:00",
-        "lease_expires_at": "2026-11-30T20:01:32.062379+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574120",
       "prepared": {
@@ -359851,5 +359853,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:05:16.239943+00:00"
+  "updated_at": "2026-11-30T14:05:19.836110+00:00"
 }
