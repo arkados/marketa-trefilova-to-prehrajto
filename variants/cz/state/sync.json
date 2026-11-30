@@ -354283,17 +354283,19 @@
       }
     },
     "8700": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32704030",
+          "target_video_id": "31582790",
+          "permanent": false,
+          "attempted_at": "2026-11-30T22:28:49.743163+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32704030",
         "display_name": "Play Dead (2022) 1080p CZ Dabing",
         "planned_at": "2026-11-30T22:25:04.122231+00:00"
-      },
-      "claim": {
-        "worker_id": "23d8a680239e4275848d1c2c9db0402c-shard-0",
-        "claimed_at": "2026-11-30T22:25:04.648692+00:00",
-        "lease_expires_at": "2026-12-01T04:25:04.648692+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31582790",
       "prepared": {
@@ -364507,5 +364509,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T22:26:01.351232+00:00"
+  "updated_at": "2026-11-30T22:28:49.743181+00:00"
 }
