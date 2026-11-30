@@ -350022,17 +350022,19 @@
       }
     },
     "8228": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "21432030",
+          "target_video_id": "31575476",
+          "permanent": false,
+          "attempted_at": "2026-11-30T15:55:34.069830+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21432030",
         "display_name": "Every Breath You Take 1080p CZ Dabing",
         "planned_at": "2026-11-30T15:40:13.693064+00:00"
-      },
-      "claim": {
-        "worker_id": "b2d632c2e2954134a84b343778e19214-shard-0",
-        "claimed_at": "2026-11-30T15:40:14.524977+00:00",
-        "lease_expires_at": "2026-11-30T21:40:14.524977+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31575476",
       "prepared": {
@@ -361125,5 +361127,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T15:54:24.453285+00:00"
+  "updated_at": "2026-11-30T15:55:34.069851+00:00"
 }
