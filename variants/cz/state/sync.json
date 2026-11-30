@@ -343990,17 +343990,19 @@
       }
     },
     "7488": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32108283",
+          "target_video_id": "31568855",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:38:54.208136+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32108283",
         "display_name": "Clean 1080p CZ Dabing",
         "planned_at": "2026-11-30T09:33:26.162873+00:00"
-      },
-      "claim": {
-        "worker_id": "e74c2350a2ec43cdb219dd8615e2ccd8-shard-0",
-        "claimed_at": "2026-11-30T09:33:27.105877+00:00",
-        "lease_expires_at": "2026-11-30T15:33:27.105877+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568855",
       "prepared": {
@@ -356260,5 +356262,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:34:15.057561+00:00"
+  "updated_at": "2026-11-30T09:38:54.208157+00:00"
 }
