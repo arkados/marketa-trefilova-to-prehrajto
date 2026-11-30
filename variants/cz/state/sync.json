@@ -351478,17 +351478,19 @@
       }
     },
     "7315": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34995195",
+          "target_video_id": "31577017",
+          "permanent": false,
+          "attempted_at": "2026-11-30T17:32:45.595586+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34995195",
         "display_name": "Scream 3 4K CZ Dabing",
         "planned_at": "2026-11-30T17:24:10.426503+00:00"
-      },
-      "claim": {
-        "worker_id": "d00360a6a6f9433f9591b1c228d4164f-shard-0",
-        "claimed_at": "2026-11-30T17:24:11.511984+00:00",
-        "lease_expires_at": "2026-11-30T23:24:11.511984+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31577017",
       "prepared": {
@@ -362236,5 +362238,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:32:15.766335+00:00"
+  "updated_at": "2026-11-30T17:32:45.595603+00:00"
 }
