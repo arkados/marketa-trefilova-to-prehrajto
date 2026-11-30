@@ -351646,17 +351646,19 @@
       }
     },
     "7189": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33286464",
+          "target_video_id": "31577450",
+          "permanent": false,
+          "attempted_at": "2026-11-30T17:53:44.050558+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33286464",
         "display_name": "Wrath of the Titans 4K CZ Dabing",
         "planned_at": "2026-11-30T17:48:39.593556+00:00"
-      },
-      "claim": {
-        "worker_id": "47c9290d3aa84931a8622ed714b5975e-shard-0",
-        "claimed_at": "2026-11-30T17:48:40.677246+00:00",
-        "lease_expires_at": "2026-11-30T23:48:40.677246+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31577450",
       "prepared": {
@@ -362376,5 +362378,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:51:00.301437+00:00"
+  "updated_at": "2026-11-30T17:53:44.050575+00:00"
 }
