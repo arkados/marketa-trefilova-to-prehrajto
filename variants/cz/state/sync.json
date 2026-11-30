@@ -351571,17 +351571,19 @@
       }
     },
     "8042": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29604002",
+          "target_video_id": "31577182",
+          "permanent": false,
+          "attempted_at": "2026-11-30T17:47:57.654131+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29604002",
         "display_name": "Ratchet & Clank 4K CZ Dabing",
         "planned_at": "2026-11-30T17:33:52.410262+00:00"
-      },
-      "claim": {
-        "worker_id": "f76d7297f57c48bfaa836703ce309030-shard-0",
-        "claimed_at": "2026-11-30T17:33:53.305758+00:00",
-        "lease_expires_at": "2026-11-30T23:33:53.305758+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31577182",
       "prepared": {
@@ -362296,5 +362298,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:36:17.517269+00:00"
+  "updated_at": "2026-11-30T17:47:57.654146+00:00"
 }
