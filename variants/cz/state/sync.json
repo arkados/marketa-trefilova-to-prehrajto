@@ -341427,17 +341427,19 @@
       }
     },
     "12837": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33423398",
+          "target_video_id": "31566453",
+          "permanent": false,
+          "attempted_at": "2026-11-30T07:15:57.188142+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33423398",
         "display_name": "Just Visiting 1080p CZ Dabing",
         "planned_at": "2026-11-30T07:12:36.302315+00:00"
-      },
-      "claim": {
-        "worker_id": "eb37dd500fad4cf3bbd136fd3f1ed4ab-shard-0",
-        "claimed_at": "2026-11-30T07:12:37.251663+00:00",
-        "lease_expires_at": "2026-11-30T13:12:37.251663+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31566453",
       "prepared": {
@@ -354279,5 +354281,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:15:32.059052+00:00"
+  "updated_at": "2026-11-30T07:15:57.188158+00:00"
 }
