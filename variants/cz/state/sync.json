@@ -344524,17 +344524,19 @@
       }
     },
     "7260": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31461297",
+          "target_video_id": "31569396",
+          "permanent": false,
+          "attempted_at": "2026-11-30T10:06:03.571373+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31461297",
         "display_name": "Beckett 1080p CZ Dabing",
         "planned_at": "2026-11-30T10:00:41.206766+00:00"
-      },
-      "claim": {
-        "worker_id": "de4a7c15a66e4db2a953718f467058c3-shard-0",
-        "claimed_at": "2026-11-30T10:00:42.241995+00:00",
-        "lease_expires_at": "2026-11-30T16:00:42.241995+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31569396",
       "prepared": {
@@ -356700,5 +356702,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T10:03:24.174353+00:00"
+  "updated_at": "2026-11-30T10:06:03.571393+00:00"
 }
