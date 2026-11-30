@@ -344057,17 +344057,19 @@
       }
     },
     "25014": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12389743",
+          "target_video_id": "31569041",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:42:08.593006+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12389743",
         "display_name": "Naked Weapon SD CZ Dabing",
         "planned_at": "2026-11-30T09:41:01.342565+00:00"
-      },
-      "claim": {
-        "worker_id": "6eed25e550e5457bbeb08794a25e3bdb-shard-0",
-        "claimed_at": "2026-11-30T09:41:02.358590+00:00",
-        "lease_expires_at": "2026-11-30T15:41:02.358590+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31569041",
       "prepared": {
@@ -356300,5 +356302,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:41:07.245318+00:00"
+  "updated_at": "2026-11-30T09:42:08.593023+00:00"
 }
