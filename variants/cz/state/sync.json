@@ -342814,17 +342814,19 @@
       }
     },
     "23235": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31061740",
+          "target_video_id": "31567795",
+          "permanent": false,
+          "attempted_at": "2026-11-30T08:45:45.994580+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31061740",
         "display_name": "Scissors SD CZ Dabing",
         "planned_at": "2026-11-30T08:36:36.994014+00:00"
-      },
-      "claim": {
-        "worker_id": "db67224527784f8392f91d0723dc0415-shard-0",
-        "claimed_at": "2026-11-30T08:36:38.002032+00:00",
-        "lease_expires_at": "2026-11-30T14:36:38.002032+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31567795",
       "prepared": {
@@ -355410,5 +355412,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:45:38.088774+00:00"
+  "updated_at": "2026-11-30T08:45:45.994598+00:00"
 }
