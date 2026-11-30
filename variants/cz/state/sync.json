@@ -338725,17 +338725,19 @@
       }
     },
     "9066": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22699490",
+          "target_video_id": "31562215",
+          "permanent": false,
+          "attempted_at": "2026-11-30T04:18:12.351683+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22699490",
         "display_name": "Heatwave SD CZ Dabing",
         "planned_at": "2026-11-30T04:16:07.658032+00:00"
-      },
-      "claim": {
-        "worker_id": "6f238458770f4575bd6b32e82ba0d36c-shard-0",
-        "claimed_at": "2026-11-30T04:16:08.678505+00:00",
-        "lease_expires_at": "2026-11-30T10:16:08.678505+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31562215",
       "prepared": {
@@ -352060,5 +352062,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T04:16:13.012079+00:00"
+  "updated_at": "2026-11-30T04:18:12.351699+00:00"
 }
