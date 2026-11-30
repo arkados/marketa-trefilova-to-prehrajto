@@ -337918,17 +337918,19 @@
       }
     },
     "7276": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27007662",
+          "target_video_id": "31560307",
+          "permanent": false,
+          "attempted_at": "2026-11-30T03:17:06.099861+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27007662",
         "display_name": "Sea Fever 720p CZ Dabing",
         "planned_at": "2026-11-30T03:11:38.796025+00:00"
-      },
-      "claim": {
-        "worker_id": "5f45baa8c9d1474a82d792796354cb12-shard-0",
-        "claimed_at": "2026-11-30T03:11:42.468177+00:00",
-        "lease_expires_at": "2026-11-30T09:11:42.468177+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31560307",
       "prepared": {
@@ -351460,5 +351462,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:11:57.998023+00:00"
+  "updated_at": "2026-11-30T03:17:06.099892+00:00"
 }
