@@ -342570,17 +342570,19 @@
       }
     },
     "23000": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33959543",
+          "target_video_id": "31567578",
+          "permanent": false,
+          "attempted_at": "2026-11-30T08:24:23.347398+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33959543",
         "display_name": "Return of the Living Dead Part II 1080p CZ Dabing",
         "planned_at": "2026-11-30T08:22:13.660997+00:00"
-      },
-      "claim": {
-        "worker_id": "e4d5d27845aa48e898d79f2d5c7ca5ca-shard-0",
-        "claimed_at": "2026-11-30T08:22:14.698106+00:00",
-        "lease_expires_at": "2026-11-30T14:22:14.698106+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31567578",
       "prepared": {
@@ -355146,5 +355148,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:22:19.246415+00:00"
+  "updated_at": "2026-11-30T08:24:23.347414+00:00"
 }
