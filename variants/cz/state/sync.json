@@ -344350,17 +344350,19 @@
       "attempts": []
     },
     "11730": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33767132",
+          "target_video_id": "31569282",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:57:53.313381+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33767132",
         "display_name": "Action Jackson 1080p CZ Dabing",
         "planned_at": "2026-11-30T09:54:39.734617+00:00"
-      },
-      "claim": {
-        "worker_id": "bee18a7978ef453989b8ed8005950cb5-shard-0",
-        "claimed_at": "2026-11-30T09:54:40.791921+00:00",
-        "lease_expires_at": "2026-11-30T15:54:40.791921+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31569282",
       "prepared": {
@@ -356580,5 +356582,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:57:37.648548+00:00"
+  "updated_at": "2026-11-30T09:57:53.313397+00:00"
 }
