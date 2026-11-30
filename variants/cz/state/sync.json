@@ -346449,17 +346449,19 @@
       }
     },
     "7451": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33745486",
+          "target_video_id": "31572158",
+          "permanent": false,
+          "attempted_at": "2026-11-30T12:26:17.187916+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33745486",
         "display_name": "Killer Heat 1080p CZ Dabing",
         "planned_at": "2026-11-30T12:22:31.125631+00:00"
-      },
-      "claim": {
-        "worker_id": "29a2831523594b83b197e499f83486e9-shard-0",
-        "claimed_at": "2026-11-30T12:22:31.969972+00:00",
-        "lease_expires_at": "2026-11-30T18:22:31.969972+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31572158",
       "prepared": {
@@ -358220,5 +358222,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T12:26:02.812306+00:00"
+  "updated_at": "2026-11-30T12:26:17.187934+00:00"
 }
