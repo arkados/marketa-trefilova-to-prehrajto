@@ -348214,17 +348214,19 @@
       "attempts": []
     },
     "12282": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11791289",
+          "target_video_id": "31573835",
+          "permanent": false,
+          "attempted_at": "2026-11-30T13:48:27.323830+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11791289",
         "display_name": "Chain Reaction 1080p CZ Dabing",
         "planned_at": "2026-11-30T13:46:07.571876+00:00"
-      },
-      "claim": {
-        "worker_id": "5def6a7260b942a5a2fbe91f7815a5c7-shard-0",
-        "claimed_at": "2026-11-30T13:46:08.436522+00:00",
-        "lease_expires_at": "2026-11-30T19:46:08.436522+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31573835",
       "prepared": {
@@ -359638,5 +359640,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:48:21.361010+00:00"
+  "updated_at": "2026-11-30T13:48:27.323850+00:00"
 }
