@@ -340334,17 +340334,19 @@
       }
     },
     "25588": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34707861",
+          "target_video_id": "31565382",
+          "permanent": false,
+          "attempted_at": "2026-11-30T06:13:18.319689+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34707861",
         "display_name": "John Tucker Must Die 1080p CZ Dabing",
         "planned_at": "2026-11-30T06:10:19.266459+00:00"
-      },
-      "claim": {
-        "worker_id": "3c1142bb9fa645bda5b171d504cbbc7c-shard-0",
-        "claimed_at": "2026-11-30T06:10:20.278835+00:00",
-        "lease_expires_at": "2026-11-30T12:10:20.278835+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31565382",
       "prepared": {
@@ -353408,5 +353410,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T06:12:54.886016+00:00"
+  "updated_at": "2026-11-30T06:13:18.319704+00:00"
 }
