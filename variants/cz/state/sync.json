@@ -354604,17 +354604,19 @@
       }
     },
     "7768": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29292757",
+          "target_video_id": "31583184",
+          "permanent": false,
+          "attempted_at": "2026-11-30T22:59:29.988513+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29292757",
         "display_name": "Taxi 4 1080p CZ Dabing",
         "planned_at": "2026-11-30T22:54:44.715741+00:00"
-      },
-      "claim": {
-        "worker_id": "9a768ae5c0c74d08acb788da92f9e24b-shard-0",
-        "claimed_at": "2026-11-30T22:54:45.275917+00:00",
-        "lease_expires_at": "2026-12-01T04:54:45.275917+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31583184",
       "prepared": {
@@ -364747,5 +364749,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T22:54:48.974496+00:00"
+  "updated_at": "2026-11-30T22:59:29.988532+00:00"
 }
