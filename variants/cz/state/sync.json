@@ -351321,17 +351321,19 @@
       }
     },
     "8305": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11941591",
+          "target_video_id": "31576809",
+          "permanent": false,
+          "attempted_at": "2026-11-30T17:15:33.170134+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11941591",
         "display_name": "Tenderness SD CZ Dabing",
         "planned_at": "2026-11-30T17:10:23.664127+00:00"
-      },
-      "claim": {
-        "worker_id": "54a1736ab4494411bb3b575563a36a8c-shard-0",
-        "claimed_at": "2026-11-30T17:10:24.609053+00:00",
-        "lease_expires_at": "2026-11-30T23:10:24.609053+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31576809",
       "prepared": {
@@ -362076,5 +362078,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:10:28.621124+00:00"
+  "updated_at": "2026-11-30T17:15:33.170152+00:00"
 }
