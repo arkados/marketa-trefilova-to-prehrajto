@@ -352627,17 +352627,19 @@
       }
     },
     "12970": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26014671",
+          "target_video_id": "31578955",
+          "permanent": false,
+          "attempted_at": "2026-11-30T19:15:56.299469+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26014671",
         "display_name": "Double Take 720p CZ Dabing",
         "planned_at": "2026-11-30T19:11:43.450484+00:00"
-      },
-      "claim": {
-        "worker_id": "56d6c433bc904ae3bd7e1f8933ee9081-shard-0",
-        "claimed_at": "2026-11-30T19:11:44.360156+00:00",
-        "lease_expires_at": "2026-12-01T01:11:44.360156+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31578955",
       "prepared": {
@@ -363168,5 +363170,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:15:52.960207+00:00"
+  "updated_at": "2026-11-30T19:15:56.299485+00:00"
 }
