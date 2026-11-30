@@ -336203,17 +336203,19 @@
       "attempts": []
     },
     "15535": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26253469",
+          "target_video_id": "31556575",
+          "permanent": false,
+          "attempted_at": "2026-11-30T01:12:56.470584+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26253469",
         "display_name": "Thale 1080p CZ Dabing",
         "planned_at": "2026-11-30T01:09:41.262210+00:00"
-      },
-      "claim": {
-        "worker_id": "462bfb96e15e4e779f6647131c5ed392-shard-0",
-        "claimed_at": "2026-11-30T01:09:41.959477+00:00",
-        "lease_expires_at": "2026-11-30T07:09:41.959477+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31556575",
       "prepared": {
@@ -350120,5 +350122,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T01:12:24.074479+00:00"
+  "updated_at": "2026-11-30T01:12:56.470602+00:00"
 }
