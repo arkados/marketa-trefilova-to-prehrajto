@@ -351115,17 +351115,19 @@
       "attempts": []
     },
     "8715": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22047000",
+          "target_video_id": "31576382",
+          "permanent": false,
+          "attempted_at": "2026-11-30T16:54:00.694656+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22047000",
         "display_name": "Hello, Goodbye, and Everything In Between 1080p CZ Dabing",
         "planned_at": "2026-11-30T16:45:05.050235+00:00"
-      },
-      "claim": {
-        "worker_id": "d2f70b27fdda4ac9b8abb6b7305d8a37-shard-0",
-        "claimed_at": "2026-11-30T16:45:05.989317+00:00",
-        "lease_expires_at": "2026-11-30T22:45:05.989317+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31576382",
       "prepared": {
@@ -361943,5 +361945,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T16:53:54.428179+00:00"
+  "updated_at": "2026-11-30T16:54:00.694679+00:00"
 }
