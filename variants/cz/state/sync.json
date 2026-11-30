@@ -337111,17 +337111,19 @@
       "attempts": []
     },
     "7112": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23662121",
+          "target_video_id": "31558608",
+          "permanent": false,
+          "attempted_at": "2026-11-30T02:29:13.535250+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23662121",
         "display_name": "Spread 720p CZ Dabing",
         "planned_at": "2026-11-30T02:25:30.271450+00:00"
-      },
-      "claim": {
-        "worker_id": "82d1eb18b5bc42cfad3c9aaff1bf597f-shard-0",
-        "claimed_at": "2026-11-30T02:25:30.985332+00:00",
-        "lease_expires_at": "2026-11-30T08:25:30.985332+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31558608",
       "prepared": {
@@ -350860,5 +350862,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T02:26:28.213349+00:00"
+  "updated_at": "2026-11-30T02:29:13.535268+00:00"
 }
