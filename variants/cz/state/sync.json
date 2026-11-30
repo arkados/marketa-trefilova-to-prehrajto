@@ -348590,17 +348590,19 @@
       }
     },
     "11962": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33672933",
+          "target_video_id": "31574194",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:07:35.463279+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33672933",
         "display_name": "Hudson Hawk 1080p CZ Dabing",
         "planned_at": "2026-11-30T14:05:32.004282+00:00"
-      },
-      "claim": {
-        "worker_id": "70bc7ad38cd44c999b5d2ce391dd3a1e-shard-0",
-        "claimed_at": "2026-11-30T14:05:32.879358+00:00",
-        "lease_expires_at": "2026-11-30T20:05:32.879358+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574194",
       "prepared": {
@@ -359891,5 +359893,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:06:18.903690+00:00"
+  "updated_at": "2026-11-30T14:07:35.463324+00:00"
 }
