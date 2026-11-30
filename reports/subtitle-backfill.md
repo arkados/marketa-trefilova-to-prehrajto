@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-30T21:20:40.138436+00:00
+Poslední aktualizace (UTC): 2026-11-30T21:30:44.295307+00:00
 
 Zkontrolováno videí: 777. Další stránka kontroly: 0.
 
