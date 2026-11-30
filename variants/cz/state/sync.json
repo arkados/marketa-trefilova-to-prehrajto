@@ -348459,17 +348459,19 @@
       "attempts": []
     },
     "7230": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24764242",
+          "target_video_id": "31574063",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:05:00.572284+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24764242",
         "display_name": "Samaritan 4K CZ Dabing",
         "planned_at": "2026-11-30T13:57:46.878835+00:00"
-      },
-      "claim": {
-        "worker_id": "c6e799d656d5479ab228e1af472bf873-shard-0",
-        "claimed_at": "2026-11-30T13:57:47.777716+00:00",
-        "lease_expires_at": "2026-11-30T19:57:47.777716+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574063",
       "prepared": {
@@ -359831,5 +359833,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:03:56.342520+00:00"
+  "updated_at": "2026-11-30T14:05:00.572304+00:00"
 }
