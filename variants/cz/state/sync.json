@@ -352082,17 +352082,19 @@
       "attempts": []
     },
     "20031": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31527344",
+          "target_video_id": "31578401",
+          "permanent": false,
+          "attempted_at": "2026-11-30T18:36:26.869788+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31527344",
         "display_name": "After the Dark SD CZ Dabing",
         "planned_at": "2026-11-30T18:34:46.771716+00:00"
-      },
-      "claim": {
-        "worker_id": "edb1ac41f30b4db094e8a8e3d4ec4cc2-shard-0",
-        "claimed_at": "2026-11-30T18:34:47.733578+00:00",
-        "lease_expires_at": "2026-12-01T00:34:47.733578+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31578401",
       "prepared": {
@@ -362687,5 +362689,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T18:34:51.691977+00:00"
+  "updated_at": "2026-11-30T18:36:26.869803+00:00"
 }
