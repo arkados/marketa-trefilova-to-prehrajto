@@ -346087,17 +346087,19 @@
       "attempts": []
     },
     "13510": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30038819",
+          "target_video_id": "31571679",
+          "permanent": false,
+          "attempted_at": "2026-11-30T12:08:31.695372+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30038819",
         "display_name": "Bandidas 1080p CZ Dabing",
         "planned_at": "2026-11-30T11:59:33.572031+00:00"
-      },
-      "claim": {
-        "worker_id": "855e4e8dc5184c8d960740f5cde7ce5d-shard-0",
-        "claimed_at": "2026-11-30T11:59:34.572565+00:00",
-        "lease_expires_at": "2026-11-30T17:59:34.572565+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31571679",
       "prepared": {
@@ -357904,5 +357906,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T12:06:25.248952+00:00"
+  "updated_at": "2026-11-30T12:08:31.695389+00:00"
 }
