@@ -349091,17 +349091,19 @@
       }
     },
     "7166": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29340326",
+          "target_video_id": "31574670",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:58:47.106528+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29340326",
         "display_name": "The Watchers 4K CZ Dabing",
         "planned_at": "2026-11-30T14:36:15.745396+00:00"
-      },
-      "claim": {
-        "worker_id": "9e669fada3ec4dfba938756735e19f28-shard-0",
-        "claimed_at": "2026-11-30T14:36:16.609243+00:00",
-        "lease_expires_at": "2026-11-30T20:36:16.609243+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574670",
       "prepared": {
@@ -360488,5 +360490,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:57:40.125914+00:00"
+  "updated_at": "2026-11-30T14:58:47.106549+00:00"
 }
