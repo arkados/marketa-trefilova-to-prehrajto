@@ -350362,17 +350362,19 @@
       }
     },
     "7300": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35007895",
+          "target_video_id": "31575785",
+          "permanent": false,
+          "attempted_at": "2026-11-30T16:06:25.797462+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35007895",
         "display_name": "Pet Sematary (2019) 1080p CZ Dabing",
         "planned_at": "2026-11-30T16:03:16.778705+00:00"
-      },
-      "claim": {
-        "worker_id": "fd1f98f41de240269b71395a70632bf3-shard-0",
-        "claimed_at": "2026-11-30T16:03:18.070293+00:00",
-        "lease_expires_at": "2026-11-30T22:03:18.070293+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31575785",
       "prepared": {
@@ -361362,5 +361364,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T16:06:22.354015+00:00"
+  "updated_at": "2026-11-30T16:06:25.797480+00:00"
 }
