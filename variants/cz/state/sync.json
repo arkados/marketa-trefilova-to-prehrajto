@@ -347966,17 +347966,19 @@
       }
     },
     "12119": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23159269",
+          "target_video_id": "31573572",
+          "permanent": false,
+          "attempted_at": "2026-11-30T13:42:13.489018+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23159269",
         "display_name": "Warlock: The Armageddon 1080p CZ Dabing",
         "planned_at": "2026-11-30T13:31:45.447828+00:00"
-      },
-      "claim": {
-        "worker_id": "94327ce2593b4c5ba1d6b8be9dba62a4-shard-0",
-        "claimed_at": "2026-11-30T13:31:46.445927+00:00",
-        "lease_expires_at": "2026-11-30T19:31:46.445927+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31573572",
       "prepared": {
@@ -359494,5 +359496,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:42:08.791256+00:00"
+  "updated_at": "2026-11-30T13:42:13.489045+00:00"
 }
