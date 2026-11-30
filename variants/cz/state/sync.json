@@ -346000,17 +346000,19 @@
       "attempts": []
     },
     "8262": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11268019",
+          "target_video_id": "31571461",
+          "permanent": false,
+          "attempted_at": "2026-11-30T12:04:38.358482+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11268019",
         "display_name": "Drone 1080p CZ Dabing",
         "planned_at": "2026-11-30T11:49:33.398795+00:00"
-      },
-      "claim": {
-        "worker_id": "403ec7bc9a31426786c7d1cdde829771-shard-0",
-        "claimed_at": "2026-11-30T11:49:34.332056+00:00",
-        "lease_expires_at": "2026-11-30T17:49:34.332056+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31571461",
       "prepared": {
@@ -357900,5 +357902,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T12:03:34.868324+00:00"
+  "updated_at": "2026-11-30T12:04:38.358503+00:00"
 }
