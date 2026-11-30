@@ -345301,17 +345301,19 @@
       "attempts": []
     },
     "7980": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12114978",
+          "target_video_id": "31570287",
+          "permanent": false,
+          "attempted_at": "2026-11-30T10:54:51.279650+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12114978",
         "display_name": "Piercing 1080p CZ Dabing",
         "planned_at": "2026-11-30T10:52:31.670307+00:00"
-      },
-      "claim": {
-        "worker_id": "18436c05be7e4c73a9fad47bbb4e3339-shard-0",
-        "claimed_at": "2026-11-30T10:52:32.741207+00:00",
-        "lease_expires_at": "2026-11-30T16:52:32.741207+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31570287",
       "prepared": {
@@ -357295,5 +357297,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T10:53:26.530412+00:00"
+  "updated_at": "2026-11-30T10:54:51.279666+00:00"
 }
