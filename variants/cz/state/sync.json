@@ -347762,17 +347762,19 @@
       }
     },
     "8938": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35073960",
+          "target_video_id": "31573391",
+          "permanent": false,
+          "attempted_at": "2026-11-30T13:25:09.609151+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35073960",
         "display_name": "Kings 1080p CZ Dabing",
         "planned_at": "2026-11-30T13:20:23.431933+00:00"
-      },
-      "claim": {
-        "worker_id": "c21efa6865004308a4bf52768dff6690-shard-0",
-        "claimed_at": "2026-11-30T13:20:24.317165+00:00",
-        "lease_expires_at": "2026-11-30T19:20:24.317165+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31573391",
       "prepared": {
@@ -359237,5 +359239,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:22:47.651362+00:00"
+  "updated_at": "2026-11-30T13:25:09.609171+00:00"
 }
