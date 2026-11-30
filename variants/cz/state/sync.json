@@ -354532,17 +354532,19 @@
       "attempts": []
     },
     "9100": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12646135",
+          "target_video_id": "31583134",
+          "permanent": false,
+          "attempted_at": "2026-11-30T22:51:32.038757+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12646135",
         "display_name": "Savage Dog SD CZ Dabing",
         "planned_at": "2026-11-30T22:50:12.308741+00:00"
-      },
-      "claim": {
-        "worker_id": "132e9574274b4650aab77ad2fe8ea81c-shard-0",
-        "claimed_at": "2026-11-30T22:50:12.861963+00:00",
-        "lease_expires_at": "2026-12-01T04:50:12.861963+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31583134",
       "prepared": {
@@ -364687,5 +364689,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T22:50:17.153803+00:00"
+  "updated_at": "2026-11-30T22:51:32.038779+00:00"
 }
