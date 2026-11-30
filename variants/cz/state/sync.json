@@ -343646,17 +343646,19 @@
       }
     },
     "24715": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27774974",
+          "target_video_id": "31568602",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:21:25.930165+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27774974",
         "display_name": "Steal 720p CZ Dabing",
         "planned_at": "2026-11-30T09:18:46.921451+00:00"
-      },
-      "claim": {
-        "worker_id": "d4acf2b8c2cb46b699f022613a8b1787-shard-0",
-        "claimed_at": "2026-11-30T09:18:51.168192+00:00",
-        "lease_expires_at": "2026-11-30T15:18:51.168192+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568602",
       "prepared": {
@@ -356003,5 +356005,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:19:07.793376+00:00"
+  "updated_at": "2026-11-30T09:21:25.930184+00:00"
 }
