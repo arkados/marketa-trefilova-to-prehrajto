@@ -353164,17 +353164,19 @@
       }
     },
     "10373": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34671404",
+          "target_video_id": "31579416",
+          "permanent": false,
+          "attempted_at": "2026-11-30T19:40:26.059194+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671404",
         "display_name": "Operation Seawolf 1080p CZ Dabing",
         "planned_at": "2026-11-30T19:37:18.711905+00:00"
-      },
-      "claim": {
-        "worker_id": "906cc7bf56e14c79b471d93e89587c57-shard-0",
-        "claimed_at": "2026-11-30T19:37:19.632852+00:00",
-        "lease_expires_at": "2026-12-01T01:37:19.632852+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31579416",
       "prepared": {
@@ -363565,5 +363567,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:37:23.377168+00:00"
+  "updated_at": "2026-11-30T19:40:26.059217+00:00"
 }
