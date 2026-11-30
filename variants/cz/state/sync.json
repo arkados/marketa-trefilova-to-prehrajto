@@ -343865,17 +343865,19 @@
       "attempts": []
     },
     "12095": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33732662",
+          "target_video_id": "31568766",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:32:26.959260+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33732662",
         "display_name": "Nowhere to Run 1080p CZ Dabing",
         "planned_at": "2026-11-30T09:28:12.517819+00:00"
-      },
-      "claim": {
-        "worker_id": "9d7b54e1afde4947b22444b15a8539fa-shard-0",
-        "claimed_at": "2026-11-30T09:28:13.498898+00:00",
-        "lease_expires_at": "2026-11-30T15:28:13.498898+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568766",
       "prepared": {
@@ -356200,5 +356202,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:32:11.596884+00:00"
+  "updated_at": "2026-11-30T09:32:26.959275+00:00"
 }
