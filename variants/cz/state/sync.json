@@ -352558,17 +352558,19 @@
       }
     },
     "8275": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32311386",
+          "target_video_id": "31578812",
+          "permanent": false,
+          "attempted_at": "2026-11-30T19:05:44.139194+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32311386",
         "display_name": "Fack ju Göhte 3 1080p CZ Dabing",
         "planned_at": "2026-11-30T19:02:26.085449+00:00"
-      },
-      "claim": {
-        "worker_id": "579179b08a1c46e19d560470ec1db6b8-shard-0",
-        "claimed_at": "2026-11-30T19:02:27.051370+00:00",
-        "lease_expires_at": "2026-12-01T01:02:27.051370+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31578812",
       "prepared": {
@@ -363091,5 +363093,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:04:46.562454+00:00"
+  "updated_at": "2026-11-30T19:05:44.139210+00:00"
 }
