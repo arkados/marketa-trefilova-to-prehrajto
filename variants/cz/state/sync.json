@@ -354382,17 +354382,19 @@
       }
     },
     "14277": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33065137",
+          "target_video_id": "31583002",
+          "permanent": false,
+          "attempted_at": "2026-11-30T22:43:59.169220+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33065137",
         "display_name": "12 Rounds 1080p CZ Dabing",
         "planned_at": "2026-11-30T22:39:17.449078+00:00"
-      },
-      "claim": {
-        "worker_id": "e527d0ec03e04f35a200cc805d116d95-shard-0",
-        "claimed_at": "2026-11-30T22:39:17.962833+00:00",
-        "lease_expires_at": "2026-12-01T04:39:17.962833+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31583002",
       "prepared": {
@@ -364567,5 +364569,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T22:39:22.842528+00:00"
+  "updated_at": "2026-11-30T22:43:59.169237+00:00"
 }
