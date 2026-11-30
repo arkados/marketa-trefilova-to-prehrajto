@@ -348307,17 +348307,19 @@
       }
     },
     "7171": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29079001",
+          "target_video_id": "31573898",
+          "permanent": false,
+          "attempted_at": "2026-11-30T13:50:54.290991+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29079001",
         "display_name": "Atlas 1080p CZ Dabing",
         "planned_at": "2026-11-30T13:48:32.145974+00:00"
-      },
-      "claim": {
-        "worker_id": "fa4b969ab1d84ce8af0cb36d60fd779d-shard-0",
-        "claimed_at": "2026-11-30T13:48:35.999378+00:00",
-        "lease_expires_at": "2026-11-30T19:48:35.999378+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31573898",
       "prepared": {
@@ -359671,5 +359673,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:48:51.247477+00:00"
+  "updated_at": "2026-11-30T13:50:54.291010+00:00"
 }
