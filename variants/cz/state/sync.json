@@ -348638,17 +348638,19 @@
       }
     },
     "19485": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27446904",
+          "target_video_id": "31574228",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:12:00.698156+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27446904",
         "display_name": "Arsène Lupin 1080p CZ Dabing",
         "planned_at": "2026-11-30T14:07:46.183013+00:00"
-      },
-      "claim": {
-        "worker_id": "6a188847840c43e9a77a3088f785ab0c-shard-0",
-        "claimed_at": "2026-11-30T14:07:47.078070+00:00",
-        "lease_expires_at": "2026-11-30T20:07:47.078070+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574228",
       "prepared": {
@@ -359971,5 +359973,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:10:32.889858+00:00"
+  "updated_at": "2026-11-30T14:12:00.698176+00:00"
 }
