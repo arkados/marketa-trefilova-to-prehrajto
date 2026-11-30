@@ -337727,17 +337727,19 @@
       "attempts": []
     },
     "7102": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33825992",
+          "target_video_id": "31560036",
+          "permanent": false,
+          "attempted_at": "2026-11-30T03:06:40.114020+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33825992",
         "display_name": "Taxi 3 1080p CZ Dabing",
         "planned_at": "2026-11-30T03:01:50.701966+00:00"
-      },
-      "claim": {
-        "worker_id": "ecbe5fd532d14a738635c35bbd0a93e9-shard-0",
-        "claimed_at": "2026-11-30T03:01:51.752350+00:00",
-        "lease_expires_at": "2026-11-30T09:01:51.752350+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31560036",
       "prepared": {
@@ -351340,5 +351342,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:06:22.142745+00:00"
+  "updated_at": "2026-11-30T03:06:40.114038+00:00"
 }
