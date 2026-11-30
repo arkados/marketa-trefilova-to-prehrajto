@@ -351695,17 +351695,19 @@
       }
     },
     "12616": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31326748",
+          "target_video_id": "31577493",
+          "permanent": false,
+          "attempted_at": "2026-11-30T17:58:56.698093+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31326748",
         "display_name": "Charlie's Angels (2000) 4K CZ Dabing",
         "planned_at": "2026-11-30T17:50:55.153656+00:00"
-      },
-      "claim": {
-        "worker_id": "625d055b3f73406e9df69f7a45d27d20-shard-0",
-        "claimed_at": "2026-11-30T17:50:56.140102+00:00",
-        "lease_expires_at": "2026-11-30T23:50:56.140102+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31577493",
       "prepared": {
@@ -362433,5 +362435,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:58:07.652855+00:00"
+  "updated_at": "2026-11-30T17:58:56.698107+00:00"
 }
