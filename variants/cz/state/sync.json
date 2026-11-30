@@ -355108,17 +355108,19 @@
       "attempts": []
     },
     "8437": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29314574",
+          "target_video_id": "31583783",
+          "permanent": false,
+          "attempted_at": "2026-11-30T23:44:52.514388+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29314574",
         "display_name": "Simulant 1080p CZ Dabing",
         "planned_at": "2026-11-30T23:37:33.097000+00:00"
-      },
-      "claim": {
-        "worker_id": "f8c51941e22f4930adf12e740d57e7bf-shard-0",
-        "claimed_at": "2026-11-30T23:37:33.707744+00:00",
-        "lease_expires_at": "2026-12-01T05:37:33.707744+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31583783",
       "prepared": {
@@ -365197,5 +365199,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:44:10.504723+00:00"
+  "updated_at": "2026-11-30T23:44:52.514405+00:00"
 }
