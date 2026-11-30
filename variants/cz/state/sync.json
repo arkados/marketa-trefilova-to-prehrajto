@@ -347811,17 +347811,19 @@
       }
     },
     "7418": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35158419",
+          "target_video_id": "31573456",
+          "permanent": false,
+          "attempted_at": "2026-11-30T13:26:10.796670+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35158419",
         "display_name": "The Last Exorcism SD CZ Dabing",
         "planned_at": "2026-11-30T13:25:20.471256+00:00"
-      },
-      "claim": {
-        "worker_id": "2f885fbb6a984795b4f9b1b066739732-shard-0",
-        "claimed_at": "2026-11-30T13:25:21.379456+00:00",
-        "lease_expires_at": "2026-11-30T19:25:21.379456+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31573456",
       "prepared": {
@@ -359277,5 +359279,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:25:42.264775+00:00"
+  "updated_at": "2026-11-30T13:26:10.796689+00:00"
 }
