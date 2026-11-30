@@ -349193,17 +349193,19 @@
       }
     },
     "9309": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33477014",
+          "target_video_id": "31574779",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:48:50.417227+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33477014",
         "display_name": "Henry Danger: The Movie 1080p CZ Dabing",
         "planned_at": "2026-11-30T14:44:28.949668+00:00"
-      },
-      "claim": {
-        "worker_id": "6cc0ea62b438433799d4497605681bf5-shard-0",
-        "claimed_at": "2026-11-30T14:44:29.846589+00:00",
-        "lease_expires_at": "2026-11-30T20:44:29.846589+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574779",
       "prepared": {
@@ -360371,5 +360373,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:48:40.011773+00:00"
+  "updated_at": "2026-11-30T14:48:50.417246+00:00"
 }
