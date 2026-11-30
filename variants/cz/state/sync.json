@@ -354668,17 +354668,19 @@
       }
     },
     "13139": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32364848",
+          "target_video_id": "31583333",
+          "permanent": false,
+          "attempted_at": "2026-11-30T23:11:40.976048+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32364848",
         "display_name": "Mulan II 1080p CZ Dabing",
         "planned_at": "2026-11-30T23:05:41.532818+00:00"
-      },
-      "claim": {
-        "worker_id": "5f5730f26ad54c7a82d133b7ff634017-shard-0",
-        "claimed_at": "2026-11-30T23:05:42.066288+00:00",
-        "lease_expires_at": "2026-12-01T05:05:42.066288+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31583333",
       "prepared": {
@@ -364807,5 +364809,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:11:33.429412+00:00"
+  "updated_at": "2026-11-30T23:11:40.976075+00:00"
 }
