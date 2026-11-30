@@ -335388,17 +335388,19 @@
       }
     },
     "15555": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35104497",
+          "target_video_id": "31555076",
+          "permanent": false,
+          "attempted_at": "2026-11-30T00:19:45.369935+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35104497",
         "display_name": "Second Act 1080p CZ Dabing",
         "planned_at": "2026-11-30T00:07:46.747910+00:00"
-      },
-      "claim": {
-        "worker_id": "77d79b7c8245426db4082357a4f921f6-shard-0",
-        "claimed_at": "2026-11-30T00:07:47.443063+00:00",
-        "lease_expires_at": "2026-11-30T06:07:47.443063+00:00",
-        "run_id": "46325305701"
       },
       "previous_target_id": "31555076",
       "prepared": {
@@ -349517,5 +349519,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T00:18:54.245458+00:00"
+  "updated_at": "2026-11-30T00:19:45.369953+00:00"
 }
