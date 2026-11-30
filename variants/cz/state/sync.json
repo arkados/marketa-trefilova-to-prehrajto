@@ -349170,17 +349170,19 @@
       "attempts": []
     },
     "8192": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34184860",
+          "target_video_id": "31574769",
+          "permanent": false,
+          "attempted_at": "2026-11-30T14:48:24.308582+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34184860",
         "display_name": "Dead for a Dollar 1080p CZ Dabing",
         "planned_at": "2026-11-30T14:43:47.340738+00:00"
-      },
-      "claim": {
-        "worker_id": "a3ddf359a1dc44b897ec66e7b1807165-shard-0",
-        "claimed_at": "2026-11-30T14:43:48.166447+00:00",
-        "lease_expires_at": "2026-11-30T20:43:48.166447+00:00",
-        "run_id": "46411326724"
       },
       "previous_target_id": "31574769",
       "prepared": {
@@ -360351,5 +360353,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:44:35.226287+00:00"
+  "updated_at": "2026-11-30T14:48:24.308600+00:00"
 }
