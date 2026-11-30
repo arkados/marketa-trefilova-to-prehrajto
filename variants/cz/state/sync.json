@@ -339554,17 +339554,19 @@
       "attempts": []
     },
     "7286": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "7767025",
+          "target_video_id": "31563659",
+          "permanent": false,
+          "attempted_at": "2026-11-30T05:13:19.336764+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "7767025",
         "display_name": "Collide 1080p CZ Dabing",
         "planned_at": "2026-11-30T05:10:41.172373+00:00"
-      },
-      "claim": {
-        "worker_id": "42b4f908ec3840fd9076425b3c042ed1-shard-0",
-        "claimed_at": "2026-11-30T05:10:42.265280+00:00",
-        "lease_expires_at": "2026-11-30T11:10:42.265280+00:00",
-        "run_id": "46335071620"
       },
       "previous_target_id": "31563659",
       "prepared": {
@@ -352751,5 +352753,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:12:35.526082+00:00"
+  "updated_at": "2026-11-30T05:13:19.336786+00:00"
 }
