@@ -353096,17 +353096,19 @@
       }
     },
     "9774": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "21224918",
+          "target_video_id": "31579384",
+          "permanent": false,
+          "attempted_at": "2026-11-30T19:44:51.322175+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21224918",
         "display_name": "Spider in the Web 1080p CZ Dabing",
         "planned_at": "2026-11-30T19:35:23.323115+00:00"
-      },
-      "claim": {
-        "worker_id": "9d807f54692f485c9b21858e7bc06c67-shard-0",
-        "claimed_at": "2026-11-30T19:35:24.353706+00:00",
-        "lease_expires_at": "2026-12-01T01:35:24.353706+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31579384",
       "prepared": {
@@ -363622,5 +363624,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:44:42.958671+00:00"
+  "updated_at": "2026-11-30T19:44:51.322190+00:00"
 }
