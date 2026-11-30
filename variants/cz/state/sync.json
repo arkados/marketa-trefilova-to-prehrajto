@@ -350584,17 +350584,19 @@
       "attempts": []
     },
     "7133": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32452307",
+          "target_video_id": "31575965",
+          "permanent": false,
+          "attempted_at": "2026-11-30T16:22:02.140458+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32452307",
         "display_name": "Poseidon 4K CZ Dabing",
         "planned_at": "2026-11-30T16:16:58.497354+00:00"
-      },
-      "claim": {
-        "worker_id": "3c8e788863434cac8ebc119c32feeed5-shard-0",
-        "claimed_at": "2026-11-30T16:17:03.856605+00:00",
-        "lease_expires_at": "2026-11-30T22:17:03.856605+00:00",
-        "run_id": "46459854028"
       },
       "previous_target_id": "31575965",
       "prepared": {
@@ -361562,5 +361564,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T16:20:18.019181+00:00"
+  "updated_at": "2026-11-30T16:22:02.140474+00:00"
 }
