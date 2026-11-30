@@ -343191,17 +343191,19 @@
       "attempts": []
     },
     "31636": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32945518",
+          "target_video_id": "31568194",
+          "permanent": false,
+          "attempted_at": "2026-11-30T09:02:04.542154+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32945518",
         "display_name": "Disco 1080p CZ Dabing",
         "planned_at": "2026-11-30T08:58:51.219076+00:00"
-      },
-      "claim": {
-        "worker_id": "f2490ce748954ca3bc32fd985f9be171-shard-0",
-        "claimed_at": "2026-11-30T08:58:52.526402+00:00",
-        "lease_expires_at": "2026-11-30T14:58:52.526402+00:00",
-        "run_id": "46378369000"
       },
       "previous_target_id": "31568194",
       "prepared": {
@@ -355683,5 +355685,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:00:15.860880+00:00"
+  "updated_at": "2026-11-30T09:02:04.542176+00:00"
 }
