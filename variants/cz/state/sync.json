@@ -355337,17 +355337,19 @@
       }
     },
     "12994": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "19534952",
+          "target_video_id": "31584015",
+          "permanent": false,
+          "attempted_at": "2026-11-30T23:55:25.221854+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "19534952",
         "display_name": "Exit Wounds 1080p CZ Dabing",
         "planned_at": "2026-11-30T23:52:30.314242+00:00"
-      },
-      "claim": {
-        "worker_id": "19c5e618dcb445f6a9209e853fe2b002-shard-0",
-        "claimed_at": "2026-11-30T23:52:30.826559+00:00",
-        "lease_expires_at": "2026-12-01T05:52:30.826559+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31584015",
       "prepared": {
@@ -365354,5 +365356,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:53:40.269847+00:00"
+  "updated_at": "2026-11-30T23:55:25.221873+00:00"
 }
