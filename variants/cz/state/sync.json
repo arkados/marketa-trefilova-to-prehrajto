@@ -137762,7 +137762,7 @@
       "last_plan": {
         "source_id": "34675366",
         "display_name": "...Horses on Concrete (...kone na betóne) 1080p CZ Dabing",
-        "planned_at": "2026-12-01T20:25:10.107649+00:00"
+        "planned_at": "2026-12-01T20:25:15.639531+00:00"
       },
       "previous_target_id": "30987776",
       "prepared": {
@@ -367316,17 +367316,23 @@
       }
     },
     "8029": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32943111",
+          "reason": "Source detail has no authenticated download link; source_id=32943111",
+          "permanent": false,
+          "attempted_at": "2026-12-01T20:25:16.844386+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32943111",
         "display_name": "Resident Evil: The Final Chapter 4K CZ Dabing",
         "planned_at": "2026-12-01T20:25:10.742966+00:00"
       },
-      "claim": {
-        "worker_id": "cb75e09a641641aa8bf1d6c181b78d2f-shard-0",
-        "claimed_at": "2026-12-01T20:25:11.761802+00:00",
-        "lease_expires_at": "2026-12-02T02:25:11.761802+00:00",
-        "run_id": "46702369175"
+      "source_repair_requested": {
+        "source_id": "32943111",
+        "requested_at": "2026-12-01T20:25:16.844369+00:00"
       }
     },
     "32322": {
@@ -367336,7 +367342,12 @@
       "attempts": []
     },
     "13754": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28349697",
+        "display_name": "Pumpkinhead: Blood Feud 720p CZ Dabing",
+        "planned_at": "2026-12-01T20:25:16.182801+00:00"
+      }
     },
     "23239": {
       "attempts": []
@@ -374824,5 +374835,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:25:11.761824+00:00"
+  "updated_at": "2026-12-01T20:25:16.844392+00:00"
 }
