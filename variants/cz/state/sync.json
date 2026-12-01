@@ -358525,17 +358525,19 @@
       }
     },
     "7634": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34148939",
+          "target_video_id": "31587136",
+          "permanent": false,
+          "attempted_at": "2026-12-01T03:25:56.918522+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34148939",
         "display_name": "Ma 1080p CZ Dabing",
         "planned_at": "2026-12-01T03:22:34.696033+00:00"
-      },
-      "claim": {
-        "worker_id": "d44d34e26c314266b55901a746c5bf84-shard-0",
-        "claimed_at": "2026-12-01T03:22:35.511211+00:00",
-        "lease_expires_at": "2026-12-01T09:22:35.511211+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31587136",
       "prepared": {
@@ -367855,5 +367857,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T03:22:40.544085+00:00"
+  "updated_at": "2026-12-01T03:25:56.918538+00:00"
 }
