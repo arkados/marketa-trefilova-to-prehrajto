@@ -364081,17 +364081,19 @@
       }
     },
     "7981": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11629453",
+          "target_video_id": "31604421",
+          "permanent": false,
+          "attempted_at": "2026-12-01T15:58:20.445170+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11629453",
         "display_name": "Replicas 1080p CZ Dabing",
         "planned_at": "2026-12-01T15:54:05.611775+00:00"
-      },
-      "claim": {
-        "worker_id": "93a0b4387e6b4f2fa04c2affb37492d0-shard-0",
-        "claimed_at": "2026-12-01T15:54:06.170900+00:00",
-        "lease_expires_at": "2026-12-01T21:54:06.170900+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31604421",
       "prepared": {
@@ -372293,5 +372295,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T15:58:16.497929+00:00"
+  "updated_at": "2026-12-01T15:58:20.445191+00:00"
 }
