@@ -364146,17 +364146,19 @@
       }
     },
     "17423": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13694584",
+          "target_video_id": "31604455",
+          "permanent": false,
+          "attempted_at": "2026-12-01T15:58:01.150768+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13694584",
         "display_name": "Kill Chain 1080p CZ Dabing",
         "planned_at": "2026-12-01T15:55:45.072097+00:00"
-      },
-      "claim": {
-        "worker_id": "d396bafdaafb4de1aa91f76eb35b8d90-shard-0",
-        "claimed_at": "2026-12-01T15:55:45.623619+00:00",
-        "lease_expires_at": "2026-12-01T21:55:45.623619+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31604455",
       "prepared": {
@@ -372273,5 +372275,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T15:55:49.629413+00:00"
+  "updated_at": "2026-12-01T15:58:01.150787+00:00"
 }
