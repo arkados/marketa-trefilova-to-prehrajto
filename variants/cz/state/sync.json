@@ -365823,17 +365823,19 @@
       "attempts": []
     },
     "22857": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28000805",
+          "target_video_id": "31608402",
+          "permanent": false,
+          "attempted_at": "2026-12-01T18:18:57.725481+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28000805",
         "display_name": "Firewalker 1080p CZ Dabing",
         "planned_at": "2026-12-01T18:12:21.429322+00:00"
-      },
-      "claim": {
-        "worker_id": "89de5f5218684a13871f21b7777e8ea3-shard-0",
-        "claimed_at": "2026-12-01T18:12:22.692064+00:00",
-        "lease_expires_at": "2026-12-02T00:12:22.692064+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31608402",
       "prepared": {
@@ -373705,5 +373707,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:18:46.046590+00:00"
+  "updated_at": "2026-12-01T18:18:57.725525+00:00"
 }
