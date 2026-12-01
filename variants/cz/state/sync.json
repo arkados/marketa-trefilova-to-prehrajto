@@ -364409,17 +364409,19 @@
       }
     },
     "8237": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33964547",
+          "target_video_id": "31604732",
+          "permanent": false,
+          "attempted_at": "2026-12-01T16:23:42.424346+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33964547",
         "display_name": "Outside the Wire 4K CZ Dabing",
         "planned_at": "2026-12-01T16:06:36.526372+00:00"
-      },
-      "claim": {
-        "worker_id": "a4239a46b63e409fb74e101f0e6a58fe-shard-0",
-        "claimed_at": "2026-12-01T16:06:37.046647+00:00",
-        "lease_expires_at": "2026-12-01T22:06:37.046647+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31604732",
       "prepared": {
@@ -372521,5 +372523,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T16:17:16.636413+00:00"
+  "updated_at": "2026-12-01T16:23:42.424365+00:00"
 }
