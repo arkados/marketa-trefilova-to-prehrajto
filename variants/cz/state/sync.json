@@ -357591,17 +357591,19 @@
       }
     },
     "37427": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34671428",
+          "target_video_id": "31586287",
+          "permanent": false,
+          "attempted_at": "2026-12-01T02:35:52.527734+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671428",
         "display_name": "Passenger 4K CZ Dabing",
         "planned_at": "2026-12-01T02:25:29.635267+00:00"
-      },
-      "claim": {
-        "worker_id": "fc2401b5087d4c64a9500aaaa9f851a9-shard-0",
-        "claimed_at": "2026-12-01T02:25:30.406317+00:00",
-        "lease_expires_at": "2026-12-01T08:25:30.406317+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31586287",
       "prepared": {
@@ -367207,5 +367209,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:35:49.552239+00:00"
+  "updated_at": "2026-12-01T02:35:52.527752+00:00"
 }
