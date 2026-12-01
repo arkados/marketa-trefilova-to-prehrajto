@@ -366789,17 +366789,19 @@
       }
     },
     "8257": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34140279",
+          "target_video_id": "31610749",
+          "permanent": false,
+          "attempted_at": "2026-12-01T19:54:59.586043+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34140279",
         "display_name": "Can You Keep a Secret? 720p CZ Dabing",
         "planned_at": "2026-12-01T19:48:28.261805+00:00"
-      },
-      "claim": {
-        "worker_id": "97cf281b96dc4eb8947447a791980fa2-shard-0",
-        "claimed_at": "2026-12-01T19:48:32.383190+00:00",
-        "lease_expires_at": "2026-12-02T01:48:32.383190+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31610749",
       "prepared": {
@@ -374465,5 +374467,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:52:14.001296+00:00"
+  "updated_at": "2026-12-01T19:54:59.586061+00:00"
 }
