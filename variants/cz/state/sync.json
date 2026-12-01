@@ -358134,17 +358134,19 @@
       "attempts": []
     },
     "29924": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "24611551",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-01T02:59:05.196557+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24611551",
         "display_name": "D.E.B.S. 1080p CZ Dabing",
         "planned_at": "2026-12-01T02:57:44.428913+00:00"
-      },
-      "claim": {
-        "worker_id": "e82b2a339d9a4b318fd0ea16f0d859f8-shard-0",
-        "claimed_at": "2026-12-01T02:57:45.312975+00:00",
-        "lease_expires_at": "2026-12-01T08:57:45.312975+00:00",
-        "run_id": "46552240215"
       }
     },
     "26748": {
@@ -367538,5 +367540,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:58:09.745878+00:00"
+  "updated_at": "2026-12-01T02:59:05.196575+00:00"
 }
