@@ -365987,17 +365987,19 @@
       }
     },
     "7892": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30410210",
+          "target_video_id": "31608790",
+          "permanent": false,
+          "attempted_at": "2026-12-01T19:00:40.657213+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30410210",
         "display_name": "Infinite 4K CZ Dabing",
         "planned_at": "2026-12-01T18:23:51.971292+00:00"
-      },
-      "claim": {
-        "worker_id": "1d763421f98947dcb76879a1d539428c-shard-0",
-        "claimed_at": "2026-12-01T18:23:52.933736+00:00",
-        "lease_expires_at": "2026-12-02T00:23:52.933736+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31608790",
       "prepared": {
@@ -373945,5 +373947,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:59:37.224004+00:00"
+  "updated_at": "2026-12-01T19:00:40.657229+00:00"
 }
