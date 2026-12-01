@@ -366342,17 +366342,19 @@
       "attempts": []
     },
     "8123": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34667830",
+          "target_video_id": "31609726",
+          "permanent": false,
+          "attempted_at": "2026-12-01T19:13:15.789875+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34667830",
         "display_name": "Dear Santa 1080p CZ Dabing",
         "planned_at": "2026-12-01T19:08:43.994569+00:00"
-      },
-      "claim": {
-        "worker_id": "d58ff5bcb18f4c15a5915bd55f0de8bd-shard-0",
-        "claimed_at": "2026-12-01T19:08:44.950009+00:00",
-        "lease_expires_at": "2026-12-02T01:08:44.950009+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31609726",
       "prepared": {
@@ -374105,5 +374107,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:11:49.809048+00:00"
+  "updated_at": "2026-12-01T19:13:15.789893+00:00"
 }
