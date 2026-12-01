@@ -356115,17 +356115,19 @@
       }
     },
     "30049": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11213795",
+          "target_video_id": "31584510",
+          "permanent": false,
+          "attempted_at": "2026-12-01T00:30:34.748796+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11213795",
         "display_name": "The Lizzie McGuire Movie SD CZ Dabing",
         "planned_at": "2026-12-01T00:25:04.271098+00:00"
-      },
-      "claim": {
-        "worker_id": "e30a01e489b04890a50182b015cc7d27-shard-0",
-        "claimed_at": "2026-12-01T00:25:04.848934+00:00",
-        "lease_expires_at": "2026-12-01T06:25:04.848934+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31584510",
       "prepared": {
@@ -365991,5 +365993,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T00:30:26.820025+00:00"
+  "updated_at": "2026-12-01T00:30:34.748820+00:00"
 }
