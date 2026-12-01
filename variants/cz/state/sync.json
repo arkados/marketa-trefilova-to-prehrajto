@@ -365771,17 +365771,19 @@
       }
     },
     "7946": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30188755",
+          "target_video_id": "31608215",
+          "permanent": false,
+          "attempted_at": "2026-12-01T18:14:48.751920+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30188755",
         "display_name": "Ava 1080p CZ Dabing",
         "planned_at": "2026-12-01T18:05:57.533770+00:00"
-      },
-      "claim": {
-        "worker_id": "55200b7e374e40bf8f1441a9ecda48c9-shard-0",
-        "claimed_at": "2026-12-01T18:05:58.543706+00:00",
-        "lease_expires_at": "2026-12-02T00:05:58.543706+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31608215",
       "prepared": {
@@ -373628,5 +373630,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:12:27.297071+00:00"
+  "updated_at": "2026-12-01T18:14:48.751936+00:00"
 }
