@@ -362974,17 +362974,19 @@
       }
     },
     "30258": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34713288",
+          "target_video_id": "31602058",
+          "permanent": false,
+          "attempted_at": "2026-12-01T14:22:56.127411+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713288",
         "display_name": "CyberTracker 1080p CZ Dabing",
         "planned_at": "2026-12-01T14:19:03.234584+00:00"
-      },
-      "claim": {
-        "worker_id": "3d5b555ae3224b6c8d08da091e2b08e8-shard-0",
-        "claimed_at": "2026-12-01T14:19:03.773053+00:00",
-        "lease_expires_at": "2026-12-01T20:19:03.773053+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31602058",
       "prepared": {
@@ -371394,5 +371396,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:20:19.734801+00:00"
+  "updated_at": "2026-12-01T14:22:56.127430+00:00"
 }
