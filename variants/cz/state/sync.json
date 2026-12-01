@@ -357710,17 +357710,19 @@
       }
     },
     "12292": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32819310",
+          "target_video_id": "31586365",
+          "permanent": false,
+          "attempted_at": "2026-12-01T02:35:49.552223+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32819310",
         "display_name": "The Dentist 1080p CZ Dabing",
         "planned_at": "2026-12-01T02:30:44.066885+00:00"
-      },
-      "claim": {
-        "worker_id": "6765fae078a94d9f927d9d37e7ef6b1c-shard-0",
-        "claimed_at": "2026-12-01T02:30:44.966250+00:00",
-        "lease_expires_at": "2026-12-01T08:30:44.966250+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31586365",
       "prepared": {
@@ -367205,5 +367207,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:33:54.828000+00:00"
+  "updated_at": "2026-12-01T02:35:49.552239+00:00"
 }
