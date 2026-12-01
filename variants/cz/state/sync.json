@@ -356881,17 +356881,19 @@
       }
     },
     "27203": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26330581",
+          "target_video_id": "31585379",
+          "permanent": false,
+          "attempted_at": "2026-12-01T01:30:08.626652+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26330581",
         "display_name": "MacGruber 1080p CZ Dabing",
         "planned_at": "2026-12-01T01:19:12.508421+00:00"
-      },
-      "claim": {
-        "worker_id": "295df6e0982b4d4d85b0012e46d30ffe-shard-0",
-        "claimed_at": "2026-12-01T01:19:14.003290+00:00",
-        "lease_expires_at": "2026-12-01T07:19:14.003290+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31585379",
       "prepared": {
@@ -366655,5 +366657,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:28:11.324702+00:00"
+  "updated_at": "2026-12-01T01:30:08.626670+00:00"
 }
