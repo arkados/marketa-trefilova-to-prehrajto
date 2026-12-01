@@ -366927,17 +366927,19 @@
       }
     },
     "14388": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27490670",
+          "target_video_id": "31611112",
+          "permanent": false,
+          "attempted_at": "2026-12-01T20:12:11.236421+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27490670",
         "display_name": "Aladin 1080p CZ Dabing",
         "planned_at": "2026-12-01T20:03:43.359563+00:00"
-      },
-      "claim": {
-        "worker_id": "330ca5fdf549499489d1c7b658f983a3-shard-0",
-        "claimed_at": "2026-12-01T20:03:44.322610+00:00",
-        "lease_expires_at": "2026-12-02T02:03:44.322610+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31611112",
       "prepared": {
@@ -374582,5 +374584,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:07:58.858619+00:00"
+  "updated_at": "2026-12-01T20:12:11.236437+00:00"
 }
