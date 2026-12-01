@@ -356650,17 +356650,19 @@
       }
     },
     "7776": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24702107",
+          "target_video_id": "31584951",
+          "permanent": false,
+          "attempted_at": "2026-12-01T01:02:30.286120+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24702107",
         "display_name": "Curse of Chucky 1080p CZ Dabing",
         "planned_at": "2026-12-01T00:54:36.285953+00:00"
-      },
-      "claim": {
-        "worker_id": "c8a5565024d84eba8415c0b8c05d1f9e-shard-0",
-        "claimed_at": "2026-12-01T00:54:36.831051+00:00",
-        "lease_expires_at": "2026-12-01T06:54:36.831051+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31584951",
       "prepared": {
@@ -366438,5 +366440,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:01:44.074966+00:00"
+  "updated_at": "2026-12-01T01:02:30.286135+00:00"
 }
