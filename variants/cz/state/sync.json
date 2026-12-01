@@ -359569,17 +359569,19 @@
       }
     },
     "14552": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "14358765",
+          "target_video_id": "31588060",
+          "permanent": false,
+          "attempted_at": "2026-12-01T04:28:05.464224+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14358765",
         "display_name": "Carjacked 1080p CZ Dabing",
         "planned_at": "2026-12-01T04:25:28.376309+00:00"
-      },
-      "claim": {
-        "worker_id": "9d45da38af6e4bbf852614f03de08773-shard-0",
-        "claimed_at": "2026-12-01T04:25:29.207221+00:00",
-        "lease_expires_at": "2026-12-01T10:25:29.207221+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31588060",
       "prepared": {
@@ -368689,5 +368691,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T04:25:54.008382+00:00"
+  "updated_at": "2026-12-01T04:28:05.464240+00:00"
 }
