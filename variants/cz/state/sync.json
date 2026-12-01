@@ -357032,17 +357032,19 @@
       "attempts": []
     },
     "17022": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33992385",
+          "target_video_id": "31585526",
+          "permanent": false,
+          "attempted_at": "2026-12-01T01:36:54.695496+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33992385",
         "display_name": "Misdirection 1080p CZ Dabing",
         "planned_at": "2026-12-01T01:30:23.979460+00:00"
-      },
-      "claim": {
-        "worker_id": "c749e794f499440eb524237ee0cf618b-shard-0",
-        "claimed_at": "2026-12-01T01:30:24.764021+00:00",
-        "lease_expires_at": "2026-12-01T07:30:24.764021+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31585526",
       "prepared": {
@@ -366715,5 +366717,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:35:21.867464+00:00"
+  "updated_at": "2026-12-01T01:36:54.695510+00:00"
 }
