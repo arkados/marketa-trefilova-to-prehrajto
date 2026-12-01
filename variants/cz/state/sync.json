@@ -367535,17 +367535,19 @@
       }
     },
     "9044": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35071511",
+          "target_video_id": "31612086",
+          "permanent": false,
+          "attempted_at": "2026-12-01T21:11:40.302645+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35071511",
         "display_name": "American Carnage 1440p CZ Dabing",
         "planned_at": "2026-12-01T20:45:42.782232+00:00"
-      },
-      "claim": {
-        "worker_id": "d1517bfd7b844521bf94c48b0cbea274-shard-0",
-        "claimed_at": "2026-12-01T20:45:44.134158+00:00",
-        "lease_expires_at": "2026-12-02T02:45:44.134158+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31612086",
       "prepared": {
@@ -375066,5 +375068,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:10:57.552284+00:00"
+  "updated_at": "2026-12-01T21:11:40.302659+00:00"
 }
