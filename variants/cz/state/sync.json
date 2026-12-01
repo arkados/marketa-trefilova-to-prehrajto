@@ -357862,17 +357862,19 @@
       }
     },
     "13840": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33959932",
+          "target_video_id": "31586533",
+          "permanent": false,
+          "attempted_at": "2026-12-01T02:46:45.044163+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33959932",
         "display_name": "The Broken 1080p CZ Dabing",
         "planned_at": "2026-12-01T02:42:47.514107+00:00"
-      },
-      "claim": {
-        "worker_id": "f207f8382bf7480f9f53b60896b0c047-shard-0",
-        "claimed_at": "2026-12-01T02:42:48.276446+00:00",
-        "lease_expires_at": "2026-12-01T08:42:48.276446+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31586533",
       "prepared": {
@@ -367365,5 +367367,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:46:14.449760+00:00"
+  "updated_at": "2026-12-01T02:46:45.044180+00:00"
 }
