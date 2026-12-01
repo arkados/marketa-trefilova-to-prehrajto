@@ -367032,17 +367032,19 @@
       }
     },
     "8088": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "27911680",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-01T20:13:35.093281+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27911680",
         "display_name": "Babylon A.D. 1080p CZ Dabing",
         "planned_at": "2026-12-01T20:12:22.221543+00:00"
-      },
-      "claim": {
-        "worker_id": "9ef598023312407aabd99479c3d00073-shard-0",
-        "claimed_at": "2026-12-01T20:12:23.149306+00:00",
-        "lease_expires_at": "2026-12-02T02:12:23.149306+00:00",
-        "run_id": "46702369175"
       }
     },
     "10100": {
@@ -374615,5 +374617,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:13:03.906334+00:00"
+  "updated_at": "2026-12-01T20:13:35.093300+00:00"
 }
