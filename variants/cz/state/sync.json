@@ -357485,17 +357485,19 @@
       }
     },
     "11528": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33733345",
+          "target_video_id": "31586213",
+          "permanent": false,
+          "attempted_at": "2026-12-01T02:22:39.653825+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33733345",
         "display_name": "Missing in Action 1080p CZ Dabing",
         "planned_at": "2026-12-01T02:19:30.281577+00:00"
-      },
-      "claim": {
-        "worker_id": "9dd9ca55cc244b208ed0ed75b8415183-shard-0",
-        "claimed_at": "2026-12-01T02:19:31.068563+00:00",
-        "lease_expires_at": "2026-12-01T08:19:31.068563+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31586213",
       "prepared": {
@@ -367055,5 +367057,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:20:29.456188+00:00"
+  "updated_at": "2026-12-01T02:22:39.653841+00:00"
 }
