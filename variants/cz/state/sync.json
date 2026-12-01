@@ -367100,17 +367100,19 @@
       }
     },
     "8068": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33738122",
+          "target_video_id": "31611344",
+          "permanent": false,
+          "attempted_at": "2026-12-01T20:18:39.739113+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33738122",
         "display_name": "Piranha 3D 1080p CZ Dabing",
         "planned_at": "2026-12-01T20:14:01.881205+00:00"
-      },
-      "claim": {
-        "worker_id": "d18b2ed0f5a14f76abbd2212101910bf-shard-0",
-        "claimed_at": "2026-12-01T20:14:02.856252+00:00",
-        "lease_expires_at": "2026-12-02T02:14:02.856252+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31611344",
       "prepared": {
@@ -374654,5 +374656,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:18:36.407892+00:00"
+  "updated_at": "2026-12-01T20:18:39.739132+00:00"
 }
