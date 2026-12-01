@@ -363112,17 +363112,19 @@
       }
     },
     "24434": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34233129",
+          "target_video_id": "31602287",
+          "permanent": false,
+          "attempted_at": "2026-12-01T14:50:50.732121+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34233129",
         "display_name": "Ready to Rumble 1080p CZ Dabing",
         "planned_at": "2026-12-01T14:26:28.012935+00:00"
-      },
-      "claim": {
-        "worker_id": "524b0672dd6a4e87b68655984b2ca7d5-shard-0",
-        "claimed_at": "2026-12-01T14:26:28.582433+00:00",
-        "lease_expires_at": "2026-12-01T20:26:28.582433+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31602287",
       "prepared": {
@@ -371653,5 +371655,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:50:47.492597+00:00"
+  "updated_at": "2026-12-01T14:50:50.732143+00:00"
 }
