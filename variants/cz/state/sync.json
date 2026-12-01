@@ -355839,17 +355839,19 @@
       }
     },
     "25769": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29015761",
+          "target_video_id": "31584329",
+          "permanent": false,
+          "attempted_at": "2026-12-01T00:17:20.638449+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29015761",
         "display_name": "Because I Said So 1080p CZ Dabing",
         "planned_at": "2026-12-01T00:13:41.132108+00:00"
-      },
-      "claim": {
-        "worker_id": "e3399fc20d784961ac57150fb5c2cadd-shard-0",
-        "claimed_at": "2026-12-01T00:13:41.750222+00:00",
-        "lease_expires_at": "2026-12-01T06:13:41.750222+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31584329",
       "prepared": {
@@ -365751,5 +365753,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T00:15:19.692193+00:00"
+  "updated_at": "2026-12-01T00:17:20.638470+00:00"
 }
