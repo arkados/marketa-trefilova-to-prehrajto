@@ -367054,17 +367054,19 @@
       "attempts": []
     },
     "12077": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34675187",
+          "target_video_id": "31611314",
+          "permanent": false,
+          "attempted_at": "2026-12-01T20:18:36.407876+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34675187",
         "display_name": "Hellbound 1080p CZ Dabing",
         "planned_at": "2026-12-01T20:12:58.174974+00:00"
-      },
-      "claim": {
-        "worker_id": "2b4048df1dcd4db6990086634edcb574-shard-0",
-        "claimed_at": "2026-12-01T20:12:59.496339+00:00",
-        "lease_expires_at": "2026-12-02T02:12:59.496339+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31611314",
       "prepared": {
@@ -374652,5 +374654,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:14:06.717813+00:00"
+  "updated_at": "2026-12-01T20:18:36.407892+00:00"
 }
