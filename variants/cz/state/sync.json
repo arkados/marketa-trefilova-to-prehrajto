@@ -364503,17 +364503,19 @@
       }
     },
     "10302": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26915791",
+          "target_video_id": "31605204",
+          "permanent": false,
+          "attempted_at": "2026-12-01T16:27:16.502366+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26915791",
         "display_name": "Soulcatcher (Operacja: Soulcatcher) 1080p CZ Dabing",
         "planned_at": "2026-12-01T16:24:38.172001+00:00"
-      },
-      "claim": {
-        "worker_id": "70dd0d51d30041e38f8be38fb1f192d4-shard-0",
-        "claimed_at": "2026-12-01T16:24:38.741586+00:00",
-        "lease_expires_at": "2026-12-01T22:24:38.741586+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31605204",
       "prepared": {
@@ -372561,5 +372563,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T16:24:42.499666+00:00"
+  "updated_at": "2026-12-01T16:27:16.502384+00:00"
 }
