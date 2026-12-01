@@ -363335,17 +363335,19 @@
       }
     },
     "24007": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33747149",
+          "target_video_id": "31602814",
+          "permanent": false,
+          "attempted_at": "2026-12-01T14:50:47.492577+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33747149",
         "display_name": "Forces of Nature 1080p CZ Dabing",
         "planned_at": "2026-12-01T14:46:20.364035+00:00"
-      },
-      "claim": {
-        "worker_id": "7584fe94d9c743059e2f1f90ea9f02cb-shard-0",
-        "claimed_at": "2026-12-01T14:46:20.961807+00:00",
-        "lease_expires_at": "2026-12-01T20:46:20.961807+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31602814",
       "prepared": {
@@ -371651,5 +371653,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:48:49.936003+00:00"
+  "updated_at": "2026-12-01T14:50:47.492597+00:00"
 }
