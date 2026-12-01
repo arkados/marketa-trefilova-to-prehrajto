@@ -358755,17 +358755,19 @@
       }
     },
     "14485": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32293357",
+          "target_video_id": "31587355",
+          "permanent": false,
+          "attempted_at": "2026-12-01T03:40:40.294761+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32293357",
         "display_name": "The List 1080p CZ Dabing",
         "planned_at": "2026-12-01T03:35:28.696369+00:00"
-      },
-      "claim": {
-        "worker_id": "c651a2bc57794a4798ebe4ae06e0ba49-shard-0",
-        "claimed_at": "2026-12-01T03:35:29.491543+00:00",
-        "lease_expires_at": "2026-12-01T09:35:29.491543+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31587355",
       "prepared": {
@@ -368075,5 +368077,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T03:40:36.765139+00:00"
+  "updated_at": "2026-12-01T03:40:40.294781+00:00"
 }
