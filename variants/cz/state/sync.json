@@ -360315,17 +360315,19 @@
       }
     },
     "12240": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33817455",
+          "target_video_id": "31588564",
+          "permanent": false,
+          "attempted_at": "2026-12-01T05:11:26.280248+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33817455",
         "display_name": "Judge Dredd 4K CZ Dabing",
         "planned_at": "2026-12-01T05:02:06.925288+00:00"
-      },
-      "claim": {
-        "worker_id": "9dc49e1e847c415e85e24e3c351d0c4c-shard-0",
-        "claimed_at": "2026-12-01T05:02:07.760341+00:00",
-        "lease_expires_at": "2026-12-01T11:02:07.760341+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31588564",
       "prepared": {
@@ -369299,5 +369301,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T05:11:12.432856+00:00"
+  "updated_at": "2026-12-01T05:11:26.280265+00:00"
 }
