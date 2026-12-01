@@ -355862,17 +355862,19 @@
       }
     },
     "7480": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29798203",
+          "target_video_id": "31584350",
+          "permanent": false,
+          "attempted_at": "2026-12-01T00:18:12.962450+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29798203",
         "display_name": "Salem's Lot 1080p CZ Dabing",
         "planned_at": "2026-12-01T00:15:14.896958+00:00"
-      },
-      "claim": {
-        "worker_id": "fc2d7208187944ffa3773deec75bf916-shard-0",
-        "claimed_at": "2026-12-01T00:15:15.490890+00:00",
-        "lease_expires_at": "2026-12-01T06:15:15.490890+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31584350",
       "prepared": {
@@ -365771,5 +365773,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T00:17:35.998400+00:00"
+  "updated_at": "2026-12-01T00:18:12.962469+00:00"
 }
