@@ -366444,17 +366444,19 @@
       "attempts": []
     },
     "8070": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22697114",
+          "target_video_id": "31609862",
+          "permanent": false,
+          "attempted_at": "2026-12-01T19:20:17.765751+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22697114",
         "display_name": "Mortdecai 1080p CZ Dabing",
         "planned_at": "2026-12-01T19:13:29.182557+00:00"
-      },
-      "claim": {
-        "worker_id": "10c31de6959c4a6c9a9fe6d5a10c0095-shard-0",
-        "claimed_at": "2026-12-01T19:13:30.180564+00:00",
-        "lease_expires_at": "2026-12-02T01:13:30.180564+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31609862",
       "prepared": {
@@ -374165,5 +374167,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:18:22.242318+00:00"
+  "updated_at": "2026-12-01T19:20:17.765769+00:00"
 }
