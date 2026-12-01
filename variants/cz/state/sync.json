@@ -368336,17 +368336,19 @@
       "attempts": []
     },
     "12046": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33794065",
+          "target_video_id": "31614882",
+          "permanent": false,
+          "attempted_at": "2026-12-01T22:31:17.603993+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33794065",
         "display_name": "Sleepwalkers 1080p CZ Dabing",
         "planned_at": "2026-12-01T22:25:16.914335+00:00"
-      },
-      "claim": {
-        "worker_id": "06f8ebb6b31f4d98a73577947e81cd8d-shard-0",
-        "claimed_at": "2026-12-01T22:25:17.451621+00:00",
-        "lease_expires_at": "2026-12-02T04:25:17.451621+00:00",
-        "run_id": "46725629155"
       },
       "previous_target_id": "31614882",
       "prepared": {
@@ -375680,5 +375682,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T22:27:34.962032+00:00"
+  "updated_at": "2026-12-01T22:31:17.604010+00:00"
 }
