@@ -179627,7 +179627,7 @@
       "last_plan": {
         "source_id": "34737394",
         "display_name": "High Tension (Haute tension) 1080p CZ Dabing",
-        "planned_at": "2026-12-01T01:07:09.913727+00:00"
+        "planned_at": "2026-12-01T01:07:15.400033+00:00"
       },
       "previous_target_id": "31182365",
       "prepared": {
@@ -356767,11 +356767,23 @@
       }
     },
     "7551": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24113243",
+          "reason": "Request failed for https://sdilej.cz/24113243/bestie-cz-dabing.mkv (HTTP None)",
+          "permanent": false,
+          "attempted_at": "2026-12-01T01:07:19.577674+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24113243",
         "display_name": "Beast (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-01T01:07:10.235572+00:00"
+        "planned_at": "2026-12-01T01:07:15.716931+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "24113243",
+        "requested_at": "2026-12-01T01:07:19.577663+00:00"
       }
     },
     "11677": {
@@ -366465,5 +366477,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:07:10.235587+00:00"
+  "updated_at": "2026-12-01T01:07:19.577678+00:00"
 }
