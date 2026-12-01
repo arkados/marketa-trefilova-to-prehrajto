@@ -366831,17 +366831,19 @@
       }
     },
     "13374": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25840301",
+          "target_video_id": "31610776",
+          "permanent": false,
+          "attempted_at": "2026-12-01T19:51:56.156141+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25840301",
         "display_name": "Shallow Ground SD CZ Dabing",
         "planned_at": "2026-12-01T19:49:54.039856+00:00"
-      },
-      "claim": {
-        "worker_id": "6d4096b3e6054450b8970afe329615a1-shard-0",
-        "claimed_at": "2026-12-01T19:49:54.982959+00:00",
-        "lease_expires_at": "2026-12-02T01:49:54.982959+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31610776",
       "prepared": {
@@ -374445,5 +374447,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:49:58.590053+00:00"
+  "updated_at": "2026-12-01T19:51:56.156158+00:00"
 }
