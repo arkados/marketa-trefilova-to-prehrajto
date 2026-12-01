@@ -365794,17 +365794,19 @@
       }
     },
     "18103": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "20378915",
+          "target_video_id": "31608312",
+          "permanent": false,
+          "attempted_at": "2026-12-01T18:15:20.714620+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "20378915",
         "display_name": "The Final 1080p CZ Dabing",
         "planned_at": "2026-12-01T18:09:03.374576+00:00"
-      },
-      "claim": {
-        "worker_id": "4458443083a94a2dac1e9db3c0e7f89a-shard-0",
-        "claimed_at": "2026-12-01T18:09:04.352562+00:00",
-        "lease_expires_at": "2026-12-02T00:09:04.352562+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31608312",
       "prepared": {
@@ -373648,5 +373650,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:15:07.409909+00:00"
+  "updated_at": "2026-12-01T18:15:20.714634+00:00"
 }
