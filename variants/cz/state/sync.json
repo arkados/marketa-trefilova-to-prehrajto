@@ -358457,17 +358457,19 @@
       }
     },
     "10198": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30699005",
+          "target_video_id": "31587105",
+          "permanent": false,
+          "attempted_at": "2026-12-01T03:26:39.791880+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30699005",
         "display_name": "Sunrise 1080p CZ Dabing",
         "planned_at": "2026-12-01T03:20:37.484709+00:00"
-      },
-      "claim": {
-        "worker_id": "9c48fd4b10ee41b488e88b6c4ef711ed-shard-0",
-        "claimed_at": "2026-12-01T03:20:38.289702+00:00",
-        "lease_expires_at": "2026-12-01T09:20:38.289702+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31587105",
       "prepared": {
@@ -367895,5 +367897,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T03:26:34.084373+00:00"
+  "updated_at": "2026-12-01T03:26:39.791898+00:00"
 }
