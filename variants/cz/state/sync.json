@@ -366590,17 +366590,19 @@
       "attempts": []
     },
     "8087": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26914241",
+          "target_video_id": "31610228",
+          "permanent": false,
+          "attempted_at": "2026-12-01T19:35:40.123398+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26914241",
         "display_name": "House at the End of the Street 1080p CZ Dabing",
         "planned_at": "2026-12-01T19:26:08.693185+00:00"
-      },
-      "claim": {
-        "worker_id": "f38db7d9e8924a3f822137d362a00501-shard-0",
-        "claimed_at": "2026-12-01T19:26:09.613215+00:00",
-        "lease_expires_at": "2026-12-02T01:26:09.613215+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31610228",
       "prepared": {
@@ -374305,5 +374307,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:33:23.143789+00:00"
+  "updated_at": "2026-12-01T19:35:40.123414+00:00"
 }
