@@ -357053,17 +357053,19 @@
       }
     },
     "29160": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33587097",
+          "target_video_id": "31585539",
+          "permanent": false,
+          "attempted_at": "2026-12-01T01:35:05.340196+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33587097",
         "display_name": "Hangman (2015) SD CZ Dabing",
         "planned_at": "2026-12-01T01:31:32.466604+00:00"
-      },
-      "claim": {
-        "worker_id": "58854ce9beb54cc38ff208ecaa385a65-shard-0",
-        "claimed_at": "2026-12-01T01:31:33.203647+00:00",
-        "lease_expires_at": "2026-12-01T07:31:33.203647+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31585539",
       "prepared": {
@@ -366695,5 +366697,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:31:39.356558+00:00"
+  "updated_at": "2026-12-01T01:35:05.340214+00:00"
 }
