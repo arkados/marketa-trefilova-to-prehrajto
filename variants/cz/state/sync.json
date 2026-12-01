@@ -368261,17 +368261,19 @@
       "attempts": []
     },
     "8205": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27699401",
+          "target_video_id": "31614798",
+          "permanent": false,
+          "attempted_at": "2026-12-01T22:26:05.630119+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27699401",
         "display_name": "Terminal 1080p CZ Dabing",
         "planned_at": "2026-12-01T22:22:40.670569+00:00"
-      },
-      "claim": {
-        "worker_id": "208e6662820340fe96668cd443d8cbd8-shard-0",
-        "claimed_at": "2026-12-01T22:22:41.229253+00:00",
-        "lease_expires_at": "2026-12-02T04:22:41.229253+00:00",
-        "run_id": "46725629155"
       },
       "previous_target_id": "31614798",
       "prepared": {
@@ -375640,5 +375642,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T22:25:21.610748+00:00"
+  "updated_at": "2026-12-01T22:26:05.630134+00:00"
 }
