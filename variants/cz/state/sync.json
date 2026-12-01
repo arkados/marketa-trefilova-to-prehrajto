@@ -367439,17 +367439,19 @@
       "attempts": []
     },
     "13306": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32397880",
+          "target_video_id": "31611733",
+          "permanent": false,
+          "attempted_at": "2026-12-01T20:36:26.859829+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32397880",
         "display_name": "Undead 1080p CZ Dabing",
         "planned_at": "2026-12-01T20:29:31.198910+00:00"
-      },
-      "claim": {
-        "worker_id": "d92e1ec716b043958871ad6d74932634-shard-0",
-        "claimed_at": "2026-12-01T20:29:32.150640+00:00",
-        "lease_expires_at": "2026-12-02T02:29:32.150640+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31611733",
       "prepared": {
@@ -374966,5 +374968,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:34:50.506523+00:00"
+  "updated_at": "2026-12-01T20:36:26.859848+00:00"
 }
