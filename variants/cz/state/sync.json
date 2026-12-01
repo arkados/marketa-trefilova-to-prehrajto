@@ -357735,17 +357735,19 @@
       }
     },
     "9726": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33768484",
+          "target_video_id": "31586412",
+          "permanent": false,
+          "attempted_at": "2026-12-01T02:37:54.904549+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33768484",
         "display_name": "Ghoul 1080p CZ Dabing",
         "planned_at": "2026-12-01T02:33:49.484935+00:00"
-      },
-      "claim": {
-        "worker_id": "1bde9b0732e44b6186febe1a02cc7a28-shard-0",
-        "claimed_at": "2026-12-01T02:33:50.275128+00:00",
-        "lease_expires_at": "2026-12-01T08:33:50.275128+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31586412",
       "prepared": {
@@ -367247,5 +367249,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:37:51.285460+00:00"
+  "updated_at": "2026-12-01T02:37:54.904571+00:00"
 }
