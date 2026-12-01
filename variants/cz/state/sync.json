@@ -356138,17 +356138,19 @@
       }
     },
     "25220": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34707007",
+          "target_video_id": "31584524",
+          "permanent": false,
+          "attempted_at": "2026-12-01T00:32:49.675179+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34707007",
         "display_name": "Kicking & Screaming 720p CZ Dabing",
         "planned_at": "2026-12-01T00:26:00.061865+00:00"
-      },
-      "claim": {
-        "worker_id": "279cda2334924a528628ee8edb9ed2c6-shard-0",
-        "claimed_at": "2026-12-01T00:26:00.619386+00:00",
-        "lease_expires_at": "2026-12-01T06:26:00.619386+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31584524",
       "prepared": {
@@ -366011,5 +366013,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T00:30:49.323392+00:00"
+  "updated_at": "2026-12-01T00:32:49.675198+00:00"
 }
