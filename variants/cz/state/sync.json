@@ -366160,17 +366160,19 @@
       }
     },
     "7916": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30692121",
+          "target_video_id": "31609322",
+          "permanent": false,
+          "attempted_at": "2026-12-01T19:05:39.722435+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30692121",
         "display_name": "Spiderhead 4K CZ Dabing",
         "planned_at": "2026-12-01T18:52:45.078693+00:00"
-      },
-      "claim": {
-        "worker_id": "abdf5a36ae1844fcaab90667dbf09c4e-shard-0",
-        "claimed_at": "2026-12-01T18:52:46.035859+00:00",
-        "lease_expires_at": "2026-12-02T00:52:46.035859+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31609322",
       "prepared": {
@@ -374005,5 +374007,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:05:20.703743+00:00"
+  "updated_at": "2026-12-01T19:05:39.722451+00:00"
 }
