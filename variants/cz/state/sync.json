@@ -356602,17 +356602,19 @@
       "attempts": []
     },
     "20380": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33769218",
+          "target_video_id": "31584896",
+          "permanent": false,
+          "attempted_at": "2026-12-01T00:54:26.563106+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33769218",
         "display_name": "Momentum 1080p CZ Dabing",
         "planned_at": "2026-12-01T00:51:27.646027+00:00"
-      },
-      "claim": {
-        "worker_id": "5be559cfb6f142f8a04c1de0321c09cb-shard-0",
-        "claimed_at": "2026-12-01T00:51:28.286343+00:00",
-        "lease_expires_at": "2026-12-01T06:51:28.286343+00:00",
-        "run_id": "46513586385"
       },
       "previous_target_id": "31584896",
       "prepared": {
@@ -366361,5 +366363,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T00:54:07.372697+00:00"
+  "updated_at": "2026-12-01T00:54:26.563123+00:00"
 }
