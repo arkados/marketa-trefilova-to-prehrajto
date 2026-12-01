@@ -364320,17 +364320,19 @@
       "attempts": []
     },
     "12013": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32946935",
+          "target_video_id": "31604602",
+          "permanent": false,
+          "attempted_at": "2026-12-01T16:06:22.479283+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32946935",
         "display_name": "Freejack 1080p CZ Dabing",
         "planned_at": "2026-12-01T16:01:50.123375+00:00"
-      },
-      "claim": {
-        "worker_id": "b92c8c7931914b568440c5a55ed3f8e4-shard-0",
-        "claimed_at": "2026-12-01T16:01:50.661504+00:00",
-        "lease_expires_at": "2026-12-01T22:01:50.661504+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31604602",
       "prepared": {
@@ -372461,5 +372463,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T16:04:12.634259+00:00"
+  "updated_at": "2026-12-01T16:06:22.479302+00:00"
 }
