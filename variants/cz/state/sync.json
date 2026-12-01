@@ -362804,17 +362804,19 @@
       }
     },
     "9590": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34709274",
+          "target_video_id": "31601665",
+          "permanent": false,
+          "attempted_at": "2026-12-01T14:18:54.108397+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34709274",
         "display_name": "Eden (2015) 1080p CZ Dabing",
         "planned_at": "2026-12-01T14:06:39.316954+00:00"
-      },
-      "claim": {
-        "worker_id": "52f7651e30314960a9faf3484102507c-shard-0",
-        "claimed_at": "2026-12-01T14:06:39.860123+00:00",
-        "lease_expires_at": "2026-12-01T20:06:39.860123+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31601665",
       "prepared": {
@@ -371317,5 +371319,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:16:43.723059+00:00"
+  "updated_at": "2026-12-01T14:18:54.108416+00:00"
 }
