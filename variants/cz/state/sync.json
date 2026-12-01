@@ -363422,17 +363422,19 @@
       }
     },
     "11835": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27485744",
+          "target_video_id": "31602923",
+          "permanent": false,
+          "attempted_at": "2026-12-01T14:54:57.458269+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27485744",
         "display_name": "Moon 44 1080p CZ Dabing",
         "planned_at": "2026-12-01T14:51:11.403875+00:00"
-      },
-      "claim": {
-        "worker_id": "f7027bca7fd447788cfc8bc131bdb3e1-shard-0",
-        "claimed_at": "2026-12-01T14:51:11.992217+00:00",
-        "lease_expires_at": "2026-12-01T20:51:11.992217+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31602923",
       "prepared": {
@@ -371711,5 +371713,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:52:55.425602+00:00"
+  "updated_at": "2026-12-01T14:54:57.458288+00:00"
 }
