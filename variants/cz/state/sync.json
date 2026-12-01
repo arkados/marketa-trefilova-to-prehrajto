@@ -357008,17 +357008,19 @@
       }
     },
     "7951": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34533202",
+          "target_video_id": "31585500",
+          "permanent": false,
+          "attempted_at": "2026-12-01T01:39:33.434607+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34533202",
         "display_name": "Breaking In 1080p CZ Dabing",
         "planned_at": "2026-12-01T01:28:05.561164+00:00"
-      },
-      "claim": {
-        "worker_id": "858a0e72ae31427d8157a312ad024d12-shard-0",
-        "claimed_at": "2026-12-01T01:28:06.340080+00:00",
-        "lease_expires_at": "2026-12-01T07:28:06.340080+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31585500",
       "prepared": {
@@ -366775,5 +366777,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:39:18.589661+00:00"
+  "updated_at": "2026-12-01T01:39:33.434624+00:00"
 }
