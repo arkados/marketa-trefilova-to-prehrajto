@@ -363598,17 +363598,19 @@
       }
     },
     "24485": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12387571",
+          "target_video_id": "31603295",
+          "permanent": false,
+          "attempted_at": "2026-12-01T15:08:14.342373+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12387571",
         "display_name": "Epicenter SD CZ Dabing",
         "planned_at": "2026-12-01T15:06:53.608826+00:00"
-      },
-      "claim": {
-        "worker_id": "2f78c82a5ffd42bc936ac286b546aff1-shard-0",
-        "claimed_at": "2026-12-01T15:06:54.147933+00:00",
-        "lease_expires_at": "2026-12-01T21:06:54.147933+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31603295",
       "prepared": {
@@ -371851,5 +371853,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T15:08:09.985981+00:00"
+  "updated_at": "2026-12-01T15:08:14.342392+00:00"
 }
