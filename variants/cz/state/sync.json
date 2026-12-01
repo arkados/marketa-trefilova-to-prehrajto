@@ -362109,17 +362109,19 @@
       }
     },
     "8143": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28610526",
+          "target_video_id": "31600330",
+          "permanent": false,
+          "attempted_at": "2026-12-01T13:29:48.937496+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28610526",
         "display_name": "Marlowe (2022) 1080p CZ Dabing",
         "planned_at": "2026-12-01T13:24:35.186813+00:00"
-      },
-      "claim": {
-        "worker_id": "afc9c36f65d14ecf840b20890fb13196-shard-0",
-        "claimed_at": "2026-12-01T13:24:35.776651+00:00",
-        "lease_expires_at": "2026-12-01T19:24:35.776651+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31600330",
       "prepared": {
@@ -370686,5 +370688,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T13:27:33.294708+00:00"
+  "updated_at": "2026-12-01T13:29:48.937515+00:00"
 }
