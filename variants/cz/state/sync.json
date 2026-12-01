@@ -360833,17 +360833,19 @@
       }
     },
     "7741": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34232143",
+          "target_video_id": "31593659",
+          "permanent": false,
+          "attempted_at": "2026-12-01T09:26:01.406268+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34232143",
         "display_name": "Jennifer's Body 1080p CZ Dabing",
         "planned_at": "2026-12-01T09:19:36.188159+00:00"
-      },
-      "claim": {
-        "worker_id": "494daaa551084a26883b3f24263fd4fd-shard-0",
-        "claimed_at": "2026-12-01T09:19:37.084094+00:00",
-        "lease_expires_at": "2026-12-01T15:19:37.084094+00:00",
-        "run_id": "46610841778"
       },
       "previous_target_id": "31593659",
       "prepared": {
@@ -369689,5 +369691,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T09:22:38.959256+00:00"
+  "updated_at": "2026-12-01T09:26:01.406288+00:00"
 }
