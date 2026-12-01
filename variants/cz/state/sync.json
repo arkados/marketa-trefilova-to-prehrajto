@@ -362573,17 +362573,19 @@
       }
     },
     "12305": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33564797",
+          "target_video_id": "31601385",
+          "permanent": false,
+          "attempted_at": "2026-12-01T13:59:32.474710+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33564797",
         "display_name": "If Lucy Fell 720p CZ Dabing",
         "planned_at": "2026-12-01T13:56:16.640939+00:00"
-      },
-      "claim": {
-        "worker_id": "5f70d3739aff42f884936dbc665458ef-shard-0",
-        "claimed_at": "2026-12-01T13:56:20.046983+00:00",
-        "lease_expires_at": "2026-12-01T19:56:20.046983+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31601385",
       "prepared": {
@@ -371066,5 +371068,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T13:57:17.329323+00:00"
+  "updated_at": "2026-12-01T13:59:32.474729+00:00"
 }
