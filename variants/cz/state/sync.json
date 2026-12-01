@@ -365581,17 +365581,19 @@
       }
     },
     "21905": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35277555",
+          "target_video_id": "31607864",
+          "permanent": false,
+          "attempted_at": "2026-12-01T18:08:51.212886+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35277555",
         "display_name": "Inspector Clouseau 1080p CZ Dabing",
         "planned_at": "2026-12-01T17:50:42.440811+00:00"
-      },
-      "claim": {
-        "worker_id": "35ad5d9361304d6abe70db7f006a1a2b-shard-0",
-        "claimed_at": "2026-12-01T17:50:43.371786+00:00",
-        "lease_expires_at": "2026-12-01T23:50:43.371786+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31607864",
       "prepared": {
@@ -373588,5 +373590,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:06:03.399775+00:00"
+  "updated_at": "2026-12-01T18:08:51.212924+00:00"
 }
