@@ -365699,17 +365699,19 @@
       }
     },
     "32301": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34083806",
+          "target_video_id": "31608139",
+          "permanent": false,
+          "attempted_at": "2026-12-01T18:12:08.336599+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34083806",
         "display_name": "Blackhat (2015) [ID 32301] 1080p CZ Dabing",
         "planned_at": "2026-12-01T18:02:18.176409+00:00"
-      },
-      "claim": {
-        "worker_id": "699ad1816f0f4dff9ba9bb5662910a8d-shard-0",
-        "claimed_at": "2026-12-01T18:02:19.208761+00:00",
-        "lease_expires_at": "2026-12-02T00:02:19.208761+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31608139",
       "prepared": {
@@ -373608,5 +373610,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:09:08.988314+00:00"
+  "updated_at": "2026-12-01T18:12:08.336616+00:00"
 }
