@@ -357784,17 +357784,19 @@
       }
     },
     "22999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33731677",
+          "target_video_id": "31586456",
+          "permanent": false,
+          "attempted_at": "2026-12-01T02:42:58.063985+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33731677",
         "display_name": "Return of the Killer Tomatoes (Return of the Killer Tomatoes!) 1080p CZ Dabing",
         "planned_at": "2026-12-01T02:36:16.729971+00:00"
-      },
-      "claim": {
-        "worker_id": "85990cfa269848548ebfc7529f70f4ce-shard-0",
-        "claimed_at": "2026-12-01T02:36:17.484446+00:00",
-        "lease_expires_at": "2026-12-01T08:36:17.484446+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31586456",
       "prepared": {
@@ -367305,5 +367307,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:42:52.513277+00:00"
+  "updated_at": "2026-12-01T02:42:58.064002+00:00"
 }
