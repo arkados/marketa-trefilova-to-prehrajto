@@ -8,6 +8,7 @@ VARIANTS = ("cz", "en", "en_plain")
 
 def audit_history(root: Path):
     owners = {}
+    urls = {}
     counts = {}
     for lane in VARIANTS:
         data = json.loads((root / f"variants/{lane}/state/sync.json").read_text())
@@ -23,9 +24,21 @@ def audit_history(root: Path):
                 if value:
                     identity = (lane, film_id)
                     target = str(value)
+                    detail = (row.get("upload") or {}).get("detail_url") if isinstance(row.get("upload"), dict) else None
                     if target in owners and owners[target] != identity:
-                        raise ValueError("Target ID belongs to more than one film variant")
-                    owners[target] = identity
+                        # Duplicate catalog entries of one film in the same variant may
+                        # legitimately point at the same already-uploaded target video.
+                        same_video = (
+                            owners[target][0] == lane
+                            and detail
+                            and urls.get(target) == detail
+                        )
+                        if not same_video:
+                            raise ValueError("Target ID belongs to more than one film variant")
+                    else:
+                        owners[target] = identity
+                    if detail:
+                        urls.setdefault(target, detail)
                     stats[key] += 1
             for attempt in row.get("attempts", []):
                 target = attempt.get("target_video_id")
