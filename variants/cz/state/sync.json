@@ -362828,17 +362828,19 @@
       "attempts": []
     },
     "8139": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32237243",
+          "target_video_id": "31601754",
+          "permanent": false,
+          "attempted_at": "2026-12-01T14:15:44.163518+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32237243",
         "display_name": "Baghead (2023) 1080p CZ Dabing",
         "planned_at": "2026-12-01T14:09:33.793810+00:00"
-      },
-      "claim": {
-        "worker_id": "2a3c889644b3416aa9bc609c13ebf2a3-shard-0",
-        "claimed_at": "2026-12-01T14:09:34.347573+00:00",
-        "lease_expires_at": "2026-12-01T20:09:34.347573+00:00",
-        "run_id": "46654120528"
       },
       "previous_target_id": "31601754",
       "prepared": {
@@ -371243,5 +371245,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:12:11.674650+00:00"
+  "updated_at": "2026-12-01T14:15:44.163537+00:00"
 }
