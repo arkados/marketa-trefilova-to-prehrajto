@@ -357293,17 +357293,19 @@
       "attempts": []
     },
     "17279": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12343283",
+          "target_video_id": "31585821",
+          "permanent": false,
+          "attempted_at": "2026-12-01T01:52:15.109305+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12343283",
         "display_name": "Superfly SD CZ Dabing",
         "planned_at": "2026-12-01T01:50:09.828338+00:00"
-      },
-      "claim": {
-        "worker_id": "d11742519c9a4bb6ae4d6a00c1d40be3-shard-0",
-        "claimed_at": "2026-12-01T01:50:11.247865+00:00",
-        "lease_expires_at": "2026-12-01T07:50:11.247865+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31585821",
       "prepared": {
@@ -366875,5 +366877,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:50:16.354553+00:00"
+  "updated_at": "2026-12-01T01:52:15.109321+00:00"
 }
