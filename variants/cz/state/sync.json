@@ -359874,17 +359874,19 @@
       "attempts": []
     },
     "7725": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35064567",
+          "target_video_id": "31588288",
+          "permanent": false,
+          "attempted_at": "2026-12-01T04:52:15.880608+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35064567",
         "display_name": "The Pacifier 1080p CZ Dabing",
         "planned_at": "2026-12-01T04:42:52.446088+00:00"
-      },
-      "claim": {
-        "worker_id": "d429dcb0d06b4074ad64e28d229a5011-shard-0",
-        "claimed_at": "2026-12-01T04:42:53.385912+00:00",
-        "lease_expires_at": "2026-12-01T10:42:53.385912+00:00",
-        "run_id": "46552240215"
       },
       "previous_target_id": "31588288",
       "prepared": {
@@ -369042,5 +369044,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T04:52:07.383812+00:00"
+  "updated_at": "2026-12-01T04:52:15.880633+00:00"
 }
