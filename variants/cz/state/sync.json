@@ -365912,17 +365912,19 @@
       }
     },
     "30290": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32962514",
+          "target_video_id": "31608603",
+          "permanent": false,
+          "attempted_at": "2026-12-01T18:23:39.822522+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32962514",
         "display_name": "The Forbidden Dance 1080p CZ Dabing",
         "planned_at": "2026-12-01T18:18:40.916707+00:00"
-      },
-      "claim": {
-        "worker_id": "3c793edeac364ca3b2438c8d30c50ee7-shard-0",
-        "claimed_at": "2026-12-01T18:18:41.973672+00:00",
-        "lease_expires_at": "2026-12-02T00:18:41.973672+00:00",
-        "run_id": "46702369175"
       },
       "previous_target_id": "31608603",
       "prepared": {
@@ -373745,5 +373747,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:23:30.786442+00:00"
+  "updated_at": "2026-12-01T18:23:39.822540+00:00"
 }
