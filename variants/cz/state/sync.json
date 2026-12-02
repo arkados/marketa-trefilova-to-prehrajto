@@ -378555,17 +378555,19 @@
       }
     },
     "8811": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13264881",
+          "target_video_id": "31652442",
+          "permanent": false,
+          "attempted_at": "2026-12-02T16:59:55.825698+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13264881",
         "display_name": "The Wild SD CZ Dabing",
         "planned_at": "2026-12-02T16:56:10.934441+00:00"
-      },
-      "claim": {
-        "worker_id": "73e43ea013c0453086fa8ef970e9cc34-shard-0",
-        "claimed_at": "2026-12-02T16:56:11.915179+00:00",
-        "lease_expires_at": "2026-12-02T22:56:11.915179+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31652442",
       "prepared": {
@@ -383710,5 +383712,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:56:51.382748+00:00"
+  "updated_at": "2026-12-02T16:59:55.825715+00:00"
 }
