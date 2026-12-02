@@ -376522,17 +376522,19 @@
       }
     },
     "8781": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26325820",
+          "target_video_id": "31637309",
+          "permanent": false,
+          "attempted_at": "2026-12-02T09:28:43.443635+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26325820",
         "display_name": "Hangman (2017) 1080p CZ Dabing",
         "planned_at": "2026-12-02T09:19:38.890209+00:00"
-      },
-      "claim": {
-        "worker_id": "8181b04b7df24bf3b7e31681a2fb79fa-shard-0",
-        "claimed_at": "2026-12-02T09:19:39.928712+00:00",
-        "lease_expires_at": "2026-12-02T15:19:39.928712+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31637309",
       "prepared": {
@@ -382136,5 +382138,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T09:27:44.093225+00:00"
+  "updated_at": "2026-12-02T09:28:43.443655+00:00"
 }
