@@ -381328,17 +381328,19 @@
       }
     },
     "9224": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26956988",
+          "target_video_id": "31661834",
+          "permanent": false,
+          "attempted_at": "2026-12-02T22:09:34.015646+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26956988",
         "display_name": "Wander 1080p CZ Dabing",
         "planned_at": "2026-12-02T21:55:45.970759+00:00"
-      },
-      "claim": {
-        "worker_id": "470fa517f6cc4a5ab390f5bd72725c21-shard-0",
-        "claimed_at": "2026-12-02T21:55:46.971407+00:00",
-        "lease_expires_at": "2026-12-03T03:55:46.971407+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31661834",
       "prepared": {
@@ -385951,5 +385953,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:08:57.924132+00:00"
+  "updated_at": "2026-12-02T22:09:34.015663+00:00"
 }
