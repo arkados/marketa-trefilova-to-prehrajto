@@ -380694,17 +380694,19 @@
       }
     },
     "13211": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35398554",
+          "target_video_id": "31659286",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:52:34.917937+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35398554",
         "display_name": "Absolon SD CZ Dabing",
         "planned_at": "2026-12-02T20:48:02.100677+00:00"
-      },
-      "claim": {
-        "worker_id": "58d5a60486ee40f480f8a215e7738f4e-shard-0",
-        "claimed_at": "2026-12-02T20:48:03.559065+00:00",
-        "lease_expires_at": "2026-12-03T02:48:03.559065+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31659286",
       "prepared": {
@@ -385391,5 +385393,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:49:33.237783+00:00"
+  "updated_at": "2026-12-02T20:52:34.917953+00:00"
 }
