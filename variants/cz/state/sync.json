@@ -380365,17 +380365,19 @@
       "attempts": []
     },
     "8963": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "7508203",
+          "target_video_id": "31658326",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:22:27.274235+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "7508203",
         "display_name": "Everly 1080p CZ Dabing",
         "planned_at": "2026-12-02T20:18:15.021067+00:00"
-      },
-      "claim": {
-        "worker_id": "349231c8bea640119f92232e10b6a02b-shard-0",
-        "claimed_at": "2026-12-02T20:18:22.010537+00:00",
-        "lease_expires_at": "2026-12-03T02:18:22.010537+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31658326",
       "prepared": {
@@ -385151,5 +385153,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:21:38.770445+00:00"
+  "updated_at": "2026-12-02T20:22:27.274251+00:00"
 }
