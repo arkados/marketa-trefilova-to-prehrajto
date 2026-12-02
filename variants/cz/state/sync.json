@@ -378219,17 +378219,19 @@
       }
     },
     "8394": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32025733",
+          "target_video_id": "31650111",
+          "permanent": false,
+          "attempted_at": "2026-12-02T16:11:33.191030+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32025733",
         "display_name": "Legion 1080p CZ Dabing",
         "planned_at": "2026-12-02T15:53:28.948178+00:00"
-      },
-      "claim": {
-        "worker_id": "c969b99b4b4d4b43a2924080e414a4a4-shard-0",
-        "claimed_at": "2026-12-02T15:53:33.107038+00:00",
-        "lease_expires_at": "2026-12-02T21:53:33.107038+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31650111",
       "prepared": {
@@ -383473,5 +383475,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:05:18.633028+00:00"
+  "updated_at": "2026-12-02T16:11:33.191046+00:00"
 }
