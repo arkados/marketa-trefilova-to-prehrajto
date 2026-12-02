@@ -377803,17 +377803,19 @@
       }
     },
     "22900": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34172943",
+          "target_video_id": "31645766",
+          "permanent": false,
+          "attempted_at": "2026-12-02T14:10:06.287853+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34172943",
         "display_name": "American Ninja 2: The Confrontation 1080p CZ Dabing",
         "planned_at": "2026-12-02T13:56:46.112138+00:00"
-      },
-      "claim": {
-        "worker_id": "5ec220d2429441c49ca58d4eeb4bbabd-shard-0",
-        "claimed_at": "2026-12-02T13:56:46.674616+00:00",
-        "lease_expires_at": "2026-12-02T19:56:46.674616+00:00",
-        "run_id": "46857472021"
       },
       "previous_target_id": "31645766",
       "prepared": {
@@ -383133,5 +383135,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T14:02:32.462795+00:00"
+  "updated_at": "2026-12-02T14:10:06.287874+00:00"
 }
