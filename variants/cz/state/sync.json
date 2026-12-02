@@ -377114,17 +377114,19 @@
       }
     },
     "27541": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35010791",
+          "target_video_id": "31641289",
+          "permanent": false,
+          "attempted_at": "2026-12-02T11:31:06.228085+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35010791",
         "display_name": "Quarantine 2: Terminal 1080p CZ Dabing",
         "planned_at": "2026-12-02T11:14:39.299558+00:00"
-      },
-      "claim": {
-        "worker_id": "f39683cac4c04a70a889b7ccb0ee4bac-shard-0",
-        "claimed_at": "2026-12-02T11:14:40.110551+00:00",
-        "lease_expires_at": "2026-12-02T17:14:40.110551+00:00",
-        "run_id": "46857472021"
       },
       "previous_target_id": "31641289",
       "prepared": {
@@ -382596,5 +382598,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T11:28:05.264656+00:00"
+  "updated_at": "2026-12-02T11:31:06.228105+00:00"
 }
