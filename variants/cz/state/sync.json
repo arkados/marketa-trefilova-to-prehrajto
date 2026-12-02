@@ -380185,17 +380185,19 @@
       }
     },
     "25027": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "21849039",
+          "target_video_id": "31657652",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:05:57.573588+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21849039",
         "display_name": "Atlantis: Milo's Return 1080p CZ Dabing",
         "planned_at": "2026-12-02T19:57:31.478504+00:00"
-      },
-      "claim": {
-        "worker_id": "3b71be38683c445fa5a96643b75d0674-shard-0",
-        "claimed_at": "2026-12-02T19:57:32.712348+00:00",
-        "lease_expires_at": "2026-12-03T01:57:32.712348+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31657652",
       "prepared": {
@@ -384978,5 +384980,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:03:05.340276+00:00"
+  "updated_at": "2026-12-02T20:05:57.573604+00:00"
 }
