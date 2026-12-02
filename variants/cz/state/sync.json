@@ -379509,17 +379509,19 @@
       }
     },
     "12381": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31261558",
+          "target_video_id": "31654652",
+          "permanent": false,
+          "attempted_at": "2026-12-02T18:34:17.913111+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31261558",
         "display_name": "Kull the Conqueror 1080p CZ Dabing",
         "planned_at": "2026-12-02T18:26:32.133520+00:00"
-      },
-      "claim": {
-        "worker_id": "d9c6e6db0d9c4afd84a2ce2506467cf0-shard-0",
-        "claimed_at": "2026-12-02T18:26:37.381601+00:00",
-        "lease_expires_at": "2026-12-03T00:26:37.381601+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31654652",
       "prepared": {
@@ -384448,5 +384450,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:29:17.779010+00:00"
+  "updated_at": "2026-12-02T18:34:17.913127+00:00"
 }
