@@ -380525,17 +380525,19 @@
       "attempts": []
     },
     "8626": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "17501110",
+          "target_video_id": "31658653",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:29:39.732009+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "17501110",
         "display_name": "The Medallion SD CZ Dabing",
         "planned_at": "2026-12-02T20:27:44.983475+00:00"
-      },
-      "claim": {
-        "worker_id": "da052cab8a99468eb7f72450d5a824d9-shard-0",
-        "claimed_at": "2026-12-02T20:27:46.720984+00:00",
-        "lease_expires_at": "2026-12-03T02:27:46.720984+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31658653",
       "prepared": {
@@ -385231,5 +385233,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:27:51.233811+00:00"
+  "updated_at": "2026-12-02T20:29:39.732025+00:00"
 }
