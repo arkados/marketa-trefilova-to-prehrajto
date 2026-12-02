@@ -375720,17 +375720,19 @@
       "attempts": []
     },
     "8390": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29280663",
+          "target_video_id": "31634330",
+          "permanent": false,
+          "attempted_at": "2026-12-02T07:54:04.003158+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29280663",
         "display_name": "Spy Hard 1080p CZ Dabing",
         "planned_at": "2026-12-02T07:44:28.610138+00:00"
-      },
-      "claim": {
-        "worker_id": "61b221dde5ee497e8f6c8b73248e3454-shard-0",
-        "claimed_at": "2026-12-02T07:44:29.434334+00:00",
-        "lease_expires_at": "2026-12-02T13:44:29.434334+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31634330",
       "prepared": {
@@ -381422,5 +381424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T07:44:33.635732+00:00"
+  "updated_at": "2026-12-02T07:54:04.003179+00:00"
 }
