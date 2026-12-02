@@ -380210,17 +380210,19 @@
       }
     },
     "16923": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11867068",
+          "target_video_id": "31657864",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:19:32.630910+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11867068",
         "display_name": "First Kill 1080p CZ Dabing",
         "planned_at": "2026-12-02T20:02:58.753352+00:00"
-      },
-      "claim": {
-        "worker_id": "fd08d08db3b945308ce3d0105aa884e6-shard-0",
-        "claimed_at": "2026-12-02T20:02:59.800118+00:00",
-        "lease_expires_at": "2026-12-03T02:02:59.800118+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31657864",
       "prepared": {
@@ -385111,5 +385113,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:18:42.536154+00:00"
+  "updated_at": "2026-12-02T20:19:32.630925+00:00"
 }
