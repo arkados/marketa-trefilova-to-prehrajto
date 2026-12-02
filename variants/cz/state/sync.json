@@ -373584,17 +373584,19 @@
       }
     },
     "35784": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32941070",
+          "target_video_id": "31630154",
+          "permanent": false,
+          "attempted_at": "2026-12-02T05:24:29.982245+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32941070",
         "display_name": "Behemoth 1080p CZ Dabing",
         "planned_at": "2026-12-02T05:22:02.926071+00:00"
-      },
-      "claim": {
-        "worker_id": "6cbb78c416a040e9a0cb83ed6b6ea9e0-shard-0",
-        "claimed_at": "2026-12-02T05:22:03.782073+00:00",
-        "lease_expires_at": "2026-12-02T11:22:03.782073+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31630154",
       "prepared": {
@@ -379812,5 +379814,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:24:24.313512+00:00"
+  "updated_at": "2026-12-02T05:24:29.982265+00:00"
 }
