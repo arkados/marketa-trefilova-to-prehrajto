@@ -370999,17 +370999,19 @@
       "attempts": []
     },
     "24629": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25036462",
+          "target_video_id": "31625516",
+          "permanent": false,
+          "attempted_at": "2026-12-02T02:46:40.969765+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25036462",
         "display_name": "Serving Sara SD CZ Dabing",
         "planned_at": "2026-12-02T02:45:25.957333+00:00"
-      },
-      "claim": {
-        "worker_id": "e5ae52bccb394ae3b23678bde3310d3b-shard-0",
-        "claimed_at": "2026-12-02T02:45:26.694908+00:00",
-        "lease_expires_at": "2026-12-02T08:45:26.694908+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31625516",
       "prepared": {
@@ -377748,5 +377750,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T02:45:50.477006+00:00"
+  "updated_at": "2026-12-02T02:46:40.969782+00:00"
 }
