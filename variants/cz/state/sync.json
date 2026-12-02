@@ -382444,17 +382444,19 @@
       }
     },
     "8800": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "15516731",
+          "target_video_id": "31663731",
+          "permanent": false,
+          "attempted_at": "2026-12-02T23:32:13.319391+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "15516731",
         "display_name": "Conan the Barbarian (2011) 1080p CZ Dabing",
         "planned_at": "2026-12-02T23:23:39.739983+00:00"
-      },
-      "claim": {
-        "worker_id": "36a40822f2184a588b2bdd67788339a1-shard-0",
-        "claimed_at": "2026-12-02T23:23:40.632843+00:00",
-        "lease_expires_at": "2026-12-03T05:23:40.632843+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31663731",
       "prepared": {
@@ -386900,5 +386902,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:31:12.522910+00:00"
+  "updated_at": "2026-12-02T23:32:13.319415+00:00"
 }
