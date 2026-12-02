@@ -379057,17 +379057,19 @@
       }
     },
     "19453": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32084109",
+          "target_video_id": "31653740",
+          "permanent": false,
+          "attempted_at": "2026-12-02T18:08:37.882487+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32084109",
         "display_name": "Down 1080p CZ Dabing",
         "planned_at": "2026-12-02T18:05:31.550494+00:00"
-      },
-      "claim": {
-        "worker_id": "516715b417cf451282d2c5212fcb30a0-shard-0",
-        "claimed_at": "2026-12-02T18:05:32.480914+00:00",
-        "lease_expires_at": "2026-12-03T00:05:32.480914+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31653740",
       "prepared": {
@@ -384084,5 +384086,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:05:38.635848+00:00"
+  "updated_at": "2026-12-02T18:08:37.882503+00:00"
 }
