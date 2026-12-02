@@ -380501,17 +380501,19 @@
       }
     },
     "8981": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28190051",
+          "target_video_id": "31658600",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:31:29.697341+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28190051",
         "display_name": "Free Willy 2: The Adventure Home 720p CZ Dabing",
         "planned_at": "2026-12-02T20:25:52.290462+00:00"
-      },
-      "claim": {
-        "worker_id": "bf40f6c3de9c4d3193031f83a8eb1a71-shard-0",
-        "claimed_at": "2026-12-02T20:25:53.262074+00:00",
-        "lease_expires_at": "2026-12-03T02:25:53.262074+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31658600",
       "prepared": {
@@ -385251,5 +385253,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:30:01.557109+00:00"
+  "updated_at": "2026-12-02T20:31:29.697358+00:00"
 }
