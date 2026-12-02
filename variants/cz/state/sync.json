@@ -375644,17 +375644,19 @@
       }
     },
     "24960": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "24558001",
+          "target_video_id": "31633976",
+          "permanent": false,
+          "attempted_at": "2026-12-02T07:41:07.902661+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24558001",
         "display_name": "Gacy 1080p CZ Dabing",
         "planned_at": "2026-12-02T07:31:39.790861+00:00"
-      },
-      "claim": {
-        "worker_id": "1492f8531d3c41fc95542fc725a16fd4-shard-0",
-        "claimed_at": "2026-12-02T07:31:40.632158+00:00",
-        "lease_expires_at": "2026-12-02T13:31:40.632158+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31633976",
       "prepared": {
@@ -381382,5 +381384,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T07:35:03.142475+00:00"
+  "updated_at": "2026-12-02T07:41:07.902682+00:00"
 }
