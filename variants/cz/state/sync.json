@@ -379414,17 +379414,19 @@
       "attempts": []
     },
     "17799": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "2982088",
+          "target_video_id": "31654545",
+          "permanent": false,
+          "attempted_at": "2026-12-02T18:25:27.240521+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "2982088",
         "display_name": "The Three Stooges SD CZ Dabing",
         "planned_at": "2026-12-02T18:24:02.531131+00:00"
-      },
-      "claim": {
-        "worker_id": "1955b9ad26024d259e4d21b6ade05835-shard-0",
-        "claimed_at": "2026-12-02T18:24:03.601044+00:00",
-        "lease_expires_at": "2026-12-03T00:24:03.601044+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31654545",
       "prepared": {
@@ -384384,5 +384386,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:24:59.094755+00:00"
+  "updated_at": "2026-12-02T18:25:27.240541+00:00"
 }
