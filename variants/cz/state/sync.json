@@ -371888,17 +371888,19 @@
       "attempts": []
     },
     "11546": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31146036",
+          "target_video_id": "31627204",
+          "permanent": false,
+          "attempted_at": "2026-12-02T03:46:08.817999+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31146036",
         "display_name": "Sheena 1080p CZ Dabing",
         "planned_at": "2026-12-02T03:43:28.585266+00:00"
-      },
-      "claim": {
-        "worker_id": "216f9f65024c48af8cbbebdf07cc4512-shard-0",
-        "claimed_at": "2026-12-02T03:43:29.404284+00:00",
-        "lease_expires_at": "2026-12-02T09:43:29.404284+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31627204",
       "prepared": {
@@ -378448,5 +378450,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T03:45:12.729513+00:00"
+  "updated_at": "2026-12-02T03:46:08.818018+00:00"
 }
