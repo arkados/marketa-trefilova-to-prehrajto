@@ -372844,17 +372844,19 @@
       "attempts": []
     },
     "26702": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26398555",
+          "target_video_id": "31628713",
+          "permanent": false,
+          "attempted_at": "2026-12-02T04:37:19.970302+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26398555",
         "display_name": "The Thaw 720p CZ Dabing",
         "planned_at": "2026-12-02T04:34:23.532524+00:00"
-      },
-      "claim": {
-        "worker_id": "a238492d1a524e6b93cb72e34d8c129f-shard-0",
-        "claimed_at": "2026-12-02T04:34:24.430910+00:00",
-        "lease_expires_at": "2026-12-02T10:34:24.430910+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31628713",
       "prepared": {
@@ -379225,5 +379227,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T04:37:16.451661+00:00"
+  "updated_at": "2026-12-02T04:37:19.970320+00:00"
 }
