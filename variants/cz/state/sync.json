@@ -381518,17 +381518,19 @@
       }
     },
     "24507": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34705896",
+          "target_video_id": "31662297",
+          "permanent": false,
+          "attempted_at": "2026-12-02T22:15:13.397573+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34705896",
         "display_name": "Cats & Dogs 1080p CZ Dabing",
         "planned_at": "2026-12-02T22:11:32.304485+00:00"
-      },
-      "claim": {
-        "worker_id": "4d124bcc4a6c4f97bf0c80d1dbbeda59-shard-0",
-        "claimed_at": "2026-12-02T22:11:33.361873+00:00",
-        "lease_expires_at": "2026-12-03T04:11:33.361873+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31662297",
       "prepared": {
@@ -386053,5 +386055,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:15:07.806918+00:00"
+  "updated_at": "2026-12-02T22:15:13.397592+00:00"
 }
