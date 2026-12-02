@@ -374334,17 +374334,19 @@
       }
     },
     "21111": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34699347",
+          "target_video_id": "31631372",
+          "permanent": false,
+          "attempted_at": "2026-12-02T06:07:45.532461+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34699347",
         "display_name": "Air Buddies 1080p CZ Dabing",
         "planned_at": "2026-12-02T06:05:28.044449+00:00"
-      },
-      "claim": {
-        "worker_id": "9872062151c243479988e829ce277b8b-shard-0",
-        "claimed_at": "2026-12-02T06:05:28.952103+00:00",
-        "lease_expires_at": "2026-12-02T12:05:28.952103+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31631372",
       "prepared": {
@@ -380375,5 +380377,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:07:36.981138+00:00"
+  "updated_at": "2026-12-02T06:07:45.532480+00:00"
 }
