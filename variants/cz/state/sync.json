@@ -376001,17 +376001,19 @@
       }
     },
     "16459": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11772773",
+          "target_video_id": "31635569",
+          "permanent": false,
+          "attempted_at": "2026-12-02T08:28:56.124131+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11772773",
         "display_name": "Stratton 1080p CZ Dabing",
         "planned_at": "2026-12-02T08:20:30.660600+00:00"
-      },
-      "claim": {
-        "worker_id": "26502cbfb2ad46a3ae3fa7e98c65b953-shard-0",
-        "claimed_at": "2026-12-02T08:20:31.528754+00:00",
-        "lease_expires_at": "2026-12-02T14:20:31.528754+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31635569",
       "prepared": {
@@ -381722,5 +381724,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T08:27:08.544787+00:00"
+  "updated_at": "2026-12-02T08:28:56.124152+00:00"
 }
