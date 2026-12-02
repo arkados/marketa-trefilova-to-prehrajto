@@ -377445,17 +377445,19 @@
       }
     },
     "12427": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33543821",
+          "target_video_id": "31642866",
+          "permanent": false,
+          "attempted_at": "2026-12-02T12:55:42.896240+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33543821",
         "display_name": "Lost in Space 4K CZ Dabing",
         "planned_at": "2026-12-02T12:18:38.805766+00:00"
-      },
-      "claim": {
-        "worker_id": "2ee3496373674cabab50b51bb91aed2e-shard-0",
-        "claimed_at": "2026-12-02T12:18:39.372258+00:00",
-        "lease_expires_at": "2026-12-02T18:18:39.372258+00:00",
-        "run_id": "46857472021"
       },
       "previous_target_id": "31642866",
       "prepared": {
@@ -382893,5 +382895,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T12:48:30.539052+00:00"
+  "updated_at": "2026-12-02T12:55:42.896258+00:00"
 }
