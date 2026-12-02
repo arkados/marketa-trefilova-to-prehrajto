@@ -133419,7 +133419,7 @@
       "last_plan": {
         "source_id": "31712414",
         "display_name": "O svatební krajce SD CZ Dabing",
-        "planned_at": "2026-12-02T06:14:24.215237+00:00"
+        "planned_at": "2026-12-02T06:14:31.207034+00:00"
       },
       "previous_target_id": "30987222",
       "prepared": {
@@ -374617,17 +374617,23 @@
       }
     },
     "8250": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823757",
+          "reason": "Source detail has no authenticated download link; source_id=33823757",
+          "permanent": false,
+          "attempted_at": "2026-12-02T06:14:31.628664+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33823757",
         "display_name": "Twilight 4K CZ Dabing",
         "planned_at": "2026-12-02T06:14:24.733726+00:00"
       },
-      "claim": {
-        "worker_id": "8e0695e431da4b5aa628cc593c4963fa-shard-0",
-        "claimed_at": "2026-12-02T06:14:25.565641+00:00",
-        "lease_expires_at": "2026-12-02T12:14:25.565641+00:00",
-        "run_id": "46820703379"
+      "source_repair_requested": {
+        "source_id": "33823757",
+        "requested_at": "2026-12-02T06:14:31.628640+00:00"
       }
     },
     "8379": {
@@ -380570,5 +380576,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:14:26.545568+00:00"
+  "updated_at": "2026-12-02T06:14:31.628672+00:00"
 }
