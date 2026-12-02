@@ -380432,17 +380432,19 @@
       }
     },
     "27395": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25092550",
+          "target_video_id": "31658437",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:23:46.176455+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25092550",
         "display_name": "Airline Disaster SD CZ Dabing",
         "planned_at": "2026-12-02T20:21:32.993460+00:00"
-      },
-      "claim": {
-        "worker_id": "b68567ea34f04a9e923f5a15a5c5bee2-shard-0",
-        "claimed_at": "2026-12-02T20:21:34.004769+00:00",
-        "lease_expires_at": "2026-12-03T02:21:34.004769+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31658437",
       "prepared": {
@@ -385171,5 +385173,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:22:46.394171+00:00"
+  "updated_at": "2026-12-02T20:23:46.176476+00:00"
 }
