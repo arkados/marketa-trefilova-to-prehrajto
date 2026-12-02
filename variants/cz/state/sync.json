@@ -371582,17 +371582,19 @@
       "attempts": []
     },
     "8764": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25232597",
+          "target_video_id": "31626770",
+          "permanent": false,
+          "attempted_at": "2026-12-02T03:29:46.956601+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25232597",
         "display_name": "Action Point 1080p CZ Dabing",
         "planned_at": "2026-12-02T03:26:45.795373+00:00"
-      },
-      "claim": {
-        "worker_id": "6da22255da074b4498e656a106256159-shard-0",
-        "claimed_at": "2026-12-02T03:26:46.642241+00:00",
-        "lease_expires_at": "2026-12-02T09:26:46.642241+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31626770",
       "prepared": {
@@ -378228,5 +378230,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T03:28:55.479935+00:00"
+  "updated_at": "2026-12-02T03:29:46.956618+00:00"
 }
