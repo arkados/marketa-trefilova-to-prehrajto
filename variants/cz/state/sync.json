@@ -373133,17 +373133,19 @@
       }
     },
     "25678": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31003912",
+          "target_video_id": "31629355",
+          "permanent": false,
+          "attempted_at": "2026-12-02T04:56:26.792181+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31003912",
         "display_name": "The Smurfs 1080p CZ Dabing",
         "planned_at": "2026-12-02T04:52:23.697997+00:00"
-      },
-      "claim": {
-        "worker_id": "2a7cfa16daf54b8e9d01d0cd30bd4f0e-shard-0",
-        "claimed_at": "2026-12-02T04:52:24.896022+00:00",
-        "lease_expires_at": "2026-12-02T10:52:24.896022+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31629355",
       "prepared": {
@@ -379425,5 +379427,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T04:55:33.714325+00:00"
+  "updated_at": "2026-12-02T04:56:26.792198+00:00"
 }
