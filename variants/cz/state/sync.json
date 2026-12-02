@@ -374840,17 +374840,19 @@
       "attempts": []
     },
     "16660": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26150617",
+          "target_video_id": "31631954",
+          "permanent": false,
+          "attempted_at": "2026-12-02T06:27:21.611010+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26150617",
         "display_name": "Slice 720p CZ Dabing",
         "planned_at": "2026-12-02T06:24:59.378656+00:00"
-      },
-      "claim": {
-        "worker_id": "4d376f4b4f3642a199c9a213c10ac41a-shard-0",
-        "claimed_at": "2026-12-02T06:25:00.248047+00:00",
-        "lease_expires_at": "2026-12-02T12:25:00.248047+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31631954",
       "prepared": {
@@ -380752,5 +380754,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:25:04.840953+00:00"
+  "updated_at": "2026-12-02T06:27:21.611031+00:00"
 }
