@@ -379744,17 +379744,19 @@
       }
     },
     "18787": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28200156",
+          "target_video_id": "31655382",
+          "permanent": false,
+          "attempted_at": "2026-12-02T18:52:38.698061+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28200156",
         "display_name": "The Runner 1080p CZ Dabing",
         "planned_at": "2026-12-02T18:45:31.629377+00:00"
-      },
-      "claim": {
-        "worker_id": "f84398b5acef4c49ab09f99091763869-shard-0",
-        "claimed_at": "2026-12-02T18:45:32.529847+00:00",
-        "lease_expires_at": "2026-12-03T00:45:32.529847+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31655382",
       "prepared": {
@@ -384624,5 +384626,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:48:50.277870+00:00"
+  "updated_at": "2026-12-02T18:52:38.698076+00:00"
 }
