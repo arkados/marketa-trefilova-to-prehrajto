@@ -378370,17 +378370,19 @@
       }
     },
     "8385": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31773884",
+          "target_video_id": "31651221",
+          "permanent": false,
+          "attempted_at": "2026-12-02T16:38:23.715027+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31773884",
         "display_name": "Emilia Pérez 1080p CZ Dabing",
         "planned_at": "2026-12-02T16:24:04.843695+00:00"
-      },
-      "claim": {
-        "worker_id": "5dfc2525c5b44e25af4fcc469654d0a4-shard-0",
-        "claimed_at": "2026-12-02T16:24:05.747244+00:00",
-        "lease_expires_at": "2026-12-02T22:24:05.747244+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31651221",
       "prepared": {
@@ -383553,5 +383555,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:28:18.044166+00:00"
+  "updated_at": "2026-12-02T16:38:23.715044+00:00"
 }
