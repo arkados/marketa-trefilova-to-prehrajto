@@ -380457,17 +380457,19 @@
       }
     },
     "9540": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25814606",
+          "target_video_id": "31658477",
+          "permanent": false,
+          "attempted_at": "2026-12-02T20:27:28.878919+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25814606",
         "display_name": "Grand Isle 1080p CZ Dabing",
         "planned_at": "2026-12-02T20:22:40.627602+00:00"
-      },
-      "claim": {
-        "worker_id": "dce44c79762d4b0ab0b534988d30aed2-shard-0",
-        "claimed_at": "2026-12-02T20:22:41.569667+00:00",
-        "lease_expires_at": "2026-12-03T02:22:41.569667+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31658477",
       "prepared": {
@@ -385211,5 +385213,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:25:57.908633+00:00"
+  "updated_at": "2026-12-02T20:27:28.878936+00:00"
 }
