@@ -373642,17 +373642,19 @@
       }
     },
     "8254": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34488819",
+          "target_video_id": "31630196",
+          "permanent": false,
+          "attempted_at": "2026-12-02T05:25:03.896447+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34488819",
         "display_name": "Geostorm 1080p CZ Dabing",
         "planned_at": "2026-12-02T05:23:09.011956+00:00"
-      },
-      "claim": {
-        "worker_id": "f74b7215834845ea8d1b1dcb94726e0e-shard-0",
-        "claimed_at": "2026-12-02T05:23:09.835148+00:00",
-        "lease_expires_at": "2026-12-02T11:23:09.835148+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31630196",
       "prepared": {
@@ -379845,5 +379847,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:24:51.754929+00:00"
+  "updated_at": "2026-12-02T05:25:03.896464+00:00"
 }
