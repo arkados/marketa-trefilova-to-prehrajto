@@ -382755,17 +382755,19 @@
       }
     },
     "8813": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29451441",
+          "target_video_id": "31664170",
+          "permanent": false,
+          "attempted_at": "2026-12-02T23:57:37.176264+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29451441",
         "display_name": "The 5th Wave 1080p CZ Dabing",
         "planned_at": "2026-12-02T23:47:50.412272+00:00"
-      },
-      "claim": {
-        "worker_id": "b5807632763e4a57b39600231fa2bd51-shard-0",
-        "claimed_at": "2026-12-02T23:47:55.126204+00:00",
-        "lease_expires_at": "2026-12-03T05:47:55.126204+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31664170",
       "prepared": {
@@ -387114,5 +387116,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:57:16.924626+00:00"
+  "updated_at": "2026-12-02T23:57:37.176283+00:00"
 }
