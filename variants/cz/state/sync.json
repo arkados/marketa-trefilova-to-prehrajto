@@ -372769,17 +372769,19 @@
       }
     },
     "9448": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34670412",
+          "target_video_id": "31628508",
+          "permanent": false,
+          "attempted_at": "2026-12-02T04:32:14.272055+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34670412",
         "display_name": "The Twits 1080p CZ Dabing",
         "planned_at": "2026-12-02T04:27:27.214048+00:00"
-      },
-      "claim": {
-        "worker_id": "fe2efe21809641bca217a2f7d4efb730-shard-0",
-        "claimed_at": "2026-12-02T04:27:28.030727+00:00",
-        "lease_expires_at": "2026-12-02T10:27:28.030727+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31628508",
       "prepared": {
@@ -379125,5 +379127,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T04:28:16.936727+00:00"
+  "updated_at": "2026-12-02T04:32:14.272073+00:00"
 }
