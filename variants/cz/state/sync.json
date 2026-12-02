@@ -382109,17 +382109,19 @@
       }
     },
     "8852": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34355734",
+          "target_video_id": "31663187",
+          "permanent": false,
+          "attempted_at": "2026-12-02T23:06:19.648120+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34355734",
         "display_name": "G20 4K CZ Dabing",
         "planned_at": "2026-12-02T22:59:55.806688+00:00"
-      },
-      "claim": {
-        "worker_id": "dab8157fd97a4ac980d03dcb2796eb78-shard-0",
-        "claimed_at": "2026-12-02T22:59:57.142200+00:00",
-        "lease_expires_at": "2026-12-03T04:59:57.142200+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31663187",
       "prepared": {
@@ -386565,5 +386567,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:04:11.131952+00:00"
+  "updated_at": "2026-12-02T23:06:19.648138+00:00"
 }
