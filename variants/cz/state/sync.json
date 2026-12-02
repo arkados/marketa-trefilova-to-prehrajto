@@ -379486,17 +379486,19 @@
       "attempts": []
     },
     "9241": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13284189",
+          "target_video_id": "31654614",
+          "permanent": false,
+          "attempted_at": "2026-12-02T18:29:13.086595+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13284189",
         "display_name": "Lucy in the Sky 1080p CZ Dabing",
         "planned_at": "2026-12-02T18:25:40.427234+00:00"
-      },
-      "claim": {
-        "worker_id": "00a6c23eb92d4a9b8e98801399fac00b-shard-0",
-        "claimed_at": "2026-12-02T18:25:41.421709+00:00",
-        "lease_expires_at": "2026-12-03T00:25:41.421709+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31654614",
       "prepared": {
@@ -384444,5 +384446,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:26:54.891667+00:00"
+  "updated_at": "2026-12-02T18:29:13.086612+00:00"
 }
