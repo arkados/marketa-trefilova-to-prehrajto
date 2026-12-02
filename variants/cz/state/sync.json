@@ -370718,17 +370718,19 @@
       }
     },
     "18782": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "6117536",
+          "target_video_id": "31625055",
+          "permanent": false,
+          "attempted_at": "2026-12-02T02:48:46.010291+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "6117536",
         "display_name": "Misconduct 1080p CZ Dabing",
         "planned_at": "2026-12-02T02:26:53.642568+00:00"
-      },
-      "claim": {
-        "worker_id": "79cf184c9d5048209f48b1b7ae92ecf4-shard-0",
-        "claimed_at": "2026-12-02T02:26:54.466317+00:00",
-        "lease_expires_at": "2026-12-02T08:26:54.466317+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31625055",
       "prepared": {
@@ -377768,5 +377770,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T02:46:56.435569+00:00"
+  "updated_at": "2026-12-02T02:48:46.010306+00:00"
 }
