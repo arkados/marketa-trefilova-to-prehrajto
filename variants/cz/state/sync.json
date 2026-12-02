@@ -373407,17 +373407,19 @@
       }
     },
     "18384": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31770234",
+          "target_video_id": "31629865",
+          "permanent": false,
+          "attempted_at": "2026-12-02T05:13:46.547433+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31770234",
         "display_name": "Swelter 1080p CZ Dabing",
         "planned_at": "2026-12-02T05:11:46.283848+00:00"
-      },
-      "claim": {
-        "worker_id": "cf491f099c4f4e46bf7b47d1a5a752df-shard-0",
-        "claimed_at": "2026-12-02T05:11:47.159421+00:00",
-        "lease_expires_at": "2026-12-02T11:11:47.159421+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31629865",
       "prepared": {
@@ -379625,5 +379627,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:11:50.814502+00:00"
+  "updated_at": "2026-12-02T05:13:46.547449+00:00"
 }
