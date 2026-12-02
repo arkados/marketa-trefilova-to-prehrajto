@@ -375404,17 +375404,19 @@
       }
     },
     "30220": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33395079",
+          "target_video_id": "31633086",
+          "permanent": false,
+          "attempted_at": "2026-12-02T07:54:37.608291+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33395079",
         "display_name": "Nemesis 2: Nebula 1080p CZ Dabing",
         "planned_at": "2026-12-02T07:02:57.550440+00:00"
-      },
-      "claim": {
-        "worker_id": "3df5badd627c4669ab8e95fa8369bfb5-shard-0",
-        "claimed_at": "2026-12-02T07:02:58.402230+00:00",
-        "lease_expires_at": "2026-12-02T13:02:58.402230+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31633086",
       "prepared": {
@@ -381442,5 +381444,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T07:54:20.930156+00:00"
+  "updated_at": "2026-12-02T07:54:37.608311+00:00"
 }
