@@ -373363,17 +373363,19 @@
       }
     },
     "9002": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32910442",
+          "target_video_id": "31629797",
+          "permanent": false,
+          "attempted_at": "2026-12-02T05:11:35.106226+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32910442",
         "display_name": "A Sacrifice 1080p CZ Dabing",
         "planned_at": "2026-12-02T05:08:39.569040+00:00"
-      },
-      "claim": {
-        "worker_id": "deaec52ffde34bbdb1ba8e046ea4bf00-shard-0",
-        "claimed_at": "2026-12-02T05:08:40.552197+00:00",
-        "lease_expires_at": "2026-12-02T11:08:40.552197+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31629797",
       "prepared": {
@@ -379605,5 +379607,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:10:05.280371+00:00"
+  "updated_at": "2026-12-02T05:11:35.106242+00:00"
 }
