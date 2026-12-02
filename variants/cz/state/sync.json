@@ -374183,17 +374183,19 @@
       }
     },
     "8755": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12249547",
+          "target_video_id": "31631223",
+          "permanent": false,
+          "attempted_at": "2026-12-02T06:01:46.874652+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12249547",
         "display_name": "The Possession of Hannah Grace 1080p CZ Dabing",
         "planned_at": "2026-12-02T05:59:53.315999+00:00"
-      },
-      "claim": {
-        "worker_id": "e1872beb43874ceaade2f66f3d55afe6-shard-0",
-        "claimed_at": "2026-12-02T05:59:54.171359+00:00",
-        "lease_expires_at": "2026-12-02T11:59:54.171359+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31631223",
       "prepared": {
@@ -374209,6 +374211,12 @@
         "source_id": "29155377",
         "display_name": "The Minute You Wake Up Dead 720p CZ Dabing",
         "planned_at": "2026-12-02T06:01:42.453736+00:00"
+      },
+      "claim": {
+        "worker_id": "73d3fab3bcb74367be6b4f9f8d9ba1cd-shard-0",
+        "claimed_at": "2026-12-02T06:01:46.511119+00:00",
+        "lease_expires_at": "2026-12-02T12:01:46.511119+00:00",
+        "run_id": "46820703379"
       }
     },
     "8432": {
@@ -380247,5 +380255,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:01:42.453756+00:00"
+  "updated_at": "2026-12-02T06:01:46.874683+00:00"
 }
