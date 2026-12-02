@@ -381210,17 +381210,19 @@
       }
     },
     "23118": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34025936",
+          "target_video_id": "31661606",
+          "permanent": false,
+          "attempted_at": "2026-12-02T21:51:20.190679+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34025936",
         "display_name": "Graveyard Shift 1080p CZ Dabing",
         "planned_at": "2026-12-02T21:45:39.390984+00:00"
-      },
-      "claim": {
-        "worker_id": "76b4619f3bf5465184f8cc8421823f88-shard-0",
-        "claimed_at": "2026-12-02T21:45:40.339209+00:00",
-        "lease_expires_at": "2026-12-03T03:45:40.339209+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31661606",
       "prepared": {
@@ -385811,5 +385813,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:48:10.061385+00:00"
+  "updated_at": "2026-12-02T21:51:20.190696+00:00"
 }
