@@ -382468,17 +382468,19 @@
       "attempts": []
     },
     "10283": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12019585",
+          "target_video_id": "31663756",
+          "permanent": false,
+          "attempted_at": "2026-12-02T23:28:24.991070+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12019585",
         "display_name": "Paintball 1080p CZ Dabing",
         "planned_at": "2026-12-02T23:24:36.942546+00:00"
-      },
-      "claim": {
-        "worker_id": "919ca49106e34835b1cf299a9a2f5484-shard-0",
-        "claimed_at": "2026-12-02T23:24:37.852681+00:00",
-        "lease_expires_at": "2026-12-03T05:24:37.852681+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31663756",
       "prepared": {
@@ -386840,5 +386842,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:27:56.987882+00:00"
+  "updated_at": "2026-12-02T23:28:24.991088+00:00"
 }
