@@ -375474,17 +375474,19 @@
       "attempts": []
     },
     "9111": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26709126",
+          "target_video_id": "31633414",
+          "permanent": false,
+          "attempted_at": "2026-12-02T07:18:16.235768+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26709126",
         "display_name": "Wicked Little Things 1080p CZ Dabing",
         "planned_at": "2026-12-02T07:10:54.175234+00:00"
-      },
-      "claim": {
-        "worker_id": "076d395856214368af4900bc4fec107e-shard-0",
-        "claimed_at": "2026-12-02T07:10:55.037375+00:00",
-        "lease_expires_at": "2026-12-02T13:10:55.037375+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31633414",
       "prepared": {
@@ -381245,5 +381247,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T07:17:58.784730+00:00"
+  "updated_at": "2026-12-02T07:18:16.235789+00:00"
 }
