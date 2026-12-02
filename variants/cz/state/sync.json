@@ -379871,17 +379871,19 @@
       "attempts": []
     },
     "12885": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27654583",
+          "target_video_id": "31655912",
+          "permanent": false,
+          "attempted_at": "2026-12-02T19:10:42.088124+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27654583",
         "display_name": "Get Carter (2000) 1080p CZ Dabing",
         "planned_at": "2026-12-02T19:03:16.823200+00:00"
-      },
-      "claim": {
-        "worker_id": "6e9b25e244be417fbbd6a48b475ea924-shard-0",
-        "claimed_at": "2026-12-02T19:03:17.799145+00:00",
-        "lease_expires_at": "2026-12-03T01:03:17.799145+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31655912",
       "prepared": {
@@ -384721,5 +384723,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:04:05.872934+00:00"
+  "updated_at": "2026-12-02T19:10:42.088140+00:00"
 }
