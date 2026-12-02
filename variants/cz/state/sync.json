@@ -370101,17 +370101,19 @@
       }
     },
     "15068": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30119182",
+          "target_video_id": "31623471",
+          "permanent": false,
+          "attempted_at": "2026-12-02T01:42:55.346106+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30119182",
         "display_name": "Desperados 1080p CZ Dabing",
         "planned_at": "2026-12-02T01:33:45.675511+00:00"
-      },
-      "claim": {
-        "worker_id": "87f7cdc274634bdeafc2bd3551a56070-shard-0",
-        "claimed_at": "2026-12-02T01:33:46.170483+00:00",
-        "lease_expires_at": "2026-12-02T07:33:46.170483+00:00",
-        "run_id": "46725629155"
       },
       "previous_target_id": "31623471",
       "prepared": {
@@ -377035,5 +377037,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T01:42:26.477864+00:00"
+  "updated_at": "2026-12-02T01:42:55.346125+00:00"
 }
