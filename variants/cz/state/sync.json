@@ -382592,17 +382592,19 @@
       }
     },
     "8716": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34958588",
+          "target_video_id": "31663880",
+          "permanent": false,
+          "attempted_at": "2026-12-02T23:37:08.161027+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34958588",
         "display_name": "Moonfall 1080p CZ Dabing",
         "planned_at": "2026-12-02T23:31:07.091960+00:00"
-      },
-      "claim": {
-        "worker_id": "5f6522e373a34fda88eeee6e5681a523-shard-0",
-        "claimed_at": "2026-12-02T23:31:08.013094+00:00",
-        "lease_expires_at": "2026-12-03T05:31:08.013094+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31663880",
       "prepared": {
@@ -386940,5 +386942,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:36:16.877754+00:00"
+  "updated_at": "2026-12-02T23:37:08.161046+00:00"
 }
