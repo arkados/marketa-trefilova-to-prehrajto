@@ -372794,17 +372794,19 @@
       }
     },
     "8264": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11710086",
+          "target_video_id": "31628528",
+          "permanent": false,
+          "attempted_at": "2026-12-02T05:03:51.649330+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11710086",
         "display_name": "Robin Hood (2018) 4K CZ Dabing",
         "planned_at": "2026-12-02T04:28:11.041014+00:00"
-      },
-      "claim": {
-        "worker_id": "1d846c44e0854aecb0f40736c25bc09b-shard-0",
-        "claimed_at": "2026-12-02T04:28:12.484273+00:00",
-        "lease_expires_at": "2026-12-02T10:28:12.484273+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31628528",
       "prepared": {
@@ -379485,5 +379487,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:02:44.025014+00:00"
+  "updated_at": "2026-12-02T05:03:51.649348+00:00"
 }
