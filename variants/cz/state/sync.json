@@ -373227,17 +373227,19 @@
       }
     },
     "13249": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35231676",
+          "target_video_id": "31629500",
+          "permanent": false,
+          "attempted_at": "2026-12-02T05:05:07.663095+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35231676",
         "display_name": "Twisted (2004) 1080p CZ Dabing",
         "planned_at": "2026-12-02T04:56:49.995667+00:00"
-      },
-      "claim": {
-        "worker_id": "c7a1ddd8e37749729b22b074c3c19f3e-shard-0",
-        "claimed_at": "2026-12-02T04:56:50.943219+00:00",
-        "lease_expires_at": "2026-12-02T10:56:50.943219+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31629500",
       "prepared": {
@@ -379505,5 +379507,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:04:07.610804+00:00"
+  "updated_at": "2026-12-02T05:05:07.663112+00:00"
 }
