@@ -381347,17 +381347,19 @@
       }
     },
     "13186": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33787828",
+          "target_video_id": "31661882",
+          "permanent": false,
+          "attempted_at": "2026-12-02T22:01:02.485185+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33787828",
         "display_name": "The Wash 1080p CZ Dabing",
         "planned_at": "2026-12-02T21:57:27.689707+00:00"
-      },
-      "claim": {
-        "worker_id": "a16511b47cf54819b8aad64d96117926-shard-0",
-        "claimed_at": "2026-12-02T21:57:28.674412+00:00",
-        "lease_expires_at": "2026-12-03T03:57:28.674412+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31661882",
       "prepared": {
@@ -385891,5 +385893,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:57:34.454469+00:00"
+  "updated_at": "2026-12-02T22:01:02.485201+00:00"
 }
