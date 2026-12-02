@@ -370027,17 +370027,19 @@
       }
     },
     "8765": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "15344975",
+          "target_video_id": "31623243",
+          "permanent": false,
+          "attempted_at": "2026-12-02T01:28:31.891048+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "15344975",
         "display_name": "Inconceivable 1080p CZ Dabing",
         "planned_at": "2026-12-02T01:24:02.491245+00:00"
-      },
-      "claim": {
-        "worker_id": "559826c0680047f896d187a274415e8b-shard-0",
-        "claimed_at": "2026-12-02T01:24:03.003488+00:00",
-        "lease_expires_at": "2026-12-02T07:24:03.003488+00:00",
-        "run_id": "46725629155"
       },
       "previous_target_id": "31623243",
       "prepared": {
@@ -376951,5 +376953,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T01:27:29.292807+00:00"
+  "updated_at": "2026-12-02T01:28:31.891067+00:00"
 }
