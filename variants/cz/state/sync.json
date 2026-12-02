@@ -381259,17 +381259,19 @@
       "attempts": []
     },
     "26909": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30660141",
+          "target_video_id": "31661664",
+          "permanent": false,
+          "attempted_at": "2026-12-02T22:07:01.790856+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30660141",
         "display_name": "Pulse 3 1080p CZ Dabing",
         "planned_at": "2026-12-02T21:48:03.607139+00:00"
-      },
-      "claim": {
-        "worker_id": "9c37fe99bc1e4ecf82ad247575ee10b2-shard-0",
-        "claimed_at": "2026-12-02T21:48:04.632559+00:00",
-        "lease_expires_at": "2026-12-03T03:48:04.632559+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31661664",
       "prepared": {
@@ -385911,5 +385913,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:01:21.453118+00:00"
+  "updated_at": "2026-12-02T22:07:01.790873+00:00"
 }
