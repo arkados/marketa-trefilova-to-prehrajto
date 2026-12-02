@@ -380812,17 +380812,19 @@
       }
     },
     "20316": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26256854",
+          "target_video_id": "31659881",
+          "permanent": false,
+          "attempted_at": "2026-12-02T21:10:06.629795+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26256854",
         "display_name": "The Lazarus Effect 1080p CZ Dabing",
         "planned_at": "2026-12-02T21:02:45.734362+00:00"
-      },
-      "claim": {
-        "worker_id": "49ccc4712f874628a87b624f15c4966d-shard-0",
-        "claimed_at": "2026-12-02T21:02:46.709641+00:00",
-        "lease_expires_at": "2026-12-03T03:02:46.709641+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31659881",
       "prepared": {
@@ -385491,5 +385493,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:04:38.491225+00:00"
+  "updated_at": "2026-12-02T21:10:06.629812+00:00"
 }
