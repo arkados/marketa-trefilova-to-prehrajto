@@ -372454,17 +372454,19 @@
       "attempts": []
     },
     "8489": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32958309",
+          "target_video_id": "31627942",
+          "permanent": false,
+          "attempted_at": "2026-12-02T04:34:12.008439+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32958309",
         "display_name": "SAS: Red Notice 4K CZ Dabing",
         "planned_at": "2026-12-02T04:07:59.923357+00:00"
-      },
-      "claim": {
-        "worker_id": "69a6f78a1e2b4cdc8d2f8b31b22be7a3-shard-0",
-        "claimed_at": "2026-12-02T04:08:04.115861+00:00",
-        "lease_expires_at": "2026-12-02T10:08:04.115861+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31627942",
       "prepared": {
@@ -379145,5 +379147,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T04:32:29.454565+00:00"
+  "updated_at": "2026-12-02T04:34:12.008457+00:00"
 }
