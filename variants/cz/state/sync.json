@@ -375688,17 +375688,19 @@
       }
     },
     "30023": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30456726",
+          "target_video_id": "31634265",
+          "permanent": false,
+          "attempted_at": "2026-12-02T07:44:17.632394+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30456726",
         "display_name": "The Hamiltons SD CZ Dabing",
         "planned_at": "2026-12-02T07:41:19.708574+00:00"
-      },
-      "claim": {
-        "worker_id": "0d9de5f34cc64b34bf513b8e2ec76d18-shard-0",
-        "claimed_at": "2026-12-02T07:41:20.574200+00:00",
-        "lease_expires_at": "2026-12-02T13:41:20.574200+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31634265",
       "prepared": {
@@ -381402,5 +381404,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T07:41:24.912371+00:00"
+  "updated_at": "2026-12-02T07:44:17.632428+00:00"
 }
