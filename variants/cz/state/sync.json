@@ -374639,17 +374639,19 @@
       }
     },
     "8379": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31020868",
+          "target_video_id": "31631599",
+          "permanent": false,
+          "attempted_at": "2026-12-02T06:28:13.590834+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31020868",
         "display_name": "Another Simple Favor 4K CZ Dabing",
         "planned_at": "2026-12-02T06:14:39.138151+00:00"
-      },
-      "claim": {
-        "worker_id": "ea5f44bd0e874c1a815ce70082f632a6-shard-0",
-        "claimed_at": "2026-12-02T06:14:40.076710+00:00",
-        "lease_expires_at": "2026-12-02T12:14:40.076710+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31631599",
       "prepared": {
@@ -380772,5 +380774,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:27:40.069714+00:00"
+  "updated_at": "2026-12-02T06:28:13.590854+00:00"
 }
