@@ -382376,17 +382376,19 @@
       "attempts": []
     },
     "9165": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30101973",
+          "target_video_id": "31663585",
+          "permanent": false,
+          "attempted_at": "2026-12-02T23:20:05.625784+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30101973",
         "display_name": "The Merry Gentlemen 1080p CZ Dabing",
         "planned_at": "2026-12-02T23:17:17.907702+00:00"
-      },
-      "claim": {
-        "worker_id": "a66efe0f26db46ee881629f66c549667-shard-0",
-        "claimed_at": "2026-12-02T23:17:19.095311+00:00",
-        "lease_expires_at": "2026-12-03T05:17:19.095311+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31663585",
       "prepared": {
@@ -386725,5 +386727,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:17:25.399696+00:00"
+  "updated_at": "2026-12-02T23:20:05.625804+00:00"
 }
