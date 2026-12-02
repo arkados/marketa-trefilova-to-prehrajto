@@ -369302,17 +369302,19 @@
       }
     },
     "8869": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25693441",
+          "target_video_id": "31620666",
+          "permanent": false,
+          "attempted_at": "2026-12-02T00:06:15.044998+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25693441",
         "display_name": "Old People 1080p CZ Dabing",
         "planned_at": "2026-12-01T23:58:59.717468+00:00"
-      },
-      "claim": {
-        "worker_id": "71349dcc8ef94e33b0f41064c8048e62-shard-0",
-        "claimed_at": "2026-12-01T23:59:00.226428+00:00",
-        "lease_expires_at": "2026-12-02T05:59:00.226428+00:00",
-        "run_id": "46725629155"
       },
       "previous_target_id": "31620666",
       "prepared": {
@@ -376411,5 +376413,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:04:33.412733+00:00"
+  "updated_at": "2026-12-02T00:06:15.045015+00:00"
 }
