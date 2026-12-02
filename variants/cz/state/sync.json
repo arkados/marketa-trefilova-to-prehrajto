@@ -382063,17 +382063,19 @@
       }
     },
     "9410": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34670367",
+          "target_video_id": "31663148",
+          "permanent": false,
+          "attempted_at": "2026-12-02T22:59:50.192979+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34670367",
         "display_name": "Grotesque (gurotesuku) 720p CZ Dabing",
         "planned_at": "2026-12-02T22:57:59.155285+00:00"
-      },
-      "claim": {
-        "worker_id": "0bc38d23f8764632830dddf95588f0fb-shard-0",
-        "claimed_at": "2026-12-02T22:58:00.110816+00:00",
-        "lease_expires_at": "2026-12-03T04:58:00.110816+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31663148",
       "prepared": {
@@ -386487,5 +386489,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:59:46.633012+00:00"
+  "updated_at": "2026-12-02T22:59:50.192999+00:00"
 }
