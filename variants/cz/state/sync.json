@@ -369256,17 +369256,19 @@
       "attempts": []
     },
     "8386": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30140631",
+          "target_video_id": "31620527",
+          "permanent": false,
+          "attempted_at": "2026-12-02T00:01:45.464159+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30140631",
         "display_name": "Hot Frosty 1080p CZ Dabing",
         "planned_at": "2026-12-01T23:53:44.695269+00:00"
-      },
-      "claim": {
-        "worker_id": "3a153f1d29cd4d2bb60ab05f134a8a26-shard-0",
-        "claimed_at": "2026-12-01T23:53:45.192966+00:00",
-        "lease_expires_at": "2026-12-02T05:53:45.192966+00:00",
-        "run_id": "46725629155"
       },
       "previous_target_id": "31620527",
       "prepared": {
@@ -376371,5 +376373,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-01T23:59:04.861031+00:00"
+  "updated_at": "2026-12-02T00:01:45.464176+00:00"
 }
