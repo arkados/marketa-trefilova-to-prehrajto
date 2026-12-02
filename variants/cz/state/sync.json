@@ -374140,17 +374140,19 @@
       "attempts": []
     },
     "8627": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33925900",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-02T05:58:41.349220+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33925900",
         "display_name": "Honey Don't! 1080p CZ Dabing",
         "planned_at": "2026-12-02T05:57:29.340594+00:00"
-      },
-      "claim": {
-        "worker_id": "1de4503589df48b09bde16e2834fa81f-shard-0",
-        "claimed_at": "2026-12-02T05:57:30.230448+00:00",
-        "lease_expires_at": "2026-12-02T11:57:30.230448+00:00",
-        "run_id": "46820703379"
       }
     },
     "24386": {
@@ -380198,5 +380200,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T05:57:30.230474+00:00"
+  "updated_at": "2026-12-02T05:58:41.349241+00:00"
 }
