@@ -372521,17 +372521,19 @@
       }
     },
     "8338": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34857195",
+          "target_video_id": "31628046",
+          "permanent": false,
+          "attempted_at": "2026-12-02T04:17:18.070614+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34857195",
         "display_name": "Aloha 1080p CZ Dabing",
         "planned_at": "2026-12-02T04:11:58.819971+00:00"
-      },
-      "claim": {
-        "worker_id": "95ff8b4d17f0482888ba27a18162b086-shard-0",
-        "claimed_at": "2026-12-02T04:11:59.686745+00:00",
-        "lease_expires_at": "2026-12-02T10:11:59.686745+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31628046",
       "prepared": {
@@ -378925,5 +378927,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T04:14:32.861353+00:00"
+  "updated_at": "2026-12-02T04:17:18.070632+00:00"
 }
