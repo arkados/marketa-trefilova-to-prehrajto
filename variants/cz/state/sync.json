@@ -376968,17 +376968,19 @@
       "attempts": []
     },
     "22701": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33670505",
+          "target_video_id": "31640356",
+          "permanent": false,
+          "attempted_at": "2026-12-02T10:58:44.076325+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33670505",
         "display_name": "Screwballs 1080p CZ Dabing",
         "planned_at": "2026-12-02T10:44:08.829407+00:00"
-      },
-      "claim": {
-        "worker_id": "d0fdeca9ee964be782ed90015dcae896-shard-0",
-        "claimed_at": "2026-12-02T10:44:09.411738+00:00",
-        "lease_expires_at": "2026-12-02T16:44:09.411738+00:00",
-        "run_id": "46857472021"
       },
       "previous_target_id": "31640356",
       "prepared": {
@@ -382456,5 +382458,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T10:55:54.379982+00:00"
+  "updated_at": "2026-12-02T10:58:44.076344+00:00"
 }
