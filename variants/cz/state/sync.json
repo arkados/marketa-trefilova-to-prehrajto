@@ -381772,17 +381772,19 @@
       }
     },
     "8629": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33479479",
+          "target_video_id": "31662634",
+          "permanent": false,
+          "attempted_at": "2026-12-02T22:42:24.725843+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33479479",
         "display_name": "Spawn 4K CZ Dabing",
         "planned_at": "2026-12-02T22:30:47.338391+00:00"
-      },
-      "claim": {
-        "worker_id": "1cc1f6c3bf2848289d6b613c0a4e3c61-shard-0",
-        "claimed_at": "2026-12-02T22:30:48.382851+00:00",
-        "lease_expires_at": "2026-12-03T04:30:48.382851+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31662634",
       "prepared": {
@@ -386232,5 +386234,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:37:02.016466+00:00"
+  "updated_at": "2026-12-02T22:42:24.725862+00:00"
 }
