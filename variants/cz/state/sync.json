@@ -374229,17 +374229,19 @@
       }
     },
     "8432": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33125294",
+          "target_video_id": "31631277",
+          "permanent": false,
+          "attempted_at": "2026-12-02T06:07:16.160212+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33125294",
         "display_name": "Bird Box Barcelona 4K CZ Dabing",
         "planned_at": "2026-12-02T06:01:58.884736+00:00"
-      },
-      "claim": {
-        "worker_id": "8e0e1b92985545a2a0a70451b0992fa7-shard-0",
-        "claimed_at": "2026-12-02T06:02:03.245993+00:00",
-        "lease_expires_at": "2026-12-02T12:02:03.245993+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31631277",
       "prepared": {
@@ -380355,5 +380357,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:05:32.893125+00:00"
+  "updated_at": "2026-12-02T06:07:16.160232+00:00"
 }
