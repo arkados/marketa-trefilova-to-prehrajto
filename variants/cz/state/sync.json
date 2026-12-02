@@ -143425,7 +143425,7 @@
       "last_plan": {
         "source_id": "32111003",
         "display_name": "Alemania 1080p CZ Dabing",
-        "planned_at": "2026-12-02T12:18:18.753219+00:00"
+        "planned_at": "2026-12-02T12:18:25.545599+00:00"
       },
       "previous_target_id": "30988596",
       "prepared": {
@@ -377421,11 +377421,23 @@
       }
     },
     "8522": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33867016",
+          "reason": "Source detail has no authenticated download link; source_id=33867016",
+          "permanent": false,
+          "attempted_at": "2026-12-02T12:18:29.048383+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33867016",
         "display_name": "After 1080p CZ Dabing",
-        "planned_at": "2026-12-02T12:18:19.102804+00:00"
+        "planned_at": "2026-12-02T12:18:25.898663+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33867016",
+        "requested_at": "2026-12-02T12:18:29.048360+00:00"
       }
     },
     "12427": {
@@ -382783,5 +382795,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T12:18:19.102823+00:00"
+  "updated_at": "2026-12-02T12:18:29.048388+00:00"
 }
