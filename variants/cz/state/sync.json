@@ -382328,25 +382328,22 @@
       }
     },
     "8792": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "upload_failed",
+          "source_id": "35068323",
+          "reason": "PrehrajtoError",
+          "permanent": false,
+          "target_video_id": "31663503",
+          "attempted_at": "2026-12-02T23:23:29.322024+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35068323",
         "display_name": "xXx Return of Xander Cage (xXx: Return of Xander Cage) 1080p CZ Dabing",
         "planned_at": "2026-12-02T23:13:53.171308+00:00"
       },
-      "claim": {
-        "worker_id": "aedda7dcfd394cfa8e6a5ddad7073910-shard-0",
-        "claimed_at": "2026-12-02T23:13:54.078600+00:00",
-        "lease_expires_at": "2026-12-03T05:13:54.078600+00:00",
-        "run_id": "46988184243"
-      },
-      "previous_target_id": "31663503",
-      "prepared": {
-        "target_video_id": "31663503",
-        "size_bytes": 3264137148,
-        "prepared_at": "2026-12-02T23:13:58.534681+00:00",
-        "relay_source_id": "35068323"
-      }
+      "previous_target_id": "31663503"
     },
     "9641": {
       "attempts": [
@@ -386765,5 +386762,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:20:50.555435+00:00"
+  "updated_at": "2026-12-02T23:23:29.322046+00:00"
 }
