@@ -381640,17 +381640,19 @@
       }
     },
     "26682": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23505502",
+          "target_video_id": "31662380",
+          "permanent": false,
+          "attempted_at": "2026-12-02T22:26:32.551293+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23505502",
         "display_name": "Zookeeper 1080p CZ Dabing",
         "planned_at": "2026-12-02T22:16:22.749989+00:00"
-      },
-      "claim": {
-        "worker_id": "c507cfe3742e4da69365f836352107f2-shard-0",
-        "claimed_at": "2026-12-02T22:16:23.708556+00:00",
-        "lease_expires_at": "2026-12-03T04:16:23.708556+00:00",
-        "run_id": "46923110630"
       },
       "previous_target_id": "31662380",
       "prepared": {
@@ -386168,5 +386170,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:24:53.114352+00:00"
+  "updated_at": "2026-12-02T22:26:32.551337+00:00"
 }
