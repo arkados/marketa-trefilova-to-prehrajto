@@ -370737,17 +370737,19 @@
       }
     },
     "25772": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28704464",
+          "target_video_id": "31625097",
+          "permanent": false,
+          "attempted_at": "2026-12-02T02:29:55.167789+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28704464",
         "display_name": "KAW SD CZ Dabing",
         "planned_at": "2026-12-02T02:28:55.651466+00:00"
-      },
-      "claim": {
-        "worker_id": "1980bd3be35343d091eb2261a1ecbe16-shard-0",
-        "claimed_at": "2026-12-02T02:28:56.422011+00:00",
-        "lease_expires_at": "2026-12-02T08:28:56.422011+00:00",
-        "run_id": "46789838647"
       },
       "previous_target_id": "31625097",
       "prepared": {
@@ -377528,5 +377530,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T02:29:00.555787+00:00"
+  "updated_at": "2026-12-02T02:29:55.167829+00:00"
 }
