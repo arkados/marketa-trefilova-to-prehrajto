@@ -376843,17 +376843,19 @@
       }
     },
     "8678": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32349345",
+          "target_video_id": "31638942",
+          "permanent": false,
+          "attempted_at": "2026-12-02T10:24:08.110298+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32349345",
         "display_name": "The Haunted Mansion 1080p CZ Dabing",
         "planned_at": "2026-12-02T10:06:01.132464+00:00"
-      },
-      "claim": {
-        "worker_id": "cc78186c73684a9c844ec0953dacec16-shard-0",
-        "claimed_at": "2026-12-02T10:06:01.831431+00:00",
-        "lease_expires_at": "2026-12-02T16:06:01.831431+00:00",
-        "run_id": "46857472021"
       },
       "previous_target_id": "31638942",
       "prepared": {
@@ -382356,5 +382358,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T10:23:35.916184+00:00"
+  "updated_at": "2026-12-02T10:24:08.110318+00:00"
 }
