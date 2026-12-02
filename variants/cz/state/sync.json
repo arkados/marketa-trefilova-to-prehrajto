@@ -378793,17 +378793,19 @@
       }
     },
     "8984": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22965409",
+          "target_video_id": "31652776",
+          "permanent": false,
+          "attempted_at": "2026-12-02T17:20:11.299957+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22965409",
         "display_name": "Return to Sender 1080p CZ Dabing",
         "planned_at": "2026-12-02T17:07:15.473806+00:00"
-      },
-      "claim": {
-        "worker_id": "4370896842a944c5bd44a8237cd3a3e0-shard-0",
-        "claimed_at": "2026-12-02T17:07:16.517227+00:00",
-        "lease_expires_at": "2026-12-02T23:07:16.517227+00:00",
-        "run_id": "46902790241"
       },
       "previous_target_id": "31652776",
       "prepared": {
@@ -383904,5 +383906,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T17:12:32.142009+00:00"
+  "updated_at": "2026-12-02T17:20:11.299972+00:00"
 }
