@@ -375320,17 +375320,19 @@
       "attempts": []
     },
     "8637": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32147461",
+          "target_video_id": "31632910",
+          "permanent": false,
+          "attempted_at": "2026-12-02T07:02:45.520046+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32147461",
         "display_name": "Afraid 1080p CZ Dabing",
         "planned_at": "2026-12-02T06:56:59.607137+00:00"
-      },
-      "claim": {
-        "worker_id": "44bba5c3a1d1444cb8f76ac02932df60-shard-0",
-        "claimed_at": "2026-12-02T06:57:00.485887+00:00",
-        "lease_expires_at": "2026-12-02T12:57:00.485887+00:00",
-        "run_id": "46820703379"
       },
       "previous_target_id": "31632910",
       "prepared": {
@@ -381145,5 +381147,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:59:28.398297+00:00"
+  "updated_at": "2026-12-02T07:02:45.520066+00:00"
 }
