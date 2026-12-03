@@ -386524,17 +386524,19 @@
       }
     },
     "14169": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29889927",
+          "target_video_id": "31673734",
+          "permanent": false,
+          "attempted_at": "2026-12-03T07:00:59.670356+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29889927",
         "display_name": "Giallo SD CZ Dabing",
         "planned_at": "2026-12-03T06:35:44.741100+00:00"
-      },
-      "claim": {
-        "worker_id": "9b3a9194a0724aa09803c507670e454c-shard-0",
-        "claimed_at": "2026-12-03T06:35:45.624316+00:00",
-        "lease_expires_at": "2026-12-03T12:35:45.624316+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31673734",
       "prepared": {
@@ -390128,5 +390130,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T06:47:37.751764+00:00"
+  "updated_at": "2026-12-03T07:00:59.670372+00:00"
 }
