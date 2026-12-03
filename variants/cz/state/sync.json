@@ -383260,17 +383260,19 @@
       "attempts": []
     },
     "10186": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33036621",
+          "target_video_id": "31665035",
+          "permanent": false,
+          "attempted_at": "2026-12-03T00:36:35.354618+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33036621",
         "display_name": "Wildcat (2025) 1080p CZ Dabing",
         "planned_at": "2026-12-03T00:32:58.476889+00:00"
-      },
-      "claim": {
-        "worker_id": "f6032fc8f117405c93447eb90b6ecfac-shard-0",
-        "claimed_at": "2026-12-03T00:32:59.330170+00:00",
-        "lease_expires_at": "2026-12-03T06:32:59.330170+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31665035",
       "prepared": {
@@ -387453,5 +387455,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:36:32.146321+00:00"
+  "updated_at": "2026-12-03T00:36:35.354636+00:00"
 }
