@@ -384635,17 +384635,19 @@
       }
     },
     "16686": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27550615",
+          "target_video_id": "31667772",
+          "permanent": false,
+          "attempted_at": "2026-12-03T02:29:50.327930+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27550615",
         "display_name": "Pinocchio (2022) 1080p CZ Dabing",
         "planned_at": "2026-12-03T02:24:51.166245+00:00"
-      },
-      "claim": {
-        "worker_id": "21d02086a2cb4d08a212c1a06ac5f546-shard-0",
-        "claimed_at": "2026-12-03T02:24:52.172083+00:00",
-        "lease_expires_at": "2026-12-03T08:24:52.172083+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31667772",
       "prepared": {
@@ -388588,5 +388590,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T02:29:45.611827+00:00"
+  "updated_at": "2026-12-03T02:29:50.327949+00:00"
 }
