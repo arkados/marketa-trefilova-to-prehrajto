@@ -383623,17 +383623,19 @@
       "attempts": []
     },
     "9512": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26200689",
+          "target_video_id": "31665831",
+          "permanent": false,
+          "attempted_at": "2026-12-03T01:12:08.422518+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26200689",
         "display_name": "Cold Blood 1080p CZ Dabing",
         "planned_at": "2026-12-03T01:08:36.883844+00:00"
-      },
-      "claim": {
-        "worker_id": "7a92a3d4dea44ff68ca11aa1382dfd94-shard-0",
-        "claimed_at": "2026-12-03T01:08:38.043008+00:00",
-        "lease_expires_at": "2026-12-03T07:08:38.043008+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31665831",
       "prepared": {
@@ -387788,5 +387790,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T01:11:07.489785+00:00"
+  "updated_at": "2026-12-03T01:12:08.422537+00:00"
 }
