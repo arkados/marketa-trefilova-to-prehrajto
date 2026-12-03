@@ -123920,13 +123920,6 @@
           "source_id": "34710602",
           "target_video_id": "30985582",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:21:27.216966+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34710602",
-          "target_video_id": "30985582",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:45:46.392171+00:00"
         },
         {
@@ -123935,6 +123928,13 @@
           "target_video_id": "30985582",
           "permanent": false,
           "attempted_at": "2026-11-22T22:29:02.738751+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34710602",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:57:18.587628+00:00"
         }
       ],
       "last_plan": {
@@ -390788,11 +390788,19 @@
       }
     },
     "9683": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "26253584",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:57:17.853713+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26253584",
         "display_name": "Taxi 5 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:56:01.190638+00:00"
+        "planned_at": "2026-12-03T19:56:54.118683+00:00"
       }
     },
     "9280": {
@@ -390800,11 +390808,16 @@
       "last_plan": {
         "source_id": "34024130",
         "display_name": "The Darkest Hour 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:56:01.520892+00:00"
+        "planned_at": "2026-12-03T19:56:54.459435+00:00"
       }
     },
     "24979": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28463463",
+        "display_name": "Godsend 1080p CZ Dabing",
+        "planned_at": "2026-12-03T19:56:54.800327+00:00"
+      }
     },
     "13064": {
       "attempts": []
@@ -393488,5 +393501,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:56:31.040968+00:00"
+  "updated_at": "2026-12-03T19:57:18.587664+00:00"
 }
