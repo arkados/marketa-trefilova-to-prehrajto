@@ -108454,7 +108454,7 @@
       "last_plan": {
         "source_id": "31501454",
         "display_name": "Of Parents and Children (O rodičích a dětech) 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:49:40.754524+00:00"
+        "planned_at": "2026-12-03T19:50:07.638541+00:00"
       },
       "previous_target_id": "30983493",
       "prepared": {
@@ -390496,17 +390496,20 @@
       "attempts": []
     },
     "23047": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32948924",
+          "target_video_id": "31694229",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-03T19:50:30.222076+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32948924",
         "display_name": "Halloween 5: The Revenge of Michael Myers 4K CZ Dabing",
         "planned_at": "2026-12-03T19:41:56.285201+00:00"
-      },
-      "claim": {
-        "worker_id": "64997013fc2648189035577da950ead3-shard-0",
-        "claimed_at": "2026-12-03T19:41:57.079052+00:00",
-        "lease_expires_at": "2026-12-04T01:41:57.079052+00:00",
-        "run_id": "47147385024"
       },
       "previous_target_id": "31694229",
       "prepared": {
@@ -390589,11 +390592,22 @@
       "last_plan": {
         "source_id": "11120900",
         "display_name": "Tammy SD CZ Dabing",
-        "planned_at": "2026-12-03T19:49:41.204599+00:00"
+        "planned_at": "2026-12-03T19:50:08.117857+00:00"
+      },
+      "claim": {
+        "worker_id": "fbc95ba499cb4ecc84e084b5718b15e1-shard-0",
+        "claimed_at": "2026-12-03T19:50:09.581342+00:00",
+        "lease_expires_at": "2026-12-04T01:50:09.581342+00:00",
+        "run_id": "47147385024"
       }
     },
     "9357": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32200408",
+        "display_name": "After We Fell 1080p CZ Dabing",
+        "planned_at": "2026-12-03T19:50:08.589515+00:00"
+      }
     },
     "9539": {
       "attempts": []
@@ -393337,5 +393351,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:49:41.204617+00:00"
+  "updated_at": "2026-12-03T19:50:30.222090+00:00"
 }
