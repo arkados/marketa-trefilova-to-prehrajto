@@ -385852,17 +385852,19 @@
       }
     },
     "8998": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11818726",
+          "target_video_id": "31671434",
+          "permanent": false,
+          "attempted_at": "2026-12-03T05:39:24.071484+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11818726",
         "display_name": "Chernobyl Diaries 1080p CZ Dabing",
         "planned_at": "2026-12-03T04:54:32.445042+00:00"
-      },
-      "claim": {
-        "worker_id": "e5cb5f4a3c554217985b38c4f6475a28-shard-0",
-        "claimed_at": "2026-12-03T04:54:33.523806+00:00",
-        "lease_expires_at": "2026-12-03T10:54:33.523806+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31671434",
       "prepared": {
@@ -389728,5 +389730,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T05:36:49.993058+00:00"
+  "updated_at": "2026-12-03T05:39:24.071504+00:00"
 }
