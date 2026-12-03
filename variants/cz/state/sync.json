@@ -387125,17 +387125,19 @@
       }
     },
     "10276": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34136272",
+          "target_video_id": "31676300",
+          "permanent": false,
+          "attempted_at": "2026-12-03T09:11:03.805033+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34136272",
         "display_name": "The Toybox SD CZ Dabing",
         "planned_at": "2026-12-03T09:06:02.962576+00:00"
-      },
-      "claim": {
-        "worker_id": "46cc098295634329b5bf962f70b8e215-shard-0",
-        "claimed_at": "2026-12-03T09:06:03.791693+00:00",
-        "lease_expires_at": "2026-12-03T15:06:03.791693+00:00",
-        "run_id": "47057124766"
       },
       "previous_target_id": "31676300",
       "prepared": {
@@ -390562,5 +390564,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T09:06:08.472214+00:00"
+  "updated_at": "2026-12-03T09:11:03.805049+00:00"
 }
