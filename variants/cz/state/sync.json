@@ -386789,17 +386789,19 @@
       }
     },
     "31738": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27113501",
+          "target_video_id": "31675273",
+          "permanent": false,
+          "attempted_at": "2026-12-03T08:15:29.554853+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27113501",
         "display_name": "Mimic 3: Sentinel (Mimic: Sentinel) 1080p CZ Dabing",
         "planned_at": "2026-12-03T08:05:47.882083+00:00"
-      },
-      "claim": {
-        "worker_id": "6b6e97f064ff4c98ba67a2318f002267-shard-0",
-        "claimed_at": "2026-12-03T08:05:48.712468+00:00",
-        "lease_expires_at": "2026-12-03T14:05:48.712468+00:00",
-        "run_id": "47057124766"
       },
       "previous_target_id": "31675273",
       "prepared": {
@@ -390328,5 +390330,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T08:14:06.707455+00:00"
+  "updated_at": "2026-12-03T08:15:29.554871+00:00"
 }
