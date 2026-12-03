@@ -392084,17 +392084,19 @@
       "attempts": []
     },
     "10408": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "17087121",
+          "target_video_id": "31697494",
+          "permanent": false,
+          "attempted_at": "2026-12-03T23:14:36.061402+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "17087121",
         "display_name": "Lake Placid: Legacy 720p CZ Dabing",
         "planned_at": "2026-12-03T23:11:42.957766+00:00"
-      },
-      "claim": {
-        "worker_id": "ed68188d59684d55812a2a2e0feb3662-shard-0",
-        "claimed_at": "2026-12-03T23:11:43.548145+00:00",
-        "lease_expires_at": "2026-12-04T05:11:43.548145+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31697494",
       "prepared": {
@@ -394507,5 +394509,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T23:11:47.365537+00:00"
+  "updated_at": "2026-12-03T23:14:36.061422+00:00"
 }
