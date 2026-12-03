@@ -27583,13 +27583,6 @@
           "source_id": "29719575",
           "target_video_id": "30714314",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:21:15.973956+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29719575",
-          "target_video_id": "30714314",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:45:31.707017+00:00"
         },
         {
@@ -27598,12 +27591,19 @@
           "target_video_id": "30714314",
           "permanent": false,
           "attempted_at": "2026-11-22T22:28:54.574324+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29719575",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:55:55.870756+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29719575",
         "display_name": "Inside Out 2 4K CZ Dabing",
-        "planned_at": "2026-11-22T22:28:48.615559+00:00"
+        "planned_at": "2026-12-03T19:55:33.076477+00:00"
       },
       "previous_target_id": "30714314",
       "prepared": {
@@ -390747,11 +390747,19 @@
       }
     },
     "9288": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "21030598",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:55:55.412974+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21030598",
         "display_name": "Poltergeist (2015) 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:55:04.478270+00:00"
+        "planned_at": "2026-12-03T19:55:33.540437+00:00"
       }
     },
     "13750": {
@@ -390768,11 +390776,16 @@
       "last_plan": {
         "source_id": "29284667",
         "display_name": "King Cobra (1999) 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:55:04.814550+00:00"
+        "planned_at": "2026-12-03T19:55:33.881426+00:00"
       }
     },
     "9683": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "26253584",
+        "display_name": "Taxi 5 1080p CZ Dabing",
+        "planned_at": "2026-12-03T19:55:34.218708+00:00"
+      }
     },
     "9280": {
       "attempts": []
@@ -393462,5 +393475,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:55:29.504572+00:00"
+  "updated_at": "2026-12-03T19:55:55.870779+00:00"
 }
