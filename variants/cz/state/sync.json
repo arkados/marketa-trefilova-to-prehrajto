@@ -383465,17 +383465,19 @@
       }
     },
     "9765": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25334255",
+          "target_video_id": "31665567",
+          "permanent": false,
+          "attempted_at": "2026-12-03T01:02:39.821306+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25334255",
         "display_name": "Escape the Field 720p CZ Dabing",
         "planned_at": "2026-12-03T00:57:02.392920+00:00"
-      },
-      "claim": {
-        "worker_id": "5595278975564e74975ca544faf8889a-shard-0",
-        "claimed_at": "2026-12-03T00:57:03.370798+00:00",
-        "lease_expires_at": "2026-12-03T06:57:03.370798+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31665567",
       "prepared": {
@@ -387631,5 +387633,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:57:07.268616+00:00"
+  "updated_at": "2026-12-03T01:02:39.821325+00:00"
 }
