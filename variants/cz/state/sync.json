@@ -386812,17 +386812,19 @@
       }
     },
     "9672": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "18018741",
+          "target_video_id": "31675337",
+          "permanent": false,
+          "attempted_at": "2026-12-03T08:24:44.738463+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "18018741",
         "display_name": "Black Water: Abyss 1080p CZ Dabing",
         "planned_at": "2026-12-03T08:08:33.297091+00:00"
-      },
-      "claim": {
-        "worker_id": "d8cbabbc83ff4dbf9595cc66a75c9030-shard-0",
-        "claimed_at": "2026-12-03T08:08:34.188754+00:00",
-        "lease_expires_at": "2026-12-03T14:08:34.188754+00:00",
-        "run_id": "47057124766"
       },
       "previous_target_id": "31675337",
       "prepared": {
@@ -390385,5 +390387,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T08:22:24.709762+00:00"
+  "updated_at": "2026-12-03T08:24:44.738482+00:00"
 }
