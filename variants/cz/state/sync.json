@@ -386400,17 +386400,19 @@
       "attempts": []
     },
     "9530": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29563436",
+          "target_video_id": "31673395",
+          "permanent": false,
+          "attempted_at": "2026-12-03T06:26:11.203395+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29563436",
         "display_name": "The Doorman 1080p CZ Dabing",
         "planned_at": "2026-12-03T06:18:00.425937+00:00"
-      },
-      "claim": {
-        "worker_id": "d2ffac30501d479f8e62ffc403ac1016-shard-0",
-        "claimed_at": "2026-12-03T06:18:01.712040+00:00",
-        "lease_expires_at": "2026-12-03T12:18:01.712040+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31673395",
       "prepared": {
@@ -390015,5 +390017,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T06:26:04.923247+00:00"
+  "updated_at": "2026-12-03T06:26:11.203411+00:00"
 }
