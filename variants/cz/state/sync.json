@@ -391735,17 +391735,19 @@
       "attempts": []
     },
     "9460": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34670421",
+          "target_video_id": "31696064",
+          "permanent": false,
+          "attempted_at": "2026-12-03T22:25:50.751283+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34670421",
         "display_name": "Y2K 1080p CZ Dabing",
         "planned_at": "2026-12-03T22:23:13.961587+00:00"
-      },
-      "claim": {
-        "worker_id": "a64b90b3cbc74dd3b0c197e5d03e0d6f-shard-0",
-        "claimed_at": "2026-12-03T22:23:14.504002+00:00",
-        "lease_expires_at": "2026-12-04T04:23:14.504002+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31696064",
       "prepared": {
@@ -394227,5 +394229,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:23:18.332750+00:00"
+  "updated_at": "2026-12-03T22:25:50.751301+00:00"
 }
