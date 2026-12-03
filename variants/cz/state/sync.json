@@ -388784,17 +388784,19 @@
       "attempts": []
     },
     "19082": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35154514",
+          "target_video_id": "31686929",
+          "permanent": false,
+          "attempted_at": "2026-12-03T16:26:06.185823+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35154514",
         "display_name": "Killing Gunther 1080p CZ Dabing",
         "planned_at": "2026-12-03T16:24:19.809232+00:00"
-      },
-      "claim": {
-        "worker_id": "ac326d883ca04c76a164e2e739f592c2-shard-0",
-        "claimed_at": "2026-12-03T16:24:20.569836+00:00",
-        "lease_expires_at": "2026-12-03T22:24:20.569836+00:00",
-        "run_id": "47147385024"
       },
       "previous_target_id": "31686929",
       "prepared": {
@@ -391936,5 +391938,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T16:25:06.312411+00:00"
+  "updated_at": "2026-12-03T16:26:06.185840+00:00"
 }
