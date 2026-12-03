@@ -391377,17 +391377,19 @@
       }
     },
     "27325": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26758590",
+          "target_video_id": "31695564",
+          "permanent": false,
+          "attempted_at": "2026-12-03T22:01:36.630757+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26758590",
         "display_name": "Gun 1080p CZ Dabing",
         "planned_at": "2026-12-03T21:45:24.059754+00:00"
-      },
-      "claim": {
-        "worker_id": "d9e81e2b73534ecabf0e8f5915dea5a8-shard-0",
-        "claimed_at": "2026-12-03T21:45:24.646417+00:00",
-        "lease_expires_at": "2026-12-04T03:45:24.646417+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31695564",
       "prepared": {
@@ -393977,5 +393979,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T21:54:03.325229+00:00"
+  "updated_at": "2026-12-03T22:01:36.630780+00:00"
 }
