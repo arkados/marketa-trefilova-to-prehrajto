@@ -137779,13 +137779,6 @@
           "source_id": "33706152",
           "target_video_id": "30987781",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:21:04.153981+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33706152",
-          "target_video_id": "30987781",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:45:19.461660+00:00"
         },
         {
@@ -137794,12 +137787,19 @@
           "target_video_id": "30987781",
           "permanent": false,
           "attempted_at": "2026-11-22T22:28:42.524709+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33706152",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:54:30.593569+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33706152",
         "display_name": "Všichni musí být v pyžamu 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:28:34.191363+00:00"
+        "planned_at": "2026-12-03T19:54:07.833062+00:00"
       },
       "previous_target_id": "30987781",
       "prepared": {
@@ -390693,11 +390693,19 @@
       "attempts": []
     },
     "12927": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30831719",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:54:30.116423+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30831719",
         "display_name": "Ghosts of Mars 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:53:38.636879+00:00"
+        "planned_at": "2026-12-03T19:54:08.289357+00:00"
       }
     },
     "10111": {
@@ -390711,11 +390719,16 @@
       "last_plan": {
         "source_id": "34041259",
         "display_name": "Rottweiler SD CZ Dabing",
-        "planned_at": "2026-12-03T19:53:38.972567+00:00"
+        "planned_at": "2026-12-03T19:54:08.622697+00:00"
       }
     },
     "9240": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "13471249",
+        "display_name": "Fantasy Island 1080p CZ Dabing",
+        "planned_at": "2026-12-03T19:54:08.951477+00:00"
+      }
     },
     "9288": {
       "attempts": []
@@ -393423,5 +393436,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:54:04.639438+00:00"
+  "updated_at": "2026-12-03T19:54:30.593592+00:00"
 }
