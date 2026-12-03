@@ -385116,17 +385116,19 @@
       "attempts": []
     },
     "8993": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33315009",
+          "target_video_id": "31669007",
+          "permanent": false,
+          "attempted_at": "2026-12-03T03:22:26.185705+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33315009",
         "display_name": "When a Stranger Calls 1080p CZ Dabing",
         "planned_at": "2026-12-03T03:18:12.868545+00:00"
-      },
-      "claim": {
-        "worker_id": "a49afd3ceddc4927af9c2b976c9bbef5-shard-0",
-        "claimed_at": "2026-12-03T03:18:13.875223+00:00",
-        "lease_expires_at": "2026-12-03T09:18:13.875223+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31669007",
       "prepared": {
@@ -388988,5 +388990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T03:21:48.875066+00:00"
+  "updated_at": "2026-12-03T03:22:26.185720+00:00"
 }
