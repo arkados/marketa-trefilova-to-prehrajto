@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-03T20:00:49.945736+00:00
+Poslední aktualizace (UTC): 2026-12-03T20:01:15.836485+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 26, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 112, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 27, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 111, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -208,7 +208,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 159. Dův
 | [We Have Never Been Modern (Úsvit) 1080p CZ Titulky](https://prehraj.to/we-have-never-been-modern-usvit-1080p-cz-titulky-mkv/3788c12f44af03c2) (ID 31029502) | [Sdílej 27577780](https://sdilej.cz/27577780/we-have-never-been-modern-webrip-cz-2023-1080p.mkv) | target_unavailable | 2026-11-14T12:44:19.218012+00:00 |
 | [When Evil Lurks (Cuando acecha la maldad) 1080p CZ Titulky](https://prehraj.to/when-evil-lurks-cuando-acecha-la-maldad-1080p-cz-titulky-mkv/ed964c363b3daa75) (ID 31007827) | [Sdílej 27144377](https://sdilej.cz/27144377/when-evil-lurks-webrip-es-titulky-cz-2023.mkv) | target_unavailable | 2026-11-18T23:15:46.804288+00:00 |
 | [Wild Prague (Planeta Praha) 1080p CZ Titulky](https://prehraj.to/wild-prague-planeta-praha-1080p-cz-titulky-mkv/5c84480e4a1bd5f3) (ID 31048440) | [Sdílej 26860783](https://sdilej.cz/26860783/planeta-praha-2022-dokument-hd-5.1-cz-dabing.mkv) | target_unavailable | 2026-11-15T04:47:49.289272+00:00 |
-| [Wisdom of Happiness 1080p CZ Titulky](https://prehraj.to/wisdom-of-happiness-1080p-cz-titulky-mkv/03c6d43c9cceda93) (ID 31029095) | [Sdílej 34455088](https://sdilej.cz/34455088/wisdom-of-happiness-2024-1080p-cz.tit.mkv) | target_unavailable | 2026-11-14T12:14:13.778843+00:00 |
+| [Wisdom of Happiness 1080p CZ Titulky](https://prehraj.to/wisdom-of-happiness-1080p-cz-titulky-mkv/03c6d43c9cceda93) (ID 31029095) | [Sdílej 34455088](https://sdilej.cz/34455088/wisdom-of-happiness-2024-1080p-cz.tit.mkv) | source_unavailable | 2026-12-03T20:01:15.831317+00:00 |
 | [Your Name (Kimi no na wa.) 1080p CZ Titulky](https://prehraj.to/your-name-kimi-no-na-wa-cz-titulky-mkv/5008a4b452be6fa9) (ID 30595306) | [Sdílej 35309289](https://sdilej.cz/35309289/kimi.no.na.wa.2016.cz.titulky.mkv) | upload_unconfirmed | 2026-11-18T12:41:43.363154+00:00 |
 | [Zítra to roztočíme, drahoušku…! 1080p CZ Titulky](https://prehraj.to/zitra-to-roztocime-drahousku-1080p-cz-titulky-mkv/fe0703727ec748f9) (ID 31035642) | [Sdílej 32837775](https://sdilej.cz/32837775/zitra-to-roztocime-drahousku-1976.mkv) | target_unavailable | 2026-11-14T17:36:00.171508+00:00 |
 
