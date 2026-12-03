@@ -385800,17 +385800,19 @@
       "attempts": []
     },
     "9550": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "8671959",
+          "target_video_id": "31671323",
+          "permanent": false,
+          "attempted_at": "2026-12-03T05:01:08.471216+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "8671959",
         "display_name": "Looking Glass 1080p CZ Dabing",
         "planned_at": "2026-12-03T04:47:36.413652+00:00"
-      },
-      "claim": {
-        "worker_id": "0ccf09be35c4487486cb88d9a059a019-shard-0",
-        "claimed_at": "2026-12-03T04:47:37.396487+00:00",
-        "lease_expires_at": "2026-12-03T10:47:37.396487+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31671323",
       "prepared": {
@@ -389548,5 +389550,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T04:55:46.367553+00:00"
+  "updated_at": "2026-12-03T05:01:08.471238+00:00"
 }
