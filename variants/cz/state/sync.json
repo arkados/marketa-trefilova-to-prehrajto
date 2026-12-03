@@ -383375,17 +383375,19 @@
       }
     },
     "28750": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "7250400",
+          "target_video_id": "31665477",
+          "permanent": false,
+          "attempted_at": "2026-12-03T00:53:24.538394+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "7250400",
         "display_name": "Android Cop SD CZ Dabing",
         "planned_at": "2026-12-03T00:51:53.538993+00:00"
-      },
-      "claim": {
-        "worker_id": "8c0825cc286a4050ae859fec3b6ac337-shard-0",
-        "claimed_at": "2026-12-03T00:51:54.478491+00:00",
-        "lease_expires_at": "2026-12-03T06:51:54.478491+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31665477",
       "prepared": {
@@ -387571,5 +387573,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:52:45.139367+00:00"
+  "updated_at": "2026-12-03T00:53:24.538414+00:00"
 }
