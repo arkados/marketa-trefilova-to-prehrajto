@@ -387199,17 +387199,19 @@
       }
     },
     "9070": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22169150",
+          "target_video_id": "31676482",
+          "permanent": false,
+          "attempted_at": "2026-12-03T09:46:48.479106+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22169150",
         "display_name": "Shadow in the Cloud 720p CZ Dabing",
         "planned_at": "2026-12-03T09:14:37.233082+00:00"
-      },
-      "claim": {
-        "worker_id": "bda2df92f795459b9dce853014ac8be1-shard-0",
-        "claimed_at": "2026-12-03T09:14:40.202000+00:00",
-        "lease_expires_at": "2026-12-03T15:14:40.202000+00:00",
-        "run_id": "47057124766"
       },
       "previous_target_id": "31676482",
       "prepared": {
@@ -390642,5 +390644,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T09:22:47.250551+00:00"
+  "updated_at": "2026-12-03T09:46:48.479124+00:00"
 }
