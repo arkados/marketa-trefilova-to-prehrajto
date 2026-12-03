@@ -391267,17 +391267,19 @@
       "attempts": []
     },
     "31767": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31583614",
+          "target_video_id": "31695393",
+          "permanent": false,
+          "attempted_at": "2026-12-03T21:33:55.823140+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31583614",
         "display_name": "Pterodactyl SD CZ Dabing",
         "planned_at": "2026-12-03T21:25:48.289614+00:00"
-      },
-      "claim": {
-        "worker_id": "32773e0f702e40aca3ac90a4bdb6c25c-shard-0",
-        "claimed_at": "2026-12-03T21:25:48.863934+00:00",
-        "lease_expires_at": "2026-12-04T03:25:48.863934+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31695393",
       "prepared": {
@@ -393897,5 +393899,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T21:27:29.927965+00:00"
+  "updated_at": "2026-12-03T21:33:55.823159+00:00"
 }
