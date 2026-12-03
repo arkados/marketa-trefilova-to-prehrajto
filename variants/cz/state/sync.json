@@ -386766,17 +386766,19 @@
       }
     },
     "9330": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28610450",
+          "target_video_id": "31675160",
+          "permanent": false,
+          "attempted_at": "2026-12-03T08:13:43.684169+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28610450",
         "display_name": "After Everything 1080p CZ Dabing",
         "planned_at": "2026-12-03T07:59:50.314375+00:00"
-      },
-      "claim": {
-        "worker_id": "40efba7889b046a7b8f8ebd1aa14071b-shard-0",
-        "claimed_at": "2026-12-03T07:59:51.227580+00:00",
-        "lease_expires_at": "2026-12-03T13:59:51.227580+00:00",
-        "run_id": "47057124766"
       },
       "previous_target_id": "31675160",
       "prepared": {
@@ -390308,5 +390310,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T08:08:39.464198+00:00"
+  "updated_at": "2026-12-03T08:13:43.684188+00:00"
 }
