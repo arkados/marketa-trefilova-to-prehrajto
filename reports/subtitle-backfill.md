@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-03T19:52:27.671470+00:00
+Poslední aktualizace (UTC): 2026-12-03T19:52:54.565195+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 15, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 123, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 16, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 122, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -125,7 +125,7 @@ Kontrol: 1; odesláno: 1; potvrzeno: 1; zbývá k prověření nyní: 151. Důvo
 | [Live Free or Die Hard 1080p CZ Titulky](https://prehraj.to/live-free-or-die-hard-1080p-cz-titulky-mkv/6a67b448e96b3947) (ID 30904979) | [Sdílej 23260210](https://sdilej.cz/23260210/die-hard-4-live-free-or-die-hard-smrtonosna-past-4-0-2007-hd-1080p-ang-cz.mkv) | source_unavailable | 2026-11-17T16:23:14.834186+00:00 |
 | [Lunacy (Šílení) 1080p CZ Titulky](https://prehraj.to/lunacy-sileni-1080p-cz-titulky-mkv/822aea77a1ef13bd) (ID 30984494) | [Sdílej 32997472](https://sdilej.cz/32997472/sileni-2005-fhd-cz.mkv) | target_unavailable | 2026-11-18T13:01:02.645142+00:00 |
 | [Mad Max 1080p CZ Titulky](https://prehraj.to/mad-max-1080p-cz-titulky-mkv/45feab11968b9f26) (ID 31084809) | [Sdílej 31308978](https://sdilej.cz/31308978/1.-mad.max.1979.1080p.bluray.dl.dts.x264-majo.mkv) | target_unavailable | 2026-11-16T06:47:29.465403+00:00 |
-| [Madly (FolleMente) 1080p CZ Titulky](https://prehraj.to/madly-follemente-1080p-cz-titulky-mkv/7249df21acb007e5) (ID 31020680) | [Sdílej 32445017](https://sdilej.cz/32445017/follemente-2025-cz.tit.mkv) | target_unavailable | 2026-11-13T22:56:03.120326+00:00 |
+| [Madly (FolleMente) 1080p CZ Titulky](https://prehraj.to/madly-follemente-1080p-cz-titulky-mkv/7249df21acb007e5) (ID 31020680) | [Sdílej 32445017](https://sdilej.cz/32445017/follemente-2025-cz.tit.mkv) | source_unavailable | 2026-12-03T19:52:52.963864+00:00 |
 | [Monkey Man 1080p CZ titulky](https://prehraj.to/monkey-man-1080p-cz-titulky-mkv/18b68635e024dd77) (ID 31091689) | [Sdílej 28774522](https://sdilej.cz/28774522/monkey.man.2024.1080p.amzn.webrip.ddp5.1.x265.10bit-leon.-en-subs-cz-en-.mkv) | target_unavailable | 2026-11-16T13:23:39.844081+00:00 |
 | [Monsters, Inc. 1080p CZ Titulky](https://prehraj.to/monsters-inc-1080p-cz-titulky-mkv/e9cb96c4f3275984) (ID 30614354) | [Sdílej 27782789](https://sdilej.cz/27782789/monsters-inc.-priserky.s.r.o.-.mkv) | target_unavailable | 2026-11-18T12:51:07.079135+00:00 |
 | [Měsíc nad řekou 1080p CZ Titulky](https://prehraj.to/mesic-nad-rekou-1080p-cz-titulky-mkv/28fd5daa695dc4f8) (ID 31057723) | [Sdílej 35452662](https://sdilej.cz/35452662/mesic-nad-rekou-1953-.1080p.mastercopy.mkv) | target_unavailable | 2026-11-15T10:39:17.652051+00:00 |

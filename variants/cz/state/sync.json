@@ -189207,13 +189207,6 @@
           "source_id": "32144558",
           "target_video_id": "31218280",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:20:50.016021+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32144558",
-          "target_video_id": "31218280",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:45:06.574112+00:00"
         },
         {
@@ -189222,6 +189215,13 @@
           "target_video_id": "31218280",
           "permanent": false,
           "attempted_at": "2026-11-22T22:28:19.562328+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32144558",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:52:54.242050+00:00"
         }
       ],
       "last_plan": {
@@ -390636,7 +390636,15 @@
       }
     },
     "13549": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "25917670",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:52:53.560776+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25917670",
         "display_name": "Mercenary for Justice 720p CZ Dabing",
@@ -393389,5 +393397,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:52:07.190962+00:00"
+  "updated_at": "2026-12-03T19:52:54.242069+00:00"
 }
