@@ -390520,17 +390520,20 @@
       "attempts": []
     },
     "25246": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "14428041",
+          "target_video_id": "31694244",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-03T19:48:36.264786+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14428041",
         "display_name": "Seed of Chucky 1080p CZ Dabing",
         "planned_at": "2026-12-03T19:42:27.942539+00:00"
-      },
-      "claim": {
-        "worker_id": "43cc60832fc64f9a859683fe6df1bea1-shard-0",
-        "claimed_at": "2026-12-03T19:42:28.768100+00:00",
-        "lease_expires_at": "2026-12-04T01:42:28.768100+00:00",
-        "run_id": "47147385024"
       },
       "previous_target_id": "31694244",
       "prepared": {
@@ -393303,5 +393306,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:48:31.730086+00:00"
+  "updated_at": "2026-12-03T19:48:36.264796+00:00"
 }
