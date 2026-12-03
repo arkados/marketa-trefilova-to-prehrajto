@@ -384610,17 +384610,19 @@
       "attempts": []
     },
     "28652": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35074582",
+          "target_video_id": "31667755",
+          "permanent": false,
+          "attempted_at": "2026-12-03T02:26:44.325771+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35074582",
         "display_name": "Altered (2025) 1080p CZ Dabing",
         "planned_at": "2026-12-03T02:24:04.377656+00:00"
-      },
-      "claim": {
-        "worker_id": "a5ca7a3ef1114d9c99245d0836b17a1d-shard-0",
-        "claimed_at": "2026-12-03T02:24:05.307390+00:00",
-        "lease_expires_at": "2026-12-03T08:24:05.307390+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31667755",
       "prepared": {
@@ -388548,5 +388550,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T02:24:57.219265+00:00"
+  "updated_at": "2026-12-03T02:26:44.325791+00:00"
 }
