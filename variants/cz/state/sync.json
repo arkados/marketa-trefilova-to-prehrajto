@@ -384771,17 +384771,19 @@
       }
     },
     "23899": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35118192",
+          "target_video_id": "31667993",
+          "permanent": false,
+          "attempted_at": "2026-12-03T02:42:14.528702+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35118192",
         "display_name": "Holy Man 1080p CZ Dabing",
         "planned_at": "2026-12-03T02:35:43.687931+00:00"
-      },
-      "claim": {
-        "worker_id": "5921e0038a62478cbd978356a8847a60-shard-0",
-        "claimed_at": "2026-12-03T02:35:44.595318+00:00",
-        "lease_expires_at": "2026-12-03T08:35:44.595318+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31667993",
       "prepared": {
@@ -388688,5 +388690,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T02:37:19.772514+00:00"
+  "updated_at": "2026-12-03T02:42:14.528721+00:00"
 }
