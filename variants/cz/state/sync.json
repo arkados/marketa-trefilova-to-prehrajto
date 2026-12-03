@@ -383118,17 +383118,19 @@
       "attempts": []
     },
     "8731": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33734099",
+          "target_video_id": "31664677",
+          "permanent": false,
+          "attempted_at": "2026-12-03T00:32:38.933430+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33734099",
         "display_name": "F9 4K CZ Dabing",
         "planned_at": "2026-12-03T00:15:44.959626+00:00"
-      },
-      "claim": {
-        "worker_id": "29a741dba7c94ad3968d123c1706e028-shard-0",
-        "claimed_at": "2026-12-03T00:15:46.210405+00:00",
-        "lease_expires_at": "2026-12-03T06:15:46.210405+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31664677",
       "prepared": {
@@ -387418,5 +387420,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:32:32.548925+00:00"
+  "updated_at": "2026-12-03T00:32:38.933449+00:00"
 }
