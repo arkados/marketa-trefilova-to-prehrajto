@@ -20125,13 +20125,6 @@
           "source_id": "12671560",
           "target_video_id": "30680839",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:21:55.698270+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "12671560",
-          "target_video_id": "30680839",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:46:02.968883+00:00"
         },
         {
@@ -20140,6 +20133,13 @@
           "target_video_id": "30680839",
           "permanent": false,
           "attempted_at": "2026-11-22T22:29:19.597591+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "12671560",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T20:00:49.619388+00:00"
         }
       ],
       "last_plan": {
@@ -390855,7 +390855,15 @@
       }
     },
     "25620": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "11862620",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T20:00:48.918509+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11862620",
         "display_name": "Code Name: The Cleaner SD CZ Dabing",
@@ -393545,5 +393553,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:59:57.729836+00:00"
+  "updated_at": "2026-12-03T20:00:49.619408+00:00"
 }
