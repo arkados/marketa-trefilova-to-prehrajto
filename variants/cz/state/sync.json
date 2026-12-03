@@ -383872,17 +383872,19 @@
       "attempts": []
     },
     "11810": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26648898",
+          "target_video_id": "31666477",
+          "permanent": false,
+          "attempted_at": "2026-12-03T01:36:43.015248+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26648898",
         "display_name": "Cyborg 1080p CZ Dabing",
         "planned_at": "2026-12-03T01:32:17.783685+00:00"
-      },
-      "claim": {
-        "worker_id": "3429c67694a840e48688068dbbc9fd3f-shard-0",
-        "claimed_at": "2026-12-03T01:32:18.668413+00:00",
-        "lease_expires_at": "2026-12-03T07:32:18.668413+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31666477",
       "prepared": {
@@ -387948,5 +387950,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T01:32:23.200941+00:00"
+  "updated_at": "2026-12-03T01:36:43.015265+00:00"
 }
