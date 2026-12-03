@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-03T19:58:19.899547+00:00
+Poslední aktualizace (UTC): 2026-12-03T19:58:47.414738+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 21, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 117, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 22, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 116, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -67,7 +67,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 159. Dův
 | --- | --- | --- | --- |
 | [12 Mighty Orphans 1080p CZ Titulky](https://prehraj.to/12-mighty-orphans-1080p-cz-titulky-mkv/41c5998d93b07046) (ID 31015540) | [Sdílej 24553606](https://sdilej.cz/24553606/12-nezdolnych-sirotku-webrip-en-tit-cz-2021.mkv) | source_unavailable | 2026-12-03T19:48:31.116290+00:00 |
 | [12 Years a Slave SD](https://prehraj.to/12-years-a-slave-sd-mkv/6a887f8343b9c0e0) (ID 30616683) | [Sdílej 31885004](https://sdilej.cz/31885004/12-let-v-retezech-twelve-years-a-slave-2013-cz-dabing.mkv) | target_unavailable | 2026-11-18T12:51:27.082888+00:00 |
-| [18 Presents 1080p CZ Titulky](https://prehraj.to/18-presents-1080p-cz-titulky-mkv/efa9dd694e4cc863) (ID 31023418) | [Sdílej 19221953](https://sdilej.cz/19221953/18.presents.2020.cz.sub.internal.1080p.web.x264-titulky-cz.mkv) | target_unavailable | 2026-11-14T03:50:40.158155+00:00 |
+| [18 Presents 1080p CZ Titulky](https://prehraj.to/18-presents-1080p-cz-titulky-mkv/efa9dd694e4cc863) (ID 31023418) | [Sdílej 19221953](https://sdilej.cz/19221953/18.presents.2020.cz.sub.internal.1080p.web.x264-titulky-cz.mkv) | source_unavailable | 2026-12-03T19:58:45.574041+00:00 |
 | [28 Years Later: The Bone Temple 4K CZ Titulky](https://prehraj.to/28-years-later-the-bone-temple-4k-cz-titulky-mkv/3ae858459f11bfe9) (ID 30869550) | [Sdílej 33601012](https://sdilej.cz/33601012/28-let-pote-chram-z-kosti-4k-2026-cz-tit-rebelant.mkv) | target_unavailable | 2026-11-18T12:51:38.080807+00:00 |
 | [A Beautiful Mind 720p CZ titulky](https://prehraj.to/a-beautiful-mind-720p-cz-titulky-mkv/6c13b3d7bce3adb2) (ID 31152251) | [Sdílej 26220562](https://sdilej.cz/26220562/cista-duse-2001-.mkv) | target_unavailable | 2026-11-18T13:30:35.696451+00:00 |
 | [A Hard Day's Night 1080p CZ titulky](https://prehraj.to/a-hard-day-s-night-1080p-cz-titulky-mkv/5ee085f36b73998f) (ID 30735890) | [Sdílej 33222569](https://sdilej.cz/33222569/the-beatles-a-hard-day-s-night-1964-fhd-en-cz-tit.mkv) | target_unavailable | 2026-11-18T12:50:38.667256+00:00 |

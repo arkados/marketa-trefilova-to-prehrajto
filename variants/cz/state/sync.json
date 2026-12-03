@@ -132116,13 +132116,6 @@
           "source_id": "30618554",
           "target_video_id": "30987025",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:21:38.626342+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30618554",
-          "target_video_id": "30987025",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:45:53.977651+00:00"
         },
         {
@@ -132131,6 +132124,13 @@
           "target_video_id": "30987025",
           "permanent": false,
           "attempted_at": "2026-11-22T22:29:11.532742+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30618554",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:58:47.091063+00:00"
         }
       ],
       "last_plan": {
@@ -390820,7 +390820,15 @@
       }
     },
     "24979": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28463463",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:58:46.168279+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28463463",
         "display_name": "Godsend 1080p CZ Dabing",
@@ -393519,5 +393527,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:57:59.308641+00:00"
+  "updated_at": "2026-12-03T19:58:47.091084+00:00"
 }
