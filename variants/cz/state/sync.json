@@ -387734,17 +387734,19 @@
       "attempts": []
     },
     "9999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "8829278",
+          "target_video_id": "31680897",
+          "permanent": false,
+          "attempted_at": "2026-12-03T12:09:37.245977+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "8829278",
         "display_name": "Keep Watching 1080p CZ Dabing",
         "planned_at": "2026-12-03T11:57:21.560294+00:00"
-      },
-      "claim": {
-        "worker_id": "7687b4db8eae42a3a029481c59fa3576-shard-0",
-        "claimed_at": "2026-12-03T11:57:26.003335+00:00",
-        "lease_expires_at": "2026-12-03T17:57:26.003335+00:00",
-        "run_id": "47099390683"
       },
       "previous_target_id": "31680897",
       "prepared": {
@@ -391116,5 +391118,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T12:08:07.970281+00:00"
+  "updated_at": "2026-12-03T12:09:37.245995+00:00"
 }
