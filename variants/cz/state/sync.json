@@ -390244,17 +390244,20 @@
       "attempts": []
     },
     "21100": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34023038",
+          "target_video_id": "31693847",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-03T19:48:31.730059+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34023038",
         "display_name": "Balls Up 4K CZ Dabing",
         "planned_at": "2026-12-03T19:27:54.882602+00:00"
-      },
-      "claim": {
-        "worker_id": "b1c58b9739ba46bab851378694505362-shard-0",
-        "claimed_at": "2026-12-03T19:27:55.651743+00:00",
-        "lease_expires_at": "2026-12-04T01:27:55.651743+00:00",
-        "run_id": "47147385024"
       },
       "previous_target_id": "31693847",
       "prepared": {
@@ -393300,5 +393303,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:42:32.319744+00:00"
+  "updated_at": "2026-12-03T19:48:31.730086+00:00"
 }
