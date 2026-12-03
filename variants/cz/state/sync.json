@@ -390588,17 +390588,19 @@
       "attempts": []
     },
     "20087": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "11120900",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:50:33.738959+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11120900",
         "display_name": "Tammy SD CZ Dabing",
         "planned_at": "2026-12-03T19:50:08.117857+00:00"
-      },
-      "claim": {
-        "worker_id": "fbc95ba499cb4ecc84e084b5718b15e1-shard-0",
-        "claimed_at": "2026-12-03T19:50:09.581342+00:00",
-        "lease_expires_at": "2026-12-04T01:50:09.581342+00:00",
-        "run_id": "47147385024"
       }
     },
     "9357": {
@@ -393351,5 +393353,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:50:30.222090+00:00"
+  "updated_at": "2026-12-03T19:50:33.738978+00:00"
 }
