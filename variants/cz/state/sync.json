@@ -392007,17 +392007,19 @@
       }
     },
     "9716": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26129771",
+          "target_video_id": "31697368",
+          "permanent": false,
+          "attempted_at": "2026-12-03T23:16:15.661096+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26129771",
         "display_name": "Outcast 1080p CZ Dabing",
         "planned_at": "2026-12-03T23:06:14.192890+00:00"
-      },
-      "claim": {
-        "worker_id": "a21e0e1d273547aa99aea37a87acbcf6-shard-0",
-        "claimed_at": "2026-12-03T23:06:14.748147+00:00",
-        "lease_expires_at": "2026-12-04T05:06:14.748147+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31697368",
       "prepared": {
@@ -394547,5 +394549,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T23:15:37.021920+00:00"
+  "updated_at": "2026-12-03T23:16:15.661114+00:00"
 }
