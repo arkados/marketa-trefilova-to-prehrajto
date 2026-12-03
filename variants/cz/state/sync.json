@@ -383701,17 +383701,19 @@
       "attempts": []
     },
     "9010": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30860831",
+          "target_video_id": "31665912",
+          "permanent": false,
+          "attempted_at": "2026-12-03T01:19:07.357142+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30860831",
         "display_name": "Holland 1080p CZ Dabing",
         "planned_at": "2026-12-03T01:12:20.357241+00:00"
-      },
-      "claim": {
-        "worker_id": "1966a74a42574343bcf813bc78ebe36e-shard-0",
-        "claimed_at": "2026-12-03T01:12:21.291791+00:00",
-        "lease_expires_at": "2026-12-03T07:12:21.291791+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31665912",
       "prepared": {
@@ -387828,5 +387830,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T01:17:21.422314+00:00"
+  "updated_at": "2026-12-03T01:19:07.357160+00:00"
 }
