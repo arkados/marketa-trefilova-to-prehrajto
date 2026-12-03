@@ -385528,17 +385528,19 @@
       "attempts": []
     },
     "15701": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "14257590",
+          "target_video_id": "31670287",
+          "permanent": false,
+          "attempted_at": "2026-12-03T04:17:45.735284+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14257590",
         "display_name": "End of a Gun 1080p CZ Dabing",
         "planned_at": "2026-12-03T04:09:26.409594+00:00"
-      },
-      "claim": {
-        "worker_id": "acefcc1b25e04797ac7f7d40ee1d5314-shard-0",
-        "claimed_at": "2026-12-03T04:09:27.313513+00:00",
-        "lease_expires_at": "2026-12-03T10:09:27.313513+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31670287",
       "prepared": {
@@ -389328,5 +389330,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T04:13:22.899002+00:00"
+  "updated_at": "2026-12-03T04:17:45.735297+00:00"
 }
