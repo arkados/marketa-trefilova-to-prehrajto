@@ -386579,17 +386579,19 @@
       "attempts": []
     },
     "35045": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33520990",
+          "target_video_id": "31673928",
+          "permanent": false,
+          "attempted_at": "2026-12-03T07:11:55.965008+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33520990",
         "display_name": "Knock Off 4K CZ Dabing",
         "planned_at": "2026-12-03T06:45:49.250933+00:00"
-      },
-      "claim": {
-        "worker_id": "6f31e640519945e88d952e7477f78e2f-shard-0",
-        "claimed_at": "2026-12-03T06:45:50.114613+00:00",
-        "lease_expires_at": "2026-12-03T12:45:50.114613+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31673928",
       "prepared": {
@@ -390130,5 +390132,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:00:59.670372+00:00"
+  "updated_at": "2026-12-03T07:11:55.965022+00:00"
 }
