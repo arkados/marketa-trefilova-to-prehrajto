@@ -384347,17 +384347,19 @@
       "attempts": []
     },
     "9520": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33797151",
+          "target_video_id": "31667385",
+          "permanent": false,
+          "attempted_at": "2026-12-03T02:14:45.043059+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33797151",
         "display_name": "Deep Blue Sea 3 1080p CZ Dabing",
         "planned_at": "2026-12-03T02:07:03.419761+00:00"
-      },
-      "claim": {
-        "worker_id": "932bc4e04671422abdb8b0422b480a24-shard-0",
-        "claimed_at": "2026-12-03T02:07:04.363268+00:00",
-        "lease_expires_at": "2026-12-03T08:07:04.363268+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31667385",
       "prepared": {
@@ -388388,5 +388390,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T02:14:31.660601+00:00"
+  "updated_at": "2026-12-03T02:14:45.043075+00:00"
 }
