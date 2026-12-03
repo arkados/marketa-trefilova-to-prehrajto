@@ -387607,17 +387607,19 @@
       "attempts": []
     },
     "24133": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28437820",
+          "target_video_id": "31679827",
+          "permanent": false,
+          "attempted_at": "2026-12-03T11:44:42.639393+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28437820",
         "display_name": "Monkeybone SD CZ Dabing",
         "planned_at": "2026-12-03T11:18:38.602345+00:00"
-      },
-      "claim": {
-        "worker_id": "33c0e55be22c48d0a6e3c07865e877fe-shard-0",
-        "claimed_at": "2026-12-03T11:18:39.795476+00:00",
-        "lease_expires_at": "2026-12-03T17:18:39.795476+00:00",
-        "run_id": "47057124766"
       },
       "previous_target_id": "31679827",
       "prepared": {
@@ -390980,5 +390982,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T11:43:43.728537+00:00"
+  "updated_at": "2026-12-03T11:44:42.639413+00:00"
 }
