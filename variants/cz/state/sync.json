@@ -383724,17 +383724,19 @@
       }
     },
     "8933": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27555060",
+          "target_video_id": "31666006",
+          "permanent": false,
+          "attempted_at": "2026-12-03T01:22:22.005072+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27555060",
         "display_name": "Obsessed 1080p CZ Dabing",
         "planned_at": "2026-12-03T01:17:16.245428+00:00"
-      },
-      "claim": {
-        "worker_id": "690c689f73694a32b896b489fbef3888-shard-0",
-        "claimed_at": "2026-12-03T01:17:17.240645+00:00",
-        "lease_expires_at": "2026-12-03T07:17:17.240645+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31666006",
       "prepared": {
@@ -387848,5 +387850,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T01:19:35.895289+00:00"
+  "updated_at": "2026-12-03T01:22:22.005178+00:00"
 }
