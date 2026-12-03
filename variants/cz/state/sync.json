@@ -141583,7 +141583,7 @@
       "last_plan": {
         "source_id": "32354388",
         "display_name": "Vítr v kapse 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:28:44.778653+00:00"
+        "planned_at": "2026-12-03T19:55:03.691083+00:00"
       },
       "previous_target_id": "30988211",
       "prepared": {
@@ -141591,6 +141591,12 @@
         "size_bytes": 2900000000,
         "prepared_at": "2026-11-11T07:51:51.618130+00:00",
         "relay_source_id": "32354388"
+      },
+      "claim": {
+        "worker_id": "3e01347c5306469a9deafae4201f193a-shard-0",
+        "claimed_at": "2026-12-03T19:55:05.931141+00:00",
+        "lease_expires_at": "2026-12-04T01:55:05.931141+00:00",
+        "run_id": "47147385024"
       }
     },
     "26392": {
@@ -390731,11 +390737,19 @@
       }
     },
     "9240": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "13471249",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-03T19:55:25.962971+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13471249",
         "display_name": "Fantasy Island 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:54:35.198385+00:00"
+        "planned_at": "2026-12-03T19:55:04.143314+00:00"
       }
     },
     "9288": {
@@ -390743,7 +390757,7 @@
       "last_plan": {
         "source_id": "21030598",
         "display_name": "Poltergeist (2015) 1080p CZ Dabing",
-        "planned_at": "2026-12-03T19:54:35.526828+00:00"
+        "planned_at": "2026-12-03T19:55:04.478270+00:00"
       }
     },
     "13750": {
@@ -390756,7 +390770,12 @@
       "attempts": []
     },
     "34946": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29284667",
+        "display_name": "King Cobra (1999) 1080p CZ Dabing",
+        "planned_at": "2026-12-03T19:55:04.814550+00:00"
+      }
     },
     "9683": {
       "attempts": []
@@ -393449,5 +393468,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:54:59.969824+00:00"
+  "updated_at": "2026-12-03T19:55:25.962988+00:00"
 }
