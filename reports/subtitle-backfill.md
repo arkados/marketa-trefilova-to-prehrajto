@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-03T19:49:37.277701+00:00
+Poslední aktualizace (UTC): 2026-12-03T19:50:04.323719+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 10, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 128, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 567, `attached_verified`: 20, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 11, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 127, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -112,7 +112,7 @@ Kontrol: 1; odesláno: 1; potvrzeno: 1; zbývá k prověření nyní: 151. Důvo
 | [I Am Bolt SD CZ titulky](https://prehraj.to/i-am-bolt-sd-cz-titulky-mkv/150f3b94081bd3d1) (ID 30984744) | [Sdílej 7004752](https://sdilej.cz/7004752/i-am-bolt-2016-titulky.cz.mkv) | target_unavailable | 2026-11-18T13:01:19.681212+00:00 |
 | [I See You 1080p CZ titulky](https://prehraj.to/i-see-you-1080p-cz-titulky-mkv/19ae6e9751c99ab1) (ID 31093833) | [Sdílej 33237368](https://sdilej.cz/33237368/i.see.you.2019.1080p.bluray.dl.ac3.x264-majo.mkv) | target_unavailable | 2026-11-16T16:05:01.673159+00:00 |
 | [Icahn: The Restless Billionaire 1080p CZ Titulky](https://prehraj.to/icahn-the-restless-billionaire-1080p-cz-titulky-mkv/cc800dc5fe12cc55) (ID 31024287) | [Sdílej 32831706](https://sdilej.cz/32831706/icahn.the.restless.billionaire.2022.1080p.web.h264-cz-tit.mkv) | target_unavailable | 2026-11-14T05:40:52.471648+00:00 |
-| [Inside the Mind of a Cat 720p CZ Titulky](https://prehraj.to/inside-the-mind-of-a-cat-720p-cz-titulky-mkv/aaf375a971796bb3) (ID 31018003) | [Sdílej 22592958](https://sdilej.cz/22592958/inside.the.mind.of.a.cat.2022.720p.nf.web-dl.ddp5.1.h.264-smurf-cz-titulky.mkv) | target_unavailable | 2026-11-13T19:15:25.528491+00:00 |
+| [Inside the Mind of a Cat 720p CZ Titulky](https://prehraj.to/inside-the-mind-of-a-cat-720p-cz-titulky-mkv/aaf375a971796bb3) (ID 31018003) | [Sdílej 22592958](https://sdilej.cz/22592958/inside.the.mind.of.a.cat.2022.720p.nf.web-dl.ddp5.1.h.264-smurf-cz-titulky.mkv) | source_unavailable | 2026-12-03T19:50:03.227392+00:00 |
 | [Iron Man 2 1080p CZ Titulky](https://prehraj.to/iron-man-2-1080p-cz-titulky-mkv/a7aa04a1c5e5391b) (ID 31000126) | [Sdílej 24604994](https://sdilej.cz/24604994/05-marvel-iron-man-2-2010-cz.mkv) | source_unavailable | 2026-11-18T23:05:13.132454+00:00 |
 | [It Follows 1080p CZ Titulky](https://prehraj.to/it-follows-1080p-cz-titulky-mkv/ec36d096c40b5d95) (ID 31082032) | [Sdílej 35213743](https://sdilej.cz/35213743/it-follows-2014-.mkv) | target_unavailable | 2026-11-16T03:56:39.315934+00:00 |
 | [John Wick: Chapter 4 1440p CZ titulky](https://prehraj.to/john-wick-chapter-4-1440p-cz-titulky-mkv/f4d1e18a53df6591) (ID 30682158) | [Sdílej 26167173](https://sdilej.cz/26167173/john.wick.chapter.4.2023.2160p.web-dl.ddp5.1.atmos.dv.hdr10-.h.265-cmrg.cztit.mkv) | target_unavailable | 2026-11-18T12:42:53.192808+00:00 |
