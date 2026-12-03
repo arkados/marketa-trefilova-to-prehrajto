@@ -391292,17 +391292,19 @@
       }
     },
     "20386": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32616138",
+          "target_video_id": "31695403",
+          "permanent": false,
+          "attempted_at": "2026-12-03T22:11:55.123015+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32616138",
         "display_name": "The Dinner 1080p CZ Dabing",
         "planned_at": "2026-12-03T21:27:25.715945+00:00"
-      },
-      "claim": {
-        "worker_id": "83099d57b8aa4706b8056d7987262539-shard-0",
-        "claimed_at": "2026-12-03T21:27:26.279172+00:00",
-        "lease_expires_at": "2026-12-04T03:27:26.279172+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31695403",
       "prepared": {
@@ -394054,5 +394056,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:07:13.723672+00:00"
+  "updated_at": "2026-12-03T22:11:55.123034+00:00"
 }
