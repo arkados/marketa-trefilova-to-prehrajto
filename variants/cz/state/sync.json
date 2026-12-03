@@ -386074,17 +386074,19 @@
       }
     },
     "25105": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27580631",
+          "target_video_id": "31672451",
+          "permanent": false,
+          "attempted_at": "2026-12-03T05:53:10.612354+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27580631",
         "display_name": "New York Minute 720p CZ Dabing",
         "planned_at": "2026-12-03T05:27:41.426065+00:00"
-      },
-      "claim": {
-        "worker_id": "b3ba829d93c94516aeb606a5892e3467-shard-0",
-        "claimed_at": "2026-12-03T05:27:43.054973+00:00",
-        "lease_expires_at": "2026-12-03T11:27:43.054973+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31672451",
       "prepared": {
@@ -389790,5 +389792,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T05:53:06.088729+00:00"
+  "updated_at": "2026-12-03T05:53:10.612368+00:00"
 }
