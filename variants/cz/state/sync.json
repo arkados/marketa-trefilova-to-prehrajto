@@ -391560,17 +391560,19 @@
       "attempts": []
     },
     "23614": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34730625",
+          "target_video_id": "31695831",
+          "permanent": false,
+          "attempted_at": "2026-12-03T22:16:24.363869+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34730625",
         "display_name": "The Mangler SD CZ Dabing",
         "planned_at": "2026-12-03T22:14:52.365621+00:00"
-      },
-      "claim": {
-        "worker_id": "9725ebf367e84caebf8770cbb5fed711-shard-0",
-        "claimed_at": "2026-12-03T22:14:52.914830+00:00",
-        "lease_expires_at": "2026-12-04T04:14:52.914830+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31695831",
       "prepared": {
@@ -394094,5 +394096,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:14:56.537550+00:00"
+  "updated_at": "2026-12-03T22:16:24.363887+00:00"
 }
