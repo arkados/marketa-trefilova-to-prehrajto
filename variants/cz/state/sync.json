@@ -382874,17 +382874,19 @@
       }
     },
     "10007": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "10352335",
+          "target_video_id": "31664376",
+          "permanent": false,
+          "attempted_at": "2026-12-03T00:01:50.070370+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "10352335",
         "display_name": "The Curse of Sleeping Beauty 1080p CZ Dabing",
         "planned_at": "2026-12-02T23:57:52.718811+00:00"
-      },
-      "claim": {
-        "worker_id": "78d000e8e1834b2d923993957ffa1826-shard-0",
-        "claimed_at": "2026-12-02T23:57:54.345235+00:00",
-        "lease_expires_at": "2026-12-03T05:57:54.345235+00:00",
-        "run_id": "46988184243"
       },
       "previous_target_id": "31664376",
       "prepared": {
@@ -387154,5 +387156,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:58:25.034008+00:00"
+  "updated_at": "2026-12-03T00:01:50.070390+00:00"
 }
