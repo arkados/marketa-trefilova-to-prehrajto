@@ -385325,17 +385325,19 @@
       }
     },
     "13575": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29010647",
+          "target_video_id": "31669409",
+          "permanent": false,
+          "attempted_at": "2026-12-03T03:43:15.360311+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29010647",
         "display_name": "G-Force 1080p CZ Dabing",
         "planned_at": "2026-12-03T03:34:56.255805+00:00"
-      },
-      "claim": {
-        "worker_id": "534302f5d1294f87ab897bca15ed7089-shard-0",
-        "claimed_at": "2026-12-03T03:34:57.229665+00:00",
-        "lease_expires_at": "2026-12-03T09:34:57.229665+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31669409",
       "prepared": {
@@ -389128,5 +389130,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T03:35:01.919338+00:00"
+  "updated_at": "2026-12-03T03:43:15.360324+00:00"
 }
