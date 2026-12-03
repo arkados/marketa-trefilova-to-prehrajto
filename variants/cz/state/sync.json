@@ -387706,17 +387706,19 @@
       "attempts": []
     },
     "17594": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26176817",
+          "target_video_id": "31680748",
+          "permanent": false,
+          "attempted_at": "2026-12-03T11:57:17.411324+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26176817",
         "display_name": "Acceleration SD CZ Dabing",
         "planned_at": "2026-12-03T11:49:51.886809+00:00"
-      },
-      "claim": {
-        "worker_id": "df08e3ff7aae45728d2eb2821d074068-shard-0",
-        "claimed_at": "2026-12-03T11:49:53.467784+00:00",
-        "lease_expires_at": "2026-12-03T17:49:53.467784+00:00",
-        "run_id": "47099390683"
       },
       "previous_target_id": "31680748",
       "prepared": {
@@ -391043,5 +391045,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T11:57:10.499811+00:00"
+  "updated_at": "2026-12-03T11:57:17.411341+00:00"
 }
