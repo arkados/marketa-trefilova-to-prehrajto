@@ -386628,17 +386628,19 @@
       "attempts": []
     },
     "9426": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13069156",
+          "target_video_id": "31674560",
+          "permanent": false,
+          "attempted_at": "2026-12-03T07:46:53.656919+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13069156",
         "display_name": "Jeruzalem 1080p CZ Dabing",
         "planned_at": "2026-12-03T07:21:47.600321+00:00"
-      },
-      "claim": {
-        "worker_id": "da39775cca0340dd8adc33a6418355dc-shard-0",
-        "claimed_at": "2026-12-03T07:21:49.474158+00:00",
-        "lease_expires_at": "2026-12-03T13:21:49.474158+00:00",
-        "run_id": "47057124766"
       },
       "previous_target_id": "31674560",
       "prepared": {
@@ -390208,5 +390210,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:45:23.752960+00:00"
+  "updated_at": "2026-12-03T07:46:53.656936+00:00"
 }
