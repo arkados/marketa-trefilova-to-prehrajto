@@ -385162,17 +385162,19 @@
       }
     },
     "15111": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34689325",
+          "target_video_id": "31669074",
+          "permanent": false,
+          "attempted_at": "2026-12-03T03:25:32.969709+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34689325",
         "display_name": "Hot Seat 1080p CZ Dabing",
         "planned_at": "2026-12-03T03:21:43.245123+00:00"
-      },
-      "claim": {
-        "worker_id": "5e635e90a295477aa041079c5d61d415-shard-0",
-        "claimed_at": "2026-12-03T03:21:44.194989+00:00",
-        "lease_expires_at": "2026-12-03T09:21:44.194989+00:00",
-        "run_id": "47023395589"
       },
       "previous_target_id": "31669074",
       "prepared": {
@@ -389048,5 +389050,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T03:24:28.986666+00:00"
+  "updated_at": "2026-12-03T03:25:32.969724+00:00"
 }
