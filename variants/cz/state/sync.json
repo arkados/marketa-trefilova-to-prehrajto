@@ -389632,17 +389632,19 @@
       }
     },
     "20638": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33730030",
+          "target_video_id": "31691375",
+          "permanent": false,
+          "attempted_at": "2026-12-03T18:24:23.045811+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33730030",
         "display_name": "Precious Cargo SD CZ Dabing",
         "planned_at": "2026-12-03T18:22:25.276629+00:00"
-      },
-      "claim": {
-        "worker_id": "878da3a0f7174059848dd43f3494b3f5-shard-0",
-        "claimed_at": "2026-12-03T18:22:26.115620+00:00",
-        "lease_expires_at": "2026-12-04T00:22:26.115620+00:00",
-        "run_id": "47147385024"
       },
       "previous_target_id": "31691375",
       "prepared": {
@@ -392610,5 +392612,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T18:22:31.582036+00:00"
+  "updated_at": "2026-12-03T18:24:23.045828+00:00"
 }
