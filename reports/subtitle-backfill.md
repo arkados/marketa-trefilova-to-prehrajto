@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T10:27:32.978313+00:00
+Poslední aktualizace (UTC): 2026-12-04T10:27:39.438235+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 600, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 25, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 75, `upload_unconfirmed`: 9
+Stavy: `already_has_czech`: 601, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 25, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 74, `upload_unconfirmed`: 9
 
 ## Poslední dávka
 
@@ -136,7 +136,6 @@ Kontrol: 14; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 45. Důvo
 | [Skyking (#SKYKING) 1080p CZ titulky](https://prehraj.to/skyking-skyking-1080p-cz-titulky-mkv/f146a58059f0f6dc) (ID 30987918) | [Sdílej 34014919](https://sdilej.cz/34014919/skyking.2026.sk.titulky.1080p.mkv) | target_unavailable | 2026-12-04T09:50:20.051127+00:00 |
 | [Stagecoach (1939) 1080p CZ Titulky](https://prehraj.to/stagecoach-1939-1080p-cz-titulky-mkv/363183867fb1c642) (ID 30656542) | [Sdílej 34968556](https://sdilej.cz/34968556/prepadeni-western-usa-claire-trevor-john-wayne-1939-cztit.1080p.mkv) | upload_unconfirmed | 2026-12-04T09:30:00.242084+00:00 |
 | [Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky](https://prehraj.to/star-wars-episode-iii-revenge-of-the-sith-star-wars-episode-iii-revenge-of-the-sith-1080p-cz-titulky-mkv/1b5123c808358112) (ID 30661597) | [Sdílej 29667772](https://sdilej.cz/29667772/star-wars-epizoda-iii-pomsta-sithu-cz-1080p.mkv) | target_unavailable | 2026-12-04T09:30:12.373091+00:00 |
-| [Starship Troopers 1080p CZ titulky](https://prehraj.to/starship-troopers-1080p-cz-titulky-mkv/3ea709a6809cb4a8) (ID 31599453) | [Sdílej 35202201](https://sdilej.cz/35202201/starship.troopers.1997.1080p.bluray.dl.truehd.x264-majo.mkv) | target_unavailable | 2026-12-01T12:57:17.545873+00:00 |
 | [Storm Boy 1080p CZ Titulky](https://prehraj.to/storm-boy-1080p-cz-titulky-mkv/ffb88184b9c52296) (ID 31023557) | [Sdílej 11694349](https://sdilej.cz/11694349/storm.boy.2019.1080p.bluray.h264.ac3-cz-titulky.mkv) | source_unavailable | 2026-12-03T19:59:13.328937+00:00 |
 | [Straight Up 1080p CZ Titulky](https://prehraj.to/straight-up-1080p-cz-titulky-mkv/010b7b33f87bd1a5) (ID 31024574) | [Sdílej 14062612](https://sdilej.cz/14062612/straight.up.2019.1080p.webrip.x264.cz.tit.mkv) | source_unavailable | 2026-12-03T19:59:50.739483+00:00 |
 | [Super 8 720p CZ Titulky](https://prehraj.to/super-8-720p-cz-titulky-mkv/d5cd79cf2c765ab9) (ID 30970243) | [Sdílej 16310205](https://sdilej.cz/16310205/super-8-2011-sci-fi-cz-dab-720p-hd.mkv) | target_unavailable | 2026-12-04T09:40:14.753836+00:00 |
