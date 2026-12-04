@@ -400538,17 +400538,19 @@
       }
     },
     "25786": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "14679615",
+          "target_video_id": "31708869",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:34:30.763409+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14679615",
         "display_name": "Attack Force SD CZ Dabing",
         "planned_at": "2026-12-04T08:33:36.744919+00:00"
-      },
-      "claim": {
-        "worker_id": "d430689445574253ae8eb8ec0542c091-shard-0",
-        "claimed_at": "2026-12-04T08:33:37.907944+00:00",
-        "lease_expires_at": "2026-12-04T14:33:37.907944+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708869",
       "prepared": {
@@ -401314,5 +401316,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:33:41.837071+00:00"
+  "updated_at": "2026-12-04T08:34:30.763426+00:00"
 }
