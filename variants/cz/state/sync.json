@@ -394184,17 +394184,19 @@
       "attempts": []
     },
     "10000": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33768760",
+          "target_video_id": "31704791",
+          "permanent": false,
+          "attempted_at": "2026-12-04T03:15:12.969805+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33768760",
         "display_name": "Hellraiser: Judgment 1080p CZ Dabing",
         "planned_at": "2026-12-04T03:13:09.537664+00:00"
-      },
-      "claim": {
-        "worker_id": "7051435c10164975854eafd22570f426-shard-0",
-        "claimed_at": "2026-12-04T03:13:10.561683+00:00",
-        "lease_expires_at": "2026-12-04T09:13:10.561683+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31704791",
       "prepared": {
@@ -396220,5 +396222,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:14:49.578407+00:00"
+  "updated_at": "2026-12-04T03:15:12.969821+00:00"
 }
