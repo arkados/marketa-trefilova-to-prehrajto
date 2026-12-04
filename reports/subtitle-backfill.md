@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T20:22:30.650678+00:00
+Poslední aktualizace (UTC): 2026-12-04T20:22:34.274027+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
@@ -133,7 +133,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 30. Důvo
 | [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-12-04T19:56:29.655979+00:00 |
 | [Show Me the Father 1080p CZ Titulky](https://prehraj.to/show-me-the-father-1080p-cz-titulky-mkv/bd2f22a6b772b8e8) (ID 31024476) | [Sdílej 19837193](https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv) | target_unavailable | 2026-12-04T19:54:05.013294+00:00 |
 | [Singin' in the Rain SD](https://prehraj.to/singin-in-the-rain-sd-mp4/2de17edf2d52a7eb) (ID 30677056) | [Sdílej 15908236](https://sdilej.cz/15908236/zpivani-v-desti-czdab.mp4) | target_unavailable | 2026-12-04T19:56:24.413606+00:00 |
-| [Skyking (#SKYKING) 1080p CZ titulky](https://prehraj.to/skyking-skyking-1080p-cz-titulky-mkv/f146a58059f0f6dc) (ID 30987918) | [Sdílej 34014919](https://sdilej.cz/34014919/skyking.2026.sk.titulky.1080p.mkv) | target_unavailable | 2026-12-04T09:50:20.051127+00:00 |
+| [Skyking (#SKYKING) 1080p CZ titulky](https://prehraj.to/skyking-skyking-1080p-cz-titulky-mkv/f146a58059f0f6dc) (ID 30987918) | [Sdílej 34014919](https://sdilej.cz/34014919/skyking.2026.sk.titulky.1080p.mkv) | target_unavailable | 2026-12-04T20:22:34.273971+00:00 |
 | [Stagecoach (1939) 1080p CZ Titulky](https://prehraj.to/stagecoach-1939-1080p-cz-titulky-mkv/363183867fb1c642) (ID 30656542) | [Sdílej 34968556](https://sdilej.cz/34968556/prepadeni-western-usa-claire-trevor-john-wayne-1939-cztit.1080p.mkv) | upload_unconfirmed | 2026-12-04T20:03:06.644504+00:00 |
 | [Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky](https://prehraj.to/star-wars-episode-iii-revenge-of-the-sith-star-wars-episode-iii-revenge-of-the-sith-1080p-cz-titulky-mkv/1b5123c808358112) (ID 30661597) | [Sdílej 29667772](https://sdilej.cz/29667772/star-wars-epizoda-iii-pomsta-sithu-cz-1080p.mkv) | target_unavailable | 2026-12-04T20:03:18.623474+00:00 |
 | [Storm Boy 1080p CZ Titulky](https://prehraj.to/storm-boy-1080p-cz-titulky-mkv/ffb88184b9c52296) (ID 31023557) | [Sdílej 11694349](https://sdilej.cz/11694349/storm.boy.2019.1080p.bluray.h264.ac3-cz-titulky.mkv) | source_unavailable | 2026-12-04T19:53:52.872440+00:00 |
