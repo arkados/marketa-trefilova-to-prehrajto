@@ -398640,17 +398640,19 @@
       }
     },
     "13375": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28406523",
+          "target_video_id": "31707933",
+          "permanent": false,
+          "attempted_at": "2026-12-04T07:05:40.938948+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28406523",
         "display_name": "Ultraviolet 1080p CZ Dabing",
         "planned_at": "2026-12-04T07:03:45.156836+00:00"
-      },
-      "claim": {
-        "worker_id": "8f41c04daaff45a18d3efab8732c686e-shard-0",
-        "claimed_at": "2026-12-04T07:03:46.334471+00:00",
-        "lease_expires_at": "2026-12-04T13:03:46.334471+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707933",
       "prepared": {
@@ -399797,5 +399799,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:03:50.302845+00:00"
+  "updated_at": "2026-12-04T07:05:40.938966+00:00"
 }
