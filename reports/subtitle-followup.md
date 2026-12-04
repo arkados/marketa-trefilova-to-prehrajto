@@ -715,8 +715,8 @@ Attach subtitles only after target processing has finished.
 | The Disappearance of Josef Mengele (Das Verschwinden des Josef Mengele) 1080p CZ titulky | 31030581 | https://sdilej.cz/34039821/zmizeni-josefa-menegeleho-das-verschwinden-des-josef-mengele-2025-cz-titulky.mkv | Complete: Czech subtitles verified |
 | Zítra to roztočíme, drahoušku…! 1080p CZ Titulky | 31035642 | https://sdilej.cz/32837775/zitra-to-roztocime-drahousku-1976.mkv | Extract Czech track from exact source after processing |
 | A Stitch in Time SD CZ titulky | 31036267 | https://sdilej.cz/33109570/zasah.v.pravou.chvili.a.stich.in.time.1963.eridanus.cz.mkv | Complete: Czech subtitles verified |
-| Fany 1080p CZ Titulky | 31036927 | https://sdilej.cz/26914298/rany-cz-1080p.mp4 | Extract Czech track from exact source after processing |
-| Waltzing Matilda (2023 film) (Tancuj Matyldo) 1080p CZ Titulky | 31039840 | https://sdilej.cz/34082832/tancuj.matyldo.2023.mkv | Extract Czech track from exact source after processing |
+| Fany 1080p CZ titulky | 31036927 | https://sdilej.cz/26914298/rany-cz-1080p.mp4 | Complete: Czech subtitles verified |
+| Waltzing Matilda (2023 film) (Tancuj Matyldo) 1080p CZ titulky | 31039840 | https://sdilej.cz/34082832/tancuj.matyldo.2023.mkv | Complete: Czech subtitles verified |
 | Thanks for Every New Morning (Díky za každé nové ráno) 1080p CZ Titulky | 31046004 | https://sdilej.cz/32018336/diky-za-kazde-nove-rano-1994-komedie-cz-ivana-chylkova-fhd.mkv | Extract Czech track from exact source after processing |
 | Wild Prague (Planeta Praha) 1080p CZ Titulky | 31048440 | https://sdilej.cz/26860783/planeta-praha-2022-dokument-hd-5.1-cz-dabing.mkv | Extract Czech track from exact source after processing |
 | Invincibles (Neporazitelní) 1080p CZ Titulky | 31051864 | https://sdilej.cz/33299236/neporazitelni-2025-.mkv | Complete: Czech subtitles verified |
