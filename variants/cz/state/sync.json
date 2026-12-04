@@ -397186,17 +397186,19 @@
       }
     },
     "13789": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30617800",
+          "target_video_id": "31707302",
+          "permanent": false,
+          "attempted_at": "2026-12-04T05:58:27.006818+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30617800",
         "display_name": "Starship Troopers 3: Marauder 1080p CZ Dabing",
         "planned_at": "2026-12-04T05:56:22.665139+00:00"
-      },
-      "claim": {
-        "worker_id": "3fdce80db07241e397b3d2890b625fc1-shard-0",
-        "claimed_at": "2026-12-04T05:56:23.816022+00:00",
-        "lease_expires_at": "2026-12-04T11:56:23.816022+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707302",
       "prepared": {
@@ -398667,5 +398669,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T05:58:04.570354+00:00"
+  "updated_at": "2026-12-04T05:58:27.006835+00:00"
 }
