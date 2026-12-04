@@ -400620,17 +400620,19 @@
       }
     },
     "29995": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34329875",
+          "target_video_id": "31708888",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:39:36.516136+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34329875",
         "display_name": "Druids 720p CZ Dabing",
         "planned_at": "2026-12-04T08:36:22.576154+00:00"
-      },
-      "claim": {
-        "worker_id": "a9b348c4020248e4b72c19702e0710da-shard-0",
-        "claimed_at": "2026-12-04T08:36:23.777606+00:00",
-        "lease_expires_at": "2026-12-04T14:36:23.777606+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708888",
       "prepared": {
@@ -400669,6 +400671,12 @@
         "source_id": "22272511",
         "display_name": "Norm of the North 1080p CZ Dabing",
         "planned_at": "2026-12-04T08:39:30.284141+00:00"
+      },
+      "claim": {
+        "worker_id": "2be8a0060a4e4f2e80362d93ad6f8591-shard-0",
+        "claimed_at": "2026-12-04T08:39:35.915714+00:00",
+        "lease_expires_at": "2026-12-04T14:39:35.915714+00:00",
+        "run_id": "47271275755"
       }
     },
     "24363": {
@@ -401403,5 +401411,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:39:30.284160+00:00"
+  "updated_at": "2026-12-04T08:39:36.516155+00:00"
 }
