@@ -395805,17 +395805,19 @@
       }
     },
     "11540": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "32874666",
+          "target_video_id": "31706515",
+          "permanent": false,
+          "attempted_at": "2026-12-04T04:44:33.187385+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32874666",
         "display_name": "Rhinestone 1080p CZ Dabing",
         "planned_at": "2026-12-04T04:42:19.817641+00:00"
-      },
-      "claim": {
-        "worker_id": "a0a9dd5406ac4dd0bb48e74970462475-shard-0",
-        "claimed_at": "2026-12-04T04:42:20.782344+00:00",
-        "lease_expires_at": "2026-12-04T10:42:20.782344+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31706515",
       "prepared": {
@@ -397514,5 +397516,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:43:22.246163+00:00"
+  "updated_at": "2026-12-04T04:44:33.187401+00:00"
 }
