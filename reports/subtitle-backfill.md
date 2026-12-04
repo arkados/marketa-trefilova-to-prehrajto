@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T10:27:02.963021+00:00
+Poslední aktualizace (UTC): 2026-12-04T10:27:09.233015+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 598, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 25, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 78, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 599, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 25, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -100,7 +100,6 @@ Kontrol: 14; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 45. Důvo
 | [Green Book 1080p](https://prehraj.to/green-book-mp4/2e88bec948b595b6) (ID 30609217) | [Sdílej 31912774](https://sdilej.cz/31912774/green.book.2018.1080p.bluray.h264.aac-rarbg.mp4) | target_unavailable | 2026-12-04T09:39:26.985435+00:00 |
 | [Holding the Man SD CZ titulky](https://prehraj.to/holding-the-man-sd-cz-titulky-mkv/6e058f9b3970f1cb) (ID 31509486) | [Sdílej 12963268](https://sdilej.cz/12963268/holding-the-man-v-muzskem-objeti-2015-70-ceske-titulky.mkv) | target_unavailable | 2026-11-28T19:34:04.014126+00:00 |
 | [How I Became a Gangster (Jak zostalem gangsterem. Historia prawdziwa) 1080p CZ Titulky](https://prehraj.to/how-i-became-a-gangster-jak-zostalem-gangsterem-historia-prawdziwa-1080p-cz-titulky-mkv/eac6b5d7ef9dc2b1) (ID 31021388) | [Sdílej 24575270](https://sdilej.cz/24575270/jak-jsem-se-stal-gangsterem-webrip-pl-en-tit-cz.mkv) | source_unavailable | 2026-12-03T19:53:30.360880+00:00 |
-| [How to Steal a Million 1080p CZ titulky](https://prehraj.to/how-to-steal-a-million-1080p-cz-titulky-mkv/e33b7a73c3c6577d) (ID 31484229) | [Sdílej 34156944](https://sdilej.cz/34156944/jak-ukrast-venusi-1966-1080p-en-pol-cz-dab.mkv) | target_unavailable | 2026-11-28T02:39:22.127674+00:00 |
 | [I Am Bolt SD CZ titulky](https://prehraj.to/i-am-bolt-sd-cz-titulky-mkv/150f3b94081bd3d1) (ID 30984744) | [Sdílej 7004752](https://sdilej.cz/7004752/i-am-bolt-2016-titulky.cz.mkv) | target_unavailable | 2026-12-04T09:49:36.454261+00:00 |
 | [Icahn: The Restless Billionaire 1080p CZ Titulky](https://prehraj.to/icahn-the-restless-billionaire-1080p-cz-titulky-mkv/cc800dc5fe12cc55) (ID 31024287) | [Sdílej 32831706](https://sdilej.cz/32831706/icahn.the.restless.billionaire.2022.1080p.web.h264-cz-tit.mkv) | target_unavailable | 2026-12-03T19:59:19.177901+00:00 |
 | [Inside the Mind of a Cat 720p CZ Titulky](https://prehraj.to/inside-the-mind-of-a-cat-720p-cz-titulky-mkv/aaf375a971796bb3) (ID 31018003) | [Sdílej 22592958](https://sdilej.cz/22592958/inside.the.mind.of.a.cat.2022.720p.nf.web-dl.ddp5.1.h.264-smurf-cz-titulky.mkv) | source_unavailable | 2026-12-03T19:50:03.227392+00:00 |
