@@ -400338,17 +400338,19 @@
       }
     },
     "10223": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11419226",
+          "target_video_id": "31708787",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:26:52.711448+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11419226",
         "display_name": "Holmes & Watson 1080p CZ Dabing",
         "planned_at": "2026-12-04T08:24:14.489186+00:00"
-      },
-      "claim": {
-        "worker_id": "d16d72fd876843b4bd655171b14c90d1-shard-0",
-        "claimed_at": "2026-12-04T08:24:15.667419+00:00",
-        "lease_expires_at": "2026-12-04T14:24:15.667419+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708787",
       "prepared": {
@@ -401174,5 +401176,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:25:22.016670+00:00"
+  "updated_at": "2026-12-04T08:26:52.711467+00:00"
 }
