@@ -401218,17 +401218,19 @@
       }
     },
     "12842": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "19507507",
+          "target_video_id": "31709335",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:08:55.222056+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "19507507",
         "display_name": "Dungeons & Dragons 1080p CZ Dabing",
         "planned_at": "2026-12-04T09:02:06.992228+00:00"
-      },
-      "claim": {
-        "worker_id": "6a51af43f5884703a04d7b332d7ed674-shard-0",
-        "claimed_at": "2026-12-04T09:02:08.172604+00:00",
-        "lease_expires_at": "2026-12-04T15:02:08.172604+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31709335",
       "prepared": {
@@ -401908,5 +401910,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:07:15.440034+00:00"
+  "updated_at": "2026-12-04T09:08:55.222074+00:00"
 }
