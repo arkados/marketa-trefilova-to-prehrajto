@@ -397137,17 +397137,19 @@
       }
     },
     "9810": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29086886",
+          "target_video_id": "31707283",
+          "permanent": false,
+          "attempted_at": "2026-12-04T05:57:13.081775+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29086886",
         "display_name": "Rings 1080p CZ Dabing",
         "planned_at": "2026-12-04T05:54:51.588060+00:00"
-      },
-      "claim": {
-        "worker_id": "faa0b80c1a4e403ca36cb17bc52fa29f-shard-0",
-        "claimed_at": "2026-12-04T05:54:52.744912+00:00",
-        "lease_expires_at": "2026-12-04T11:54:52.744912+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707283",
       "prepared": {
@@ -398627,5 +398629,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T05:56:27.780434+00:00"
+  "updated_at": "2026-12-04T05:57:13.081793+00:00"
 }
