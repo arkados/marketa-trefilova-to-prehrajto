@@ -393521,17 +393521,19 @@
       }
     },
     "13542": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "16395656",
+          "target_video_id": "31703079",
+          "permanent": false,
+          "attempted_at": "2026-12-04T02:25:02.360108+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "16395656",
         "display_name": "Superhero Movie 1080p CZ Dabing",
         "planned_at": "2026-12-04T02:18:40.559292+00:00"
-      },
-      "claim": {
-        "worker_id": "3f4b3be5fc934dc58f3db5a1b41afd73-shard-0",
-        "claimed_at": "2026-12-04T02:18:41.479991+00:00",
-        "lease_expires_at": "2026-12-04T08:18:41.479991+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31703079",
       "prepared": {
@@ -395680,5 +395682,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T02:21:52.686890+00:00"
+  "updated_at": "2026-12-04T02:25:02.360123+00:00"
 }
