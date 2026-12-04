@@ -400517,17 +400517,19 @@
       }
     },
     "10225": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28040189",
+          "target_video_id": "31708852",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:35:54.874417+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28040189",
         "display_name": "Escape Plan 2: Hades 1080p CZ Dabing",
         "planned_at": "2026-12-04T08:32:21.398499+00:00"
-      },
-      "claim": {
-        "worker_id": "438639e4715b497191fba58a604bf95f-shard-0",
-        "claimed_at": "2026-12-04T08:32:22.517902+00:00",
-        "lease_expires_at": "2026-12-04T14:32:22.517902+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708852",
       "prepared": {
@@ -401336,5 +401338,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:35:47.444986+00:00"
+  "updated_at": "2026-12-04T08:35:54.874434+00:00"
 }
