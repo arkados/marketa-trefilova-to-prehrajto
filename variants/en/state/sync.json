@@ -1796,13 +1796,6 @@
           "source_id": "22817696",
           "target_video_id": "30676098",
           "permanent": false,
-          "attempted_at": "2026-12-04T17:51:11.344058+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22817696",
-          "target_video_id": "30676098",
-          "permanent": false,
           "attempted_at": "2026-12-04T18:38:08.103237+00:00"
         },
         {
@@ -1811,6 +1804,13 @@
           "target_video_id": "30676098",
           "permanent": false,
           "attempted_at": "2026-12-04T19:15:17.555816+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "22817696",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:45:43.783956+00:00"
         }
       ],
       "last_plan": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:45:20.978832+00:00"
+  "updated_at": "2026-12-04T19:45:43.783970+00:00"
 }
