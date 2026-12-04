@@ -393710,17 +393710,19 @@
       }
     },
     "9480": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28546797",
+          "target_video_id": "31703956",
+          "permanent": false,
+          "attempted_at": "2026-12-04T03:12:45.902757+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28546797",
         "display_name": "Night Swim 1440p CZ Dabing",
         "planned_at": "2026-12-04T02:44:10.238591+00:00"
-      },
-      "claim": {
-        "worker_id": "d66331bd9fb145948238f4988ff902d9-shard-0",
-        "claimed_at": "2026-12-04T02:44:11.193499+00:00",
-        "lease_expires_at": "2026-12-04T08:44:11.193499+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31703956",
       "prepared": {
@@ -396162,5 +396164,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:12:42.508614+00:00"
+  "updated_at": "2026-12-04T03:12:45.902781+00:00"
 }
