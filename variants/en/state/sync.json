@@ -10815,13 +10815,6 @@
           "source_id": "33222569",
           "target_video_id": "30735890",
           "permanent": false,
-          "attempted_at": "2026-12-04T18:31:13.197505+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33222569",
-          "target_video_id": "30735890",
-          "permanent": false,
           "attempted_at": "2026-12-04T19:07:03.959494+00:00"
         },
         {
@@ -10830,6 +10823,13 @@
           "source_id": "33222569",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:40:19.949077+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33222569",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:51:49.018871+00:00"
         }
       ],
       "last_plan": {
@@ -10843,12 +10843,6 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-02T16:05:44.247867+00:00",
         "relay_source_id": "33222569"
-      },
-      "claim": {
-        "worker_id": "61838201ce7e4fcf89beff2626d586e7-shard-0",
-        "claimed_at": "2026-12-04T19:51:26.756188+00:00",
-        "lease_expires_at": "2026-12-05T01:51:26.756188+00:00",
-        "run_id": "47390849309"
       }
     },
     "32466": {
@@ -22876,7 +22870,7 @@
       "last_plan": {
         "source_id": "26365359",
         "display_name": "The Night of the 12th (La Nuit du 12) 1080p CZ titulky",
-        "planned_at": "2026-12-04T19:40:20.601987+00:00"
+        "planned_at": "2026-12-04T19:51:49.815685+00:00"
       },
       "previous_target_id": "30988430",
       "prepared": {
@@ -101076,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:51:45.409365+00:00"
+  "updated_at": "2026-12-04T19:51:49.815698+00:00"
 }
