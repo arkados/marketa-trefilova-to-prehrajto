@@ -97832,12 +97832,19 @@
           "reason": "Source detail has no authenticated download link; source_id=33205518",
           "permanent": false,
           "attempted_at": "2026-11-09T03:26:25.852539+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33205518",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:49:00.880670+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33205518",
         "display_name": "Ready or Not (2019) 4K CZ Dabing",
-        "planned_at": "2026-12-04T19:48:04.860732+00:00"
+        "planned_at": "2026-12-04T19:48:38.465112+00:00"
       }
     },
     "18107": {
@@ -98118,7 +98125,7 @@
       "last_plan": {
         "source_id": "32222414",
         "display_name": "Companion 4K CZ Dabing",
-        "planned_at": "2026-11-09T07:48:45.737493+00:00"
+        "planned_at": "2026-12-04T19:48:39.017349+00:00"
       },
       "previous_target_id": "30938431"
     },
@@ -98164,7 +98171,7 @@
       "last_plan": {
         "source_id": "33973334",
         "display_name": "Conan the Barbarian (1982) 1080p CZ Dabing",
-        "planned_at": "2026-11-09T08:07:44.581637+00:00"
+        "planned_at": "2026-12-04T19:48:38.757247+00:00"
       }
     },
     "23924": {
@@ -126538,7 +126545,7 @@
       "last_plan": {
         "source_id": "28731473",
         "display_name": "DogMan (2023) 4K CZ Dabing",
-        "planned_at": "2026-12-04T19:48:04.509797+00:00"
+        "planned_at": "2026-12-04T19:48:38.082266+00:00"
       },
       "previous_target_id": "30985064",
       "prepared": {
@@ -126546,6 +126553,12 @@
         "size_bytes": 20800000000,
         "prepared_at": "2026-11-10T18:50:48.316510+00:00",
         "relay_source_id": "28731473"
+      },
+      "claim": {
+        "worker_id": "481464f5b3a54ccea38db598d7a43160-shard-0",
+        "claimed_at": "2026-12-04T19:49:00.003678+00:00",
+        "lease_expires_at": "2026-12-05T01:49:00.003678+00:00",
+        "run_id": "47390849309"
       }
     },
     "13240": {
@@ -407733,5 +407746,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:48:27.554457+00:00"
+  "updated_at": "2026-12-04T19:49:00.880699+00:00"
 }
