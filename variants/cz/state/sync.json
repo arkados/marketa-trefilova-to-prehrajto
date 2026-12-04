@@ -98691,18 +98691,19 @@
           "reason": "Request failed for https://sdilej.cz/34446792/strasidelne-vanoce-1988-fantasy-komedie-czdab.bluray.1080p.mkv (HTTP None)",
           "permanent": false,
           "attempted_at": "2026-11-09T10:29:45.651146+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34446792",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:54:31.068510+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34446792",
         "display_name": "Scrooged 1080p CZ Dabing",
         "planned_at": "2026-12-04T19:53:58.814499+00:00"
-      },
-      "claim": {
-        "worker_id": "be77cf03f44f4d0b89f359107311f218-shard-0",
-        "claimed_at": "2026-12-04T19:54:02.781744+00:00",
-        "lease_expires_at": "2026-12-05T01:54:02.781744+00:00",
-        "run_id": "47390849309"
       }
     },
     "17975": {
@@ -138284,13 +138285,6 @@
           "source_id": "30905918",
           "target_video_id": "30987234",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:27:33.188415+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30905918",
-          "target_video_id": "30987234",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:48:39.357063+00:00"
         },
         {
@@ -138299,6 +138293,13 @@
           "target_video_id": "30987234",
           "permanent": false,
           "attempted_at": "2026-11-22T22:32:00.752293+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30905918",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:54:31.813120+00:00"
         }
       ],
       "last_plan": {
@@ -138312,12 +138313,6 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-11T04:01:14.860522+00:00",
         "relay_source_id": "30905918"
-      },
-      "claim": {
-        "worker_id": "3319535dc4ee41c985185ab2798a2d7d-shard-0",
-        "claimed_at": "2026-12-04T19:54:03.079870+00:00",
-        "lease_expires_at": "2026-12-05T01:54:03.079870+00:00",
-        "run_id": "47390849309"
       }
     },
     "16081": {
@@ -407801,5 +407796,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:54:03.079899+00:00"
+  "updated_at": "2026-12-04T19:54:31.813146+00:00"
 }
