@@ -392805,17 +392805,19 @@
       }
     },
     "9326": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27787489",
+          "target_video_id": "31699400",
+          "permanent": false,
+          "attempted_at": "2026-12-04T00:18:23.095002+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27787489",
         "display_name": "Expend4bles 1080p CZ Dabing",
         "planned_at": "2026-12-04T00:11:24.364370+00:00"
-      },
-      "claim": {
-        "worker_id": "8bb213d781084bc4a066f92c0d3132fc-shard-0",
-        "claimed_at": "2026-12-04T00:11:24.944310+00:00",
-        "lease_expires_at": "2026-12-04T06:11:24.944310+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31699400",
       "prepared": {
@@ -395120,5 +395122,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T00:15:00.373873+00:00"
+  "updated_at": "2026-12-04T00:18:23.095018+00:00"
 }
