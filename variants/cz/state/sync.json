@@ -401522,17 +401522,19 @@
       "attempts": []
     },
     "24810": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23614394",
+          "target_video_id": "31709946",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:42:23.532417+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23614394",
         "display_name": "Highlander: The Source 1080p CZ Dabing",
         "planned_at": "2026-12-04T09:38:19.996703+00:00"
-      },
-      "claim": {
-        "worker_id": "7bfd9383e6394d58b11e4081354c0a98-shard-0",
-        "claimed_at": "2026-12-04T09:38:21.524567+00:00",
-        "lease_expires_at": "2026-12-04T15:38:21.524567+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31709946",
       "prepared": {
@@ -402144,5 +402146,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:42:07.762102+00:00"
+  "updated_at": "2026-12-04T09:42:23.532433+00:00"
 }
