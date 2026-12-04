@@ -756,6 +756,6 @@ Attach subtitles only after target processing has finished.
 | Enemy at the Gates 1080p CZ titulky | 31451600 | https://sdilej.cz/34336525/nepritel-pred-branami-2001-valecne-drama-czdab.bluray.1080p.mkv | Complete: Czech subtitles verified |
 | How to Steal a Million 1080p CZ titulky | 31484229 | https://sdilej.cz/34156944/jak-ukrast-venusi-1966-1080p-en-pol-cz-dab.mkv | Complete: Czech subtitles verified |
 | Holding the Man SD CZ titulky | 31509486 | https://sdilej.cz/12963268/holding-the-man-v-muzskem-objeti-2015-70-ceske-titulky.mkv | Extract Czech track from exact source after processing |
-| Darkest Hour SD CZ titulky | 31518293 | https://sdilej.cz/34712030/nejtemnejsi-hodina-darkest-hour-2017-titulky.cz-dvdscr.mkv | Extract Czech track from exact source after processing |
-| Starship Troopers 1080p CZ titulky | 31599453 | https://sdilej.cz/35202201/starship.troopers.1997.1080p.bluray.dl.truehd.x264-majo.mkv | Extract Czech track from exact source after processing |
-| The Last Duel SD CZ titulky | 31642185 | https://sdilej.cz/32364330/the.last.duel-2021-cz-sktit-v-obraze.mkv | Extract Czech track from exact source after processing |
+| Darkest Hour SD CZ titulky | 31518293 | https://sdilej.cz/34712030/nejtemnejsi-hodina-darkest-hour-2017-titulky.cz-dvdscr.mkv | Complete: Czech subtitles verified |
+| Starship Troopers 1080p CZ titulky | 31599453 | https://sdilej.cz/35202201/starship.troopers.1997.1080p.bluray.dl.truehd.x264-majo.mkv | Complete: Czech subtitles verified |
+| The Last Duel SD CZ titulky | 31642185 | https://sdilej.cz/32364330/the.last.duel-2021-cz-sktit-v-obraze.mkv | Complete: Czech subtitles verified |
