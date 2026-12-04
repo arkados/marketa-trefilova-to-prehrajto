@@ -399994,17 +399994,19 @@
       "attempts": []
     },
     "35222": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29992049",
+          "target_video_id": "31708633",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:08:22.653668+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29992049",
         "display_name": "Delta Farce SD CZ Dabing",
         "planned_at": "2026-12-04T08:07:30.753664+00:00"
-      },
-      "claim": {
-        "worker_id": "e1e96cec81144a508212e671255a886b-shard-0",
-        "claimed_at": "2026-12-04T08:07:31.966790+00:00",
-        "lease_expires_at": "2026-12-04T14:07:31.966790+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708633",
       "prepared": {
@@ -400896,5 +400898,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:08:18.525410+00:00"
+  "updated_at": "2026-12-04T08:08:22.653691+00:00"
 }
