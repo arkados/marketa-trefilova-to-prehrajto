@@ -392921,17 +392921,19 @@
       }
     },
     "9443": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11720042",
+          "target_video_id": "31699717",
+          "permanent": false,
+          "attempted_at": "2026-12-04T00:29:41.050998+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11720042",
         "display_name": "Texas Chainsaw 3D 1080p CZ Dabing",
         "planned_at": "2026-12-04T00:24:28.252788+00:00"
-      },
-      "claim": {
-        "worker_id": "6493decc822b4d45a30323ecbcc71d66-shard-0",
-        "claimed_at": "2026-12-04T00:24:28.887176+00:00",
-        "lease_expires_at": "2026-12-04T06:24:28.887176+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31699717",
       "prepared": {
@@ -395182,5 +395184,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T00:28:11.112834+00:00"
+  "updated_at": "2026-12-04T00:29:41.051018+00:00"
 }
