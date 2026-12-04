@@ -22513,13 +22513,6 @@
     "2293": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "16607977",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T20:01:08.159278+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "16607977",
           "target_video_id": "30987463",
@@ -22532,12 +22525,19 @@
           "target_video_id": "30987463",
           "permanent": false,
           "attempted_at": "2026-12-04T21:10:26.273700+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "16607977",
+          "target_video_id": "30987463",
+          "permanent": false,
+          "attempted_at": "2026-12-04T22:05:50.234445+00:00"
         }
       ],
       "last_plan": {
         "source_id": "16607977",
         "display_name": "Queen of Hearts (Dronningen) 1080p CZ titulky",
-        "planned_at": "2026-12-04T22:05:37.179549+00:00"
+        "planned_at": "2026-12-04T22:05:48.130059+00:00"
       },
       "previous_target_id": "30987463",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T22:05:37.179562+00:00"
+  "updated_at": "2026-12-04T22:05:50.234467+00:00"
 }
