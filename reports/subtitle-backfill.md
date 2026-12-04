@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T06:30:41.739874+00:00
+Poslední aktualizace (UTC): 2026-12-04T06:30:47.991887+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 570, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 28, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 106, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 571, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 11, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 28, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 105, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -200,7 +200,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 159. Dův
 | [Une liaison pornographique SD CZ Titulky](https://prehraj.to/une-liaison-pornographique-sd-cz-titulky-mkv/c3eb2bb7ac142c0f) (ID 31020447) | [Sdílej 33564256](https://sdilej.cz/33564256/pornograficky-vztah-1999-tit.mkv) | source_unavailable | 2026-12-03T19:52:27.666318+00:00 |
 | [V for Vendetta 4K CZ Titulky](https://prehraj.to/v-for-vendetta-4k-cz-titulky-mkv/2f60c4c7b2427a19) (ID 30613867) | [Sdílej 32858384](https://sdilej.cz/32858384/v-jako-vendeta-v-for-vendetta-2005-2160p-hdr-cz-dabing-en-truehd-atmos.mkv) | target_unavailable | 2026-11-18T12:51:33.543338+00:00 |
 | [Volhynia (Wołyń) 720p CZ titulky](https://prehraj.to/volhynia-wolyn-720p-cz-titulky-mkv/a7372a0be8306f2c) (ID 30745166) | [Sdílej 13881903](https://sdilej.cz/13881903/volyn-2016-polsky-cz-tit.mkv) | target_unavailable | 2026-11-18T12:50:29.164603+00:00 |
-| [Waltzing Matilda (2023 film) (Tancuj Matyldo) 1080p CZ Titulky](https://prehraj.to/waltzing-matilda-2023-film-tancuj-matyldo-1080p-cz-titulky-mkv/a0121570e5c4d14b) (ID 31039840) | [Sdílej 34082832](https://sdilej.cz/34082832/tancuj.matyldo.2023.mkv) | target_unavailable | 2026-11-14T21:57:53.597857+00:00 |
 | [Warm Bodies 1080p CZ Titulky](https://prehraj.to/warm-bodies-1080p-cz-titulky-mkv/977a0f47cc83d50d) (ID 31084567) | [Sdílej 34285900](https://sdilej.cz/34285900/mrtvi-a-neklidni-2013-1080p-en-cz-dab.mkv) | target_unavailable | 2026-11-16T06:27:26.167574+00:00 |
 | [When Evil Lurks (Cuando acecha la maldad) 1080p CZ Titulky](https://prehraj.to/when-evil-lurks-cuando-acecha-la-maldad-1080p-cz-titulky-mkv/ed964c363b3daa75) (ID 31007827) | [Sdílej 27144377](https://sdilej.cz/27144377/when-evil-lurks-webrip-es-titulky-cz-2023.mkv) | target_unavailable | 2026-11-18T23:15:46.804288+00:00 |
 | [Wild Prague (Planeta Praha) 1080p CZ Titulky](https://prehraj.to/wild-prague-planeta-praha-1080p-cz-titulky-mkv/5c84480e4a1bd5f3) (ID 31048440) | [Sdílej 26860783](https://sdilej.cz/26860783/planeta-praha-2022-dokument-hd-5.1-cz-dabing.mkv) | target_unavailable | 2026-11-15T04:47:49.289272+00:00 |
