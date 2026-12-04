@@ -394209,17 +394209,19 @@
       }
     },
     "25001": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31771281",
+          "target_video_id": "31704833",
+          "permanent": false,
+          "attempted_at": "2026-12-04T03:19:42.142399+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31771281",
         "display_name": "Battle Royale II: Requiem (batoru・rowaiaru II chinkonka) SD CZ Dabing",
         "planned_at": "2026-12-04T03:14:44.340951+00:00"
-      },
-      "claim": {
-        "worker_id": "4ef1f68414aa4cd9b37f8eaa811d4474-shard-0",
-        "claimed_at": "2026-12-04T03:14:45.465309+00:00",
-        "lease_expires_at": "2026-12-04T09:14:45.465309+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31704833",
       "prepared": {
@@ -396300,5 +396302,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:19:28.173245+00:00"
+  "updated_at": "2026-12-04T03:19:42.142415+00:00"
 }
