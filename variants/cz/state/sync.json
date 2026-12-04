@@ -393080,17 +393080,19 @@
       "attempts": []
     },
     "25180": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31035506",
+          "target_video_id": "31701483",
+          "permanent": false,
+          "attempted_at": "2026-12-04T01:23:06.459984+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31035506",
         "display_name": "Out of Reach 720p CZ Dabing",
         "planned_at": "2026-12-04T01:19:00.128954+00:00"
-      },
-      "claim": {
-        "worker_id": "43e11d04c92e4679989375e075b6120f-shard-0",
-        "claimed_at": "2026-12-04T01:19:01.082378+00:00",
-        "lease_expires_at": "2026-12-04T07:19:01.082378+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31701483",
       "prepared": {
@@ -395320,5 +395322,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T01:22:03.394354+00:00"
+  "updated_at": "2026-12-04T01:23:06.460000+00:00"
 }
