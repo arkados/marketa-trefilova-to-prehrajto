@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T20:21:54.304915+00:00
+Poslední aktualizace (UTC): 2026-12-04T20:21:58.089512+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
@@ -163,7 +163,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 30. Důvo
 | [The Swedish Connection (Den svenska länken) 1080p CZ Titulky](https://prehraj.to/the-swedish-connection-den-svenska-laenken-1080p-cz-titulky-mkv/e1e5d6aed8007610) (ID 31021651) | [Sdílej 33292727](https://sdilej.cz/33292727/den-svenska-lanken-2026-1080p-cz.tit.mkv) | source_unavailable | 2026-12-04T19:49:26.959736+00:00 |
 | [The Thing About Harry SD CZ Titulky](https://prehraj.to/the-thing-about-harry-sd-cz-titulky-mkv/d41d4049afba56ae) (ID 31019472) | [Sdílej 13528951](https://sdilej.cz/13528951/the-thing-about-harry-2020-cz.tit.mkv) | source_unavailable | 2026-12-04T19:46:37.029386+00:00 |
 | [The Thing from Another World SD CZ titulky](https://prehraj.to/the-thing-from-another-world-sd-cz-titulky-mkv/8b211c1b291dfc65) (ID 30984580) | [Sdílej 13368212](https://sdilej.cz/13368212/vec-the-thing-from-another-world-1951--cz-tit.-.mkv) | target_unavailable | 2026-12-04T20:21:36.382791+00:00 |
-| [Truth & Treason 4K CZ titulky](https://prehraj.to/truth-treason-4k-cz-titulky-mkv/fa8a5eacff079076) (ID 30986247) | [Sdílej 34285530](https://sdilej.cz/34285530/truth-and-treason-2025-2160p.4k-cz.tit.mkv) | target_unavailable | 2026-12-04T09:49:51.014207+00:00 |
+| [Truth & Treason 4K CZ titulky](https://prehraj.to/truth-treason-4k-cz-titulky-mkv/fa8a5eacff079076) (ID 30986247) | [Sdílej 34285530](https://sdilej.cz/34285530/truth-and-treason-2025-2160p.4k-cz.tit.mkv) | target_unavailable | 2026-12-04T20:21:58.089441+00:00 |
 | [Two Brothers 1080p CZ titulky](https://prehraj.to/two-brothers-1080p-cz-titulky-mkv/6140579d9ab70609) (ID 30987615) | [Sdílej 10716193](https://sdilej.cz/10716193/sorry-to-bother-you-cz-titulky-fullhd-1080p.mkv) | target_unavailable | 2026-12-04T09:50:01.513325+00:00 |
 | [Une liaison pornographique SD CZ Titulky](https://prehraj.to/une-liaison-pornographique-sd-cz-titulky-mkv/c3eb2bb7ac142c0f) (ID 31020447) | [Sdílej 33564256](https://sdilej.cz/33564256/pornograficky-vztah-1999-tit.mkv) | source_unavailable | 2026-12-04T19:47:33.405592+00:00 |
 | [V for Vendetta 4K CZ Titulky](https://prehraj.to/v-for-vendetta-4k-cz-titulky-mkv/2f60c4c7b2427a19) (ID 30613867) | [Sdílej 32858384](https://sdilej.cz/32858384/v-jako-vendeta-v-for-vendetta-2005-2160p-hdr-cz-dabing-en-truehd-atmos.mkv) | target_unavailable | 2026-12-04T20:11:58.740025+00:00 |
