@@ -397579,17 +397579,19 @@
       }
     },
     "9880": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27869472",
+          "target_video_id": "31707489",
+          "permanent": false,
+          "attempted_at": "2026-12-04T06:18:22.924849+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27869472",
         "display_name": "He's All That 1080p CZ Dabing",
         "planned_at": "2026-12-04T06:16:08.016115+00:00"
-      },
-      "claim": {
-        "worker_id": "26f4905e43ca447cb8e0d459bba08a21-shard-0",
-        "claimed_at": "2026-12-04T06:16:09.130417+00:00",
-        "lease_expires_at": "2026-12-04T12:16:09.130417+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707489",
       "prepared": {
@@ -398967,5 +398969,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:17:20.410292+00:00"
+  "updated_at": "2026-12-04T06:18:22.924866+00:00"
 }
