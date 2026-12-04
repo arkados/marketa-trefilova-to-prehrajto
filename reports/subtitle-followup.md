@@ -752,7 +752,7 @@ Attach subtitles only after target processing has finished.
 | Senna SD CZ titulky | 31135008 | https://sdilej.cz/13460272/senna-legenda-f1-2010-cz-titl.mkv | Complete: Czech subtitles verified |
 | A Beautiful Mind 720p CZ titulky | 31152251 | https://sdilej.cz/26220562/cista-duse-2001-.mkv | Complete: Czech subtitles verified |
 | Howl's Moving Castle (Hauru no ugoku shiro) 1080p CZ titulky | 31154500 | https://sdilej.cz/29683410/howl-s-moving-castle-zamek-v-oblacich-cz-dab.-.mkv | Complete: Czech subtitles verified |
-| Aftersun 1080p CZ titulky | 31373134 | https://sdilej.cz/23855881/aftersun-2022-cztit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
+| Aftersun 1080p CZ titulky | 31373134 | https://sdilej.cz/23855881/aftersun-2022-cztit-v-obraze-1080p.mkv | Complete: Czech subtitles verified |
 | Enemy at the Gates 1080p CZ titulky | 31451600 | https://sdilej.cz/34336525/nepritel-pred-branami-2001-valecne-drama-czdab.bluray.1080p.mkv | Extract Czech track from exact source after processing |
 | How to Steal a Million 1080p CZ titulky | 31484229 | https://sdilej.cz/34156944/jak-ukrast-venusi-1966-1080p-en-pol-cz-dab.mkv | Extract Czech track from exact source after processing |
 | Holding the Man SD CZ titulky | 31509486 | https://sdilej.cz/12963268/holding-the-man-v-muzskem-objeti-2015-70-ceske-titulky.mkv | Extract Czech track from exact source after processing |
