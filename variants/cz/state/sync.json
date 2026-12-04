@@ -400888,17 +400888,19 @@
       }
     },
     "13820": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34683588",
+          "target_video_id": "31709058",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:54:11.389781+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34683588",
         "display_name": "Street Fighter: The Legend of Chun-Li 1080p CZ Dabing",
         "planned_at": "2026-12-04T08:50:21.938029+00:00"
-      },
-      "claim": {
-        "worker_id": "a4a305d1b43e4bbeb9015ad264322009-shard-0",
-        "claimed_at": "2026-12-04T08:50:23.140005+00:00",
-        "lease_expires_at": "2026-12-04T14:50:23.140005+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31709058",
       "prepared": {
@@ -401671,5 +401673,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:53:54.931793+00:00"
+  "updated_at": "2026-12-04T08:54:11.389826+00:00"
 }
