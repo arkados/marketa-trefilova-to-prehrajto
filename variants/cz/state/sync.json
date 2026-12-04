@@ -1294,14 +1294,28 @@
           "permanent": false,
           "target_video_id": "30578855",
           "attempted_at": "2026-10-28T06:06:30.714107+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "28922562",
+          "target_video_id": "30578855",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-04T11:01:32.592646+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28922562",
         "display_name": "The Lion King (1994) 4K CZ Dabing",
-        "planned_at": "2026-12-04T11:01:22.932092+00:00"
+        "planned_at": "2026-12-04T11:01:30.008333+00:00"
       },
-      "previous_target_id": "30578855"
+      "previous_target_id": "30578855",
+      "claim": {
+        "worker_id": "511b811fd0a94fc6b71e5c5a4b82fc3c-shard-0",
+        "claimed_at": "2026-12-04T11:01:30.991744+00:00",
+        "lease_expires_at": "2026-12-04T17:01:30.991744+00:00",
+        "run_id": "47306656669"
+      }
     },
     "50": {
       "attempts": [
@@ -178749,7 +178763,7 @@
       "last_plan": {
         "source_id": "34964861",
         "display_name": "Ordinary Failures (Běžná selhání) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T11:01:22.284637+00:00"
+        "planned_at": "2026-12-04T11:01:29.397531+00:00"
       },
       "previous_target_id": "31170525",
       "prepared": {
@@ -403086,5 +403100,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T11:01:22.932105+00:00"
+  "updated_at": "2026-12-04T11:01:32.592664+00:00"
 }
