@@ -396092,17 +396092,19 @@
       }
     },
     "9795": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35003436",
+          "target_video_id": "31706797",
+          "permanent": false,
+          "attempted_at": "2026-12-04T05:01:24.038231+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35003436",
         "display_name": "Secret Obsession 1080p CZ Dabing",
         "planned_at": "2026-12-04T04:58:34.328496+00:00"
-      },
-      "claim": {
-        "worker_id": "867fbe5e89874183ac02a37d02afa02f-shard-0",
-        "claimed_at": "2026-12-04T04:58:35.450782+00:00",
-        "lease_expires_at": "2026-12-04T10:58:35.450782+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31706797",
       "prepared": {
@@ -397738,5 +397740,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:59:47.309979+00:00"
+  "updated_at": "2026-12-04T05:01:24.038246+00:00"
 }
