@@ -402410,17 +402410,19 @@
       "attempts": []
     },
     "13283": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23546727",
+          "target_video_id": "31710551",
+          "permanent": false,
+          "attempted_at": "2026-12-04T10:18:18.399429+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23546727",
         "display_name": "Home Alone 4 1080p CZ Dabing",
         "planned_at": "2026-12-04T10:14:52.606736+00:00"
-      },
-      "claim": {
-        "worker_id": "eee66bc4bd6848cb8f830e8ada47116a-shard-0",
-        "claimed_at": "2026-12-04T10:14:53.787820+00:00",
-        "lease_expires_at": "2026-12-04T16:14:53.787820+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710551",
       "prepared": {
@@ -402844,5 +402846,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:17:25.753940+00:00"
+  "updated_at": "2026-12-04T10:18:18.399445+00:00"
 }
