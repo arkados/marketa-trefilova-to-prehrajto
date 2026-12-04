@@ -398473,17 +398473,19 @@
       }
     },
     "10374": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23813501",
+          "target_video_id": "31707863",
+          "permanent": false,
+          "attempted_at": "2026-12-04T06:57:52.428739+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23813501",
         "display_name": "The Wrong Place (Wrong Place) 1080p CZ Dabing",
         "planned_at": "2026-12-04T06:55:35.608822+00:00"
-      },
-      "claim": {
-        "worker_id": "417235130f364dd2809df0ed5ce3cf19-shard-0",
-        "claimed_at": "2026-12-04T06:55:36.796949+00:00",
-        "lease_expires_at": "2026-12-04T12:55:36.796949+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707863",
       "prepared": {
@@ -399684,5 +399686,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:57:05.071356+00:00"
+  "updated_at": "2026-12-04T06:57:52.428757+00:00"
 }
