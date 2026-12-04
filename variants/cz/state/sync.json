@@ -401314,17 +401314,19 @@
       }
     },
     "13828": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29816392",
+          "target_video_id": "31709783",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:30:39.556493+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29816392",
         "display_name": "I Know Who Killed Me SD CZ Dabing",
         "planned_at": "2026-12-04T09:28:22.876638+00:00"
-      },
-      "claim": {
-        "worker_id": "a86a7712e71c4ad2a070c41097c4661d-shard-0",
-        "claimed_at": "2026-12-04T09:28:23.999460+00:00",
-        "lease_expires_at": "2026-12-04T15:28:23.999460+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31709783",
       "prepared": {
@@ -401365,7 +401367,13 @@
       "last_plan": {
         "source_id": "26093189",
         "display_name": "Barb Wire 1080p CZ Dabing",
-        "planned_at": "2026-12-04T09:30:27.969886+00:00"
+        "planned_at": "2026-12-04T09:30:37.747891+00:00"
+      },
+      "claim": {
+        "worker_id": "936e30ba1b8d47ff8af115ec26e16ff6-shard-0",
+        "claimed_at": "2026-12-04T09:30:38.801668+00:00",
+        "lease_expires_at": "2026-12-04T15:30:38.801668+00:00",
+        "run_id": "47306656669"
       }
     },
     "29816": {
@@ -401971,5 +401979,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:30:34.687302+00:00"
+  "updated_at": "2026-12-04T09:30:39.556507+00:00"
 }
