@@ -6807,13 +6807,6 @@
           "source_id": "29667772",
           "target_video_id": "30661597",
           "permanent": false,
-          "attempted_at": "2026-12-04T17:51:00.748931+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29667772",
-          "target_video_id": "30661597",
-          "permanent": false,
           "attempted_at": "2026-12-04T18:37:16.083060+00:00"
         },
         {
@@ -6822,12 +6815,19 @@
           "target_video_id": "30661597",
           "permanent": false,
           "attempted_at": "2026-12-04T19:12:57.103790+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29667772",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:43:29.624747+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29667772",
         "display_name": "Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky",
-        "planned_at": "2026-12-04T19:12:54.927423+00:00"
+        "planned_at": "2026-12-04T19:43:05.761465+00:00"
       },
       "previous_target_id": "30661597",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:42:55.802568+00:00"
+  "updated_at": "2026-12-04T19:43:29.624769+00:00"
 }

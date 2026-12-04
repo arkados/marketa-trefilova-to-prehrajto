@@ -50,13 +50,6 @@
           "source_id": "32109264",
           "target_video_id": "30568614",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:26:58.471168+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32109264",
-          "target_video_id": "30568614",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:48:05.892132+00:00"
         },
         {
@@ -65,6 +58,13 @@
           "target_video_id": "30568614",
           "permanent": false,
           "attempted_at": "2026-11-22T22:31:23.021546+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32109264",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:43:28.703283+00:00"
         }
       ],
       "last_plan": {
@@ -93053,6 +93053,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30147811",
           "permanent": false,
           "attempted_at": "2026-11-08T19:03:09.184164+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30147811",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:43:29.376547+00:00"
         }
       ],
       "last_plan": {
@@ -96464,7 +96471,7 @@
       "last_plan": {
         "source_id": "30162743",
         "display_name": "The Snow Sister (Snøsøsteren) 1080p CZ Dabing",
-        "planned_at": "2026-11-08T22:10:22.079679+00:00"
+        "planned_at": "2026-12-04T19:43:05.488405+00:00"
       }
     },
     "21073": {
@@ -407691,5 +407698,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:43:02.760737+00:00"
+  "updated_at": "2026-12-04T19:43:29.376571+00:00"
 }
