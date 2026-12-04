@@ -87412,13 +87412,6 @@
           "source_id": "34668514",
           "target_video_id": "30908812",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:27:01.611847+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34668514",
-          "target_video_id": "30908812",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:48:10.357908+00:00"
         },
         {
@@ -87427,6 +87420,13 @@
           "target_video_id": "30908812",
           "permanent": false,
           "attempted_at": "2026-11-22T22:31:27.700310+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34668514",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:44:00.388316+00:00"
         }
       ],
       "last_plan": {
@@ -93337,6 +93337,12 @@
         "source_id": "28375423",
         "display_name": "Breezy SD CZ Dabing",
         "planned_at": "2026-12-04T19:43:35.913576+00:00"
+      },
+      "claim": {
+        "worker_id": "37f72d9e1ea74c21bb6c9b0941ff8928-shard-0",
+        "claimed_at": "2026-12-04T19:43:40.007613+00:00",
+        "lease_expires_at": "2026-12-05T01:43:40.007613+00:00",
+        "run_id": "47390849309"
       }
     },
     "22349": {
@@ -407698,5 +407704,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:43:36.144897+00:00"
+  "updated_at": "2026-12-04T19:44:00.388330+00:00"
 }
