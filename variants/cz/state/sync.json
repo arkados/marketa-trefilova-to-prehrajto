@@ -97051,7 +97051,13 @@
       "last_plan": {
         "source_id": "32453575",
         "display_name": "Home Alone 2: Lost in New York 4K CZ Dabing",
-        "planned_at": "2026-12-04T19:46:14.806611+00:00"
+        "planned_at": "2026-12-04T19:46:43.371648+00:00"
+      },
+      "claim": {
+        "worker_id": "553fe8ec730348ed8331492d09ad0e0e-shard-0",
+        "claimed_at": "2026-12-04T19:46:44.817909+00:00",
+        "lease_expires_at": "2026-12-05T01:46:44.817909+00:00",
+        "run_id": "47390849309"
       }
     },
     "2681": {
@@ -97386,7 +97392,7 @@
       "last_plan": {
         "source_id": "33480068",
         "display_name": "Step Brothers 1080p CZ Dabing",
-        "planned_at": "2026-11-09T00:01:10.156700+00:00"
+        "planned_at": "2026-12-04T19:46:43.613349+00:00"
       },
       "previous_target_id": "30928218"
     },
@@ -97823,7 +97829,7 @@
       "last_plan": {
         "source_id": "33205518",
         "display_name": "Ready or Not (2019) 4K CZ Dabing",
-        "planned_at": "2026-11-09T03:26:22.733639+00:00"
+        "planned_at": "2026-12-04T19:46:43.866221+00:00"
       }
     },
     "18107": {
@@ -132969,13 +132975,6 @@
           "source_id": "28178997",
           "target_video_id": "30986561",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:27:15.796728+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28178997",
-          "target_video_id": "30986561",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:48:22.611098+00:00"
         },
         {
@@ -132984,12 +132983,19 @@
           "target_video_id": "30986561",
           "permanent": false,
           "attempted_at": "2026-11-22T22:31:39.927368+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28178997",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:47:06.394429+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28178997",
         "display_name": "The Great Spy Chase SD CZ Dabing",
-        "planned_at": "2026-12-04T19:46:14.433127+00:00"
+        "planned_at": "2026-12-04T19:46:43.023827+00:00"
       },
       "previous_target_id": "30986561",
       "prepared": {
@@ -407719,5 +407725,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:46:37.615420+00:00"
+  "updated_at": "2026-12-04T19:47:06.394454+00:00"
 }
