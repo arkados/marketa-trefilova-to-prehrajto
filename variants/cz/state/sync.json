@@ -104338,6 +104338,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33847432",
           "permanent": false,
           "attempted_at": "2026-11-10T00:56:01.953553+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33847432",
+          "reason": "Source detail has no authenticated download link; source_id=33847432",
+          "permanent": false,
+          "attempted_at": "2026-12-04T20:13:01.776317+00:00"
         }
       ],
       "last_plan": {
@@ -104345,11 +104352,9 @@
         "display_name": "My Sunshine 1080p CZ Dabing",
         "planned_at": "2026-12-04T20:12:56.842100+00:00"
       },
-      "claim": {
-        "worker_id": "7e9c84a858334f3a93c3197d87385a4d-shard-0",
-        "claimed_at": "2026-12-04T20:12:57.514509+00:00",
-        "lease_expires_at": "2026-12-05T02:12:57.514509+00:00",
-        "run_id": "47390849309"
+      "source_repair_requested": {
+        "source_id": "33847432",
+        "requested_at": "2026-12-04T20:13:01.776297+00:00"
       }
     },
     "21386": {
@@ -141037,7 +141042,7 @@
       "last_plan": {
         "source_id": "31513493",
         "display_name": "The Reluctant Grandfather (Dědečkem proti své vůli) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T20:12:56.434572+00:00"
+        "planned_at": "2026-12-04T20:13:01.502474+00:00"
       },
       "previous_target_id": "30987592",
       "prepared": {
@@ -408032,5 +408037,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T20:12:57.828424+00:00"
+  "updated_at": "2026-12-04T20:13:01.776321+00:00"
 }
