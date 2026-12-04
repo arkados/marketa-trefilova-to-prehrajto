@@ -102103,12 +102103,19 @@
           "reason": "Request failed for https://sdilej.cz/33767217/arthur-1981-1080p-cz.mp4 (HTTP None)",
           "permanent": false,
           "attempted_at": "2026-11-09T21:37:34.416305+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33767217",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:59:05.839563+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33767217",
         "display_name": "Arthur (1981) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T19:58:15.946007+00:00"
+        "planned_at": "2026-12-04T19:58:44.319470+00:00"
       }
     },
     "29463": {
@@ -102188,7 +102195,7 @@
       "last_plan": {
         "source_id": "34700434",
         "display_name": "The Thomas Crown Affair (1968) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T19:58:16.206210+00:00"
+        "planned_at": "2026-12-04T19:58:44.575458+00:00"
       }
     },
     "11904": {
@@ -102364,7 +102371,7 @@
       "last_plan": {
         "source_id": "27603306",
         "display_name": "The Ref 720p CZ Dabing",
-        "planned_at": "2026-11-09T22:00:18.788317+00:00"
+        "planned_at": "2026-12-04T19:58:44.838844+00:00"
       }
     },
     "2602": {
@@ -104024,7 +104031,7 @@
       "last_plan": {
         "source_id": "25775847",
         "display_name": "Sněženky a machři 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:32:34.488231+00:00"
+        "planned_at": "2026-12-04T19:58:43.947441+00:00"
       },
       "previous_target_id": "30957288",
       "prepared": {
@@ -104032,6 +104039,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-10T00:19:22.789310+00:00",
         "relay_source_id": "25775847"
+      },
+      "claim": {
+        "worker_id": "f01d1b2e85cd44c5b62d5a5b0b79f320-shard-0",
+        "claimed_at": "2026-12-04T19:58:45.764062+00:00",
+        "lease_expires_at": "2026-12-05T01:58:45.764062+00:00",
+        "run_id": "47390849309"
       }
     },
     "23314": {
@@ -407845,5 +407858,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:58:40.626032+00:00"
+  "updated_at": "2026-12-04T19:59:05.839581+00:00"
 }
