@@ -22537,7 +22537,7 @@
       "last_plan": {
         "source_id": "16607977",
         "display_name": "Queen of Hearts (Dronningen) 1080p CZ titulky",
-        "planned_at": "2026-12-04T19:48:05.132094+00:00"
+        "planned_at": "2026-12-04T20:00:46.849334+00:00"
       },
       "previous_target_id": "30987463",
       "prepared": {
@@ -22545,6 +22545,12 @@
         "size_bytes": 4500000000,
         "prepared_at": "2026-11-11T04:48:37.657424+00:00",
         "relay_source_id": "16607977"
+      },
+      "claim": {
+        "worker_id": "fe19e90e88df4d7587befefb6a6b9bfd-shard-0",
+        "claimed_at": "2026-12-04T20:00:47.718919+00:00",
+        "lease_expires_at": "2026-12-05T02:00:47.718919+00:00",
+        "run_id": "47390849309"
       }
     },
     "34759": {
@@ -24829,13 +24835,6 @@
           "source_id": "33551012",
           "target_video_id": "31009004",
           "permanent": false,
-          "attempted_at": "2026-12-04T18:05:09.564004+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33551012",
-          "target_video_id": "31009004",
-          "permanent": false,
           "attempted_at": "2026-12-04T18:59:02.789559+00:00"
         },
         {
@@ -24844,6 +24843,13 @@
           "target_video_id": "31009004",
           "permanent": false,
           "attempted_at": "2026-12-04T19:30:31.760443+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33551012",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T20:01:04.103252+00:00"
         }
       ],
       "last_plan": {
@@ -24857,12 +24863,6 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-13T04:33:06.814840+00:00",
         "relay_source_id": "33551012"
-      },
-      "claim": {
-        "worker_id": "c8ad4ca7702049ae80710b24bde4c223-shard-0",
-        "claimed_at": "2026-12-04T20:00:43.923264+00:00",
-        "lease_expires_at": "2026-12-05T02:00:43.923264+00:00",
-        "run_id": "47390849309"
       }
     },
     "2746": {
@@ -101076,5 +101076,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T20:00:43.923289+00:00"
+  "updated_at": "2026-12-04T20:01:04.103271+00:00"
 }
