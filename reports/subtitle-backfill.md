@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T06:49:05.797392+00:00
+Poslední aktualizace (UTC): 2026-12-04T06:49:09.551273+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 595, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 27, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 82, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 596, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 27, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 81, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -136,7 +136,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 131. Dův
 | [Rosemary's Baby 4K CZ Titulky](https://prehraj.to/rosemary-s-baby-4k-cz-titulky-mkv/67d2334180307cd7) (ID 30629227) | [Sdílej 32726297](https://sdilej.cz/32726297/rosemary-s.baby-1968-2160p-cz-en.mkv) | target_unavailable | 2026-11-18T12:41:27.570949+00:00 |
 | [Rye Lane 1080p CZ titulky](https://prehraj.to/rye-lane-1080p-cz-titulky-mkv/fd377405243130a1) (ID 30893092) | [Sdílej 25662574](https://sdilej.cz/25662574/vzplanuti-na-rye-lane-rye.lane.2023.proper.1080p.webrip.x264-rarbg-cz-titulky-.mkv) | target_unavailable | 2026-11-18T12:51:43.751048+00:00 |
 | [Sanctuary (Freistatt) 720p CZ titulky](https://prehraj.to/sanctuary-freistatt-720p-cz-titulky-mkv/23e2e67faa47d345) (ID 30986677) | [Sdílej 6556256](https://sdilej.cz/6556256/freistatt-sanctuary-2015-.720p.brrip.xvid.ac3.2.0-ceske-titulky.mkv) | target_unavailable | 2026-11-18T13:01:47.800560+00:00 |
-| [Senna SD CZ titulky](https://prehraj.to/senna-sd-cz-titulky-mkv/bc21ad3d2b059a11) (ID 31135008) | [Sdílej 13460272](https://sdilej.cz/13460272/senna-legenda-f1-2010-cz-titl.mkv) | target_unavailable | 2026-11-18T00:46:35.207890+00:00 |
 | [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-12-04T06:31:29.599331+00:00 |
 | [Show Me the Father 1080p CZ Titulky](https://prehraj.to/show-me-the-father-1080p-cz-titulky-mkv/bd2f22a6b772b8e8) (ID 31024476) | [Sdílej 19837193](https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv) | target_unavailable | 2026-12-03T19:59:26.580369+00:00 |
 | [Singin' in the Rain SD](https://prehraj.to/singin-in-the-rain-sd-mp4/2de17edf2d52a7eb) (ID 30677056) | [Sdílej 15908236](https://sdilej.cz/15908236/zpivani-v-desti-czdab.mp4) | target_unavailable | 2026-12-04T06:31:14.603606+00:00 |
