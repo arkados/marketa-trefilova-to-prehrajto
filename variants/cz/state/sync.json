@@ -88814,13 +88814,6 @@
           "source_id": "20559777",
           "target_video_id": "30916027",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:27:10.244066+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "20559777",
-          "target_video_id": "30916027",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:48:19.111681+00:00"
         },
         {
@@ -88829,6 +88822,13 @@
           "target_video_id": "30916027",
           "permanent": false,
           "attempted_at": "2026-11-22T22:31:36.767198+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "20559777",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:45:17.986908+00:00"
         }
       ],
       "last_plan": {
@@ -96473,6 +96473,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30162743",
           "permanent": false,
           "attempted_at": "2026-11-08T22:10:27.157622+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30162743",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:45:18.242183+00:00"
         }
       ],
       "last_plan": {
@@ -96931,7 +96938,7 @@
       "last_plan": {
         "source_id": "31441620",
         "display_name": "Pacific Rim 4K CZ Dabing",
-        "planned_at": "2026-12-04T19:44:31.639428+00:00"
+        "planned_at": "2026-12-04T19:44:57.383453+00:00"
       }
     },
     "2655": {
@@ -132975,7 +132982,7 @@
       "last_plan": {
         "source_id": "28178997",
         "display_name": "The Great Spy Chase SD CZ Dabing",
-        "planned_at": "2026-11-22T22:31:35.097081+00:00"
+        "planned_at": "2026-12-04T19:44:57.038856+00:00"
       },
       "previous_target_id": "30986561",
       "prepared": {
@@ -407705,5 +407712,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:44:52.130942+00:00"
+  "updated_at": "2026-12-04T19:45:18.242208+00:00"
 }
