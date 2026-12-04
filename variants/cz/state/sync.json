@@ -399347,17 +399347,19 @@
       }
     },
     "10046": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "26233269",
+          "target_video_id": "31708230",
+          "permanent": false,
+          "attempted_at": "2026-12-04T07:37:13.174305+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26233269",
         "display_name": "The Devil Inside 1080p CZ Dabing",
         "planned_at": "2026-12-04T07:35:05.531793+00:00"
-      },
-      "claim": {
-        "worker_id": "125664bc26bf4ed59df3354529290b10-shard-0",
-        "claimed_at": "2026-12-04T07:35:06.716978+00:00",
-        "lease_expires_at": "2026-12-04T13:35:06.716978+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708230",
       "prepared": {
@@ -400401,5 +400403,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:37:09.307409+00:00"
+  "updated_at": "2026-12-04T07:37:13.174324+00:00"
 }
