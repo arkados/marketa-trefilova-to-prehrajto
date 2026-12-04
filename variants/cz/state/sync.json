@@ -401466,17 +401466,19 @@
       }
     },
     "11024": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "19013304",
+          "target_video_id": "31709893",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:39:06.774914+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "19013304",
         "display_name": "Hercules in New York 1080p CZ Dabing",
         "planned_at": "2026-12-04T09:35:28.716916+00:00"
-      },
-      "claim": {
-        "worker_id": "ed5bcda221724de88d5ecd0783bddc42-shard-0",
-        "claimed_at": "2026-12-04T09:35:29.731271+00:00",
-        "lease_expires_at": "2026-12-04T15:35:29.731271+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31709893",
       "prepared": {
@@ -402104,5 +402106,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:38:26.163489+00:00"
+  "updated_at": "2026-12-04T09:39:06.774929+00:00"
 }
