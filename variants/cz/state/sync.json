@@ -393423,17 +393423,19 @@
       }
     },
     "9940": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33725643",
+          "target_video_id": "31702694",
+          "permanent": false,
+          "attempted_at": "2026-12-04T02:16:24.148588+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33725643",
         "display_name": "Breathe (2024) 1080p CZ Dabing",
         "planned_at": "2026-12-04T02:05:53.462449+00:00"
-      },
-      "claim": {
-        "worker_id": "b84971b857634b60a712bf1ed8117b80-shard-0",
-        "claimed_at": "2026-12-04T02:05:54.425126+00:00",
-        "lease_expires_at": "2026-12-04T08:05:54.425126+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31702694",
       "prepared": {
@@ -395620,5 +395622,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T02:13:04.205767+00:00"
+  "updated_at": "2026-12-04T02:16:24.148604+00:00"
 }
