@@ -394473,17 +394473,19 @@
       }
     },
     "10508": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "12962700",
+          "target_video_id": "31705119",
+          "permanent": false,
+          "attempted_at": "2026-12-04T03:28:14.079949+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12962700",
         "display_name": "China Salesman SD CZ Dabing",
         "planned_at": "2026-12-04T03:25:53.071987+00:00"
-      },
-      "claim": {
-        "worker_id": "c32e7381d7a44861bb2a23d0e5c2b7de-shard-0",
-        "claimed_at": "2026-12-04T03:25:54.245888+00:00",
-        "lease_expires_at": "2026-12-04T09:25:54.245888+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31705119",
       "prepared": {
@@ -396437,5 +396439,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:26:46.063012+00:00"
+  "updated_at": "2026-12-04T03:28:14.079966+00:00"
 }
