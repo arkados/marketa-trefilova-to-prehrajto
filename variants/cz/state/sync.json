@@ -398249,17 +398249,19 @@
       "attempts": []
     },
     "10091": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "7881541",
+          "target_video_id": "31707754",
+          "permanent": false,
+          "attempted_at": "2026-12-04T06:46:32.062192+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "7881541",
         "display_name": "Devil's Due SD CZ Dabing",
         "planned_at": "2026-12-04T06:45:35.827116+00:00"
-      },
-      "claim": {
-        "worker_id": "3ca8f6be38684466bcf5a5fdaa3a2840-shard-0",
-        "claimed_at": "2026-12-04T06:45:36.967060+00:00",
-        "lease_expires_at": "2026-12-04T12:45:36.967060+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707754",
       "prepared": {
@@ -399484,5 +399486,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:45:41.132031+00:00"
+  "updated_at": "2026-12-04T06:46:32.062213+00:00"
 }
