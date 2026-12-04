@@ -401909,17 +401909,19 @@
       "attempts": []
     },
     "25903": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34708680",
+          "target_video_id": "31710267",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:58:33.892815+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34708680",
         "display_name": "Bratz SD CZ Dabing",
         "planned_at": "2026-12-04T09:57:34.754229+00:00"
-      },
-      "claim": {
-        "worker_id": "37a889abc23148c382aea28ff0903671-shard-0",
-        "claimed_at": "2026-12-04T09:57:35.910915+00:00",
-        "lease_expires_at": "2026-12-04T15:57:35.910915+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710267",
       "prepared": {
@@ -402424,5 +402426,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:57:39.703421+00:00"
+  "updated_at": "2026-12-04T09:58:33.892831+00:00"
 }
