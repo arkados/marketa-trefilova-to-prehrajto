@@ -395852,17 +395852,19 @@
       }
     },
     "9609": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33972928",
+          "target_video_id": "31706553",
+          "permanent": false,
+          "attempted_at": "2026-12-04T04:47:36.039690+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33972928",
         "display_name": "Striptease 1080p CZ Dabing",
         "planned_at": "2026-12-04T04:44:46.011964+00:00"
-      },
-      "claim": {
-        "worker_id": "a554d5459b8e44988a9c5a6aa8e2d8db-shard-0",
-        "claimed_at": "2026-12-04T04:44:47.135982+00:00",
-        "lease_expires_at": "2026-12-04T10:44:47.135982+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31706553",
       "prepared": {
@@ -397534,5 +397536,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:44:51.471889+00:00"
+  "updated_at": "2026-12-04T04:47:36.039707+00:00"
 }
