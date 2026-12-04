@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T06:31:25.852471+00:00
+Poslední aktualizace (UTC): 2026-12-04T06:31:29.599421+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
@@ -150,7 +150,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 159. Dův
 | [Rye Lane 1080p CZ titulky](https://prehraj.to/rye-lane-1080p-cz-titulky-mkv/fd377405243130a1) (ID 30893092) | [Sdílej 25662574](https://sdilej.cz/25662574/vzplanuti-na-rye-lane-rye.lane.2023.proper.1080p.webrip.x264-rarbg-cz-titulky-.mkv) | target_unavailable | 2026-11-18T12:51:43.751048+00:00 |
 | [Sanctuary (Freistatt) 720p CZ titulky](https://prehraj.to/sanctuary-freistatt-720p-cz-titulky-mkv/23e2e67faa47d345) (ID 30986677) | [Sdílej 6556256](https://sdilej.cz/6556256/freistatt-sanctuary-2015-.720p.brrip.xvid.ac3.2.0-ceske-titulky.mkv) | target_unavailable | 2026-11-18T13:01:47.800560+00:00 |
 | [Senna SD CZ titulky](https://prehraj.to/senna-sd-cz-titulky-mkv/bc21ad3d2b059a11) (ID 31135008) | [Sdílej 13460272](https://sdilej.cz/13460272/senna-legenda-f1-2010-cz-titl.mkv) | target_unavailable | 2026-11-18T00:46:35.207890+00:00 |
-| [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-11-15T09:08:55.773618+00:00 |
+| [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-12-04T06:31:29.599331+00:00 |
 | [Show Me the Father 1080p CZ Titulky](https://prehraj.to/show-me-the-father-1080p-cz-titulky-mkv/bd2f22a6b772b8e8) (ID 31024476) | [Sdílej 19837193](https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv) | target_unavailable | 2026-12-03T19:59:26.580369+00:00 |
 | [Singin' in the Rain SD](https://prehraj.to/singin-in-the-rain-sd-mp4/2de17edf2d52a7eb) (ID 30677056) | [Sdílej 15908236](https://sdilej.cz/15908236/zpivani-v-desti-czdab.mp4) | target_unavailable | 2026-12-04T06:31:14.603606+00:00 |
 | [Sinister SD CZ Titulky](https://prehraj.to/sinister-sd-cz-titulky-mkv/6b64f0997910e8eb) (ID 31081591) | [Sdílej 11051862](https://sdilej.cz/11051862/sinister-2012-brrip-cztitl.mkv) | target_unavailable | 2026-11-16T03:35:52.345173+00:00 |
