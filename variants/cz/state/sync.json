@@ -401570,17 +401570,19 @@
       }
     },
     "12388": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34490460",
+          "target_video_id": "31710016",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:47:20.378321+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34490460",
         "display_name": "Mortal Kombat: Annihilation 4K CZ Dabing",
         "planned_at": "2026-12-04T09:42:02.588514+00:00"
-      },
-      "claim": {
-        "worker_id": "c41e984441cf408086cd550870a17415-shard-0",
-        "claimed_at": "2026-12-04T09:42:03.713994+00:00",
-        "lease_expires_at": "2026-12-04T15:42:03.713994+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710016",
       "prepared": {
@@ -402204,5 +402206,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:43:58.689370+00:00"
+  "updated_at": "2026-12-04T09:47:20.378345+00:00"
 }
