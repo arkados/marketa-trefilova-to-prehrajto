@@ -178653,7 +178653,7 @@
       "last_plan": {
         "source_id": "34964861",
         "display_name": "Ordinary Failures (Běžná selhání) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T09:58:37.858849+00:00"
+        "planned_at": "2026-12-04T09:58:48.447513+00:00"
       },
       "previous_target_id": "31170525",
       "prepared": {
@@ -401885,17 +401885,19 @@
       }
     },
     "10481": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28786570",
+          "target_video_id": "31710263",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:58:49.188605+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28786570",
         "display_name": "Jiu Jitsu SD CZ Dabing",
         "planned_at": "2026-12-04T09:57:12.233664+00:00"
-      },
-      "claim": {
-        "worker_id": "995ce765e7434ad0a834d0cd4fc9daab-shard-0",
-        "claimed_at": "2026-12-04T09:57:13.397328+00:00",
-        "lease_expires_at": "2026-12-04T15:57:13.397328+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710263",
       "prepared": {
@@ -402431,5 +402433,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:58:38.858437+00:00"
+  "updated_at": "2026-12-04T09:58:49.188625+00:00"
 }
