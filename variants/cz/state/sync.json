@@ -400736,17 +400736,19 @@
       "attempts": []
     },
     "30025": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33736341",
+          "target_video_id": "31708929",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:43:27.440597+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33736341",
         "display_name": "Teen Wolf Too 1080p CZ Dabing",
         "planned_at": "2026-12-04T08:40:33.358539+00:00"
-      },
-      "claim": {
-        "worker_id": "9a55a33212014ef3b2d3022af438c03c-shard-0",
-        "claimed_at": "2026-12-04T08:40:34.555207+00:00",
-        "lease_expires_at": "2026-12-04T14:40:34.555207+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708929",
       "prepared": {
@@ -401491,5 +401493,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:43:16.860346+00:00"
+  "updated_at": "2026-12-04T08:43:27.440616+00:00"
 }
