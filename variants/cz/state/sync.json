@@ -398691,17 +398691,19 @@
       }
     },
     "10277": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23256248",
+          "target_video_id": "31707963",
+          "permanent": false,
+          "attempted_at": "2026-12-04T07:09:54.277684+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23256248",
         "display_name": "The Con Is On 1080p CZ Dabing",
         "planned_at": "2026-12-04T07:07:33.298316+00:00"
-      },
-      "claim": {
-        "worker_id": "0a409b140f2c4862a016ed02dcfcc1ae-shard-0",
-        "claimed_at": "2026-12-04T07:07:34.310261+00:00",
-        "lease_expires_at": "2026-12-04T13:07:34.310261+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707963",
       "prepared": {
@@ -399857,5 +399859,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:08:18.687894+00:00"
+  "updated_at": "2026-12-04T07:09:54.277700+00:00"
 }
