@@ -395343,17 +395343,19 @@
       }
     },
     "29892": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35256295",
+          "target_video_id": "31706099",
+          "permanent": false,
+          "attempted_at": "2026-12-04T04:19:42.192351+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35256295",
         "display_name": "Kill Switch (2008) 4K CZ Dabing",
         "planned_at": "2026-12-04T04:14:41.382091+00:00"
-      },
-      "claim": {
-        "worker_id": "e7754b95047243708522b808eb5eec93-shard-0",
-        "claimed_at": "2026-12-04T04:14:42.464629+00:00",
-        "lease_expires_at": "2026-12-04T10:14:42.464629+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31706099",
       "prepared": {
@@ -397174,5 +397176,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:19:19.378805+00:00"
+  "updated_at": "2026-12-04T04:19:42.192368+00:00"
 }
