@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T19:45:43.838828+00:00
+Poslední aktualizace (UTC): 2026-12-04T19:46:11.196779+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
@@ -144,7 +144,7 @@ Kontrol: 14; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 45. Důvo
 | [The 33 720p CZ titulky](https://prehraj.to/the-33-720p-cz-titulky-mkv/5becb0838f958235) (ID 31009004) | [Sdílej 33551012](https://sdilej.cz/33551012/33-zivotu-2015-cz-dab-720p.mkv) | target_unavailable | 2026-12-04T10:00:42.202485+00:00 |
 | [The Age of Disclosure 4K CZ Titulky](https://prehraj.to/the-age-of-disclosure-4k-cz-titulky-mkv/99536dd7686279ac) (ID 31022883) | [Sdílej 32453965](https://sdilej.cz/32453965/the.age.of.disclosure.2025.2160p.4k.web.x265.10bit.aac5.1-yts.lt-.mkv) | source_unavailable | 2026-12-03T19:58:19.894185+00:00 |
 | [The Blue Star Hotel (Hotel Modrá Hvězda) 1080p CZ Titulky](https://prehraj.to/the-blue-star-hotel-hotel-modra-hvezda-1080p-cz-titulky-mkv/06c354de780cbd4b) (ID 31021806) | [Sdílej 29780275](https://sdilej.cz/29780275/hotel-modra-hvezda-1941-x265-1080-.mkv) | source_unavailable | 2026-12-03T19:57:52.603283+00:00 |
-| [The Charterhouse of Parma (La Chartreuse de Parme) 1080p CZ Titulky](https://prehraj.to/the-charterhouse-of-parma-la-chartreuse-de-parme-1080p-cz-titulky-mkv/52b1dea585ce6f92) (ID 31018372) | [Sdílej 24337653](https://sdilej.cz/24337653/veznice-parmska-la-chartreuse-de-parme-1948-fr.cz.mkv) | source_unavailable | 2026-12-03T19:50:30.221995+00:00 |
+| [The Charterhouse of Parma (La Chartreuse de Parme) 1080p CZ Titulky](https://prehraj.to/the-charterhouse-of-parma-la-chartreuse-de-parme-1080p-cz-titulky-mkv/52b1dea585ce6f92) (ID 31018372) | [Sdílej 24337653](https://sdilej.cz/24337653/veznice-parmska-la-chartreuse-de-parme-1948-fr.cz.mkv) | source_unavailable | 2026-12-04T19:46:10.031572+00:00 |
 | [The Fighter 1080p CZ Titulky](https://prehraj.to/the-fighter-1080p-cz-titulky-mkv/d534f89e529377c9) (ID 30705917) | [Sdílej 34732235](https://sdilej.cz/34732235/the-fighter-2010-bdrip-1080p-cz-en.mkv) | upload_unconfirmed | 2026-12-04T09:29:19.921935+00:00 |
 | [The Fourth Phase 1080p CZ Titulky](https://prehraj.to/the-fourth-phase-1080p-cz-titulky-mkv/4d5e4c7ddc78724a) (ID 31017820) | [Sdílej 6841800](https://sdilej.cz/6841800/ctvrta-faze-the-fourth-phase-2016-titulky.cz-1080p.mkv) | source_unavailable | 2026-12-04T19:45:17.986743+00:00 |
 | [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-12-04T09:49:32.397310+00:00 |
