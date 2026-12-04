@@ -400199,17 +400199,19 @@
       }
     },
     "10353": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25009525",
+          "target_video_id": "31708751",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:20:57.637302+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25009525",
         "display_name": "Dance Flick SD CZ Dabing",
         "planned_at": "2026-12-04T08:19:41.892328+00:00"
-      },
-      "claim": {
-        "worker_id": "c4f37ab244164b91acf2ac4292419357-shard-0",
-        "claimed_at": "2026-12-04T08:19:43.162069+00:00",
-        "lease_expires_at": "2026-12-04T14:19:43.162069+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708751",
       "prepared": {
@@ -401074,5 +401076,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:20:54.013993+00:00"
+  "updated_at": "2026-12-04T08:20:57.637318+00:00"
 }
