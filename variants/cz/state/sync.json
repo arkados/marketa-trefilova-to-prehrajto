@@ -395415,17 +395415,19 @@
       }
     },
     "23528": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34704541",
+          "target_video_id": "31706153",
+          "permanent": false,
+          "attempted_at": "2026-12-04T04:25:54.099227+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34704541",
         "display_name": "The Next Karate Kid 1080p CZ Dabing",
         "planned_at": "2026-12-04T04:19:13.918598+00:00"
-      },
-      "claim": {
-        "worker_id": "beefd45802674355b6fd52cdce2f51f5-shard-0",
-        "claimed_at": "2026-12-04T04:19:14.996301+00:00",
-        "lease_expires_at": "2026-12-04T10:19:14.996301+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31706153",
       "prepared": {
@@ -397254,5 +397256,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:24:54.761343+00:00"
+  "updated_at": "2026-12-04T04:25:54.099243+00:00"
 }
