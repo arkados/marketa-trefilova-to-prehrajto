@@ -399722,17 +399722,19 @@
       "attempts": []
     },
     "21079": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34951591",
+          "target_video_id": "31708461",
+          "permanent": false,
+          "attempted_at": "2026-12-04T07:55:57.024763+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34951591",
         "display_name": "Ticker 1080p CZ Dabing",
         "planned_at": "2026-12-04T07:52:59.287962+00:00"
-      },
-      "claim": {
-        "worker_id": "deba51b8fe964293bdfa814d3e50e2c0-shard-0",
-        "claimed_at": "2026-12-04T07:53:00.535924+00:00",
-        "lease_expires_at": "2026-12-04T13:53:00.535924+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708461",
       "prepared": {
@@ -400714,5 +400716,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:55:16.447272+00:00"
+  "updated_at": "2026-12-04T07:55:57.024782+00:00"
 }
