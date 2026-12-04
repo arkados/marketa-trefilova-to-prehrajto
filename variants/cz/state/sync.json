@@ -7802,7 +7802,7 @@
       "last_plan": {
         "source_id": "26239565",
         "display_name": "Blood Diamond 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:31:05.144030+00:00"
+        "planned_at": "2026-12-04T19:41:47.789646+00:00"
       },
       "previous_target_id": "30627346",
       "prepared": {
@@ -86443,13 +86443,6 @@
           "source_id": "29912133",
           "target_video_id": "30902570",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:26:40.014088+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29912133",
-          "target_video_id": "30902570",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:47:48.332039+00:00"
         },
         {
@@ -86458,6 +86451,13 @@
           "target_video_id": "30902570",
           "permanent": false,
           "attempted_at": "2026-11-22T22:31:05.974422+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29912133",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:41:47.460278+00:00"
         }
       ],
       "last_plan": {
@@ -86471,12 +86471,6 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-08T00:27:59.502231+00:00",
         "relay_source_id": "29912133"
-      },
-      "claim": {
-        "worker_id": "37885062677144d6af016bacd2f91d3a-shard-0",
-        "claimed_at": "2026-12-04T19:41:24.743981+00:00",
-        "lease_expires_at": "2026-12-05T01:41:24.743981+00:00",
-        "run_id": "47390849309"
       }
     },
     "19982": {
@@ -92754,18 +92748,19 @@
           "reason": "Request failed for https://sdilej.cz/29505205/ulzanuv-najezd-1972-burt-lancaster-cz-dab..mp4 (HTTP 520)",
           "permanent": false,
           "attempted_at": "2026-11-08T18:52:41.604334+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29505205",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:41:47.218488+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29505205",
         "display_name": "Ulzana's Raid SD CZ Dabing",
         "planned_at": "2026-12-04T19:41:23.824754+00:00"
-      },
-      "claim": {
-        "worker_id": "4940ee6ee8824fc0a0e4b65cfe0ba442-shard-0",
-        "claimed_at": "2026-12-04T19:41:24.506519+00:00",
-        "lease_expires_at": "2026-12-05T01:41:24.506519+00:00",
-        "run_id": "47390849309"
       }
     },
     "21515": {
@@ -92810,7 +92805,7 @@
       "last_plan": {
         "source_id": "34683646",
         "display_name": "Julia (2008) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T19:41:24.062319+00:00"
+        "planned_at": "2026-12-04T19:41:48.127733+00:00"
       }
     },
     "21832": {
@@ -407682,5 +407677,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:41:24.744004+00:00"
+  "updated_at": "2026-12-04T19:41:48.127745+00:00"
 }
