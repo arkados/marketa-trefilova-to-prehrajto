@@ -726,8 +726,8 @@ Attach subtitles only after target processing has finished.
 | Buko 1080p CZ Titulky | 31070846 | https://sdilej.cz/29318297/buko-2022.mkv | Extract Czech track from exact source after processing |
 | Tron: Legacy 1080p CZ titulky | 31078464 | https://sdilej.cz/21025893/tron-legacy-2010-hevc-1080p-cz-dabing.mkv | Complete: Czech subtitles verified |
 | The Book of Eli 1080p CZ titulky | 31078813 | https://sdilej.cz/18629616/kniha-preziti-2010-cz-en-sp.mkv | Complete: Czech subtitles verified |
-| Bridesmaids 1080p CZ Titulky | 31081337 | https://sdilej.cz/35402056/bridesmaids.2011.extended.1080p.bluray.h264.aac-rarbg.cz.sub.mkv | Extract Czech track from exact source after processing |
-| Nope SD CZ Titulky | 31081523 | https://sdilej.cz/28526265/nope-2022-cztit-v-obraze.mkv | Extract Czech track from exact source after processing |
+| Bridesmaids 1080p CZ titulky | 31081337 | https://sdilej.cz/35402056/bridesmaids.2011.extended.1080p.bluray.h264.aac-rarbg.cz.sub.mkv | Complete: Czech subtitles verified |
+| Nope SD CZ titulky | 31081523 | https://sdilej.cz/28526265/nope-2022-cztit-v-obraze.mkv | Complete: Czech subtitles verified |
 | Sinister SD CZ Titulky | 31081591 | https://sdilej.cz/11051862/sinister-2012-brrip-cztitl.mkv | Extract Czech track from exact source after processing |
 | Panic Room 1080p CZ Titulky | 31081901 | https://sdilej.cz/31100204/2002-panic-room-ukryt-cz-en-1080p.mkv | Extract Czech track from exact source after processing |
 | It Follows 1080p CZ Titulky | 31082032 | https://sdilej.cz/35213743/it-follows-2014-.mkv | Extract Czech track from exact source after processing |
