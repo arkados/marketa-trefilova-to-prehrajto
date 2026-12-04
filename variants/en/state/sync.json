@@ -22554,13 +22554,6 @@
           "permanent": false,
           "source_id": "10716193",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:39:53.055958+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "10716193",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:51:21.673685+00:00"
         },
         {
@@ -22569,12 +22562,19 @@
           "target_video_id": "30987615",
           "permanent": false,
           "attempted_at": "2026-12-04T20:09:41.772917+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "10716193",
+          "target_video_id": "30987615",
+          "permanent": false,
+          "attempted_at": "2026-12-04T20:43:53.710861+00:00"
         }
       ],
       "last_plan": {
         "source_id": "10716193",
         "display_name": "Two Brothers 1080p CZ titulky",
-        "planned_at": "2026-12-04T20:43:09.292656+00:00"
+        "planned_at": "2026-12-04T20:43:51.347246+00:00"
       },
       "previous_target_id": "30987615",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T20:43:09.292670+00:00"
+  "updated_at": "2026-12-04T20:43:53.710879+00:00"
 }
