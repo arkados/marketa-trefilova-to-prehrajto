@@ -178653,7 +178653,7 @@
       "last_plan": {
         "source_id": "34964861",
         "display_name": "Ordinary Failures (Běžná selhání) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T09:43:22.786218+00:00"
+        "planned_at": "2026-12-04T09:43:31.478666+00:00"
       },
       "previous_target_id": "31170525",
       "prepared": {
@@ -401591,17 +401591,19 @@
       }
     },
     "13200": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23609081",
+          "target_video_id": "31710029",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:43:31.976156+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23609081",
         "display_name": "FeardotCom SD CZ Dabing",
         "planned_at": "2026-12-04T09:42:35.339199+00:00"
-      },
-      "claim": {
-        "worker_id": "58987d43670c4073b4be8fabc7562e0f-shard-0",
-        "claimed_at": "2026-12-04T09:42:36.439790+00:00",
-        "lease_expires_at": "2026-12-04T15:42:36.439790+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710029",
       "prepared": {
@@ -402171,5 +402173,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:43:23.526310+00:00"
+  "updated_at": "2026-12-04T09:43:31.976172+00:00"
 }
