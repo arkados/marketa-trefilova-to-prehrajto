@@ -1792,13 +1792,6 @@
     "125": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "22817696",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:58:37.441659+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "22817696",
           "target_video_id": "30676098",
@@ -1811,12 +1804,19 @@
           "target_video_id": "30676098",
           "permanent": false,
           "attempted_at": "2026-12-04T21:04:10.895570+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "22817696",
+          "target_video_id": "30676098",
+          "permanent": false,
+          "attempted_at": "2026-12-04T21:57:01.469680+00:00"
         }
       ],
       "last_plan": {
         "source_id": "22817696",
         "display_name": "Requiem for a Dream 1080p CZ titulky",
-        "planned_at": "2026-12-04T21:56:41.406873+00:00"
+        "planned_at": "2026-12-04T21:56:59.013250+00:00"
       },
       "previous_target_id": "30676098",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:56:41.406888+00:00"
+  "updated_at": "2026-12-04T21:57:01.469700+00:00"
 }
