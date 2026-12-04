@@ -396401,17 +396401,19 @@
       }
     },
     "25384": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "23051920",
+          "target_video_id": "31706972",
+          "permanent": false,
+          "attempted_at": "2026-12-04T05:20:56.562276+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23051920",
         "display_name": "Submerged SD CZ Dabing",
         "planned_at": "2026-12-04T05:19:55.802886+00:00"
-      },
-      "claim": {
-        "worker_id": "cf51affedf39472ba2cb9dcd3075bfa5-shard-0",
-        "claimed_at": "2026-12-04T05:19:56.986669+00:00",
-        "lease_expires_at": "2026-12-04T11:19:56.986669+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31706972",
       "prepared": {
@@ -398014,5 +398016,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T05:20:33.761169+00:00"
+  "updated_at": "2026-12-04T05:20:56.562293+00:00"
 }
