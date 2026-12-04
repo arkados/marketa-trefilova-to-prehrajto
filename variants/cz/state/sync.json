@@ -100525,12 +100525,19 @@
           "reason": "Source detail has no authenticated download link; source_id=29089459",
           "permanent": false,
           "attempted_at": "2026-11-09T16:56:32.038283+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29089459",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:57:42.332862+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29089459",
         "display_name": "Traitor SD CZ Dabing",
-        "planned_at": "2026-12-04T19:56:55.296701+00:00"
+        "planned_at": "2026-12-04T19:57:20.905875+00:00"
       }
     },
     "12070": {
@@ -101785,7 +101792,7 @@
       "last_plan": {
         "source_id": "33393893",
         "display_name": "The Limey 1080p CZ Dabing",
-        "planned_at": "2026-12-04T19:56:55.547204+00:00"
+        "planned_at": "2026-12-04T19:57:21.155690+00:00"
       }
     },
     "23543": {
@@ -101830,7 +101837,7 @@
       "last_plan": {
         "source_id": "32797927",
         "display_name": "The Cooler 4K CZ Dabing",
-        "planned_at": "2026-11-09T21:14:24.640163+00:00"
+        "planned_at": "2026-12-04T19:57:21.425554+00:00"
       }
     },
     "2645": {
@@ -124983,7 +124990,7 @@
       "last_plan": {
         "source_id": "24662573",
         "display_name": "Vengeance (2022) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:32:21.805956+00:00"
+        "planned_at": "2026-12-04T19:57:20.544801+00:00"
       },
       "previous_target_id": "30984966",
       "prepared": {
@@ -124991,6 +124998,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T18:21:55.359609+00:00",
         "relay_source_id": "24662573"
+      },
+      "claim": {
+        "worker_id": "382421cea0b24d30b29f96fa5272ca25-shard-0",
+        "claimed_at": "2026-12-04T19:57:22.254754+00:00",
+        "lease_expires_at": "2026-12-05T01:57:22.254754+00:00",
+        "run_id": "47390849309"
       }
     },
     "24127": {
@@ -407824,5 +407837,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:57:16.771999+00:00"
+  "updated_at": "2026-12-04T19:57:42.332880+00:00"
 }
