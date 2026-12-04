@@ -402613,17 +402613,19 @@
       }
     },
     "26664": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "33768088",
+          "target_video_id": "31710687",
+          "permanent": false,
+          "attempted_at": "2026-12-04T10:26:45.816914+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33768088",
         "display_name": "Disaster Movie 1080p CZ Dabing",
         "planned_at": "2026-12-04T10:24:11.707234+00:00"
-      },
-      "claim": {
-        "worker_id": "00efa1371dbc4daa8913be620be8cf9f-shard-0",
-        "claimed_at": "2026-12-04T10:24:12.930692+00:00",
-        "lease_expires_at": "2026-12-04T16:24:12.930692+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710687",
       "prepared": {
@@ -402984,5 +402986,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:25:12.709251+00:00"
+  "updated_at": "2026-12-04T10:26:45.816929+00:00"
 }
