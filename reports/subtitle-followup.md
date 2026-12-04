@@ -720,11 +720,11 @@ Attach subtitles only after target processing has finished.
 | Thanks for Every New Morning (Díky za každé nové ráno) 1080p CZ Titulky | 31046004 | https://sdilej.cz/32018336/diky-za-kazde-nove-rano-1994-komedie-cz-ivana-chylkova-fhd.mkv | Extract Czech track from exact source after processing |
 | Wild Prague (Planeta Praha) 1080p CZ titulky | 31048440 | https://sdilej.cz/26860783/planeta-praha-2022-dokument-hd-5.1-cz-dabing.mkv | Complete: Czech subtitles verified |
 | Invincibles (Neporazitelní) 1080p CZ Titulky | 31051864 | https://sdilej.cz/33299236/neporazitelni-2025-.mkv | Complete: Czech subtitles verified |
-| Signum Laudis 1080p CZ Titulky | 31054410 | https://sdilej.cz/34940876/signum-laudis-1980-vojnovi-cssr-fhd-cz-dabing-1080p.mkv | Extract Czech track from exact source after processing |
+| Signum Laudis 1080p CZ titulky | 31054410 | https://sdilej.cz/34940876/signum-laudis-1980-vojnovi-cssr-fhd-cz-dabing-1080p.mkv | Complete: Czech subtitles verified |
 | Shadow Country (Krajina ve stínu) 1080p CZ Titulky | 31054944 | https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv | Extract Czech track from exact source after processing |
-| Měsíc nad řekou 1080p CZ Titulky | 31057723 | https://sdilej.cz/35452662/mesic-nad-rekou-1953-.1080p.mastercopy.mkv | Extract Czech track from exact source after processing |
+| Měsíc nad řekou 1080p CZ titulky | 31057723 | https://sdilej.cz/35452662/mesic-nad-rekou-1953-.1080p.mastercopy.mkv | Complete: Czech subtitles verified |
 | Buko 1080p CZ Titulky | 31070846 | https://sdilej.cz/29318297/buko-2022.mkv | Extract Czech track from exact source after processing |
-| Tron: Legacy 1080p CZ Titulky | 31078464 | https://sdilej.cz/21025893/tron-legacy-2010-hevc-1080p-cz-dabing.mkv | Extract Czech track from exact source after processing |
+| Tron: Legacy 1080p CZ titulky | 31078464 | https://sdilej.cz/21025893/tron-legacy-2010-hevc-1080p-cz-dabing.mkv | Extract Czech track from exact source after processing |
 | The Book of Eli 1080p CZ Titulky | 31078813 | https://sdilej.cz/18629616/kniha-preziti-2010-cz-en-sp.mkv | Extract Czech track from exact source after processing |
 | Bridesmaids 1080p CZ Titulky | 31081337 | https://sdilej.cz/35402056/bridesmaids.2011.extended.1080p.bluray.h264.aac-rarbg.cz.sub.mkv | Extract Czech track from exact source after processing |
 | Nope SD CZ Titulky | 31081523 | https://sdilej.cz/28526265/nope-2022-cztit-v-obraze.mkv | Extract Czech track from exact source after processing |
