@@ -395248,17 +395248,19 @@
       }
     },
     "13338": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "27461163",
+          "target_video_id": "31706064",
+          "permanent": false,
+          "attempted_at": "2026-12-04T04:14:09.314554+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27461163",
         "display_name": "Elektra 1080p CZ Dabing",
         "planned_at": "2026-12-04T04:11:03.529666+00:00"
-      },
-      "claim": {
-        "worker_id": "fc7b79795e9344109d280939eccd60ad-shard-0",
-        "claimed_at": "2026-12-04T04:11:05.094370+00:00",
-        "lease_expires_at": "2026-12-04T10:11:05.094370+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31706064",
       "prepared": {
@@ -397063,5 +397065,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:14:05.654210+00:00"
+  "updated_at": "2026-12-04T04:14:09.314578+00:00"
 }
