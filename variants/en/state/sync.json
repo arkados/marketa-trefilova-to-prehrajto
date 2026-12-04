@@ -10811,13 +10811,6 @@
     "33397": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "33222569",
-          "target_video_id": "30735890",
-          "permanent": false,
-          "attempted_at": "2026-12-04T19:07:03.959494+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33222569",
@@ -10830,12 +10823,19 @@
           "source_id": "33222569",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:51:49.018871+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33222569",
+          "target_video_id": "30735890",
+          "permanent": false,
+          "attempted_at": "2026-12-04T20:12:52.866835+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33222569",
         "display_name": "A Hard Day's Night 1080p CZ titulky",
-        "planned_at": "2026-12-04T20:11:41.622531+00:00"
+        "planned_at": "2026-12-04T20:12:50.412390+00:00"
       },
       "previous_target_id": "30735890",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T20:11:41.622544+00:00"
+  "updated_at": "2026-12-04T20:12:52.866857+00:00"
 }
