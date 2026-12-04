@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T06:39:10.588197+00:00
+Poslední aktualizace (UTC): 2026-12-04T06:39:14.206774+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
@@ -93,7 +93,7 @@ Kontrol: 20; odesláno: 1; potvrzeno: 1; zbývá k prověření nyní: 151. Dův
 | [Clumsy (La Maladroite) 1080p CZ Titulky](https://prehraj.to/clumsy-la-maladroite-1080p-cz-titulky-mkv/84d8cb64cc0b5019) (ID 31020400) | [Sdílej 11963441](https://sdilej.cz/11963441/kidnapping.stella.2019.cz.sub.1080p.web-dl.ddp5.1.h264.mkv) | source_unavailable | 2026-12-03T19:52:00.361029+00:00 |
 | [Crime 101 4K CZ Titulky](https://prehraj.to/crime-101-4k-cz-titulky-mkv/c0f3a2c7f8cfe178) (ID 31092791) | [Sdílej 35185544](https://sdilej.cz/35185544/crime-101-2026-2160p-web-dl-ddp5-1-x265-cz-sk-titulky-dop.-.mkv) | target_unavailable | 2026-11-16T14:44:28.778543+00:00 |
 | [Darkest Hour SD CZ titulky](https://prehraj.to/darkest-hour-sd-cz-titulky-mkv/4bf698ea8964b453) (ID 31518293) | [Sdílej 34712030](https://sdilej.cz/34712030/nejtemnejsi-hodina-darkest-hour-2017-titulky.cz-dvdscr.mkv) | target_unavailable | 2026-11-29T01:03:12.187760+00:00 |
-| [Disturbia 1080p CZ Titulky](https://prehraj.to/disturbia-1080p-cz-titulky-mkv/44d408b374b25828) (ID 31083451) | [Sdílej 34714560](https://sdilej.cz/34714560/disturbia-2007-cz-en.mkv) | target_unavailable | 2026-11-16T05:07:12.791445+00:00 |
+| [Disturbia 1080p CZ Titulky](https://prehraj.to/disturbia-1080p-cz-titulky-mkv/44d408b374b25828) (ID 31083451) | [Sdílej 34714560](https://sdilej.cz/34714560/disturbia-2007-cz-en.mkv) | target_unavailable | 2026-12-04T06:39:14.206692+00:00 |
 | [Empties (Vratné lahve) 1080p CZ Titulky](https://prehraj.to/empties-vratne-lahve-1080p-cz-titulky-mkv/2fa38051e9b275cf) (ID 30938020) | [Sdílej 32453722](https://sdilej.cz/32453722/vratne-lahve-2007-fhd-cz.mkv) | target_unavailable | 2026-11-18T12:42:36.487068+00:00 |
 | [Enemy at the Gates 1080p CZ titulky](https://prehraj.to/enemy-at-the-gates-1080p-cz-titulky-mkv/492f5a2a6db7a22a) (ID 31451600) | [Sdílej 34336525](https://sdilej.cz/34336525/nepritel-pred-branami-2001-valecne-drama-czdab.bluray.1080p.mkv) | target_unavailable | 2026-11-27T01:37:27.759055+00:00 |
 | [Enola Holmes 2 1080p CZ Titulky](https://prehraj.to/enola-holmes-2-1080p-cz-titulky-mkv/b2c4680e2b15504c) (ID 31089623) | [Sdílej 23652012](https://sdilej.cz/23652012/enola.holmes.2.2022.1080p.nf.web-dl.ddp5.1.atmos.h.264-smurf.cz.titulky.mkv) | target_unavailable | 2026-11-16T10:52:31.877634+00:00 |
