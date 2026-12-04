@@ -401441,17 +401441,19 @@
       }
     },
     "23263": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "35166695",
+          "target_video_id": "31709876",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:37:02.587362+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35166695",
         "display_name": "Captain America 1080p CZ Dabing",
         "planned_at": "2026-12-04T09:34:20.858214+00:00"
-      },
-      "claim": {
-        "worker_id": "3580c5c7033c4d4cb01dfdc11b1e5ce4-shard-0",
-        "claimed_at": "2026-12-04T09:34:21.884954+00:00",
-        "lease_expires_at": "2026-12-04T15:34:21.884954+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31709876",
       "prepared": {
@@ -402064,5 +402066,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:35:33.858263+00:00"
+  "updated_at": "2026-12-04T09:37:02.587377+00:00"
 }
