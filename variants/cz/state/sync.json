@@ -126847,7 +126847,7 @@
       "last_plan": {
         "source_id": "34502876",
         "display_name": "Exodus (2023) 720p CZ Dabing",
-        "planned_at": "2026-12-04T07:33:06.245062+00:00"
+        "planned_at": "2026-12-04T07:33:13.418273+00:00"
       },
       "previous_target_id": "30986214",
       "prepared": {
@@ -399227,17 +399227,23 @@
       }
     },
     "13277": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34943701",
+          "reason": "Source detail has no authenticated download link; source_id=34943701",
+          "permanent": false,
+          "attempted_at": "2026-12-04T07:33:14.123165+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34943701",
         "display_name": "Dirty Love 720p CZ Dabing",
         "planned_at": "2026-12-04T07:33:07.001759+00:00"
       },
-      "claim": {
-        "worker_id": "01e26cb539a84d818e340e9471b38bf7-shard-0",
-        "claimed_at": "2026-12-04T07:33:08.101534+00:00",
-        "lease_expires_at": "2026-12-04T13:33:08.101534+00:00",
-        "run_id": "47271275755"
+      "source_repair_requested": {
+        "source_id": "34943701",
+        "requested_at": "2026-12-04T07:33:14.123144+00:00"
       }
     },
     "10231": {
@@ -400272,5 +400278,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:33:09.224318+00:00"
+  "updated_at": "2026-12-04T07:33:14.123178+00:00"
 }
