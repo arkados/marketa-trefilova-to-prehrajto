@@ -396652,17 +396652,19 @@
       }
     },
     "28012": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29068315",
+          "target_video_id": "31707091",
+          "permanent": false,
+          "attempted_at": "2026-12-04T05:33:50.908237+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29068315",
         "display_name": "American Warships SD CZ Dabing",
         "planned_at": "2026-12-04T05:32:40.400463+00:00"
-      },
-      "claim": {
-        "worker_id": "db34caf342524db1ae1741b40ff1020c-shard-0",
-        "claimed_at": "2026-12-04T05:32:44.433000+00:00",
-        "lease_expires_at": "2026-12-04T11:32:44.433000+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707091",
       "prepared": {
@@ -398214,5 +398216,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T05:33:03.749656+00:00"
+  "updated_at": "2026-12-04T05:33:50.908254+00:00"
 }
