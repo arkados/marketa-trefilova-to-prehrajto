@@ -394525,17 +394525,19 @@
       }
     },
     "14904": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "13472280",
+          "target_video_id": "31705177",
+          "permanent": false,
+          "attempted_at": "2026-12-04T03:31:00.653045+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13472280",
         "display_name": "Malibu Shark Attack 1080p CZ Dabing",
         "planned_at": "2026-12-04T03:28:26.482064+00:00"
-      },
-      "claim": {
-        "worker_id": "1b0eb229b0d54b7f84f9ba88e5f13608-shard-0",
-        "claimed_at": "2026-12-04T03:28:27.591898+00:00",
-        "lease_expires_at": "2026-12-04T09:28:27.591898+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31705177",
       "prepared": {
@@ -396477,5 +396479,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:29:46.449465+00:00"
+  "updated_at": "2026-12-04T03:31:00.653061+00:00"
 }
