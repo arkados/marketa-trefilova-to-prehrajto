@@ -392782,17 +392782,19 @@
       "attempts": []
     },
     "23906": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31004908",
+          "target_video_id": "31699191",
+          "permanent": false,
+          "attempted_at": "2026-12-04T00:14:40.555007+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31004908",
         "display_name": "The Mod Squad 1080p CZ Dabing",
         "planned_at": "2026-12-04T00:03:31.229856+00:00"
-      },
-      "claim": {
-        "worker_id": "65a5f5d68941496ca9e794a80b7bc0be-shard-0",
-        "claimed_at": "2026-12-04T00:03:31.796445+00:00",
-        "lease_expires_at": "2026-12-04T06:03:31.796445+00:00",
-        "run_id": "47171384172"
       },
       "previous_target_id": "31699191",
       "prepared": {
@@ -395100,5 +395102,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T00:14:19.206640+00:00"
+  "updated_at": "2026-12-04T00:14:40.555026+00:00"
 }
