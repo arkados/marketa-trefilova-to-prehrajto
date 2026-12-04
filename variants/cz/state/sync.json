@@ -394577,17 +394577,19 @@
       }
     },
     "28391": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34735499",
+          "target_video_id": "31705253",
+          "permanent": false,
+          "attempted_at": "2026-12-04T03:33:23.474858+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34735499",
         "display_name": "The Remaining 720p CZ Dabing",
         "planned_at": "2026-12-04T03:31:15.214456+00:00"
-      },
-      "claim": {
-        "worker_id": "3de1951c5a6d41898963a09088d0da14-shard-0",
-        "claimed_at": "2026-12-04T03:31:16.409279+00:00",
-        "lease_expires_at": "2026-12-04T09:31:16.409279+00:00",
-        "run_id": "47239710838"
       },
       "previous_target_id": "31705253",
       "prepared": {
@@ -396517,5 +396519,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:32:56.272457+00:00"
+  "updated_at": "2026-12-04T03:33:23.474880+00:00"
 }
