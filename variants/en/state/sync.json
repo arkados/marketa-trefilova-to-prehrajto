@@ -16559,13 +16559,6 @@
           "permanent": false,
           "source_id": "34220031",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:46:38.110704+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34220031",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:59:06.098928+00:00"
         },
         {
@@ -16574,12 +16567,19 @@
           "target_video_id": "30859204",
           "permanent": false,
           "attempted_at": "2026-12-04T20:24:36.835685+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34220031",
+          "target_video_id": "30859204",
+          "permanent": false,
+          "attempted_at": "2026-12-04T21:05:11.503129+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34220031",
         "display_name": "Chocolat (2000) 1080p CZ titulky",
-        "planned_at": "2026-12-04T21:04:15.096511+00:00"
+        "planned_at": "2026-12-04T21:05:08.364281+00:00"
       },
       "previous_target_id": "30859204",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:04:15.096526+00:00"
+  "updated_at": "2026-12-04T21:05:11.503152+00:00"
 }
