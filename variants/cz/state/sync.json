@@ -402352,17 +402352,19 @@
       "attempts": []
     },
     "10490": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34671564",
+          "target_video_id": "31710541",
+          "permanent": false,
+          "attempted_at": "2026-12-04T10:17:06.628637+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671564",
         "display_name": "Date Movie 1080p CZ Dabing",
         "planned_at": "2026-12-04T10:14:14.576046+00:00"
-      },
-      "claim": {
-        "worker_id": "0238937bcd11486e89b6746216d1053f-shard-0",
-        "claimed_at": "2026-12-04T10:14:15.667572+00:00",
-        "lease_expires_at": "2026-12-04T16:14:15.667572+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710541",
       "prepared": {
@@ -402824,5 +402826,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:16:30.679833+00:00"
+  "updated_at": "2026-12-04T10:17:06.628654+00:00"
 }
