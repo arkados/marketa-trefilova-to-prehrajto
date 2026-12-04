@@ -401992,17 +401992,19 @@
       }
     },
     "23869": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11122754",
+          "target_video_id": "31710306",
+          "permanent": false,
+          "attempted_at": "2026-12-04T10:01:53.596812+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11122754",
         "display_name": "Steel SD CZ Dabing",
         "planned_at": "2026-12-04T10:00:19.046992+00:00"
-      },
-      "claim": {
-        "worker_id": "77f78d34857b447fa01bad2a8cf50485-shard-0",
-        "claimed_at": "2026-12-04T10:00:20.212315+00:00",
-        "lease_expires_at": "2026-12-04T16:00:20.212315+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710306",
       "prepared": {
@@ -402504,5 +402506,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:01:01.042214+00:00"
+  "updated_at": "2026-12-04T10:01:53.596829+00:00"
 }
