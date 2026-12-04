@@ -22957,13 +22957,6 @@
     "19714": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "23240065",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T20:00:09.846135+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "23240065",
           "target_video_id": "30988745",
@@ -22976,12 +22969,19 @@
           "target_video_id": "30988745",
           "permanent": false,
           "attempted_at": "2026-12-04T21:06:57.439833+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "23240065",
+          "target_video_id": "30988745",
+          "permanent": false,
+          "attempted_at": "2026-12-04T22:00:58.735184+00:00"
         }
       ],
       "last_plan": {
         "source_id": "23240065",
         "display_name": "Paris, 13th District (Les Olympiades, Paris 13e) 1080p CZ titulky",
-        "planned_at": "2026-12-04T21:06:54.710443+00:00"
+        "planned_at": "2026-12-04T22:00:56.544007+00:00"
       },
       "previous_target_id": "30988745",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T22:00:48.828223+00:00"
+  "updated_at": "2026-12-04T22:00:58.735204+00:00"
 }
