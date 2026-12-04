@@ -90979,18 +90979,20 @@
           "permanent": false,
           "target_video_id": null,
           "attempted_at": "2026-11-08T17:05:01.667839+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "15664320",
+          "target_video_id": "31726445",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-04T19:38:45.326992+00:00"
         }
       ],
       "last_plan": {
         "source_id": "15664320",
         "display_name": "Death Rides a Horse 1080p CZ Dabing",
         "planned_at": "2026-12-04T19:33:30.003931+00:00"
-      },
-      "claim": {
-        "worker_id": "e3017aab4c414a7c821af7a7ff55031f-shard-0",
-        "claimed_at": "2026-12-04T19:33:30.927227+00:00",
-        "lease_expires_at": "2026-12-05T01:33:30.927227+00:00",
-        "run_id": "47390849309"
       },
       "previous_target_id": "31726445",
       "prepared": {
@@ -92023,7 +92025,13 @@
       "last_plan": {
         "source_id": "26627415",
         "display_name": "Chocolat (2016) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T19:38:28.632673+00:00"
+        "planned_at": "2026-12-04T19:38:37.449784+00:00"
+      },
+      "claim": {
+        "worker_id": "b925685ab22e4ab28ae0d64885b0494d-shard-0",
+        "claimed_at": "2026-12-04T19:38:37.941352+00:00",
+        "lease_expires_at": "2026-12-05T01:38:37.941352+00:00",
+        "run_id": "47390849309"
       }
     },
     "13337": {
@@ -140587,7 +140595,7 @@
       "last_plan": {
         "source_id": "11994914",
         "display_name": "Bankrot SD CZ Dabing",
-        "planned_at": "2026-12-04T19:38:28.294542+00:00"
+        "planned_at": "2026-12-04T19:38:37.122239+00:00"
       },
       "previous_target_id": "30987591",
       "prepared": {
@@ -407619,5 +407627,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:38:34.026338+00:00"
+  "updated_at": "2026-12-04T19:38:45.327012+00:00"
 }
