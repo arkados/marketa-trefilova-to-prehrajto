@@ -749,7 +749,7 @@ Attach subtitles only after target processing has finished.
 | Caught Stealing 4K CZ Titulky | 31093102 | https://sdilej.cz/31933757/caught.stealing.2025.2160p.web.h265-ethel.mkv | Extract Czech track from exact source after processing |
 | I See You 1080p CZ titulky | 31093833 | https://sdilej.cz/33237368/i.see.you.2019.1080p.bluray.dl.ac3.x264-majo.mkv | Complete: Czech subtitles verified |
 | Bones and All 1080p CZ titulky | 31093982 | https://sdilej.cz/24332922/bones-and-all-1080p-2022-vlozene-cz-titulky-malasorte.mkv | Extract Czech track from exact source after processing |
-| Senna SD CZ titulky | 31135008 | https://sdilej.cz/13460272/senna-legenda-f1-2010-cz-titl.mkv | Extract Czech track from exact source after processing |
+| Senna SD CZ titulky | 31135008 | https://sdilej.cz/13460272/senna-legenda-f1-2010-cz-titl.mkv | Complete: Czech subtitles verified |
 | A Beautiful Mind 720p CZ titulky | 31152251 | https://sdilej.cz/26220562/cista-duse-2001-.mkv | Extract Czech track from exact source after processing |
 | Howl's Moving Castle (Hauru no ugoku shiro) 1080p CZ titulky | 31154500 | https://sdilej.cz/29683410/howl-s-moving-castle-zamek-v-oblacich-cz-dab.-.mkv | Complete: Czech subtitles verified |
 | Aftersun 1080p CZ titulky | 31373134 | https://sdilej.cz/23855881/aftersun-2022-cztit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
