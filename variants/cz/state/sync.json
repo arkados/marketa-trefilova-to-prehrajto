@@ -43901,14 +43901,28 @@
           "permanent": false,
           "target_video_id": "30748255",
           "attempted_at": "2026-11-03T02:48:36.784129+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "14302057",
+          "target_video_id": "30748255",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-04T17:12:25.230426+00:00"
         }
       ],
       "last_plan": {
         "source_id": "14302057",
         "display_name": "The Equalizer 4K CZ Dabing",
-        "planned_at": "2026-12-04T17:12:11.950579+00:00"
+        "planned_at": "2026-12-04T17:12:22.174670+00:00"
       },
-      "previous_target_id": "30748255"
+      "previous_target_id": "30748255",
+      "claim": {
+        "worker_id": "030e362a5a03446584911b2418a3fed9-shard-0",
+        "claimed_at": "2026-12-04T17:12:23.330360+00:00",
+        "lease_expires_at": "2026-12-04T23:12:23.330360+00:00",
+        "run_id": "47346293672"
+      }
     },
     "1469": {
       "attempts": [
@@ -129594,7 +129608,7 @@
       "last_plan": {
         "source_id": "35401165",
         "display_name": "Murina 1080p CZ Dabing",
-        "planned_at": "2026-12-04T17:12:11.286376+00:00"
+        "planned_at": "2026-12-04T17:12:21.444177+00:00"
       },
       "previous_target_id": "30986215",
       "prepared": {
@@ -405783,5 +405797,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T17:12:14.113019+00:00"
+  "updated_at": "2026-12-04T17:12:25.230443+00:00"
 }
