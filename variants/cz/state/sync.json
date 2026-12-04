@@ -399576,17 +399576,19 @@
       "attempts": []
     },
     "24009": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "29285464",
+          "target_video_id": "31708361",
+          "permanent": false,
+          "attempted_at": "2026-12-04T07:50:04.845599+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29285464",
         "display_name": "Inspector Gadget 1080p CZ Dabing",
         "planned_at": "2026-12-04T07:45:33.587536+00:00"
-      },
-      "claim": {
-        "worker_id": "991334fbc85b4bed9754ccab08bc1156-shard-0",
-        "claimed_at": "2026-12-04T07:45:34.767117+00:00",
-        "lease_expires_at": "2026-12-04T13:45:34.767117+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708361",
       "prepared": {
@@ -400594,5 +400596,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:49:47.595671+00:00"
+  "updated_at": "2026-12-04T07:50:04.845615+00:00"
 }
