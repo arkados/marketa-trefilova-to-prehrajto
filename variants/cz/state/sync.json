@@ -400811,17 +400811,19 @@
       "attempts": []
     },
     "10378": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "20039073",
+          "target_video_id": "31708968",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:47:31.566966+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "20039073",
         "display_name": "Last Man Down 1080p CZ Dabing",
         "planned_at": "2026-12-04T08:44:42.794040+00:00"
-      },
-      "claim": {
-        "worker_id": "a41669037f1b4c389ea4e8ca00d4eac6-shard-0",
-        "claimed_at": "2026-12-04T08:44:43.975747+00:00",
-        "lease_expires_at": "2026-12-04T14:44:43.975747+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708968",
       "prepared": {
@@ -401538,5 +401540,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:47:23.296401+00:00"
+  "updated_at": "2026-12-04T08:47:31.566986+00:00"
 }
