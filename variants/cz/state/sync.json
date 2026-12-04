@@ -400932,17 +400932,19 @@
       }
     },
     "23783": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "11977062",
+          "target_video_id": "31709071",
+          "permanent": false,
+          "attempted_at": "2026-12-04T08:53:34.346880+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11977062",
         "display_name": "The Avengers (1998) 1080p CZ Dabing",
         "planned_at": "2026-12-04T08:51:02.662665+00:00"
-      },
-      "claim": {
-        "worker_id": "dc90aded5316469899506a4e75360fac-shard-0",
-        "claimed_at": "2026-12-04T08:51:03.904487+00:00",
-        "lease_expires_at": "2026-12-04T14:51:03.904487+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31709071",
       "prepared": {
@@ -401651,5 +401653,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:52:01.750536+00:00"
+  "updated_at": "2026-12-04T08:53:34.346906+00:00"
 }
