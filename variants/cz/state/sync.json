@@ -401622,17 +401622,19 @@
       "attempts": []
     },
     "11950": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "28366845",
+          "target_video_id": "31710045",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:51:08.393377+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28366845",
         "display_name": "Cool as Ice 1080p CZ Dabing",
         "planned_at": "2026-12-04T09:43:35.653282+00:00"
-      },
-      "claim": {
-        "worker_id": "b2fcf497687945d5b52389096edabd8f-shard-0",
-        "claimed_at": "2026-12-04T09:43:39.669190+00:00",
-        "lease_expires_at": "2026-12-04T15:43:39.669190+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710045",
       "prepared": {
@@ -402264,5 +402266,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:50:57.379945+00:00"
+  "updated_at": "2026-12-04T09:51:08.393395+00:00"
 }
