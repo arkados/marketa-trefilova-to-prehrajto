@@ -65010,12 +65010,23 @@
           "reason": "Request failed for https://sdilej.cz/35186775/rychle-a-zbesile-8-2017-cz-dabing-2160p-nejlepsi-kvalita.mkv (HTTP None)",
           "permanent": false,
           "attempted_at": "2026-11-05T04:05:22.637974+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35186775",
+          "reason": "Source detail has no authenticated download link; source_id=35186775",
+          "permanent": false,
+          "attempted_at": "2026-12-04T18:02:03.275667+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35186775",
         "display_name": "Breaking the Limits (Najlepszy) 4K CZ Dabing",
         "planned_at": "2026-12-04T18:01:56.487788+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35186775",
+        "requested_at": "2026-12-04T18:02:03.275647+00:00"
       }
     },
     "32503": {
@@ -65040,7 +65051,7 @@
       "last_plan": {
         "source_id": "33723569",
         "display_name": "Confidentially Yours 1080p CZ Dabing",
-        "planned_at": "2026-11-05T04:05:21.959643+00:00"
+        "planned_at": "2026-12-04T18:02:00.755676+00:00"
       }
     },
     "26698": {
@@ -128302,7 +128313,7 @@
       "last_plan": {
         "source_id": "30800295",
         "display_name": "My Penguin Friend 1080p CZ Dabing",
-        "planned_at": "2026-12-04T18:01:56.075078+00:00"
+        "planned_at": "2026-12-04T18:02:00.405014+00:00"
       },
       "previous_target_id": "30985748",
       "prepared": {
@@ -128310,6 +128321,12 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-10T21:37:13.352070+00:00",
         "relay_source_id": "30800295"
+      },
+      "claim": {
+        "worker_id": "b2220956c83f49609fcc24392b3d9f4e-shard-0",
+        "claimed_at": "2026-12-04T18:02:01.323306+00:00",
+        "lease_expires_at": "2026-12-05T00:02:01.323306+00:00",
+        "run_id": "47390849309"
       }
     },
     "2833": {
@@ -406398,5 +406415,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T18:01:56.487803+00:00"
+  "updated_at": "2026-12-04T18:02:03.275672+00:00"
 }
