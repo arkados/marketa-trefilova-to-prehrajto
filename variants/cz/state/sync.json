@@ -399673,17 +399673,19 @@
       }
     },
     "23423": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "34195692",
+          "target_video_id": "31708446",
+          "permanent": false,
+          "attempted_at": "2026-12-04T07:54:52.454286+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34195692",
         "display_name": "RoboCop 3 1080p CZ Dabing",
         "planned_at": "2026-12-04T07:51:18.428517+00:00"
-      },
-      "claim": {
-        "worker_id": "338b8ea7b2ac4787b02ca2e4698924b1-shard-0",
-        "claimed_at": "2026-12-04T07:51:19.683498+00:00",
-        "lease_expires_at": "2026-12-04T13:51:19.683498+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31708446",
       "prepared": {
@@ -400694,5 +400696,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:53:30.230419+00:00"
+  "updated_at": "2026-12-04T07:54:52.454306+00:00"
 }
