@@ -397971,17 +397971,19 @@
       }
     },
     "33393": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "25068182",
+          "target_video_id": "31707637",
+          "permanent": false,
+          "attempted_at": "2026-12-04T06:34:40.346261+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25068182",
         "display_name": "Derailed (2002) SD CZ Dabing",
         "planned_at": "2026-12-04T06:32:58.622892+00:00"
-      },
-      "claim": {
-        "worker_id": "6715314370e44f5eb546508b9e35591f-shard-0",
-        "claimed_at": "2026-12-04T06:32:59.803934+00:00",
-        "lease_expires_at": "2026-12-04T12:32:59.803934+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707637",
       "prepared": {
@@ -399287,5 +399289,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:33:39.765450+00:00"
+  "updated_at": "2026-12-04T06:34:40.346282+00:00"
 }
