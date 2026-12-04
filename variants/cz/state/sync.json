@@ -101839,12 +101839,19 @@
           "reason": "Request failed for https://sdilej.cz/32797927/stopar.mkv (HTTP None)",
           "permanent": false,
           "attempted_at": "2026-11-09T21:15:11.276311+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32797927",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:58:37.179743+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32797927",
         "display_name": "The Cooler 4K CZ Dabing",
-        "planned_at": "2026-12-04T19:57:49.768253+00:00"
+        "planned_at": "2026-12-04T19:58:15.688740+00:00"
       }
     },
     "2645": {
@@ -102101,7 +102108,7 @@
       "last_plan": {
         "source_id": "33767217",
         "display_name": "Arthur (1981) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T19:57:50.022786+00:00"
+        "planned_at": "2026-12-04T19:58:15.946007+00:00"
       }
     },
     "29463": {
@@ -102181,7 +102188,7 @@
       "last_plan": {
         "source_id": "34700434",
         "display_name": "The Thomas Crown Affair (1968) 1080p CZ Dabing",
-        "planned_at": "2026-11-09T21:47:09.585045+00:00"
+        "planned_at": "2026-12-04T19:58:16.206210+00:00"
       }
     },
     "11904": {
@@ -144639,7 +144646,7 @@
       "last_plan": {
         "source_id": "29004135",
         "display_name": "Murder on Devil’s Bridge (Le pont du diable) SD CZ Dabing",
-        "planned_at": "2026-11-22T22:32:30.427132+00:00"
+        "planned_at": "2026-12-04T19:58:15.324606+00:00"
       },
       "previous_target_id": "30987946",
       "prepared": {
@@ -144647,6 +144654,12 @@
         "size_bytes": 1000000000,
         "prepared_at": "2026-11-11T06:58:10.871717+00:00",
         "relay_source_id": "29004135"
+      },
+      "claim": {
+        "worker_id": "ede35b9016a44dc9b4d154db57bf6cc1-shard-0",
+        "claimed_at": "2026-12-04T19:58:17.106663+00:00",
+        "lease_expires_at": "2026-12-05T01:58:17.106663+00:00",
+        "run_id": "47390849309"
       }
     },
     "14069": {
@@ -407838,5 +407851,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:58:11.282613+00:00"
+  "updated_at": "2026-12-04T19:58:37.179762+00:00"
 }
