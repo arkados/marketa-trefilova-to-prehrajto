@@ -21483,13 +21483,7 @@
         "display_name": "300 4K CZ Dabing",
         "planned_at": "2026-12-04T15:09:51.395999+00:00"
       },
-      "previous_target_id": "30679639",
-      "claim": {
-        "worker_id": "fb4ad4c1031a45709ac6c637e57436be-shard-0",
-        "claimed_at": "2026-12-04T15:09:52.479206+00:00",
-        "lease_expires_at": "2026-12-04T21:09:52.479206+00:00",
-        "run_id": "47346293672"
-      }
+      "previous_target_id": "30679639"
     },
     "688": {
       "attempts": [
@@ -22102,13 +22096,7 @@
         "display_name": "Moana 4K CZ Dabing",
         "planned_at": "2026-12-04T15:10:07.982598+00:00"
       },
-      "previous_target_id": "30681423",
-      "claim": {
-        "worker_id": "d479373fdf764be7b9f6f75753ebbc53-shard-0",
-        "claimed_at": "2026-12-04T15:10:09.131274+00:00",
-        "lease_expires_at": "2026-12-04T21:10:09.131274+00:00",
-        "run_id": "47346293672"
-      }
+      "previous_target_id": "30681423"
     },
     "13348": {
       "attempts": [
@@ -24498,13 +24486,7 @@
         "display_name": "Kolya (Kolja) 1080p CZ Dabing",
         "planned_at": "2026-12-04T15:23:48.964510+00:00"
       },
-      "previous_target_id": "30693807",
-      "claim": {
-        "worker_id": "828e6a4de7584fae94d11f4ca9ccef59-shard-0",
-        "claimed_at": "2026-12-04T15:23:50.120235+00:00",
-        "lease_expires_at": "2026-12-04T21:23:50.120235+00:00",
-        "run_id": "47346293672"
-      }
+      "previous_target_id": "30693807"
     },
     "22088": {
       "attempts": [
@@ -43918,13 +43900,7 @@
         "display_name": "The Equalizer 4K CZ Dabing",
         "planned_at": "2026-12-04T17:12:22.174670+00:00"
       },
-      "previous_target_id": "30748255",
-      "claim": {
-        "worker_id": "030e362a5a03446584911b2418a3fed9-shard-0",
-        "claimed_at": "2026-12-04T17:12:23.330360+00:00",
-        "lease_expires_at": "2026-12-04T23:12:23.330360+00:00",
-        "run_id": "47346293672"
-      }
+      "previous_target_id": "30748255"
     },
     "1469": {
       "attempts": [
@@ -49431,12 +49407,23 @@
           "reason": "Source detail has no authenticated download link; source_id=20038930",
           "permanent": false,
           "attempted_at": "2026-11-03T16:24:58.137663+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "20038930",
+          "reason": "Source detail has no authenticated download link; source_id=20038930",
+          "permanent": false,
+          "attempted_at": "2026-12-04T17:48:48.639113+00:00"
         }
       ],
       "last_plan": {
         "source_id": "20038930",
         "display_name": "Red Cliff (Chi bi) 1080p CZ Dabing",
-        "planned_at": "2026-11-03T16:24:53.812013+00:00"
+        "planned_at": "2026-12-04T17:48:45.579085+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "20038930",
+        "requested_at": "2026-12-04T17:48:48.639101+00:00"
       }
     },
     "37391": {
@@ -52280,7 +52267,7 @@
       "last_plan": {
         "source_id": "33424861",
         "display_name": "The Front Page 1080p CZ Dabing",
-        "planned_at": "2026-11-03T22:41:15.539900+00:00"
+        "planned_at": "2026-12-04T17:48:45.847852+00:00"
       }
     },
     "10745": {
@@ -52353,8 +52340,8 @@
       ],
       "last_plan": {
         "source_id": "34078947",
-        "display_name": "Dìdi (Dìdi (弟弟)) 1080p CZ Dabing",
-        "planned_at": "2026-11-03T22:49:39.142690+00:00"
+        "display_name": "Dìdi (Didi (DiDi)) 1080p CZ Dabing",
+        "planned_at": "2026-12-04T17:48:46.108568+00:00"
       }
     },
     "36792": {
@@ -135338,7 +135325,7 @@
       "last_plan": {
         "source_id": "30410983",
         "display_name": "Stedrý vecer pana rady Vacátka (Štědrý večer pana rady Vacátka) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T17:41:09.405565+00:00"
+        "planned_at": "2026-12-04T17:48:45.237584+00:00"
       },
       "previous_target_id": "30987029",
       "prepared": {
@@ -135346,6 +135333,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-11T03:24:47.389155+00:00",
         "relay_source_id": "30410983"
+      },
+      "claim": {
+        "worker_id": "535e4064e64748a9a8fdf0e05ec7a6ac-shard-0",
+        "claimed_at": "2026-12-04T17:48:46.859035+00:00",
+        "lease_expires_at": "2026-12-04T23:48:46.859035+00:00",
+        "run_id": "47390849309"
       }
     },
     "13346": {
@@ -406155,5 +406148,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T17:44:38.178720+00:00"
+  "updated_at": "2026-12-04T17:48:48.639117+00:00"
 }
