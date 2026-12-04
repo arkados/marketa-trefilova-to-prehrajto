@@ -99324,18 +99324,19 @@
           "source_id": "34379157",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-11-09T13:11:21.525540+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34379157",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:57:16.467362+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34379157",
         "display_name": "48 Hrs. 4K CZ Dabing",
         "planned_at": "2026-12-04T19:56:55.046834+00:00"
-      },
-      "claim": {
-        "worker_id": "a0016728c4a64d138f04edf8240f9443-shard-0",
-        "claimed_at": "2026-12-04T19:56:56.080089+00:00",
-        "lease_expires_at": "2026-12-05T01:56:56.080089+00:00",
-        "run_id": "47390849309"
       }
     },
     "25591": {
@@ -100324,13 +100325,6 @@
           "source_id": "27708681",
           "target_video_id": "30948792",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:27:50.712623+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "27708681",
-          "target_video_id": "30948792",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:48:57.338381+00:00"
         },
         {
@@ -100339,6 +100333,13 @@
           "target_video_id": "30948792",
           "permanent": false,
           "attempted_at": "2026-11-22T22:32:23.380773+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "27708681",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:57:16.771984+00:00"
         }
       ],
       "last_plan": {
@@ -100352,12 +100353,6 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-09T16:20:55.463432+00:00",
         "relay_source_id": "27708681"
-      },
-      "claim": {
-        "worker_id": "3a787d8aaf1f46d5a801fcb278f0ef0c-shard-0",
-        "claimed_at": "2026-12-04T19:56:56.390824+00:00",
-        "lease_expires_at": "2026-12-05T01:56:56.390824+00:00",
-        "run_id": "47390849309"
       }
     },
     "2577": {
@@ -407829,5 +407824,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:56:56.390843+00:00"
+  "updated_at": "2026-12-04T19:57:16.771999+00:00"
 }
