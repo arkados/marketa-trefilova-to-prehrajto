@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T06:39:04.583510+00:00
+Poslední aktualizace (UTC): 2026-12-04T06:39:10.588197+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 581, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 28, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 94, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 582, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 28, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 93, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -164,7 +164,6 @@ Kontrol: 20; odesláno: 1; potvrzeno: 1; zbývá k prověření nyní: 151. Dův
 | [The Blue Star Hotel (Hotel Modrá Hvězda) 1080p CZ Titulky](https://prehraj.to/the-blue-star-hotel-hotel-modra-hvezda-1080p-cz-titulky-mkv/06c354de780cbd4b) (ID 31021806) | [Sdílej 29780275](https://sdilej.cz/29780275/hotel-modra-hvezda-1941-x265-1080-.mkv) | source_unavailable | 2026-12-03T19:57:52.603283+00:00 |
 | [The Charterhouse of Parma (La Chartreuse de Parme) 1080p CZ Titulky](https://prehraj.to/the-charterhouse-of-parma-la-chartreuse-de-parme-1080p-cz-titulky-mkv/52b1dea585ce6f92) (ID 31018372) | [Sdílej 24337653](https://sdilej.cz/24337653/veznice-parmska-la-chartreuse-de-parme-1948-fr.cz.mkv) | source_unavailable | 2026-12-03T19:50:30.221995+00:00 |
 | [The Fall Guy 1440p CZ Titulky](https://prehraj.to/the-fall-guy-1440p-cz-titulky-mkv/dac3cf1c63d5378e) (ID 31083790) | [Sdílej 29045511](https://sdilej.cz/29045511/kaskader-the-fall-guy-2024-cz-titulky-2160p.mkv) | target_unavailable | 2026-11-16T05:27:16.995499+00:00 |
-| [The Fantastic Four: First Steps (The Fantastic 4: First Steps) 4K CZ Titulky](https://prehraj.to/the-fantastic-four-first-steps-the-fantastic-4-first-steps-4k-cz-titulky-mkv/24beaf75ce8e1241) (ID 31082827) | [Sdílej 31912446](https://sdilej.cz/31912446/the-fantastic-four-first-steps-2025-cz-titulky-dd-e-ac3-5.1-en-2160p-hevc.mkv) | target_unavailable | 2026-11-16T04:36:59.840815+00:00 |
 | [The Fighter 1080p CZ Titulky](https://prehraj.to/the-fighter-1080p-cz-titulky-mkv/d534f89e529377c9) (ID 30705917) | [Sdílej 34732235](https://sdilej.cz/34732235/the-fighter-2010-bdrip-1080p-cz-en.mkv) | upload_unconfirmed | 2026-11-18T12:41:08.877507+00:00 |
 | [The Fourth Phase 1080p CZ Titulky](https://prehraj.to/the-fourth-phase-1080p-cz-titulky-mkv/4d5e4c7ddc78724a) (ID 31017820) | [Sdílej 6841800](https://sdilej.cz/6841800/ctvrta-faze-the-fourth-phase-2016-titulky.cz-1080p.mkv) | source_unavailable | 2026-12-03T19:49:35.783164+00:00 |
 | [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-11-18T13:01:14.557267+00:00 |
