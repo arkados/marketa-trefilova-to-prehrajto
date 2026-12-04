@@ -724,8 +724,8 @@ Attach subtitles only after target processing has finished.
 | Shadow Country (Krajina ve stínu) 1080p CZ Titulky | 31054944 | https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv | Extract Czech track from exact source after processing |
 | Měsíc nad řekou 1080p CZ titulky | 31057723 | https://sdilej.cz/35452662/mesic-nad-rekou-1953-.1080p.mastercopy.mkv | Complete: Czech subtitles verified |
 | Buko 1080p CZ Titulky | 31070846 | https://sdilej.cz/29318297/buko-2022.mkv | Extract Czech track from exact source after processing |
-| Tron: Legacy 1080p CZ titulky | 31078464 | https://sdilej.cz/21025893/tron-legacy-2010-hevc-1080p-cz-dabing.mkv | Extract Czech track from exact source after processing |
-| The Book of Eli 1080p CZ Titulky | 31078813 | https://sdilej.cz/18629616/kniha-preziti-2010-cz-en-sp.mkv | Extract Czech track from exact source after processing |
+| Tron: Legacy 1080p CZ titulky | 31078464 | https://sdilej.cz/21025893/tron-legacy-2010-hevc-1080p-cz-dabing.mkv | Complete: Czech subtitles verified |
+| The Book of Eli 1080p CZ titulky | 31078813 | https://sdilej.cz/18629616/kniha-preziti-2010-cz-en-sp.mkv | Complete: Czech subtitles verified |
 | Bridesmaids 1080p CZ Titulky | 31081337 | https://sdilej.cz/35402056/bridesmaids.2011.extended.1080p.bluray.h264.aac-rarbg.cz.sub.mkv | Extract Czech track from exact source after processing |
 | Nope SD CZ Titulky | 31081523 | https://sdilej.cz/28526265/nope-2022-cztit-v-obraze.mkv | Extract Czech track from exact source after processing |
 | Sinister SD CZ Titulky | 31081591 | https://sdilej.cz/11051862/sinister-2012-brrip-cztitl.mkv | Extract Czech track from exact source after processing |
