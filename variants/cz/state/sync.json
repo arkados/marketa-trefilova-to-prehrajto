@@ -397827,17 +397827,19 @@
       "attempts": []
     },
     "10327": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30754252",
+          "target_video_id": "31707571",
+          "permanent": false,
+          "attempted_at": "2026-12-04T06:28:27.065329+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30754252",
         "display_name": "Armor 1080p CZ Dabing",
         "planned_at": "2026-12-04T06:25:00.315054+00:00"
-      },
-      "claim": {
-        "worker_id": "bb70afa626414c62a5f01d461057f204-shard-0",
-        "claimed_at": "2026-12-04T06:25:01.526912+00:00",
-        "lease_expires_at": "2026-12-04T12:25:01.526912+00:00",
-        "run_id": "47271275755"
       },
       "previous_target_id": "31707571",
       "prepared": {
@@ -399167,5 +399169,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:26:04.804798+00:00"
+  "updated_at": "2026-12-04T06:28:27.065353+00:00"
 }
