@@ -21467,14 +21467,28 @@
           "permanent": false,
           "target_video_id": "30679639",
           "attempted_at": "2026-10-31T22:18:03.236295+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "32460305",
+          "target_video_id": "30679639",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-04T15:09:53.934733+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32460305",
         "display_name": "300 4K CZ Dabing",
-        "planned_at": "2026-12-04T15:09:44.172085+00:00"
+        "planned_at": "2026-12-04T15:09:51.395999+00:00"
       },
-      "previous_target_id": "30679639"
+      "previous_target_id": "30679639",
+      "claim": {
+        "worker_id": "fb4ad4c1031a45709ac6c637e57436be-shard-0",
+        "claimed_at": "2026-12-04T15:09:52.479206+00:00",
+        "lease_expires_at": "2026-12-04T21:09:52.479206+00:00",
+        "run_id": "47346293672"
+      }
     },
     "688": {
       "attempts": [
@@ -128465,7 +128479,7 @@
       "last_plan": {
         "source_id": "35401165",
         "display_name": "Murina 1080p CZ Dabing",
-        "planned_at": "2026-12-04T15:09:43.480007+00:00"
+        "planned_at": "2026-12-04T15:09:50.709455+00:00"
       },
       "previous_target_id": "30986215",
       "prepared": {
@@ -404648,5 +404662,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T15:09:44.172099+00:00"
+  "updated_at": "2026-12-04T15:09:53.934751+00:00"
 }
