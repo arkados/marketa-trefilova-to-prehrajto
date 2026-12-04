@@ -402487,17 +402487,19 @@
       }
     },
     "10512": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30454628",
+          "target_video_id": "31710605",
+          "permanent": false,
+          "attempted_at": "2026-12-04T10:19:11.685105+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30454628",
         "display_name": "Epic Movie SD CZ Dabing",
         "planned_at": "2026-12-04T10:18:31.365473+00:00"
-      },
-      "claim": {
-        "worker_id": "658b45b9c8234659b84f22b85a92278a-shard-0",
-        "claimed_at": "2026-12-04T10:18:32.482387+00:00",
-        "lease_expires_at": "2026-12-04T16:18:32.482387+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710605",
       "prepared": {
@@ -402864,5 +402866,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:18:36.107950+00:00"
+  "updated_at": "2026-12-04T10:19:11.685123+00:00"
 }
