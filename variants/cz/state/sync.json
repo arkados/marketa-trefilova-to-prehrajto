@@ -401781,17 +401781,19 @@
       }
     },
     "13282": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "22319127",
+          "target_video_id": "31710205",
+          "permanent": false,
+          "attempted_at": "2026-12-04T09:55:53.630539+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22319127",
         "display_name": "Dumb and Dumberer: When Harry Met Lloyd 1080p CZ Dabing",
         "planned_at": "2026-12-04T09:53:22.720922+00:00"
-      },
-      "claim": {
-        "worker_id": "6d2fb809b9ec4f118fead33a56076371-shard-0",
-        "claimed_at": "2026-12-04T09:53:23.848324+00:00",
-        "lease_expires_at": "2026-12-04T15:53:23.848324+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710205",
       "prepared": {
@@ -402331,5 +402333,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:55:44.973305+00:00"
+  "updated_at": "2026-12-04T09:55:53.630563+00:00"
 }
