@@ -718,7 +718,7 @@ Attach subtitles only after target processing has finished.
 | Fany 1080p CZ titulky | 31036927 | https://sdilej.cz/26914298/rany-cz-1080p.mp4 | Complete: Czech subtitles verified |
 | Waltzing Matilda (2023 film) (Tancuj Matyldo) 1080p CZ titulky | 31039840 | https://sdilej.cz/34082832/tancuj.matyldo.2023.mkv | Complete: Czech subtitles verified |
 | Thanks for Every New Morning (Díky za každé nové ráno) 1080p CZ Titulky | 31046004 | https://sdilej.cz/32018336/diky-za-kazde-nove-rano-1994-komedie-cz-ivana-chylkova-fhd.mkv | Extract Czech track from exact source after processing |
-| Wild Prague (Planeta Praha) 1080p CZ Titulky | 31048440 | https://sdilej.cz/26860783/planeta-praha-2022-dokument-hd-5.1-cz-dabing.mkv | Extract Czech track from exact source after processing |
+| Wild Prague (Planeta Praha) 1080p CZ titulky | 31048440 | https://sdilej.cz/26860783/planeta-praha-2022-dokument-hd-5.1-cz-dabing.mkv | Complete: Czech subtitles verified |
 | Invincibles (Neporazitelní) 1080p CZ Titulky | 31051864 | https://sdilej.cz/33299236/neporazitelni-2025-.mkv | Complete: Czech subtitles verified |
 | Signum Laudis 1080p CZ Titulky | 31054410 | https://sdilej.cz/34940876/signum-laudis-1980-vojnovi-cssr-fhd-cz-dabing-1080p.mkv | Extract Czech track from exact source after processing |
 | Shadow Country (Krajina ve stínu) 1080p CZ Titulky | 31054944 | https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv | Extract Czech track from exact source after processing |
