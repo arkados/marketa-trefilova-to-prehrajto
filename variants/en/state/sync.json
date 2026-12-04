@@ -11561,13 +11561,6 @@
     "1252": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33537783",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:56:18.999271+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "33537783",
           "target_video_id": "30747251",
@@ -11580,12 +11573,19 @@
           "target_video_id": "30747251",
           "permanent": false,
           "attempted_at": "2026-12-04T20:57:29.321588+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33537783",
+          "target_video_id": "30747251",
+          "permanent": false,
+          "attempted_at": "2026-12-04T21:53:51.121131+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33537783",
         "display_name": "Juno 1080p CZ titulky",
-        "planned_at": "2026-12-04T21:47:57.159256+00:00"
+        "planned_at": "2026-12-04T21:53:47.983932+00:00"
       },
       "previous_target_id": "30747251",
       "prepared": {
@@ -101070,5 +101070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:47:57.159269+00:00"
+  "updated_at": "2026-12-04T21:53:51.121152+00:00"
 }
