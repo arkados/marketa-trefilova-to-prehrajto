@@ -22574,7 +22574,7 @@
       "last_plan": {
         "source_id": "10716193",
         "display_name": "Two Brothers 1080p CZ titulky",
-        "planned_at": "2026-12-04T19:39:32.168443+00:00"
+        "planned_at": "2026-12-04T19:51:00.586735+00:00"
       },
       "previous_target_id": "30987615",
       "prepared": {
@@ -22582,6 +22582,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-11-11T05:26:18.941626+00:00",
         "relay_source_id": "10716193"
+      },
+      "claim": {
+        "worker_id": "847c6c9552a84b5f8c2e0d3c4c5121a8-shard-0",
+        "claimed_at": "2026-12-04T19:51:01.122779+00:00",
+        "lease_expires_at": "2026-12-05T01:51:01.122779+00:00",
+        "run_id": "47390849309"
       }
     },
     "2216": {
@@ -22628,13 +22634,6 @@
           "source_id": "27648883",
           "target_video_id": "30987757",
           "permanent": false,
-          "attempted_at": "2026-12-04T18:27:15.760358+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "27648883",
-          "target_video_id": "30987757",
-          "permanent": false,
           "attempted_at": "2026-12-04T19:03:47.183904+00:00"
         },
         {
@@ -22643,6 +22642,13 @@
           "source_id": "27648883",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:39:23.869226+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "27648883",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-04T19:51:17.546269+00:00"
         }
       ],
       "last_plan": {
@@ -22656,12 +22662,6 @@
         "size_bytes": 4800000000,
         "prepared_at": "2026-11-11T05:56:20.471775+00:00",
         "relay_source_id": "27648883"
-      },
-      "claim": {
-        "worker_id": "f8c1428dc6414b40956df606605e2794-shard-0",
-        "claimed_at": "2026-12-04T19:50:57.361006+00:00",
-        "lease_expires_at": "2026-12-05T01:50:57.361006+00:00",
-        "run_id": "47390849309"
       }
     },
     "2378": {
@@ -101076,5 +101076,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:50:57.361031+00:00"
+  "updated_at": "2026-12-04T19:51:17.546289+00:00"
 }
