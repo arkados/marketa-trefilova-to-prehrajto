@@ -402618,17 +402618,19 @@
       "attempts": []
     },
     "10524": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31640801",
+          "target_video_id": "31710668",
+          "permanent": false,
+          "attempted_at": "2026-12-04T10:27:53.448440+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31640801",
         "display_name": "Snow White (2025) 4K CZ Dabing",
         "planned_at": "2026-12-04T10:22:56.739210+00:00"
-      },
-      "claim": {
-        "worker_id": "82419ab61975455aa2c42c415ef04d8b-shard-0",
-        "claimed_at": "2026-12-04T10:22:57.904435+00:00",
-        "lease_expires_at": "2026-12-04T16:22:57.904435+00:00",
-        "run_id": "47306656669"
       },
       "previous_target_id": "31710668",
       "prepared": {
@@ -403014,5 +403016,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:27:36.159813+00:00"
+  "updated_at": "2026-12-04T10:27:53.448456+00:00"
 }
