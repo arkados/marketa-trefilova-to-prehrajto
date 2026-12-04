@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T06:32:45.144646+00:00
+Poslední aktualizace (UTC): 2026-12-04T06:32:52.987907+00:00
 
 Zkontrolováno videí: 779. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 575, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 28, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 100, `upload_unconfirmed`: 8
+Stavy: `already_has_czech`: 576, `attached_verified`: 21, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 13, `source_unavailable`: 28, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 99, `upload_unconfirmed`: 8
 
 ## Poslední dávka
 
@@ -167,7 +167,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 159. Dův
 | [The 33 720p CZ titulky](https://prehraj.to/the-33-720p-cz-titulky-mkv/5becb0838f958235) (ID 31009004) | [Sdílej 33551012](https://sdilej.cz/33551012/33-zivotu-2015-cz-dab-720p.mkv) | target_unavailable | 2026-11-18T23:16:25.458802+00:00 |
 | [The Age of Disclosure 4K CZ Titulky](https://prehraj.to/the-age-of-disclosure-4k-cz-titulky-mkv/99536dd7686279ac) (ID 31022883) | [Sdílej 32453965](https://sdilej.cz/32453965/the.age.of.disclosure.2025.2160p.4k.web.x265.10bit.aac5.1-yts.lt-.mkv) | source_unavailable | 2026-12-03T19:58:19.894185+00:00 |
 | [The Blue Star Hotel (Hotel Modrá Hvězda) 1080p CZ Titulky](https://prehraj.to/the-blue-star-hotel-hotel-modra-hvezda-1080p-cz-titulky-mkv/06c354de780cbd4b) (ID 31021806) | [Sdílej 29780275](https://sdilej.cz/29780275/hotel-modra-hvezda-1941-x265-1080-.mkv) | source_unavailable | 2026-12-03T19:57:52.603283+00:00 |
-| [The Book of Eli 1080p CZ Titulky](https://prehraj.to/the-book-of-eli-1080p-cz-titulky-mkv/dddbbcabc8d8f9e5) (ID 31078813) | [Sdílej 18629616](https://sdilej.cz/18629616/kniha-preziti-2010-cz-en-sp.mkv) | target_unavailable | 2026-11-16T01:25:39.653413+00:00 |
 | [The Charterhouse of Parma (La Chartreuse de Parme) 1080p CZ Titulky](https://prehraj.to/the-charterhouse-of-parma-la-chartreuse-de-parme-1080p-cz-titulky-mkv/52b1dea585ce6f92) (ID 31018372) | [Sdílej 24337653](https://sdilej.cz/24337653/veznice-parmska-la-chartreuse-de-parme-1948-fr.cz.mkv) | source_unavailable | 2026-12-03T19:50:30.221995+00:00 |
 | [The Fall Guy 1440p CZ Titulky](https://prehraj.to/the-fall-guy-1440p-cz-titulky-mkv/dac3cf1c63d5378e) (ID 31083790) | [Sdílej 29045511](https://sdilej.cz/29045511/kaskader-the-fall-guy-2024-cz-titulky-2160p.mkv) | target_unavailable | 2026-11-16T05:27:16.995499+00:00 |
 | [The Fantastic Four: First Steps (The Fantastic 4: First Steps) 4K CZ Titulky](https://prehraj.to/the-fantastic-four-first-steps-the-fantastic-4-first-steps-4k-cz-titulky-mkv/24beaf75ce8e1241) (ID 31082827) | [Sdílej 31912446](https://sdilej.cz/31912446/the-fantastic-four-first-steps-2025-cz-titulky-dd-e-ac3-5.1-en-2160p-hevc.mkv) | target_unavailable | 2026-11-16T04:36:59.840815+00:00 |
