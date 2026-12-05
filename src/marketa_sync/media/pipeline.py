@@ -10,6 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Callable
 
+import requests
+
 from .models import Candidate, Film, LanguageTier
 from .prehrajto import (
     PrehrajtoError,
@@ -154,6 +156,13 @@ class SyncPipeline:
             # all upload shards receive runnable work from farther in the queue.
             if self.state.actively_claimed(film.cr_film_id):
                 continue
+            if verified_only:
+                checkpoint = self.state.snapshot(film.cr_film_id)
+                if not checkpoint.get("prepared") and (
+                    checkpoint.get("allocation_intent") or checkpoint.get("previous_target_id")
+                    or any(attempt.get("target_video_id") for attempt in checkpoint.get("attempts", ()))
+                ):
+                    continue
             cached = self.selected_sources.candidate(film.cr_film_id)
             if self.state.deferred(
                 film.cr_film_id,
@@ -453,62 +462,38 @@ class SyncPipeline:
                 print(f"upload_skipped=claimed cr_film_id={film.cr_film_id}", flush=True)
                 continue
             candidate = self._selected[film.cr_film_id]
-            try:
-                existing_video_id = self._target_id_by_name(
-                    target_session, row["display_name"]
-                )
-            except PrehrajtoError:
-                self.state.record_attempt(film.cr_film_id, {
-                    "status": "target_lookup_failed", "permanent": False,
-                    "source_id": candidate.source_id,
-                    "reason": "Existing target lookup failed; upload deferred",
-                })
-                continue
-            if existing_video_id:
-                if self._existing_target_complete(
-                    target_session, existing_video_id, row["display_name"]
-                ):
-                    prepared = self.state.snapshot(film.cr_film_id).get("prepared") or {}
-                    owned = (prepared.get("target_video_id") == existing_video_id
-                             and prepared.get("relay_source_id") == candidate.source_id)
-                    upload = self._upload_record(
-                        row,
-                        candidate,
-                        video_id=existing_video_id,
-                        size_bytes=int(candidate.size_bytes or 0),
-                        completion_evidence="reconciled_owned_prepared" if owned else "reconciled_existing_film",
-                    )
-                    self._finish_success(film, candidate, row, upload, target_session)
-                else:
-                    self.state.record_target_processing(
-                        film.cr_film_id,
-                        video_id=existing_video_id,
-                        size=int(candidate.size_bytes or 0),
-                        source_id=candidate.source_id,
-                    )
-                continue
             checkpoint = self.state.snapshot(film.cr_film_id)
             prepared = checkpoint.get("prepared")
             if not prepared:
                 previous_id = checkpoint.get("previous_target_id") or next((attempt.get("target_video_id") for attempt in reversed(checkpoint.get("attempts", [])) if attempt.get("target_video_id")), None)
-                if previous_id:
+                if previous_id or checkpoint.get("allocation_intent"):
                     self.state.record_attempt(film.cr_film_id, {
                         "status": "target_requires_review", "permanent": False,
                         "source_id": candidate.source_id, "target_video_id": previous_id,
-                        "reason": "Previous target ID exists; automatic reupload blocked",
+                        "reason": "Ledger records an earlier allocation; automatic reupload blocked",
                     })
                     continue
             if prepared:
                 video_id = str(prepared["target_video_id"])
-                if self._target_completed_and_named(
-                    target_session, video_id, row["display_name"]
-                ):
+                if receipt := prepared.get("transfer_receipt"):
+                    upload = self._upload_record(
+                        row, candidate, video_id=video_id, size_bytes=int(prepared["size_bytes"]),
+                        completion_evidence="relay_completed",
+                    )
+                    upload["transfer_receipt"] = receipt
+                    self._finish_success(film, candidate, row, upload, target_session)
+                    continue
+                existing_complete = self._existing_target_complete(target_session, video_id, row["display_name"])
+                if existing_complete or self._target_completed_and_named(target_session, video_id, row["display_name"]):
+                    evidence = "reconciled_statistics_and_uploaded_listing"
+                    if existing_complete and prepared.get("relay_source_id") == candidate.source_id:
+                        evidence = "reconciled_owned_prepared"
                     upload = self._upload_record(
                         row,
                         candidate,
                         video_id=video_id,
                         size_bytes=int(prepared["size_bytes"]),
-                        completion_evidence="reconciled_statistics_and_uploaded_listing",
+                        completion_evidence=evidence,
                     )
                     self._finish_success(film, candidate, row, upload, target_session)
                     continue
@@ -588,6 +573,8 @@ class SyncPipeline:
                     candidate,
                     row["display_name"],
                     film.description,
+                    require_gateway_receipt=True,
+                    on_allocating=lambda film_id=film.cr_film_id: self.state.record_allocation_intent(film_id),
                     on_prepared=lambda video_id, size, film_id=film.cr_film_id: (
                         self.state.record_prepared(film_id, video_id, size)
                     ),
@@ -643,8 +630,22 @@ class SyncPipeline:
                 size_bytes=result.size_bytes,
                 completion_evidence="relay_completed",
             )
+            status = getattr(result, "http_status", None)
+            if status is not None:
+                upload["transfer_receipt"] = {
+                    "target_video_id": result.video_id,
+                    "size_bytes": result.size_bytes,
+                    "source_bytes_read": result.source_bytes_read,
+                    "http_status": status,
+                }
+                self.state.record_transfer_receipt(film.cr_film_id, upload["transfer_receipt"])
             if result.completed:
                 self._finish_success(film, candidate, row, upload, target_session)
+                if status is not None:
+                    try:
+                        rename_video(target_session, result.video_id, row["display_name"])
+                    except (PrehrajtoError, requests.RequestException) as error:
+                        print(f"target_rename_deferred video_id={result.video_id} error={type(error).__name__}", flush=True)
             else:
                 self.state.record_target_processing(
                     film.cr_film_id,

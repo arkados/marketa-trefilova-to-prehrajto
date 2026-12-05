@@ -257,8 +257,14 @@ class StateStore:
             if self.on_persist:
                 self.on_persist(self.path, event)
 
+    def record_allocation_intent(self, film_id: int) -> None:
+        with self._lock:
+            self.film(film_id)["allocation_intent"] = now_iso()
+            self.save("prepared")
+
     def record_prepared(self, film_id: int, video_id: str, size: int) -> None:
         with self._lock:
+            self.film(film_id).pop("allocation_intent", None)
             self.film(film_id)["previous_target_id"] = video_id
             self.film(film_id)["prepared"] = {
                 "target_video_id": video_id,
@@ -266,6 +272,15 @@ class StateStore:
                 "prepared_at": now_iso(),
                 "relay_source_id": self.film(film_id).get("last_plan", {}).get("source_id"),
             }
+            self.save("prepared")
+
+    def record_transfer_receipt(self, film_id: int, receipt: dict) -> None:
+        with self._lock:
+            prepared = self.film(film_id).get("prepared") or {}
+            if (prepared.get("target_video_id") != receipt["target_video_id"]
+                    or prepared.get("size_bytes") != receipt["size_bytes"]):
+                raise ValueError("Gateway receipt does not match the saved target")
+            prepared["transfer_receipt"] = receipt
             self.save("prepared")
 
     def record_attempt(self, film_id: int, attempt: dict) -> None:

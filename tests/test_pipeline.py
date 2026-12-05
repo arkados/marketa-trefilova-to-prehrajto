@@ -48,21 +48,21 @@ def test_reconciliation_outage_preserves_target_and_continues(tmp_path, monkeypa
         plan.append({"film": film.to_dict(), "display_name": f"Film {i}", "needs_czech_subtitles": False})
     if stage == "prepared":
         state.record_prepared(1, "777", 100)
-    lookups = iter([None, PrehrajtoError("lookup unavailable"), "888"])
     def lookup(*_args):
-        result = next(lookups)
-        if isinstance(result, Exception):
-            raise result
-        return result
+        raise PrehrajtoError("lookup unavailable")
+
     relays = []
-    def relay(*_args, **kwargs):
-        relays.append(1)
+    def relay(_target, _source, candidate, *_args, **kwargs):
+        relays.append(candidate.source_id)
+        if candidate.source_id == "2":
+            kwargs["on_prepared"]("888", 100)
+            return UploadResult("888", 100, 100)
         if stage == "relay_prepared":
             kwargs["on_prepared"]("777", 100)
         raise PrehrajtoError("relay interrupted", target_video_id="777")
     monkeypatch.setattr(pipeline, "_target_id_by_name", lookup)
     monkeypatch.setattr(pipeline, "_target_completed_and_named", lambda *_: False)
-    monkeypatch.setattr(pipeline, "_existing_target_complete", lambda *_: True)
+    monkeypatch.setattr(pipeline, "_existing_target_complete", lambda *_: False)
     monkeypatch.setattr("marketa_sync.media.pipeline.relay_upload", relay)
     pipeline.execute(plan)
     saved = StateStore(state.path).snapshot(1)
@@ -74,11 +74,11 @@ def test_reconciliation_outage_preserves_target_and_continues(tmp_path, monkeypa
         assert saved["prepared"]["target_video_id"] == "777"
     assert "failure" in events
     assert state.uploaded(2)
-    assert len(relays) == (0 if stage == "prepared" else 1)
+    assert len(relays) == (1 if stage == "prepared" else 2)
     # Even a forced retry cannot create another upload for the known target.
     monkeypatch.setattr(pipeline, "_target_id_by_name", lambda *_: None)
     pipeline.execute(plan[:1])
-    assert len(relays) == (0 if stage == "prepared" else 1)
+    assert len(relays) == (1 if stage == "prepared" else 2)
 
 
 @pytest.mark.parametrize("completed", [False, True])
@@ -97,7 +97,7 @@ def test_target_reconciliation_does_not_require_available_source(tmp_path, monke
     candidate = Candidate("10", "https://sdilej.cz/10/film.mkv", "Film", size_bytes=100)
     film = Film(1, "film", "Film", None, 2000, 100, "en")
     pipeline._selected[1] = candidate
-    ids = iter([None, "777"])
+    ids = iter(["777"])
     monkeypatch.setattr(pipeline, "_target_id_by_name", lambda *_: next(ids))
     monkeypatch.setattr(pipeline, "_target_completed_and_named", lambda *_: completed)
     pipeline._execute_shard(
@@ -109,32 +109,66 @@ def test_target_reconciliation_does_not_require_available_source(tmp_path, monke
         assert state.snapshot(1)["prepared"]["target_video_id"] == "777"
 
 
-@pytest.mark.parametrize("existing,error,previous", [("777", False, False), (None, True, False), (None, False, True)])
-def test_duplicate_guard_never_relays_or_renames(tmp_path, monkeypatch, existing, error, previous):
-    from marketa_sync.media.prehrajto import PrehrajtoError
-    state = StateStore(tmp_path / 'state.json')
-    if previous:
-        state.record_attempt(1, {'status': 'upload_failed', 'target_video_id': '777'})
+@pytest.mark.parametrize("guard", ["completed", "previous_id", "allocation_intent"])
+def test_duplicate_guard_never_queries_or_relays(tmp_path, monkeypatch, guard):
+    state = StateStore(tmp_path / "state.json")
+    if guard == "completed":
+        state.record_success(1, {"target_video_id": "777"})
+    elif guard == "previous_id":
+        state.record_attempt(1, {"status": "upload_failed", "target_video_id": "777"})
+    else:
+        state.record_allocation_intent(1)
     pipeline = SyncPipeline(source_provider=object(), source_session=object(), target_session=object(),
-        state=state, subtitle_queue=SubtitleQueue(tmp_path / 'subs.jsonl'),
-        selected_sources=SelectedSourceStore(tmp_path / 'sources.jsonl'))
-    pipeline._selected[1] = Candidate('10', 'https://sdilej.cz/10/x', 'Film', size_bytes=100)
-    def lookup(*_args):
-        if error:
-            raise PrehrajtoError('offline')
-        return existing
-    monkeypatch.setattr(pipeline, '_target_id_by_name', lookup)
-    monkeypatch.setattr(pipeline, '_target_confirmed', lambda *_: False)
+        state=state, subtitle_queue=SubtitleQueue(tmp_path / "subs.jsonl"),
+        selected_sources=SelectedSourceStore(tmp_path / "sources.jsonl"))
+    pipeline._selected[1] = Candidate("10", "https://sdilej.cz/10/x", "Film", size_bytes=100)
+
     def forbidden(*_args, **_kwargs):
-        pytest.fail('Must not upload or modify existing target')
-    monkeypatch.setattr('marketa_sync.media.pipeline.relay_upload', forbidden)
-    monkeypatch.setattr('marketa_sync.media.pipeline.rename_video', forbidden)
-    film = Film(1, 'film', 'Film', None, 2000, 100, 'en')
-    pipeline._execute_shard([{'film': film.to_dict(), 'display_name': 'Film', 'needs_czech_subtitles': False}],
-        pipeline.source_session, pipeline.target_session, 'worker')
-    assert not state.uploaded(1)
-    if previous:
-        assert state.deferred(1)
+        pytest.fail("A durable ledger guard must not cause a network request")
+
+    monkeypatch.setattr(pipeline, "_target_id_by_name", forbidden)
+    monkeypatch.setattr("marketa_sync.media.pipeline.relay_upload", forbidden)
+    monkeypatch.setattr("marketa_sync.media.pipeline.rename_video", forbidden)
+    film = Film(1, "film", "Film", None, 2000, 100, "en")
+    pipeline._execute_shard([{"film": film.to_dict(), "display_name": "Film", "needs_czech_subtitles": False}],
+        pipeline.source_session, pipeline.target_session, "worker")
+    assert state.uploaded(1) == (guard == "completed")
+
+
+def test_fresh_film_uses_gateway_receipt_despite_listing_outage(tmp_path, monkeypatch):
+    from requests import HTTPError, Response
+
+    state = StateStore(tmp_path / "state.json")
+    pipeline = SyncPipeline(source_provider=object(), source_session=object(), target_session=object(),
+        state=state, subtitle_queue=SubtitleQueue(tmp_path / "subs.jsonl"),
+        selected_sources=SelectedSourceStore(tmp_path / "sources.jsonl"))
+    film = Film(1, "film", "Film", None, 2000, 100, "en")
+    pipeline._selected[1] = Candidate("10", "https://sdilej.cz/10/x", "Film", size_bytes=100)
+    calls = []
+
+    def offline(*_args):
+        calls.append("offline")
+        response = Response()
+        response.status_code = 504
+        raise HTTPError(response=response)
+
+    def relay(*_args, require_gateway_receipt, on_allocating, on_prepared):
+        assert require_gateway_receipt
+        on_allocating()
+        assert StateStore(state.path).snapshot(1)["allocation_intent"]
+        on_prepared("777", 100)
+        return UploadResult("777", 100, 100, http_status=201)
+
+    monkeypatch.setattr(pipeline, "_target_id_by_name", offline)
+    monkeypatch.setattr("marketa_sync.media.pipeline.rename_video", offline)
+    monkeypatch.setattr("marketa_sync.media.pipeline.relay_upload", relay)
+    pipeline.execute([{"film": film.to_dict(), "display_name": "Film", "needs_czech_subtitles": False}])
+    saved = StateStore(state.path).snapshot(1)
+    assert saved["upload"]["transfer_receipt"] == {
+        "target_video_id": "777", "size_bytes": 100, "source_bytes_read": 100, "http_status": 201,
+    }
+    assert calls == ["offline"]
+    assert "allocation_intent" not in saved
 
 
 def test_prepare_replaces_candidate_from_old_selection_policy(tmp_path) -> None:
@@ -528,7 +562,7 @@ def test_execute_distributes_rows_across_four_session_shards(
     used_sources = []
 
     def fake_relay(
-        _target, source, candidate, _name, _description, *, on_prepared
+        _target, source, candidate, _name, _description, *, on_prepared, **_options
     ):
         used_sources.append(source)
         on_prepared(candidate.source_id, 100)
@@ -787,6 +821,7 @@ def test_execute_keeps_existing_processing_video_pending(
         lambda *_args, **_kwargs: pytest.fail("processing video must not be reuploaded"),
     )
 
+    state.record_prepared(1, "777", 123)
     pipeline.execute(plan)
 
     assert state.pending_prepared(1)
