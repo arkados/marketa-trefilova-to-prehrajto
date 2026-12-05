@@ -22258,13 +22258,6 @@
           "source_id": "11947495",
           "target_video_id": "30984719",
           "permanent": false,
-          "attempted_at": "2026-12-05T17:46:05.239522+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "11947495",
-          "target_video_id": "30984719",
-          "permanent": false,
           "attempted_at": "2026-12-05T18:16:28.524211+00:00"
         },
         {
@@ -22273,12 +22266,19 @@
           "source_id": "11947495",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T18:47:09.407096+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "11947495",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:55:20.722246+00:00"
         }
       ],
       "last_plan": {
         "source_id": "11947495",
         "display_name": "The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky",
-        "planned_at": "2026-12-05T18:46:47.244468+00:00"
+        "planned_at": "2026-12-05T18:54:59.875883+00:00"
       },
       "previous_target_id": "30984719",
       "prepared": {
@@ -34826,7 +34826,20 @@
       "attempts": []
     },
     "11139": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29062353",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:55:20.632291+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "29062353",
+        "display_name": "The Front Page 1080p CZ titulky",
+        "planned_at": "2026-12-05T18:55:00.042921+00:00"
+      }
     },
     "10745": {
       "attempts": []
@@ -101136,5 +101149,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:54:47.919029+00:00"
+  "updated_at": "2026-12-05T18:55:20.722264+00:00"
 }
