@@ -10952,13 +10952,6 @@
           "source_id": "29009742",
           "reason": "Source detail has no authenticated download link; source_id=29009742",
           "permanent": false,
-          "attempted_at": "2026-12-04T12:34:43.908188+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29009742",
-          "reason": "Source detail has no authenticated download link; source_id=29009742",
-          "permanent": false,
           "attempted_at": "2026-12-05T05:33:12.415623+00:00"
         },
         {
@@ -10967,6 +10960,13 @@
           "reason": "Source detail has no authenticated download link; source_id=29009742",
           "permanent": false,
           "attempted_at": "2026-12-05T13:46:02.897427+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29009742",
+          "reason": "Source detail has no authenticated download link; source_id=29009742",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:23:58.907901+00:00"
         }
       ],
       "last_plan": {
@@ -10976,7 +10976,7 @@
       },
       "source_repair_requested": {
         "source_id": "29009742",
-        "requested_at": "2026-12-05T13:46:02.897404+00:00"
+        "requested_at": "2026-12-05T16:23:58.907884+00:00"
       }
     },
     "362": {
@@ -132289,6 +132289,12 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-10T19:18:34.046446+00:00",
         "relay_source_id": "30394887"
+      },
+      "claim": {
+        "worker_id": "9fc5ede5db8745a18823899996ec6608-shard-0",
+        "claimed_at": "2026-12-05T16:23:56.445781+00:00",
+        "lease_expires_at": "2026-12-05T22:23:56.445781+00:00",
+        "run_id": "47530234919"
       }
     },
     "11084": {
@@ -147137,7 +147143,7 @@
       "last_plan": {
         "source_id": "32941007",
         "display_name": "The Websters Movie (Websterovci vo filme) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:48:58.148015+00:00"
+        "planned_at": "2026-12-05T16:23:57.564462+00:00"
       },
       "previous_target_id": "30987743",
       "prepared": {
@@ -417657,7 +417663,7 @@
       "last_plan": {
         "source_id": "30080566",
         "display_name": "Jaws 3-D SD CZ Dabing",
-        "planned_at": "2026-12-05T16:23:51.174072+00:00"
+        "planned_at": "2026-12-05T16:23:58.377030+00:00"
       }
     },
     "10411": {
@@ -419583,5 +419589,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:23:51.582502+00:00"
+  "updated_at": "2026-12-05T16:23:58.907908+00:00"
 }
