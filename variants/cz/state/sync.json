@@ -100225,18 +100225,19 @@
           "source_id": "34026334",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:56:18.243017+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34026334",
+          "target_video_id": "31749253",
+          "permanent": false,
+          "attempted_at": "2026-12-05T11:37:10.126952+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34026334",
         "display_name": "Fatal Attraction 4K CZ Dabing",
         "planned_at": "2026-12-05T11:23:21.518710+00:00"
-      },
-      "claim": {
-        "worker_id": "d2f97e860d1a47db90a68463f674f1b8-shard-0",
-        "claimed_at": "2026-12-05T11:23:22.490818+00:00",
-        "lease_expires_at": "2026-12-05T17:23:22.490818+00:00",
-        "run_id": "47507863829"
       },
       "previous_target_id": "31749253",
       "prepared": {
@@ -416754,5 +416755,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:27:29.448211+00:00"
+  "updated_at": "2026-12-05T11:37:10.126973+00:00"
 }
