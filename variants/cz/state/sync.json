@@ -118522,7 +118522,7 @@
       "last_plan": {
         "source_id": "34662419",
         "display_name": "Divá Bára 1080p CZ Dabing",
-        "planned_at": "2026-12-05T12:42:50.993856+00:00"
+        "planned_at": "2026-12-05T12:42:56.740017+00:00"
       },
       "previous_target_id": "30983604",
       "prepared": {
@@ -118530,6 +118530,12 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-10T14:21:41.213309+00:00",
         "relay_source_id": "34662419"
+      },
+      "claim": {
+        "worker_id": "eec5a32825804966aec06e2f613ec9d7-shard-0",
+        "claimed_at": "2026-12-05T12:42:59.316977+00:00",
+        "lease_expires_at": "2026-12-05T18:42:59.316977+00:00",
+        "run_id": "47507863829"
       }
     },
     "31848": {
@@ -275800,6 +275806,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32943134",
           "permanent": false,
           "attempted_at": "2026-12-05T02:46:07.225949+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32943134",
+          "reason": "Source detail has no authenticated download link; source_id=32943134",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:42:59.689012+00:00"
         }
       ],
       "last_plan": {
@@ -275809,7 +275822,7 @@
       },
       "source_repair_requested": {
         "source_id": "32943134",
-        "requested_at": "2026-12-05T02:46:07.225930+00:00"
+        "requested_at": "2026-12-05T12:42:59.688994+00:00"
       }
     },
     "22114": {
@@ -276393,11 +276406,17 @@
       "last_plan": {
         "source_id": "31902362",
         "display_name": "Talons of the Eagle 1080p CZ Dabing",
-        "planned_at": "2026-12-05T02:46:18.696797+00:00"
+        "planned_at": "2026-12-05T12:42:57.729537+00:00"
       },
       "source_repair_requested": {
         "source_id": "31902362",
         "requested_at": "2026-12-05T02:46:21.886788+00:00"
+      },
+      "claim": {
+        "worker_id": "6b12463c2e9641f485b903d2d875ee98-shard-0",
+        "claimed_at": "2026-12-05T12:42:58.926790+00:00",
+        "lease_expires_at": "2026-12-05T18:42:58.926790+00:00",
+        "run_id": "47507863829"
       }
     },
     "28010": {
@@ -276723,7 +276742,7 @@
       "last_plan": {
         "source_id": "32380954",
         "display_name": "Prairie Fever 720p CZ Dabing",
-        "planned_at": "2026-12-05T02:46:34.141268+00:00"
+        "planned_at": "2026-12-05T12:42:58.090416+00:00"
       },
       "source_repair_requested": {
         "source_id": "32380954",
@@ -418051,5 +418070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:42:52.015338+00:00"
+  "updated_at": "2026-12-05T12:42:59.689017+00:00"
 }
