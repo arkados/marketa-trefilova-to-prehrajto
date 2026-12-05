@@ -229602,13 +229602,6 @@
           "source_id": "31983744",
           "reason": "Source detail has no authenticated download link; source_id=31983744",
           "permanent": false,
-          "attempted_at": "2026-12-05T14:53:00.013828+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31983744",
-          "reason": "Source detail has no authenticated download link; source_id=31983744",
-          "permanent": false,
           "attempted_at": "2026-12-05T17:21:37.156674+00:00"
         },
         {
@@ -229617,16 +229610,23 @@
           "source_id": "31983744",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:00:53.638510+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31983744",
+          "reason": "Source detail has no authenticated download link; source_id=31983744",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:27:21.744288+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31983744",
         "display_name": "Divergent 4K CZ Dabing",
-        "planned_at": "2026-12-05T22:27:11.740611+00:00"
+        "planned_at": "2026-12-05T22:27:17.962710+00:00"
       },
       "source_repair_requested": {
         "source_id": "31983744",
-        "requested_at": "2026-12-05T17:21:37.156662+00:00"
+        "requested_at": "2026-12-05T22:27:21.744269+00:00"
       }
     },
     "18324": {
@@ -237413,6 +237413,12 @@
         "size_bytes": 3300289655,
         "prepared_at": "2026-11-23T23:25:45.943058+00:00",
         "relay_source_id": "28175860"
+      },
+      "claim": {
+        "worker_id": "b4c70c1b4e564844a6d31f7fd839c281-shard-0",
+        "claimed_at": "2026-12-05T22:27:16.275948+00:00",
+        "lease_expires_at": "2026-12-06T04:27:16.275948+00:00",
+        "run_id": "47553897356"
       }
     },
     "5865": {
@@ -237428,7 +237434,7 @@
       "last_plan": {
         "source_id": "31916600",
         "display_name": "Pil's Adventures (Pil) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T23:28:46.809121+00:00"
+        "planned_at": "2026-12-05T22:27:17.274894+00:00"
       },
       "previous_target_id": "31310440",
       "prepared": {
@@ -423196,5 +423202,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:27:12.132610+00:00"
+  "updated_at": "2026-12-05T22:27:21.744294+00:00"
 }
