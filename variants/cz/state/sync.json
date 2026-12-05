@@ -229081,6 +229081,12 @@
         "size_bytes": 6206976956,
         "prepared_at": "2026-11-23T14:22:49.489399+00:00",
         "relay_source_id": "32044070"
+      },
+      "claim": {
+        "worker_id": "773d9d1b21f1451faa03ed0772bf7970-shard-0",
+        "claimed_at": "2026-12-05T21:14:05.068433+00:00",
+        "lease_expires_at": "2026-12-06T03:14:05.068433+00:00",
+        "run_id": "47553897356"
       }
     },
     "3796": {
@@ -229300,7 +229306,7 @@
       "last_plan": {
         "source_id": "33251835",
         "display_name": "Jonah: A VeggieTales Movie SD CZ Dabing",
-        "planned_at": "2026-11-23T14:41:44.106219+00:00"
+        "planned_at": "2026-12-05T21:14:05.611979+00:00"
       },
       "previous_target_id": "31289454",
       "prepared": {
@@ -366738,13 +366744,6 @@
           "source_id": "33975395",
           "reason": "Source detail has no authenticated download link; source_id=33975395",
           "permanent": false,
-          "attempted_at": "2026-12-05T13:20:25.064891+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33975395",
-          "reason": "Source detail has no authenticated download link; source_id=33975395",
-          "permanent": false,
           "attempted_at": "2026-12-05T15:58:19.471760+00:00"
         },
         {
@@ -366753,6 +366752,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33975395",
           "permanent": false,
           "attempted_at": "2026-12-05T18:22:47.116588+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33975395",
+          "reason": "Source detail has no authenticated download link; source_id=33975395",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:14:06.000784+00:00"
         }
       ],
       "last_plan": {
@@ -366762,13 +366768,7 @@
       },
       "source_repair_requested": {
         "source_id": "33975395",
-        "requested_at": "2026-12-05T18:22:47.116570+00:00"
-      },
-      "claim": {
-        "worker_id": "8a0f8a2f6a7c40508a2efbc4ec056e23-shard-0",
-        "claimed_at": "2026-12-05T21:14:02.158453+00:00",
-        "lease_expires_at": "2026-12-06T03:14:02.158453+00:00",
-        "run_id": "47553897356"
+        "requested_at": "2026-12-05T21:14:06.000763+00:00"
       }
     },
     "22497": {
@@ -421812,5 +421812,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:14:02.158479+00:00"
+  "updated_at": "2026-12-05T21:14:06.000791+00:00"
 }
