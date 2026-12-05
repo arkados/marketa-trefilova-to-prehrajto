@@ -229952,6 +229952,14 @@
           "target_video_id": "31292111",
           "permanent": false,
           "attempted_at": "2026-11-23T16:24:33.762997+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32205733",
+          "target_video_id": "31292111",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:18:20.172003+00:00"
         }
       ],
       "last_plan": {
@@ -229959,19 +229967,7 @@
         "display_name": "Catch the Billionaire (Ulovit miliardáře) 1080p CZ Dabing",
         "planned_at": "2026-12-05T21:18:11.652501+00:00"
       },
-      "previous_target_id": "31292111",
-      "prepared": {
-        "target_video_id": "31292111",
-        "size_bytes": 3124924218,
-        "prepared_at": "2026-11-23T16:17:24.943055+00:00",
-        "relay_source_id": "32205733"
-      },
-      "claim": {
-        "worker_id": "1369c613f70c48ebb0bd9f7507986aaf-shard-0",
-        "claimed_at": "2026-12-05T21:18:14.332885+00:00",
-        "lease_expires_at": "2026-12-06T03:18:14.332885+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31292111"
     },
     "17504": {
       "attempts": [
@@ -421918,5 +421914,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:18:16.957092+00:00"
+  "updated_at": "2026-12-05T21:18:20.172023+00:00"
 }
