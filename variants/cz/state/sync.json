@@ -121577,13 +121577,6 @@
           "source_id": "31008000",
           "target_video_id": "30984042",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:43:34.849299+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "31008000",
-          "target_video_id": "30984042",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:08:02.602746+00:00"
         },
         {
@@ -121592,12 +121585,19 @@
           "target_video_id": "30984042",
           "permanent": false,
           "attempted_at": "2026-11-22T22:51:00.272383+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "31008000",
+          "target_video_id": "30984042",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:04:52.213633+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31008000",
         "display_name": "Signs 4K CZ Dabing",
-        "planned_at": "2026-12-05T05:04:43.845725+00:00"
+        "planned_at": "2026-12-05T05:04:48.357968+00:00"
       },
       "previous_target_id": "30984042",
       "prepared": {
@@ -395097,6 +395097,19 @@
       "source_repair_requested": {
         "source_id": "13467874",
         "requested_at": "2026-12-03T00:03:01.885430+00:00"
+      },
+      "claim": {
+        "worker_id": "ec3d3ecb04314a32a7651cf6e4647421-shard-0",
+        "claimed_at": "2026-12-05T05:04:47.749647+00:00",
+        "lease_expires_at": "2026-12-05T11:04:47.749647+00:00",
+        "run_id": "47463819550"
+      },
+      "previous_target_id": "31739636",
+      "prepared": {
+        "target_video_id": "31739636",
+        "size_bytes": 808347080,
+        "prepared_at": "2026-12-05T05:04:52.574506+00:00",
+        "relay_source_id": "13467874"
       }
     },
     "8900": {
@@ -395795,7 +395808,7 @@
       "last_plan": {
         "source_id": "33849152",
         "display_name": "Labor Pains 720p CZ Dabing",
-        "planned_at": "2026-12-03T01:10:45.304445+00:00"
+        "planned_at": "2026-12-05T05:04:49.050161+00:00"
       },
       "source_repair_requested": {
         "source_id": "33849152",
@@ -415125,5 +415138,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:04:44.501448+00:00"
+  "updated_at": "2026-12-05T05:04:52.574524+00:00"
 }
