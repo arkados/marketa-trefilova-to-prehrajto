@@ -25401,13 +25401,6 @@
     "2488": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "30078440",
-          "target_video_id": "31013953",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:19:43.015753+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "30078440",
@@ -25420,12 +25413,19 @@
           "source_id": "30078440",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:00:13.175613+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30078440",
+          "target_video_id": "31013953",
+          "permanent": false,
+          "attempted_at": "2026-12-05T19:09:56.581910+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30078440",
         "display_name": "The Outrun 1080p CZ titulky",
-        "planned_at": "2026-12-05T19:09:42.065055+00:00"
+        "planned_at": "2026-12-05T19:09:52.830085+00:00"
       },
       "previous_target_id": "31013953",
       "prepared": {
@@ -101162,5 +101162,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:09:42.065068+00:00"
+  "updated_at": "2026-12-05T19:09:56.581930+00:00"
 }
