@@ -11004,6 +11004,12 @@
       "source_repair_requested": {
         "source_id": "31099025",
         "requested_at": "2026-12-04T12:35:01.612304+00:00"
+      },
+      "claim": {
+        "worker_id": "aadda10e0d254e70bd7d8da46fccd228-shard-0",
+        "claimed_at": "2026-12-05T05:33:23.475588+00:00",
+        "lease_expires_at": "2026-12-05T11:33:23.475588+00:00",
+        "run_id": "47463819550"
       }
     },
     "29914": {
@@ -11383,7 +11389,7 @@
       "last_plan": {
         "source_id": "30399075",
         "display_name": "My Name Is Khan 720p CZ Dabing",
-        "planned_at": "2026-12-05T05:33:20.438262+00:00"
+        "planned_at": "2026-12-05T05:33:24.801713+00:00"
       },
       "source_repair_requested": {
         "source_id": "30399075",
@@ -125117,7 +125123,7 @@
       "last_plan": {
         "source_id": "29789292",
         "display_name": "Monkey Man 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:52:08.748332+00:00"
+        "planned_at": "2026-12-05T05:33:24.268298+00:00"
       },
       "previous_target_id": "30984723",
       "prepared": {
@@ -125125,17 +125131,16 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-10T17:25:03.943578+00:00",
         "relay_source_id": "29789292"
+      },
+      "claim": {
+        "worker_id": "d8c23b483d13411eb7e5b62e56d2aeee-shard-0",
+        "claimed_at": "2026-12-05T05:33:25.568568+00:00",
+        "lease_expires_at": "2026-12-05T11:33:25.568568+00:00",
+        "run_id": "47463819550"
       }
     },
     "3072": {
       "attempts": [
-        {
-          "status": "target_processing",
-          "source_id": "31226262",
-          "target_video_id": "30984724",
-          "permanent": false,
-          "attempted_at": "2026-11-22T14:44:47.842099+00:00"
-        },
         {
           "status": "target_processing",
           "source_id": "31226262",
@@ -125149,6 +125154,13 @@
           "target_video_id": "30984724",
           "permanent": false,
           "attempted_at": "2026-11-22T22:52:09.611543+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "31226262",
+          "target_video_id": "30984724",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:33:26.191631+00:00"
         }
       ],
       "last_plan": {
@@ -415616,5 +415628,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:33:20.438276+00:00"
+  "updated_at": "2026-12-05T05:33:26.191650+00:00"
 }
