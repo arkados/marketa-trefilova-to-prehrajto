@@ -43114,6 +43114,12 @@
       "source_repair_requested": {
         "source_id": "34102722",
         "requested_at": "2026-12-04T17:01:16.468729+00:00"
+      },
+      "claim": {
+        "worker_id": "e3e0f14b13b14a4b81e6ebaaf21724a4-shard-0",
+        "claimed_at": "2026-12-05T05:47:45.743247+00:00",
+        "lease_expires_at": "2026-12-05T11:47:45.743247+00:00",
+        "run_id": "47463819550"
       }
     },
     "33333": {
@@ -43741,7 +43747,7 @@
       "last_plan": {
         "source_id": "33652634",
         "display_name": "Avengers: Age of Ultron 4K CZ Dabing",
-        "planned_at": "2026-12-04T17:06:42.001136+00:00"
+        "planned_at": "2026-12-05T05:47:46.818818+00:00"
       },
       "source_repair_requested": {
         "source_id": "33652634",
@@ -127432,13 +127438,6 @@
           "source_id": "33873663",
           "target_video_id": "30984867",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:46:47.986868+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33873663",
-          "target_video_id": "30984867",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:11:36.577045+00:00"
         },
         {
@@ -127447,12 +127446,19 @@
           "target_video_id": "30984867",
           "permanent": false,
           "attempted_at": "2026-11-22T22:54:26.621654+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33873663",
+          "target_video_id": "30984867",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:47:49.511761+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33873663",
         "display_name": "The Witches 1080p CZ Dabing",
-        "planned_at": "2026-12-05T05:47:41.244634+00:00"
+        "planned_at": "2026-12-05T05:47:46.288354+00:00"
       },
       "previous_target_id": "30984867",
       "prepared": {
@@ -415950,5 +415956,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:47:41.871504+00:00"
+  "updated_at": "2026-12-05T05:47:49.511780+00:00"
 }
