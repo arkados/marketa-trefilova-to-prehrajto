@@ -99929,18 +99929,19 @@
           "source_id": "34446792",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:54:31.068510+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34446792",
+          "target_video_id": "31749088",
+          "permanent": false,
+          "attempted_at": "2026-12-05T11:23:26.227680+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34446792",
         "display_name": "Scrooged 1080p CZ Dabing",
         "planned_at": "2026-12-05T11:16:13.973645+00:00"
-      },
-      "claim": {
-        "worker_id": "5c12f6ef441b497b8b66d0ab8ded6271-shard-0",
-        "claimed_at": "2026-12-05T11:16:14.936806+00:00",
-        "lease_expires_at": "2026-12-05T17:16:14.936806+00:00",
-        "run_id": "47507863829"
       },
       "previous_target_id": "31749088",
       "prepared": {
@@ -100228,7 +100229,13 @@
       "last_plan": {
         "source_id": "34026334",
         "display_name": "Fatal Attraction 4K CZ Dabing",
-        "planned_at": "2026-12-05T11:23:14.048097+00:00"
+        "planned_at": "2026-12-05T11:23:21.518710+00:00"
+      },
+      "claim": {
+        "worker_id": "d2f97e860d1a47db90a68463f674f1b8-shard-0",
+        "claimed_at": "2026-12-05T11:23:22.490818+00:00",
+        "lease_expires_at": "2026-12-05T17:23:22.490818+00:00",
+        "run_id": "47507863829"
       }
     },
     "2537": {
@@ -141800,7 +141807,7 @@
       "last_plan": {
         "source_id": "34746816",
         "display_name": "Krok do tmy (A Step into the Darkness) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T11:23:13.391725+00:00"
+        "planned_at": "2026-12-05T11:23:20.916849+00:00"
       },
       "previous_target_id": "30987081",
       "prepared": {
@@ -416681,5 +416688,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:23:14.048125+00:00"
+  "updated_at": "2026-12-05T11:23:26.227701+00:00"
 }
