@@ -226992,6 +226992,14 @@
           "target_video_id": "31283607",
           "permanent": false,
           "attempted_at": "2026-11-23T11:39:26.693749+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30238743",
+          "target_video_id": "31283607",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T20:22:09.580651+00:00"
         }
       ],
       "last_plan": {
@@ -226999,19 +227007,7 @@
         "display_name": "My Big Fat Greek Wedding 1080p CZ Dabing",
         "planned_at": "2026-12-05T20:21:56.792237+00:00"
       },
-      "previous_target_id": "31283607",
-      "prepared": {
-        "target_video_id": "31283607",
-        "size_bytes": 2863783019,
-        "prepared_at": "2026-11-23T11:34:47.871177+00:00",
-        "relay_source_id": "30238743"
-      },
-      "claim": {
-        "worker_id": "3fbd59c01d5948c29023e83a7f27d543-shard-0",
-        "claimed_at": "2026-12-05T20:21:59.707634+00:00",
-        "lease_expires_at": "2026-12-06T02:21:59.707634+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31283607"
     },
     "35604": {
       "attempts": []
@@ -421431,5 +421427,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:22:06.536223+00:00"
+  "updated_at": "2026-12-05T20:22:09.580674+00:00"
 }
