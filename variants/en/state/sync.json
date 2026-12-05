@@ -22439,13 +22439,6 @@
     "28024": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "34285530",
-          "target_video_id": "30986247",
-          "permanent": false,
-          "attempted_at": "2026-12-05T20:02:52.485584+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "34285530",
@@ -22458,6 +22451,13 @@
           "source_id": "34285530",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:42:58.467612+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34285530",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:52:24.001350+00:00"
         }
       ],
       "last_plan": {
@@ -22471,12 +22471,6 @@
         "size_bytes": 5800000000,
         "prepared_at": "2026-11-10T23:43:36.905558+00:00",
         "relay_source_id": "34285530"
-      },
-      "claim": {
-        "worker_id": "3dfe52078f0b41b5a03188b5e3d2aa50-shard-0",
-        "claimed_at": "2026-12-05T20:52:03.407367+00:00",
-        "lease_expires_at": "2026-12-06T02:52:03.407367+00:00",
-        "run_id": "47553897356"
       }
     },
     "18655": {
@@ -22987,7 +22981,7 @@
       "last_plan": {
         "source_id": "23240065",
         "display_name": "Paris, 13th District (Les Olympiades, Paris 13e) 1080p CZ titulky",
-        "planned_at": "2026-12-05T20:42:41.232802+00:00"
+        "planned_at": "2026-12-05T20:52:24.112282+00:00"
       },
       "previous_target_id": "30988745",
       "prepared": {
@@ -101203,5 +101197,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:52:18.991396+00:00"
+  "updated_at": "2026-12-05T20:52:24.112294+00:00"
 }
