@@ -164353,13 +164353,6 @@
           "source_id": "29487771",
           "reason": "Source detail has no authenticated download link; source_id=29487771",
           "permanent": false,
-          "attempted_at": "2026-12-05T14:34:48.184110+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29487771",
-          "reason": "Source detail has no authenticated download link; source_id=29487771",
-          "permanent": false,
           "attempted_at": "2026-12-05T17:02:45.382072+00:00"
         },
         {
@@ -164368,6 +164361,13 @@
           "reason": "Source detail has no authenticated download link; source_id=29487771",
           "permanent": false,
           "attempted_at": "2026-12-05T19:35:00.914048+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29487771",
+          "reason": "Source detail has no authenticated download link; source_id=29487771",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:10:01.730304+00:00"
         }
       ],
       "last_plan": {
@@ -164377,7 +164377,7 @@
       },
       "source_repair_requested": {
         "source_id": "29487771",
-        "requested_at": "2026-12-05T19:35:00.914031+00:00"
+        "requested_at": "2026-12-05T22:10:01.730282+00:00"
       }
     },
     "12987": {
@@ -165631,7 +165631,7 @@
       "last_plan": {
         "source_id": "34903787",
         "display_name": "Zázračný nos 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:09:54.831431+00:00"
+        "planned_at": "2026-12-05T22:10:00.340432+00:00"
       },
       "source_repair_requested": {
         "source_id": "34903787",
@@ -235490,7 +235490,7 @@
       "last_plan": {
         "source_id": "34683556",
         "display_name": "Détrompez-vous 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:09:53.926180+00:00"
+        "planned_at": "2026-12-05T22:09:59.754600+00:00"
       },
       "previous_target_id": "31306182",
       "prepared": {
@@ -235498,6 +235498,12 @@
         "size_bytes": 1760938543,
         "prepared_at": "2026-11-23T21:01:24.873137+00:00",
         "relay_source_id": "34683556"
+      },
+      "claim": {
+        "worker_id": "c61fd4b501ed4c78a1817e63b3ae188a-shard-0",
+        "claimed_at": "2026-12-05T22:10:01.183627+00:00",
+        "lease_expires_at": "2026-12-06T04:10:01.183627+00:00",
+        "run_id": "47553897356"
       }
     },
     "31648": {
@@ -422847,5 +422853,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:09:54.831444+00:00"
+  "updated_at": "2026-12-05T22:10:01.730312+00:00"
 }
