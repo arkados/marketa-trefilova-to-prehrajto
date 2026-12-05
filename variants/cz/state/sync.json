@@ -118880,6 +118880,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-10T14:45:08.279822+00:00",
         "relay_source_id": "35095604"
+      },
+      "claim": {
+        "worker_id": "9f7a7e167b21480f9707ad1612cef7ae-shard-0",
+        "claimed_at": "2026-12-05T03:00:53.541073+00:00",
+        "lease_expires_at": "2026-12-05T09:00:53.541073+00:00",
+        "run_id": "47463819550"
       }
     },
     "2154": {
@@ -152034,7 +152040,7 @@
       "last_plan": {
         "source_id": "30256707",
         "display_name": "Tři chlapi v chalupě SD CZ Dabing",
-        "planned_at": "2026-11-22T22:44:33.566107+00:00"
+        "planned_at": "2026-12-05T03:00:54.501126+00:00"
       },
       "previous_target_id": "30988639",
       "prepared": {
@@ -302253,18 +302259,19 @@
           "source_id": "32872971",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-11-27T01:42:47.644972+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32872971",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T03:00:54.128527+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32872971",
         "display_name": "Why Him? 1080p CZ Dabing",
         "planned_at": "2026-12-05T02:59:25.351876+00:00"
-      },
-      "claim": {
-        "worker_id": "04bbb95c1a174455a0d29967bdc3aa2d-shard-0",
-        "claimed_at": "2026-12-05T02:59:26.241661+00:00",
-        "lease_expires_at": "2026-12-05T08:59:26.241661+00:00",
-        "run_id": "47463819550"
       }
     },
     "24610": {
@@ -303708,7 +303715,7 @@
       "last_plan": {
         "source_id": "33669391",
         "display_name": "Alien Resurrection 4K CZ Dabing",
-        "planned_at": "2026-12-05T03:00:50.155033+00:00"
+        "planned_at": "2026-12-05T03:00:55.003505+00:00"
       },
       "source_repair_requested": {
         "source_id": "33669391",
@@ -413401,5 +413408,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T03:00:50.155048+00:00"
+  "updated_at": "2026-12-05T03:00:55.003521+00:00"
 }
