@@ -17995,6 +17995,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32998783",
           "permanent": false,
           "attempted_at": "2026-12-04T14:47:13.640838+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32998783",
+          "reason": "Source detail has no authenticated download link; source_id=32998783",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:38:21.505529+00:00"
         }
       ],
       "last_plan": {
@@ -18004,7 +18011,7 @@
       },
       "source_repair_requested": {
         "source_id": "32998783",
-        "requested_at": "2026-12-04T14:47:13.640815+00:00"
+        "requested_at": "2026-12-05T05:38:21.505510+00:00"
       }
     },
     "640": {
@@ -18667,9 +18674,9 @@
         }
       ],
       "last_plan": {
-        "source_id": "35179247",
-        "display_name": "Wind River 1080p CZ Dabing",
-        "planned_at": "2026-12-04T14:55:28.347978+00:00"
+        "source_id": "35639726",
+        "display_name": "Wind River SD CZ Dabing",
+        "planned_at": "2026-12-05T05:38:20.049472+00:00"
       },
       "source_repair": {
         "checksum": "1da817e13dd73616d9bef4c441c71c169a60f85487abc9e4f5e6ffd258c83489",
@@ -136097,7 +136104,7 @@
       "last_plan": {
         "source_id": "6308804",
         "display_name": "The Ogre (Der Unhold) SD CZ Dabing",
-        "planned_at": "2026-12-05T05:38:13.510619+00:00"
+        "planned_at": "2026-12-05T05:38:19.514080+00:00"
       },
       "previous_target_id": "30986400",
       "prepared": {
@@ -136105,6 +136112,12 @@
         "size_bytes": 1500000000,
         "prepared_at": "2026-11-11T00:20:06.635921+00:00",
         "relay_source_id": "6308804"
+      },
+      "claim": {
+        "worker_id": "051af7f6212f417d815df27b8427869c-shard-0",
+        "claimed_at": "2026-12-05T05:38:20.793210+00:00",
+        "lease_expires_at": "2026-12-05T11:38:20.793210+00:00",
+        "run_id": "47463819550"
       }
     },
     "31317": {
@@ -415768,5 +415781,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:38:14.028413+00:00"
+  "updated_at": "2026-12-05T05:38:21.505534+00:00"
 }
