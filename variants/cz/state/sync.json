@@ -221955,6 +221955,13 @@
           "target_video_id": "31272059",
           "permanent": false,
           "attempted_at": "2026-11-23T04:24:55.356051+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "35181064",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:38:30.809147+00:00"
         }
       ],
       "last_plan": {
@@ -221968,12 +221975,6 @@
         "size_bytes": 2008600810,
         "prepared_at": "2026-11-23T04:21:57.188474+00:00",
         "relay_source_id": "35181064"
-      },
-      "claim": {
-        "worker_id": "3a1c03c45d77441891b63b937b10ccb4-shard-0",
-        "claimed_at": "2026-12-05T18:38:10.282479+00:00",
-        "lease_expires_at": "2026-12-06T00:38:10.282479+00:00",
-        "run_id": "47553897356"
       }
     },
     "3586": {
@@ -221989,7 +221990,7 @@
       "last_plan": {
         "source_id": "31982042",
         "display_name": "Wasabi 1080p CZ Dabing",
-        "planned_at": "2026-11-23T04:22:06.704241+00:00"
+        "planned_at": "2026-12-05T18:38:29.287339+00:00"
       },
       "previous_target_id": "31272072",
       "prepared": {
@@ -388991,13 +388992,6 @@
           "source_id": "33807876",
           "reason": "Source detail has no authenticated download link; source_id=33807876",
           "permanent": false,
-          "attempted_at": "2026-12-05T04:59:31.204641+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33807876",
-          "reason": "Source detail has no authenticated download link; source_id=33807876",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:30:59.666498+00:00"
         },
         {
@@ -389006,6 +389000,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33807876",
           "permanent": false,
           "attempted_at": "2026-12-05T16:10:12.450388+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33807876",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:38:30.443331+00:00"
         }
       ],
       "last_plan": {
@@ -389016,12 +389017,6 @@
       "source_repair_requested": {
         "source_id": "33807876",
         "requested_at": "2026-12-05T16:10:12.450373+00:00"
-      },
-      "claim": {
-        "worker_id": "9ee255f1f4014151858b80844377474a-shard-0",
-        "claimed_at": "2026-12-05T18:38:09.925627+00:00",
-        "lease_expires_at": "2026-12-06T00:38:09.925627+00:00",
-        "run_id": "47553897356"
       }
     },
     "8934": {
@@ -390724,7 +390719,7 @@
       "last_plan": {
         "source_id": "34466264",
         "display_name": "Scary Movie 2 4K CZ Dabing",
-        "planned_at": "2026-12-05T18:38:09.220706+00:00"
+        "planned_at": "2026-12-05T18:38:29.798446+00:00"
       },
       "source_repair_requested": {
         "source_id": "34466264",
@@ -420463,5 +420458,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:38:25.714595+00:00"
+  "updated_at": "2026-12-05T18:38:30.809168+00:00"
 }
