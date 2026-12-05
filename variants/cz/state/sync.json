@@ -168061,14 +168061,28 @@
           "permanent": false,
           "target_video_id": "31072651",
           "attempted_at": "2026-11-15T20:23:06.181844+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "33810926",
+          "target_video_id": "31072651",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-05T00:50:55.866757+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33810926",
         "display_name": "Hastrman 1080p CZ Dabing",
-        "planned_at": "2026-12-05T00:50:42.387463+00:00"
+        "planned_at": "2026-12-05T00:50:52.434836+00:00"
       },
-      "previous_target_id": "31072651"
+      "previous_target_id": "31072651",
+      "claim": {
+        "worker_id": "837726e9fc2b4a08851199e029dba9b6-shard-0",
+        "claimed_at": "2026-12-05T00:50:53.726977+00:00",
+        "lease_expires_at": "2026-12-05T06:50:53.726977+00:00",
+        "run_id": "47404925006"
+      }
     },
     "8519": {
       "attempts": [
@@ -214106,7 +214120,7 @@
       "last_plan": {
         "source_id": "34980017",
         "display_name": "Not Without My Daughter SD CZ Dabing",
-        "planned_at": "2026-12-05T00:50:41.593393+00:00"
+        "planned_at": "2026-12-05T00:50:51.325778+00:00"
       },
       "previous_target_id": "31263121",
       "prepared": {
@@ -411378,5 +411392,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:50:42.387477+00:00"
+  "updated_at": "2026-12-05T00:50:55.866778+00:00"
 }
