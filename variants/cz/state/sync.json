@@ -154440,6 +154440,12 @@
         "size_bytes": 3000000000,
         "prepared_at": "2026-11-11T09:56:19.579893+00:00",
         "relay_source_id": "30864267"
+      },
+      "claim": {
+        "worker_id": "5d904c415e8747b195a712c341ee2374-shard-0",
+        "claimed_at": "2026-12-05T20:32:34.368138+00:00",
+        "lease_expires_at": "2026-12-06T02:32:34.368138+00:00",
+        "run_id": "47553897356"
       }
     },
     "32807": {
@@ -228435,7 +228441,7 @@
       "last_plan": {
         "source_id": "32551048",
         "display_name": "EuroTrip 1080p CZ Dabing",
-        "planned_at": "2026-11-23T13:36:21.799609+00:00"
+        "planned_at": "2026-12-05T20:32:34.924292+00:00"
       },
       "previous_target_id": "31287406",
       "prepared": {
@@ -297260,13 +297266,6 @@
           "source_id": "30132662",
           "reason": "Source detail has no authenticated download link; source_id=30132662",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:50:32.956282+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30132662",
-          "reason": "Source detail has no authenticated download link; source_id=30132662",
-          "permanent": false,
           "attempted_at": "2026-12-05T15:27:18.806470+00:00"
         },
         {
@@ -297275,6 +297274,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30132662",
           "permanent": false,
           "attempted_at": "2026-12-05T17:51:33.526361+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30132662",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:32:50.309359+00:00"
         }
       ],
       "last_plan": {
@@ -297285,12 +297291,6 @@
       "source_repair_requested": {
         "source_id": "30132662",
         "requested_at": "2026-12-05T17:51:33.526346+00:00"
-      },
-      "claim": {
-        "worker_id": "40a7bbffbf28445ca7032bcb9ce0eefc-shard-0",
-        "claimed_at": "2026-12-05T20:32:29.787979+00:00",
-        "lease_expires_at": "2026-12-06T02:32:29.787979+00:00",
-        "run_id": "47553897356"
       }
     },
     "29379": {
@@ -299801,11 +299801,17 @@
       "last_plan": {
         "source_id": "31270295",
         "display_name": "Lost in Florence SD CZ Dabing",
-        "planned_at": "2026-12-05T20:32:30.823324+00:00"
+        "planned_at": "2026-12-05T20:32:35.436007+00:00"
       },
       "source_repair_requested": {
         "source_id": "31270295",
         "requested_at": "2026-12-05T17:51:52.936514+00:00"
+      },
+      "claim": {
+        "worker_id": "3770ab2b32be492ea2f7e16e3a3af6d3-shard-0",
+        "claimed_at": "2026-12-05T20:32:36.241097+00:00",
+        "lease_expires_at": "2026-12-06T02:32:36.241097+00:00",
+        "run_id": "47553897356"
       }
     },
     "22783": {
@@ -421673,5 +421679,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:32:30.823373+00:00"
+  "updated_at": "2026-12-05T20:32:50.309378+00:00"
 }
