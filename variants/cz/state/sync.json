@@ -8319,13 +8319,6 @@
           "source_id": "34887784",
           "reason": "Source detail has no authenticated download link; source_id=34887784",
           "permanent": false,
-          "attempted_at": "2026-12-04T12:23:35.434123+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34887784",
-          "reason": "Source detail has no authenticated download link; source_id=34887784",
-          "permanent": false,
           "attempted_at": "2026-12-05T05:32:29.180587+00:00"
         },
         {
@@ -8334,6 +8327,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34887784",
           "permanent": false,
           "attempted_at": "2026-12-05T13:44:46.587515+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34887784",
+          "reason": "Source detail has no authenticated download link; source_id=34887784",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:22:43.520509+00:00"
         }
       ],
       "last_plan": {
@@ -8343,13 +8343,7 @@
       },
       "source_repair_requested": {
         "source_id": "34887784",
-        "requested_at": "2026-12-05T13:44:46.587498+00:00"
-      },
-      "claim": {
-        "worker_id": "d929ce5e732f423f84531bb2f05ede98-shard-0",
-        "claimed_at": "2026-12-05T16:22:36.637660+00:00",
-        "lease_expires_at": "2026-12-05T22:22:36.637660+00:00",
-        "run_id": "47530234919"
+        "requested_at": "2026-12-05T16:22:43.520491+00:00"
       }
     },
     "21921": {
@@ -413283,13 +413277,6 @@
           "permanent": false,
           "source_id": "34671115",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T05:39:26.624590+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34671115",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T05:30:27.326583+00:00"
         },
         {
@@ -413298,18 +413285,19 @@
           "source_id": "34671115",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T13:43:32.286137+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34671115",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T16:22:42.954159+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34671115",
         "display_name": "Superfast! 1080p CZ Dabing",
         "planned_at": "2026-12-05T16:21:11.312111+00:00"
-      },
-      "claim": {
-        "worker_id": "e9c091de44ee4940b7b879cf1e5483c7-shard-0",
-        "claimed_at": "2026-12-05T16:21:12.701466+00:00",
-        "lease_expires_at": "2026-12-05T22:21:12.701466+00:00",
-        "run_id": "47530234919"
       }
     },
     "9911": {
@@ -419589,5 +419577,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:22:37.291130+00:00"
+  "updated_at": "2026-12-05T16:22:43.520515+00:00"
 }
