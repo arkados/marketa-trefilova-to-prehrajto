@@ -98023,6 +98023,13 @@
           "source_id": "31441620",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:46:37.615391+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31441620",
+          "reason": "Source detail has no authenticated download link; source_id=31441620",
+          "permanent": false,
+          "attempted_at": "2026-12-05T10:57:44.288702+00:00"
         }
       ],
       "last_plan": {
@@ -98030,11 +98037,9 @@
         "display_name": "Pacific Rim 4K CZ Dabing",
         "planned_at": "2026-12-05T10:57:34.887288+00:00"
       },
-      "claim": {
-        "worker_id": "32464bc10da54c1dbcec36c821ef5dc0-shard-0",
-        "claimed_at": "2026-12-05T10:57:36.690611+00:00",
-        "lease_expires_at": "2026-12-05T16:57:36.690611+00:00",
-        "run_id": "47507863829"
+      "source_repair_requested": {
+        "source_id": "31441620",
+        "requested_at": "2026-12-05T10:57:44.288677+00:00"
       }
     },
     "2655": {
@@ -416513,5 +416518,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:57:39.915969+00:00"
+  "updated_at": "2026-12-05T10:57:44.288713+00:00"
 }
