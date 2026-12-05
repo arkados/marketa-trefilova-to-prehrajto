@@ -1779,7 +1779,7 @@
       "last_plan": {
         "source_id": "33013175",
         "display_name": "Braveheart 4K CZ titulky",
-        "planned_at": "2026-12-05T20:37:10.241856+00:00"
+        "planned_at": "2026-12-05T20:47:31.057004+00:00"
       },
       "previous_target_id": "30597835",
       "prepared": {
@@ -34832,13 +34832,6 @@
           "source_id": "29062353",
           "target_video_id": "31760016",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:34:38.594890+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29062353",
-          "target_video_id": "31760016",
-          "permanent": false,
           "attempted_at": "2026-12-05T20:06:19.084701+00:00"
         },
         {
@@ -34847,6 +34840,13 @@
           "source_id": "29062353",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:37:08.706377+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29062353",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:47:30.421028+00:00"
         }
       ],
       "last_plan": {
@@ -34860,12 +34860,6 @@
         "size_bytes": 10867865585,
         "prepared_at": "2026-12-05T19:02:11.790963+00:00",
         "relay_source_id": "29062353"
-      },
-      "claim": {
-        "worker_id": "a4d239674a0649fa8cfea72744e33909-shard-0",
-        "claimed_at": "2026-12-05T20:47:09.657023+00:00",
-        "lease_expires_at": "2026-12-06T02:47:09.657023+00:00",
-        "run_id": "47553897356"
       }
     },
     "10745": {
@@ -101196,5 +101190,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:47:26.228126+00:00"
+  "updated_at": "2026-12-05T20:47:31.057016+00:00"
 }
