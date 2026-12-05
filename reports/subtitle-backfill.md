@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T14:57:52.301444+00:00
+Poslední aktualizace (UTC): 2026-12-05T14:58:20.704871+00:00
 
 Zkontrolováno videí: 781. Další stránka kontroly: 0.
 
@@ -86,7 +86,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Bullitt 720p CZ titulky](https://prehraj.to/bullitt-720p-cz-titulky-mkv/9f2c24fd0bd707e1) (ID 30763383) | [Sdílej 7674339](https://sdilej.cz/7674339/bullittuv-pripad-bullitt-1968-cz-eng-pl-dab-cz-eng-pl-tit.-ok-kvalitka-.mkv) | target_unavailable | 2026-12-04T20:11:27.272533+00:00 |
 | [C'est la vie! (Le Sens de la fête) 1080p CZ Titulky](https://prehraj.to/c-est-la-vie-le-sens-de-la-fete-1080p-cz-titulky-mkv/595d5ada0a880100) (ID 31014523) | [Sdílej 34972763](https://sdilej.cz/34972763/le.sens.de.la.fete.2017.1080p.bluray.dl.dts.x264-majo.mkv) | target_unavailable | 2026-12-05T14:57:52.301397+00:00 |
 | [Caught Stealing 4K CZ Titulky](https://prehraj.to/caught-stealing-4k-cz-titulky-mkv/ef892ac61c48f6bc) (ID 31093102) | [Sdílej 31933757](https://sdilej.cz/31933757/caught.stealing.2025.2160p.web.h265-ethel.mkv) | target_unavailable | 2026-12-04T19:56:56.081568+00:00 |
-| [Chisum 1080p CZ Titulky](https://prehraj.to/chisum-1080p-cz-titulky-mkv/fe1f1cb661ffa3f5) (ID 31014978) | [Sdílej 30779927](https://sdilej.cz/30779927/john-chisum-hraji-john-wayne-1970-cz-dab-leg.mkv) | source_unavailable | 2026-12-04T19:43:27.962334+00:00 |
+| [Chisum 1080p CZ Titulky](https://prehraj.to/chisum-1080p-cz-titulky-mkv/fe1f1cb661ffa3f5) (ID 31014978) | [Sdílej 30779927](https://sdilej.cz/30779927/john-chisum-hraji-john-wayne-1970-cz-dab-leg.mkv) | source_unavailable | 2026-12-05T14:58:18.537745+00:00 |
 | [Chocolat (2000) 1080p CZ titulky](https://prehraj.to/chocolat-2000-1080p-cz-titulky-mkv/8143f0612377d3e9) (ID 30859204) | [Sdílej 34220031](https://sdilej.cz/34220031/cokolada-2000-romant.drama-johnny-depp-czdab.bluray.1080p.mkv) | target_unavailable | 2026-12-04T20:11:50.823445+00:00 |
 | [Clumsy (La Maladroite) 1080p CZ Titulky](https://prehraj.to/clumsy-la-maladroite-1080p-cz-titulky-mkv/84d8cb64cc0b5019) (ID 31020400) | [Sdílej 11963441](https://sdilej.cz/11963441/kidnapping.stella.2019.cz.sub.1080p.web-dl.ddp5.1.h264.mkv) | source_unavailable | 2026-12-04T19:47:05.197597+00:00 |
 | [Disturbia 1080p CZ Titulky](https://prehraj.to/disturbia-1080p-cz-titulky-mkv/44d408b374b25828) (ID 31083451) | [Sdílej 34714560](https://sdilej.cz/34714560/disturbia-2007-cz-en.mkv) | target_unavailable | 2026-12-04T19:56:45.399377+00:00 |
