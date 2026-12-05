@@ -137746,13 +137746,6 @@
     "2890": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34009743",
-          "reason": "Source detail has no authenticated download link; source_id=34009743",
-          "permanent": false,
-          "attempted_at": "2026-12-05T14:32:41.331841+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "34009743",
@@ -137765,6 +137758,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34009743",
           "permanent": false,
           "attempted_at": "2026-12-05T19:33:06.181538+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34009743",
+          "reason": "Source detail has no authenticated download link; source_id=34009743",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:08:31.733525+00:00"
         }
       ],
       "last_plan": {
@@ -137774,7 +137774,7 @@
       },
       "source_repair_requested": {
         "source_id": "34009743",
-        "requested_at": "2026-12-05T19:33:06.181522+00:00"
+        "requested_at": "2026-12-05T22:08:31.733507+00:00"
       }
     },
     "34780": {
@@ -138094,11 +138094,17 @@
       "last_plan": {
         "source_id": "33956809",
         "display_name": "Second Best 720p CZ Dabing",
-        "planned_at": "2026-12-05T19:33:12.640382+00:00"
+        "planned_at": "2026-12-05T22:08:30.025068+00:00"
       },
       "source_repair_requested": {
         "source_id": "33956809",
         "requested_at": "2026-12-05T19:33:24.175148+00:00"
+      },
+      "claim": {
+        "worker_id": "80999cd6489f4719b5afec3ccdf75d88-shard-0",
+        "claimed_at": "2026-12-05T22:08:31.283682+00:00",
+        "lease_expires_at": "2026-12-06T04:08:31.283682+00:00",
+        "run_id": "47553897356"
       }
     },
     "29213": {
@@ -138346,7 +138352,7 @@
       "last_plan": {
         "source_id": "33886529",
         "display_name": "Brother (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:33:30.242831+00:00"
+        "planned_at": "2026-12-05T22:08:30.431656+00:00"
       },
       "source_repair_requested": {
         "source_id": "33886529",
@@ -235387,7 +235393,7 @@
       "last_plan": {
         "source_id": "29431094",
         "display_name": "Nanny Seduction 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:08:24.076575+00:00"
+        "planned_at": "2026-12-05T22:08:29.502806+00:00"
       },
       "previous_target_id": "31306046",
       "prepared": {
@@ -422840,5 +422846,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:08:24.599383+00:00"
+  "updated_at": "2026-12-05T22:08:31.733532+00:00"
 }
