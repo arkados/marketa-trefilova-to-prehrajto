@@ -219031,11 +219031,17 @@
       "last_plan": {
         "source_id": "12999464",
         "display_name": "Jackass 3.5 SD CZ Dabing",
-        "planned_at": "2026-12-05T19:49:25.072318+00:00"
+        "planned_at": "2026-12-05T19:49:29.468794+00:00"
       },
       "source_repair_requested": {
         "source_id": "12999464",
         "requested_at": "2026-12-05T17:15:56.943800+00:00"
+      },
+      "claim": {
+        "worker_id": "6a1037b97f2d4626bd0cfc408cff31a8-shard-0",
+        "claimed_at": "2026-12-05T19:49:30.179841+00:00",
+        "lease_expires_at": "2026-12-06T01:49:30.179841+00:00",
+        "run_id": "47553897356"
       }
     },
     "28636": {
@@ -225503,7 +225509,7 @@
       "last_plan": {
         "source_id": "11716626",
         "display_name": "Mary Poppins Returns 4K CZ Dabing",
-        "planned_at": "2026-11-23T09:22:40.725140+00:00"
+        "planned_at": "2026-12-05T19:49:28.963628+00:00"
       },
       "previous_target_id": "31280343",
       "prepared": {
@@ -225637,6 +225643,13 @@
           "target_video_id": "31280813",
           "permanent": false,
           "attempted_at": "2026-11-23T09:44:18.915418+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "35103809",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:49:49.000092+00:00"
         }
       ],
       "last_plan": {
@@ -421142,5 +421155,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:49:25.072331+00:00"
+  "updated_at": "2026-12-05T19:49:49.000110+00:00"
 }
