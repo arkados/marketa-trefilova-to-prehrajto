@@ -105320,13 +105320,6 @@
           "permanent": false,
           "source_id": "34142768",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T11:57:01.008132+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34142768",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T14:27:44.371929+00:00"
         },
         {
@@ -105335,18 +105328,19 @@
           "source_id": "34142768",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T16:57:09.741954+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34142768",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:30:39.082685+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34142768",
         "display_name": "Gridlock'd 1080p CZ Dabing",
         "planned_at": "2026-12-05T19:28:49.083744+00:00"
-      },
-      "claim": {
-        "worker_id": "d8b83d51603e481ca5920934983f3d72-shard-0",
-        "claimed_at": "2026-12-05T19:28:49.805023+00:00",
-        "lease_expires_at": "2026-12-06T01:28:49.805023+00:00",
-        "run_id": "47553897356"
       }
     },
     "14644": {
@@ -112686,7 +112680,7 @@
       "last_plan": {
         "source_id": "34786915",
         "display_name": "Pozor, vizita! 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:57:16.535878+00:00"
+        "planned_at": "2026-12-05T19:30:36.836158+00:00"
       }
     },
     "26667": {
@@ -224897,7 +224891,7 @@
       "last_plan": {
         "source_id": "7073654",
         "display_name": "Café Society 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:30:24.801548+00:00"
+        "planned_at": "2026-12-05T19:30:36.199615+00:00"
       },
       "previous_target_id": "31276624",
       "prepared": {
@@ -224905,6 +224899,12 @@
         "size_bytes": 1987838936,
         "prepared_at": "2026-11-23T07:18:25.772477+00:00",
         "relay_source_id": "7073654"
+      },
+      "claim": {
+        "worker_id": "1a712c8ed6bd41fd8d9a18a02a99eb3a-shard-0",
+        "claimed_at": "2026-12-05T19:30:37.922451+00:00",
+        "lease_expires_at": "2026-12-06T01:30:37.922451+00:00",
+        "run_id": "47553897356"
       }
     },
     "14137": {
@@ -421010,5 +421010,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:30:30.450242+00:00"
+  "updated_at": "2026-12-05T19:30:39.082704+00:00"
 }
