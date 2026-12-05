@@ -222287,6 +222287,13 @@
           "target_video_id": "31272487",
           "permanent": false,
           "attempted_at": "2026-11-23T04:41:59.173328+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "19091127",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:53:14.601144+00:00"
         }
       ],
       "last_plan": {
@@ -222300,12 +222307,6 @@
         "size_bytes": 1303194254,
         "prepared_at": "2026-11-23T04:37:32.181802+00:00",
         "relay_source_id": "19091127"
-      },
-      "claim": {
-        "worker_id": "fd2fc464c87e4c60997ae309f050372b-shard-0",
-        "claimed_at": "2026-12-05T18:52:53.138948+00:00",
-        "lease_expires_at": "2026-12-06T00:52:53.138948+00:00",
-        "run_id": "47553897356"
       }
     },
     "27449": {
@@ -412514,13 +412515,6 @@
           "source_id": "34060200",
           "reason": "Source detail has no authenticated download link; source_id=34060200",
           "permanent": false,
-          "attempted_at": "2026-12-05T05:28:59.691782+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34060200",
-          "reason": "Source detail has no authenticated download link; source_id=34060200",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:40:47.708152+00:00"
         },
         {
@@ -412529,6 +412523,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34060200",
           "permanent": false,
           "attempted_at": "2026-12-05T16:18:38.607304+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34060200",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:53:14.183051+00:00"
         }
       ],
       "last_plan": {
@@ -412539,12 +412540,6 @@
       "source_repair_requested": {
         "source_id": "34060200",
         "requested_at": "2026-12-05T16:18:38.607285+00:00"
-      },
-      "claim": {
-        "worker_id": "2c92a37997c441b6b4b55b97b7b7eafc-shard-0",
-        "claimed_at": "2026-12-05T18:52:52.778930+00:00",
-        "lease_expires_at": "2026-12-06T00:52:52.778930+00:00",
-        "run_id": "47553897356"
       }
     },
     "17464": {
@@ -420526,5 +420521,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:52:53.138972+00:00"
+  "updated_at": "2026-12-05T18:53:14.601168+00:00"
 }
