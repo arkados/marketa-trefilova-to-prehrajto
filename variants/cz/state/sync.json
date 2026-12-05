@@ -231062,7 +231062,7 @@
       "last_plan": {
         "source_id": "32851553",
         "display_name": "The Tasting (La Dégustation) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:27:42.736300+00:00"
+        "planned_at": "2026-12-05T21:27:50.407721+00:00"
       },
       "previous_target_id": "31294577",
       "prepared": {
@@ -231070,6 +231070,12 @@
         "size_bytes": 2328447955,
         "prepared_at": "2026-11-23T17:34:57.238353+00:00",
         "relay_source_id": "32851553"
+      },
+      "claim": {
+        "worker_id": "706c67e92bfa478dab3f2ba866b4b245-shard-0",
+        "claimed_at": "2026-12-05T21:27:52.441997+00:00",
+        "lease_expires_at": "2026-12-06T03:27:52.441997+00:00",
+        "run_id": "47553897356"
       }
     },
     "8509": {
@@ -385102,13 +385108,6 @@
           "permanent": false,
           "source_id": "27911680",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T13:30:44.597473+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "27911680",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T16:11:02.830203+00:00"
         },
         {
@@ -385117,18 +385116,19 @@
           "source_id": "27911680",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T18:39:29.914726+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "27911680",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T21:27:53.261567+00:00"
         }
       ],
       "last_plan": {
         "source_id": "27911680",
         "display_name": "Babylon A.D. 1080p CZ Dabing",
         "planned_at": "2026-12-05T21:26:31.920385+00:00"
-      },
-      "claim": {
-        "worker_id": "1ca22d2103f74e23b4ffa5baa03ef83f-shard-0",
-        "claimed_at": "2026-12-05T21:26:32.925130+00:00",
-        "lease_expires_at": "2026-12-06T03:26:32.925130+00:00",
-        "run_id": "47553897356"
       }
     },
     "10100": {
@@ -392939,13 +392939,6 @@
           "source_id": "33823757",
           "reason": "Source detail has no authenticated download link; source_id=33823757",
           "permanent": false,
-          "attempted_at": "2026-12-05T13:32:12.943792+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33823757",
-          "reason": "Source detail has no authenticated download link; source_id=33823757",
-          "permanent": false,
           "attempted_at": "2026-12-05T16:11:33.631179+00:00"
         },
         {
@@ -392954,6 +392947,13 @@
           "source_id": "33823757",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T18:40:58.244906+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823757",
+          "reason": "Source detail has no authenticated download link; source_id=33823757",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:27:53.796267+00:00"
         }
       ],
       "last_plan": {
@@ -392963,7 +392963,7 @@
       },
       "source_repair_requested": {
         "source_id": "33823757",
-        "requested_at": "2026-12-05T16:11:33.631160+00:00"
+        "requested_at": "2026-12-05T21:27:53.796245+00:00"
       }
     },
     "8379": {
@@ -393893,7 +393893,7 @@
       "last_plan": {
         "source_id": "34064054",
         "display_name": "The Desperate Hour 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:41:06.272860+00:00"
+        "planned_at": "2026-12-05T21:27:51.108102+00:00"
       },
       "source_repair_requested": {
         "source_id": "34064054",
@@ -422095,5 +422095,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:27:43.954882+00:00"
+  "updated_at": "2026-12-05T21:27:53.796275+00:00"
 }
