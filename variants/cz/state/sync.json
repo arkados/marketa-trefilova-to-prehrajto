@@ -121237,7 +121237,7 @@
       "last_plan": {
         "source_id": "34714367",
         "display_name": "Svědek umírajícího času 1080p CZ Dabing",
-        "planned_at": "2026-12-05T12:27:28.350437+00:00"
+        "planned_at": "2026-12-05T12:27:37.228616+00:00"
       },
       "previous_target_id": "30983810",
       "prepared": {
@@ -233945,18 +233945,19 @@
           "source_id": "34697438",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T01:50:18.416115+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34697438",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T12:27:35.481461+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34697438",
         "display_name": "R.I.F. (R.I.F. (Recherches dans l'Intérêt des Familles)) SD CZ Dabing",
         "planned_at": "2026-12-05T12:26:12.513920+00:00"
-      },
-      "claim": {
-        "worker_id": "10e1c9bee0ed4c7da5aa147a9f24ace0-shard-0",
-        "claimed_at": "2026-12-05T12:26:13.326754+00:00",
-        "lease_expires_at": "2026-12-05T18:26:13.326754+00:00",
-        "run_id": "47507863829"
       }
     },
     "12039": {
@@ -237565,6 +237566,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32943092",
           "permanent": false,
           "attempted_at": "2026-12-05T02:04:39.923744+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32943092",
+          "reason": "Source detail has no authenticated download link; source_id=32943092",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:27:37.714014+00:00"
         }
       ],
       "last_plan": {
@@ -237574,13 +237582,7 @@
       },
       "source_repair_requested": {
         "source_id": "32943092",
-        "requested_at": "2026-12-05T02:04:39.923725+00:00"
-      },
-      "claim": {
-        "worker_id": "2cdb3a06b06c4f46879330715c8f2910-shard-0",
-        "claimed_at": "2026-12-05T12:27:30.498186+00:00",
-        "lease_expires_at": "2026-12-05T18:27:30.498186+00:00",
-        "run_id": "47507863829"
+        "requested_at": "2026-12-05T12:27:37.713997+00:00"
       }
     },
     "4681": {
@@ -417665,5 +417667,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:27:31.072440+00:00"
+  "updated_at": "2026-12-05T12:27:37.714019+00:00"
 }
