@@ -130947,7 +130947,7 @@
       "last_plan": {
         "source_id": "28510712",
         "display_name": "Heaven & Earth SD CZ Dabing",
-        "planned_at": "2026-11-22T22:46:59.149795+00:00"
+        "planned_at": "2026-12-05T03:10:43.142807+00:00"
       },
       "previous_target_id": "30985462",
       "prepared": {
@@ -130955,6 +130955,12 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-10T19:26:20.062444+00:00",
         "relay_source_id": "28510712"
+      },
+      "claim": {
+        "worker_id": "4095dbbbbcb84cce967da039e0d45239-shard-0",
+        "claimed_at": "2026-12-05T03:10:44.365310+00:00",
+        "lease_expires_at": "2026-12-05T09:10:44.365310+00:00",
+        "run_id": "47463819550"
       }
     },
     "12443": {
@@ -136453,13 +136459,6 @@
           "source_id": "34502346",
           "target_video_id": "30986567",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:39:23.923847+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34502346",
-          "target_video_id": "30986567",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:01:15.427520+00:00"
         },
         {
@@ -136468,6 +136467,13 @@
           "target_video_id": "30986567",
           "permanent": false,
           "attempted_at": "2026-11-22T22:46:56.892116+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34502346",
+          "target_video_id": "30986567",
+          "permanent": false,
+          "attempted_at": "2026-12-05T03:10:44.740913+00:00"
         }
       ],
       "last_plan": {
@@ -319167,6 +319173,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30812558",
           "permanent": false,
           "attempted_at": "2026-11-28T04:35:18.472654+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30812558",
+          "reason": "Source detail has no authenticated download link; source_id=30812558",
+          "permanent": false,
+          "attempted_at": "2026-12-05T03:10:45.088462+00:00"
         }
       ],
       "last_plan": {
@@ -319176,7 +319189,7 @@
       },
       "source_repair_requested": {
         "source_id": "30812558",
-        "requested_at": "2026-11-28T04:35:18.472640+00:00"
+        "requested_at": "2026-12-05T03:10:45.088437+00:00"
       }
     },
     "20435": {
@@ -319363,7 +319376,7 @@
       "last_plan": {
         "source_id": "30167353",
         "display_name": "Earthquake 1080p CZ Dabing",
-        "planned_at": "2026-12-05T03:10:38.164517+00:00"
+        "planned_at": "2026-12-05T03:10:43.605154+00:00"
       },
       "source_repair_requested": {
         "source_id": "30167353",
@@ -413632,5 +413645,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T03:10:38.164533+00:00"
+  "updated_at": "2026-12-05T03:10:45.088471+00:00"
 }
