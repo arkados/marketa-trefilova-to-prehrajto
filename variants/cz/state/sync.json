@@ -228488,7 +228488,7 @@
       "last_plan": {
         "source_id": "34285051",
         "display_name": "Twister 4K CZ Dabing",
-        "planned_at": "2026-12-05T20:37:09.324539+00:00"
+        "planned_at": "2026-12-05T20:37:14.499479+00:00"
       },
       "previous_target_id": "31287418",
       "prepared": {
@@ -306839,13 +306839,6 @@
           "source_id": "31093557",
           "reason": "Source detail has no authenticated download link; source_id=31093557",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:54:01.757119+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31093557",
-          "reason": "Source detail has no authenticated download link; source_id=31093557",
-          "permanent": false,
           "attempted_at": "2026-12-05T15:30:39.037886+00:00"
         },
         {
@@ -306854,6 +306847,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31093557",
           "permanent": false,
           "attempted_at": "2026-12-05T17:55:43.508707+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "31093557",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:37:29.358074+00:00"
         }
       ],
       "last_plan": {
@@ -306864,12 +306864,6 @@
       "source_repair_requested": {
         "source_id": "31093557",
         "requested_at": "2026-12-05T17:55:43.508693+00:00"
-      },
-      "claim": {
-        "worker_id": "49b54d59b86f4e86bc8efbb8764ffca3-shard-0",
-        "claimed_at": "2026-12-05T20:37:08.824891+00:00",
-        "lease_expires_at": "2026-12-06T02:37:08.824891+00:00",
-        "run_id": "47553897356"
       }
     },
     "24391": {
@@ -307110,11 +307104,17 @@
       "last_plan": {
         "source_id": "34971687",
         "display_name": "Flirting with Forty 720p CZ Dabing",
-        "planned_at": "2026-12-05T20:37:09.829829+00:00"
+        "planned_at": "2026-12-05T20:37:15.037014+00:00"
       },
       "source_repair_requested": {
         "source_id": "34971687",
         "requested_at": "2026-12-05T17:56:05.825547+00:00"
+      },
+      "claim": {
+        "worker_id": "7d23312442314145bec1acb4873775e5-shard-0",
+        "claimed_at": "2026-12-05T20:37:15.898624+00:00",
+        "lease_expires_at": "2026-12-06T02:37:15.898624+00:00",
+        "run_id": "47553897356"
       }
     },
     "37252": {
@@ -421687,5 +421687,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:37:09.829844+00:00"
+  "updated_at": "2026-12-05T20:37:29.358091+00:00"
 }
