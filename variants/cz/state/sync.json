@@ -218069,13 +218069,6 @@
           "source_id": "29500998",
           "reason": "Source detail has no authenticated download link; source_id=29500998",
           "permanent": false,
-          "attempted_at": "2026-12-05T14:47:26.749521+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29500998",
-          "reason": "Source detail has no authenticated download link; source_id=29500998",
-          "permanent": false,
           "attempted_at": "2026-12-05T17:15:32.660279+00:00"
         },
         {
@@ -218084,6 +218077,13 @@
           "source_id": "29500998",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:49:24.022739+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29500998",
+          "reason": "Source detail has no authenticated download link; source_id=29500998",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:21:43.874678+00:00"
         }
       ],
       "last_plan": {
@@ -218093,7 +218093,7 @@
       },
       "source_repair_requested": {
         "source_id": "29500998",
-        "requested_at": "2026-12-05T17:15:32.660260+00:00"
+        "requested_at": "2026-12-05T22:21:43.874662+00:00"
       }
     },
     "32473": {
@@ -219037,7 +219037,7 @@
       "last_plan": {
         "source_id": "12999464",
         "display_name": "Jackass 3.5 SD CZ Dabing",
-        "planned_at": "2026-12-05T19:49:29.468794+00:00"
+        "planned_at": "2026-12-05T22:21:42.186507+00:00"
       },
       "source_repair_requested": {
         "source_id": "12999464",
@@ -236665,7 +236665,7 @@
       "last_plan": {
         "source_id": "30458552",
         "display_name": "Vampire Sisters 2: Bats in the Belly SD CZ Dabing",
-        "planned_at": "2026-12-05T22:21:34.531931+00:00"
+        "planned_at": "2026-12-05T22:21:41.206671+00:00"
       },
       "previous_target_id": "31308466",
       "prepared": {
@@ -236673,6 +236673,12 @@
         "size_bytes": 704137219,
         "prepared_at": "2026-11-23T22:23:53.806874+00:00",
         "relay_source_id": "30458552"
+      },
+      "claim": {
+        "worker_id": "c7c3114f78cd448e91c226062115f533-shard-0",
+        "claimed_at": "2026-12-05T22:21:43.136825+00:00",
+        "lease_expires_at": "2026-12-06T04:21:43.136825+00:00",
+        "run_id": "47553897356"
       }
     },
     "5351": {
@@ -423062,5 +423068,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:21:36.149150+00:00"
+  "updated_at": "2026-12-05T22:21:43.874684+00:00"
 }
