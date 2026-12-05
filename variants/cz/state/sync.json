@@ -237841,6 +237841,14 @@
           "target_video_id": "31311309",
           "permanent": false,
           "attempted_at": "2026-11-23T23:55:44.769786+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31561370",
+          "target_video_id": "31311309",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:31:40.721608+00:00"
         }
       ],
       "last_plan": {
@@ -237848,19 +237856,7 @@
         "display_name": "Just Super (Helt super) 720p CZ Dabing",
         "planned_at": "2026-12-05T22:31:19.565838+00:00"
       },
-      "previous_target_id": "31311309",
-      "prepared": {
-        "target_video_id": "31311309",
-        "size_bytes": 1698944806,
-        "prepared_at": "2026-11-23T23:53:41.231277+00:00",
-        "relay_source_id": "31561370"
-      },
-      "claim": {
-        "worker_id": "92e06a6fa62c42029733616389a275a3-shard-0",
-        "claimed_at": "2026-12-05T22:31:30.317791+00:00",
-        "lease_expires_at": "2026-12-06T04:31:30.317791+00:00",
-        "run_id": "47558688414"
-      }
+      "previous_target_id": "31311309"
     },
     "16714": {
       "attempts": []
@@ -423273,5 +423269,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:31:36.739063+00:00"
+  "updated_at": "2026-12-05T22:31:40.721631+00:00"
 }
