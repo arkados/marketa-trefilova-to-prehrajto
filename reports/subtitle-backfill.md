@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T20:22:44.109040+00:00
+Poslední aktualizace (UTC): 2026-12-05T20:22:48.373666+00:00
 
 Zkontrolováno videí: 783. Další stránka kontroly: 0.
 
@@ -138,7 +138,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 30. Důvo
 | [The Front Page 1080p CZ titulky](https://prehraj.to/the-front-page-1080p-cz-titulky-mkv/0642d8e3780cb6c5) (ID 31760016) | [Sdílej 29062353](https://sdilej.cz/29062353/na-titulni-strane-the-front-page-1974-hd-cz-en-dabing.mkv) | target_unavailable | 2026-12-05T19:11:01.536290+00:00 |
 | [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-12-05T20:22:21.610728+00:00 |
 | [The Godfather 1080p CZ Titulky](https://prehraj.to/the-godfather-cz-titulky-mp4/5a0860210a302e5d) (ID 30594653) | [Sdílej 32106032](https://sdilej.cz/32106032/kmotr-i-czdab-fullhd-the-godfather-i-krimi-usa-1972-audio-cz-en-tit.-cz-1080p-.mp4) | upload_unconfirmed | 2026-12-05T20:03:58.228320+00:00 |
-| [The Great Hack 1080p CZ titulky](https://prehraj.to/the-great-hack-1080p-cz-titulky-mkv/876cecaca50e47a3) (ID 30986211) | [Sdílej 35468703](https://sdilej.cz/35468703/the.great.hack.2019.1080p.nf.web-dl.ddp5.1.x264-ntg.mkv) | target_unavailable | 2026-12-05T19:02:48.087118+00:00 |
+| [The Great Hack 1080p CZ titulky](https://prehraj.to/the-great-hack-1080p-cz-titulky-mkv/876cecaca50e47a3) (ID 30986211) | [Sdílej 35468703](https://sdilej.cz/35468703/the.great.hack.2019.1080p.nf.web-dl.ddp5.1.x264-ntg.mkv) | target_unavailable | 2026-12-05T20:22:47.750622+00:00 |
 | [The Hour-Glass Sanatorium (The Hourglass Sanatorium) 720p CZ titulky](https://prehraj.to/the-hour-glass-sanatorium-the-hourglass-sanatorium-720p-cz-titulky-mkv/5be68f55d98f5244) (ID 31760833) | [Sdílej 35489595](https://sdilej.cz/35489595/sanatorium-pod-klepsydr-1973-720p-cz.tit.mkv) | target_unavailable | 2026-12-05T19:41:20.628269+00:00 |
 | [The Last Trapper SD CZ Titulky](https://prehraj.to/the-last-trapper-sd-cz-titulky-mkv/6a109cd9e4b3fb34) (ID 31014435) | [Sdílej 35402451](https://sdilej.cz/35402451/the-last-trapper-ac3-5-1-dvdrip-eng-2004.cz.sub.mkv) | source_unavailable | 2026-12-05T19:53:28.481290+00:00 |
 | [The Lord of the Rings: The Fellowship of the Ring 1080p CZ titulky](https://prehraj.to/the-lord-of-the-rings-the-fellowship-of-the-ring-cz-titulky-mkv/cb53362d96bdd8d4) (ID 30582771) | [Sdílej 26227362](https://sdilej.cz/26227362/the-lord-of-the-rings-the-fellowship-of-the-ring-2001-pan-prstenov-spolecenstvo-prstena-brip-cz-eng-titulky.mkv) | target_unavailable | 2026-12-05T20:03:35.594006+00:00 |
