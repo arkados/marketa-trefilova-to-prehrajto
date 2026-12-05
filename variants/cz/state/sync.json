@@ -239368,6 +239368,14 @@
           "target_video_id": "31312949",
           "permanent": false,
           "attempted_at": "2026-11-24T00:56:17.484648+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34668803",
+          "target_video_id": "31312949",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:56:03.958201+00:00"
         }
       ],
       "last_plan": {
@@ -239375,19 +239383,7 @@
         "display_name": "King Tweety 1080p CZ Dabing",
         "planned_at": "2026-12-05T22:55:48.726669+00:00"
       },
-      "previous_target_id": "31312949",
-      "prepared": {
-        "target_video_id": "31312949",
-        "size_bytes": 1650528568,
-        "prepared_at": "2026-11-24T00:54:10.119103+00:00",
-        "relay_source_id": "34668803"
-      },
-      "claim": {
-        "worker_id": "b3aa870d253642d58890a9d49e0aaeae-shard-0",
-        "claimed_at": "2026-12-05T22:55:57.502448+00:00",
-        "lease_expires_at": "2026-12-06T04:55:57.502448+00:00",
-        "run_id": "47558688414"
-      }
+      "previous_target_id": "31312949"
     },
     "10781": {
       "attempts": [
@@ -239425,7 +239421,7 @@
       "last_plan": {
         "source_id": "34658065",
         "display_name": "Master Z: The Ip Man Legacy (YeWenWaiChuan:ZhangTianZhi) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T00:55:24.083129+00:00"
+        "planned_at": "2026-12-05T22:56:00.893690+00:00"
       },
       "previous_target_id": "31312987",
       "prepared": {
@@ -239433,6 +239429,12 @@
         "size_bytes": 2157781510,
         "prepared_at": "2026-11-24T00:55:29.062801+00:00",
         "relay_source_id": "34658065"
+      },
+      "claim": {
+        "worker_id": "4cc8f45ab9154858be3740e7ea285e63-shard-0",
+        "claimed_at": "2026-12-05T22:56:03.454347+00:00",
+        "lease_expires_at": "2026-12-06T04:56:03.454347+00:00",
+        "run_id": "47558688414"
       }
     },
     "33978": {
@@ -291152,11 +291154,17 @@
       "last_plan": {
         "source_id": "35041561",
         "display_name": "Mortal Kombat II 4K CZ Dabing",
-        "planned_at": "2026-12-05T22:55:49.416882+00:00"
+        "planned_at": "2026-12-05T22:56:01.576357+00:00"
       },
       "source_repair_requested": {
         "source_id": "35041561",
         "requested_at": "2026-12-05T20:28:45.062578+00:00"
+      },
+      "claim": {
+        "worker_id": "1db6dd08411b4551b868286ab34eec91-shard-0",
+        "claimed_at": "2026-12-05T22:56:02.971357+00:00",
+        "lease_expires_at": "2026-12-06T04:56:02.971357+00:00",
+        "run_id": "47558688414"
       }
     },
     "8790": {
@@ -291232,7 +291240,7 @@
       "last_plan": {
         "source_id": "33809258",
         "display_name": "Dark Skies 1080p CZ Dabing",
-        "planned_at": "2026-12-05T20:29:08.559081+00:00"
+        "planned_at": "2026-12-05T22:56:02.008458+00:00"
       },
       "source_repair_requested": {
         "source_id": "33809258",
@@ -423518,5 +423526,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:55:57.502480+00:00"
+  "updated_at": "2026-12-05T22:56:03.958227+00:00"
 }
