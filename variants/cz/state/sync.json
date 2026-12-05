@@ -333880,13 +333880,6 @@
           "permanent": false,
           "source_id": "33746043",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-11-29T03:06:40.403940+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33746043",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T03:15:31.694972+00:00"
         },
         {
@@ -333895,18 +333888,19 @@
           "source_id": "33746043",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T13:11:58.412478+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33746043",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T15:51:01.937413+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33746043",
         "display_name": "Going Ape! 1080p CZ Dabing",
         "planned_at": "2026-12-05T15:49:24.200926+00:00"
-      },
-      "claim": {
-        "worker_id": "e4e906ebcf154e20a4910638831b2e4e-shard-0",
-        "claimed_at": "2026-12-05T15:49:28.310388+00:00",
-        "lease_expires_at": "2026-12-05T21:49:28.310388+00:00",
-        "run_id": "47530234919"
       }
     },
     "14216": {
@@ -344807,13 +344801,6 @@
           "source_id": "33884204",
           "reason": "Source detail has no authenticated download link; source_id=33884204",
           "permanent": false,
-          "attempted_at": "2026-11-29T13:23:55.638792+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33884204",
-          "reason": "Source detail has no authenticated download link; source_id=33884204",
-          "permanent": false,
           "attempted_at": "2026-12-05T03:19:33.593353+00:00"
         },
         {
@@ -344822,6 +344809,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33884204",
           "permanent": false,
           "attempted_at": "2026-12-05T13:13:13.084048+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33884204",
+          "reason": "Source detail has no authenticated download link; source_id=33884204",
+          "permanent": false,
+          "attempted_at": "2026-12-05T15:51:03.174925+00:00"
         }
       ],
       "last_plan": {
@@ -344831,13 +344825,7 @@
       },
       "source_repair_requested": {
         "source_id": "33884204",
-        "requested_at": "2026-12-05T13:13:13.084032+00:00"
-      },
-      "claim": {
-        "worker_id": "280e71e179b64653bf92ffca923bed88-shard-0",
-        "claimed_at": "2026-12-05T15:50:57.456617+00:00",
-        "lease_expires_at": "2026-12-05T21:50:57.456617+00:00",
-        "run_id": "47530234919"
+        "requested_at": "2026-12-05T15:51:03.174908+00:00"
       }
     },
     "33802": {
@@ -419581,5 +419569,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T15:50:57.965385+00:00"
+  "updated_at": "2026-12-05T15:51:03.174931+00:00"
 }
