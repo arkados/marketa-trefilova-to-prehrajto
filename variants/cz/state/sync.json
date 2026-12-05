@@ -226107,6 +226107,13 @@
           "target_video_id": "31282035",
           "permanent": false,
           "attempted_at": "2026-11-23T10:31:24.983363+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "25463862",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:58:51.640548+00:00"
         }
       ],
       "last_plan": {
@@ -226135,7 +226142,7 @@
       "last_plan": {
         "source_id": "28145946",
         "display_name": "U.S. Marshals 1080p CZ Dabing",
-        "planned_at": "2026-11-23T10:30:19.126725+00:00"
+        "planned_at": "2026-12-05T19:58:31.608640+00:00"
       },
       "previous_target_id": "31282120",
       "prepared": {
@@ -228348,11 +228355,17 @@
       "last_plan": {
         "source_id": "33639853",
         "display_name": "The Fate of the Furious 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:58:27.385299+00:00"
+        "planned_at": "2026-12-05T19:58:32.125315+00:00"
       },
       "source_repair_requested": {
         "source_id": "33639853",
         "requested_at": "2026-12-05T17:20:26.678989+00:00"
+      },
+      "claim": {
+        "worker_id": "fd79a19d29444280985e601ed33e9453-shard-0",
+        "claimed_at": "2026-12-05T19:58:33.034478+00:00",
+        "lease_expires_at": "2026-12-06T01:58:33.034478+00:00",
+        "run_id": "47553897356"
       }
     },
     "3853": {
@@ -421247,5 +421260,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:58:27.385313+00:00"
+  "updated_at": "2026-12-05T19:58:51.640564+00:00"
 }
