@@ -230644,6 +230644,14 @@
           "target_video_id": "31293539",
           "permanent": false,
           "attempted_at": "2026-11-23T17:10:08.856978+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "20615212",
+          "target_video_id": "31293539",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:24:54.161126+00:00"
         }
       ],
       "last_plan": {
@@ -230651,19 +230659,7 @@
         "display_name": "Living Out Loud 1080p CZ Dabing",
         "planned_at": "2026-12-05T21:24:35.644606+00:00"
       },
-      "previous_target_id": "31293539",
-      "prepared": {
-        "target_video_id": "31293539",
-        "size_bytes": 2845086884,
-        "prepared_at": "2026-11-23T17:02:51.565935+00:00",
-        "relay_source_id": "20615212"
-      },
-      "claim": {
-        "worker_id": "3c2df096eddb454a8cdfe6edb7087570-shard-0",
-        "claimed_at": "2026-12-05T21:24:48.452225+00:00",
-        "lease_expires_at": "2026-12-06T03:24:48.452225+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31293539"
     },
     "30036": {
       "attempts": []
@@ -422037,5 +422033,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:24:51.078648+00:00"
+  "updated_at": "2026-12-05T21:24:54.161137+00:00"
 }
