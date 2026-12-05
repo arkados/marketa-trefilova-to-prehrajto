@@ -228488,7 +228488,7 @@
       "last_plan": {
         "source_id": "34285051",
         "display_name": "Twister 4K CZ Dabing",
-        "planned_at": "2026-12-05T20:38:10.378579+00:00"
+        "planned_at": "2026-12-05T20:38:15.397618+00:00"
       },
       "previous_target_id": "31287418",
       "prepared": {
@@ -307874,13 +307874,6 @@
           "source_id": "30208756",
           "reason": "Source detail has no authenticated download link; source_id=30208756",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:54:52.633644+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30208756",
-          "reason": "Source detail has no authenticated download link; source_id=30208756",
-          "permanent": false,
           "attempted_at": "2026-12-05T15:31:15.973044+00:00"
         },
         {
@@ -307889,6 +307882,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30208756",
           "permanent": false,
           "attempted_at": "2026-12-05T17:56:26.594850+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30208756",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:38:30.405288+00:00"
         }
       ],
       "last_plan": {
@@ -307899,12 +307899,6 @@
       "source_repair_requested": {
         "source_id": "30208756",
         "requested_at": "2026-12-05T17:56:26.594833+00:00"
-      },
-      "claim": {
-        "worker_id": "7736aa01d5c84483aa185771ff9aef63-shard-0",
-        "claimed_at": "2026-12-05T20:38:09.887350+00:00",
-        "lease_expires_at": "2026-12-06T02:38:09.887350+00:00",
-        "run_id": "47553897356"
       }
     },
     "5358": {
@@ -308032,11 +308026,17 @@
       "last_plan": {
         "source_id": "32907703",
         "display_name": "The Conjuring: The Devil Made Me Do It 4K CZ Dabing",
-        "planned_at": "2026-12-05T20:38:10.892486+00:00"
+        "planned_at": "2026-12-05T20:38:15.908234+00:00"
       },
       "source_repair_requested": {
         "source_id": "32907703",
         "requested_at": "2026-12-05T17:56:58.957086+00:00"
+      },
+      "claim": {
+        "worker_id": "66e92f0b4701447bb9765d12103750ff-shard-0",
+        "claimed_at": "2026-12-05T20:38:16.756795+00:00",
+        "lease_expires_at": "2026-12-06T02:38:16.756795+00:00",
+        "run_id": "47553897356"
       }
     },
     "5703": {
@@ -421687,5 +421687,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:38:10.892501+00:00"
+  "updated_at": "2026-12-05T20:38:30.405306+00:00"
 }
