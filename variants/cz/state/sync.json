@@ -222239,7 +222239,7 @@
       "last_plan": {
         "source_id": "27724237",
         "display_name": "Bitconned 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:48:14.144139+00:00"
+        "planned_at": "2026-12-05T18:48:36.110454+00:00"
       },
       "previous_target_id": "31272387",
       "prepared": {
@@ -403876,13 +403876,6 @@
           "source_id": "33817577",
           "reason": "Source detail has no authenticated download link; source_id=33817577",
           "permanent": false,
-          "attempted_at": "2026-12-05T05:05:18.206556+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33817577",
-          "reason": "Source detail has no authenticated download link; source_id=33817577",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:36:51.898170+00:00"
         },
         {
@@ -403891,6 +403884,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33817577",
           "permanent": false,
           "attempted_at": "2026-12-05T16:15:58.333030+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33817577",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:48:36.587597+00:00"
         }
       ],
       "last_plan": {
@@ -403901,12 +403901,6 @@
       "source_repair_requested": {
         "source_id": "33817577",
         "requested_at": "2026-12-05T16:15:58.333015+00:00"
-      },
-      "claim": {
-        "worker_id": "9c8ecdc591434d22bee196d41c98bc46-shard-0",
-        "claimed_at": "2026-12-05T18:48:15.804715+00:00",
-        "lease_expires_at": "2026-12-06T00:48:15.804715+00:00",
-        "run_id": "47553897356"
       }
     },
     "26920": {
@@ -403971,7 +403965,7 @@
       "last_plan": {
         "source_id": "33993994",
         "display_name": "Thrash 4K CZ Dabing",
-        "planned_at": "2026-12-05T18:48:15.009241+00:00"
+        "planned_at": "2026-12-05T18:48:37.184982+00:00"
       },
       "source_repair_requested": {
         "source_id": "33993994",
@@ -420513,5 +420507,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:48:15.804745+00:00"
+  "updated_at": "2026-12-05T18:48:37.184998+00:00"
 }
