@@ -221931,7 +221931,7 @@
       "last_plan": {
         "source_id": "25891019",
         "display_name": "Phantasm 1080p CZ Dabing",
-        "planned_at": "2026-11-23T04:21:36.765507+00:00"
+        "planned_at": "2026-12-05T18:39:06.936608+00:00"
       },
       "previous_target_id": "31272048",
       "prepared": {
@@ -221939,6 +221939,12 @@
         "size_bytes": 4664361628,
         "prepared_at": "2026-11-23T04:21:41.648056+00:00",
         "relay_source_id": "25891019"
+      },
+      "claim": {
+        "worker_id": "fbb25f9198274397be9c7dfb0e5e94ea-shard-0",
+        "claimed_at": "2026-12-05T18:39:08.919900+00:00",
+        "lease_expires_at": "2026-12-06T00:39:08.919900+00:00",
+        "run_id": "47553897356"
       }
     },
     "4129": {
@@ -221985,6 +221991,13 @@
           "target_video_id": "31272072",
           "permanent": false,
           "attempted_at": "2026-11-23T04:25:19.530435+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "31982042",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:39:24.592485+00:00"
         }
       ],
       "last_plan": {
@@ -221998,12 +222011,6 @@
         "size_bytes": 1746501801,
         "prepared_at": "2026-11-23T04:22:11.553581+00:00",
         "relay_source_id": "31982042"
-      },
-      "claim": {
-        "worker_id": "cfb383dffe0d4a9eb986a64cc683068c-shard-0",
-        "claimed_at": "2026-12-05T18:39:03.919250+00:00",
-        "lease_expires_at": "2026-12-06T00:39:03.919250+00:00",
-        "run_id": "47553897356"
       }
     },
     "34574": {
@@ -383497,7 +383504,13 @@
       "last_plan": {
         "source_id": "27911680",
         "display_name": "Babylon A.D. 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:09:32.176710+00:00"
+        "planned_at": "2026-12-05T18:39:07.842631+00:00"
+      },
+      "claim": {
+        "worker_id": "1d7b7a2b7ed94bc4893792d4f7252bdb-shard-0",
+        "claimed_at": "2026-12-05T18:39:08.518533+00:00",
+        "lease_expires_at": "2026-12-06T00:39:08.518533+00:00",
+        "run_id": "47553897356"
       }
     },
     "10100": {
@@ -390765,7 +390778,7 @@
       "last_plan": {
         "source_id": "33837245",
         "display_name": "Beneath Still Waters 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:38:59.689758+00:00"
+        "planned_at": "2026-12-05T18:39:07.441376+00:00"
       },
       "source_repair_requested": {
         "source_id": "33837245",
@@ -420464,5 +420477,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:39:03.919290+00:00"
+  "updated_at": "2026-12-05T18:39:24.592502+00:00"
 }
