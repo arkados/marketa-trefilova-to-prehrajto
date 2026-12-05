@@ -10073,13 +10073,6 @@
           "source_id": "19346570",
           "target_video_id": "30715404",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:32:00.315386+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "19346570",
-          "target_video_id": "30715404",
-          "permanent": false,
           "attempted_at": "2026-12-05T20:02:33.831800+00:00"
         },
         {
@@ -10088,6 +10081,13 @@
           "source_id": "19346570",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:33:25.671830+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "19346570",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:42:29.658615+00:00"
         }
       ],
       "last_plan": {
@@ -10101,12 +10101,6 @@
         "size_bytes": 6200000000,
         "prepared_at": "2026-11-02T03:41:03.364348+00:00",
         "relay_source_id": "19346570"
-      },
-      "claim": {
-        "worker_id": "297b7126e73f4988bc02ec0ac779c38f-shard-0",
-        "claimed_at": "2026-12-05T20:42:09.334410+00:00",
-        "lease_expires_at": "2026-12-06T02:42:09.334410+00:00",
-        "run_id": "47553897356"
       }
     },
     "944": {
@@ -22321,7 +22315,7 @@
       "last_plan": {
         "source_id": "7004752",
         "display_name": "I Am Bolt SD CZ titulky",
-        "planned_at": "2026-12-05T20:12:04.526925+00:00"
+        "planned_at": "2026-12-05T20:42:12.349928+00:00"
       },
       "previous_target_id": "30984744",
       "prepared": {
@@ -22329,6 +22323,12 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-10T17:31:13.062687+00:00",
         "relay_source_id": "7004752"
+      },
+      "claim": {
+        "worker_id": "1277bd06e55f4f90b55ebcd3041c463d-shard-0",
+        "claimed_at": "2026-12-05T20:42:13.127839+00:00",
+        "lease_expires_at": "2026-12-06T02:42:13.127839+00:00",
+        "run_id": "47553897356"
       }
     },
     "22652": {
@@ -101196,5 +101196,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:42:09.334434+00:00"
+  "updated_at": "2026-12-05T20:42:29.658633+00:00"
 }
