@@ -94442,13 +94442,6 @@
     "22133": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "28375423",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:44:03.254011+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "28375423",
           "reason": "Source detail has no authenticated download link; source_id=28375423",
@@ -94461,16 +94454,23 @@
           "reason": "Source detail has no authenticated download link; source_id=28375423",
           "permanent": false,
           "attempted_at": "2026-12-05T14:09:23.001717+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28375423",
+          "reason": "Source detail has no authenticated download link; source_id=28375423",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:51:27.583142+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28375423",
         "display_name": "Breezy SD CZ Dabing",
-        "planned_at": "2026-12-05T16:51:14.276555+00:00"
+        "planned_at": "2026-12-05T16:51:23.059696+00:00"
       },
       "source_repair_requested": {
         "source_id": "28375423",
-        "requested_at": "2026-12-05T14:09:23.001697+00:00"
+        "requested_at": "2026-12-05T16:51:27.583128+00:00"
       }
     },
     "22349": {
@@ -122509,7 +122509,7 @@
       "last_plan": {
         "source_id": "33709201",
         "display_name": "Ohnivé zeny (Ohnivé ženy) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:51:18.408598+00:00"
+        "planned_at": "2026-12-05T16:51:21.952452+00:00"
       },
       "previous_target_id": "30983937",
       "prepared": {
@@ -419615,5 +419615,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:51:18.394082+00:00"
+  "updated_at": "2026-12-05T16:51:27.583148+00:00"
 }
