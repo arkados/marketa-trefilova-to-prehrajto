@@ -226201,6 +226201,13 @@
           "target_video_id": "31282150",
           "permanent": false,
           "attempted_at": "2026-11-23T10:37:36.405709+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28383751",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:00:18.757685+00:00"
         }
       ],
       "last_plan": {
@@ -226297,7 +226304,7 @@
       "last_plan": {
         "source_id": "27784794",
         "display_name": "Maleficent: Mistress of Evil 1080p CZ Dabing",
-        "planned_at": "2026-11-23T10:37:48.972757+00:00"
+        "planned_at": "2026-12-05T19:59:58.723226+00:00"
       },
       "previous_target_id": "31282251",
       "prepared": {
@@ -228693,11 +228700,17 @@
       "last_plan": {
         "source_id": "33821092",
         "display_name": "The Bourne Legacy 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:59:54.727753+00:00"
+        "planned_at": "2026-12-05T19:59:59.222200+00:00"
       },
       "source_repair_requested": {
         "source_id": "33821092",
         "requested_at": "2026-12-05T17:21:20.706364+00:00"
+      },
+      "claim": {
+        "worker_id": "fa26bb09604342cba50e98c598c92be9-shard-0",
+        "claimed_at": "2026-12-05T19:59:59.938310+00:00",
+        "lease_expires_at": "2026-12-06T01:59:59.938310+00:00",
+        "run_id": "47553897356"
       }
     },
     "28633": {
@@ -421268,5 +421281,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:59:54.727766+00:00"
+  "updated_at": "2026-12-05T20:00:18.757703+00:00"
 }
