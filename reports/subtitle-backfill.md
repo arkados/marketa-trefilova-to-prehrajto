@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T15:06:57.136636+00:00
+Poslední aktualizace (UTC): 2026-12-05T15:07:08.818672+00:00
 
 Zkontrolováno videí: 781. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 618, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 9, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 75, `upload_unconfirmed`: 9
+Stavy: `already_has_czech`: 619, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 8, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 75, `upload_unconfirmed`: 9
 
 ## Poslední dávka
 
@@ -155,7 +155,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 90. Důvo
 | [V for Vendetta 4K CZ Titulky](https://prehraj.to/v-for-vendetta-4k-cz-titulky-mkv/2f60c4c7b2427a19) (ID 30613867) | [Sdílej 32858384](https://sdilej.cz/32858384/v-jako-vendeta-v-for-vendetta-2005-2160p-hdr-cz-dabing-en-truehd-atmos.mkv) | target_unavailable | 2026-12-04T20:11:58.740025+00:00 |
 | [Volhynia (Wołyń) 720p CZ titulky](https://prehraj.to/volhynia-wolyn-720p-cz-titulky-mkv/a7372a0be8306f2c) (ID 30745166) | [Sdílej 13881903](https://sdilej.cz/13881903/volyn-2016-polsky-cz-tit.mkv) | target_unavailable | 2026-12-04T20:04:03.139016+00:00 |
 | [When Evil Lurks (Cuando acecha la maldad) 1080p CZ Titulky](https://prehraj.to/when-evil-lurks-cuando-acecha-la-maldad-1080p-cz-titulky-mkv/ed964c363b3daa75) (ID 31007827) | [Sdílej 27144377](https://sdilej.cz/27144377/when-evil-lurks-webrip-es-titulky-cz-2023.mkv) | target_unavailable | 2026-12-04T20:32:05.618932+00:00 |
-| [Wisdom of Happiness 1080p CZ Titulky](https://prehraj.to/wisdom-of-happiness-1080p-cz-titulky-mkv/03c6d43c9cceda93) (ID 31029095) | [Sdílej 34455088](https://sdilej.cz/34455088/wisdom-of-happiness-2024-1080p-cz.tit.mkv) | source_unavailable | 2026-12-04T19:55:52.221467+00:00 |
 | [Your Name (Kimi no na wa.) 1080p CZ Titulky](https://prehraj.to/your-name-kimi-no-na-wa-cz-titulky-mkv/5008a4b452be6fa9) (ID 30595306) | [Sdílej 35309289](https://sdilej.cz/35309289/kimi.no.na.wa.2016.cz.titulky.mkv) | upload_unconfirmed | 2026-12-04T20:02:47.797275+00:00 |
 | [Zítra to roztočíme, drahoušku…! 1080p CZ Titulky](https://prehraj.to/zitra-to-roztocime-drahousku-1080p-cz-titulky-mkv/fe0703727ec748f9) (ID 31035642) | [Sdílej 32837775](https://sdilej.cz/32837775/zitra-to-roztocime-drahousku-1976.mkv) | source_unavailable | 2026-12-04T19:56:17.646943+00:00 |
 
