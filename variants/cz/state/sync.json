@@ -1139,7 +1139,7 @@
       "last_plan": {
         "source_id": "33238710",
         "display_name": "The Prestige 4K CZ Dabing",
-        "planned_at": "2026-11-22T23:32:06.125907+00:00"
+        "planned_at": "2026-12-05T14:56:33.930376+00:00"
       },
       "previous_target_id": "30577961",
       "prepared": {
@@ -118948,13 +118948,6 @@
           "source_id": "24370736",
           "target_video_id": "30983666",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:07:40.255495+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "24370736",
-          "target_video_id": "30983666",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:47:49.602022+00:00"
         },
         {
@@ -118963,6 +118956,13 @@
           "target_video_id": "30983666",
           "permanent": false,
           "attempted_at": "2026-11-22T23:32:03.758865+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "24370736",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:56:34.718983+00:00"
         }
       ],
       "last_plan": {
@@ -118976,12 +118976,6 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-10T14:30:29.974007+00:00",
         "relay_source_id": "24370736"
-      },
-      "claim": {
-        "worker_id": "3dee203f0ce94d03846c0bb9b4a2514a-shard-0",
-        "claimed_at": "2026-12-05T14:56:14.087865+00:00",
-        "lease_expires_at": "2026-12-05T20:56:14.087865+00:00",
-        "run_id": "47530234919"
       }
     },
     "24062": {
@@ -230531,13 +230525,6 @@
           "permanent": false,
           "source_id": "31604890",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-11-23T19:33:20.259963+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "31604890",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T01:47:50.351933+00:00"
         },
         {
@@ -230546,18 +230533,19 @@
           "source_id": "31604890",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T12:25:39.002268+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "31604890",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:56:34.328046+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31604890",
         "display_name": "Bandolero! 1080p CZ Dabing",
         "planned_at": "2026-12-05T14:56:12.891298+00:00"
-      },
-      "claim": {
-        "worker_id": "91b36498f47f4187b948c870b7970533-shard-0",
-        "claimed_at": "2026-12-05T14:56:13.698151+00:00",
-        "lease_expires_at": "2026-12-05T20:56:13.698151+00:00",
-        "run_id": "47530234919"
       }
     },
     "4180": {
@@ -233365,7 +233353,7 @@
       "last_plan": {
         "source_id": "29565244",
         "display_name": "When in Rome (Rom) (2024) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T14:56:12.485773+00:00"
+        "planned_at": "2026-12-05T14:56:35.276727+00:00"
       },
       "source_repair_requested": {
         "source_id": "29565244",
@@ -419575,5 +419563,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:56:14.087886+00:00"
+  "updated_at": "2026-12-05T14:56:35.276742+00:00"
 }
