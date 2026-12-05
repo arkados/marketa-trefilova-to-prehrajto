@@ -221092,6 +221092,14 @@
           "target_video_id": "31270760",
           "permanent": false,
           "attempted_at": "2026-11-23T03:35:09.641558+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30116895",
+          "target_video_id": "31270760",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T18:30:07.187067+00:00"
         }
       ],
       "last_plan": {
@@ -221099,19 +221107,7 @@
         "display_name": "Alibi.com 2 1080p CZ Dabing",
         "planned_at": "2026-12-05T18:29:50.341405+00:00"
       },
-      "previous_target_id": "31270760",
-      "prepared": {
-        "target_video_id": "31270760",
-        "size_bytes": 2028161972,
-        "prepared_at": "2026-11-23T03:31:15.477529+00:00",
-        "relay_source_id": "30116895"
-      },
-      "claim": {
-        "worker_id": "c7c3fb25784b490fa86eb8b68cd4ef8d-shard-0",
-        "claimed_at": "2026-12-05T18:29:59.056734+00:00",
-        "lease_expires_at": "2026-12-06T00:29:59.056734+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31270760"
     },
     "26413": {
       "attempts": []
@@ -221132,7 +221128,7 @@
       "last_plan": {
         "source_id": "34685765",
         "display_name": "Grounded for Christmas 1080p CZ Dabing",
-        "planned_at": "2026-11-23T03:31:23.183918+00:00"
+        "planned_at": "2026-12-05T18:30:04.022244+00:00"
       },
       "previous_target_id": "31270763",
       "prepared": {
@@ -221140,6 +221136,12 @@
         "size_bytes": 1977122027,
         "prepared_at": "2026-11-23T03:31:27.919689+00:00",
         "relay_source_id": "34685765"
+      },
+      "claim": {
+        "worker_id": "6fe8e5cdfda349928b3b87f3541cbe6d-shard-0",
+        "claimed_at": "2026-12-05T18:30:06.660240+00:00",
+        "lease_expires_at": "2026-12-06T00:30:06.660240+00:00",
+        "run_id": "47553897356"
       }
     },
     "35756": {
@@ -369634,11 +369636,17 @@
       "last_plan": {
         "source_id": "34915250",
         "display_name": "Alex & Emma 720p CZ Dabing",
-        "planned_at": "2026-12-05T18:29:51.033824+00:00"
+        "planned_at": "2026-12-05T18:30:04.678436+00:00"
       },
       "source_repair_requested": {
         "source_id": "34915250",
         "requested_at": "2026-12-05T16:01:23.713919+00:00"
+      },
+      "claim": {
+        "worker_id": "4faed2d2c0d643f09b007179bf953a99-shard-0",
+        "claimed_at": "2026-12-05T18:30:06.239422+00:00",
+        "lease_expires_at": "2026-12-06T00:30:06.239422+00:00",
+        "run_id": "47553897356"
       }
     },
     "24223": {
@@ -370672,7 +370680,7 @@
       "last_plan": {
         "source_id": "35055594",
         "display_name": "The Skulls 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:01:42.072907+00:00"
+        "planned_at": "2026-12-05T18:30:05.190400+00:00"
       },
       "source_repair_requested": {
         "source_id": "35055594",
@@ -420316,5 +420324,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:29:59.056764+00:00"
+  "updated_at": "2026-12-05T18:30:07.187086+00:00"
 }
