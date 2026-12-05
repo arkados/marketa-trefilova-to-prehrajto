@@ -94414,13 +94414,6 @@
     "22133": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "28375423",
-          "reason": "Source detail has no authenticated download link; source_id=28375423",
-          "permanent": false,
-          "attempted_at": "2026-11-08T19:13:01.082776+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "28375423",
@@ -94433,6 +94426,13 @@
           "reason": "Source detail has no authenticated download link; source_id=28375423",
           "permanent": false,
           "attempted_at": "2026-12-05T10:57:09.000294+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28375423",
+          "reason": "Source detail has no authenticated download link; source_id=28375423",
+          "permanent": false,
+          "attempted_at": "2026-12-05T14:09:23.001717+00:00"
         }
       ],
       "last_plan": {
@@ -94442,13 +94442,7 @@
       },
       "source_repair_requested": {
         "source_id": "28375423",
-        "requested_at": "2026-12-05T10:57:09.000273+00:00"
-      },
-      "claim": {
-        "worker_id": "8d83f3417c5b469897a94eb3ac257aa4-shard-0",
-        "claimed_at": "2026-12-05T14:09:16.530922+00:00",
-        "lease_expires_at": "2026-12-05T20:09:16.530922+00:00",
-        "run_id": "47507863829"
+        "requested_at": "2026-12-05T14:09:23.001697+00:00"
       }
     },
     "22349": {
@@ -176520,7 +176514,7 @@
       "last_plan": {
         "source_id": "18796618",
         "display_name": "Fort Apache, The Bronx SD CZ Dabing",
-        "planned_at": "2026-12-05T14:09:15.231000+00:00"
+        "planned_at": "2026-12-05T14:09:22.602178+00:00"
       },
       "previous_target_id": "31108850",
       "prepared": {
@@ -419587,5 +419581,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:09:17.769034+00:00"
+  "updated_at": "2026-12-05T14:09:23.001724+00:00"
 }
