@@ -710,7 +710,7 @@ Attach subtitles only after target processing has finished.
 | Straight Up 1080p CZ titulky | 31024574 | https://sdilej.cz/14062612/straight.up.2019.1080p.webrip.x264.cz.tit.mkv | Complete: Czech subtitles verified |
 | René 1080p CZ titulky | 31025310 | https://sdilej.cz/30660141/puls-3-invaze-hraji-rider-strong-brittany-renee-finamore-2008-cz-dab-leg.mkv | Complete: Czech subtitles verified |
 | The Murderer Hides His Face (Vrah skrývá tvář) 1080p CZ titulky | 31026251 | https://sdilej.cz/35079047/vrah-skryva-tvar-1966-hd.mkv | Complete: Czech subtitles verified |
-| Wisdom of Happiness 1080p CZ Titulky | 31029095 | https://sdilej.cz/34455088/wisdom-of-happiness-2024-1080p-cz.tit.mkv | Extract Czech track from exact source after processing |
+| Wisdom of Happiness 1080p CZ titulky | 31029095 | https://sdilej.cz/34455088/wisdom-of-happiness-2024-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
 | We Have Never Been Modern (Úsvit) 1080p CZ titulky | 31029502 | https://sdilej.cz/27577780/we-have-never-been-modern-webrip-cz-2023-1080p.mkv | Complete: Czech subtitles verified |
 | The Disappearance of Josef Mengele (Das Verschwinden des Josef Mengele) 1080p CZ titulky | 31030581 | https://sdilej.cz/34039821/zmizeni-josefa-menegeleho-das-verschwinden-des-josef-mengele-2025-cz-titulky.mkv | Complete: Czech subtitles verified |
 | Zítra to roztočíme, drahoušku…! 1080p CZ Titulky | 31035642 | https://sdilej.cz/32837775/zitra-to-roztocime-drahousku-1976.mkv | Extract Czech track from exact source after processing |
