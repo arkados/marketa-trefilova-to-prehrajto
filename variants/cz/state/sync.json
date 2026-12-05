@@ -94153,13 +94153,6 @@
     "16814": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30147811",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:43:29.376547+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "30147811",
           "reason": "Source detail has no authenticated download link; source_id=30147811",
@@ -94172,16 +94165,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30147811",
           "permanent": false,
           "attempted_at": "2026-12-05T14:09:10.835297+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30147811",
+          "reason": "Source detail has no authenticated download link; source_id=30147811",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:51:07.573505+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30147811",
         "display_name": "Liberation: The Last Assault (Osvobozhdenie 5: Posledniy shturm) 720p CZ Dabing",
-        "planned_at": "2026-12-05T16:50:53.295525+00:00"
+        "planned_at": "2026-12-05T16:51:03.188142+00:00"
       },
       "source_repair_requested": {
         "source_id": "30147811",
-        "requested_at": "2026-12-05T14:09:10.835276+00:00"
+        "requested_at": "2026-12-05T16:51:07.573490+00:00"
       }
     },
     "15383": {
@@ -149181,7 +149181,7 @@
       "last_plan": {
         "source_id": "35211860",
         "display_name": "The Little King Macius (Little King Macius) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:51:14.286483+00:00"
+        "planned_at": "2026-12-05T16:51:02.365419+00:00"
       },
       "previous_target_id": "30987913",
       "prepared": {
@@ -419615,5 +419615,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:50:58.573813+00:00"
+  "updated_at": "2026-12-05T16:51:07.573511+00:00"
 }
