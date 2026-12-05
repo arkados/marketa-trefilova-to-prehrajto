@@ -120275,6 +120275,12 @@
       "source_repair_requested": {
         "source_id": "31983154",
         "requested_at": "2026-12-05T19:27:57.011162+00:00"
+      },
+      "claim": {
+        "worker_id": "1b7db8e95f7f443fad74ab9f14798bac-shard-0",
+        "claimed_at": "2026-12-05T22:03:45.363174+00:00",
+        "lease_expires_at": "2026-12-06T04:03:45.363174+00:00",
+        "run_id": "47553897356"
       }
     },
     "13032": {
@@ -123257,7 +123263,7 @@
       "last_plan": {
         "source_id": "27019498",
         "display_name": "The Proposal (2009) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:03:41.215178+00:00"
+        "planned_at": "2026-12-05T22:03:46.759613+00:00"
       },
       "source_repair_requested": {
         "source_id": "27019498",
@@ -235259,17 +235265,23 @@
           "attempted_at": "2026-11-23T20:52:55.886577+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33746570",
-        "display_name": "American Flyers 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:03:40.315441+00:00"
-      },
       "previous_target_id": "31305843",
-      "prepared": {
+      "upload": {
         "target_video_id": "31305843",
-        "size_bytes": 2802789180,
-        "prepared_at": "2026-11-23T20:48:35.116927+00:00",
-        "relay_source_id": "33746570"
+        "display_name": "American Flyers 1080p CZ Dabing",
+        "source_id": "33746570",
+        "source_url": "https://sdilej.cz/33746570/vitezove-1985-1080p-cz.mp4",
+        "source_filename": "Vítězové (1985) 1080p, cz.mp4",
+        "size_bytes": 2800000000,
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9744765758514404,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/american-flyers-1080p-cz-dabing-mp4/b65cd9b8b4d337cc",
+        "uploaded_at": "2026-12-05T22:03:47.991990+00:00"
       }
     },
     "32745": {
@@ -235291,7 +235303,7 @@
       "last_plan": {
         "source_id": "34022748",
         "display_name": "Taxi, Roulotte et Corrida 1080p CZ Dabing",
-        "planned_at": "2026-11-23T20:52:25.637669+00:00"
+        "planned_at": "2026-12-05T22:03:46.241277+00:00"
       },
       "previous_target_id": "31305973",
       "prepared": {
@@ -235299,6 +235311,12 @@
         "size_bytes": 1569636927,
         "prepared_at": "2026-11-23T20:52:29.849768+00:00",
         "relay_source_id": "34022748"
+      },
+      "claim": {
+        "worker_id": "9cd1d3554d8c4ed18adcdb9c5983bd47-shard-0",
+        "claimed_at": "2026-12-05T22:03:47.583888+00:00",
+        "lease_expires_at": "2026-12-06T04:03:47.583888+00:00",
+        "run_id": "47553897356"
       }
     },
     "15822": {
@@ -422810,5 +422828,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:03:41.215191+00:00"
+  "updated_at": "2026-12-05T22:03:47.992009+00:00"
 }
