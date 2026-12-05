@@ -105891,11 +105891,17 @@
       "last_plan": {
         "source_id": "33847432",
         "display_name": "My Sunshine 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:25:17.548872+00:00"
+        "planned_at": "2026-12-05T19:25:22.544782+00:00"
       },
       "source_repair_requested": {
         "source_id": "33847432",
         "requested_at": "2026-12-05T16:52:42.087718+00:00"
+      },
+      "claim": {
+        "worker_id": "c4d8bf78df5649c0aabe6acee1a8ac06-shard-0",
+        "claimed_at": "2026-12-05T19:25:23.275742+00:00",
+        "lease_expires_at": "2026-12-06T01:25:23.275742+00:00",
+        "run_id": "47553897356"
       }
     },
     "21386": {
@@ -224200,6 +224206,13 @@
           "target_video_id": "31275493",
           "permanent": false,
           "attempted_at": "2026-11-23T06:37:49.685096+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34199084",
+          "target_video_id": "31275493",
+          "permanent": false,
+          "attempted_at": "2026-12-05T19:25:24.447894+00:00"
         }
       ],
       "last_plan": {
@@ -224210,7 +224223,7 @@
       "previous_target_id": "31275493",
       "prepared": {
         "target_video_id": "31275493",
-        "size_bytes": 0,
+        "size_bytes": 2500000000,
         "prepared_at": "2026-11-23T06:37:44.371642+00:00",
         "relay_source_id": "34199084"
       }
@@ -224228,7 +224241,7 @@
       "last_plan": {
         "source_id": "32969515",
         "display_name": "Far and Away 4K CZ Dabing",
-        "planned_at": "2026-11-23T06:37:57.868534+00:00"
+        "planned_at": "2026-12-05T19:25:22.028483+00:00"
       },
       "previous_target_id": "31275494",
       "prepared": {
@@ -420882,5 +420895,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:25:17.548885+00:00"
+  "updated_at": "2026-12-05T19:25:24.447910+00:00"
 }
