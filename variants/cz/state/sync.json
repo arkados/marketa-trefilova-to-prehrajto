@@ -75320,6 +75320,12 @@
       "source_repair_requested": {
         "source_id": "30766872",
         "requested_at": "2026-12-05T19:17:57.845098+00:00"
+      },
+      "claim": {
+        "worker_id": "404bce60e3724fa286c93f1beee065f6-shard-0",
+        "claimed_at": "2026-12-05T21:54:25.178962+00:00",
+        "lease_expires_at": "2026-12-06T03:54:25.178962+00:00",
+        "run_id": "47553897356"
       }
     },
     "30026": {
@@ -75413,7 +75419,7 @@
       "last_plan": {
         "source_id": "34856730",
         "display_name": "Jak dostat tatínka do polepšovny 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:54:21.367055+00:00"
+        "planned_at": "2026-12-05T21:54:26.661329+00:00"
       },
       "source_repair_requested": {
         "source_id": "34856730",
@@ -233833,17 +233839,23 @@
           "attempted_at": "2026-11-23T19:50:23.124721+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30307234",
-        "display_name": "Lucky Winners (Heureux Gagnants) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:54:20.467139+00:00"
-      },
       "previous_target_id": "31298622",
-      "prepared": {
+      "upload": {
         "target_video_id": "31298622",
-        "size_bytes": 3733903538,
-        "prepared_at": "2026-11-23T19:45:51.029798+00:00",
-        "relay_source_id": "30307234"
+        "display_name": "Lucky Winners (Heureux Gagnants) 1080p CZ Dabing",
+        "source_id": "30307234",
+        "source_url": "https://sdilej.cz/30307234/mame-prachy-2024-cz-dab.mkv",
+        "source_filename": "Máme prachy! 2024 CZ-Dab.mkv",
+        "size_bytes": 3700000000,
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9671388864517212,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/lucky-winners-heureux-gagnants-1080p-cz-dabing-mkv/18fb14e6f5beb4b4",
+        "uploaded_at": "2026-12-05T21:54:27.348071+00:00"
       }
     },
     "35442": {
@@ -233897,7 +233909,7 @@
       "last_plan": {
         "source_id": "34710571",
         "display_name": "Breaking Walls 1080p CZ Dabing",
-        "planned_at": "2026-11-23T19:47:30.062841+00:00"
+        "planned_at": "2026-12-05T21:54:26.055031+00:00"
       },
       "previous_target_id": "31298662",
       "prepared": {
@@ -422576,5 +422588,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:54:21.367068+00:00"
+  "updated_at": "2026-12-05T21:54:27.348088+00:00"
 }
