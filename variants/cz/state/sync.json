@@ -129037,6 +129037,12 @@
       "source_repair_requested": {
         "source_id": "34883792",
         "requested_at": "2026-12-05T12:02:42.283983+00:00"
+      },
+      "claim": {
+        "worker_id": "4ed2145e9f4c4d2bb6c6b5ccb31e16bc-shard-0",
+        "claimed_at": "2026-12-05T14:31:31.780650+00:00",
+        "lease_expires_at": "2026-12-05T20:31:31.780650+00:00",
+        "run_id": "47530234919"
       }
     },
     "2780": {
@@ -129907,7 +129913,7 @@
       "last_plan": {
         "source_id": "31541828",
         "display_name": "Middle Men 1080p CZ Dabing",
-        "planned_at": "2026-12-05T12:02:50.734992+00:00"
+        "planned_at": "2026-12-05T14:31:33.422598+00:00"
       },
       "source_repair_requested": {
         "source_id": "31541828",
@@ -131097,13 +131103,6 @@
           "source_id": "8744723",
           "target_video_id": "30985052",
           "permanent": false,
-          "attempted_at": "2026-11-22T15:18:14.409437+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "8744723",
-          "target_video_id": "30985052",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:42:11.877570+00:00"
         },
         {
@@ -131112,6 +131111,13 @@
           "target_video_id": "30985052",
           "permanent": false,
           "attempted_at": "2026-11-22T23:26:54.378176+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "8744723",
+          "target_video_id": "30985052",
+          "permanent": false,
+          "attempted_at": "2026-12-05T14:31:32.867195+00:00"
         }
       ],
       "last_plan": {
@@ -131125,12 +131131,6 @@
         "size_bytes": 907900000,
         "prepared_at": "2026-11-10T18:40:59.151966+00:00",
         "relay_source_id": "8744723"
-      },
-      "claim": {
-        "worker_id": "80c0db2a6629435990b702f4a670e725-shard-0",
-        "claimed_at": "2026-12-05T14:31:26.212069+00:00",
-        "lease_expires_at": "2026-12-05T20:31:26.212069+00:00",
-        "run_id": "47530234919"
       }
     },
     "23142": {
@@ -144041,7 +144041,7 @@
       "last_plan": {
         "source_id": "24359415",
         "display_name": "The Virgin (Panna) SD CZ Dabing",
-        "planned_at": "2026-12-05T14:31:27.401838+00:00"
+        "planned_at": "2026-12-05T14:31:32.337977+00:00"
       },
       "previous_target_id": "30987345",
       "prepared": {
@@ -419557,5 +419557,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:31:27.967338+00:00"
+  "updated_at": "2026-12-05T14:31:33.422611+00:00"
 }
