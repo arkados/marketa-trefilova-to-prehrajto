@@ -222264,6 +222264,13 @@
           "target_video_id": "31272482",
           "permanent": false,
           "attempted_at": "2026-11-23T04:43:16.898162+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "35184210",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:53:45.848334+00:00"
         }
       ],
       "last_plan": {
@@ -222277,12 +222284,6 @@
         "size_bytes": 2231695142,
         "prepared_at": "2026-11-23T04:37:08.209028+00:00",
         "relay_source_id": "35184210"
-      },
-      "claim": {
-        "worker_id": "389c484e4f1545e3b8477ade71eb97c8-shard-0",
-        "claimed_at": "2026-12-05T18:53:25.297313+00:00",
-        "lease_expires_at": "2026-12-06T00:53:25.297313+00:00",
-        "run_id": "47553897356"
       }
     },
     "3847": {
@@ -406839,13 +406840,6 @@
           "permanent": false,
           "source_id": "31181513",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T05:07:59.042190+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "31181513",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T13:40:22.393454+00:00"
         },
         {
@@ -406854,18 +406848,19 @@
           "source_id": "31181513",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T16:19:48.108357+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "31181513",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:53:45.447236+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31181513",
         "display_name": "Nick Fury: Agent of S.H.I.E.L.D. SD CZ Dabing",
         "planned_at": "2026-12-05T18:53:21.521318+00:00"
-      },
-      "claim": {
-        "worker_id": "01f659802a8848bc8c36933ce74a5b3a-shard-0",
-        "claimed_at": "2026-12-05T18:53:24.934923+00:00",
-        "lease_expires_at": "2026-12-06T00:53:24.934923+00:00",
-        "run_id": "47553897356"
       }
     },
     "28279": {
@@ -420533,5 +420528,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:53:25.297337+00:00"
+  "updated_at": "2026-12-05T18:53:45.848357+00:00"
 }
