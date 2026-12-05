@@ -17482,6 +17482,12 @@
       "source_repair_requested": {
         "source_id": "34836355",
         "requested_at": "2026-12-05T13:48:29.306502+00:00"
+      },
+      "claim": {
+        "worker_id": "117af8de54144c75b61a0804d413c360-shard-0",
+        "claimed_at": "2026-12-05T16:27:12.940271+00:00",
+        "lease_expires_at": "2026-12-05T22:27:12.940271+00:00",
+        "run_id": "47530234919"
       }
     },
     "634": {
@@ -18008,7 +18014,7 @@
       "last_plan": {
         "source_id": "32998783",
         "display_name": "The Theory of Everything 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:27:08.442561+00:00"
+        "planned_at": "2026-12-05T16:27:15.008537+00:00"
       },
       "source_repair_requested": {
         "source_id": "32998783",
@@ -127638,13 +127644,6 @@
           "source_id": "33856555",
           "target_video_id": "30984811",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:23:29.364084+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33856555",
-          "target_video_id": "30984811",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:08:12.555285+00:00"
         },
         {
@@ -127653,6 +127652,13 @@
           "target_video_id": "30984811",
           "permanent": false,
           "attempted_at": "2026-11-22T23:50:05.763343+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33856555",
+          "target_video_id": "30984811",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:27:16.610176+00:00"
         }
       ],
       "last_plan": {
@@ -152803,7 +152809,7 @@
       "last_plan": {
         "source_id": "28465128",
         "display_name": "The Miracle of Berlin (Das Wunder von Berlin) SD CZ Dabing",
-        "planned_at": "2026-11-22T23:50:04.287315+00:00"
+        "planned_at": "2026-12-05T16:27:14.314186+00:00"
       },
       "previous_target_id": "30988535",
       "prepared": {
@@ -152811,6 +152817,12 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-11T08:39:32.865853+00:00",
         "relay_source_id": "28465128"
+      },
+      "claim": {
+        "worker_id": "adc18f1bb193494f8d080bdbe670c606-shard-0",
+        "claimed_at": "2026-12-05T16:27:16.148987+00:00",
+        "lease_expires_at": "2026-12-05T22:27:16.148987+00:00",
+        "run_id": "47530234919"
       }
     },
     "33550": {
@@ -419583,5 +419595,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:27:08.442573+00:00"
+  "updated_at": "2026-12-05T16:27:16.610192+00:00"
 }
