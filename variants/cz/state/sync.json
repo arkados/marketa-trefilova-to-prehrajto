@@ -16613,13 +16613,6 @@
           "source_id": "34040803",
           "reason": "Source detail has no authenticated download link; source_id=34040803",
           "permanent": false,
-          "attempted_at": "2026-12-04T14:26:59.207147+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040803",
-          "reason": "Source detail has no authenticated download link; source_id=34040803",
-          "permanent": false,
           "attempted_at": "2026-12-05T05:37:43.889104+00:00"
         },
         {
@@ -16628,6 +16621,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34040803",
           "permanent": false,
           "attempted_at": "2026-12-05T13:48:03.414437+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040803",
+          "reason": "Source detail has no authenticated download link; source_id=34040803",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:26:47.108277+00:00"
         }
       ],
       "last_plan": {
@@ -16637,7 +16637,7 @@
       },
       "source_repair_requested": {
         "source_id": "34040803",
-        "requested_at": "2026-12-05T13:48:03.414420+00:00"
+        "requested_at": "2026-12-05T16:26:47.108260+00:00"
       }
     },
     "32655": {
@@ -16702,11 +16702,17 @@
       "last_plan": {
         "source_id": "34061066",
         "display_name": "The Lion in Winter 720p CZ Dabing",
-        "planned_at": "2026-12-05T13:48:08.705665+00:00"
+        "planned_at": "2026-12-05T16:26:44.952651+00:00"
       },
       "source_repair_requested": {
         "source_id": "34061066",
         "requested_at": "2026-12-05T13:48:16.645745+00:00"
+      },
+      "claim": {
+        "worker_id": "46db2376684244b1aae855e17ef6a5e5-shard-0",
+        "claimed_at": "2026-12-05T16:26:46.297600+00:00",
+        "lease_expires_at": "2026-12-05T22:26:46.297600+00:00",
+        "run_id": "47530234919"
       }
     },
     "35484": {
@@ -17477,7 +17483,7 @@
       "last_plan": {
         "source_id": "34836355",
         "display_name": "Harry Potter and the Goblet of Fire 4K CZ Dabing",
-        "planned_at": "2026-12-05T13:48:21.253955+00:00"
+        "planned_at": "2026-12-05T16:26:45.418799+00:00"
       },
       "source_repair_requested": {
         "source_id": "34836355",
@@ -125995,7 +126001,7 @@
       "last_plan": {
         "source_id": "34146411",
         "display_name": "Existenz 4K CZ Dabing",
-        "planned_at": "2026-12-05T16:26:37.903968+00:00"
+        "planned_at": "2026-12-05T16:26:44.059213+00:00"
       },
       "previous_target_id": "30984656",
       "prepared": {
@@ -126003,6 +126009,12 @@
         "size_bytes": 4300000000,
         "prepared_at": "2026-11-10T17:14:37.969224+00:00",
         "relay_source_id": "34146411"
+      },
+      "claim": {
+        "worker_id": "f0c8705739db4bc1bce0825b5b08cc4e-shard-0",
+        "claimed_at": "2026-12-05T16:26:46.707291+00:00",
+        "lease_expires_at": "2026-12-05T22:26:46.707291+00:00",
+        "run_id": "47530234919"
       }
     },
     "2777": {
@@ -419583,5 +419595,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:26:38.628525+00:00"
+  "updated_at": "2026-12-05T16:26:47.108283+00:00"
 }
