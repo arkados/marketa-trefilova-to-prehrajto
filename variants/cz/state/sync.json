@@ -125301,13 +125301,6 @@
           "source_id": "33694760",
           "target_video_id": "30984616",
           "permanent": false,
-          "attempted_at": "2026-11-22T15:11:05.869642+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33694760",
-          "target_video_id": "30984616",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:32:34.861264+00:00"
         },
         {
@@ -125316,6 +125309,13 @@
           "target_video_id": "30984616",
           "permanent": false,
           "attempted_at": "2026-11-22T23:19:08.986380+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33694760",
+          "target_video_id": "30984616",
+          "permanent": false,
+          "attempted_at": "2026-12-05T13:28:54.263597+00:00"
         }
       ],
       "last_plan": {
@@ -144845,7 +144845,7 @@
       "last_plan": {
         "source_id": "34667915",
         "display_name": "No Surgery Hours Today (Dnes neordinuji) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:19:07.849912+00:00"
+        "planned_at": "2026-12-05T13:28:51.705399+00:00"
       },
       "previous_target_id": "30987493",
       "prepared": {
@@ -144853,6 +144853,12 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-11-11T04:58:00.435940+00:00",
         "relay_source_id": "34667915"
+      },
+      "claim": {
+        "worker_id": "af7d48efc68149a2b89633beed5f6ffa-shard-0",
+        "claimed_at": "2026-12-05T13:28:52.995784+00:00",
+        "lease_expires_at": "2026-12-05T19:28:52.995784+00:00",
+        "run_id": "47507863829"
       }
     },
     "12751": {
@@ -382509,6 +382515,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34847856",
           "permanent": false,
           "attempted_at": "2026-12-05T04:50:24.174266+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34847856",
+          "reason": "Source detail has no authenticated download link; source_id=34847856",
+          "permanent": false,
+          "attempted_at": "2026-12-05T13:28:54.635027+00:00"
         }
       ],
       "last_plan": {
@@ -382518,7 +382531,7 @@
       },
       "source_repair_requested": {
         "source_id": "34847856",
-        "requested_at": "2026-12-05T04:50:24.174249+00:00"
+        "requested_at": "2026-12-05T13:28:54.635006+00:00"
       }
     },
     "22683": {
@@ -382622,7 +382635,7 @@
       "last_plan": {
         "source_id": "33819421",
         "display_name": "Hostel: Part II 720p CZ Dabing",
-        "planned_at": "2026-12-05T13:28:44.805036+00:00"
+        "planned_at": "2026-12-05T13:28:52.233548+00:00"
       },
       "source_repair_requested": {
         "source_id": "33819421",
@@ -419212,5 +419225,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T13:28:44.805048+00:00"
+  "updated_at": "2026-12-05T13:28:54.635034+00:00"
 }
