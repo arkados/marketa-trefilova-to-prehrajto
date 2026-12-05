@@ -231365,6 +231365,14 @@
           "target_video_id": "31295269",
           "permanent": false,
           "attempted_at": "2026-11-23T17:56:32.424245+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34147599",
+          "target_video_id": "31295269",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:30:14.592230+00:00"
         }
       ],
       "last_plan": {
@@ -231372,19 +231380,7 @@
         "display_name": "Marsupilami 1080p CZ Dabing",
         "planned_at": "2026-12-05T21:30:02.731736+00:00"
       },
-      "previous_target_id": "31295269",
-      "prepared": {
-        "target_video_id": "31295269",
-        "size_bytes": 2124633090,
-        "prepared_at": "2026-11-23T17:54:17.155656+00:00",
-        "relay_source_id": "34147599"
-      },
-      "claim": {
-        "worker_id": "f67dfcc048b2431680ebed0365f9675a-shard-0",
-        "claimed_at": "2026-12-05T21:30:06.870433+00:00",
-        "lease_expires_at": "2026-12-06T03:30:06.870433+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31295269"
     },
     "17500": {
       "attempts": [
@@ -231399,7 +231395,7 @@
       "last_plan": {
         "source_id": "12800688",
         "display_name": "Christmas at Grand Valley 1080p CZ Dabing",
-        "planned_at": "2026-11-23T17:54:51.366124+00:00"
+        "planned_at": "2026-12-05T21:30:11.347457+00:00"
       },
       "previous_target_id": "31295282",
       "prepared": {
@@ -231407,6 +231403,12 @@
         "size_bytes": 1764098498,
         "prepared_at": "2026-11-23T17:54:58.851430+00:00",
         "relay_source_id": "12800688"
+      },
+      "claim": {
+        "worker_id": "3b4affd1c8734bcbb39e0583b4901fb5-shard-0",
+        "claimed_at": "2026-12-05T21:30:13.430124+00:00",
+        "lease_expires_at": "2026-12-06T03:30:13.430124+00:00",
+        "run_id": "47553897356"
       }
     },
     "6564": {
@@ -398505,11 +398507,17 @@
       "last_plan": {
         "source_id": "32924981",
         "display_name": "Shutter 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:30:03.313107+00:00"
+        "planned_at": "2026-12-05T21:30:11.918653+00:00"
       },
       "source_repair_requested": {
         "source_id": "32924981",
         "requested_at": "2026-12-05T16:13:55.794207+00:00"
+      },
+      "claim": {
+        "worker_id": "21f7cd5271a8419d8c09848ffff38f0d-shard-0",
+        "claimed_at": "2026-12-05T21:30:13.028399+00:00",
+        "lease_expires_at": "2026-12-06T03:30:13.028399+00:00",
+        "run_id": "47553897356"
       }
     },
     "15043": {
@@ -400164,7 +400172,7 @@
       "last_plan": {
         "source_id": "30287359",
         "display_name": "Halloween III: Season of the Witch SD CZ Dabing",
-        "planned_at": "2026-12-05T18:45:10.583133+00:00"
+        "planned_at": "2026-12-05T21:30:12.300883+00:00"
       },
       "source_repair_requested": {
         "source_id": "30287359",
@@ -422152,5 +422160,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:30:06.870462+00:00"
+  "updated_at": "2026-12-05T21:30:14.592249+00:00"
 }
