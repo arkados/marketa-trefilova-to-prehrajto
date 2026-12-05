@@ -195615,13 +195615,6 @@
           "source_id": "33707550",
           "target_video_id": "31204550",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:37:23.120624+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33707550",
-          "target_video_id": "31204550",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:20:13.078380+00:00"
         },
         {
@@ -195630,6 +195623,13 @@
           "target_video_id": "31204550",
           "permanent": false,
           "attempted_at": "2026-11-23T04:21:39.145842+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33707550",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:38:25.714577+00:00"
         }
       ],
       "last_plan": {
@@ -195643,12 +195643,6 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-20T12:45:59.029491+00:00",
         "relay_source_id": "33707550"
-      },
-      "claim": {
-        "worker_id": "e23cabdb6fbf4e51b53fcb1b7900a021-shard-0",
-        "claimed_at": "2026-12-05T18:38:05.171380+00:00",
-        "lease_expires_at": "2026-12-06T00:38:05.171380+00:00",
-        "run_id": "47553897356"
       }
     },
     "33591": {
@@ -221966,7 +221960,7 @@
       "last_plan": {
         "source_id": "35181064",
         "display_name": "Smallfoot 1080p CZ Dabing",
-        "planned_at": "2026-11-23T04:21:47.467270+00:00"
+        "planned_at": "2026-12-05T18:38:08.315590+00:00"
       },
       "previous_target_id": "31272059",
       "prepared": {
@@ -221974,6 +221968,12 @@
         "size_bytes": 2008600810,
         "prepared_at": "2026-11-23T04:21:57.188474+00:00",
         "relay_source_id": "35181064"
+      },
+      "claim": {
+        "worker_id": "3a1c03c45d77441891b63b937b10ccb4-shard-0",
+        "claimed_at": "2026-12-05T18:38:10.282479+00:00",
+        "lease_expires_at": "2026-12-06T00:38:10.282479+00:00",
+        "run_id": "47553897356"
       }
     },
     "3586": {
@@ -389011,11 +389011,17 @@
       "last_plan": {
         "source_id": "33807876",
         "display_name": "Tusk 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:38:01.277188+00:00"
+        "planned_at": "2026-12-05T18:38:08.834690+00:00"
       },
       "source_repair_requested": {
         "source_id": "33807876",
         "requested_at": "2026-12-05T16:10:12.450373+00:00"
+      },
+      "claim": {
+        "worker_id": "9ee255f1f4014151858b80844377474a-shard-0",
+        "claimed_at": "2026-12-05T18:38:09.925627+00:00",
+        "lease_expires_at": "2026-12-06T00:38:09.925627+00:00",
+        "run_id": "47553897356"
       }
     },
     "8934": {
@@ -390718,7 +390724,7 @@
       "last_plan": {
         "source_id": "34466264",
         "display_name": "Scary Movie 2 4K CZ Dabing",
-        "planned_at": "2026-12-05T16:10:18.546658+00:00"
+        "planned_at": "2026-12-05T18:38:09.220706+00:00"
       },
       "source_repair_requested": {
         "source_id": "34466264",
@@ -420457,5 +420463,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:38:05.171405+00:00"
+  "updated_at": "2026-12-05T18:38:25.714595+00:00"
 }
