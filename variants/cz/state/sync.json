@@ -134082,13 +134082,6 @@
           "source_id": "33873702",
           "target_video_id": "30985656",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:59:48.422089+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33873702",
-          "target_video_id": "30985656",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:22:09.692151+00:00"
         },
         {
@@ -134097,6 +134090,13 @@
           "target_video_id": "30985656",
           "permanent": false,
           "attempted_at": "2026-11-22T23:07:42.506609+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33873702",
+          "target_video_id": "30985656",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:41:21.617609+00:00"
         }
       ],
       "last_plan": {
@@ -134110,12 +134110,6 @@
         "size_bytes": 2700000000,
         "prepared_at": "2026-11-10T21:02:36.663487+00:00",
         "relay_source_id": "33873702"
-      },
-      "claim": {
-        "worker_id": "0e2b66c5644a43109a87402c17c55273-shard-0",
-        "claimed_at": "2026-12-05T12:41:16.863036+00:00",
-        "lease_expires_at": "2026-12-05T18:41:16.863036+00:00",
-        "run_id": "47507863829"
       }
     },
     "31026": {
@@ -271947,6 +271941,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32457317",
           "permanent": false,
           "attempted_at": "2026-12-05T02:30:39.336902+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32457317",
+          "reason": "Source detail has no authenticated download link; source_id=32457317",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:41:22.169607+00:00"
         }
       ],
       "last_plan": {
@@ -271956,13 +271957,7 @@
       },
       "source_repair_requested": {
         "source_id": "32457317",
-        "requested_at": "2026-12-05T02:30:39.336877+00:00"
-      },
-      "claim": {
-        "worker_id": "1c5efeb708dc400b881e4817f23897c0-shard-0",
-        "claimed_at": "2026-12-05T12:41:16.476228+00:00",
-        "lease_expires_at": "2026-12-05T18:41:16.476228+00:00",
-        "run_id": "47507863829"
+        "requested_at": "2026-12-05T12:41:22.169587+00:00"
       }
     },
     "27257": {
@@ -418021,5 +418016,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:41:17.212921+00:00"
+  "updated_at": "2026-12-05T12:41:22.169613+00:00"
 }
