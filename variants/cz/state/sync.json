@@ -218063,13 +218063,6 @@
           "source_id": "29500998",
           "reason": "Source detail has no authenticated download link; source_id=29500998",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:16:46.392541+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29500998",
-          "reason": "Source detail has no authenticated download link; source_id=29500998",
-          "permanent": false,
           "attempted_at": "2026-12-05T14:47:26.749521+00:00"
         },
         {
@@ -218078,6 +218071,13 @@
           "reason": "Source detail has no authenticated download link; source_id=29500998",
           "permanent": false,
           "attempted_at": "2026-12-05T17:15:32.660279+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29500998",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:49:24.022739+00:00"
         }
       ],
       "last_plan": {
@@ -218088,12 +218088,6 @@
       "source_repair_requested": {
         "source_id": "29500998",
         "requested_at": "2026-12-05T17:15:32.660260+00:00"
-      },
-      "claim": {
-        "worker_id": "a08f7a17851441d9a0544c14ddffd98e-shard-0",
-        "claimed_at": "2026-12-05T19:49:02.162820+00:00",
-        "lease_expires_at": "2026-12-06T01:49:02.162820+00:00",
-        "run_id": "47553897356"
       }
     },
     "32473": {
@@ -219037,7 +219031,7 @@
       "last_plan": {
         "source_id": "12999464",
         "display_name": "Jackass 3.5 SD CZ Dabing",
-        "planned_at": "2026-12-05T17:15:50.066186+00:00"
+        "planned_at": "2026-12-05T19:49:25.072318+00:00"
       },
       "source_repair_requested": {
         "source_id": "12999464",
@@ -225648,7 +225642,7 @@
       "last_plan": {
         "source_id": "35103809",
         "display_name": "Hot Shots! Part Deux 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:49:00.899274+00:00"
+        "planned_at": "2026-12-05T19:49:24.574122+00:00"
       },
       "previous_target_id": "31280813",
       "prepared": {
@@ -421148,5 +421142,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:49:20.932126+00:00"
+  "updated_at": "2026-12-05T19:49:25.072331+00:00"
 }
