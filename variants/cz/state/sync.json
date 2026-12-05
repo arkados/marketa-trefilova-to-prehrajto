@@ -112172,14 +112172,28 @@
           "permanent": false,
           "target_video_id": "31729973",
           "attempted_at": "2026-12-04T22:59:09.674506+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "33692339",
+          "target_video_id": "31729973",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-05T11:58:08.731402+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33692339",
         "display_name": "Anděl Páně 2 4K CZ Dabing",
-        "planned_at": "2026-12-04T22:05:55.841708+00:00"
+        "planned_at": "2026-12-05T11:58:05.736968+00:00"
       },
-      "previous_target_id": "31729973"
+      "previous_target_id": "31729973",
+      "claim": {
+        "worker_id": "11ca9a86051e463685c787ea2e4cf8e9-shard-0",
+        "claimed_at": "2026-12-05T11:58:07.015338+00:00",
+        "lease_expires_at": "2026-12-05T17:58:07.015338+00:00",
+        "run_id": "47507863829"
+      }
     },
     "10989": {
       "attempts": [
@@ -112570,7 +112584,7 @@
       "last_plan": {
         "source_id": "34786915",
         "display_name": "Pozor, vizita! 1080p CZ Dabing",
-        "planned_at": "2026-12-04T22:52:20.168903+00:00"
+        "planned_at": "2026-12-05T11:58:05.315604+00:00"
       }
     },
     "26667": {
@@ -115504,7 +115518,7 @@
       "last_plan": {
         "source_id": "30224289",
         "display_name": "The World Is Ours (Svět patří nám) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T00:10:44.667383+00:00"
+        "planned_at": "2026-12-05T11:58:06.152336+00:00"
       },
       "source_repair_requested": {
         "source_id": "30224289",
@@ -142023,7 +142037,7 @@
       "last_plan": {
         "source_id": "34746816",
         "display_name": "Krok do tmy (A Step into the Darkness) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T11:57:51.600678+00:00"
+        "planned_at": "2026-12-05T11:58:04.752262+00:00"
       },
       "previous_target_id": "30987081",
       "prepared": {
@@ -142031,6 +142045,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-11T03:35:16.197359+00:00",
         "relay_source_id": "34746816"
+      },
+      "claim": {
+        "worker_id": "2b8845e6c7154abbabf12b51efaa5f54-shard-0",
+        "claimed_at": "2026-12-05T11:58:07.492399+00:00",
+        "lease_expires_at": "2026-12-05T17:58:07.492399+00:00",
+        "run_id": "47507863829"
       }
     },
     "21501": {
@@ -416904,5 +416924,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:57:59.298228+00:00"
+  "updated_at": "2026-12-05T11:58:08.731422+00:00"
 }
