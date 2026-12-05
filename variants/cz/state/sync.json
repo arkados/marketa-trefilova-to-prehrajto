@@ -227110,6 +227110,14 @@
           "target_video_id": "31283706",
           "permanent": false,
           "attempted_at": "2026-11-23T11:46:41.544699+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34903815",
+          "target_video_id": "31283706",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T20:23:31.322992+00:00"
         }
       ],
       "last_plan": {
@@ -227117,19 +227125,7 @@
         "display_name": "Exile from Paradise (Expulsion from Paradise) 1080p CZ Dabing",
         "planned_at": "2026-12-05T20:23:02.181542+00:00"
       },
-      "previous_target_id": "31283706",
-      "prepared": {
-        "target_video_id": "31283706",
-        "size_bytes": 4619689644,
-        "prepared_at": "2026-11-23T11:39:44.474822+00:00",
-        "relay_source_id": "34903815"
-      },
-      "claim": {
-        "worker_id": "11811ac821ba46f7b8c8a0f165f4bd16-shard-0",
-        "claimed_at": "2026-12-05T20:23:21.734370+00:00",
-        "lease_expires_at": "2026-12-06T02:23:21.734370+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31283706"
     },
     "3566": {
       "attempts": [
@@ -421451,5 +421447,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:23:28.150844+00:00"
+  "updated_at": "2026-12-05T20:23:31.323005+00:00"
 }
