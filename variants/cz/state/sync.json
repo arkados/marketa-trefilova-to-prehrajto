@@ -152455,6 +152455,12 @@
         "size_bytes": 1300000000,
         "prepared_at": "2026-11-11T08:30:04.944122+00:00",
         "relay_source_id": "18958721"
+      },
+      "claim": {
+        "worker_id": "16bd57133cb04e8d9bafad141b7b1f93-shard-0",
+        "claimed_at": "2026-12-05T15:23:26.148553+00:00",
+        "lease_expires_at": "2026-12-05T21:23:26.148553+00:00",
+        "run_id": "47530234919"
       }
     },
     "3271": {
@@ -287263,13 +287269,6 @@
           "source_id": "33809258",
           "reason": "Source detail has no authenticated download link; source_id=33809258",
           "permanent": false,
-          "attempted_at": "2026-11-26T05:00:21.087039+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33809258",
-          "reason": "Source detail has no authenticated download link; source_id=33809258",
-          "permanent": false,
           "attempted_at": "2026-12-05T02:50:37.393773+00:00"
         },
         {
@@ -287278,6 +287277,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33809258",
           "permanent": false,
           "attempted_at": "2026-12-05T12:46:13.612015+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33809258",
+          "reason": "Source detail has no authenticated download link; source_id=33809258",
+          "permanent": false,
+          "attempted_at": "2026-12-05T15:23:26.549466+00:00"
         }
       ],
       "last_plan": {
@@ -287287,13 +287293,7 @@
       },
       "source_repair_requested": {
         "source_id": "33809258",
-        "requested_at": "2026-12-05T12:46:13.611992+00:00"
-      },
-      "claim": {
-        "worker_id": "0652ea1a160548e6b71660969f7123d9-shard-0",
-        "claimed_at": "2026-12-05T15:23:20.184164+00:00",
-        "lease_expires_at": "2026-12-05T21:23:20.184164+00:00",
-        "run_id": "47530234919"
+        "requested_at": "2026-12-05T15:23:26.549442+00:00"
       }
     },
     "5291": {
@@ -419575,5 +419575,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T15:23:22.265979+00:00"
+  "updated_at": "2026-12-05T15:23:26.549474+00:00"
 }
