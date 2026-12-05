@@ -229749,13 +229749,6 @@
     "3989": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33348694",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T14:53:59.814931+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33348694",
           "reason": "Source detail has no authenticated download link; source_id=33348694",
@@ -229768,6 +229761,13 @@
           "source_id": "33348694",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:02:26.474766+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33348694",
+          "reason": "Source detail has no authenticated download link; source_id=33348694",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:28:26.160628+00:00"
         }
       ],
       "last_plan": {
@@ -229777,7 +229777,7 @@
       },
       "source_repair_requested": {
         "source_id": "33348694",
-        "requested_at": "2026-12-05T17:22:36.812728+00:00"
+        "requested_at": "2026-12-05T22:28:26.160610+00:00"
       }
     },
     "3820": {
@@ -229864,7 +229864,7 @@
       "last_plan": {
         "source_id": "34847558",
         "display_name": "Star Wars: Episode II – Attack of the Clones (Star Wars: Episode II - Attack of the Clones) 4K CZ Dabing",
-        "planned_at": "2026-12-05T20:02:32.321403+00:00"
+        "planned_at": "2026-12-05T22:28:23.286651+00:00"
       },
       "source_repair_requested": {
         "source_id": "34847558",
@@ -237487,7 +237487,7 @@
       "last_plan": {
         "source_id": "35148365",
         "display_name": "Disengagement 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:28:14.574077+00:00"
+        "planned_at": "2026-12-05T22:28:22.522482+00:00"
       },
       "previous_target_id": "31310568",
       "prepared": {
@@ -237495,6 +237495,12 @@
         "size_bytes": 3097083182,
         "prepared_at": "2026-11-23T23:32:20.571436+00:00",
         "relay_source_id": "35148365"
+      },
+      "claim": {
+        "worker_id": "79f9bea185df45709fdce1421a11348d-shard-0",
+        "claimed_at": "2026-12-05T22:28:24.676380+00:00",
+        "lease_expires_at": "2026-12-06T04:28:24.676380+00:00",
+        "run_id": "47553897356"
       }
     },
     "17262": {
@@ -423212,5 +423218,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:28:15.825545+00:00"
+  "updated_at": "2026-12-05T22:28:26.160634+00:00"
 }
