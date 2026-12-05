@@ -8319,13 +8319,6 @@
           "source_id": "34887784",
           "reason": "Source detail has no authenticated download link; source_id=34887784",
           "permanent": false,
-          "attempted_at": "2026-12-05T05:32:29.180587+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34887784",
-          "reason": "Source detail has no authenticated download link; source_id=34887784",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:44:46.587515+00:00"
         },
         {
@@ -8334,6 +8327,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34887784",
           "permanent": false,
           "attempted_at": "2026-12-05T16:22:43.520509+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34887784",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:00:48.490962+00:00"
         }
       ],
       "last_plan": {
@@ -8344,12 +8344,6 @@
       "source_repair_requested": {
         "source_id": "34887784",
         "requested_at": "2026-12-05T16:22:43.520491+00:00"
-      },
-      "claim": {
-        "worker_id": "3855135c74544a778ade4f7d59c59e3b-shard-0",
-        "claimed_at": "2026-12-05T19:00:27.810997+00:00",
-        "lease_expires_at": "2026-12-06T01:00:27.810997+00:00",
-        "run_id": "47553897356"
       }
     },
     "21921": {
@@ -222574,7 +222568,7 @@
       "last_plan": {
         "source_id": "33731183",
         "display_name": "Sudden Impact 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:00:25.435778+00:00"
+        "planned_at": "2026-12-05T19:00:47.586692+00:00"
       },
       "previous_target_id": "31272767",
       "prepared": {
@@ -418300,7 +418294,7 @@
       "last_plan": {
         "source_id": "34058888",
         "display_name": "Halloween: Resurrection 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:00:26.523088+00:00"
+        "planned_at": "2026-12-05T19:00:48.091135+00:00"
       },
       "source_repair_requested": {
         "source_id": "34058888",
@@ -420583,5 +420577,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:00:27.811022+00:00"
+  "updated_at": "2026-12-05T19:00:48.490985+00:00"
 }
