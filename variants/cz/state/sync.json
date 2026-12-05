@@ -86092,13 +86092,6 @@
           "source_id": "28771706",
           "target_video_id": "30899097",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:27:49.290883+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28771706",
-          "target_video_id": "30899097",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:12:17.447720+00:00"
         },
         {
@@ -86107,12 +86100,19 @@
           "target_video_id": "30899097",
           "permanent": false,
           "attempted_at": "2026-11-22T23:54:03.146730+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28771706",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T17:00:59.141777+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28771706",
         "display_name": "Waitress 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:53:57.814078+00:00"
+        "planned_at": "2026-12-05T17:00:36.739610+00:00"
       },
       "previous_target_id": "30899097",
       "prepared": {
@@ -137698,13 +137698,6 @@
           "source_id": "34009743",
           "reason": "Source detail has no authenticated download link; source_id=34009743",
           "permanent": false,
-          "attempted_at": "2026-12-05T00:35:21.794139+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34009743",
-          "reason": "Source detail has no authenticated download link; source_id=34009743",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:03:51.592077+00:00"
         },
         {
@@ -137713,12 +137706,19 @@
           "reason": "Source detail has no authenticated download link; source_id=34009743",
           "permanent": false,
           "attempted_at": "2026-12-05T14:32:41.331841+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34009743",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T17:00:59.572280+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34009743",
         "display_name": "The Champion (Mistrz) (2020) SD CZ Dabing",
-        "planned_at": "2026-12-05T17:00:11.344543+00:00"
+        "planned_at": "2026-12-05T17:00:37.331568+00:00"
       },
       "source_repair_requested": {
         "source_id": "34009743",
@@ -138042,7 +138042,7 @@
       "last_plan": {
         "source_id": "33956809",
         "display_name": "Second Best 720p CZ Dabing",
-        "planned_at": "2026-12-05T14:32:53.121291+00:00"
+        "planned_at": "2026-12-05T17:00:37.746189+00:00"
       },
       "source_repair_requested": {
         "source_id": "33956809",
@@ -419621,5 +419621,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:00:32.972849+00:00"
+  "updated_at": "2026-12-05T17:00:59.572299+00:00"
 }
