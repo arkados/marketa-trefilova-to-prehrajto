@@ -99259,6 +99259,14 @@
           "source_id": "32222414",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:50:24.461516+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "32222414",
+          "target_video_id": "30938431",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-05T10:58:52.040905+00:00"
         }
       ],
       "last_plan": {
@@ -99266,7 +99274,13 @@
         "display_name": "Companion 4K CZ Dabing",
         "planned_at": "2026-12-05T10:58:44.992229+00:00"
       },
-      "previous_target_id": "30938431"
+      "previous_target_id": "30938431",
+      "claim": {
+        "worker_id": "387a5f1f909c4123870afb61d342ba3a-shard-0",
+        "claimed_at": "2026-12-05T10:58:49.815347+00:00",
+        "lease_expires_at": "2026-12-05T16:58:49.815347+00:00",
+        "run_id": "47507863829"
+      }
     },
     "2571": {
       "attempts": [
@@ -99317,7 +99331,7 @@
       "last_plan": {
         "source_id": "33973334",
         "display_name": "Conan the Barbarian (1982) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T19:50:30.315965+00:00"
+        "planned_at": "2026-12-05T10:58:51.136198+00:00"
       }
     },
     "23924": {
@@ -141675,7 +141689,7 @@
       "last_plan": {
         "source_id": "34746816",
         "display_name": "Krok do tmy (A Step into the Darkness) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T10:58:44.149670+00:00"
+        "planned_at": "2026-12-05T10:58:50.447572+00:00"
       },
       "previous_target_id": "30987081",
       "prepared": {
@@ -416556,5 +416570,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:58:44.992245+00:00"
+  "updated_at": "2026-12-05T10:58:52.040929+00:00"
 }
