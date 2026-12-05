@@ -116814,7 +116814,7 @@
       "last_plan": {
         "source_id": "34783018",
         "display_name": "Společnice 1080p CZ Dabing",
-        "planned_at": "2026-12-05T05:01:49.501021+00:00"
+        "planned_at": "2026-12-05T05:01:54.763688+00:00"
       },
       "previous_target_id": "30983586",
       "prepared": {
@@ -116822,6 +116822,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-10T14:18:43.524719+00:00",
         "relay_source_id": "34783018"
+      },
+      "claim": {
+        "worker_id": "b0906baac6b0404c827756fc10afa0ed-shard-0",
+        "claimed_at": "2026-12-05T05:01:56.000121+00:00",
+        "lease_expires_at": "2026-12-05T11:01:56.000121+00:00",
+        "run_id": "47463819550"
       }
     },
     "24189": {
@@ -388582,6 +388588,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30132026",
           "permanent": false,
           "attempted_at": "2026-12-02T09:24:33.407783+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30132026",
+          "reason": "Source detail has no authenticated download link; source_id=30132026",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:01:57.710877+00:00"
         }
       ],
       "last_plan": {
@@ -388591,7 +388604,7 @@
       },
       "source_repair_requested": {
         "source_id": "30132026",
-        "requested_at": "2026-12-02T09:24:33.407610+00:00"
+        "requested_at": "2026-12-05T05:01:57.710861+00:00"
       }
     },
     "26149": {
@@ -389461,7 +389474,7 @@
       "last_plan": {
         "source_id": "33867016",
         "display_name": "After 1080p CZ Dabing",
-        "planned_at": "2026-12-02T12:18:25.898663+00:00"
+        "planned_at": "2026-12-05T05:01:55.362585+00:00"
       },
       "source_repair_requested": {
         "source_id": "33867016",
@@ -415020,5 +415033,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:01:50.317347+00:00"
+  "updated_at": "2026-12-05T05:01:57.710882+00:00"
 }
