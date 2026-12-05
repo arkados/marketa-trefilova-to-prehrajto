@@ -170027,14 +170027,28 @@
           "permanent": false,
           "target_video_id": "31079764",
           "attempted_at": "2026-11-16T02:13:42.861090+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "34527797",
+          "target_video_id": "31079764",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-05T00:53:41.362598+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34527797",
         "display_name": "Řekni to psem 1080p CZ Dabing",
-        "planned_at": "2026-12-05T00:53:31.922717+00:00"
+        "planned_at": "2026-12-05T00:53:38.690334+00:00"
       },
-      "previous_target_id": "31079764"
+      "previous_target_id": "31079764",
+      "claim": {
+        "worker_id": "041dde99cf7340a3a84f60ed2777894a-shard-0",
+        "claimed_at": "2026-12-05T00:53:39.706397+00:00",
+        "lease_expires_at": "2026-12-05T06:53:39.706397+00:00",
+        "run_id": "47404925006"
+      }
     },
     "3595": {
       "attempts": [
@@ -214160,7 +214174,7 @@
       "last_plan": {
         "source_id": "34980017",
         "display_name": "Not Without My Daughter SD CZ Dabing",
-        "planned_at": "2026-12-05T00:53:31.279997+00:00"
+        "planned_at": "2026-12-05T00:53:38.054541+00:00"
       },
       "previous_target_id": "31263121",
       "prepared": {
@@ -411432,5 +411446,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:53:31.922732+00:00"
+  "updated_at": "2026-12-05T00:53:41.362618+00:00"
 }
