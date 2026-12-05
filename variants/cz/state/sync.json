@@ -126112,13 +126112,6 @@
           "source_id": "33594906",
           "target_video_id": "30984670",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:27:41.243942+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33594906",
-          "target_video_id": "30984670",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:12:11.399538+00:00"
         },
         {
@@ -126127,12 +126120,19 @@
           "target_video_id": "30984670",
           "permanent": false,
           "attempted_at": "2026-11-22T23:53:56.730060+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33594906",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T17:00:32.972830+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33594906",
         "display_name": "Dan in Real Life 1080p CZ Dabing",
-        "planned_at": "2026-12-05T17:00:05.827421+00:00"
+        "planned_at": "2026-12-05T17:00:10.768417+00:00"
       },
       "previous_target_id": "30984670",
       "prepared": {
@@ -132952,13 +132952,6 @@
           "source_id": "32448157",
           "reason": "Source detail has no authenticated download link; source_id=32448157",
           "permanent": false,
-          "attempted_at": "2026-12-05T00:27:16.721909+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32448157",
-          "reason": "Source detail has no authenticated download link; source_id=32448157",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:03:37.571767+00:00"
         },
         {
@@ -132967,6 +132960,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32448157",
           "permanent": false,
           "attempted_at": "2026-12-05T14:32:28.325854+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32448157",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T17:00:32.555798+00:00"
         }
       ],
       "last_plan": {
@@ -137718,7 +137718,7 @@
       "last_plan": {
         "source_id": "34009743",
         "display_name": "The Champion (Mistrz) (2020) SD CZ Dabing",
-        "planned_at": "2026-12-05T14:32:32.719676+00:00"
+        "planned_at": "2026-12-05T17:00:11.344543+00:00"
       },
       "source_repair_requested": {
         "source_id": "34009743",
@@ -419621,5 +419621,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:00:06.417453+00:00"
+  "updated_at": "2026-12-05T17:00:32.972849+00:00"
 }
