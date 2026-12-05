@@ -222239,7 +222239,7 @@
       "last_plan": {
         "source_id": "27724237",
         "display_name": "Bitconned 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:44:41.063096+00:00"
+        "planned_at": "2026-12-05T18:44:45.932880+00:00"
       },
       "previous_target_id": "31272387",
       "prepared": {
@@ -395617,13 +395617,6 @@
           "source_id": "32264765",
           "reason": "Source detail has no authenticated download link; source_id=32264765",
           "permanent": false,
-          "attempted_at": "2026-12-05T05:02:46.907545+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32264765",
-          "reason": "Source detail has no authenticated download link; source_id=32264765",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:34:43.805079+00:00"
         },
         {
@@ -395632,6 +395625,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32264765",
           "permanent": false,
           "attempted_at": "2026-12-05T16:13:34.978202+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32264765",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:44:59.717091+00:00"
         }
       ],
       "last_plan": {
@@ -395642,12 +395642,6 @@
       "source_repair_requested": {
         "source_id": "32264765",
         "requested_at": "2026-12-05T16:13:34.978185+00:00"
-      },
-      "claim": {
-        "worker_id": "ca32c500bad94f1785f4579bffe601bd-shard-0",
-        "claimed_at": "2026-12-05T18:44:39.121358+00:00",
-        "lease_expires_at": "2026-12-06T00:44:39.121358+00:00",
-        "run_id": "47553897356"
       }
     },
     "8984": {
@@ -396866,11 +396860,17 @@
       "last_plan": {
         "source_id": "32924981",
         "display_name": "Shutter 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:44:41.576372+00:00"
+        "planned_at": "2026-12-05T18:44:46.452764+00:00"
       },
       "source_repair_requested": {
         "source_id": "32924981",
         "requested_at": "2026-12-05T16:13:55.794207+00:00"
+      },
+      "claim": {
+        "worker_id": "1df1deaee2784162bc7306629d0601f4-shard-0",
+        "claimed_at": "2026-12-05T18:44:47.295922+00:00",
+        "lease_expires_at": "2026-12-06T00:44:47.295922+00:00",
+        "run_id": "47553897356"
       }
     },
     "15043": {
@@ -420513,5 +420513,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:44:41.576386+00:00"
+  "updated_at": "2026-12-05T18:44:59.717110+00:00"
 }
