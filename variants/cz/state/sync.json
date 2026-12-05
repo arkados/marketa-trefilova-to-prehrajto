@@ -73218,6 +73218,12 @@
       "source_repair_requested": {
         "source_id": "34087334",
         "requested_at": "2026-12-05T19:17:43.132355+00:00"
+      },
+      "claim": {
+        "worker_id": "0ea92593ffde4fb184ce602b17a5a713-shard-0",
+        "claimed_at": "2026-12-05T21:54:07.063015+00:00",
+        "lease_expires_at": "2026-12-06T03:54:07.063015+00:00",
+        "run_id": "47553897356"
       }
     },
     "18906": {
@@ -75315,7 +75321,7 @@
       "last_plan": {
         "source_id": "30766872",
         "display_name": "36 Quai des Orfèvres 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:54:03.403438+00:00"
+        "planned_at": "2026-12-05T21:54:08.504001+00:00"
       },
       "source_repair_requested": {
         "source_id": "30766872",
@@ -233769,17 +233775,23 @@
           "attempted_at": "2026-11-23T19:46:57.326578+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "25405473",
-        "display_name": "Chang Can Dunk 720p CZ Dabing",
-        "planned_at": "2026-12-05T21:54:02.484416+00:00"
-      },
       "previous_target_id": "31298586",
-      "prepared": {
+      "upload": {
         "target_video_id": "31298586",
-        "size_bytes": 2820206721,
-        "prepared_at": "2026-11-23T19:43:49.866642+00:00",
-        "relay_source_id": "25405473"
+        "display_name": "Chang Can Dunk 720p CZ Dabing",
+        "source_id": "25405473",
+        "source_url": "https://sdilej.cz/25405473/chang-da-smec-webrip-cz-2023.mkv",
+        "source_filename": "Chang-dá-smeč-WEBRip-CZ-2023.mkv",
+        "size_bytes": 2800000000,
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9627895355224609,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/chang-can-dunk-720p-cz-dabing-mkv/2093349ec51ce99f",
+        "uploaded_at": "2026-12-05T21:54:09.728074+00:00"
       }
     },
     "14007": {
@@ -233795,7 +233807,7 @@
       "last_plan": {
         "source_id": "13115355",
         "display_name": "Schoolgirls (Las niñas) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T19:44:26.877992+00:00"
+        "planned_at": "2026-12-05T21:54:07.946938+00:00"
       },
       "previous_target_id": "31298600",
       "prepared": {
@@ -233803,6 +233815,12 @@
         "size_bytes": 2247237393,
         "prepared_at": "2026-11-23T19:44:31.900653+00:00",
         "relay_source_id": "13115355"
+      },
+      "claim": {
+        "worker_id": "76d970a134e54188954ce47ea18c2f84-shard-0",
+        "claimed_at": "2026-12-05T21:54:09.340498+00:00",
+        "lease_expires_at": "2026-12-06T03:54:09.340498+00:00",
+        "run_id": "47553897356"
       }
     },
     "31373": {
@@ -422564,5 +422582,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:54:03.403451+00:00"
+  "updated_at": "2026-12-05T21:54:09.728095+00:00"
 }
