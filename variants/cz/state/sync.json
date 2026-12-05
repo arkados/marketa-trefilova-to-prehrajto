@@ -222239,7 +222239,7 @@
       "last_plan": {
         "source_id": "27724237",
         "display_name": "Bitconned 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:41:34.801091+00:00"
+        "planned_at": "2026-12-05T18:41:56.736451+00:00"
       },
       "previous_target_id": "31272387",
       "prepared": {
@@ -392965,13 +392965,6 @@
           "source_id": "34942605",
           "reason": "Source detail has no authenticated download link; source_id=34942605",
           "permanent": false,
-          "attempted_at": "2026-12-05T05:01:43.927588+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34942605",
-          "reason": "Source detail has no authenticated download link; source_id=34942605",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:32:45.259065+00:00"
         },
         {
@@ -392980,6 +392973,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34942605",
           "permanent": false,
           "attempted_at": "2026-12-05T16:11:59.809769+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34942605",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:41:57.162865+00:00"
         }
       ],
       "last_plan": {
@@ -392990,12 +392990,6 @@
       "source_repair_requested": {
         "source_id": "34942605",
         "requested_at": "2026-12-05T16:11:59.809755+00:00"
-      },
-      "claim": {
-        "worker_id": "de184dd619a94b748c97f3b8cd4bee1d-shard-0",
-        "claimed_at": "2026-12-05T18:41:36.576457+00:00",
-        "lease_expires_at": "2026-12-06T00:41:36.576457+00:00",
-        "run_id": "47553897356"
       }
     },
     "8570": {
@@ -420513,5 +420507,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:41:36.576482+00:00"
+  "updated_at": "2026-12-05T18:41:57.162889+00:00"
 }
