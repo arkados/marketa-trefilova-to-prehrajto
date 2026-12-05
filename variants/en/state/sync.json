@@ -34828,13 +34828,6 @@
     "11139": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "29062353",
-          "target_video_id": "31760016",
-          "permanent": false,
-          "attempted_at": "2026-12-05T20:06:19.084701+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "29062353",
@@ -34847,12 +34840,19 @@
           "source_id": "29062353",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:47:30.421028+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29062353",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T21:00:34.691760+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29062353",
         "display_name": "The Front Page 1080p CZ titulky",
-        "planned_at": "2026-12-05T20:47:08.891808+00:00"
+        "planned_at": "2026-12-05T21:00:13.287133+00:00"
       },
       "previous_target_id": "31760016",
       "prepared": {
@@ -101197,5 +101197,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:00:07.161787+00:00"
+  "updated_at": "2026-12-05T21:00:34.691783+00:00"
 }
