@@ -52627,7 +52627,18 @@
       "attempts": []
     },
     "13082": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34841363",
+        "display_name": "Sultan (1978) 1080p CZ Dabing",
+        "planned_at": "2026-12-05T17:47:03.558008+00:00"
+      },
+      "claim": {
+        "worker_id": "7b62e1d5317d4852aebde8578fdcd158-shard-0",
+        "claimed_at": "2026-12-05T17:47:07.209639+00:00",
+        "lease_expires_at": "2026-12-05T23:47:07.209639+00:00",
+        "run_id": "47530234919"
+      }
     },
     "29143": {
       "attempts": [
@@ -217783,17 +217794,24 @@
           "target_video_id": "31266482",
           "permanent": false,
           "attempted_at": "2026-11-23T00:34:59.817463+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30073893",
+          "target_video_id": "31266482",
+          "permanent": false,
+          "attempted_at": "2026-12-05T17:47:10.332173+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30073893",
         "display_name": "Happy New Year (Šťastný nový rok) (2019) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T00:34:50.244080+00:00"
+        "planned_at": "2026-12-05T17:47:02.777855+00:00"
       },
       "previous_target_id": "31266482",
       "prepared": {
         "target_video_id": "31266482",
-        "size_bytes": 0,
+        "size_bytes": 2000000000,
         "prepared_at": "2026-11-23T00:34:54.353560+00:00",
         "relay_source_id": "30073893"
       }
@@ -287363,7 +287381,7 @@
       "last_plan": {
         "source_id": "35041561",
         "display_name": "Mortal Kombat II 4K CZ Dabing",
-        "planned_at": "2026-12-05T17:46:47.134895+00:00"
+        "planned_at": "2026-12-05T17:47:04.895952+00:00"
       },
       "source_repair_requested": {
         "source_id": "35041561",
@@ -419729,5 +419747,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:46:51.178327+00:00"
+  "updated_at": "2026-12-05T17:47:10.332186+00:00"
 }
