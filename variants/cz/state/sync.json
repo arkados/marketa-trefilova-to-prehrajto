@@ -65852,6 +65852,12 @@
       "source_repair_requested": {
         "source_id": "34393066",
         "requested_at": "2026-12-04T18:02:31.577674+00:00"
+      },
+      "claim": {
+        "worker_id": "65908b572f034a159a7f808b1535a154-shard-0",
+        "claimed_at": "2026-12-05T05:57:06.158976+00:00",
+        "lease_expires_at": "2026-12-05T11:57:06.158976+00:00",
+        "run_id": "47463819550"
       }
     },
     "29691": {
@@ -66297,7 +66303,7 @@
       "last_plan": {
         "source_id": "34025950",
         "display_name": "I, Robot 4K CZ Dabing",
-        "planned_at": "2026-12-04T18:05:21.684484+00:00"
+        "planned_at": "2026-12-05T05:57:07.623693+00:00"
       },
       "source_repair_requested": {
         "source_id": "34025950",
@@ -130500,13 +130506,6 @@
           "source_id": "30979384",
           "target_video_id": "30985353",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:47:55.057954+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30979384",
-          "target_video_id": "30985353",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:12:52.924445+00:00"
         },
         {
@@ -130515,12 +130514,19 @@
           "target_video_id": "30985353",
           "permanent": false,
           "attempted_at": "2026-11-22T22:55:31.127543+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30979384",
+          "target_video_id": "30985353",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:57:10.366974+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30979384",
         "display_name": "Fantastic Voyage SD CZ Dabing",
-        "planned_at": "2026-12-05T05:57:01.702411+00:00"
+        "planned_at": "2026-12-05T05:57:07.116167+00:00"
       },
       "previous_target_id": "30985353",
       "prepared": {
@@ -416141,5 +416147,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:57:02.224948+00:00"
+  "updated_at": "2026-12-05T05:57:10.366993+00:00"
 }
