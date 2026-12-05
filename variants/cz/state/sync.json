@@ -94229,11 +94229,17 @@
       "last_plan": {
         "source_id": "30147811",
         "display_name": "Liberation: The Last Assault (Osvobozhdenie 5: Posledniy shturm) 720p CZ Dabing",
-        "planned_at": "2026-12-05T21:58:39.756106+00:00"
+        "planned_at": "2026-12-05T21:58:47.928833+00:00"
       },
       "source_repair_requested": {
         "source_id": "30147811",
         "requested_at": "2026-12-05T19:23:35.395986+00:00"
+      },
+      "claim": {
+        "worker_id": "c3101c31366143e7aa883359c3e7632b-shard-0",
+        "claimed_at": "2026-12-05T21:58:49.074723+00:00",
+        "lease_expires_at": "2026-12-06T03:58:49.074723+00:00",
+        "run_id": "47553897356"
       }
     },
     "15383": {
@@ -94518,7 +94524,7 @@
       "last_plan": {
         "source_id": "28375423",
         "display_name": "Breezy SD CZ Dabing",
-        "planned_at": "2026-12-05T19:23:44.172848+00:00"
+        "planned_at": "2026-12-05T21:58:48.313004+00:00"
       },
       "source_repair_requested": {
         "source_id": "28375423",
@@ -234531,7 +234537,7 @@
       "last_plan": {
         "source_id": "26247737",
         "display_name": "The Last Client (Klienten) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T20:12:38.794750+00:00"
+        "planned_at": "2026-12-05T21:58:47.401748+00:00"
       },
       "previous_target_id": "31299370",
       "prepared": {
@@ -234539,6 +234545,12 @@
         "size_bytes": 3067066774,
         "prepared_at": "2026-11-23T20:12:43.981024+00:00",
         "relay_source_id": "26247737"
+      },
+      "claim": {
+        "worker_id": "f2757241c71e4914809f6e7e70f5683b-shard-0",
+        "claimed_at": "2026-12-05T21:58:49.480153+00:00",
+        "lease_expires_at": "2026-12-06T03:58:49.480153+00:00",
+        "run_id": "47553897356"
       }
     },
     "29368": {
@@ -234552,6 +234564,14 @@
           "target_video_id": "31299398",
           "permanent": false,
           "attempted_at": "2026-11-23T20:17:20.431684+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32912070",
+          "target_video_id": "31299398",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:58:49.850415+00:00"
         }
       ],
       "last_plan": {
@@ -234559,19 +234579,7 @@
         "display_name": "Doux Jésus 1080p CZ Dabing",
         "planned_at": "2026-12-05T21:58:37.956447+00:00"
       },
-      "previous_target_id": "31299398",
-      "prepared": {
-        "target_video_id": "31299398",
-        "size_bytes": 1784353192,
-        "prepared_at": "2026-11-23T20:13:50.880714+00:00",
-        "relay_source_id": "32912070"
-      },
-      "claim": {
-        "worker_id": "38ff5245d43a4a359fc068564f0e2e74-shard-0",
-        "claimed_at": "2026-12-05T21:58:43.134348+00:00",
-        "lease_expires_at": "2026-12-06T03:58:43.134348+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31299398"
     },
     "10114": {
       "attempts": []
@@ -422687,5 +422695,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:58:43.134372+00:00"
+  "updated_at": "2026-12-05T21:58:49.850435+00:00"
 }
