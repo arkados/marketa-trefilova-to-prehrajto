@@ -44,7 +44,7 @@ def test_owned_legacy_prepared_target_is_not_uploaded_again(tmp_path, monkeypatc
         return "777"
     monkeypatch.setattr("marketa_sync.media.pipeline.uploaded_video_id_by_name", lookup)
     renamed = []
-    monkeypatch.setattr(pipeline, "_target_completed_and_named", lambda _session, video, name: renamed.append((video, name)) or True)
+    monkeypatch.setattr(pipeline, "_target_completed_and_named", lambda _session, video, name: False if processing else renamed.append((video, name)) or True)
     relay = Mock(side_effect=AssertionError("The prepared target must never be uploaded again"))
     monkeypatch.setattr("marketa_sync.media.pipeline.relay_upload", relay)
     film = Film(1, "film", "The Film", None, 2000, 120, "en")

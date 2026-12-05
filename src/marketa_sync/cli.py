@@ -78,7 +78,8 @@ def ordered_plans(pipelines, films, limit, *, excluded=(), prefer_fresh=False):
     pending_plans.sort(key=priority)
     fresh_plans.sort(key=priority)
     if prefer_fresh and fresh_plans:
-        return [fresh_plans[0], *pending_plans, *fresh_plans[1:]][:limit]
+        fresh_slots = max(1, limit - 1)
+        return [*fresh_plans[:fresh_slots], *pending_plans, *fresh_plans[fresh_slots:]][:limit]
     return (pending_plans + fresh_plans)[:limit]
 
 
