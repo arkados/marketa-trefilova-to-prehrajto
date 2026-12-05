@@ -219011,13 +219011,6 @@
           "source_id": "12999464",
           "reason": "Source detail has no authenticated download link; source_id=12999464",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:17:01.136935+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "12999464",
-          "reason": "Source detail has no authenticated download link; source_id=12999464",
-          "permanent": false,
           "attempted_at": "2026-12-05T14:47:45.296713+00:00"
         },
         {
@@ -219026,6 +219019,13 @@
           "reason": "Source detail has no authenticated download link; source_id=12999464",
           "permanent": false,
           "attempted_at": "2026-12-05T17:15:56.943818+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "12999464",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:49:54.858727+00:00"
         }
       ],
       "last_plan": {
@@ -219036,12 +219036,6 @@
       "source_repair_requested": {
         "source_id": "12999464",
         "requested_at": "2026-12-05T17:15:56.943800+00:00"
-      },
-      "claim": {
-        "worker_id": "6a1037b97f2d4626bd0cfc408cff31a8-shard-0",
-        "claimed_at": "2026-12-05T19:49:30.179841+00:00",
-        "lease_expires_at": "2026-12-06T01:49:30.179841+00:00",
-        "run_id": "47553897356"
       }
     },
     "28636": {
@@ -219974,7 +219968,7 @@
       "last_plan": {
         "source_id": "34059482",
         "display_name": "Demons 4K CZ Dabing",
-        "planned_at": "2026-12-05T17:16:08.376997+00:00"
+        "planned_at": "2026-12-05T19:49:55.923236+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059482",
@@ -225509,7 +225503,7 @@
       "last_plan": {
         "source_id": "11716626",
         "display_name": "Mary Poppins Returns 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:49:28.963628+00:00"
+        "planned_at": "2026-12-05T19:49:55.411289+00:00"
       },
       "previous_target_id": "31280343",
       "prepared": {
@@ -421155,5 +421149,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:49:49.000110+00:00"
+  "updated_at": "2026-12-05T19:49:55.923250+00:00"
 }
