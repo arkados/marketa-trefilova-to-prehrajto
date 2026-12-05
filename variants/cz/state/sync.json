@@ -94523,6 +94523,12 @@
       "source_repair_requested": {
         "source_id": "28375423",
         "requested_at": "2026-12-05T19:23:50.942094+00:00"
+      },
+      "claim": {
+        "worker_id": "3c92a7429ce24ef59f0422da6733d23e-shard-0",
+        "claimed_at": "2026-12-05T21:59:04.795368+00:00",
+        "lease_expires_at": "2026-12-06T03:59:04.795368+00:00",
+        "run_id": "47553897356"
       }
     },
     "22349": {
@@ -97671,7 +97677,7 @@
       "last_plan": {
         "source_id": "30162743",
         "display_name": "The Snow Sister (Snøsøsteren) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:59:00.485571+00:00"
+        "planned_at": "2026-12-05T21:59:06.674094+00:00"
       },
       "source_repair_requested": {
         "source_id": "30162743",
@@ -234500,6 +234506,13 @@
           "target_video_id": "31299356",
           "permanent": false,
           "attempted_at": "2026-11-23T20:17:58.398366+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34592701",
+          "target_video_id": "31299356",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:59:08.141312+00:00"
         }
       ],
       "last_plan": {
@@ -234510,7 +234523,7 @@
       "previous_target_id": "31299356",
       "prepared": {
         "target_video_id": "31299356",
-        "size_bytes": 1810624673,
+        "size_bytes": 1800000000,
         "prepared_at": "2026-11-23T20:12:24.665078+00:00",
         "relay_source_id": "34592701"
       }
@@ -234673,7 +234686,7 @@
       "last_plan": {
         "source_id": "29759364",
         "display_name": "Rez Ball 1080p CZ Dabing",
-        "planned_at": "2026-11-23T20:19:04.297821+00:00"
+        "planned_at": "2026-12-05T21:59:06.117408+00:00"
       },
       "previous_target_id": "31299967",
       "prepared": {
@@ -234681,6 +234694,12 @@
         "size_bytes": 2387260317,
         "prepared_at": "2026-11-23T20:19:09.278519+00:00",
         "relay_source_id": "29759364"
+      },
+      "claim": {
+        "worker_id": "8d9b24b9f7d34bda80b36b5f6f0da172-shard-0",
+        "claimed_at": "2026-12-05T21:59:07.550313+00:00",
+        "lease_expires_at": "2026-12-06T03:59:07.550313+00:00",
+        "run_id": "47553897356"
       }
     },
     "4118": {
@@ -422689,5 +422708,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:59:00.485584+00:00"
+  "updated_at": "2026-12-05T21:59:08.141330+00:00"
 }
