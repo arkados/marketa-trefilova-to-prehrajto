@@ -14411,6 +14411,12 @@
       "source_repair_requested": {
         "source_id": "31642324",
         "requested_at": "2026-12-05T13:47:51.167792+00:00"
+      },
+      "claim": {
+        "worker_id": "a323b8cd50f644e19093c0a4ad1fb663-shard-0",
+        "claimed_at": "2026-12-05T16:26:25.108937+00:00",
+        "lease_expires_at": "2026-12-05T22:26:25.108937+00:00",
+        "run_id": "47530234919"
       }
     },
     "515": {
@@ -16633,7 +16639,7 @@
       "last_plan": {
         "source_id": "34040803",
         "display_name": "Gaslight 720p CZ Dabing",
-        "planned_at": "2026-12-05T13:47:57.301936+00:00"
+        "planned_at": "2026-12-05T16:26:26.851393+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040803",
@@ -129413,7 +129419,7 @@
       "last_plan": {
         "source_id": "20753761",
         "display_name": "Repo Man 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:26:20.033552+00:00"
+        "planned_at": "2026-12-05T16:26:26.274495+00:00"
       },
       "previous_target_id": "30984945",
       "prepared": {
@@ -151000,13 +151006,6 @@
           "source_id": "34852429",
           "target_video_id": "30988147",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:23:12.578844+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34852429",
-          "target_video_id": "30988147",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:07:53.231779+00:00"
         },
         {
@@ -151015,6 +151014,13 @@
           "target_video_id": "30988147",
           "permanent": false,
           "attempted_at": "2026-11-22T23:49:43.427652+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34852429",
+          "target_video_id": "30988147",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:26:25.502132+00:00"
         }
       ],
       "last_plan": {
@@ -151028,12 +151034,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T07:40:25.654399+00:00",
         "relay_source_id": "34852429"
-      },
-      "claim": {
-        "worker_id": "df5cb5fa46874bf39531339f20f23dc7-shard-0",
-        "claimed_at": "2026-12-05T16:26:18.855716+00:00",
-        "lease_expires_at": "2026-12-05T22:26:18.855716+00:00",
-        "run_id": "47530234919"
       }
     },
     "11389": {
@@ -419589,5 +419589,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:26:21.069447+00:00"
+  "updated_at": "2026-12-05T16:26:26.851406+00:00"
 }
