@@ -53026,6 +53026,12 @@
       "source_repair_requested": {
         "source_id": "34078947",
         "requested_at": "2026-12-05T19:14:04.353127+00:00"
+      },
+      "claim": {
+        "worker_id": "292c6ad9b8974fdfaee10f4cd9b703bb-shard-0",
+        "claimed_at": "2026-12-05T21:49:52.080745+00:00",
+        "lease_expires_at": "2026-12-06T03:49:52.080745+00:00",
+        "run_id": "47553897356"
       }
     },
     "36792": {
@@ -233010,17 +233016,23 @@
           "attempted_at": "2026-11-23T19:06:31.582624+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29429017",
-        "display_name": "False Trail SD CZ Dabing",
-        "planned_at": "2026-12-05T21:49:46.602348+00:00"
-      },
       "previous_target_id": "31297222",
-      "prepared": {
+      "upload": {
         "target_video_id": "31297222",
-        "size_bytes": 1446449218,
-        "prepared_at": "2026-11-23T19:04:47.811606+00:00",
-        "relay_source_id": "29429017"
+        "display_name": "False Trail SD CZ Dabing",
+        "source_id": "29429017",
+        "source_url": "https://sdilej.cz/29429017/falesna-stopa-2011-ruthen.mkv",
+        "source_filename": "Falešná stopa (2011) Ruthen.mkv",
+        "size_bytes": 1400000000,
+        "width": 720,
+        "height": 304,
+        "audio_language": "cs",
+        "language_probability": 0.9699530601501465,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/false-trail-sd-cz-dabing-mkv/d436c5bfe64ef655",
+        "uploaded_at": "2026-12-05T21:49:52.930046+00:00"
       }
     },
     "5531": {
@@ -422433,5 +422445,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:49:47.501686+00:00"
+  "updated_at": "2026-12-05T21:49:52.930063+00:00"
 }
