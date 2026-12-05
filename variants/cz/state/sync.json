@@ -214535,6 +214535,12 @@
       "source_repair_requested": {
         "source_id": "34058008",
         "requested_at": "2026-12-05T17:14:26.206081+00:00"
+      },
+      "claim": {
+        "worker_id": "dd476717e810495e8f900ae233e4c68d-shard-0",
+        "claimed_at": "2026-12-05T22:20:08.836260+00:00",
+        "lease_expires_at": "2026-12-06T04:20:08.836260+00:00",
+        "run_id": "47553897356"
       }
     },
     "26457": {
@@ -216042,7 +216048,7 @@
       "last_plan": {
         "source_id": "30135136",
         "display_name": "The Christmas Heart 720p CZ Dabing",
-        "planned_at": "2026-12-05T22:20:05.500247+00:00"
+        "planned_at": "2026-12-05T22:20:10.367974+00:00"
       },
       "source_repair_requested": {
         "source_id": "30135136",
@@ -236313,17 +236319,23 @@
           "attempted_at": "2026-11-23T22:02:51.570505+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34513574",
-        "display_name": "Dear Paris 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:20:00.967784+00:00"
-      },
       "previous_target_id": "31307773",
-      "prepared": {
+      "upload": {
         "target_video_id": "31307773",
-        "size_bytes": 4722741838,
-        "prepared_at": "2026-11-23T21:56:49.720801+00:00",
-        "relay_source_id": "34513574"
+        "display_name": "Dear Paris 1080p CZ Dabing",
+        "source_id": "34513574",
+        "source_url": "https://sdilej.cz/34513574/pariz-mezi-nebem-a-zemi-2024-komedie-francie-czdab.bluray.1080p.mkv",
+        "source_filename": "Paříž mezi nebem a zemí (2024) komedie Francie CZdab.BluRay.1080p.mkv",
+        "size_bytes": 4700000000,
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9809949994087219,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/dear-paris-1080p-cz-dabing-mkv/eb3f3e61109252af",
+        "uploaded_at": "2026-12-05T22:20:11.102991+00:00"
       }
     },
     "5465": {
@@ -236345,7 +236357,7 @@
       "last_plan": {
         "source_id": "33886837",
         "display_name": "Chevalier 1080p CZ Dabing",
-        "planned_at": "2026-11-23T21:57:06.427194+00:00"
+        "planned_at": "2026-12-05T22:20:09.723811+00:00"
       },
       "previous_target_id": "31307782",
       "prepared": {
@@ -423002,5 +423014,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:20:05.500260+00:00"
+  "updated_at": "2026-12-05T22:20:11.103009+00:00"
 }
