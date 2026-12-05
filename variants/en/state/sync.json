@@ -22500,7 +22500,7 @@
       "last_plan": {
         "source_id": "6556256",
         "display_name": "Sanctuary (Freistatt) 720p CZ titulky",
-        "planned_at": "2026-12-05T20:12:50.946118+00:00"
+        "planned_at": "2026-12-05T20:43:04.127555+00:00"
       },
       "previous_target_id": "30986677",
       "prepared": {
@@ -22961,13 +22961,6 @@
           "source_id": "23240065",
           "target_video_id": "30988745",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:09:08.995036+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "23240065",
-          "target_video_id": "30988745",
-          "permanent": false,
           "attempted_at": "2026-12-05T19:41:48.662491+00:00"
         },
         {
@@ -22976,6 +22969,13 @@
           "target_video_id": "30988745",
           "permanent": false,
           "attempted_at": "2026-12-05T20:12:37.474404+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "23240065",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:43:02.573951+00:00"
         }
       ],
       "last_plan": {
@@ -22989,12 +22989,6 @@
         "size_bytes": 8199999999,
         "prepared_at": "2026-11-11T09:46:13.396689+00:00",
         "relay_source_id": "23240065"
-      },
-      "claim": {
-        "worker_id": "e3943a8a47c94f428366450cd2d02aee-shard-0",
-        "claimed_at": "2026-12-05T20:42:42.013688+00:00",
-        "lease_expires_at": "2026-12-06T02:42:42.013688+00:00",
-        "run_id": "47553897356"
       }
     },
     "10731": {
@@ -101196,5 +101190,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:42:58.467630+00:00"
+  "updated_at": "2026-12-05T20:43:04.127568+00:00"
 }
