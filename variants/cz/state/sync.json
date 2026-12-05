@@ -121097,13 +121097,6 @@
           "source_id": "34952768",
           "target_video_id": "30983806",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:52:02.590125+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34952768",
-          "target_video_id": "30983806",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:16:53.181055+00:00"
         },
         {
@@ -121112,6 +121105,13 @@
           "target_video_id": "30983806",
           "permanent": false,
           "attempted_at": "2026-11-22T22:59:20.098493+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34952768",
+          "target_video_id": "30983806",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:16:00.050410+00:00"
         }
       ],
       "last_plan": {
@@ -121125,12 +121125,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T14:51:02.683791+00:00",
         "relay_source_id": "34952768"
-      },
-      "claim": {
-        "worker_id": "3da027eb56544b0f923c7c19183663a6-shard-0",
-        "claimed_at": "2026-12-05T12:15:50.155554+00:00",
-        "lease_expires_at": "2026-12-05T18:15:50.155554+00:00",
-        "run_id": "47507863829"
       }
     },
     "13010": {
@@ -205099,18 +205093,19 @@
           "source_id": "34897969",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T01:29:28.089235+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34897969",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T12:16:00.441659+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34897969",
         "display_name": "Doblba! 1080p CZ Dabing",
         "planned_at": "2026-12-05T12:14:38.097997+00:00"
-      },
-      "claim": {
-        "worker_id": "150dbf8382f84b78afbabef7c1e59f63-shard-0",
-        "claimed_at": "2026-12-05T12:14:38.776131+00:00",
-        "lease_expires_at": "2026-12-05T18:14:38.776131+00:00",
-        "run_id": "47507863829"
       }
     },
     "30273": {
@@ -417364,5 +417359,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:15:56.288750+00:00"
+  "updated_at": "2026-12-05T12:16:00.441680+00:00"
 }
