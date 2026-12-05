@@ -228488,7 +228488,7 @@
       "last_plan": {
         "source_id": "34285051",
         "display_name": "Twister 4K CZ Dabing",
-        "planned_at": "2026-12-05T20:39:11.429662+00:00"
+        "planned_at": "2026-12-05T20:39:16.575604+00:00"
       },
       "previous_target_id": "31287418",
       "prepared": {
@@ -299467,7 +299467,13 @@
       "last_plan": {
         "source_id": "29538668",
         "display_name": "I.Q. SD CZ Dabing",
-        "planned_at": "2026-12-05T20:39:11.940773+00:00"
+        "planned_at": "2026-12-05T20:39:17.079955+00:00"
+      },
+      "claim": {
+        "worker_id": "f7d6bb2ef31e40aaa720ebcb137fe767-shard-0",
+        "claimed_at": "2026-12-05T20:39:17.895796+00:00",
+        "lease_expires_at": "2026-12-06T02:39:17.895796+00:00",
+        "run_id": "47553897356"
       }
     },
     "11935": {
@@ -308472,13 +308478,6 @@
           "source_id": "32943053",
           "reason": "Source detail has no authenticated download link; source_id=32943053",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:56:14.588135+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32943053",
-          "reason": "Source detail has no authenticated download link; source_id=32943053",
-          "permanent": false,
           "attempted_at": "2026-12-05T15:32:37.912581+00:00"
         },
         {
@@ -308487,6 +308486,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32943053",
           "permanent": false,
           "attempted_at": "2026-12-05T17:57:53.806036+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32943053",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:39:31.461403+00:00"
         }
       ],
       "last_plan": {
@@ -308497,12 +308503,6 @@
       "source_repair_requested": {
         "source_id": "32943053",
         "requested_at": "2026-12-05T17:57:53.806017+00:00"
-      },
-      "claim": {
-        "worker_id": "1e613483184c46cb8e2fe8f9f4422586-shard-0",
-        "claimed_at": "2026-12-05T20:39:10.932769+00:00",
-        "lease_expires_at": "2026-12-06T02:39:10.932769+00:00",
-        "run_id": "47553897356"
       }
     },
     "17067": {
@@ -421687,5 +421687,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:39:11.940787+00:00"
+  "updated_at": "2026-12-05T20:39:31.461421+00:00"
 }
