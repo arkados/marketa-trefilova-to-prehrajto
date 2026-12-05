@@ -22241,7 +22241,7 @@
       "last_plan": {
         "source_id": "13368212",
         "display_name": "The Thing from Another World SD CZ titulky",
-        "planned_at": "2026-12-05T14:25:45.577962+00:00"
+        "planned_at": "2026-12-05T14:56:05.724720+00:00"
       },
       "previous_target_id": "30984580",
       "prepared": {
@@ -25405,13 +25405,6 @@
           "source_id": "30078440",
           "target_video_id": "31013953",
           "permanent": false,
-          "attempted_at": "2026-12-05T13:20:08.027623+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30078440",
-          "target_video_id": "31013953",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:54:50.405138+00:00"
         },
         {
@@ -25420,6 +25413,13 @@
           "target_video_id": "31013953",
           "permanent": false,
           "attempted_at": "2026-12-05T14:25:36.225725+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30078440",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:56:04.626167+00:00"
         }
       ],
       "last_plan": {
@@ -25433,12 +25433,6 @@
         "size_bytes": 8400000000,
         "prepared_at": "2026-11-13T15:20:13.587314+00:00",
         "relay_source_id": "30078440"
-      },
-      "claim": {
-        "worker_id": "66e3a923f17f482d8c8d0d679cf01462-shard-0",
-        "claimed_at": "2026-12-05T14:55:44.207322+00:00",
-        "lease_expires_at": "2026-12-05T20:55:44.207322+00:00",
-        "run_id": "47530234919"
       }
     },
     "2597": {
@@ -101142,5 +101136,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:56:00.507125+00:00"
+  "updated_at": "2026-12-05T14:56:05.724732+00:00"
 }
