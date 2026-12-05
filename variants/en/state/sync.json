@@ -22295,13 +22295,6 @@
           "source_id": "7004752",
           "target_video_id": "30984744",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:41:29.302613+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "7004752",
-          "target_video_id": "30984744",
-          "permanent": false,
           "attempted_at": "2026-12-05T20:12:07.406332+00:00"
         },
         {
@@ -22310,6 +22303,13 @@
           "source_id": "7004752",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:42:34.005172+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "7004752",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:52:18.991379+00:00"
         }
       ],
       "last_plan": {
@@ -22323,12 +22323,6 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-10T17:31:13.062687+00:00",
         "relay_source_id": "7004752"
-      },
-      "claim": {
-        "worker_id": "3dfc67c67c654c81a7d1a49263a0da9d-shard-0",
-        "claimed_at": "2026-12-05T20:51:58.744154+00:00",
-        "lease_expires_at": "2026-12-06T02:51:58.744154+00:00",
-        "run_id": "47553897356"
       }
     },
     "22652": {
@@ -22469,7 +22463,7 @@
       "last_plan": {
         "source_id": "34285530",
         "display_name": "Truth & Treason 4K CZ titulky",
-        "planned_at": "2026-12-05T20:42:34.644026+00:00"
+        "planned_at": "2026-12-05T20:52:02.574533+00:00"
       },
       "previous_target_id": "30986247",
       "prepared": {
@@ -22477,6 +22471,12 @@
         "size_bytes": 5800000000,
         "prepared_at": "2026-11-10T23:43:36.905558+00:00",
         "relay_source_id": "34285530"
+      },
+      "claim": {
+        "worker_id": "3dfe52078f0b41b5a03188b5e3d2aa50-shard-0",
+        "claimed_at": "2026-12-05T20:52:03.407367+00:00",
+        "lease_expires_at": "2026-12-06T02:52:03.407367+00:00",
+        "run_id": "47553897356"
       }
     },
     "18655": {
@@ -101203,5 +101203,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:51:58.744182+00:00"
+  "updated_at": "2026-12-05T20:52:18.991396+00:00"
 }
