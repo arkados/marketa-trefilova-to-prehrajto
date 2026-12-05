@@ -66521,6 +66521,12 @@
       "source_repair_requested": {
         "source_id": "34237868",
         "requested_at": "2026-12-05T19:17:00.403944+00:00"
+      },
+      "claim": {
+        "worker_id": "8cf80da6720d4be2a6e4f2b9a53d8286-shard-0",
+        "claimed_at": "2026-12-05T21:53:02.275733+00:00",
+        "lease_expires_at": "2026-12-06T03:53:02.275733+00:00",
+        "run_id": "47553897356"
       }
     },
     "2085": {
@@ -66828,7 +66834,7 @@
       "last_plan": {
         "source_id": "34854442",
         "display_name": "Jumanji 4K CZ Dabing",
-        "planned_at": "2026-12-05T21:52:58.324590+00:00"
+        "planned_at": "2026-12-05T21:53:04.337437+00:00"
       },
       "source_repair_requested": {
         "source_id": "34854442",
@@ -233558,7 +233564,7 @@
       "last_plan": {
         "source_id": "25335189",
         "display_name": "10 Days of a Good Man (İyi Adamın 10 Günü) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T19:33:16.944941+00:00"
+        "planned_at": "2026-12-05T21:53:03.745077+00:00"
       },
       "previous_target_id": "31298350",
       "prepared": {
@@ -233581,17 +233587,23 @@
           "attempted_at": "2026-11-23T19:36:20.395624+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32070658",
-        "display_name": "Death of a Gunfighter SD CZ Dabing",
-        "planned_at": "2026-12-05T21:52:57.097616+00:00"
-      },
       "previous_target_id": "31298354",
-      "prepared": {
+      "upload": {
         "target_video_id": "31298354",
-        "size_bytes": 1408106548,
-        "prepared_at": "2026-11-23T19:33:36.032761+00:00",
-        "relay_source_id": "32070658"
+        "display_name": "Death of a Gunfighter SD CZ Dabing",
+        "source_id": "32070658",
+        "source_url": "https://sdilej.cz/32070658/smrt-pistolnika.avi",
+        "source_filename": "Smrt pistolníka.avi",
+        "size_bytes": 1400000000,
+        "width": 720,
+        "height": 408,
+        "audio_language": "cs",
+        "language_probability": 0.9341006278991699,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/death-of-a-gunfighter-sd-cz-dabing-avi/37c5ab33056dc89b",
+        "uploaded_at": "2026-12-05T21:53:04.796001+00:00"
       }
     },
     "15513": {
@@ -422531,5 +422543,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:52:58.324603+00:00"
+  "updated_at": "2026-12-05T21:53:04.796021+00:00"
 }
