@@ -98976,13 +98976,6 @@
     "2618": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "33205518",
-          "reason": "Source detail has no authenticated download link; source_id=33205518",
-          "permanent": false,
-          "attempted_at": "2026-11-09T03:26:25.852539+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33205518",
@@ -98995,16 +98988,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33205518",
           "permanent": false,
           "attempted_at": "2026-12-05T10:58:36.434171+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33205518",
+          "reason": "Source detail has no authenticated download link; source_id=33205518",
+          "permanent": false,
+          "attempted_at": "2026-12-05T14:10:04.194747+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33205518",
         "display_name": "Ready or Not 4K CZ Dabing",
-        "planned_at": "2026-12-05T14:09:48.775855+00:00"
+        "planned_at": "2026-12-05T14:10:00.134447+00:00"
       },
       "source_repair_requested": {
         "source_id": "33205518",
-        "requested_at": "2026-12-05T10:58:36.434147+00:00"
+        "requested_at": "2026-12-05T14:10:04.194730+00:00"
       }
     },
     "18107": {
@@ -100657,7 +100657,7 @@
       "last_plan": {
         "source_id": "34379157",
         "display_name": "48 Hrs. 4K CZ Dabing",
-        "planned_at": "2026-12-05T11:25:01.307734+00:00"
+        "planned_at": "2026-12-05T14:10:00.544079+00:00"
       }
     },
     "25591": {
@@ -141583,7 +141583,7 @@
       "last_plan": {
         "source_id": "29099333",
         "display_name": "Wolves' Lairs (Vlčie diery) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:25:50.644368+00:00"
+        "planned_at": "2026-12-05T14:09:59.614518+00:00"
       },
       "previous_target_id": "30986987",
       "prepared": {
@@ -141591,6 +141591,12 @@
         "size_bytes": 4800000000,
         "prepared_at": "2026-11-11T03:08:42.732751+00:00",
         "relay_source_id": "29099333"
+      },
+      "claim": {
+        "worker_id": "ca9690f755ae4b1ea8d344fe4bd2ffe7-shard-0",
+        "claimed_at": "2026-12-05T14:10:01.657212+00:00",
+        "lease_expires_at": "2026-12-05T20:10:01.657212+00:00",
+        "run_id": "47507863829"
       }
     },
     "17555": {
@@ -419581,5 +419587,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:09:54.454638+00:00"
+  "updated_at": "2026-12-05T14:10:04.194753+00:00"
 }
