@@ -121258,13 +121258,6 @@
           "source_id": "32962420",
           "target_video_id": "30984000",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:34:46.133161+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32962420",
-          "target_video_id": "30984000",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:55:56.607374+00:00"
         },
         {
@@ -121273,6 +121266,13 @@
           "target_video_id": "30984000",
           "permanent": false,
           "attempted_at": "2026-11-22T22:42:16.198354+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32962420",
+          "target_video_id": "30984000",
+          "permanent": false,
+          "attempted_at": "2026-12-05T02:31:19.797096+00:00"
         }
       ],
       "last_plan": {
@@ -165567,7 +165567,7 @@
       "last_plan": {
         "source_id": "35183108",
         "display_name": "Mamas & Papas 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:42:15.705231+00:00"
+        "planned_at": "2026-12-05T02:31:17.581250+00:00"
       },
       "previous_target_id": "31061848",
       "prepared": {
@@ -165575,6 +165575,12 @@
         "size_bytes": 2700000000,
         "prepared_at": "2026-11-15T13:02:10.723325+00:00",
         "relay_source_id": "35183108"
+      },
+      "claim": {
+        "worker_id": "ea5b3fc6a7e34e6ab811ece3f5350fba-shard-0",
+        "claimed_at": "2026-12-05T02:31:18.771839+00:00",
+        "lease_expires_at": "2026-12-05T08:31:18.771839+00:00",
+        "run_id": "47463819550"
       }
     },
     "26815": {
@@ -270128,6 +270134,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32924786",
           "permanent": false,
           "attempted_at": "2026-11-25T16:14:57.524649+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32924786",
+          "reason": "Source detail has no authenticated download link; source_id=32924786",
+          "permanent": false,
+          "attempted_at": "2026-12-05T02:31:20.197888+00:00"
         }
       ],
       "last_plan": {
@@ -270137,7 +270150,7 @@
       },
       "source_repair_requested": {
         "source_id": "32924786",
-        "requested_at": "2026-11-25T16:14:57.524599+00:00"
+        "requested_at": "2026-12-05T02:31:20.197862+00:00"
       }
     },
     "16365": {
@@ -270436,7 +270449,7 @@
       "last_plan": {
         "source_id": "19144012",
         "display_name": "Magic Arch 3D (Polnoe pogruzhenie) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T02:31:13.001799+00:00"
+        "planned_at": "2026-12-05T02:31:18.096698+00:00"
       },
       "source_repair_requested": {
         "source_id": "19144012",
@@ -412868,5 +412881,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T02:31:13.338689+00:00"
+  "updated_at": "2026-12-05T02:31:20.197898+00:00"
 }
