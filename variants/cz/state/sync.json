@@ -48291,13 +48291,6 @@
     "11846": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "33504364",
-          "reason": "Request failed for https://sdilej.cz/33504364/say.anything...1989.1080p.czaud-enaud-entit.mp4 (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-11-03T11:16:07.795089+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33504364",
@@ -48310,18 +48303,19 @@
           "source_id": "33504364",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T05:50:15.101246+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33504364",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T13:59:39.621046+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33504364",
         "display_name": "Say Anything... 1080p CZ Dabing",
         "planned_at": "2026-12-05T13:58:07.553827+00:00"
-      },
-      "claim": {
-        "worker_id": "e1cdd37298294a4fa690a239c049f69c-shard-0",
-        "claimed_at": "2026-12-05T13:58:12.459332+00:00",
-        "lease_expires_at": "2026-12-05T19:58:12.459332+00:00",
-        "run_id": "47507863829"
       }
     },
     "1284": {
@@ -52881,7 +52875,7 @@
       "last_plan": {
         "source_id": "33424861",
         "display_name": "The Front Page 1080p CZ Dabing",
-        "planned_at": "2026-12-05T13:59:28.260977+00:00"
+        "planned_at": "2026-12-05T13:59:40.634027+00:00"
       },
       "source_repair_requested": {
         "source_id": "33424861",
@@ -123781,7 +123775,7 @@
       "last_plan": {
         "source_id": "16147077",
         "display_name": "Panic Room 1080p CZ Dabing",
-        "planned_at": "2026-12-05T13:59:27.613484+00:00"
+        "planned_at": "2026-12-05T13:59:40.121505+00:00"
       },
       "previous_target_id": "30984104",
       "prepared": {
@@ -419587,5 +419581,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T13:59:28.260990+00:00"
+  "updated_at": "2026-12-05T13:59:40.634043+00:00"
 }
