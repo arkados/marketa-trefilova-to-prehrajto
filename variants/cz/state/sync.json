@@ -14386,13 +14386,6 @@
           "source_id": "31642324",
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
-          "attempted_at": "2026-12-05T13:47:51.167809+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31642324",
-          "reason": "Source detail has no authenticated download link; source_id=31642324",
-          "permanent": false,
           "attempted_at": "2026-12-05T16:26:32.514231+00:00"
         },
         {
@@ -14401,6 +14394,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
           "attempted_at": "2026-12-05T19:06:12.516460+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31642324",
+          "reason": "Source detail has no authenticated download link; source_id=31642324",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:42:48.898994+00:00"
         }
       ],
       "last_plan": {
@@ -14410,7 +14410,7 @@
       },
       "source_repair_requested": {
         "source_id": "31642324",
-        "requested_at": "2026-12-05T19:06:12.516443+00:00"
+        "requested_at": "2026-12-05T21:42:48.898976+00:00"
       }
     },
     "515": {
@@ -16633,11 +16633,17 @@
       "last_plan": {
         "source_id": "34040803",
         "display_name": "Gaslight 720p CZ Dabing",
-        "planned_at": "2026-12-05T19:06:27.045480+00:00"
+        "planned_at": "2026-12-05T21:42:45.975840+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040803",
         "requested_at": "2026-12-05T19:06:31.850102+00:00"
+      },
+      "claim": {
+        "worker_id": "5c9bc36bb67e4f3cbf2e24d42e548807-shard-0",
+        "claimed_at": "2026-12-05T21:42:48.011055+00:00",
+        "lease_expires_at": "2026-12-06T03:42:48.011055+00:00",
+        "run_id": "47553897356"
       }
     },
     "32655": {
@@ -16702,7 +16708,7 @@
       "last_plan": {
         "source_id": "34061066",
         "display_name": "The Lion in Winter 720p CZ Dabing",
-        "planned_at": "2026-12-05T19:06:47.546694+00:00"
+        "planned_at": "2026-12-05T21:42:47.099359+00:00"
       },
       "source_repair_requested": {
         "source_id": "34061066",
@@ -231828,7 +231834,7 @@
       "last_plan": {
         "source_id": "32422310",
         "display_name": "The Return of Casanova (Le retour de Casanova) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:42:39.557165+00:00"
+        "planned_at": "2026-12-05T21:42:45.460774+00:00"
       },
       "previous_target_id": "31295710",
       "prepared": {
@@ -231836,6 +231842,12 @@
         "size_bytes": 4277093785,
         "prepared_at": "2026-11-23T18:09:28.042401+00:00",
         "relay_source_id": "32422310"
+      },
+      "claim": {
+        "worker_id": "ca586459e08247f8abacbee7034bc1e6-shard-0",
+        "claimed_at": "2026-12-05T21:42:48.503861+00:00",
+        "lease_expires_at": "2026-12-06T03:42:48.503861+00:00",
+        "run_id": "47553897356"
       }
     },
     "28938": {
@@ -422234,5 +422246,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:42:40.712923+00:00"
+  "updated_at": "2026-12-05T21:42:48.899001+00:00"
 }
