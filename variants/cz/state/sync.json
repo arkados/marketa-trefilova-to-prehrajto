@@ -9885,6 +9885,12 @@
       "source_repair_requested": {
         "source_id": "34836329",
         "requested_at": "2026-12-04T12:24:13.652564+00:00"
+      },
+      "claim": {
+        "worker_id": "ebbae32e3c594e0da89ae852fbdcb624-shard-0",
+        "claimed_at": "2026-12-05T05:32:46.710173+00:00",
+        "lease_expires_at": "2026-12-05T11:32:46.710173+00:00",
+        "run_id": "47463819550"
       }
     },
     "356": {
@@ -10484,7 +10490,7 @@
       "last_plan": {
         "source_id": "32934317",
         "display_name": "Big Fish 4K CZ Dabing",
-        "planned_at": "2026-12-05T05:32:42.806920+00:00"
+        "planned_at": "2026-12-05T05:32:48.363043+00:00"
       },
       "source_repair_requested": {
         "source_id": "32934317",
@@ -131192,13 +131198,6 @@
           "source_id": "30715672",
           "target_video_id": "30985476",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:44:30.675873+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30715672",
-          "target_video_id": "30985476",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:08:54.015207+00:00"
         },
         {
@@ -131207,6 +131206,13 @@
           "target_video_id": "30985476",
           "permanent": false,
           "attempted_at": "2026-11-22T22:51:52.708372+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30715672",
+          "target_video_id": "30985476",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:32:49.712630+00:00"
         }
       ],
       "last_plan": {
@@ -196936,7 +196942,7 @@
       "last_plan": {
         "source_id": "29426504",
         "display_name": "Women on the Run (Ženy v běhu) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:51:51.887911+00:00"
+        "planned_at": "2026-12-05T05:32:47.853336+00:00"
       },
       "previous_target_id": "31215526",
       "prepared": {
@@ -196944,6 +196950,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-20T23:36:05.522998+00:00",
         "relay_source_id": "29426504"
+      },
+      "claim": {
+        "worker_id": "7ef91fda6e2f4ddeb65dceb4ed71ba53-shard-0",
+        "claimed_at": "2026-12-05T05:32:49.136633+00:00",
+        "lease_expires_at": "2026-12-05T11:32:49.136633+00:00",
+        "run_id": "47463819550"
       }
     },
     "21657": {
@@ -415595,5 +415607,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:32:42.806935+00:00"
+  "updated_at": "2026-12-05T05:32:49.712650+00:00"
 }
