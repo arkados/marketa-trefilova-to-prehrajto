@@ -63549,6 +63549,13 @@
           "reason": "Request failed for https://sdilej.cz/34788744/zrzoun-1957-.mp4 (HTTP None)",
           "permanent": false,
           "attempted_at": "2026-12-04T17:58:59.370518+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34788744",
+          "target_video_id": "31740539",
+          "permanent": false,
+          "attempted_at": "2026-12-05T05:56:19.849098+00:00"
         }
       ],
       "last_plan": {
@@ -63559,12 +63566,6 @@
       "source_repair_requested": {
         "source_id": "34788744",
         "requested_at": "2026-12-04T17:58:59.370504+00:00"
-      },
-      "claim": {
-        "worker_id": "47d61b310b6b448f90ff37d51b7c36d4-shard-0",
-        "claimed_at": "2026-12-05T05:53:25.165027+00:00",
-        "lease_expires_at": "2026-12-05T11:53:25.165027+00:00",
-        "run_id": "47463819550"
       },
       "previous_target_id": "31740539",
       "prepared": {
@@ -63735,18 +63736,19 @@
           "source_id": "25222284",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T18:01:36.602570+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "25222284",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T05:56:19.352066+00:00"
         }
       ],
       "last_plan": {
         "source_id": "25222284",
         "display_name": "Amen. 720p CZ Dabing",
         "planned_at": "2026-12-05T05:53:54.302071+00:00"
-      },
-      "claim": {
-        "worker_id": "08eef2a56a78493cbc503e0d023cc5c5-shard-0",
-        "claimed_at": "2026-12-05T05:53:55.099312+00:00",
-        "lease_expires_at": "2026-12-05T11:53:55.099312+00:00",
-        "run_id": "47463819550"
       }
     },
     "28709": {
@@ -416118,5 +416120,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T05:55:00.233678+00:00"
+  "updated_at": "2026-12-05T05:56:19.849116+00:00"
 }
