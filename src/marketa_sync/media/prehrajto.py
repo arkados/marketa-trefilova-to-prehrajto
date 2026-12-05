@@ -232,20 +232,15 @@ def _visible_uploaded_name(element) -> str:
 
 def _normalized_uploaded_name(element) -> str:
     visible_name = PROCESSING_SUFFIX_RE.sub("", _visible_uploaded_name(element))
-    return _film_identity(re.sub(r"\.[a-z0-9]{1,8}$", "", visible_name))
+    return film_name_identity(re.sub(r"\.[a-z0-9]{1,8}$", "", visible_name))
 
 
-def _name_identity(name: str) -> str:
+def film_name_identity(name: str) -> str:
     # Observed target sanitization removes CJK text and fraction symbols as
     # well as punctuation. Ignore them for duplicate prevention, never for
     # proving that transcoding completed.
     return "".join(char for char in name.casefold() if
                    char in "0123456789" or unicodedata.name(char, "").startswith("LATIN "))
-
-
-def _film_identity(name: str) -> str:
-    # Language variants and remake years must retain separate target identities.
-    return _name_identity(name)
 
 
 def _uploaded_video_id_from_html(
@@ -256,7 +251,7 @@ def _uploaded_video_id_from_html(
     allow_filename_extension: bool = True,
 ) -> str | None:
     """Find an exact uploaded name and ID belonging to the same listing row."""
-    wanted = _film_identity(display_name) if allow_filename_extension else display_name.casefold().strip()
+    wanted = film_name_identity(display_name) if allow_filename_extension else display_name.casefold().strip()
     soup = BeautifulSoup(html_text, "html.parser")
     named_elements = soup.find_all(["h1", "h2", "h3", "input"])
     for element in named_elements:
@@ -293,7 +288,7 @@ def _uploaded_video_id_from_html(
                 for item in node.find_all(["h1", "h2", "h3", "input"])
                 if item is not element and _normalized_uploaded_name(item)
             }
-            if other_names - {_film_identity(display_name)}:
+            if other_names - {film_name_identity(display_name)}:
                 break
             match = re.search(r"(?:videoId|video-id)[=/\"':-]+(\d+)", str(node), re.I)
             if match:

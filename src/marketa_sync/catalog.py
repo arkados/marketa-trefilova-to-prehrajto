@@ -16,6 +16,7 @@ from urllib.parse import urlsplit
 import requests
 
 from marketa_sync.media.models import Candidate, Film
+from marketa_sync.media.prehrajto import film_name_identity
 from marketa_sync.media.sources import SelectedSourceStore
 from marketa_sync.media.subtitle_backfill import atomic_write
 from .discovery import POLICY, LEGACY_POLICY, allowed_audio, has_subtitles
@@ -250,21 +251,21 @@ def combined_title(english_title: str, original_title: str | None, language=None
 
 
 def named_films(rows: list[dict], titles: EnglishTitles) -> tuple[list[Film], dict[int, str]]:
-    known = [(row, titles.get(row)) for row in rows]
-    counts = Counter((title or row.get("original_title") or "").casefold() for row, title in known)
-    year_counts = Counter(((title or row.get("original_title") or "").casefold(), row.get("year")) for row, title in known)
+    known = [(row, title, film_name_identity(title)) for row in rows if (title := titles.get(row))]
+    counts = Counter(identity for _, _, identity in known)
+    year_counts = Counter((identity, row.get("year")) for row, _, identity in known)
     films, names = [], {}
-    for row, title in known:
-        if not title:
-            continue
+    for row, title, identity in known:
         film = Film.from_dict({**row, "original_title": titles.original(row),
                               "original_language": titles.original_language(row)})
-        # Keep both recorded names searchable; disambiguate remakes separately.
+        # The target can strip punctuation, so disambiguate titles using the
+        # same identity as the uploaded listing, including when names differ.
         name = combined_title(title, film.original_title, film.original_language)
-        if counts[title.casefold()] > 1 and film.year:
-            name = f"{name} ({film.year})"
-        if counts[title.casefold()] > 1 and (not film.year or year_counts[title.casefold(), film.year] > 1):
-            name = f"{name} [ID {film.cr_film_id}]"
+        if counts[identity] > 1:
+            if film.year:
+                name = f"{name} ({film.year})"
+            if not film.year or year_counts[identity, film.year] > 1:
+                name = f"{name} [ID {film.cr_film_id}]"
         names[film.cr_film_id] = name
         films.append(film)
     return films, names
