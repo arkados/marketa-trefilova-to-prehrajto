@@ -51796,17 +51796,19 @@
       "attempts": []
     },
     "25900": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "31247632",
+          "target_video_id": "31737420",
+          "permanent": false,
+          "attempted_at": "2026-12-05T03:22:49.794993+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31247632",
         "display_name": "Red Dog 1080p CZ Dabing",
         "planned_at": "2026-12-05T03:13:51.680478+00:00"
-      },
-      "claim": {
-        "worker_id": "cc436d7a70a24144a4a971fb21ac47d7-shard-0",
-        "claimed_at": "2026-12-05T03:13:56.574173+00:00",
-        "lease_expires_at": "2026-12-05T09:13:56.574173+00:00",
-        "run_id": "47463819550"
       },
       "previous_target_id": "31737420",
       "prepared": {
@@ -413964,5 +413966,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T03:22:46.434686+00:00"
+  "updated_at": "2026-12-05T03:22:49.795012+00:00"
 }
