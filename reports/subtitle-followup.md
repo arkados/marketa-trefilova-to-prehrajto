@@ -759,3 +759,4 @@ Attach subtitles only after target processing has finished.
 | Darkest Hour SD CZ titulky | 31518293 | https://sdilej.cz/34712030/nejtemnejsi-hodina-darkest-hour-2017-titulky.cz-dvdscr.mkv | Complete: Czech subtitles verified |
 | Starship Troopers 1080p CZ titulky | 31599453 | https://sdilej.cz/35202201/starship.troopers.1997.1080p.bluray.dl.truehd.x264-majo.mkv | Complete: Czech subtitles verified |
 | The Last Duel SD CZ titulky | 31642185 | https://sdilej.cz/32364330/the.last.duel-2021-cz-sktit-v-obraze.mkv | Complete: Czech subtitles verified |
+| Barney's Version 1080p CZ titulky | 31733955 | https://sdilej.cz/33094120/barneyho-zeny-2010-komedie-kanada-italie-dustin-hoffman-czdab-1080p.mkv | Extract Czech track from exact source after processing |
