@@ -218083,11 +218083,17 @@
       "last_plan": {
         "source_id": "29500998",
         "display_name": "Gympl 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:48:57.141932+00:00"
+        "planned_at": "2026-12-05T19:49:01.405506+00:00"
       },
       "source_repair_requested": {
         "source_id": "29500998",
         "requested_at": "2026-12-05T17:15:32.660260+00:00"
+      },
+      "claim": {
+        "worker_id": "a08f7a17851441d9a0544c14ddffd98e-shard-0",
+        "claimed_at": "2026-12-05T19:49:02.162820+00:00",
+        "lease_expires_at": "2026-12-06T01:49:02.162820+00:00",
+        "run_id": "47553897356"
       }
     },
     "32473": {
@@ -225604,6 +225610,13 @@
           "target_video_id": "31280702",
           "permanent": false,
           "attempted_at": "2026-11-23T09:38:49.316072+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32908424",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:49:20.932110+00:00"
         }
       ],
       "last_plan": {
@@ -225635,7 +225648,7 @@
       "last_plan": {
         "source_id": "35103809",
         "display_name": "Hot Shots! Part Deux 4K CZ Dabing",
-        "planned_at": "2026-11-23T09:38:57.368699+00:00"
+        "planned_at": "2026-12-05T19:49:00.899274+00:00"
       },
       "previous_target_id": "31280813",
       "prepared": {
@@ -421135,5 +421148,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:48:57.141945+00:00"
+  "updated_at": "2026-12-05T19:49:20.932126+00:00"
 }
