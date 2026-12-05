@@ -290914,13 +290914,6 @@
           "permanent": false,
           "source_id": "34172114",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T12:49:50.840241+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34172114",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T15:27:43.987728+00:00"
         },
         {
@@ -290929,18 +290922,19 @@
           "source_id": "34172114",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T17:53:46.626381+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34172114",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:35:27.643319+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34172114",
         "display_name": "Hail, Caesar! 4K CZ Dabing",
         "planned_at": "2026-12-05T20:34:58.370781+00:00"
-      },
-      "claim": {
-        "worker_id": "c228604a1f274c2784352ea4d2e4f91c-shard-0",
-        "claimed_at": "2026-12-05T20:35:07.115427+00:00",
-        "lease_expires_at": "2026-12-06T02:35:07.115427+00:00",
-        "run_id": "47553897356"
       }
     },
     "5295": {
@@ -303502,11 +303496,17 @@
       "last_plan": {
         "source_id": "33820414",
         "display_name": "Before I Wake 1080p CZ Dabing",
-        "planned_at": "2026-12-05T20:35:08.133237+00:00"
+        "planned_at": "2026-12-05T20:35:19.490316+00:00"
       },
       "source_repair_requested": {
         "source_id": "33820414",
         "requested_at": "2026-12-05T17:53:58.547924+00:00"
+      },
+      "claim": {
+        "worker_id": "1fc828eb71174388bbbb51c9b2c5d7c6-shard-0",
+        "claimed_at": "2026-12-05T20:35:20.305909+00:00",
+        "lease_expires_at": "2026-12-06T02:35:20.305909+00:00",
+        "run_id": "47553897356"
       }
     },
     "25172": {
@@ -421687,5 +421687,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:35:13.886887+00:00"
+  "updated_at": "2026-12-05T20:35:27.643338+00:00"
 }
