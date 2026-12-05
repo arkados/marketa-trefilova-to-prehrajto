@@ -118539,6 +118539,12 @@
         "size_bytes": 4000000000,
         "prepared_at": "2026-11-10T14:41:32.659404+00:00",
         "relay_source_id": "35184124"
+      },
+      "claim": {
+        "worker_id": "912bbeb9ac354aba8145bb779e893d87-shard-0",
+        "claimed_at": "2026-12-05T02:27:58.281665+00:00",
+        "lease_expires_at": "2026-12-05T08:27:58.281665+00:00",
+        "run_id": "47463819550"
       }
     },
     "35511": {
@@ -124804,7 +124810,7 @@
       "last_plan": {
         "source_id": "14845493",
         "display_name": "Mank 1080p CZ Dabing",
-        "planned_at": "2026-11-22T22:40:52.473540+00:00"
+        "planned_at": "2026-12-05T02:27:58.728189+00:00"
       },
       "previous_target_id": "30984699",
       "prepared": {
@@ -259888,6 +259894,14 @@
           "permanent": false,
           "target_video_id": "31361285",
           "attempted_at": "2026-11-25T06:37:31.031852+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "22343879",
+          "target_video_id": "31361285",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-05T02:27:59.612682+00:00"
         }
       ],
       "last_plan": {
@@ -259895,7 +259909,13 @@
         "display_name": "Comeback Season SD CZ Dabing",
         "planned_at": "2026-12-05T02:27:54.438249+00:00"
       },
-      "previous_target_id": "31361285"
+      "previous_target_id": "31361285",
+      "claim": {
+        "worker_id": "ee770b45a2fc4d2b9243ab216fbf74f0-shard-0",
+        "claimed_at": "2026-12-05T02:27:57.952869+00:00",
+        "lease_expires_at": "2026-12-05T08:27:57.952869+00:00",
+        "run_id": "47463819550"
+      }
     },
     "16745": {
       "attempts": [
@@ -262513,7 +262533,7 @@
       "last_plan": {
         "source_id": "34879492",
         "display_name": "Compliance 1080p CZ Dabing",
-        "planned_at": "2026-12-05T02:27:54.770773+00:00"
+        "planned_at": "2026-12-05T02:27:59.235744+00:00"
       },
       "source_repair_requested": {
         "source_id": "34879492",
@@ -412728,5 +412748,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T02:27:54.770788+00:00"
+  "updated_at": "2026-12-05T02:27:59.612699+00:00"
 }
