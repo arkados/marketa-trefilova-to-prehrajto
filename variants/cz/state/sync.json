@@ -97589,13 +97589,6 @@
     "2185": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30162743",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:45:18.242183+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "30162743",
           "reason": "Source detail has no authenticated download link; source_id=30162743",
@@ -97608,6 +97601,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30162743",
           "permanent": false,
           "attempted_at": "2026-12-05T14:09:37.559199+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30162743",
+          "reason": "Source detail has no authenticated download link; source_id=30162743",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:51:50.566167+00:00"
         }
       ],
       "last_plan": {
@@ -97617,7 +97617,7 @@
       },
       "source_repair_requested": {
         "source_id": "30162743",
-        "requested_at": "2026-12-05T14:09:37.559181+00:00"
+        "requested_at": "2026-12-05T16:51:50.566152+00:00"
       }
     },
     "21073": {
@@ -98084,7 +98084,7 @@
       "last_plan": {
         "source_id": "31441620",
         "display_name": "Pacific Rim 4K CZ Dabing",
-        "planned_at": "2026-12-05T14:09:43.854181+00:00"
+        "planned_at": "2026-12-05T16:51:49.033374+00:00"
       },
       "source_repair_requested": {
         "source_id": "31441620",
@@ -141842,7 +141842,7 @@
       "last_plan": {
         "source_id": "34696372",
         "display_name": "Pat a Mat again in action (Pat & Mat znovu v akci) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:51:43.005743+00:00"
+        "planned_at": "2026-12-05T16:51:48.363804+00:00"
       },
       "previous_target_id": "30987013",
       "prepared": {
@@ -141850,6 +141850,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-11T03:17:04.132000+00:00",
         "relay_source_id": "34696372"
+      },
+      "claim": {
+        "worker_id": "d341cee5a03148e0a15d4b251c89f4cf-shard-0",
+        "claimed_at": "2026-12-05T16:51:49.960855+00:00",
+        "lease_expires_at": "2026-12-05T22:51:49.960855+00:00",
+        "run_id": "47530234919"
       }
     },
     "29094": {
@@ -419609,5 +419615,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:51:43.625819+00:00"
+  "updated_at": "2026-12-05T16:51:50.566173+00:00"
 }
