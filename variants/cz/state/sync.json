@@ -216849,7 +216849,7 @@
       "last_plan": {
         "source_id": "29472307",
         "display_name": "Hoard 1080p CZ Dabing",
-        "planned_at": "2026-12-05T12:37:01.684844+00:00"
+        "planned_at": "2026-12-05T12:37:13.404988+00:00"
       },
       "previous_target_id": "31263747",
       "prepared": {
@@ -216857,6 +216857,12 @@
         "size_bytes": 3156350497,
         "prepared_at": "2026-11-22T23:00:46.812448+00:00",
         "relay_source_id": "29472307"
+      },
+      "claim": {
+        "worker_id": "af581a96ae0a43bb8d556655c61bcfb6-shard-0",
+        "claimed_at": "2026-12-05T12:37:15.667170+00:00",
+        "lease_expires_at": "2026-12-05T18:37:15.667170+00:00",
+        "run_id": "47507863829"
       }
     },
     "37143": {
@@ -254899,18 +254905,19 @@
           "source_id": "11234045",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T02:26:19.610266+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "11234045",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T12:37:17.124673+00:00"
         }
       ],
       "last_plan": {
         "source_id": "11234045",
         "display_name": "Carambola! SD CZ Dabing",
         "planned_at": "2026-12-05T12:35:49.444382+00:00"
-      },
-      "claim": {
-        "worker_id": "deb86f9385784ffb92649f8557215b5c-shard-0",
-        "claimed_at": "2026-12-05T12:35:50.326413+00:00",
-        "lease_expires_at": "2026-12-05T18:35:50.326413+00:00",
-        "run_id": "47507863829"
       }
     },
     "12414": {
@@ -261558,7 +261565,7 @@
       "last_plan": {
         "source_id": "15935798",
         "display_name": "Lego Jurassic World: The Indominus Escape SD CZ Dabing",
-        "planned_at": "2026-12-05T02:27:23.768534+00:00"
+        "planned_at": "2026-12-05T12:37:14.618900+00:00"
       },
       "source_repair_requested": {
         "source_id": "15935798",
@@ -417889,5 +417896,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:37:07.071191+00:00"
+  "updated_at": "2026-12-05T12:37:17.124692+00:00"
 }
