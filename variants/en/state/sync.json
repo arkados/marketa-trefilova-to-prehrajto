@@ -22480,13 +22480,6 @@
           "source_id": "6556256",
           "target_video_id": "30986677",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:09:23.417192+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "6556256",
-          "target_video_id": "30986677",
-          "permanent": false,
           "attempted_at": "2026-12-05T19:42:06.364504+00:00"
         },
         {
@@ -22495,6 +22488,13 @@
           "target_video_id": "30986677",
           "permanent": false,
           "attempted_at": "2026-12-05T20:13:01.882532+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "6556256",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:43:28.180081+00:00"
         }
       ],
       "last_plan": {
@@ -22508,12 +22508,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T01:31:10.412995+00:00",
         "relay_source_id": "6556256"
-      },
-      "claim": {
-        "worker_id": "8888b7090a81460182374fb370a34568-shard-0",
-        "claimed_at": "2026-12-05T20:43:07.910512+00:00",
-        "lease_expires_at": "2026-12-06T02:43:07.910512+00:00",
-        "run_id": "47553897356"
       }
     },
     "2293": {
@@ -22802,7 +22796,7 @@
       "last_plan": {
         "source_id": "23076909",
         "display_name": "Beavis and Butt-Head Do the Universe 1080p CZ titulky",
-        "planned_at": "2026-12-05T20:33:30.365451+00:00"
+        "planned_at": "2026-12-05T20:43:10.946884+00:00"
       },
       "previous_target_id": "30987932",
       "prepared": {
@@ -22810,6 +22804,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T06:52:35.333881+00:00",
         "relay_source_id": "23076909"
+      },
+      "claim": {
+        "worker_id": "f8a801649970440b8f67b683c51271a7-shard-0",
+        "claimed_at": "2026-12-05T20:43:11.717597+00:00",
+        "lease_expires_at": "2026-12-06T02:43:11.717597+00:00",
+        "run_id": "47553897356"
       }
     },
     "20937": {
@@ -101196,5 +101196,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:43:07.910541+00:00"
+  "updated_at": "2026-12-05T20:43:28.180100+00:00"
 }
