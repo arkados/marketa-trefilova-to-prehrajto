@@ -119118,7 +119118,7 @@
       "last_plan": {
         "source_id": "8555407",
         "display_name": "Podnájemníci SD CZ Dabing",
-        "planned_at": "2026-12-05T03:10:04.366113+00:00"
+        "planned_at": "2026-12-05T03:10:09.999056+00:00"
       },
       "previous_target_id": "30983781",
       "prepared": {
@@ -317244,18 +317244,19 @@
           "source_id": "20625059",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-11-28T00:14:46.082733+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "20625059",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T03:10:10.487728+00:00"
         }
       ],
       "last_plan": {
         "source_id": "20625059",
         "display_name": "S.W.A.T. 1080p CZ Dabing",
         "planned_at": "2026-12-05T03:08:43.461852+00:00"
-      },
-      "claim": {
-        "worker_id": "569b7b7f35c54509b795cb9cfe617ba9-shard-0",
-        "claimed_at": "2026-12-05T03:08:44.521210+00:00",
-        "lease_expires_at": "2026-12-05T09:08:44.521210+00:00",
-        "run_id": "47463819550"
       }
     },
     "18133": {
@@ -318156,6 +318157,14 @@
           "permanent": false,
           "target_video_id": "31483524",
           "attempted_at": "2026-11-28T02:08:19.754725+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "permanent": false,
+          "source_id": "31106551",
+          "target_video_id": "31483524",
+          "reason": "Previous target ID exists; automatic reupload blocked",
+          "attempted_at": "2026-12-05T03:10:11.390438+00:00"
         }
       ],
       "last_plan": {
@@ -318163,7 +318172,13 @@
         "display_name": "Black Adam 4K CZ Dabing",
         "planned_at": "2026-12-05T03:10:05.019992+00:00"
       },
-      "previous_target_id": "31483524"
+      "previous_target_id": "31483524",
+      "claim": {
+        "worker_id": "6b4773b99e62407da4f4366b6f285d5a-shard-0",
+        "claimed_at": "2026-12-05T03:10:09.391991+00:00",
+        "lease_expires_at": "2026-12-05T09:10:09.391991+00:00",
+        "run_id": "47463819550"
+      }
     },
     "6104": {
       "attempts": [
@@ -318524,7 +318539,7 @@
       "last_plan": {
         "source_id": "32097343",
         "display_name": "Thor: Love and Thunder 4K CZ Dabing",
-        "planned_at": "2026-11-28T02:54:59.243725+00:00"
+        "planned_at": "2026-12-05T03:10:11.000459+00:00"
       },
       "source_repair_requested": {
         "source_id": "32097343",
@@ -413610,5 +413625,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T03:10:05.020008+00:00"
+  "updated_at": "2026-12-05T03:10:11.390466+00:00"
 }
