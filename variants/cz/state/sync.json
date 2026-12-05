@@ -223816,7 +223816,7 @@
       "last_plan": {
         "source_id": "34782995",
         "display_name": "Titan A.E. 1080p CZ Dabing",
-        "planned_at": "2026-12-05T17:20:35.890470+00:00"
+        "planned_at": "2026-12-05T20:00:54.947133+00:00"
       }
     },
     "5142": {
@@ -226334,7 +226334,7 @@
       "last_plan": {
         "source_id": "16526334",
         "display_name": "Australia 1080p CZ Dabing",
-        "planned_at": "2026-12-05T20:00:30.483082+00:00"
+        "planned_at": "2026-12-05T20:00:54.438316+00:00"
       },
       "previous_target_id": "31282319",
       "prepared": {
@@ -229006,13 +229006,6 @@
           "source_id": "31983744",
           "reason": "Source detail has no authenticated download link; source_id=31983744",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:22:39.900055+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31983744",
-          "reason": "Source detail has no authenticated download link; source_id=31983744",
-          "permanent": false,
           "attempted_at": "2026-12-05T14:53:00.013828+00:00"
         },
         {
@@ -229021,6 +229014,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31983744",
           "permanent": false,
           "attempted_at": "2026-12-05T17:21:37.156674+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "31983744",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:00:53.638510+00:00"
         }
       ],
       "last_plan": {
@@ -229031,12 +229031,6 @@
       "source_repair_requested": {
         "source_id": "31983744",
         "requested_at": "2026-12-05T17:21:37.156662+00:00"
-      },
-      "claim": {
-        "worker_id": "36a41562c19742229acd1087e28ca885-shard-0",
-        "claimed_at": "2026-12-05T20:00:31.797735+00:00",
-        "lease_expires_at": "2026-12-06T02:00:31.797735+00:00",
-        "run_id": "47553897356"
       }
     },
     "18324": {
@@ -421288,5 +421282,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:00:50.501564+00:00"
+  "updated_at": "2026-12-05T20:00:54.947148+00:00"
 }
