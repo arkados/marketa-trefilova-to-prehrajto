@@ -222028,6 +222028,13 @@
           "target_video_id": "31272158",
           "permanent": false,
           "attempted_at": "2026-11-23T04:28:28.919913+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "17062843",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:39:55.244427+00:00"
         }
       ],
       "last_plan": {
@@ -222041,12 +222048,6 @@
         "size_bytes": 2701653328,
         "prepared_at": "2026-11-23T04:25:07.997181+00:00",
         "relay_source_id": "17062843"
-      },
-      "claim": {
-        "worker_id": "c8d30d2f63254c9e9cb8e9ad26e2811e-shard-0",
-        "claimed_at": "2026-12-05T18:39:34.669387+00:00",
-        "lease_expires_at": "2026-12-06T00:39:34.669387+00:00",
-        "run_id": "47553897356"
       }
     },
     "16483": {
@@ -222141,7 +222142,7 @@
       "last_plan": {
         "source_id": "25696055",
         "display_name": "Proof 1080p CZ Dabing",
-        "planned_at": "2026-11-23T04:28:36.264165+00:00"
+        "planned_at": "2026-12-05T18:39:37.849440+00:00"
       },
       "previous_target_id": "31272261",
       "prepared": {
@@ -222149,6 +222150,12 @@
         "size_bytes": 0,
         "prepared_at": "2026-11-23T04:28:46.641354+00:00",
         "relay_source_id": "25696055"
+      },
+      "claim": {
+        "worker_id": "bef7b23c70f040b284bbfad7b253f86a-shard-0",
+        "claimed_at": "2026-12-05T18:39:39.800355+00:00",
+        "lease_expires_at": "2026-12-06T00:39:39.800355+00:00",
+        "run_id": "47553897356"
       }
     },
     "3579": {
@@ -390779,11 +390786,17 @@
       "last_plan": {
         "source_id": "33837245",
         "display_name": "Beneath Still Waters 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:39:31.274544+00:00"
+        "planned_at": "2026-12-05T18:39:38.369520+00:00"
       },
       "source_repair_requested": {
         "source_id": "33837245",
         "requested_at": "2026-12-05T16:10:41.933298+00:00"
+      },
+      "claim": {
+        "worker_id": "4878f0692b7041cf85c13966d75a557a-shard-0",
+        "claimed_at": "2026-12-05T18:39:39.449664+00:00",
+        "lease_expires_at": "2026-12-06T00:39:39.449664+00:00",
+        "run_id": "47553897356"
       }
     },
     "26813": {
@@ -390996,7 +391009,7 @@
       "last_plan": {
         "source_id": "32938449",
         "display_name": "The Mummy (2017) 4K CZ Dabing",
-        "planned_at": "2026-12-05T16:11:10.331626+00:00"
+        "planned_at": "2026-12-05T18:39:38.741697+00:00"
       },
       "source_repair_requested": {
         "source_id": "32938449",
@@ -420478,5 +420491,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:39:34.669416+00:00"
+  "updated_at": "2026-12-05T18:39:55.244442+00:00"
 }
