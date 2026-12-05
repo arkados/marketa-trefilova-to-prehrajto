@@ -22073,13 +22073,6 @@
           "permanent": false,
           "source_id": "6563156",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:47:34.253856+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "6563156",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T18:55:53.493474+00:00"
         },
         {
@@ -22088,6 +22081,13 @@
           "target_video_id": "30983632",
           "permanent": false,
           "attempted_at": "2026-12-05T19:07:01.116366+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "6563156",
+          "target_video_id": "30983632",
+          "permanent": false,
+          "attempted_at": "2026-12-05T19:37:14.877633+00:00"
         }
       ],
       "last_plan": {
@@ -34932,7 +34932,13 @@
       "last_plan": {
         "source_id": "35489595",
         "display_name": "The Hour-Glass Sanatorium (The Hourglass Sanatorium) 720p CZ titulky",
-        "planned_at": "2026-12-05T19:37:08.319369+00:00"
+        "planned_at": "2026-12-05T19:37:14.294474+00:00"
+      },
+      "claim": {
+        "worker_id": "b0e52b65f05a41d587c621b3dddd7107-shard-0",
+        "claimed_at": "2026-12-05T19:37:14.754972+00:00",
+        "lease_expires_at": "2026-12-06T01:37:14.754972+00:00",
+        "run_id": "47553897356"
       }
     },
     "827": {
@@ -101168,5 +101174,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:37:08.319388+00:00"
+  "updated_at": "2026-12-05T19:37:14.877653+00:00"
 }
