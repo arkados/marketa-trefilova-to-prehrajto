@@ -226078,13 +226078,6 @@
           "permanent": false,
           "source_id": "32154525",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T01:41:51.848023+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32154525",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T12:22:26.598281+00:00"
         },
         {
@@ -226093,18 +226086,19 @@
           "source_id": "32154525",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T14:53:29.560735+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32154525",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T17:23:20.557131+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32154525",
         "display_name": "¿Quién es quién? 1080p CZ Dabing",
         "planned_at": "2026-12-05T17:21:47.223818+00:00"
-      },
-      "claim": {
-        "worker_id": "d1cc2f1c01e544408f15ba53186939ee-shard-0",
-        "claimed_at": "2026-12-05T17:21:48.620150+00:00",
-        "lease_expires_at": "2026-12-05T23:21:48.620150+00:00",
-        "run_id": "47530234919"
       }
     },
     "27851": {
@@ -227918,13 +227912,6 @@
           "source_id": "34468495",
           "reason": "Source detail has no authenticated download link; source_id=34468495",
           "permanent": false,
-          "attempted_at": "2026-12-05T01:45:43.138572+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34468495",
-          "reason": "Source detail has no authenticated download link; source_id=34468495",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:23:52.466467+00:00"
         },
         {
@@ -227933,6 +227920,13 @@
           "source_id": "34468495",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T14:55:03.865308+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34468495",
+          "reason": "Source detail has no authenticated download link; source_id=34468495",
+          "permanent": false,
+          "attempted_at": "2026-12-05T17:23:21.783559+00:00"
         }
       ],
       "last_plan": {
@@ -227942,13 +227936,7 @@
       },
       "source_repair_requested": {
         "source_id": "34468495",
-        "requested_at": "2026-12-05T12:23:52.466449+00:00"
-      },
-      "claim": {
-        "worker_id": "ba62c86d6bd242de8ce4a3dbf5636f67-shard-0",
-        "claimed_at": "2026-12-05T17:23:16.469791+00:00",
-        "lease_expires_at": "2026-12-05T23:23:16.469791+00:00",
-        "run_id": "47530234919"
+        "requested_at": "2026-12-05T17:23:21.783539+00:00"
       }
     },
     "10770": {
@@ -419652,5 +419640,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:23:17.122607+00:00"
+  "updated_at": "2026-12-05T17:23:21.783570+00:00"
 }
