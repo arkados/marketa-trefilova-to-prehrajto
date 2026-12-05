@@ -137993,16 +137993,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33956809",
           "permanent": false,
           "attempted_at": "2026-12-05T00:35:37.571864+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33956809",
+          "reason": "Source detail has no authenticated download link; source_id=33956809",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:04:09.052016+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33956809",
         "display_name": "Second Best 720p CZ Dabing",
-        "planned_at": "2026-12-05T12:03:50.342448+00:00"
+        "planned_at": "2026-12-05T12:04:04.318320+00:00"
       },
       "source_repair_requested": {
         "source_id": "33956809",
-        "requested_at": "2026-12-05T00:35:37.571841+00:00"
+        "requested_at": "2026-12-05T12:04:09.051997+00:00"
       }
     },
     "29213": {
@@ -138243,11 +138250,17 @@
       "last_plan": {
         "source_id": "33886529",
         "display_name": "Brother (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T00:35:50.636058+00:00"
+        "planned_at": "2026-12-05T12:04:04.711938+00:00"
       },
       "source_repair_requested": {
         "source_id": "33886529",
         "requested_at": "2026-12-05T00:35:58.388287+00:00"
+      },
+      "claim": {
+        "worker_id": "e397ef5c1b5641fd84b1645dfc85e1b5-shard-0",
+        "claimed_at": "2026-12-05T12:04:06.634644+00:00",
+        "lease_expires_at": "2026-12-05T18:04:06.634644+00:00",
+        "run_id": "47507863829"
       }
     },
     "30446": {
@@ -139295,7 +139308,7 @@
       "last_plan": {
         "source_id": "35139939",
         "display_name": "Angel of the Lord (Anděl Páně) SD CZ Dabing",
-        "planned_at": "2026-12-05T00:36:40.398405+00:00"
+        "planned_at": "2026-12-05T12:04:05.103841+00:00"
       },
       "source_repair_requested": {
         "source_id": "35139939",
@@ -147980,13 +147993,6 @@
           "source_id": "30246061",
           "target_video_id": "30987831",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:48:45.920995+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30246061",
-          "target_video_id": "30987831",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:13:49.087973+00:00"
         },
         {
@@ -147995,12 +148001,19 @@
           "target_video_id": "30987831",
           "permanent": false,
           "attempted_at": "2026-11-22T22:56:17.818703+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30246061",
+          "target_video_id": "30987831",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:04:08.570788+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30246061",
         "display_name": "Na Svatém Kopečku SD CZ Dabing",
-        "planned_at": "2026-11-22T22:56:12.222286+00:00"
+        "planned_at": "2026-12-05T12:04:03.760887+00:00"
       },
       "previous_target_id": "30987831",
       "prepared": {
@@ -417058,5 +417071,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:03:58.320814+00:00"
+  "updated_at": "2026-12-05T12:04:09.052022+00:00"
 }
