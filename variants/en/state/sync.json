@@ -8308,13 +8308,6 @@
     "692": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "26167173",
-          "target_video_id": "30682158",
-          "permanent": false,
-          "attempted_at": "2026-12-05T20:03:21.956117+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "26167173",
@@ -8327,6 +8320,13 @@
           "source_id": "26167173",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:44:37.199582+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "26167173",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:55:06.649256+00:00"
         }
       ],
       "last_plan": {
@@ -8340,12 +8340,6 @@
         "size_bytes": 31800000000,
         "prepared_at": "2026-11-01T01:19:47.061678+00:00",
         "relay_source_id": "26167173"
-      },
-      "claim": {
-        "worker_id": "67133058836b40439c5b492b2677c5e7-shard-0",
-        "claimed_at": "2026-12-05T20:54:39.168041+00:00",
-        "lease_expires_at": "2026-12-06T02:54:39.168041+00:00",
-        "run_id": "47553897356"
       }
     },
     "13416": {
@@ -24835,13 +24829,6 @@
           "source_id": "33551012",
           "target_video_id": "31009004",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:43:11.804060+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33551012",
-          "target_video_id": "31009004",
-          "permanent": false,
           "attempted_at": "2026-12-05T20:14:25.136683+00:00"
         },
         {
@@ -24850,12 +24837,19 @@
           "source_id": "33551012",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:45:01.710921+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33551012",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:55:08.184477+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33551012",
         "display_name": "The 33 720p CZ titulky",
-        "planned_at": "2026-12-05T20:44:37.839049+00:00"
+        "planned_at": "2026-12-05T20:54:44.994996+00:00"
       },
       "previous_target_id": "31009004",
       "prepared": {
@@ -101203,5 +101197,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:54:39.168076+00:00"
+  "updated_at": "2026-12-05T20:55:08.184500+00:00"
 }
