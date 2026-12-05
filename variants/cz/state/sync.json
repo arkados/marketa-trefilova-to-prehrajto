@@ -214510,13 +214510,6 @@
           "source_id": "34058008",
           "reason": "Source detail has no authenticated download link; source_id=34058008",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:15:45.107356+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34058008",
-          "reason": "Source detail has no authenticated download link; source_id=34058008",
-          "permanent": false,
           "attempted_at": "2026-12-05T14:45:54.689356+00:00"
         },
         {
@@ -214525,6 +214518,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34058008",
           "permanent": false,
           "attempted_at": "2026-12-05T17:14:26.206097+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34058008",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:47:03.431782+00:00"
         }
       ],
       "last_plan": {
@@ -214535,12 +214535,6 @@
       "source_repair_requested": {
         "source_id": "34058008",
         "requested_at": "2026-12-05T17:14:26.206081+00:00"
-      },
-      "claim": {
-        "worker_id": "9130a3af23a24f8d9eb14f5ad96ba823-shard-0",
-        "claimed_at": "2026-12-05T19:46:41.294250+00:00",
-        "lease_expires_at": "2026-12-06T01:46:41.294250+00:00",
-        "run_id": "47553897356"
       }
     },
     "26457": {
@@ -216048,7 +216042,7 @@
       "last_plan": {
         "source_id": "30135136",
         "display_name": "The Christmas Heart 720p CZ Dabing",
-        "planned_at": "2026-12-05T17:14:35.651729+00:00"
+        "planned_at": "2026-12-05T19:47:04.428930+00:00"
       },
       "source_repair_requested": {
         "source_id": "30135136",
@@ -225472,7 +225466,7 @@
       "last_plan": {
         "source_id": "33325721",
         "display_name": "Kiss the Girls 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:46:40.046088+00:00"
+        "planned_at": "2026-12-05T19:47:03.935644+00:00"
       },
       "previous_target_id": "31280316",
       "prepared": {
@@ -421113,5 +421107,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:47:00.077363+00:00"
+  "updated_at": "2026-12-05T19:47:04.428944+00:00"
 }
