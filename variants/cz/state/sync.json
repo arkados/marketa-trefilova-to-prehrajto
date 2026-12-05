@@ -100725,7 +100725,13 @@
       "last_plan": {
         "source_id": "34379157",
         "display_name": "48 Hrs. 4K CZ Dabing",
-        "planned_at": "2026-12-05T16:53:12.368375+00:00"
+        "planned_at": "2026-12-05T19:27:00.871823+00:00"
+      },
+      "claim": {
+        "worker_id": "1e37d8cdc0d940e6b8ea70101ff859a8-shard-0",
+        "claimed_at": "2026-12-05T19:27:01.585641+00:00",
+        "lease_expires_at": "2026-12-06T01:27:01.585641+00:00",
+        "run_id": "47553897356"
       }
     },
     "25591": {
@@ -117838,7 +117844,7 @@
       "last_plan": {
         "source_id": "32575918",
         "display_name": "Popelka 720p CZ Dabing",
-        "planned_at": "2026-12-05T19:26:48.854658+00:00"
+        "planned_at": "2026-12-05T19:27:00.466612+00:00"
       },
       "source_repair_requested": {
         "source_id": "32575918",
@@ -224453,20 +224459,22 @@
           "target_video_id": "31275932",
           "permanent": false,
           "attempted_at": "2026-11-23T06:56:13.966981+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "17515039",
+          "target_video_id": "31275932",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T19:27:07.228574+00:00"
         }
       ],
       "last_plan": {
         "source_id": "17515039",
         "display_name": "Fear Street Part 3: 1666 (Fear Street: 1666) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T06:52:59.289066+00:00"
+        "planned_at": "2026-12-05T19:26:59.920222+00:00"
       },
-      "previous_target_id": "31275932",
-      "prepared": {
-        "target_video_id": "31275932",
-        "size_bytes": 2695694777,
-        "prepared_at": "2026-11-23T06:53:03.846942+00:00",
-        "relay_source_id": "17515039"
-      }
+      "previous_target_id": "31275932"
     },
     "34423": {
       "attempts": [
@@ -420934,5 +420942,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:26:54.854409+00:00"
+  "updated_at": "2026-12-05T19:27:07.228591+00:00"
 }
