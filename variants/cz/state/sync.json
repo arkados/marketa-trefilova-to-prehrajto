@@ -22702,13 +22702,6 @@
         {
           "status": "source_refresh_failed",
           "source_id": "34013840",
-          "reason": "Request failed for https://sdilej.cz/34013840/obchodnik-se-smrti-2005-cz-dabing-2160p-ultra-hd.mkv (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-11-01T03:38:42.338109+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34013840",
           "reason": "Source detail has no authenticated download link; source_id=34013840",
           "permanent": false,
           "attempted_at": "2026-12-04T15:10:28.394360+00:00"
@@ -22719,6 +22712,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34013840",
           "permanent": false,
           "attempted_at": "2026-12-05T05:40:55.479137+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34013840",
+          "reason": "Source detail has no authenticated download link; source_id=34013840",
+          "permanent": false,
+          "attempted_at": "2026-12-05T13:49:18.227220+00:00"
         }
       ],
       "last_plan": {
@@ -22728,7 +22728,7 @@
       },
       "source_repair_requested": {
         "source_id": "34013840",
-        "requested_at": "2026-12-05T05:40:55.479118+00:00"
+        "requested_at": "2026-12-05T13:49:18.227200+00:00"
       }
     },
     "796": {
@@ -27513,7 +27513,7 @@
       "last_plan": {
         "source_id": "35501766",
         "display_name": "Maudie 1080p CZ Dabing",
-        "planned_at": "2026-12-05T13:49:11.336078+00:00"
+        "planned_at": "2026-12-05T13:49:16.487668+00:00"
       },
       "source_repair": {
         "checksum": "5b0bc5ce503f8b54e22b48497b893f35dd6384a5d4222c723917a6e9bee57bee",
@@ -133319,7 +133319,7 @@
       "last_plan": {
         "source_id": "12249060",
         "display_name": "Red Sun (Soleil Rouge) 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:23:49.377154+00:00"
+        "planned_at": "2026-12-05T13:49:15.947345+00:00"
       },
       "previous_target_id": "30985547",
       "prepared": {
@@ -133327,6 +133327,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-10T20:14:04.406126+00:00",
         "relay_source_id": "12249060"
+      },
+      "claim": {
+        "worker_id": "24ec8f10c180432f92d78d88b817eebe-shard-0",
+        "claimed_at": "2026-12-05T13:49:17.337233+00:00",
+        "lease_expires_at": "2026-12-05T19:49:17.337233+00:00",
+        "run_id": "47507863829"
       }
     },
     "12678": {
@@ -137698,13 +137704,6 @@
           "source_id": "30854253",
           "target_video_id": "30986456",
           "permanent": false,
-          "attempted_at": "2026-11-22T15:15:06.720189+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30854253",
-          "target_video_id": "30986456",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:39:15.247566+00:00"
         },
         {
@@ -137713,6 +137712,13 @@
           "target_video_id": "30986456",
           "permanent": false,
           "attempted_at": "2026-11-22T23:23:50.371861+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30854253",
+          "target_video_id": "30986456",
+          "permanent": false,
+          "attempted_at": "2026-12-05T13:49:17.837507+00:00"
         }
       ],
       "last_plan": {
@@ -419554,5 +419560,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T13:49:11.336094+00:00"
+  "updated_at": "2026-12-05T13:49:18.227227+00:00"
 }
