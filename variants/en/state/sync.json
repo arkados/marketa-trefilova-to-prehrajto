@@ -22513,13 +22513,6 @@
     "2293": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "16607977",
-          "target_video_id": "30987463",
-          "permanent": false,
-          "attempted_at": "2026-12-05T19:31:20.041564+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "16607977",
@@ -22532,6 +22525,13 @@
           "target_video_id": "30987463",
           "permanent": false,
           "attempted_at": "2026-12-05T20:14:50.083164+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "16607977",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:45:30.664399+00:00"
         }
       ],
       "last_plan": {
@@ -22545,12 +22545,6 @@
         "size_bytes": 4500000000,
         "prepared_at": "2026-11-11T04:48:37.657424+00:00",
         "relay_source_id": "16607977"
-      },
-      "claim": {
-        "worker_id": "88611b0b772a486aa38c63b8370eb4fd-shard-0",
-        "claimed_at": "2026-12-05T20:45:10.428291+00:00",
-        "lease_expires_at": "2026-12-06T02:45:10.428291+00:00",
-        "run_id": "47553897356"
       }
     },
     "34759": {
@@ -22617,7 +22611,7 @@
       "last_plan": {
         "source_id": "22321220",
         "display_name": "The Roundup (BeomJoeDoSi 2) (2022) 1080p CZ titulky",
-        "planned_at": "2026-12-05T20:14:56.852977+00:00"
+        "planned_at": "2026-12-05T20:45:13.367993+00:00"
       },
       "previous_target_id": "30987709",
       "prepared": {
@@ -22625,6 +22619,12 @@
         "size_bytes": 6000000000,
         "prepared_at": "2026-11-11T05:46:05.370254+00:00",
         "relay_source_id": "22321220"
+      },
+      "claim": {
+        "worker_id": "1b76cacc425e45a6bf74d7adbbe48fac-shard-0",
+        "claimed_at": "2026-12-05T20:45:14.149345+00:00",
+        "lease_expires_at": "2026-12-06T02:45:14.149345+00:00",
+        "run_id": "47553897356"
       }
     },
     "21186": {
@@ -101196,5 +101196,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:45:10.428316+00:00"
+  "updated_at": "2026-12-05T20:45:30.664418+00:00"
 }
