@@ -219356,6 +219356,14 @@
           "target_video_id": "31268957",
           "permanent": false,
           "attempted_at": "2026-11-23T02:23:35.962235+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34909138",
+          "target_video_id": "31268957",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T18:05:46.466368+00:00"
         }
       ],
       "last_plan": {
@@ -219363,19 +219371,7 @@
         "display_name": "Gagarin: First in Space (Gagarin. Pervyy v kosmose) 1080p CZ Dabing",
         "planned_at": "2026-12-05T18:05:32.774586+00:00"
       },
-      "previous_target_id": "31268957",
-      "prepared": {
-        "target_video_id": "31268957",
-        "size_bytes": 3354400730,
-        "prepared_at": "2026-11-23T02:16:08.850631+00:00",
-        "relay_source_id": "34909138"
-      },
-      "claim": {
-        "worker_id": "43202640aa234231b781d7a4021b8197-shard-0",
-        "claimed_at": "2026-12-05T18:05:38.567214+00:00",
-        "lease_expires_at": "2026-12-06T00:05:38.567214+00:00",
-        "run_id": "47530234919"
-      }
+      "previous_target_id": "31268957"
     },
     "16645": {
       "attempts": []
@@ -420051,5 +420047,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:05:43.056323+00:00"
+  "updated_at": "2026-12-05T18:05:46.466383+00:00"
 }
