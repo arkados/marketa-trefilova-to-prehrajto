@@ -121886,7 +121886,7 @@
       "last_plan": {
         "source_id": "28689669",
         "display_name": "Od zítřka nečaruji (No Magic from Tomorrow) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T14:53:34.219007+00:00"
+        "planned_at": "2026-12-05T14:53:39.803465+00:00"
       },
       "previous_target_id": "30983852",
       "prepared": {
@@ -121894,6 +121894,12 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-10T14:59:51.629242+00:00",
         "relay_source_id": "28689669"
+      },
+      "claim": {
+        "worker_id": "b2c429f8783e4812b69094e934665706-shard-0",
+        "claimed_at": "2026-12-05T14:53:41.982403+00:00",
+        "lease_expires_at": "2026-12-05T20:53:41.982403+00:00",
+        "run_id": "47530234919"
       }
     },
     "23936": {
@@ -227424,13 +227430,6 @@
           "source_id": "33348694",
           "reason": "Source detail has no authenticated download link; source_id=33348694",
           "permanent": false,
-          "attempted_at": "2026-11-23T15:58:25.637944+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33348694",
-          "reason": "Source detail has no authenticated download link; source_id=33348694",
-          "permanent": false,
           "attempted_at": "2026-12-05T01:45:00.590504+00:00"
         },
         {
@@ -227439,6 +227438,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33348694",
           "permanent": false,
           "attempted_at": "2026-12-05T12:23:07.052046+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33348694",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:53:59.814931+00:00"
         }
       ],
       "last_plan": {
@@ -227527,11 +227533,17 @@
       "last_plan": {
         "source_id": "34847558",
         "display_name": "Star Wars: Episode II – Attack of the Clones (Star Wars: Episode II - Attack of the Clones) 4K CZ Dabing",
-        "planned_at": "2026-12-05T12:23:17.915194+00:00"
+        "planned_at": "2026-12-05T14:53:40.375217+00:00"
       },
       "source_repair_requested": {
         "source_id": "34847558",
         "requested_at": "2026-12-05T12:23:25.764420+00:00"
+      },
+      "claim": {
+        "worker_id": "415bceb1e1e346f88ddf15590b1e122c-shard-0",
+        "claimed_at": "2026-12-05T14:53:41.590233+00:00",
+        "lease_expires_at": "2026-12-05T20:53:41.590233+00:00",
+        "run_id": "47530234919"
       }
     },
     "27506": {
@@ -227651,7 +227663,7 @@
       "last_plan": {
         "source_id": "30137261",
         "display_name": "Christmas in Love 1080p CZ Dabing",
-        "planned_at": "2026-12-05T12:23:31.943414+00:00"
+        "planned_at": "2026-12-05T14:53:40.778304+00:00"
       },
       "source_repair_requested": {
         "source_id": "30137261",
@@ -419563,5 +419575,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:53:35.191831+00:00"
+  "updated_at": "2026-12-05T14:53:59.814950+00:00"
 }
