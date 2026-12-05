@@ -146758,13 +146758,6 @@
           "source_id": "34756332",
           "target_video_id": "30987705",
           "permanent": false,
-          "attempted_at": "2026-11-22T15:20:42.026206+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34756332",
-          "target_video_id": "30987705",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:44:48.572076+00:00"
         },
         {
@@ -146773,6 +146766,13 @@
           "target_video_id": "30987705",
           "permanent": false,
           "attempted_at": "2026-11-22T23:29:17.370691+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34756332",
+          "target_video_id": "30987705",
+          "permanent": false,
+          "attempted_at": "2026-12-05T14:45:10.455567+00:00"
         }
       ],
       "last_plan": {
@@ -146786,12 +146786,6 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-11T05:43:58.500619+00:00",
         "relay_source_id": "34756332"
-      },
-      "claim": {
-        "worker_id": "95e2a6589bc649e69a4c8e3e25127845-shard-0",
-        "claimed_at": "2026-12-05T14:45:04.002707+00:00",
-        "lease_expires_at": "2026-12-05T20:45:04.002707+00:00",
-        "run_id": "47530234919"
       }
     },
     "33622": {
@@ -150474,7 +150468,7 @@
       "last_plan": {
         "source_id": "34789190",
         "display_name": "Lízin let do nebe 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:29:15.650290+00:00"
+        "planned_at": "2026-12-05T14:45:14.047153+00:00"
       },
       "previous_target_id": "30988078",
       "prepared": {
@@ -197309,13 +197303,6 @@
           "permanent": false,
           "source_id": "32217413",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-11-20T16:58:57.252567+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32217413",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T01:25:52.534723+00:00"
         },
         {
@@ -197324,18 +197311,19 @@
           "source_id": "32217413",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T12:13:56.981648+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32217413",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:45:12.766608+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32217413",
         "display_name": "Hey There, It's Yogi Bear! 1080p CZ Dabing",
         "planned_at": "2026-12-05T14:43:32.816227+00:00"
-      },
-      "claim": {
-        "worker_id": "cbb5939f52c04a99a65c980a90dc34e3-shard-0",
-        "claimed_at": "2026-12-05T14:43:37.698949+00:00",
-        "lease_expires_at": "2026-12-05T20:43:37.698949+00:00",
-        "run_id": "47530234919"
       }
     },
     "16906": {
@@ -214289,7 +214277,7 @@
       "last_plan": {
         "source_id": "30135308",
         "display_name": "Just in Time for Christmas 1080p CZ Dabing",
-        "planned_at": "2026-12-05T14:45:01.903300+00:00"
+        "planned_at": "2026-12-05T14:45:15.070807+00:00"
       },
       "source_repair_requested": {
         "source_id": "30135308",
@@ -419563,5 +419551,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:45:04.809848+00:00"
+  "updated_at": "2026-12-05T14:45:15.070821+00:00"
 }
