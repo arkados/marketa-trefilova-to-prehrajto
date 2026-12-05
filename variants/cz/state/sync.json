@@ -205169,13 +205169,6 @@
           "permanent": false,
           "source_id": "34897969",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T14:47:40.064039+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34897969",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T17:17:15.719123+00:00"
         },
         {
@@ -205184,18 +205177,19 @@
           "source_id": "34897969",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:51:55.543444+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34897969",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T22:24:05.972500+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34897969",
         "display_name": "Doblba! 1080p CZ Dabing",
         "planned_at": "2026-12-05T22:22:41.079409+00:00"
-      },
-      "claim": {
-        "worker_id": "8c247c9ffb3f471fb74af46b1e6a41bb-shard-0",
-        "claimed_at": "2026-12-05T22:22:42.267294+00:00",
-        "lease_expires_at": "2026-12-06T04:22:42.267294+00:00",
-        "run_id": "47553897356"
       }
     },
     "30273": {
@@ -223509,11 +223503,17 @@
       "last_plan": {
         "source_id": "30311323",
         "display_name": "Revenge of the Nerds 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:23:50.701543+00:00"
+        "planned_at": "2026-12-05T22:24:01.787101+00:00"
       },
       "source_repair_requested": {
         "source_id": "30311323",
         "requested_at": "2026-12-05T17:18:00.241767+00:00"
+      },
+      "claim": {
+        "worker_id": "66146f093d6e4b02b1f3ee7b9a413c02-shard-0",
+        "claimed_at": "2026-12-05T22:24:03.212517+00:00",
+        "lease_expires_at": "2026-12-06T04:24:03.212517+00:00",
+        "run_id": "47553897356"
       }
     },
     "22217": {
@@ -224296,7 +224296,7 @@
       "last_plan": {
         "source_id": "33040464",
         "display_name": "Wicked: For Good 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:54:04.559324+00:00"
+        "planned_at": "2026-12-05T22:24:02.381441+00:00"
       },
       "source_repair_requested": {
         "source_id": "33040464",
@@ -236800,7 +236800,7 @@
       "last_plan": {
         "source_id": "23763014",
         "display_name": "The Nightmare (Der Nachtmahr) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T22:32:05.664043+00:00"
+        "planned_at": "2026-12-05T22:24:00.797501+00:00"
       },
       "previous_target_id": "31308642",
       "prepared": {
@@ -236808,6 +236808,12 @@
         "size_bytes": 9047591032,
         "prepared_at": "2026-11-23T22:32:10.538859+00:00",
         "relay_source_id": "23763014"
+      },
+      "claim": {
+        "worker_id": "d1b5a3eecc5749a497f76d32812cacc7-shard-0",
+        "claimed_at": "2026-12-05T22:24:04.031181+00:00",
+        "lease_expires_at": "2026-12-06T04:24:04.031181+00:00",
+        "run_id": "47553897356"
       }
     },
     "4027": {
@@ -423117,5 +423123,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:23:55.563313+00:00"
+  "updated_at": "2026-12-05T22:24:05.972520+00:00"
 }
