@@ -142791,13 +142791,6 @@
           "source_id": "29186186",
           "target_video_id": "30987146",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:07:56.493500+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29186186",
-          "target_video_id": "30987146",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:48:06.847973+00:00"
         },
         {
@@ -142806,6 +142799,13 @@
           "target_video_id": "30987146",
           "permanent": false,
           "attempted_at": "2026-11-22T23:32:25.398379+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29186186",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:59:14.902327+00:00"
         }
       ],
       "last_plan": {
@@ -234027,13 +234027,6 @@
           "source_id": "24502663",
           "reason": "Source detail has no authenticated download link; source_id=24502663",
           "permanent": false,
-          "attempted_at": "2026-11-23T23:48:09.893708+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "24502663",
-          "reason": "Source detail has no authenticated download link; source_id=24502663",
-          "permanent": false,
           "attempted_at": "2026-12-05T01:49:56.045040+00:00"
         },
         {
@@ -234042,6 +234035,13 @@
           "reason": "Source detail has no authenticated download link; source_id=24502663",
           "permanent": false,
           "attempted_at": "2026-12-05T12:25:58.498516+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "24502663",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:59:15.299749+00:00"
         }
       ],
       "last_plan": {
@@ -419563,5 +419563,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:58:47.432334+00:00"
+  "updated_at": "2026-12-05T14:59:15.299772+00:00"
 }

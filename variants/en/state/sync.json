@@ -22591,13 +22591,6 @@
           "source_id": "22321220",
           "target_video_id": "30987709",
           "permanent": false,
-          "attempted_at": "2026-12-05T13:27:14.887405+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22321220",
-          "target_video_id": "30987709",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:57:23.392249+00:00"
         },
         {
@@ -22606,12 +22599,19 @@
           "target_video_id": "30987709",
           "permanent": false,
           "attempted_at": "2026-12-05T14:27:51.798182+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "22321220",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:59:14.338781+00:00"
         }
       ],
       "last_plan": {
         "source_id": "22321220",
         "display_name": "The Roundup (BeomJoeDoSi 2) (2022) 1080p CZ titulky",
-        "planned_at": "2026-12-05T14:27:40.196714+00:00"
+        "planned_at": "2026-12-05T14:58:50.835596+00:00"
       },
       "previous_target_id": "30987709",
       "prepared": {
@@ -101136,5 +101136,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:58:20.211394+00:00"
+  "updated_at": "2026-12-05T14:59:14.338808+00:00"
 }
