@@ -121443,7 +121443,7 @@
       "last_plan": {
         "source_id": "27757295",
         "display_name": "The King of Kings (Král Králů) (1963) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T12:57:40.330431+00:00"
+        "planned_at": "2026-12-05T12:57:47.308652+00:00"
       },
       "previous_target_id": "30983821",
       "prepared": {
@@ -305192,18 +305192,19 @@
           "source_id": "32872971",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T03:00:54.128527+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32872971",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T12:57:46.297711+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32872971",
         "display_name": "Why Him? 1080p CZ Dabing",
         "planned_at": "2026-12-05T12:56:20.490389+00:00"
-      },
-      "claim": {
-        "worker_id": "61ad235837354cb38d24ad8fe0c75dad-shard-0",
-        "claimed_at": "2026-12-05T12:56:25.723673+00:00",
-        "lease_expires_at": "2026-12-05T18:56:25.723673+00:00",
-        "run_id": "47507863829"
       }
     },
     "24610": {
@@ -307475,7 +307476,7 @@
       "last_plan": {
         "source_id": "33702213",
         "display_name": "Hitpig! 1080p CZ Dabing",
-        "planned_at": "2026-12-05T03:01:18.560861+00:00"
+        "planned_at": "2026-12-05T12:57:47.803726+00:00"
       }
     },
     "33136": {
@@ -310006,6 +310007,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33767648",
           "permanent": false,
           "attempted_at": "2026-12-05T03:02:27.341529+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33767648",
+          "reason": "Source detail has no authenticated download link; source_id=33767648",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:57:48.171552+00:00"
         }
       ],
       "last_plan": {
@@ -310015,7 +310023,7 @@
       },
       "source_repair_requested": {
         "source_id": "33767648",
-        "requested_at": "2026-12-05T03:02:27.341511+00:00"
+        "requested_at": "2026-12-05T12:57:48.171531+00:00"
       }
     },
     "17483": {
@@ -418441,5 +418449,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:57:41.480594+00:00"
+  "updated_at": "2026-12-05T12:57:48.171561+00:00"
 }
