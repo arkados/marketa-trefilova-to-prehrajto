@@ -11585,7 +11585,7 @@
       "last_plan": {
         "source_id": "33537783",
         "display_name": "Juno 1080p CZ titulky",
-        "planned_at": "2026-12-05T21:40:13.464343+00:00"
+        "planned_at": "2026-12-05T22:10:27.340459+00:00"
       },
       "previous_target_id": "30747251",
       "prepared": {
@@ -11593,6 +11593,12 @@
         "size_bytes": 7300000000,
         "prepared_at": "2026-11-03T01:38:25.775623+00:00",
         "relay_source_id": "33537783"
+      },
+      "claim": {
+        "worker_id": "ef7926326ddd4c9cbcfc7a429cde0b3f-shard-0",
+        "claimed_at": "2026-12-05T22:10:27.864162+00:00",
+        "lease_expires_at": "2026-12-06T04:10:27.864162+00:00",
+        "run_id": "47553897356"
       }
     },
     "1171": {
@@ -22587,13 +22593,6 @@
     "2216": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "22321220",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:57:31.560535+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "22321220",
           "target_video_id": "30987709",
@@ -22606,6 +22605,13 @@
           "target_video_id": "30987709",
           "permanent": false,
           "attempted_at": "2026-12-05T21:40:06.887102+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "22321220",
+          "target_video_id": "30987709",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:10:28.424125+00:00"
         }
       ],
       "last_plan": {
@@ -101210,5 +101216,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:10:22.047282+00:00"
+  "updated_at": "2026-12-05T22:10:28.424144+00:00"
 }
