@@ -696,7 +696,7 @@ Attach subtitles only after target processing has finished.
 | The Charterhouse of Parma (La Chartreuse de Parme) 1080p CZ titulky | 31018372 | https://sdilej.cz/24337653/veznice-parmska-la-chartreuse-de-parme-1948-fr.cz.mkv | Complete: Czech subtitles verified |
 | The Thing About Harry SD CZ titulky | 31019472 | https://sdilej.cz/13528951/the-thing-about-harry-2020-cz.tit.mkv | Complete: Czech subtitles verified |
 | Clumsy (La Maladroite) 1080p CZ titulky | 31020400 | https://sdilej.cz/11963441/kidnapping.stella.2019.cz.sub.1080p.web-dl.ddp5.1.h264.mkv | Complete: Czech subtitles verified |
-| Une liaison pornographique SD CZ Titulky | 31020447 | https://sdilej.cz/33564256/pornograficky-vztah-1999-tit.mkv | Extract Czech track from exact source after processing |
+| Une liaison pornographique SD CZ titulky | 31020447 | https://sdilej.cz/33564256/pornograficky-vztah-1999-tit.mkv | Complete: Czech subtitles verified |
 | Madly (FolleMente) 1080p CZ Titulky | 31020680 | https://sdilej.cz/32445017/follemente-2025-cz.tit.mkv | Extract Czech track from exact source after processing |
 | How I Became a Gangster (Jak zostalem gangsterem. Historia prawdziwa) 1080p CZ Titulky | 31021388 | https://sdilej.cz/24575270/jak-jsem-se-stal-gangsterem-webrip-pl-en-tit-cz.mkv | Extract Czech track from exact source after processing |
 | Outlaws 1080p CZ Titulky | 31021566 | https://sdilej.cz/19685390/las-leyes-de-la-frontera-outlaws-psanci-2021-cz-titulky-.mkv | Extract Czech track from exact source after processing |
