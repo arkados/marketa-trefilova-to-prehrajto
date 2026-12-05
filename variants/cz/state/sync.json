@@ -14386,13 +14386,6 @@
           "source_id": "31642324",
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
-          "attempted_at": "2026-12-04T13:27:42.695923+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31642324",
-          "reason": "Source detail has no authenticated download link; source_id=31642324",
-          "permanent": false,
           "attempted_at": "2026-12-05T05:37:23.767237+00:00"
         },
         {
@@ -14401,6 +14394,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
           "attempted_at": "2026-12-05T13:47:51.167809+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31642324",
+          "reason": "Source detail has no authenticated download link; source_id=31642324",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:26:32.514231+00:00"
         }
       ],
       "last_plan": {
@@ -14410,13 +14410,7 @@
       },
       "source_repair_requested": {
         "source_id": "31642324",
-        "requested_at": "2026-12-05T13:47:51.167792+00:00"
-      },
-      "claim": {
-        "worker_id": "a323b8cd50f644e19093c0a4ad1fb663-shard-0",
-        "claimed_at": "2026-12-05T16:26:25.108937+00:00",
-        "lease_expires_at": "2026-12-05T22:26:25.108937+00:00",
-        "run_id": "47530234919"
+        "requested_at": "2026-12-05T16:26:32.514210+00:00"
       }
     },
     "515": {
@@ -129427,6 +129421,12 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-10T18:15:19.824223+00:00",
         "relay_source_id": "20753761"
+      },
+      "claim": {
+        "worker_id": "b789a2739953461681911771b0aa0843-shard-0",
+        "claimed_at": "2026-12-05T16:26:30.872557+00:00",
+        "lease_expires_at": "2026-12-05T22:26:30.872557+00:00",
+        "run_id": "47530234919"
       }
     },
     "22727": {
@@ -419589,5 +419589,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:26:26.851406+00:00"
+  "updated_at": "2026-12-05T16:26:32.514241+00:00"
 }
