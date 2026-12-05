@@ -223268,13 +223268,6 @@
           "source_id": "30130452",
           "reason": "Source detail has no authenticated download link; source_id=30130452",
           "permanent": false,
-          "attempted_at": "2026-12-05T14:48:59.971303+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30130452",
-          "reason": "Source detail has no authenticated download link; source_id=30130452",
-          "permanent": false,
           "attempted_at": "2026-12-05T17:17:42.496212+00:00"
         },
         {
@@ -223283,6 +223276,13 @@
           "source_id": "30130452",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:53:02.716769+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30130452",
+          "reason": "Source detail has no authenticated download link; source_id=30130452",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:23:52.463832+00:00"
         }
       ],
       "last_plan": {
@@ -223292,7 +223292,7 @@
       },
       "source_repair_requested": {
         "source_id": "30130452",
-        "requested_at": "2026-12-05T17:17:42.496194+00:00"
+        "requested_at": "2026-12-05T22:23:52.463814+00:00"
       }
     },
     "13737": {
@@ -223509,7 +223509,7 @@
       "last_plan": {
         "source_id": "30311323",
         "display_name": "Revenge of the Nerds 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:53:07.094605+00:00"
+        "planned_at": "2026-12-05T22:23:50.701543+00:00"
       },
       "source_repair_requested": {
         "source_id": "30311323",
@@ -236959,7 +236959,7 @@
       "last_plan": {
         "source_id": "27639847",
         "display_name": "Tales of the Riverbank SD CZ Dabing",
-        "planned_at": "2026-12-05T22:23:43.147519+00:00"
+        "planned_at": "2026-12-05T22:23:50.066326+00:00"
       },
       "previous_target_id": "31309243",
       "prepared": {
@@ -236967,6 +236967,12 @@
         "size_bytes": 736556826,
         "prepared_at": "2026-11-23T22:55:53.642444+00:00",
         "relay_source_id": "27639847"
+      },
+      "claim": {
+        "worker_id": "4a82232aa21b484c9f84f7c13bc4a369-shard-0",
+        "claimed_at": "2026-12-05T22:23:52.084160+00:00",
+        "lease_expires_at": "2026-12-06T04:23:52.084160+00:00",
+        "run_id": "47553897356"
       }
     },
     "30287": {
@@ -423111,5 +423117,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:23:45.891783+00:00"
+  "updated_at": "2026-12-05T22:23:52.463839+00:00"
 }
