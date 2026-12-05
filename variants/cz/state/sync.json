@@ -124885,13 +124885,6 @@
           "source_id": "34445886",
           "target_video_id": "30984708",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:36:10.001224+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34445886",
-          "target_video_id": "30984708",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:57:28.936204+00:00"
         },
         {
@@ -124900,12 +124893,19 @@
           "target_video_id": "30984708",
           "permanent": false,
           "attempted_at": "2026-11-22T22:43:52.186942+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34445886",
+          "target_video_id": "30984708",
+          "permanent": false,
+          "attempted_at": "2026-12-05T02:58:10.488417+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34445886",
         "display_name": "Bloodsport 4K CZ Dabing",
-        "planned_at": "2026-12-05T02:57:55.623319+00:00"
+        "planned_at": "2026-12-05T02:58:05.753258+00:00"
       },
       "previous_target_id": "30984708",
       "prepared": {
@@ -297514,18 +297514,19 @@
           "source_id": "34680483",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-11-26T17:49:41.817688+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34680483",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T02:58:09.973627+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34680483",
         "display_name": "Oh, Hi! 1080p CZ Dabing",
         "planned_at": "2026-12-05T02:56:37.821140+00:00"
-      },
-      "claim": {
-        "worker_id": "ff6bc82de74346668049fecd99b10131-shard-0",
-        "claimed_at": "2026-12-05T02:56:45.093444+00:00",
-        "lease_expires_at": "2026-12-05T08:56:45.093444+00:00",
-        "run_id": "47463819550"
       }
     },
     "9645": {
@@ -301290,7 +301291,7 @@
       "last_plan": {
         "source_id": "34686688",
         "display_name": "Christmas...Again?! 1080p CZ Dabing",
-        "planned_at": "2026-11-26T23:46:07.848240+00:00"
+        "planned_at": "2026-12-05T02:58:06.275844+00:00"
       }
     },
     "34306": {
@@ -413349,5 +413350,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T02:58:00.041695+00:00"
+  "updated_at": "2026-12-05T02:58:10.488445+00:00"
 }
