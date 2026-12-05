@@ -99079,6 +99079,12 @@
       "source_repair_requested": {
         "source_id": "33205518",
         "requested_at": "2026-12-05T19:24:51.045700+00:00"
+      },
+      "claim": {
+        "worker_id": "49f51d9ae23a468b8f1b02adf3ac43aa-shard-0",
+        "claimed_at": "2026-12-05T21:59:47.755140+00:00",
+        "lease_expires_at": "2026-12-06T03:59:47.755140+00:00",
+        "run_id": "47553897356"
       }
     },
     "18107": {
@@ -101933,7 +101939,7 @@
       "last_plan": {
         "source_id": "29089459",
         "display_name": "Traitor SD CZ Dabing",
-        "planned_at": "2026-12-05T21:59:44.560491+00:00"
+        "planned_at": "2026-12-05T21:59:49.258055+00:00"
       },
       "source_repair_requested": {
         "source_id": "29089459",
@@ -234654,17 +234660,23 @@
           "attempted_at": "2026-11-23T20:24:55.923518+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34675309",
-        "display_name": "Hercules and the Lost Kingdom 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:59:43.656993+00:00"
-      },
       "previous_target_id": "31299634",
-      "prepared": {
+      "upload": {
         "target_video_id": "31299634",
-        "size_bytes": 2490698738,
-        "prepared_at": "2026-11-23T20:18:26.367494+00:00",
-        "relay_source_id": "34675309"
+        "display_name": "Hercules and the Lost Kingdom 1080p CZ Dabing",
+        "source_id": "34675309",
+        "source_url": "https://sdilej.cz/34675309/herkules-a-ztracene-kralovstvi-1994-cz-dabing.mp4",
+        "source_filename": "Herkules a ztracené království (1994) CZ Dabing.mp4",
+        "size_bytes": 2500000000,
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9589049816131592,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/hercules-and-the-lost-kingdom-1080p-cz-dabing-mp4/794f8cbdc07b8061",
+        "uploaded_at": "2026-12-05T21:59:49.974262+00:00"
       }
     },
     "22243": {
@@ -234779,7 +234791,7 @@
       "last_plan": {
         "source_id": "34686114",
         "display_name": "Pokémon the Movie: Secrets of the Jungle (gekijouban pokettomonsutaa koko) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T20:24:33.751571+00:00"
+        "planned_at": "2026-12-05T21:59:48.687914+00:00"
       },
       "previous_target_id": "31303241",
       "prepared": {
@@ -422714,5 +422726,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:59:44.560504+00:00"
+  "updated_at": "2026-12-05T21:59:49.974281+00:00"
 }
