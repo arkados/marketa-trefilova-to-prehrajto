@@ -225891,6 +225891,13 @@
           "target_video_id": "31281247",
           "permanent": false,
           "attempted_at": "2026-11-23T10:25:47.402283+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34832173",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:57:51.163852+00:00"
         }
       ],
       "last_plan": {
@@ -226075,7 +226082,7 @@
       "last_plan": {
         "source_id": "34486872",
         "display_name": "Inherent Vice 1080p CZ Dabing",
-        "planned_at": "2026-11-23T10:22:56.680138+00:00"
+        "planned_at": "2026-12-05T19:57:31.134901+00:00"
       },
       "previous_target_id": "31281967",
       "prepared": {
@@ -226722,11 +226729,17 @@
       "last_plan": {
         "source_id": "29561514",
         "display_name": "The Santa Clause 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:57:27.063068+00:00"
+        "planned_at": "2026-12-05T19:57:31.647534+00:00"
       },
       "source_repair_requested": {
         "source_id": "29561514",
         "requested_at": "2026-12-05T17:19:54.757533+00:00"
+      },
+      "claim": {
+        "worker_id": "91f5d5d886b140dfa419bd41e7907fc7-shard-0",
+        "claimed_at": "2026-12-05T19:57:32.426641+00:00",
+        "lease_expires_at": "2026-12-06T01:57:32.426641+00:00",
+        "run_id": "47553897356"
       }
     },
     "3783": {
@@ -421233,5 +421246,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:57:27.063081+00:00"
+  "updated_at": "2026-12-05T19:57:51.163869+00:00"
 }
