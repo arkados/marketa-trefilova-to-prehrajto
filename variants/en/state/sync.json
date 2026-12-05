@@ -22110,13 +22110,6 @@
           "source_id": "28930526",
           "target_video_id": "30984204",
           "permanent": false,
-          "attempted_at": "2026-12-05T17:45:41.781269+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28930526",
-          "target_video_id": "30984204",
-          "permanent": false,
           "attempted_at": "2026-12-05T18:16:12.492733+00:00"
         },
         {
@@ -22125,12 +22118,19 @@
           "source_id": "28930526",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T18:47:05.845262+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28930526",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:54:47.919006+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28930526",
         "display_name": "Arthur the King 1080p CZ titulky",
-        "planned_at": "2026-12-05T18:46:41.819653+00:00"
+        "planned_at": "2026-12-05T18:54:26.540891+00:00"
       },
       "previous_target_id": "30984204",
       "prepared": {
@@ -101136,5 +101136,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:54:22.749581+00:00"
+  "updated_at": "2026-12-05T18:54:47.919029+00:00"
 }
