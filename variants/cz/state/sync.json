@@ -103099,18 +103099,19 @@
           "source_id": "33393893",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:58:10.971230+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33393893",
+          "target_video_id": "31749364",
+          "permanent": false,
+          "attempted_at": "2026-12-05T11:42:54.910426+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33393893",
         "display_name": "The Limey 1080p CZ Dabing",
         "planned_at": "2026-12-05T11:27:04.692798+00:00"
-      },
-      "claim": {
-        "worker_id": "535cb96d142940d7a0db2d03c4719ee4-shard-0",
-        "claimed_at": "2026-12-05T11:27:10.098737+00:00",
-        "lease_expires_at": "2026-12-05T17:27:10.098737+00:00",
-        "run_id": "47507863829"
       },
       "previous_target_id": "31749364",
       "prepared": {
@@ -416768,5 +416769,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:37:31.005776+00:00"
+  "updated_at": "2026-12-05T11:42:54.910454+00:00"
 }
