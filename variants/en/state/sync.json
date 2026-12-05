@@ -18645,13 +18645,6 @@
     "1913": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "25583722",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:58:43.815705+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "25583722",
           "target_video_id": "30903877",
@@ -18664,12 +18657,19 @@
           "target_video_id": "30903877",
           "permanent": false,
           "attempted_at": "2026-12-05T19:40:15.241966+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25583722",
+          "target_video_id": "30903877",
+          "permanent": false,
+          "attempted_at": "2026-12-05T20:11:39.050055+00:00"
         }
       ],
       "last_plan": {
         "source_id": "25583722",
         "display_name": "Glass Onion: A Knives Out Mystery 1080p CZ titulky",
-        "planned_at": "2026-12-05T20:11:19.511783+00:00"
+        "planned_at": "2026-12-05T20:11:35.111478+00:00"
       },
       "previous_target_id": "30903877",
       "prepared": {
@@ -101188,5 +101188,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:11:19.511796+00:00"
+  "updated_at": "2026-12-05T20:11:39.050076+00:00"
 }
