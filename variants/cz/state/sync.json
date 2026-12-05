@@ -116474,13 +116474,6 @@
           "source_id": "34908320",
           "target_video_id": "30983539",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:40:01.987217+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34908320",
-          "target_video_id": "30983539",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:02:13.449796+00:00"
         },
         {
@@ -116489,6 +116482,13 @@
           "target_video_id": "30983539",
           "permanent": false,
           "attempted_at": "2026-11-22T22:47:58.699340+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34908320",
+          "target_video_id": "30983539",
+          "permanent": false,
+          "attempted_at": "2026-12-05T03:12:40.515018+00:00"
         }
       ],
       "last_plan": {
@@ -116502,12 +116502,6 @@
         "size_bytes": 4500000000,
         "prepared_at": "2026-11-10T14:16:25.808778+00:00",
         "relay_source_id": "34908320"
-      },
-      "claim": {
-        "worker_id": "8ee2e4bfc6fa4874b36ca4d6acfc6087-shard-0",
-        "claimed_at": "2026-12-05T03:12:35.730883+00:00",
-        "lease_expires_at": "2026-12-05T09:12:35.730883+00:00",
-        "run_id": "47463819550"
       }
     },
     "24344": {
@@ -119167,7 +119161,7 @@
       "last_plan": {
         "source_id": "35066715",
         "display_name": "A Dead Man Among the Living (Mrtvý mezi živými) SD CZ Dabing",
-        "planned_at": "2026-11-22T22:47:58.347207+00:00"
+        "planned_at": "2026-12-05T03:12:39.666887+00:00"
       },
       "previous_target_id": "30983782",
       "prepared": {
@@ -327308,6 +327302,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34477489",
           "permanent": false,
           "attempted_at": "2026-11-28T23:50:34.385879+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34477489",
+          "reason": "Source detail has no authenticated download link; source_id=34477489",
+          "permanent": false,
+          "attempted_at": "2026-12-05T03:12:40.872330+00:00"
         }
       ],
       "last_plan": {
@@ -327317,13 +327318,7 @@
       },
       "source_repair_requested": {
         "source_id": "34477489",
-        "requested_at": "2026-11-28T23:50:34.385864+00:00"
-      },
-      "claim": {
-        "worker_id": "9e3e7f6a98d5421db8bdaa538b53f6c6-shard-0",
-        "claimed_at": "2026-12-05T03:12:35.399409+00:00",
-        "lease_expires_at": "2026-12-05T09:12:35.399409+00:00",
-        "run_id": "47463819550"
+        "requested_at": "2026-12-05T03:12:40.872308+00:00"
       }
     },
     "8216": {
@@ -328735,7 +328730,7 @@
       "last_plan": {
         "source_id": "33816031",
         "display_name": "RRRrrrr!!! 1080p CZ Dabing",
-        "planned_at": "2026-12-05T03:12:34.686821+00:00"
+        "planned_at": "2026-12-05T03:12:40.128584+00:00"
       }
     },
     "28253": {
@@ -413713,5 +413708,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T03:12:36.128905+00:00"
+  "updated_at": "2026-12-05T03:12:40.872337+00:00"
 }
