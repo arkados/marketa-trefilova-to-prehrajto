@@ -220508,6 +220508,12 @@
       "source_repair_requested": {
         "source_id": "24837107",
         "requested_at": "2026-11-23T03:07:25.280342+00:00"
+      },
+      "claim": {
+        "worker_id": "2c14a18079b84fdba4f6ce7781a853ab-shard-0",
+        "claimed_at": "2026-12-05T22:25:16.703332+00:00",
+        "lease_expires_at": "2026-12-06T04:25:16.703332+00:00",
+        "run_id": "47553897356"
       }
     },
     "16023": {
@@ -226188,7 +226194,7 @@
       "last_plan": {
         "source_id": "34059079",
         "display_name": "Mamma Mia! Here We Go Again 4K CZ Dabing",
-        "planned_at": "2026-12-05T22:25:13.354427+00:00"
+        "planned_at": "2026-12-05T22:25:18.244476+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059079",
@@ -237108,6 +237114,12 @@
         "size_bytes": 2390661140,
         "prepared_at": "2026-11-23T23:08:27.859141+00:00",
         "relay_source_id": "34105129"
+      },
+      "claim": {
+        "worker_id": "6f48149970f14600ad6ca72f3eba9fb7-shard-0",
+        "claimed_at": "2026-12-05T22:25:17.067595+00:00",
+        "lease_expires_at": "2026-12-06T04:25:17.067595+00:00",
+        "run_id": "47553897356"
       }
     },
     "13579": {
@@ -237156,17 +237168,23 @@
           "attempted_at": "2026-11-23T23:16:28.378036+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "25332323",
-        "display_name": "Monster High: Electrified 1080p CZ Dabing",
-        "planned_at": "2026-11-23T23:13:10.810140+00:00"
-      },
       "previous_target_id": "31309837",
-      "prepared": {
+      "upload": {
         "target_video_id": "31309837",
-        "size_bytes": 2914356131,
-        "prepared_at": "2026-11-23T23:13:16.665010+00:00",
-        "relay_source_id": "25332323"
+        "display_name": "Monster High: Electrified 1080p CZ Dabing",
+        "source_id": "25332323",
+        "source_url": "https://sdilej.cz/25332323/-hd-monster-high-monstrozni-napeti-ii.-2017-.mkv",
+        "source_filename": "(HD) Monster High - Monstrózní napětí II. (2017).mkv",
+        "size_bytes": 2900000000,
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9329077005386353,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/monster-high-electrified-1080p-cz-dabing-mkv/05c25f1d8c579175",
+        "uploaded_at": "2026-12-05T22:25:20.839232+00:00"
       }
     },
     "15888": {
@@ -423144,5 +423162,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:25:13.354437+00:00"
+  "updated_at": "2026-12-05T22:25:20.839248+00:00"
 }
