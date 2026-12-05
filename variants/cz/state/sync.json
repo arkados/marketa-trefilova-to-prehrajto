@@ -231145,6 +231145,14 @@
           "target_video_id": "31295047",
           "permanent": false,
           "attempted_at": "2026-11-23T17:48:42.929944+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "26684346",
+          "target_video_id": "31295047",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:28:15.201193+00:00"
         }
       ],
       "last_plan": {
@@ -231152,19 +231160,7 @@
         "display_name": "Lego Disney Princess: The Castle Quest 720p CZ Dabing",
         "planned_at": "2026-12-05T21:28:03.972805+00:00"
       },
-      "previous_target_id": "31295047",
-      "prepared": {
-        "target_video_id": "31295047",
-        "size_bytes": 1236556694,
-        "prepared_at": "2026-11-23T17:45:26.952819+00:00",
-        "relay_source_id": "26684346"
-      },
-      "claim": {
-        "worker_id": "d1645c51cefe4366a029d9de3a1c26fa-shard-0",
-        "claimed_at": "2026-12-05T21:28:05.567136+00:00",
-        "lease_expires_at": "2026-12-06T03:28:05.567136+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31295047"
     },
     "15815": {
       "attempts": [
@@ -422102,5 +422098,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:28:11.561679+00:00"
+  "updated_at": "2026-12-05T21:28:15.201224+00:00"
 }
