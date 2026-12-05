@@ -144651,7 +144651,7 @@
       "last_plan": {
         "source_id": "30622989",
         "display_name": "Concert at the End of Summer (Koncert na konci léta) SD CZ Dabing",
-        "planned_at": "2026-12-05T12:12:26.545947+00:00"
+        "planned_at": "2026-12-05T12:12:32.194223+00:00"
       },
       "previous_target_id": "30987471",
       "prepared": {
@@ -144659,6 +144659,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-11T04:50:11.276378+00:00",
         "relay_source_id": "30622989"
+      },
+      "claim": {
+        "worker_id": "b8a4c5040b93431eaab63845bc32b3d2-shard-0",
+        "claimed_at": "2026-12-05T12:12:36.135188+00:00",
+        "lease_expires_at": "2026-12-05T18:12:36.135188+00:00",
+        "run_id": "47507863829"
       }
     },
     "25487": {
@@ -191239,18 +191245,19 @@
           "source_id": "34697029",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T01:22:51.914580+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34697029",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T12:12:38.202358+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34697029",
         "display_name": "Waiting... 1080p CZ Dabing",
         "planned_at": "2026-12-05T12:11:07.664098+00:00"
-      },
-      "claim": {
-        "worker_id": "46569ba71cb944dba55101da864dff23-shard-0",
-        "claimed_at": "2026-12-05T12:11:11.353529+00:00",
-        "lease_expires_at": "2026-12-05T18:11:11.353529+00:00",
-        "run_id": "47507863829"
       }
     },
     "24408": {
@@ -197318,6 +197325,12 @@
         "source_id": "32217413",
         "display_name": "Hey There, It's Yogi Bear! 1080p CZ Dabing",
         "planned_at": "2026-12-05T12:12:27.068455+00:00"
+      },
+      "claim": {
+        "worker_id": "d0c75a21ce834d2db44ab84b610c48ca-shard-0",
+        "claimed_at": "2026-12-05T12:12:31.569254+00:00",
+        "lease_expires_at": "2026-12-05T18:12:31.569254+00:00",
+        "run_id": "47507863829"
       }
     },
     "16906": {
@@ -197465,7 +197478,7 @@
       "last_plan": {
         "source_id": "34841855",
         "display_name": "Free Fall 1080p CZ Dabing",
-        "planned_at": "2026-12-05T01:26:06.246835+00:00"
+        "planned_at": "2026-12-05T12:12:33.563437+00:00"
       },
       "source_repair_requested": {
         "source_id": "34841855",
@@ -417253,5 +417266,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:12:27.068468+00:00"
+  "updated_at": "2026-12-05T12:12:38.202377+00:00"
 }
