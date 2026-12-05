@@ -22739,13 +22739,6 @@
           "source_id": "34014919",
           "target_video_id": "30987918",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:43:34.559222+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34014919",
-          "target_video_id": "30987918",
-          "permanent": false,
           "attempted_at": "2026-12-05T20:14:37.827541+00:00"
         },
         {
@@ -22754,12 +22747,19 @@
           "source_id": "34014919",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:45:06.007701+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34014919",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:56:00.958369+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34014919",
         "display_name": "Skyking (#SKYKING) 1080p CZ titulky",
-        "planned_at": "2026-12-05T20:44:44.461657+00:00"
+        "planned_at": "2026-12-05T20:55:37.025553+00:00"
       },
       "previous_target_id": "30987918",
       "prepared": {
@@ -101197,5 +101197,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:55:08.184500+00:00"
+  "updated_at": "2026-12-05T20:56:00.958392+00:00"
 }
