@@ -65789,13 +65789,6 @@
           "source_id": "35186775",
           "reason": "Source detail has no authenticated download link; source_id=35186775",
           "permanent": false,
-          "attempted_at": "2026-12-05T14:02:20.159390+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35186775",
-          "reason": "Source detail has no authenticated download link; source_id=35186775",
-          "permanent": false,
           "attempted_at": "2026-12-05T16:39:34.999132+00:00"
         },
         {
@@ -65804,6 +65797,13 @@
           "reason": "Source detail has no authenticated download link; source_id=35186775",
           "permanent": false,
           "attempted_at": "2026-12-05T19:16:35.700843+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35186775",
+          "reason": "Source detail has no authenticated download link; source_id=35186775",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:52:43.720068+00:00"
         }
       ],
       "last_plan": {
@@ -65813,7 +65813,7 @@
       },
       "source_repair_requested": {
         "source_id": "35186775",
-        "requested_at": "2026-12-05T19:16:35.700826+00:00"
+        "requested_at": "2026-12-05T21:52:43.720050+00:00"
       }
     },
     "32503": {
@@ -66421,11 +66421,17 @@
       "last_plan": {
         "source_id": "34025950",
         "display_name": "I, Robot 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:16:40.742708+00:00"
+        "planned_at": "2026-12-05T21:52:40.702094+00:00"
       },
       "source_repair_requested": {
         "source_id": "34025950",
         "requested_at": "2026-12-05T19:16:46.814871+00:00"
+      },
+      "claim": {
+        "worker_id": "8a591dd28f18491baf1757b8139df852-shard-0",
+        "claimed_at": "2026-12-05T21:52:42.397422+00:00",
+        "lease_expires_at": "2026-12-06T03:52:42.397422+00:00",
+        "run_id": "47553897356"
       }
     },
     "26851": {
@@ -66516,7 +66522,7 @@
       "last_plan": {
         "source_id": "34237868",
         "display_name": "The Menu 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:16:54.223186+00:00"
+        "planned_at": "2026-12-05T21:52:41.535904+00:00"
       },
       "source_repair_requested": {
         "source_id": "34237868",
@@ -233523,7 +233529,7 @@
       "last_plan": {
         "source_id": "25338904",
         "display_name": "Nicky Larson and Cupid's Perfume (Nicky Larson et le parfum de Cupidon) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:52:32.182006+00:00"
+        "planned_at": "2026-12-05T21:52:40.138529+00:00"
       },
       "previous_target_id": "31298323",
       "prepared": {
@@ -233531,6 +233537,12 @@
         "size_bytes": 2152975178,
         "prepared_at": "2026-11-23T19:32:26.982218+00:00",
         "relay_source_id": "25338904"
+      },
+      "claim": {
+        "worker_id": "d965adebec814e0aa8603596b6e5da8f-shard-0",
+        "claimed_at": "2026-12-05T21:52:42.833453+00:00",
+        "lease_expires_at": "2026-12-06T03:52:42.833453+00:00",
+        "run_id": "47553897356"
       }
     },
     "29483": {
@@ -422525,5 +422537,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:52:33.477732+00:00"
+  "updated_at": "2026-12-05T21:52:43.720075+00:00"
 }
