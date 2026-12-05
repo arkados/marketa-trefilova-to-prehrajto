@@ -699,8 +699,8 @@ Attach subtitles only after target processing has finished.
 | Une liaison pornographique SD CZ titulky | 31020447 | https://sdilej.cz/33564256/pornograficky-vztah-1999-tit.mkv | Complete: Czech subtitles verified |
 | Madly (FolleMente) 1080p CZ titulky | 31020680 | https://sdilej.cz/32445017/follemente-2025-cz.tit.mkv | Complete: Czech subtitles verified |
 | How I Became a Gangster (Jak zostalem gangsterem. Historia prawdziwa) 1080p CZ titulky | 31021388 | https://sdilej.cz/24575270/jak-jsem-se-stal-gangsterem-webrip-pl-en-tit-cz.mkv | Complete: Czech subtitles verified |
-| Outlaws 1080p CZ Titulky | 31021566 | https://sdilej.cz/19685390/las-leyes-de-la-frontera-outlaws-psanci-2021-cz-titulky-.mkv | Extract Czech track from exact source after processing |
-| The Swedish Connection (Den svenska länken) 1080p CZ Titulky | 31021651 | https://sdilej.cz/33292727/den-svenska-lanken-2026-1080p-cz.tit.mkv | Extract Czech track from exact source after processing |
+| Outlaws 1080p CZ titulky | 31021566 | https://sdilej.cz/19685390/las-leyes-de-la-frontera-outlaws-psanci-2021-cz-titulky-.mkv | Complete: Czech subtitles verified |
+| The Swedish Connection (Den svenska länken) 1080p CZ titulky | 31021651 | https://sdilej.cz/33292727/den-svenska-lanken-2026-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
 | The Blue Star Hotel (Hotel Modrá Hvězda) 1080p CZ Titulky | 31021806 | https://sdilej.cz/29780275/hotel-modra-hvezda-1941-x265-1080-.mkv | Extract Czech track from exact source after processing |
 | The Age of Disclosure 4K CZ Titulky | 31022883 | https://sdilej.cz/32453965/the.age.of.disclosure.2025.2160p.4k.web.x265.10bit.aac5.1-yts.lt-.mkv | Extract Czech track from exact source after processing |
 | 18 Presents 1080p CZ Titulky | 31023418 | https://sdilej.cz/19221953/18.presents.2020.cz.sub.internal.1080p.web.x264-titulky-cz.mkv | Extract Czech track from exact source after processing |
