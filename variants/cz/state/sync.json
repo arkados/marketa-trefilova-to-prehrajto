@@ -221160,7 +221160,7 @@
       "last_plan": {
         "source_id": "6537565",
         "display_name": "The Homesman 1080p CZ Dabing",
-        "planned_at": "2026-11-23T03:32:38.607688+00:00"
+        "planned_at": "2026-12-05T18:30:24.939496+00:00"
       },
       "previous_target_id": "31270781",
       "prepared": {
@@ -221168,6 +221168,12 @@
         "size_bytes": 3809969708,
         "prepared_at": "2026-11-23T03:32:43.637944+00:00",
         "relay_source_id": "6537565"
+      },
+      "claim": {
+        "worker_id": "6d5af7d338b04c59adf1dcb7bbc2d8c5-shard-0",
+        "claimed_at": "2026-12-05T18:30:26.840290+00:00",
+        "lease_expires_at": "2026-12-06T00:30:26.840290+00:00",
+        "run_id": "47553897356"
       }
     },
     "11216": {
@@ -221201,6 +221207,14 @@
           "target_video_id": "31270842",
           "permanent": false,
           "attempted_at": "2026-11-23T03:38:58.432951+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33152186",
+          "target_video_id": "31270842",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T18:30:28.379751+00:00"
         }
       ],
       "last_plan": {
@@ -221208,13 +221222,7 @@
         "display_name": "Last Breath 1080p CZ Dabing",
         "planned_at": "2026-12-05T18:30:17.513569+00:00"
       },
-      "previous_target_id": "31270842",
-      "prepared": {
-        "target_video_id": "31270842",
-        "size_bytes": 1938744414,
-        "prepared_at": "2026-11-23T03:35:41.597219+00:00",
-        "relay_source_id": "33152186"
-      }
+      "previous_target_id": "31270842"
     },
     "14871": {
       "attempts": []
@@ -367997,6 +368005,12 @@
         "source_id": "29910558",
         "display_name": "Invasion U.S.A. SD CZ Dabing",
         "planned_at": "2026-12-05T18:30:18.665562+00:00"
+      },
+      "claim": {
+        "worker_id": "2bc0bb2554b044eca7884d91ebce3a10-shard-0",
+        "claimed_at": "2026-12-05T18:30:23.816661+00:00",
+        "lease_expires_at": "2026-12-06T00:30:23.816661+00:00",
+        "run_id": "47553897356"
       }
     },
     "23732": {
@@ -370674,7 +370688,7 @@
       "last_plan": {
         "source_id": "35055594",
         "display_name": "The Skulls 1080p CZ Dabing",
-        "planned_at": "2026-12-05T18:30:18.167345+00:00"
+        "planned_at": "2026-12-05T18:30:25.469336+00:00"
       },
       "source_repair_requested": {
         "source_id": "35055594",
@@ -420318,5 +420332,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:30:18.665574+00:00"
+  "updated_at": "2026-12-05T18:30:28.379767+00:00"
 }
