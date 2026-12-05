@@ -704,7 +704,7 @@ Attach subtitles only after target processing has finished.
 | The Blue Star Hotel (Hotel Modrá Hvězda) 1080p CZ titulky | 31021806 | https://sdilej.cz/29780275/hotel-modra-hvezda-1941-x265-1080-.mkv | Complete: Czech subtitles verified |
 | The Age of Disclosure 4K CZ titulky | 31022883 | https://sdilej.cz/32453965/the.age.of.disclosure.2025.2160p.4k.web.x265.10bit.aac5.1-yts.lt-.mkv | Complete: Czech subtitles verified |
 | 18 Presents 1080p CZ titulky | 31023418 | https://sdilej.cz/19221953/18.presents.2020.cz.sub.internal.1080p.web.x264-titulky-cz.mkv | Complete: Czech subtitles verified |
-| Storm Boy 1080p CZ Titulky | 31023557 | https://sdilej.cz/11694349/storm.boy.2019.1080p.bluray.h264.ac3-cz-titulky.mkv | Extract Czech track from exact source after processing |
+| Storm Boy 1080p CZ titulky | 31023557 | https://sdilej.cz/11694349/storm.boy.2019.1080p.bluray.h264.ac3-cz-titulky.mkv | Complete: Czech subtitles verified |
 | Icahn: The Restless Billionaire 1080p CZ Titulky | 31024287 | https://sdilej.cz/32831706/icahn.the.restless.billionaire.2022.1080p.web.h264-cz-tit.mkv | Extract Czech track from exact source after processing |
 | Show Me the Father 1080p CZ Titulky | 31024476 | https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv | Extract Czech track from exact source after processing |
 | Straight Up 1080p CZ Titulky | 31024574 | https://sdilej.cz/14062612/straight.up.2019.1080p.webrip.x264.cz.tit.mkv | Extract Czech track from exact source after processing |
