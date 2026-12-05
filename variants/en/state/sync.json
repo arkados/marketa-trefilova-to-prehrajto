@@ -1759,13 +1759,6 @@
           "source_id": "33013175",
           "target_video_id": "30597835",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:04:43.611716+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33013175",
-          "target_video_id": "30597835",
-          "permanent": false,
           "attempted_at": "2026-12-05T19:35:04.902265+00:00"
         },
         {
@@ -1774,6 +1767,13 @@
           "target_video_id": "30597835",
           "permanent": false,
           "attempted_at": "2026-12-05T20:06:41.260595+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33013175",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:37:34.864740+00:00"
         }
       ],
       "last_plan": {
@@ -1787,12 +1787,6 @@
         "size_bytes": 35700000000,
         "prepared_at": "2026-10-28T23:45:04.154960+00:00",
         "relay_source_id": "33013175"
-      },
-      "claim": {
-        "worker_id": "74b3cadeac164f7684e64fadc77e09e2-shard-0",
-        "claimed_at": "2026-12-05T20:37:14.274735+00:00",
-        "lease_expires_at": "2026-12-06T02:37:14.274735+00:00",
-        "run_id": "47553897356"
       }
     },
     "125": {
@@ -22173,7 +22167,7 @@
       "last_plan": {
         "source_id": "11267704",
         "display_name": "Border (Gräns) 1080p CZ titulky",
-        "planned_at": "2026-12-05T20:37:15.482053+00:00"
+        "planned_at": "2026-12-05T20:37:35.627274+00:00"
       },
       "previous_target_id": "30984466",
       "prepared": {
@@ -101196,5 +101190,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:37:15.482067+00:00"
+  "updated_at": "2026-12-05T20:37:35.627287+00:00"
 }
