@@ -221628,13 +221628,6 @@
           "source_id": "34788797",
           "reason": "Source detail has no authenticated download link; source_id=34788797",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:17:58.355583+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34788797",
-          "reason": "Source detail has no authenticated download link; source_id=34788797",
-          "permanent": false,
           "attempted_at": "2026-12-05T14:48:38.359909+00:00"
         },
         {
@@ -221643,6 +221636,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34788797",
           "permanent": false,
           "attempted_at": "2026-12-05T17:17:20.364610+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34788797",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:52:23.413333+00:00"
         }
       ],
       "last_plan": {
@@ -221653,12 +221653,6 @@
       "source_repair_requested": {
         "source_id": "34788797",
         "requested_at": "2026-12-05T17:17:20.364593+00:00"
-      },
-      "claim": {
-        "worker_id": "449ff2ac14734beaa6f66154e689c3df-shard-0",
-        "claimed_at": "2026-12-05T19:52:01.576735+00:00",
-        "lease_expires_at": "2026-12-06T01:52:01.576735+00:00",
-        "run_id": "47553897356"
       }
     },
     "4969": {
@@ -223288,7 +223282,7 @@
       "last_plan": {
         "source_id": "30130452",
         "display_name": "A Winter Princess 1080p CZ Dabing",
-        "planned_at": "2026-12-05T17:17:32.823503+00:00"
+        "planned_at": "2026-12-05T19:52:24.463422+00:00"
       },
       "source_repair_requested": {
         "source_id": "30130452",
@@ -225839,7 +225833,7 @@
       "last_plan": {
         "source_id": "33743175",
         "display_name": "Jackass: The Movie SD CZ Dabing",
-        "planned_at": "2026-12-05T19:52:00.351188+00:00"
+        "planned_at": "2026-12-05T19:52:23.960788+00:00"
       },
       "previous_target_id": "31281219",
       "prepared": {
@@ -421190,5 +421184,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:52:20.385284+00:00"
+  "updated_at": "2026-12-05T19:52:24.463437+00:00"
 }
