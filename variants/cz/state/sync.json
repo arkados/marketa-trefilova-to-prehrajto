@@ -139588,13 +139588,6 @@
           "source_id": "29464471",
           "target_video_id": "30986773",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:16:18.320400+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29464471",
-          "target_video_id": "30986773",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:57:45.311567+00:00"
         },
         {
@@ -139603,12 +139596,19 @@
           "target_video_id": "30986773",
           "permanent": false,
           "attempted_at": "2026-11-22T23:42:46.759433+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "29464471",
+          "target_video_id": "30986773",
+          "permanent": false,
+          "attempted_at": "2026-12-05T15:52:57.341476+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29464471",
         "display_name": "Shaolin Mantis 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:42:41.669341+00:00"
+        "planned_at": "2026-12-05T15:52:52.542526+00:00"
       },
       "previous_target_id": "30986773",
       "prepared": {
@@ -350606,13 +350606,6 @@
           "source_id": "34062253",
           "reason": "Source detail has no authenticated download link; source_id=34062253",
           "permanent": false,
-          "attempted_at": "2026-11-30T01:09:30.218988+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34062253",
-          "reason": "Source detail has no authenticated download link; source_id=34062253",
-          "permanent": false,
           "attempted_at": "2026-12-05T03:22:46.434681+00:00"
         },
         {
@@ -350621,16 +350614,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34062253",
           "permanent": false,
           "attempted_at": "2026-12-05T13:15:24.352805+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34062253",
+          "reason": "Source detail has no authenticated download link; source_id=34062253",
+          "permanent": false,
+          "attempted_at": "2026-12-05T15:52:57.761442+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34062253",
         "display_name": "White Noise: The Light (White Noise 2: The Light) SD CZ Dabing",
-        "planned_at": "2026-12-05T15:52:38.684232+00:00"
+        "planned_at": "2026-12-05T15:52:53.113327+00:00"
       },
       "source_repair_requested": {
         "source_id": "34062253",
-        "requested_at": "2026-12-05T13:15:24.352787+00:00"
+        "requested_at": "2026-12-05T15:52:57.761425+00:00"
       }
     },
     "23489": {
@@ -353294,11 +353294,17 @@
       "last_plan": {
         "source_id": "33218632",
         "display_name": "The Princess 4K CZ Dabing",
-        "planned_at": "2026-12-05T13:15:39.614663+00:00"
+        "planned_at": "2026-12-05T15:52:53.524765+00:00"
       },
       "source_repair_requested": {
         "source_id": "33218632",
         "requested_at": "2026-12-05T13:15:43.755416+00:00"
+      },
+      "claim": {
+        "worker_id": "ff0c2f4c8d7f4e989038d9541c8d0d11-shard-0",
+        "claimed_at": "2026-12-05T15:52:55.536531+00:00",
+        "lease_expires_at": "2026-12-05T21:52:55.536531+00:00",
+        "run_id": "47530234919"
       }
     },
     "36770": {
@@ -353642,7 +353648,7 @@
       "last_plan": {
         "source_id": "30209376",
         "display_name": "Book Club: The Next Chapter 1080p CZ Dabing",
-        "planned_at": "2026-12-05T13:15:58.697229+00:00"
+        "planned_at": "2026-12-05T15:52:53.930695+00:00"
       },
       "source_repair_requested": {
         "source_id": "30209376",
@@ -419569,5 +419575,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T15:52:47.055264+00:00"
+  "updated_at": "2026-12-05T15:52:57.761449+00:00"
 }
