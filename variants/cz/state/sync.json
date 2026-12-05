@@ -14252,6 +14252,12 @@
       "source_repair_requested": {
         "source_id": "33846131",
         "requested_at": "2026-12-05T19:05:54.098686+00:00"
+      },
+      "claim": {
+        "worker_id": "b84e2bf4defd4c7a81fb37ebaafb71b6-shard-0",
+        "claimed_at": "2026-12-05T21:42:22.517854+00:00",
+        "lease_expires_at": "2026-12-06T03:42:22.517854+00:00",
+        "run_id": "47553897356"
       }
     },
     "430": {
@@ -231848,17 +231854,23 @@
           "attempted_at": "2026-11-23T18:11:39.061361+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34711445",
-        "display_name": "Latin Lover SD CZ Dabing",
-        "planned_at": "2026-12-05T21:42:16.879613+00:00"
-      },
       "previous_target_id": "31295723",
-      "prepared": {
+      "upload": {
         "target_video_id": "31295723",
-        "size_bytes": 960052871,
-        "prepared_at": "2026-11-23T18:10:05.752871+00:00",
-        "relay_source_id": "34711445"
+        "display_name": "Latin Lover SD CZ Dabing",
+        "source_id": "34711445",
+        "source_url": "https://sdilej.cz/34711445/milovnik-po-italsku-2015-cz-dabing.mp4",
+        "source_filename": "Milovník po italsku (2015) CZ Dabing.mp4",
+        "size_bytes": 960100000,
+        "width": 1152,
+        "height": 480,
+        "audio_language": "cs",
+        "language_probability": 0.8547524213790894,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/latin-lover-sd-cz-dabing-mp4/df30cc0594325706",
+        "uploaded_at": "2026-12-05T21:42:23.887927+00:00"
       }
     },
     "32882": {
@@ -231915,7 +231927,7 @@
       "last_plan": {
         "source_id": "10953177",
         "display_name": "Rolling to You (Tout le monde debout) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T18:11:49.098940+00:00"
+        "planned_at": "2026-12-05T21:42:23.147739+00:00"
       },
       "previous_target_id": "31295770",
       "prepared": {
@@ -422222,5 +422234,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:42:18.509303+00:00"
+  "updated_at": "2026-12-05T21:42:23.887946+00:00"
 }
