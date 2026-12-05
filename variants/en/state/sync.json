@@ -22920,13 +22920,6 @@
     "16074": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32361142",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T21:02:02.263463+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32361142",
           "target_video_id": "30988608",
@@ -22939,12 +22932,19 @@
           "target_video_id": "30988608",
           "permanent": false,
           "attempted_at": "2026-12-05T21:42:05.500123+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32361142",
+          "target_video_id": "30988608",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:13:54.641782+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32361142",
         "display_name": "Baramulla (baramula) 1080p CZ titulky",
-        "planned_at": "2026-12-05T22:12:59.577098+00:00"
+        "planned_at": "2026-12-05T22:13:51.081298+00:00"
       },
       "previous_target_id": "30988608",
       "prepared": {
@@ -101210,5 +101210,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:12:59.577111+00:00"
+  "updated_at": "2026-12-05T22:13:54.641800+00:00"
 }
