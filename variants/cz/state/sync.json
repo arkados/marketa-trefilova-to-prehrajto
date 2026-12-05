@@ -131672,13 +131672,6 @@
           "source_id": "18059712",
           "target_video_id": "30985391",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:58:29.858487+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "18059712",
-          "target_video_id": "30985391",
-          "permanent": false,
           "attempted_at": "2026-11-22T21:20:43.239871+00:00"
         },
         {
@@ -131687,12 +131680,19 @@
           "target_video_id": "30985391",
           "permanent": false,
           "attempted_at": "2026-11-22T23:03:21.860375+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "18059712",
+          "target_video_id": "30985391",
+          "permanent": false,
+          "attempted_at": "2026-12-05T12:36:41.198570+00:00"
         }
       ],
       "last_plan": {
         "source_id": "18059712",
         "display_name": "Worth 1080p CZ Dabing",
-        "planned_at": "2026-12-05T12:36:26.372261+00:00"
+        "planned_at": "2026-12-05T12:36:36.160146+00:00"
       },
       "previous_target_id": "30985391",
       "prepared": {
@@ -254523,18 +254523,19 @@
           "source_id": "14431643",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T02:25:46.090873+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "14431643",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T12:36:41.805549+00:00"
         }
       ],
       "last_plan": {
         "source_id": "14431643",
         "display_name": "Ring mamma! 1080p CZ Dabing",
         "planned_at": "2026-12-05T12:35:11.853289+00:00"
-      },
-      "claim": {
-        "worker_id": "a8914fc37c4f43eeb74875bfb11d425d-shard-0",
-        "claimed_at": "2026-12-05T12:35:13.321994+00:00",
-        "lease_expires_at": "2026-12-05T18:35:13.321994+00:00",
-        "run_id": "47507863829"
       }
     },
     "34867": {
@@ -255967,7 +255968,7 @@
       "last_plan": {
         "source_id": "28981696",
         "display_name": "Costa!! 1080p CZ Dabing",
-        "planned_at": "2026-12-05T02:25:47.934889+00:00"
+        "planned_at": "2026-12-05T12:36:37.209451+00:00"
       }
     },
     "11044": {
@@ -417875,5 +417876,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:36:31.699221+00:00"
+  "updated_at": "2026-12-05T12:36:41.805571+00:00"
 }
