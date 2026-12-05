@@ -216022,13 +216022,6 @@
           "source_id": "30135136",
           "reason": "Source detail has no authenticated download link; source_id=30135136",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:15:56.288745+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30135136",
-          "reason": "Source detail has no authenticated download link; source_id=30135136",
-          "permanent": false,
           "attempted_at": "2026-12-05T14:46:32.682589+00:00"
         },
         {
@@ -216037,6 +216030,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30135136",
           "permanent": false,
           "attempted_at": "2026-12-05T17:14:41.011091+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30135136",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:47:31.283045+00:00"
         }
       ],
       "last_plan": {
@@ -216047,12 +216047,6 @@
       "source_repair_requested": {
         "source_id": "30135136",
         "requested_at": "2026-12-05T17:14:41.011075+00:00"
-      },
-      "claim": {
-        "worker_id": "4d2a6e3012c34acf97755757beb3e42e-shard-0",
-        "claimed_at": "2026-12-05T19:47:09.343192+00:00",
-        "lease_expires_at": "2026-12-06T01:47:09.343192+00:00",
-        "run_id": "47553897356"
       }
     },
     "31960": {
@@ -216760,7 +216754,7 @@
       "last_plan": {
         "source_id": "34522961",
         "display_name": "Nympho Girls (Drei Schwedinnen auf der Reeperbahn) SD CZ Dabing",
-        "planned_at": "2026-12-05T17:14:48.829740+00:00"
+        "planned_at": "2026-12-05T19:47:32.288766+00:00"
       },
       "source_repair_requested": {
         "source_id": "34522961",
@@ -225384,7 +225378,7 @@
       "last_plan": {
         "source_id": "29216957",
         "display_name": "Saw X 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:47:08.128768+00:00"
+        "planned_at": "2026-12-05T19:47:31.782326+00:00"
       },
       "previous_target_id": "31280171",
       "prepared": {
@@ -421120,5 +421114,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:47:28.162295+00:00"
+  "updated_at": "2026-12-05T19:47:32.288781+00:00"
 }
