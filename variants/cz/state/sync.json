@@ -179864,13 +179864,6 @@
           "source_id": "29053345",
           "target_video_id": "31128050",
           "permanent": false,
-          "attempted_at": "2026-11-22T14:36:55.915383+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29053345",
-          "target_video_id": "31128050",
-          "permanent": false,
           "attempted_at": "2026-11-22T20:58:16.017038+00:00"
         },
         {
@@ -179879,6 +179872,14 @@
           "target_video_id": "31128050",
           "permanent": false,
           "attempted_at": "2026-11-22T22:44:26.552640+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29053345",
+          "target_video_id": "31128050",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T03:00:33.126989+00:00"
         }
       ],
       "last_plan": {
@@ -179886,19 +179887,7 @@
         "display_name": "Vánocní príbeh (Vánoční příběh) 1080p CZ Dabing",
         "planned_at": "2026-12-05T03:00:24.682838+00:00"
       },
-      "previous_target_id": "31128050",
-      "prepared": {
-        "target_video_id": "31128050",
-        "size_bytes": 2800000000,
-        "prepared_at": "2026-11-17T20:37:33.806980+00:00",
-        "relay_source_id": "29053345"
-      },
-      "claim": {
-        "worker_id": "6f2e67161aa44ee78eb106af671eed1a-shard-0",
-        "claimed_at": "2026-12-05T03:00:25.771595+00:00",
-        "lease_expires_at": "2026-12-05T09:00:25.771595+00:00",
-        "run_id": "47463819550"
-      }
+      "previous_target_id": "31128050"
     },
     "13493": {
       "attempts": []
@@ -413405,5 +413394,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T03:00:30.106884+00:00"
+  "updated_at": "2026-12-05T03:00:33.127011+00:00"
 }
