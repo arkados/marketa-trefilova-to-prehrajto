@@ -10093,7 +10093,7 @@
       "last_plan": {
         "source_id": "19346570",
         "display_name": "Erin Brockovich 1080p CZ titulky",
-        "planned_at": "2026-12-05T18:44:09.135864+00:00"
+        "planned_at": "2026-12-05T18:44:18.411022+00:00"
       },
       "previous_target_id": "30715404",
       "prepared": {
@@ -10101,6 +10101,12 @@
         "size_bytes": 6200000000,
         "prepared_at": "2026-11-02T03:41:03.364348+00:00",
         "relay_source_id": "19346570"
+      },
+      "claim": {
+        "worker_id": "207fc5ddce1448c1b21c96a4c4f84486-shard-0",
+        "claimed_at": "2026-12-05T18:44:19.471799+00:00",
+        "lease_expires_at": "2026-12-06T00:44:19.471799+00:00",
+        "run_id": "47553897356"
       }
     },
     "944": {
@@ -22517,13 +22523,6 @@
           "source_id": "16607977",
           "target_video_id": "30987463",
           "permanent": false,
-          "attempted_at": "2026-12-05T17:11:47.419431+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "16607977",
-          "target_video_id": "30987463",
-          "permanent": false,
           "attempted_at": "2026-12-05T17:42:12.564231+00:00"
         },
         {
@@ -22532,6 +22531,13 @@
           "target_video_id": "30987463",
           "permanent": false,
           "attempted_at": "2026-12-05T18:13:03.303189+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "16607977",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T18:44:28.230724+00:00"
         }
       ],
       "last_plan": {
@@ -22545,12 +22551,6 @@
         "size_bytes": 4500000000,
         "prepared_at": "2026-11-11T04:48:37.657424+00:00",
         "relay_source_id": "16607977"
-      },
-      "claim": {
-        "worker_id": "a583da18d09c4b9885e8c6810241548f-shard-0",
-        "claimed_at": "2026-12-05T18:44:07.979187+00:00",
-        "lease_expires_at": "2026-12-06T00:44:07.979187+00:00",
-        "run_id": "47553897356"
       }
     },
     "34759": {
@@ -101142,5 +101142,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:44:09.135877+00:00"
+  "updated_at": "2026-12-05T18:44:28.230742+00:00"
 }
