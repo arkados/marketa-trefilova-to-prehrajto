@@ -60445,7 +60445,7 @@
       "last_plan": {
         "source_id": "32042477",
         "display_name": "The Physician 1080p CZ Dabing",
-        "planned_at": "2026-12-05T17:22:42.590014+00:00"
+        "planned_at": "2026-12-05T17:22:48.816388+00:00"
       },
       "previous_target_id": "30784526",
       "prepared": {
@@ -60453,6 +60453,12 @@
         "size_bytes": 3500000000,
         "prepared_at": "2026-11-04T11:23:58.909175+00:00",
         "relay_source_id": "32042477"
+      },
+      "claim": {
+        "worker_id": "1aa4ddbf50f64602afe38ebbdfbb8220-shard-0",
+        "claimed_at": "2026-12-05T17:22:50.970153+00:00",
+        "lease_expires_at": "2026-12-05T23:22:50.970153+00:00",
+        "run_id": "47530234919"
       }
     },
     "24818": {
@@ -227590,13 +227596,6 @@
           "source_id": "34847558",
           "reason": "Source detail has no authenticated download link; source_id=34847558",
           "permanent": false,
-          "attempted_at": "2026-12-05T01:45:16.713153+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34847558",
-          "reason": "Source detail has no authenticated download link; source_id=34847558",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:23:25.764439+00:00"
         },
         {
@@ -227605,6 +227604,13 @@
           "source_id": "34847558",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T14:54:03.346213+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34847558",
+          "reason": "Source detail has no authenticated download link; source_id=34847558",
+          "permanent": false,
+          "attempted_at": "2026-12-05T17:22:52.708554+00:00"
         }
       ],
       "last_plan": {
@@ -227614,7 +227620,7 @@
       },
       "source_repair_requested": {
         "source_id": "34847558",
-        "requested_at": "2026-12-05T12:23:25.764420+00:00"
+        "requested_at": "2026-12-05T17:22:52.708541+00:00"
       }
     },
     "27506": {
@@ -227734,7 +227740,7 @@
       "last_plan": {
         "source_id": "30137261",
         "display_name": "Christmas in Love 1080p CZ Dabing",
-        "planned_at": "2026-12-05T14:54:12.905449+00:00"
+        "planned_at": "2026-12-05T17:22:49.677622+00:00"
       },
       "source_repair_requested": {
         "source_id": "30137261",
@@ -419646,5 +419652,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:22:43.847851+00:00"
+  "updated_at": "2026-12-05T17:22:52.708560+00:00"
 }
