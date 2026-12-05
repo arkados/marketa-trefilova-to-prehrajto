@@ -130942,6 +130942,13 @@
           "reason": "Source detail has no authenticated download link; source_id=28050708",
           "permanent": false,
           "attempted_at": "2026-11-10T19:28:23.025586+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28050708",
+          "reason": "Source detail has no authenticated download link; source_id=28050708",
+          "permanent": false,
+          "attempted_at": "2026-12-05T00:27:07.559382+00:00"
         }
       ],
       "last_plan": {
@@ -130949,11 +130956,9 @@
         "display_name": "Zero Effect 1080p CZ Dabing",
         "planned_at": "2026-12-05T00:26:56.752949+00:00"
       },
-      "claim": {
-        "worker_id": "5198a70acf0a4462b887bdb5737f4535-shard-0",
-        "claimed_at": "2026-12-05T00:26:57.855683+00:00",
-        "lease_expires_at": "2026-12-05T06:26:57.855683+00:00",
-        "run_id": "47404925006"
+      "source_repair_requested": {
+        "source_id": "28050708",
+        "requested_at": "2026-12-05T00:27:07.559344+00:00"
       }
     },
     "30007": {
@@ -410993,5 +410998,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:26:59.701688+00:00"
+  "updated_at": "2026-12-05T00:27:07.559391+00:00"
 }
