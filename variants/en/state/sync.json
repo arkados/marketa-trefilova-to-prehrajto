@@ -12308,7 +12308,7 @@
       "last_plan": {
         "source_id": "7674339",
         "display_name": "Bullitt 720p CZ titulky",
-        "planned_at": "2026-12-05T20:48:57.477834+00:00"
+        "planned_at": "2026-12-05T21:02:40.629264+00:00"
       },
       "previous_target_id": "30763383",
       "prepared": {
@@ -12316,6 +12316,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-03T14:13:54.051993+00:00",
         "relay_source_id": "7674339"
+      },
+      "claim": {
+        "worker_id": "43978b9e3e344a47a5d4e6668e84ba96-shard-0",
+        "claimed_at": "2026-12-05T21:02:41.029281+00:00",
+        "lease_expires_at": "2026-12-06T03:02:41.029281+00:00",
+        "run_id": "47553897356"
       }
     },
     "11203": {
@@ -22698,13 +22704,6 @@
     "18118": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "32154189",
-          "target_video_id": "30987911",
-          "permanent": false,
-          "attempted_at": "2026-12-05T20:08:01.538238+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "32154189",
@@ -22717,6 +22716,13 @@
           "source_id": "32154189",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:48:56.347658+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32154189",
+          "target_video_id": "30987911",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:02:42.410013+00:00"
         }
       ],
       "last_plan": {
@@ -101204,5 +101210,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:02:35.006051+00:00"
+  "updated_at": "2026-12-05T21:02:42.410033+00:00"
 }
