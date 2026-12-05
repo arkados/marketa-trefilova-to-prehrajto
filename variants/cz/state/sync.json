@@ -117843,6 +117843,12 @@
       "source_repair_requested": {
         "source_id": "32575918",
         "requested_at": "2026-12-05T19:27:23.368539+00:00"
+      },
+      "claim": {
+        "worker_id": "6964ad06fe0b41a0955ff1d8c38a279d-shard-0",
+        "claimed_at": "2026-12-05T22:03:03.083365+00:00",
+        "lease_expires_at": "2026-12-06T04:03:03.083365+00:00",
+        "run_id": "47553897356"
       }
     },
     "31622": {
@@ -119698,7 +119704,7 @@
       "last_plan": {
         "source_id": "33063059",
         "display_name": "Krakonoš a lyžníci 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:02:59.401935+00:00"
+        "planned_at": "2026-12-05T22:03:04.880274+00:00"
       },
       "source_repair_requested": {
         "source_id": "33063059",
@@ -235163,17 +235169,23 @@
           "attempted_at": "2026-11-23T20:47:58.793064+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "31687884",
-        "display_name": "The Four Charlots Musketeers 2 (À nous quatre cardinal !) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:02:58.364865+00:00"
-      },
       "previous_target_id": "31305711",
-      "prepared": {
+      "upload": {
         "target_video_id": "31305711",
-        "size_bytes": 1792757268,
-        "prepared_at": "2026-11-23T20:45:06.266228+00:00",
-        "relay_source_id": "31687884"
+        "display_name": "The Four Charlots Musketeers 2 (À nous quatre cardinal !) 1080p CZ Dabing",
+        "source_id": "31687884",
+        "source_url": "https://sdilej.cz/31687884/bazanti-6-ctyri-sluhove-a-kardinal-1974-komedie-franciefhd.mkv",
+        "source_filename": "Bažanti 6 Čtyři sluhové a kardinál (1974) komedie FrancieFHD.mkv",
+        "size_bytes": 1800000000,
+        "width": 1800,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9712749123573303,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-four-charlots-musketeers-2-a-nous-quatre-cardinal-1080p-cz-dabing-mkv/b6bcea4e9abb5e83",
+        "uploaded_at": "2026-12-05T22:03:05.657093+00:00"
       }
     },
     "6266": {
@@ -235227,7 +235239,7 @@
       "last_plan": {
         "source_id": "24710863",
         "display_name": "The White Countess 720p CZ Dabing",
-        "planned_at": "2026-11-23T20:48:05.915863+00:00"
+        "planned_at": "2026-12-05T22:03:04.364745+00:00"
       },
       "previous_target_id": "31305825",
       "prepared": {
@@ -422798,5 +422810,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:02:59.401948+00:00"
+  "updated_at": "2026-12-05T22:03:05.657112+00:00"
 }
