@@ -10972,11 +10972,17 @@
       "last_plan": {
         "source_id": "29009742",
         "display_name": "Puss in Boots: The Last Wish 4K CZ Dabing",
-        "planned_at": "2026-12-05T13:45:46.281933+00:00"
+        "planned_at": "2026-12-05T13:45:56.359693+00:00"
       },
       "source_repair_requested": {
         "source_id": "29009742",
         "requested_at": "2026-12-05T05:33:12.415606+00:00"
+      },
+      "claim": {
+        "worker_id": "4fd66fc680be4b06801957f137ee3d8d-shard-0",
+        "claimed_at": "2026-12-05T13:45:57.570591+00:00",
+        "lease_expires_at": "2026-12-05T19:45:57.570591+00:00",
+        "run_id": "47507863829"
       }
     },
     "362": {
@@ -154100,7 +154106,7 @@
       "last_plan": {
         "source_id": "34661764",
         "display_name": "Past 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:22:30.085224+00:00"
+        "planned_at": "2026-12-05T13:45:55.778688+00:00"
       },
       "previous_target_id": "30988695",
       "prepared": {
@@ -417615,18 +417621,19 @@
           "source_id": "30080566",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T05:32:16.419636+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30080566",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T13:45:58.347236+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30080566",
         "display_name": "Jaws 3-D SD CZ Dabing",
         "planned_at": "2026-12-05T13:44:25.740507+00:00"
-      },
-      "claim": {
-        "worker_id": "02e77981f454438287beb23c0dcb78f1-shard-0",
-        "claimed_at": "2026-12-05T13:44:26.481154+00:00",
-        "lease_expires_at": "2026-12-05T19:44:26.481154+00:00",
-        "run_id": "47507863829"
       }
     },
     "10411": {
@@ -419552,5 +419559,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T13:45:49.988448+00:00"
+  "updated_at": "2026-12-05T13:45:58.347253+00:00"
 }
