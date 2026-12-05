@@ -144805,7 +144805,7 @@
       "last_plan": {
         "source_id": "34689799",
         "display_name": "Černá sobota 1080p CZ Dabing",
-        "planned_at": "2026-12-05T13:12:07.753955+00:00"
+        "planned_at": "2026-12-05T13:12:13.391484+00:00"
       },
       "previous_target_id": "30987492",
       "prepared": {
@@ -144813,6 +144813,12 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-11T04:57:29.514686+00:00",
         "relay_source_id": "34689799"
+      },
+      "claim": {
+        "worker_id": "d35a6cdfff6842a8b8cff4e97bb015ad-shard-0",
+        "claimed_at": "2026-12-05T13:12:14.907299+00:00",
+        "lease_expires_at": "2026-12-05T19:12:14.907299+00:00",
+        "run_id": "47507863829"
       }
     },
     "36839": {
@@ -338457,6 +338463,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31598142",
           "permanent": false,
           "attempted_at": "2026-12-05T03:17:51.508638+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31598142",
+          "reason": "Source detail has no authenticated download link; source_id=31598142",
+          "permanent": false,
+          "attempted_at": "2026-12-05T13:12:15.678809+00:00"
         }
       ],
       "last_plan": {
@@ -338466,7 +338479,7 @@
       },
       "source_repair_requested": {
         "source_id": "31598142",
-        "requested_at": "2026-12-05T03:17:51.508620+00:00"
+        "requested_at": "2026-12-05T13:12:15.678793+00:00"
       }
     },
     "26471": {
@@ -338558,7 +338571,7 @@
       "last_plan": {
         "source_id": "33167625",
         "display_name": "Firefox 1080p CZ Dabing",
-        "planned_at": "2026-12-05T03:18:03.330180+00:00"
+        "planned_at": "2026-12-05T13:12:13.945330+00:00"
       },
       "source_repair_requested": {
         "source_id": "33167625",
@@ -418772,5 +418785,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T13:12:09.304941+00:00"
+  "updated_at": "2026-12-05T13:12:15.678814+00:00"
 }
