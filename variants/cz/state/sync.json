@@ -103443,18 +103443,19 @@
           "source_id": "33767217",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:59:05.839563+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33767217",
+          "target_video_id": "31749616",
+          "permanent": false,
+          "attempted_at": "2026-12-05T11:46:42.677794+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33767217",
         "display_name": "Arthur (1981) 1080p CZ Dabing",
         "planned_at": "2026-12-05T11:37:23.409018+00:00"
-      },
-      "claim": {
-        "worker_id": "e9cd5e735e0a4c338cf212b8fe43e307-shard-0",
-        "claimed_at": "2026-12-05T11:37:24.330037+00:00",
-        "lease_expires_at": "2026-12-05T17:37:24.330037+00:00",
-        "run_id": "47507863829"
       },
       "previous_target_id": "31749616",
       "prepared": {
@@ -416796,5 +416797,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:44:34.259877+00:00"
+  "updated_at": "2026-12-05T11:46:42.677813+00:00"
 }
