@@ -222127,7 +222127,7 @@
       "last_plan": {
         "source_id": "34909908",
         "display_name": "K-Pops! 1080p CZ Dabing",
-        "planned_at": "2026-12-05T17:19:20.638497+00:00"
+        "planned_at": "2026-12-05T19:58:55.946561+00:00"
       }
     },
     "3743": {
@@ -226142,7 +226142,7 @@
       "last_plan": {
         "source_id": "28145946",
         "display_name": "U.S. Marshals 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:58:31.608640+00:00"
+        "planned_at": "2026-12-05T19:58:55.205133+00:00"
       },
       "previous_target_id": "31282120",
       "prepared": {
@@ -228335,13 +228335,6 @@
           "source_id": "33639853",
           "reason": "Source detail has no authenticated download link; source_id=33639853",
           "permanent": false,
-          "attempted_at": "2026-12-05T12:21:33.554934+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33639853",
-          "reason": "Source detail has no authenticated download link; source_id=33639853",
-          "permanent": false,
           "attempted_at": "2026-12-05T14:52:00.936993+00:00"
         },
         {
@@ -228350,6 +228343,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33639853",
           "permanent": false,
           "attempted_at": "2026-12-05T17:20:26.679005+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33639853",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T19:58:54.709317+00:00"
         }
       ],
       "last_plan": {
@@ -228360,12 +228360,6 @@
       "source_repair_requested": {
         "source_id": "33639853",
         "requested_at": "2026-12-05T17:20:26.678989+00:00"
-      },
-      "claim": {
-        "worker_id": "fd79a19d29444280985e601ed33e9453-shard-0",
-        "claimed_at": "2026-12-05T19:58:33.034478+00:00",
-        "lease_expires_at": "2026-12-06T01:58:33.034478+00:00",
-        "run_id": "47553897356"
       }
     },
     "3853": {
@@ -421260,5 +421254,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:58:51.640564+00:00"
+  "updated_at": "2026-12-05T19:58:55.946577+00:00"
 }
