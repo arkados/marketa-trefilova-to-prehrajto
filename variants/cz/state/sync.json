@@ -16707,6 +16707,12 @@
       "source_repair_requested": {
         "source_id": "34061066",
         "requested_at": "2026-12-05T19:06:52.317287+00:00"
+      },
+      "claim": {
+        "worker_id": "93cd7f9854694da6b275f2858e73f4a2-shard-0",
+        "claimed_at": "2026-12-05T21:43:05.624054+00:00",
+        "lease_expires_at": "2026-12-06T03:43:05.624054+00:00",
+        "run_id": "47553897356"
       }
     },
     "35484": {
@@ -231953,17 +231959,23 @@
           "attempted_at": "2026-11-23T18:16:49.374949+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32204876",
-        "display_name": "Beyond Rangoon 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:43:01.009955+00:00"
-      },
       "previous_target_id": "31295837",
-      "prepared": {
+      "upload": {
         "target_video_id": "31295837",
-        "size_bytes": 2197805199,
-        "prepared_at": "2026-11-23T18:14:00.612652+00:00",
-        "relay_source_id": "32204876"
+        "display_name": "Beyond Rangoon 1080p CZ Dabing",
+        "source_id": "32204876",
+        "source_url": "https://sdilej.cz/32204876/neznamy-rangun-1995-cz-dab-1080p.mkv",
+        "source_filename": "Neznámý Rangún 1995 CZ dab 1080p.mkv",
+        "size_bytes": 2200000000,
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9841175079345703,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/beyond-rangoon-1080p-cz-dabing-mkv/7736c767d6b28d9f",
+        "uploaded_at": "2026-12-05T21:43:08.071406+00:00"
       }
     },
     "13797": {
@@ -231985,7 +231997,7 @@
       "last_plan": {
         "source_id": "8954647",
         "display_name": "Operation Mekong (MeiGongHeXingDong) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T18:14:53.468667+00:00"
+        "planned_at": "2026-12-05T21:43:06.948215+00:00"
       },
       "previous_target_id": "31295869",
       "prepared": {
@@ -422240,5 +422252,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:43:01.947998+00:00"
+  "updated_at": "2026-12-05T21:43:08.071429+00:00"
 }
