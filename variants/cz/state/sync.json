@@ -229972,13 +229972,6 @@
     "17504": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30137261",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T14:54:35.014223+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "30137261",
           "reason": "Source detail has no authenticated download link; source_id=30137261",
@@ -229991,6 +229984,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30137261",
           "permanent": false,
           "attempted_at": "2026-12-05T20:02:58.250085+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30137261",
+          "reason": "Source detail has no authenticated download link; source_id=30137261",
+          "permanent": false,
+          "attempted_at": "2026-12-05T22:29:04.916853+00:00"
         }
       ],
       "last_plan": {
@@ -230000,7 +230000,7 @@
       },
       "source_repair_requested": {
         "source_id": "30137261",
-        "requested_at": "2026-12-05T20:02:58.250062+00:00"
+        "requested_at": "2026-12-05T22:29:04.916835+00:00"
       }
     },
     "14637": {
@@ -230243,11 +230243,17 @@
       "last_plan": {
         "source_id": "34468495",
         "display_name": "Hercules in the Underworld 720p CZ Dabing",
-        "planned_at": "2026-12-05T20:03:27.780685+00:00"
+        "planned_at": "2026-12-05T22:29:03.151523+00:00"
       },
       "source_repair_requested": {
         "source_id": "34468495",
         "requested_at": "2026-12-05T20:03:34.137698+00:00"
+      },
+      "claim": {
+        "worker_id": "f6c5fc02fc2c48e286221cb057016c6d-shard-0",
+        "claimed_at": "2026-12-05T22:29:04.541331+00:00",
+        "lease_expires_at": "2026-12-06T04:29:04.541331+00:00",
+        "run_id": "47553897356"
       }
     },
     "10770": {
@@ -233697,7 +233703,7 @@
       "last_plan": {
         "source_id": "30146840",
         "display_name": "Once Upon a Forest SD CZ Dabing",
-        "planned_at": "2026-12-05T20:03:51.227947+00:00"
+        "planned_at": "2026-12-05T22:29:03.818197+00:00"
       },
       "source_repair_requested": {
         "source_id": "30146840",
@@ -237632,7 +237638,7 @@
       "last_plan": {
         "source_id": "11176335",
         "display_name": "The Hunt for the Amber Room SD CZ Dabing",
-        "planned_at": "2026-12-05T22:28:53.736810+00:00"
+        "planned_at": "2026-12-05T22:29:02.629289+00:00"
       },
       "previous_target_id": "31311022",
       "prepared": {
@@ -423224,5 +423230,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:28:58.388554+00:00"
+  "updated_at": "2026-12-05T22:29:04.916860+00:00"
 }
