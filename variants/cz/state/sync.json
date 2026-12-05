@@ -75388,13 +75388,6 @@
           "permanent": false,
           "source_id": "33493675",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-11-06T17:27:32.487943+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33493675",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-04T19:01:15.869708+00:00"
         },
         {
@@ -75403,18 +75396,19 @@
           "source_id": "33493675",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T10:13:43.354540+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33493675",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T14:06:45.432540+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33493675",
         "display_name": "Hello, Dolly! 1080p CZ Dabing",
         "planned_at": "2026-12-05T14:05:23.791957+00:00"
-      },
-      "claim": {
-        "worker_id": "69abe63e6651479ba9d591020e2487b1-shard-0",
-        "claimed_at": "2026-12-05T14:05:24.555730+00:00",
-        "lease_expires_at": "2026-12-05T20:05:24.555730+00:00",
-        "run_id": "47507863829"
       }
     },
     "10708": {
@@ -76922,7 +76916,13 @@
       "last_plan": {
         "source_id": "29436328",
         "display_name": "Avanti! 1080p CZ Dabing",
-        "planned_at": "2026-12-05T14:05:29.979262+00:00"
+        "planned_at": "2026-12-05T14:05:37.828060+00:00"
+      },
+      "claim": {
+        "worker_id": "b8f9839c16124323a1f5f2acfaca4383-shard-0",
+        "claimed_at": "2026-12-05T14:05:39.119984+00:00",
+        "lease_expires_at": "2026-12-05T20:05:39.119984+00:00",
+        "run_id": "47507863829"
       }
     },
     "14863": {
@@ -142678,7 +142678,7 @@
       "last_plan": {
         "source_id": "33817063",
         "display_name": "Páté kolo u vozu 1080p CZ Dabing",
-        "planned_at": "2026-12-05T14:05:29.417826+00:00"
+        "planned_at": "2026-12-05T14:05:37.169414+00:00"
       },
       "previous_target_id": "30987134",
       "prepared": {
@@ -419587,5 +419587,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:05:29.979274+00:00"
+  "updated_at": "2026-12-05T14:06:45.432566+00:00"
 }
