@@ -224331,6 +224331,14 @@
           "target_video_id": "31275754",
           "permanent": false,
           "attempted_at": "2026-11-23T06:50:20.950541+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31299061",
+          "target_video_id": "31275754",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T19:26:09.785729+00:00"
         }
       ],
       "last_plan": {
@@ -224338,19 +224346,7 @@
         "display_name": "How to Make a Killing (Un ours dans le Jura) (2024) 1080p CZ Dabing",
         "planned_at": "2026-12-05T19:25:57.947392+00:00"
       },
-      "previous_target_id": "31275754",
-      "prepared": {
-        "target_video_id": "31275754",
-        "size_bytes": 2461550667,
-        "prepared_at": "2026-11-23T06:46:18.421155+00:00",
-        "relay_source_id": "31299061"
-      },
-      "claim": {
-        "worker_id": "07658c5dcc07448da4c8f516be833c2d-shard-0",
-        "claimed_at": "2026-12-05T19:26:02.354658+00:00",
-        "lease_expires_at": "2026-12-06T01:26:02.354658+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31275754"
     },
     "4155": {
       "attempts": [
@@ -420913,5 +420909,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:26:06.767722+00:00"
+  "updated_at": "2026-12-05T19:26:09.785746+00:00"
 }
