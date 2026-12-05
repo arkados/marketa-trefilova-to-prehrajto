@@ -7260,13 +7260,6 @@
           "source_id": "28240998",
           "target_video_id": "30664033",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:05:33.514408+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28240998",
-          "target_video_id": "30664033",
-          "permanent": false,
           "attempted_at": "2026-12-05T19:35:47.984858+00:00"
         },
         {
@@ -7275,6 +7268,13 @@
           "target_video_id": "30664033",
           "permanent": false,
           "attempted_at": "2026-12-05T20:07:42.986323+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28240998",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T20:38:35.450865+00:00"
         }
       ],
       "last_plan": {
@@ -7288,12 +7288,6 @@
         "size_bytes": 4600000000,
         "prepared_at": "2026-10-31T11:06:21.476853+00:00",
         "relay_source_id": "28240998"
-      },
-      "claim": {
-        "worker_id": "36bf5fa2a8a24b42a8095b5bd0412721-shard-0",
-        "claimed_at": "2026-12-05T20:38:15.165725+00:00",
-        "lease_expires_at": "2026-12-06T02:38:15.165725+00:00",
-        "run_id": "47553897356"
       }
     },
     "606": {
@@ -22728,7 +22722,7 @@
       "last_plan": {
         "source_id": "32154189",
         "display_name": "Ferry 720p CZ titulky",
-        "planned_at": "2026-12-05T20:38:16.322655+00:00"
+        "planned_at": "2026-12-05T20:38:36.740372+00:00"
       },
       "previous_target_id": "30987911",
       "prepared": {
@@ -101196,5 +101190,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:38:16.322668+00:00"
+  "updated_at": "2026-12-05T20:38:36.740385+00:00"
 }
