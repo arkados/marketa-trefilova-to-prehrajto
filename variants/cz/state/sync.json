@@ -229782,6 +229782,14 @@
           "target_video_id": "31291537",
           "permanent": false,
           "attempted_at": "2026-11-23T16:17:09.660133+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31104751",
+          "target_video_id": "31291537",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:17:51.912844+00:00"
         }
       ],
       "last_plan": {
@@ -229789,19 +229797,7 @@
         "display_name": "Venom (2018) 4K CZ Dabing",
         "planned_at": "2026-12-05T21:17:38.634485+00:00"
       },
-      "previous_target_id": "31291537",
-      "prepared": {
-        "target_video_id": "31291537",
-        "size_bytes": 5586821651,
-        "prepared_at": "2026-11-23T15:58:44.075366+00:00",
-        "relay_source_id": "31104751"
-      },
-      "claim": {
-        "worker_id": "12cdaf7c3e6d4a42ab91ebe361f083e2-shard-0",
-        "claimed_at": "2026-12-05T21:17:44.073723+00:00",
-        "lease_expires_at": "2026-12-06T03:17:44.073723+00:00",
-        "run_id": "47553897356"
-      }
+      "previous_target_id": "31291537"
     },
     "26571": {
       "attempts": []
@@ -421910,5 +421906,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:17:48.724218+00:00"
+  "updated_at": "2026-12-05T21:17:51.912862+00:00"
 }
