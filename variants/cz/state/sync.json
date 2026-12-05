@@ -98060,13 +98060,6 @@
     "2760": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "31441620",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:46:37.615391+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "31441620",
           "reason": "Source detail has no authenticated download link; source_id=31441620",
@@ -98079,6 +98072,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31441620",
           "permanent": false,
           "attempted_at": "2026-12-05T14:09:51.218453+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31441620",
+          "reason": "Source detail has no authenticated download link; source_id=31441620",
+          "permanent": false,
+          "attempted_at": "2026-12-05T16:52:03.576740+00:00"
         }
       ],
       "last_plan": {
@@ -98088,7 +98088,7 @@
       },
       "source_repair_requested": {
         "source_id": "31441620",
-        "requested_at": "2026-12-05T14:09:51.218434+00:00"
+        "requested_at": "2026-12-05T16:52:03.576724+00:00"
       }
     },
     "2655": {
@@ -99016,7 +99016,7 @@
       "last_plan": {
         "source_id": "33205518",
         "display_name": "Ready or Not 4K CZ Dabing",
-        "planned_at": "2026-12-05T14:10:00.134447+00:00"
+        "planned_at": "2026-12-05T16:52:01.816199+00:00"
       },
       "source_repair_requested": {
         "source_id": "33205518",
@@ -132338,7 +132338,7 @@
       "last_plan": {
         "source_id": "30248781",
         "display_name": "The Mechanic (1972) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:51:56.118744+00:00"
+        "planned_at": "2026-12-05T16:52:01.199025+00:00"
       },
       "previous_target_id": "30985442",
       "prepared": {
@@ -132346,6 +132346,12 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-10T19:19:26.698407+00:00",
         "relay_source_id": "30248781"
+      },
+      "claim": {
+        "worker_id": "ce50dde7a06143318dc460acf91f839e-shard-0",
+        "claimed_at": "2026-12-05T16:52:02.822775+00:00",
+        "lease_expires_at": "2026-12-05T22:52:02.822775+00:00",
+        "run_id": "47530234919"
       }
     },
     "28595": {
@@ -419609,5 +419615,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:51:56.730445+00:00"
+  "updated_at": "2026-12-05T16:52:03.576745+00:00"
 }
