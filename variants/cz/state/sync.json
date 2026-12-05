@@ -23889,13 +23889,6 @@
           "source_id": "30201467",
           "target_video_id": "30689742",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:30:15.030158+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30201467",
-          "target_video_id": "30689742",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:14:32.730104+00:00"
         },
         {
@@ -23904,6 +23897,13 @@
           "target_video_id": "30689742",
           "permanent": false,
           "attempted_at": "2026-11-22T23:56:13.626990+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30201467",
+          "target_video_id": "30689742",
+          "permanent": false,
+          "attempted_at": "2026-12-05T17:17:14.923574+00:00"
         }
       ],
       "last_plan": {
@@ -147277,7 +147277,7 @@
       "last_plan": {
         "source_id": "31005194",
         "display_name": "Mord 1080p CZ Dabing",
-        "planned_at": "2026-11-22T23:56:12.816716+00:00"
+        "planned_at": "2026-12-05T17:17:10.507191+00:00"
       },
       "previous_target_id": "30987751",
       "prepared": {
@@ -205111,13 +205111,6 @@
           "permanent": false,
           "source_id": "34897969",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T01:29:28.089235+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34897969",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T12:16:00.441659+00:00"
         },
         {
@@ -205126,18 +205119,19 @@
           "source_id": "34897969",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T14:47:40.064039+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34897969",
+          "reason": "Existing target lookup failed; upload deferred",
+          "attempted_at": "2026-12-05T17:17:15.719123+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34897969",
         "display_name": "Doblba! 1080p CZ Dabing",
         "planned_at": "2026-12-05T17:15:32.235045+00:00"
-      },
-      "claim": {
-        "worker_id": "981e28fb958f4027bcb9a288a292260c-shard-0",
-        "claimed_at": "2026-12-05T17:15:40.156661+00:00",
-        "lease_expires_at": "2026-12-05T23:15:40.156661+00:00",
-        "run_id": "47530234919"
       }
     },
     "30273": {
@@ -220869,11 +220863,17 @@
       "last_plan": {
         "source_id": "34788797",
         "display_name": "Plucking the Daisy (En effeuillant la marguerite) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T17:17:01.491357+00:00"
+        "planned_at": "2026-12-05T17:17:11.590055+00:00"
       },
       "source_repair_requested": {
         "source_id": "34788797",
         "requested_at": "2026-12-05T14:48:38.359892+00:00"
+      },
+      "claim": {
+        "worker_id": "6c5527c38ed64fb5b859b316e4ee62de-shard-0",
+        "claimed_at": "2026-12-05T17:17:13.489133+00:00",
+        "lease_expires_at": "2026-12-05T23:17:13.489133+00:00",
+        "run_id": "47530234919"
       }
     },
     "4969": {
@@ -419634,5 +419634,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:17:03.068567+00:00"
+  "updated_at": "2026-12-05T17:17:15.719143+00:00"
 }
