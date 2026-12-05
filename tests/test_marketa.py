@@ -146,6 +146,25 @@ def test_identical_english_titles_and_years_get_distinct_target_names(tmp_path):
     assert names[1]!=names[2]
 
 
+def test_punctuation_collision_does_not_reconcile_a_different_film(tmp_path):
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config/english-titles.json").write_text(json.dumps({
+        "1415": {"title": "It"},
+        "8008": {"title": "I.T."},
+    }))
+    rows = [
+        {"cr_film_id": 1415, "title": "To", "original_title": "It", "year": 2017},
+        {"cr_film_id": 8008, "title": "Skrytý nepřítel", "original_title": "I.T.", "year": 2016},
+    ]
+    _, names = named_films(rows, EnglishTitles(tmp_path))
+    selected = candidate(language="cs")
+    wanted = display_name(names[8008], "cz", selected)
+    listing = '<h3 id="snippet-uploadedVideoListing-videoName-777">It 1080p CZ Dabing.mkv</h3>'
+
+    assert _uploaded_video_id_from_html(listing, wanted) is None
+    assert names == {1415: "It (2017)", 8008: "I.T. (2016)"}
+
+
 def test_source_timeout_never_selects_an_unsubtitled_fallback(monkeypatch):
     from marketa_sync.media.sdilej import SdilejError
     film=Film(1,"film","The Film","The Film",2000,120,"en")
