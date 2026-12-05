@@ -35807,13 +35807,6 @@
           "source_id": "28314931",
           "reason": "Source detail has no authenticated download link; source_id=28314931",
           "permanent": false,
-          "attempted_at": "2026-12-05T13:55:52.695529+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "28314931",
-          "reason": "Source detail has no authenticated download link; source_id=28314931",
-          "permanent": false,
           "attempted_at": "2026-12-05T16:29:14.307421+00:00"
         },
         {
@@ -35822,16 +35815,23 @@
           "reason": "Source detail has no authenticated download link; source_id=28314931",
           "permanent": false,
           "attempted_at": "2026-12-05T19:08:46.218102+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28314931",
+          "reason": "Source detail has no authenticated download link; source_id=28314931",
+          "permanent": false,
+          "attempted_at": "2026-12-05T21:45:55.507813+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28314931",
         "display_name": "Juno 1080p CZ Dabing",
-        "planned_at": "2026-12-05T21:45:40.154773+00:00"
+        "planned_at": "2026-12-05T21:45:51.577733+00:00"
       },
       "source_repair_requested": {
         "source_id": "28314931",
-        "requested_at": "2026-12-05T19:08:46.218088+00:00"
+        "requested_at": "2026-12-05T21:45:55.507796+00:00"
       }
     },
     "1209": {
@@ -37593,7 +37593,7 @@
       "last_plan": {
         "source_id": "30973758",
         "display_name": "Army of Darkness 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:08:56.394473+00:00"
+        "planned_at": "2026-12-05T21:45:52.435729+00:00"
       },
       "source_repair_requested": {
         "source_id": "30973758",
@@ -232393,7 +232393,7 @@
       "last_plan": {
         "source_id": "8640590",
         "display_name": "London Town 1080p CZ Dabing",
-        "planned_at": "2026-11-23T18:29:56.166181+00:00"
+        "planned_at": "2026-12-05T21:45:50.928425+00:00"
       },
       "previous_target_id": "31296258",
       "prepared": {
@@ -232401,6 +232401,12 @@
         "size_bytes": 2014009649,
         "prepared_at": "2026-11-23T18:30:02.489910+00:00",
         "relay_source_id": "8640590"
+      },
+      "claim": {
+        "worker_id": "571704394e37464eac7aa4d9d9caa86f-shard-0",
+        "claimed_at": "2026-12-05T21:45:53.637887+00:00",
+        "lease_expires_at": "2026-12-06T03:45:53.637887+00:00",
+        "run_id": "47553897356"
       }
     },
     "6840": {
@@ -422325,5 +422331,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:45:45.606321+00:00"
+  "updated_at": "2026-12-05T21:45:55.507819+00:00"
 }
