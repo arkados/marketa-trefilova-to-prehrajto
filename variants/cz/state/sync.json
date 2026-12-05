@@ -112249,6 +112249,12 @@
       "source_repair_requested": {
         "source_id": "31441611",
         "requested_at": "2026-12-05T19:26:25.010615+00:00"
+      },
+      "claim": {
+        "worker_id": "646564557217410b87b37a877d242321-shard-0",
+        "claimed_at": "2026-12-05T22:02:10.623701+00:00",
+        "lease_expires_at": "2026-12-06T04:02:10.623701+00:00",
+        "run_id": "47553897356"
       }
     },
     "2367": {
@@ -112851,7 +112857,7 @@
       "last_plan": {
         "source_id": "30653211",
         "display_name": "Lucca's World (Los dos hemisferios de Lucca) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:02:06.775768+00:00"
+        "planned_at": "2026-12-05T22:02:11.687881+00:00"
       },
       "source_repair_requested": {
         "source_id": "30653211",
@@ -235079,7 +235085,7 @@
       "last_plan": {
         "source_id": "35232248",
         "display_name": "From Subway with Love (Román pro ženy) 1080p CZ Dabing",
-        "planned_at": "2026-11-23T20:33:51.571754+00:00"
+        "planned_at": "2026-12-05T22:02:11.134157+00:00"
       },
       "previous_target_id": "31305381",
       "prepared": {
@@ -235128,17 +235134,23 @@
           "attempted_at": "2026-11-23T20:44:51.649966+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29180991",
-        "display_name": "Against the Sun 1080p CZ Dabing",
-        "planned_at": "2026-12-05T22:02:05.806793+00:00"
-      },
       "previous_target_id": "31305578",
-      "prepared": {
+      "upload": {
         "target_video_id": "31305578",
-        "size_bytes": 2844432464,
-        "prepared_at": "2026-11-23T20:41:15.521121+00:00",
-        "relay_source_id": "29180991"
+        "display_name": "Against the Sun 1080p CZ Dabing",
+        "source_id": "29180991",
+        "source_url": "https://sdilej.cz/29180991/proti-slunci-against-the-sun-1080p-bluray-x264-dts-en-ac3-cz-2014.mkv",
+        "source_filename": "Proti slunci Against the Sun 1080p Bluray x264 DTS EN AC3 CZ 2014.mkv",
+        "size_bytes": 2800000000,
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9513080716133118,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/against-the-sun-1080p-cz-dabing-mkv/0acf04f8917a7ea5",
+        "uploaded_at": "2026-12-05T22:02:12.691519+00:00"
       }
     },
     "13614": {
@@ -422780,5 +422792,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:02:06.775781+00:00"
+  "updated_at": "2026-12-05T22:02:12.691539+00:00"
 }
