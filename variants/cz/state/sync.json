@@ -247551,6 +247551,12 @@
         "size_bytes": 2737632781,
         "prepared_at": "2026-11-24T07:38:04.695580+00:00",
         "relay_source_id": "34850648"
+      },
+      "claim": {
+        "worker_id": "5106d184a7fa469d9a39177d0b58c401-shard-0",
+        "claimed_at": "2026-12-06T06:55:18.304033+00:00",
+        "lease_expires_at": "2026-12-06T12:55:18.304033+00:00",
+        "run_id": "47594454560"
       }
     },
     "17565": {
@@ -247566,7 +247572,7 @@
       "last_plan": {
         "source_id": "28233243",
         "display_name": "Jezabel 720p CZ Dabing",
-        "planned_at": "2026-11-24T07:39:16.785196+00:00"
+        "planned_at": "2026-12-06T06:55:18.778646+00:00"
       },
       "previous_target_id": "31326244",
       "prepared": {
@@ -247574,6 +247580,12 @@
         "size_bytes": 2914134787,
         "prepared_at": "2026-11-24T07:39:20.925258+00:00",
         "relay_source_id": "28233243"
+      },
+      "claim": {
+        "worker_id": "153f98f22f8743edb0b62f76530912ad-shard-0",
+        "claimed_at": "2026-12-06T06:55:20.201450+00:00",
+        "lease_expires_at": "2026-12-06T12:55:20.201450+00:00",
+        "run_id": "47594454560"
       }
     },
     "16130": {
@@ -417487,13 +417499,6 @@
     "9422": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33823865",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:52:40.539928+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33823865",
           "reason": "Source detail has no authenticated download link; source_id=33823865",
@@ -417506,6 +417511,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33823865",
           "permanent": false,
           "attempted_at": "2026-12-06T01:58:20.059638+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823865",
+          "reason": "Source detail has no authenticated download link; source_id=33823865",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:55:20.610412+00:00"
         }
       ],
       "last_plan": {
@@ -417515,7 +417527,7 @@
       },
       "source_repair_requested": {
         "source_id": "33823865",
-        "requested_at": "2026-12-06T01:58:20.059621+00:00"
+        "requested_at": "2026-12-06T06:55:20.610395+00:00"
       }
     },
     "28582": {
@@ -418249,7 +418261,7 @@
       "last_plan": {
         "source_id": "34060200",
         "display_name": "Paranormal Activity 4 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:55:12.813666+00:00"
+        "planned_at": "2026-12-06T06:55:19.314386+00:00"
       },
       "source_repair_requested": {
         "source_id": "34060200",
@@ -426283,5 +426295,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:55:12.813677+00:00"
+  "updated_at": "2026-12-06T06:55:20.610418+00:00"
 }
