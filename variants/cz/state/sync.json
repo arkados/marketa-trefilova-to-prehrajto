@@ -258525,6 +258525,14 @@
           "target_video_id": "31346403",
           "permanent": false,
           "attempted_at": "2026-11-24T19:14:10.313889+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "25204946",
+          "target_video_id": "31346403",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:50:07.714970+00:00"
         }
       ],
       "last_plan": {
@@ -258532,19 +258540,7 @@
         "display_name": "The Silent Forest (Schweigend steht der Wald) 1080p CZ Dabing",
         "planned_at": "2026-12-06T08:49:51.264358+00:00"
       },
-      "previous_target_id": "31346403",
-      "prepared": {
-        "target_video_id": "31346403",
-        "size_bytes": 3561281621,
-        "prepared_at": "2026-11-24T19:04:37.826710+00:00",
-        "relay_source_id": "25204946"
-      },
-      "claim": {
-        "worker_id": "cf59de8b2a7f4375856b06937e9d7550-shard-0",
-        "claimed_at": "2026-12-06T08:49:55.029523+00:00",
-        "lease_expires_at": "2026-12-06T14:49:55.029523+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31346403"
     },
     "27091": {
       "attempts": [
@@ -428244,5 +428240,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:50:04.687434+00:00"
+  "updated_at": "2026-12-06T08:50:07.714993+00:00"
 }
