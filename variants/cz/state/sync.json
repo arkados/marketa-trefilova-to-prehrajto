@@ -230259,6 +230259,12 @@
       "source_repair_requested": {
         "source_id": "33348694",
         "requested_at": "2026-12-06T04:34:22.902309+00:00"
+      },
+      "claim": {
+        "worker_id": "3dbcef9016d84f4cae15f0383094f8ce-shard-0",
+        "claimed_at": "2026-12-06T08:16:48.503038+00:00",
+        "lease_expires_at": "2026-12-06T14:16:48.503038+00:00",
+        "run_id": "47624850121"
       }
     },
     "3820": {
@@ -230345,7 +230351,7 @@
       "last_plan": {
         "source_id": "34847558",
         "display_name": "Star Wars: Episode II – Attack of the Clones (Star Wars: Episode II - Attack of the Clones) 4K CZ Dabing",
-        "planned_at": "2026-12-06T08:16:45.071433+00:00"
+        "planned_at": "2026-12-06T08:16:49.513512+00:00"
       },
       "source_repair_requested": {
         "source_id": "34847558",
@@ -253168,17 +253174,23 @@
           "attempted_at": "2026-11-24T11:37:44.699252+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33493327",
-        "display_name": "Phenomenon 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:16:44.412145+00:00"
-      },
       "previous_target_id": "31333231",
-      "prepared": {
+      "upload": {
         "target_video_id": "31333231",
+        "display_name": "Phenomenon 1080p CZ Dabing",
+        "source_id": "33493327",
+        "source_url": "https://sdilej.cz/33493327/fenomen-1996-fhd-cz-en.mkv",
+        "source_filename": "Fenomén (1996) FHD cz en.mkv",
         "size_bytes": 2634501902,
-        "prepared_at": "2026-11-24T11:31:05.885975+00:00",
-        "relay_source_id": "33493327"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9571332931518555,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/phenomenon-1080p-cz-dabing-mkv/ece9db7db9edb8b7",
+        "uploaded_at": "2026-12-06T08:16:50.708185+00:00"
       }
     },
     "23909": {
@@ -253269,7 +253281,7 @@
       "last_plan": {
         "source_id": "33746365",
         "display_name": "Three Amigos (¡Three Amigos!) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T11:37:52.735151+00:00"
+        "planned_at": "2026-12-06T08:16:49.111210+00:00"
       },
       "previous_target_id": "31333444",
       "prepared": {
@@ -253277,6 +253289,12 @@
         "size_bytes": 2468257636,
         "prepared_at": "2026-11-24T11:37:57.140284+00:00",
         "relay_source_id": "33746365"
+      },
+      "claim": {
+        "worker_id": "4d4f77e6797e4815a24635db72eb8fa6-shard-0",
+        "claimed_at": "2026-12-06T08:16:50.131281+00:00",
+        "lease_expires_at": "2026-12-06T14:16:50.131281+00:00",
+        "run_id": "47624850121"
       }
     },
     "16200": {
@@ -427333,5 +427351,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:16:45.071446+00:00"
+  "updated_at": "2026-12-06T08:16:50.708208+00:00"
 }
