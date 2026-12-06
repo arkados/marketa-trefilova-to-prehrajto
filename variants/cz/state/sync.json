@@ -220941,6 +220941,12 @@
       "source_repair_requested": {
         "source_id": "24837107",
         "requested_at": "2026-12-06T04:32:34.514284+00:00"
+      },
+      "claim": {
+        "worker_id": "c622eea9426e4fad9822bfc9670327e5-shard-0",
+        "claimed_at": "2026-12-06T08:14:49.280222+00:00",
+        "lease_expires_at": "2026-12-06T14:14:49.280222+00:00",
+        "run_id": "47624850121"
       }
     },
     "16023": {
@@ -229338,7 +229344,7 @@
       "last_plan": {
         "source_id": "33639853",
         "display_name": "The Fate of the Furious 4K CZ Dabing",
-        "planned_at": "2026-12-06T08:14:41.795127+00:00"
+        "planned_at": "2026-12-06T08:14:50.661685+00:00"
       },
       "source_repair_requested": {
         "source_id": "33639853",
@@ -252840,17 +252846,23 @@
           "attempted_at": "2026-11-24T11:20:46.257740+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "25474775",
-        "display_name": "REC 2 ([REC]²) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:14:41.386869+00:00"
-      },
       "previous_target_id": "31332792",
-      "prepared": {
+      "upload": {
         "target_video_id": "31332792",
+        "display_name": "REC 2 ([REC]²) 1080p CZ Dabing",
+        "source_id": "25474775",
+        "source_url": "https://sdilej.cz/25474775/rec-2-2009-1080p-cz.mkv",
+        "source_filename": "REC 2 2009 1080p CZ.mkv",
         "size_bytes": 2102462588,
-        "prepared_at": "2026-11-24T11:18:29.157851+00:00",
-        "relay_source_id": "25474775"
+        "width": 1920,
+        "height": 1040,
+        "audio_language": "cs",
+        "language_probability": 0.8738300800323486,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/rec-2-rec-2-1080p-cz-dabing-mkv/f21f87470c68ce6d",
+        "uploaded_at": "2026-12-06T08:14:50.973295+00:00"
       }
     },
     "4364": {
@@ -252866,7 +252878,7 @@
       "last_plan": {
         "source_id": "32953504",
         "display_name": "Entourage 720p CZ Dabing",
-        "planned_at": "2026-11-24T11:18:50.576314+00:00"
+        "planned_at": "2026-12-06T08:14:50.266177+00:00"
       },
       "previous_target_id": "31332808",
       "prepared": {
@@ -427261,5 +427273,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:14:45.386605+00:00"
+  "updated_at": "2026-12-06T08:14:50.973327+00:00"
 }
