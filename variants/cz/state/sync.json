@@ -197984,6 +197984,12 @@
       "source_repair_requested": {
         "source_id": "34841855",
         "requested_at": "2026-12-06T08:05:45.284746+00:00"
+      },
+      "claim": {
+        "worker_id": "1233b4334e8645068a25888f56d99816-shard-0",
+        "claimed_at": "2026-12-06T09:48:00.859106+00:00",
+        "lease_expires_at": "2026-12-06T15:48:00.859106+00:00",
+        "run_id": "47624850121"
       }
     },
     "28317": {
@@ -267769,17 +267775,23 @@
           "attempted_at": "2026-11-25T01:45:11.232877+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "12476074",
-        "display_name": "Descendants 3 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:47:55.403083+00:00"
-      },
       "previous_target_id": "31355491",
-      "prepared": {
+      "upload": {
         "target_video_id": "31355491",
+        "display_name": "Descendants 3 1080p CZ Dabing",
+        "source_id": "12476074",
+        "source_url": "https://sdilej.cz/12476074/naslednici-3-descendants-3-2019-cz-en-1080p-.mkv",
+        "source_filename": "Naslednici 3 Descendants 3 (2019)(CZ-EN)[1080p].mkv",
         "size_bytes": 3705641517,
-        "prepared_at": "2026-11-25T01:38:11.350518+00:00",
-        "relay_source_id": "12476074"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9324136972427368,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/descendants-3-1080p-cz-dabing-mkv/46b637466a8b8ff0",
+        "uploaded_at": "2026-12-06T09:48:01.674272+00:00"
       }
     },
     "35321": {
@@ -429796,5 +429808,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:47:56.092044+00:00"
+  "updated_at": "2026-12-06T09:48:01.674295+00:00"
 }
