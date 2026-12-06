@@ -257125,6 +257125,12 @@
       "source_repair_requested": {
         "source_id": "34809308",
         "requested_at": "2026-12-06T08:23:26.193074+00:00"
+      },
+      "claim": {
+        "worker_id": "0c8396da448a4aa39469327ad0b4e301-shard-0",
+        "claimed_at": "2026-12-06T10:00:46.234390+00:00",
+        "lease_expires_at": "2026-12-06T16:00:46.234390+00:00",
+        "run_id": "47624850121"
       }
     },
     "13049": {
@@ -257251,7 +257257,7 @@
       "last_plan": {
         "source_id": "33926639",
         "display_name": "Olympus Has Fallen 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:00:42.547601+00:00"
+        "planned_at": "2026-12-06T10:00:47.306172+00:00"
       },
       "source_repair_requested": {
         "source_id": "33926639",
@@ -269094,17 +269100,23 @@
           "attempted_at": "2026-11-25T03:00:34.698673+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "28086288",
-        "display_name": "Heart of Dragon (LongDeXin) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T10:00:41.860210+00:00"
-      },
       "previous_target_id": "31357059",
-      "prepared": {
+      "upload": {
         "target_video_id": "31357059",
+        "display_name": "Heart of Dragon (LongDeXin) 1080p CZ Dabing",
+        "source_id": "28086288",
+        "source_url": "https://sdilej.cz/28086288/srdce-draka-prvni-ukol-draci-srdce-jackie-chan-sammo-hung-emily-chu-1985-akcni-komedie-drama-cz-dabing.mkv",
+        "source_filename": "Srdce draka=První úkol-Dračí srdce (Jackie Chan,Sammo Hung,Emily Chu-1985 Akční-Komedie-Drama) Cz dabing.mkv",
         "size_bytes": 2132277631,
-        "prepared_at": "2026-11-25T02:58:29.523667+00:00",
-        "relay_source_id": "28086288"
+        "width": 1440,
+        "height": 1072,
+        "audio_language": "cs",
+        "language_probability": 0.9841348528862,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/heart-of-dragon-longdexin-1080p-cz-dabing-mkv/9efb1dc5aa6a8669",
+        "uploaded_at": "2026-12-06T10:00:47.627621+00:00"
       }
     },
     "18062": {
@@ -269181,7 +269193,7 @@
       "last_plan": {
         "source_id": "34445604",
         "display_name": "Being Flynn SD CZ Dabing",
-        "planned_at": "2026-11-25T03:00:52.408516+00:00"
+        "planned_at": "2026-12-06T10:00:46.871230+00:00"
       },
       "previous_target_id": "31357096",
       "prepared": {
@@ -430049,5 +430061,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:00:42.547613+00:00"
+  "updated_at": "2026-12-06T10:00:47.627650+00:00"
 }
