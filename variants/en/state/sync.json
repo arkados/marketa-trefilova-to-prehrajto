@@ -22515,7 +22515,7 @@
       "last_plan": {
         "source_id": "6556256",
         "display_name": "Sanctuary (Freistatt) 720p CZ titulky",
-        "planned_at": "2026-12-06T19:54:17.587676+00:00"
+        "planned_at": "2026-12-06T19:55:37.548322+00:00"
       },
       "previous_target_id": "30986677",
       "prepared": {
@@ -22523,6 +22523,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T01:31:10.412995+00:00",
         "relay_source_id": "6556256"
+      },
+      "claim": {
+        "worker_id": "42823a7689ca43268ce87abe818f0544-shard-0",
+        "claimed_at": "2026-12-06T19:55:37.745218+00:00",
+        "lease_expires_at": "2026-12-07T01:55:37.745218+00:00",
+        "run_id": "47670746374"
       }
     },
     "2293": {
@@ -22979,13 +22985,6 @@
           "source_id": "23240065",
           "target_video_id": "30988745",
           "permanent": false,
-          "attempted_at": "2026-12-06T17:11:27.111772+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "23240065",
-          "target_video_id": "30988745",
-          "permanent": false,
           "attempted_at": "2026-12-06T17:57:12.884776+00:00"
         },
         {
@@ -22995,6 +22994,14 @@
           "target_video_id": "30988745",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-06T18:57:16.904813+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "23240065",
+          "target_video_id": "30988745",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-06T19:55:44.689719+00:00"
         }
       ],
       "last_plan": {
@@ -23008,12 +23015,6 @@
         "size_bytes": 8199999999,
         "prepared_at": "2026-11-11T09:46:13.396689+00:00",
         "relay_source_id": "23240065"
-      },
-      "claim": {
-        "worker_id": "f5d75f16a943479692df61a0d041eb92-shard-0",
-        "claimed_at": "2026-12-06T19:53:52.274704+00:00",
-        "lease_expires_at": "2026-12-07T01:53:52.274704+00:00",
-        "run_id": "47670746374"
       }
     },
     "10731": {
@@ -101264,5 +101265,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:54:17.587690+00:00"
+  "updated_at": "2026-12-06T19:55:44.689738+00:00"
 }
