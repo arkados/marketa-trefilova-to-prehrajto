@@ -229729,6 +229729,12 @@
       "source_repair_requested": {
         "source_id": "33821092",
         "requested_at": "2026-12-06T04:33:07.390753+00:00"
+      },
+      "claim": {
+        "worker_id": "1edb74f949f642028348d755342d90dd-shard-0",
+        "claimed_at": "2026-12-06T08:15:47.273317+00:00",
+        "lease_expires_at": "2026-12-06T14:15:47.273317+00:00",
+        "run_id": "47624850121"
       }
     },
     "28633": {
@@ -230103,7 +230109,7 @@
       "last_plan": {
         "source_id": "31983744",
         "display_name": "Divergent 4K CZ Dabing",
-        "planned_at": "2026-12-06T08:15:43.584164+00:00"
+        "planned_at": "2026-12-06T08:15:48.295142+00:00"
       },
       "source_repair_requested": {
         "source_id": "31983744",
@@ -253020,17 +253026,23 @@
           "attempted_at": "2026-11-24T11:26:10.620809+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33888529",
-        "display_name": "Cloud 9 720p CZ Dabing",
-        "planned_at": "2026-12-06T08:15:42.892606+00:00"
-      },
       "previous_target_id": "31332968",
-      "prepared": {
+      "upload": {
         "target_video_id": "31332968",
+        "display_name": "Cloud 9 720p CZ Dabing",
+        "source_id": "33888529",
+        "source_url": "https://sdilej.cz/33888529/cloud-9-2014-cz-dab-720p.mkv",
+        "source_filename": "Cloud 9 2014 CZ dab 720p.mkv",
         "size_bytes": 3036245544,
-        "prepared_at": "2026-11-24T11:23:15.754263+00:00",
-        "relay_source_id": "33888529"
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9535183310508728,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/cloud-9-720p-cz-dabing-mkv/08b77283fa0009af",
+        "uploaded_at": "2026-12-06T08:15:48.613785+00:00"
       }
     },
     "14200": {
@@ -253046,7 +253058,7 @@
       "last_plan": {
         "source_id": "31637674",
         "display_name": "Morning Glory 1080p CZ Dabing",
-        "planned_at": "2026-11-24T11:24:58.953779+00:00"
+        "planned_at": "2026-12-06T08:15:47.886356+00:00"
       },
       "previous_target_id": "31333033",
       "prepared": {
@@ -427297,5 +427309,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:15:43.584178+00:00"
+  "updated_at": "2026-12-06T08:15:48.613819+00:00"
 }
