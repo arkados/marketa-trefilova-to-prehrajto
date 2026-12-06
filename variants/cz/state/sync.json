@@ -220785,13 +220785,6 @@
     "9871": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "22563602",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:51:27.479194+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "22563602",
           "reason": "Source detail has no authenticated download link; source_id=22563602",
@@ -220804,6 +220797,13 @@
           "reason": "Source detail has no authenticated download link; source_id=22563602",
           "permanent": false,
           "attempted_at": "2026-12-06T04:24:02.578483+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "22563602",
+          "reason": "Source detail has no authenticated download link; source_id=22563602",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:11:33.571040+00:00"
         }
       ],
       "last_plan": {
@@ -220813,7 +220813,7 @@
       },
       "source_repair_requested": {
         "source_id": "22563602",
-        "requested_at": "2026-12-06T04:24:02.578465+00:00"
+        "requested_at": "2026-12-06T08:11:33.571013+00:00"
       }
     },
     "3619": {
@@ -252273,7 +252273,7 @@
       "last_plan": {
         "source_id": "29890011",
         "display_name": "The Awakening (2011) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:11:24.456574+00:00"
+        "planned_at": "2026-12-06T08:11:33.275149+00:00"
       },
       "previous_target_id": "31331983",
       "prepared": {
@@ -427157,5 +427157,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:11:27.996623+00:00"
+  "updated_at": "2026-12-06T08:11:33.571048+00:00"
 }
