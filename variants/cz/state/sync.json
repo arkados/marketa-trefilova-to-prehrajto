@@ -256045,6 +256045,12 @@
         "size_bytes": 2400396799,
         "prepared_at": "2026-11-24T15:24:31.219570+00:00",
         "relay_source_id": "23580557"
+      },
+      "claim": {
+        "worker_id": "94618a2a77cd4c5caa385658594dd74b-shard-0",
+        "claimed_at": "2026-12-06T08:37:47.686372+00:00",
+        "lease_expires_at": "2026-12-06T14:37:47.686372+00:00",
+        "run_id": "47624850121"
       }
     },
     "9956": {
@@ -256060,7 +256066,7 @@
       "last_plan": {
         "source_id": "27595247",
         "display_name": "The Taming of the Shrewd 2 (Poskromienie złośnicy 2 czyli wiele hałasu o nic) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T15:27:22.674535+00:00"
+        "planned_at": "2026-12-06T08:37:48.023251+00:00"
       },
       "previous_target_id": "31340980",
       "prepared": {
@@ -311518,13 +311524,6 @@
     "12440": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32926975",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:37:04.544464+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "32926975",
           "reason": "Source detail has no authenticated download link; source_id=32926975",
@@ -311537,6 +311536,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32926975",
           "permanent": false,
           "attempted_at": "2026-12-06T06:18:22.124338+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32926975",
+          "reason": "Source detail has no authenticated download link; source_id=32926975",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:37:48.926363+00:00"
         }
       ],
       "last_plan": {
@@ -311546,7 +311552,7 @@
       },
       "source_repair_requested": {
         "source_id": "32926975",
-        "requested_at": "2026-12-06T06:18:22.124319+00:00"
+        "requested_at": "2026-12-06T08:37:48.926338+00:00"
       }
     },
     "14509": {
@@ -312440,7 +312446,7 @@
       "last_plan": {
         "source_id": "31093557",
         "display_name": "Silent Twins (The Silent Twins) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:37:43.833926+00:00"
+        "planned_at": "2026-12-06T08:37:48.418279+00:00"
       },
       "source_repair_requested": {
         "source_id": "31093557",
@@ -427832,5 +427838,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:37:43.833939+00:00"
+  "updated_at": "2026-12-06T08:37:48.926371+00:00"
 }
