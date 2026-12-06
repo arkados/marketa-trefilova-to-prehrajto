@@ -266661,6 +266661,14 @@
           "target_video_id": "31354755",
           "permanent": false,
           "attempted_at": "2026-11-25T01:03:43.463602+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "28553445",
+          "target_video_id": "31354755",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:42:51.580559+00:00"
         }
       ],
       "last_plan": {
@@ -266668,19 +266676,7 @@
         "display_name": "It Only Takes a Night 1080p CZ Dabing",
         "planned_at": "2026-12-06T09:42:34.143766+00:00"
       },
-      "previous_target_id": "31354755",
-      "prepared": {
-        "target_video_id": "31354755",
-        "size_bytes": 3500327201,
-        "prepared_at": "2026-11-25T00:58:04.077443+00:00",
-        "relay_source_id": "28553445"
-      },
-      "claim": {
-        "worker_id": "5ca389429f644ad99f70fc67c51aec8c-shard-0",
-        "claimed_at": "2026-12-06T09:42:38.303264+00:00",
-        "lease_expires_at": "2026-12-06T15:42:38.303264+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31354755"
     },
     "35514": {
       "attempts": []
@@ -429641,5 +429637,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:42:48.181120+00:00"
+  "updated_at": "2026-12-06T09:42:51.580582+00:00"
 }
