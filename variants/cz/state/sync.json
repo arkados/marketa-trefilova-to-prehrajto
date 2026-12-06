@@ -222057,13 +222057,6 @@
     "36673": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34788797",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:52:23.413333+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34788797",
           "reason": "Source detail has no authenticated download link; source_id=34788797",
@@ -222076,6 +222069,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34788797",
           "permanent": false,
           "attempted_at": "2026-12-06T04:24:21.252123+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788797",
+          "reason": "Source detail has no authenticated download link; source_id=34788797",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:11:42.014706+00:00"
         }
       ],
       "last_plan": {
@@ -222085,7 +222085,7 @@
       },
       "source_repair_requested": {
         "source_id": "34788797",
-        "requested_at": "2026-12-06T04:24:21.252105+00:00"
+        "requested_at": "2026-12-06T08:11:42.014686+00:00"
       }
     },
     "4969": {
@@ -223733,7 +223733,7 @@
       "last_plan": {
         "source_id": "30130452",
         "display_name": "A Winter Princess 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:11:37.004408+00:00"
+        "planned_at": "2026-12-06T08:11:41.471233+00:00"
       },
       "source_repair_requested": {
         "source_id": "30130452",
@@ -252281,6 +252281,12 @@
         "size_bytes": 3385279315,
         "prepared_at": "2026-11-24T10:52:32.245970+00:00",
         "relay_source_id": "29890011"
+      },
+      "claim": {
+        "worker_id": "4e6a162a99ef49e69add4fbc09593246-shard-0",
+        "claimed_at": "2026-12-06T08:11:40.469357+00:00",
+        "lease_expires_at": "2026-12-06T14:11:40.469357+00:00",
+        "run_id": "47624850121"
       }
     },
     "13581": {
@@ -252367,7 +252373,7 @@
       "last_plan": {
         "source_id": "34850716",
         "display_name": "Magic in the Moonlight 720p CZ Dabing",
-        "planned_at": "2026-11-24T10:56:14.204612+00:00"
+        "planned_at": "2026-12-06T08:11:41.076642+00:00"
       },
       "previous_target_id": "31332075",
       "prepared": {
@@ -427157,5 +427163,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:11:37.004421+00:00"
+  "updated_at": "2026-12-06T08:11:42.014710+00:00"
 }
