@@ -126568,6 +126568,12 @@
         "size_bytes": 3800000000,
         "prepared_at": "2026-11-10T17:17:48.571119+00:00",
         "relay_source_id": "11567602"
+      },
+      "claim": {
+        "worker_id": "5d96680cbdf04444838ec8d41c668239-shard-0",
+        "claimed_at": "2026-12-06T12:05:31.255820+00:00",
+        "lease_expires_at": "2026-12-06T18:05:31.255820+00:00",
+        "run_id": "47646180233"
       }
     },
     "11484": {
@@ -286715,17 +286721,23 @@
           "attempted_at": "2026-11-25T16:44:38.809614+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "6422081",
-        "display_name": "Shanghai 720p CZ Dabing",
-        "planned_at": "2026-11-25T16:40:17.577185+00:00"
-      },
       "previous_target_id": "31375448",
-      "prepared": {
+      "upload": {
         "target_video_id": "31375448",
+        "display_name": "Shanghai 720p CZ Dabing",
+        "source_id": "6422081",
+        "source_url": "https://sdilej.cz/6422081/shanghai.720p.ac3.5.1.cz.mkv",
+        "source_filename": "Shanghai.720p.AC3.5.1.CZ.mkv",
         "size_bytes": 4691244746,
-        "prepared_at": "2026-11-25T16:40:22.676162+00:00",
-        "relay_source_id": "6422081"
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.8512378931045532,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/shanghai-720p-cz-dabing-mkv/749c7483c9e14591",
+        "uploaded_at": "2026-12-06T12:05:34.892437+00:00"
       }
     },
     "35293": {
@@ -433173,5 +433185,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T12:05:25.752833+00:00"
+  "updated_at": "2026-12-06T12:05:34.892458+00:00"
 }
