@@ -207225,6 +207225,12 @@
       "source_repair_requested": {
         "source_id": "33867156",
         "requested_at": "2026-12-06T08:07:55.302292+00:00"
+      },
+      "claim": {
+        "worker_id": "f9ae918e97eb457db6c4e76fb51e6904-shard-0",
+        "claimed_at": "2026-12-06T09:50:24.582186+00:00",
+        "lease_expires_at": "2026-12-06T15:50:24.582186+00:00",
+        "run_id": "47624850121"
       }
     },
     "25995": {
@@ -208749,7 +208755,7 @@
       "last_plan": {
         "source_id": "32732534",
         "display_name": "Prison in the Andes (Penal Cordillera) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:50:21.344457+00:00"
+        "planned_at": "2026-12-06T09:50:25.588936+00:00"
       },
       "source_repair_requested": {
         "source_id": "32732534",
@@ -268195,17 +268201,23 @@
           "attempted_at": "2026-11-25T02:20:32.136844+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34824777",
-        "display_name": "Nothing to Declare 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:50:20.685872+00:00"
-      },
       "previous_target_id": "31356191",
-      "prepared": {
+      "upload": {
         "target_video_id": "31356191",
+        "display_name": "Nothing to Declare 1080p CZ Dabing",
+        "source_id": "34824777",
+        "source_url": "https://sdilej.cz/34824777/nic-k-procleni-2010-cz-dabing-1080p-fhd.mp4",
+        "source_filename": "Nic k proclení 2010 CZ dabing 1080p FHD.mp4",
         "size_bytes": 2343806560,
-        "prepared_at": "2026-11-25T02:18:02.412297+00:00",
-        "relay_source_id": "34824777"
+        "width": 1920,
+        "height": 820,
+        "audio_language": "cs",
+        "language_probability": 0.9606949687004089,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/nothing-to-declare-1080p-cz-dabing-mp4/f32ed261462f1a86",
+        "uploaded_at": "2026-12-06T09:50:25.896312+00:00"
       }
     },
     "28259": {
@@ -268221,7 +268233,7 @@
       "last_plan": {
         "source_id": "29018483",
         "display_name": "Witching & Bitching SD CZ Dabing",
-        "planned_at": "2026-11-25T02:18:22.652956+00:00"
+        "planned_at": "2026-12-06T09:50:25.193043+00:00"
       },
       "previous_target_id": "31356205",
       "prepared": {
@@ -429881,5 +429893,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:50:21.344466+00:00"
+  "updated_at": "2026-12-06T09:50:25.896331+00:00"
 }
