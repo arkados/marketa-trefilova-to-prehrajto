@@ -22489,13 +22489,6 @@
     "18655": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "6556256",
-          "target_video_id": "30986677",
-          "permanent": false,
-          "attempted_at": "2026-12-06T17:13:33.039023+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "6556256",
@@ -22510,6 +22503,14 @@
           "target_video_id": "30986677",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-06T18:58:07.189892+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "6556256",
+          "target_video_id": "30986677",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-06T19:57:30.389697+00:00"
         }
       ],
       "last_plan": {
@@ -22523,12 +22524,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T01:31:10.412995+00:00",
         "relay_source_id": "6556256"
-      },
-      "claim": {
-        "worker_id": "42823a7689ca43268ce87abe818f0544-shard-0",
-        "claimed_at": "2026-12-06T19:55:37.745218+00:00",
-        "lease_expires_at": "2026-12-07T01:55:37.745218+00:00",
-        "run_id": "47670746374"
       }
     },
     "2293": {
@@ -22820,7 +22815,7 @@
       "last_plan": {
         "source_id": "23076909",
         "display_name": "Beavis and Butt-Head Do the Universe 1080p CZ titulky",
-        "planned_at": "2026-12-06T19:55:49.630439+00:00"
+        "planned_at": "2026-12-06T19:57:12.788603+00:00"
       },
       "previous_target_id": "30987932",
       "prepared": {
@@ -22828,6 +22823,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T06:52:35.333881+00:00",
         "relay_source_id": "23076909"
+      },
+      "claim": {
+        "worker_id": "a0ee6c152e3b4ed581382ba25db10728-shard-0",
+        "claimed_at": "2026-12-06T19:57:12.989845+00:00",
+        "lease_expires_at": "2026-12-07T01:57:12.989845+00:00",
+        "run_id": "47670746374"
       }
     },
     "20937": {
@@ -101265,5 +101266,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:55:49.630452+00:00"
+  "updated_at": "2026-12-06T19:57:30.389717+00:00"
 }
