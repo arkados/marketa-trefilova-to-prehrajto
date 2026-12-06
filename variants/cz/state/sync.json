@@ -284656,6 +284656,14 @@
           "target_video_id": "31373604",
           "permanent": false,
           "attempted_at": "2026-11-25T15:35:21.368457+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32455022",
+          "target_video_id": "31373604",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:45:06.450764+00:00"
         }
       ],
       "last_plan": {
@@ -284663,19 +284671,7 @@
         "display_name": "Gladiator II 4K CZ Dabing",
         "planned_at": "2026-12-06T11:44:52.226694+00:00"
       },
-      "previous_target_id": "31373604",
-      "prepared": {
-        "target_video_id": "31373604",
-        "size_bytes": 7169927528,
-        "prepared_at": "2026-11-25T15:28:13.376072+00:00",
-        "relay_source_id": "32455022"
-      },
-      "claim": {
-        "worker_id": "08ee00b95303412eab49cd824438d003-shard-0",
-        "claimed_at": "2026-12-06T11:44:56.827159+00:00",
-        "lease_expires_at": "2026-12-06T17:44:56.827159+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31373604"
     },
     "30600": {
       "attempts": []
@@ -432856,5 +432852,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:45:01.349401+00:00"
+  "updated_at": "2026-12-06T11:45:06.450791+00:00"
 }
