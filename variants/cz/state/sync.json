@@ -126712,13 +126712,6 @@
           "source_id": "30307507",
           "reason": "Source detail has no authenticated download link; source_id=30307507",
           "permanent": false,
-          "attempted_at": "2026-12-06T03:23:29.218104+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30307507",
-          "reason": "Source detail has no authenticated download link; source_id=30307507",
-          "permanent": false,
           "attempted_at": "2026-12-06T07:57:11.328619+00:00"
         },
         {
@@ -126727,16 +126720,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30307507",
           "permanent": false,
           "attempted_at": "2026-12-06T09:39:20.814503+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30307507",
+          "reason": "Source detail has no authenticated download link; source_id=30307507",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:19:04.460047+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30307507",
         "display_name": "Rebel Ridge 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:18:57.522578+00:00"
+        "planned_at": "2026-12-06T11:19:02.193647+00:00"
       },
       "source_repair_requested": {
         "source_id": "30307507",
-        "requested_at": "2026-12-06T09:39:20.814483+00:00"
+        "requested_at": "2026-12-06T11:19:04.460028+00:00"
       }
     },
     "23336": {
@@ -126877,7 +126877,7 @@
       "last_plan": {
         "source_id": "34119572",
         "display_name": "News of the World 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:39:34.636413+00:00"
+        "planned_at": "2026-12-06T11:19:02.519359+00:00"
       },
       "source_repair_requested": {
         "source_id": "34119572",
@@ -281028,6 +281028,12 @@
         "size_bytes": 1852890417,
         "prepared_at": "2026-11-25T12:37:49.469453+00:00",
         "relay_source_id": "11745085"
+      },
+      "claim": {
+        "worker_id": "7bef94a7edae4ba0a35bced21c33d5f5-shard-0",
+        "claimed_at": "2026-12-06T11:19:01.413189+00:00",
+        "lease_expires_at": "2026-12-06T17:19:01.413189+00:00",
+        "run_id": "47624850121"
       }
     },
     "9324": {
@@ -281043,7 +281049,7 @@
       "last_plan": {
         "source_id": "28356278",
         "display_name": "24 Hours with Gaspar (24 Jam Bersama Gaspar) 1080p CZ Dabing",
-        "planned_at": "2026-11-25T12:38:43.351466+00:00"
+        "planned_at": "2026-12-06T11:19:01.767304+00:00"
       },
       "previous_target_id": "31369892",
       "prepared": {
@@ -281051,6 +281057,12 @@
         "size_bytes": 2339464421,
         "prepared_at": "2026-11-25T12:38:48.751361+00:00",
         "relay_source_id": "28356278"
+      },
+      "claim": {
+        "worker_id": "a473b6c144f544d693e5303ae4a75e15-shard-0",
+        "claimed_at": "2026-12-06T11:19:03.463046+00:00",
+        "lease_expires_at": "2026-12-06T17:19:03.463046+00:00",
+        "run_id": "47624850121"
       }
     },
     "4660": {
@@ -432207,5 +432219,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:18:57.522593+00:00"
+  "updated_at": "2026-12-06T11:19:04.460050+00:00"
 }
