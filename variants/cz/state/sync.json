@@ -265759,6 +265759,14 @@
           "target_video_id": "31353914",
           "permanent": false,
           "attempted_at": "2026-11-25T00:14:35.216284+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33866639",
+          "target_video_id": "31353914",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:37:34.827285+00:00"
         }
       ],
       "last_plan": {
@@ -265766,19 +265774,7 @@
         "display_name": "The Three Musketeers: Milady (Les Trois Mousquetaires : Milady) 1080p CZ Dabing",
         "planned_at": "2026-12-06T09:37:17.204551+00:00"
       },
-      "previous_target_id": "31353914",
-      "prepared": {
-        "target_video_id": "31353914",
-        "size_bytes": 2389767213,
-        "prepared_at": "2026-11-25T00:10:34.068795+00:00",
-        "relay_source_id": "33866639"
-      },
-      "claim": {
-        "worker_id": "027f899428a74d1c826b714c293fedef-shard-0",
-        "claimed_at": "2026-12-06T09:37:25.557806+00:00",
-        "lease_expires_at": "2026-12-06T15:37:25.557806+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31353914"
     },
     "15880": {
       "attempts": [
@@ -429469,5 +429465,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:37:31.779992+00:00"
+  "updated_at": "2026-12-06T09:37:34.827310+00:00"
 }
