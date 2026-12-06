@@ -47674,13 +47674,6 @@
           "source_id": "34841408",
           "target_video_id": "30757982",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:38:34.719037+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34841408",
-          "target_video_id": "30757982",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:21:26.191700+00:00"
         },
         {
@@ -47689,6 +47682,13 @@
           "target_video_id": "30757982",
           "permanent": false,
           "attempted_at": "2026-11-25T03:56:42.334370+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34841408",
+          "target_video_id": "30757982",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:06:35.852698+00:00"
         }
       ],
       "last_plan": {
@@ -47702,12 +47702,6 @@
         "size_bytes": 5800000000,
         "prepared_at": "2026-11-03T09:34:30.038588+00:00",
         "relay_source_id": "34841408"
-      },
-      "claim": {
-        "worker_id": "c7beb0accdbe4b4d94e7ad604e0b7b5b-shard-0",
-        "claimed_at": "2026-12-06T10:06:28.396058+00:00",
-        "lease_expires_at": "2026-12-06T16:06:28.396058+00:00",
-        "run_id": "47624850121"
       }
     },
     "1077": {
@@ -270038,17 +270032,23 @@
           "attempted_at": "2026-11-25T03:58:11.336578+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "35343432",
-        "display_name": "Blizzard SD CZ Dabing",
-        "planned_at": "2026-12-06T10:06:32.045521+00:00"
-      },
       "previous_target_id": "31357854",
-      "prepared": {
+      "upload": {
         "target_video_id": "31357854",
+        "display_name": "Blizzard SD CZ Dabing",
+        "source_id": "35343432",
+        "source_url": "https://sdilej.cz/35343432/stella.mkv",
+        "source_filename": "Stella.mkv",
         "size_bytes": 5022570055,
-        "prepared_at": "2026-11-25T03:48:29.698081+00:00",
-        "relay_source_id": "35343432"
+        "width": 720,
+        "height": 576,
+        "audio_language": "cs",
+        "language_probability": 0.9558289051055908,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/blizzard-sd-cz-dabing-mkv/591c9eff83b8975d",
+        "uploaded_at": "2026-12-06T10:06:37.200978+00:00"
       }
     },
     "34155": {
@@ -270125,7 +270125,7 @@
       "last_plan": {
         "source_id": "32146575",
         "display_name": "A Better Tomorrow 2018 (YingXiongBenSe) 1080p CZ Dabing",
-        "planned_at": "2026-11-25T03:54:29.216745+00:00"
+        "planned_at": "2026-12-06T10:06:36.478456+00:00"
       },
       "previous_target_id": "31357952",
       "prepared": {
@@ -281324,7 +281324,7 @@
       "last_plan": {
         "source_id": "33872399",
         "display_name": "Valérian and the City of a Thousand Planets (Valerian and the City of a Thousand Planets) 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:06:32.463840+00:00"
+        "planned_at": "2026-12-06T10:06:36.896606+00:00"
       },
       "source_repair_requested": {
         "source_id": "33872399",
@@ -430245,5 +430245,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:06:32.463854+00:00"
+  "updated_at": "2026-12-06T10:06:37.201005+00:00"
 }
