@@ -256367,6 +256367,14 @@
           "target_video_id": "31341792",
           "permanent": false,
           "attempted_at": "2026-11-24T16:02:23.333793+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29599478",
+          "target_video_id": "31341792",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:39:21.445955+00:00"
         }
       ],
       "last_plan": {
@@ -256374,19 +256382,7 @@
         "display_name": "The Girl on the Train (2016) 1080p CZ Dabing",
         "planned_at": "2026-12-06T08:39:01.049114+00:00"
       },
-      "previous_target_id": "31341792",
-      "prepared": {
-        "target_video_id": "31341792",
-        "size_bytes": 2418221598,
-        "prepared_at": "2026-11-24T15:58:54.655161+00:00",
-        "relay_source_id": "29599478"
-      },
-      "claim": {
-        "worker_id": "9d98acf923564edb929c356a3131d3bf-shard-0",
-        "claimed_at": "2026-12-06T08:39:09.267547+00:00",
-        "lease_expires_at": "2026-12-06T14:39:09.267547+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31341792"
     },
     "4329": {
       "attempts": [
@@ -427898,5 +427894,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:39:18.338474+00:00"
+  "updated_at": "2026-12-06T08:39:21.445978+00:00"
 }
