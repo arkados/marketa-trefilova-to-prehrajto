@@ -218429,13 +218429,6 @@
     "18438": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "35180344",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:48:27.985781+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "35180344",
           "reason": "Source detail has no authenticated download link; source_id=35180344",
@@ -218448,6 +218441,13 @@
           "reason": "Source detail has no authenticated download link; source_id=35180344",
           "permanent": false,
           "attempted_at": "2026-12-06T04:22:13.963134+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35180344",
+          "reason": "Source detail has no authenticated download link; source_id=35180344",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:10:09.110210+00:00"
         }
       ],
       "last_plan": {
@@ -218457,7 +218457,7 @@
       },
       "source_repair_requested": {
         "source_id": "35180344",
-        "requested_at": "2026-12-06T04:22:13.963116+00:00"
+        "requested_at": "2026-12-06T08:10:09.110193+00:00"
       }
     },
     "20573": {
@@ -218516,7 +218516,7 @@
       "last_plan": {
         "source_id": "29500998",
         "display_name": "Gympl 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:10:04.244872+00:00"
+        "planned_at": "2026-12-06T08:10:08.679046+00:00"
       },
       "source_repair_requested": {
         "source_id": "29500998",
@@ -252032,7 +252032,7 @@
       "last_plan": {
         "source_id": "34660802",
         "display_name": "Elena and Her Men 1080p CZ Dabing",
-        "planned_at": "2026-11-24T10:26:20.044988+00:00"
+        "planned_at": "2026-12-06T08:10:08.283380+00:00"
       },
       "previous_target_id": "31331268",
       "prepared": {
@@ -252089,6 +252089,12 @@
         "size_bytes": 1053494238,
         "prepared_at": "2026-11-24T10:28:47.887448+00:00",
         "relay_source_id": "23511199"
+      },
+      "claim": {
+        "worker_id": "3727b613289744ddab6e62bef4d424b8-shard-0",
+        "claimed_at": "2026-12-06T08:10:07.930219+00:00",
+        "lease_expires_at": "2026-12-06T14:10:07.930219+00:00",
+        "run_id": "47624850121"
       }
     },
     "4099": {
@@ -427115,5 +427121,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:10:04.244883+00:00"
+  "updated_at": "2026-12-06T08:10:09.110215+00:00"
 }
