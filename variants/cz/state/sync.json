@@ -257137,6 +257137,12 @@
       "source_repair_requested": {
         "source_id": "34809308",
         "requested_at": "2026-12-06T10:00:50.877210+00:00"
+      },
+      "claim": {
+        "worker_id": "77ca79ac21e24366b4804f95c14616a0-shard-0",
+        "claimed_at": "2026-12-06T11:42:40.629993+00:00",
+        "lease_expires_at": "2026-12-06T17:42:40.629993+00:00",
+        "run_id": "47624850121"
       }
     },
     "13049": {
@@ -257263,7 +257269,7 @@
       "last_plan": {
         "source_id": "33926639",
         "display_name": "Olympus Has Fallen 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:42:36.449583+00:00"
+        "planned_at": "2026-12-06T11:42:42.214362+00:00"
       },
       "source_repair_requested": {
         "source_id": "33926639",
@@ -284295,17 +284301,23 @@
           "attempted_at": "2026-11-25T15:10:51.073743+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34822489",
-        "display_name": "Ace Ventura: When Nature Calls 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:42:32.603726+00:00"
-      },
       "previous_target_id": "31373224",
-      "prepared": {
+      "upload": {
         "target_video_id": "31373224",
+        "display_name": "Ace Ventura: When Nature Calls 4K CZ Dabing",
+        "source_id": "34822489",
+        "source_url": "https://sdilej.cz/34822489/ace-ventura-2-volani-divociny-komedie-j.carrey-1995-czdab.uhdr.mkv",
+        "source_filename": "Ace Ventura 2-Volání divočiny-komedie J.Carrey (1995) CZdab.UHDR.mkv",
         "size_bytes": 4362329066,
-        "prepared_at": "2026-11-25T15:06:31.776762+00:00",
-        "relay_source_id": "34822489"
+        "width": 3840,
+        "height": 1604,
+        "audio_language": "cs",
+        "language_probability": 0.9777125120162964,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/ace-ventura-when-nature-calls-4k-cz-dabing-mkv/96efc1040639f103",
+        "uploaded_at": "2026-12-06T11:42:42.640138+00:00"
       }
     },
     "12895": {
@@ -284344,7 +284356,7 @@
       "last_plan": {
         "source_id": "29012119",
         "display_name": "13 Going on 30 1080p CZ Dabing",
-        "planned_at": "2026-11-25T15:11:02.589863+00:00"
+        "planned_at": "2026-12-06T11:42:41.783419+00:00"
       },
       "previous_target_id": "31373286",
       "prepared": {
@@ -432780,5 +432792,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:42:36.449593+00:00"
+  "updated_at": "2026-12-06T11:42:42.640161+00:00"
 }
