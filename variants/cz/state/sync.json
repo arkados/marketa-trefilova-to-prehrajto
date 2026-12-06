@@ -285171,6 +285171,12 @@
       "source_repair_requested": {
         "source_id": "31930063",
         "requested_at": "2026-12-06T10:08:30.258881+00:00"
+      },
+      "claim": {
+        "worker_id": "00f045adca274e86a32050d387116317-shard-0",
+        "claimed_at": "2026-12-06T11:51:14.698101+00:00",
+        "lease_expires_at": "2026-12-06T17:51:14.698101+00:00",
+        "run_id": "47624850121"
       }
     },
     "11259": {
@@ -285876,17 +285882,23 @@
           "attempted_at": "2026-11-25T16:26:29.115583+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34438538",
-        "display_name": "Twinkle, Twinkle Lucky Stars (XiaRiFuXing) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:51:09.498753+00:00"
-      },
       "previous_target_id": "31374943",
-      "prepared": {
+      "upload": {
         "target_video_id": "31374943",
+        "display_name": "Twinkle, Twinkle Lucky Stars (XiaRiFuXing) 1080p CZ Dabing",
+        "source_id": "34438538",
+        "source_url": "https://sdilej.cz/34438538/me-stastne-hvezdy-1985-1080p-cz.mkv",
+        "source_filename": "Mé Šťastné Hvězdy 1985 1080p CZ.mkv",
         "size_bytes": 3103753460,
-        "prepared_at": "2026-11-25T16:23:35.059515+00:00",
-        "relay_source_id": "34438538"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9898096323013306,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/twinkle-twinkle-lucky-stars-xiarifuxing-1080p-cz-dabing-mkv/c7d79a10f5ba0334",
+        "uploaded_at": "2026-12-06T11:51:15.472400+00:00"
       }
     },
     "16343": {
@@ -285905,7 +285917,7 @@
       "last_plan": {
         "source_id": "34710448",
         "display_name": "Father of four - at sea (Father of Four: At Sea) SD CZ Dabing",
-        "planned_at": "2026-11-25T16:25:44.663409+00:00"
+        "planned_at": "2026-12-06T11:51:15.037872+00:00"
       },
       "previous_target_id": "31375009",
       "prepared": {
@@ -433038,5 +433050,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:51:10.533592+00:00"
+  "updated_at": "2026-12-06T11:51:15.472420+00:00"
 }
