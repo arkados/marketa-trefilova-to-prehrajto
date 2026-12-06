@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T16:26:31.239320+00:00
+Poslední aktualizace (UTC): 2026-12-06T16:26:37.431201+00:00
 
 Zkontrolováno videí: 784. Další stránka kontroly: 0.
 
@@ -108,7 +108,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 33. Důvo
 | [Little Fish (2020) 1080p CZ Titulky](https://prehraj.to/little-fish-2020-1080p-cz-titulky-mkv/3f9cbbdd9272bed4) (ID 30989893) | [Sdílej 35401846](https://sdilej.cz/35401846/little.fish.2020.1080p.webrip.x264-rarbg-.mkv) | target_unavailable | 2026-12-05T21:43:38.788659+00:00 |
 | [Live Free or Die Hard 1080p CZ Titulky](https://prehraj.to/live-free-or-die-hard-1080p-cz-titulky-mkv/6a67b448e96b3947) (ID 30904979) | [Sdílej 23260210](https://sdilej.cz/23260210/die-hard-4-live-free-or-die-hard-smrtonosna-past-4-0-2007-hd-1080p-ang-cz.mkv) | target_unavailable | 2026-12-06T16:06:43.516910+00:00 |
 | [Loft (2008) 1080p CZ titulky](https://prehraj.to/loft-2008-1080p-cz-titulky-mkv/26575b1e128a0f80) (ID 31787710) | [Sdílej 34973571](https://sdilej.cz/34973571/loft.2008.1080p.bluray.dutch.dts.x264-majo.mkv) | target_unavailable | 2026-12-06T13:46:36.846896+00:00 |
-| [Lunacy (Šílení) 1080p CZ Titulky](https://prehraj.to/lunacy-sileni-1080p-cz-titulky-mkv/822aea77a1ef13bd) (ID 30984494) | [Sdílej 32997472](https://sdilej.cz/32997472/sileni-2005-fhd-cz.mkv) | target_unavailable | 2026-12-05T21:33:10.223591+00:00 |
+| [Lunacy (Šílení) 1080p CZ Titulky](https://prehraj.to/lunacy-sileni-1080p-cz-titulky-mkv/822aea77a1ef13bd) (ID 30984494) | [Sdílej 32997472](https://sdilej.cz/32997472/sileni-2005-fhd-cz.mkv) | target_unavailable | 2026-12-06T16:26:36.272470+00:00 |
 | [Monsters, Inc. 1080p CZ Titulky](https://prehraj.to/monsters-inc-1080p-cz-titulky-mkv/e9cb96c4f3275984) (ID 30614354) | [Sdílej 27782789](https://sdilej.cz/27782789/monsters-inc.-priserky.s.r.o.-.mkv) | target_unavailable | 2026-12-06T16:16:53.372822+00:00 |
 | [Ninja in the Dragon's Den 1080p CZ Titulky](https://prehraj.to/ninja-in-the-dragon-s-den-1080p-cz-titulky-mkv/82c83f21529e1287) (ID 30983315) | [Sdílej 30986611](https://sdilej.cz/30986611/ninja.in.the.dragon-s.den.ninja.komando1982.eridanus.1080.bluray.cz.eng.ru.chin.mkv) | target_unavailable | 2026-12-06T16:17:36.506335+00:00 |
 | [Officer Black Belt (무도실무관) 1080p CZ Titulky](https://prehraj.to/officer-black-belt-1080p-cz-titulky-mkv/0a508ab3d7fb78fb) (ID 31015032) | [Sdílej 29683351](https://sdilej.cz/29683351/officer.black.belt.2024.1080p.web.h264-edith.mkv) | source_unavailable | 2026-12-06T15:51:30.548793+00:00 |
