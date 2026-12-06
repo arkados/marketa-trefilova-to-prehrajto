@@ -214816,13 +214816,6 @@
           "source_id": "31950649",
           "reason": "Source detail has no authenticated download link; source_id=31950649",
           "permanent": false,
-          "attempted_at": "2026-12-05T22:19:49.005574+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31950649",
-          "reason": "Source detail has no authenticated download link; source_id=31950649",
-          "permanent": false,
           "attempted_at": "2026-12-06T04:20:48.792368+00:00"
         },
         {
@@ -214831,6 +214824,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31950649",
           "permanent": false,
           "attempted_at": "2026-12-06T08:08:54.322837+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31950649",
+          "reason": "Source detail has no authenticated download link; source_id=31950649",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:51:21.721631+00:00"
         }
       ],
       "last_plan": {
@@ -214840,7 +214840,7 @@
       },
       "source_repair_requested": {
         "source_id": "31950649",
-        "requested_at": "2026-12-06T08:08:54.322819+00:00"
+        "requested_at": "2026-12-06T09:51:21.721610+00:00"
       }
     },
     "7557": {
@@ -214963,7 +214963,7 @@
       "last_plan": {
         "source_id": "34058008",
         "display_name": "Alias Jesse James 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:51:16.066794+00:00"
+        "planned_at": "2026-12-06T09:51:21.416754+00:00"
       },
       "source_repair_requested": {
         "source_id": "34058008",
@@ -268404,6 +268404,12 @@
         "size_bytes": 2219646232,
         "prepared_at": "2026-11-25T02:25:34.669232+00:00",
         "relay_source_id": "27648143"
+      },
+      "claim": {
+        "worker_id": "1d4c81e041cc4f989bb1bd90f970ee67-shard-0",
+        "claimed_at": "2026-12-06T09:51:20.667458+00:00",
+        "lease_expires_at": "2026-12-06T15:51:20.667458+00:00",
+        "run_id": "47624850121"
       }
     },
     "26685": {
@@ -268471,7 +268477,7 @@
       "last_plan": {
         "source_id": "21636076",
         "display_name": "All About Nina 1080p CZ Dabing",
-        "planned_at": "2026-11-25T02:29:15.793510+00:00"
+        "planned_at": "2026-12-06T09:51:21.015099+00:00"
       },
       "previous_target_id": "31356453",
       "prepared": {
@@ -429917,5 +429923,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:51:16.066805+00:00"
+  "updated_at": "2026-12-06T09:51:21.721637+00:00"
 }
