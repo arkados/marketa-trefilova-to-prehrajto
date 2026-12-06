@@ -220406,6 +220406,12 @@
       "source_repair_requested": {
         "source_id": "34059482",
         "requested_at": "2026-12-06T04:23:05.214284+00:00"
+      },
+      "claim": {
+        "worker_id": "45371cda08ae4f7e8ce83f24785ca9a3-shard-0",
+        "claimed_at": "2026-12-06T08:10:52.979935+00:00",
+        "lease_expires_at": "2026-12-06T14:10:52.979935+00:00",
+        "run_id": "47624850121"
       }
     },
     "11170": {
@@ -252122,17 +252128,23 @@
           "attempted_at": "2026-11-24T10:38:46.187083+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33943762",
-        "display_name": "Deaf Smith & Johnny Ears (Los Amigos) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:10:47.908480+00:00"
-      },
       "previous_target_id": "31331415",
-      "prepared": {
+      "upload": {
         "target_video_id": "31331415",
+        "display_name": "Deaf Smith & Johnny Ears (Los Amigos) 1080p CZ Dabing",
+        "source_id": "33943762",
+        "source_url": "https://sdilej.cz/33943762/los.amigos-1973-czdab.mkv",
+        "source_filename": "Los.Amigos,(1973),CZdab.mkv",
         "size_bytes": 2155699504,
-        "prepared_at": "2026-11-24T10:31:50.179212+00:00",
-        "relay_source_id": "33943762"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9586296677589417,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/deaf-smith-johnny-ears-los-amigos-1080p-cz-dabing-mkv/8e886f30c408e033",
+        "uploaded_at": "2026-12-06T08:10:53.584851+00:00"
       }
     },
     "27208": {
@@ -427139,5 +427151,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:10:48.602865+00:00"
+  "updated_at": "2026-12-06T08:10:53.584871+00:00"
 }
