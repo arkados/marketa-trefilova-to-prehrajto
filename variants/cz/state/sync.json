@@ -243779,6 +243779,13 @@
           "target_video_id": "31320003",
           "permanent": false,
           "attempted_at": "2026-11-24T04:26:04.878748+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25952619",
+          "target_video_id": "31320003",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:26:17.451201+00:00"
         }
       ],
       "last_plan": {
@@ -243792,12 +243799,6 @@
         "size_bytes": 3097483403,
         "prepared_at": "2026-11-24T04:22:45.914316+00:00",
         "relay_source_id": "25952619"
-      },
-      "claim": {
-        "worker_id": "ddd042b4b856448a851b0c55203a1b79-shard-0",
-        "claimed_at": "2026-12-06T06:26:08.891353+00:00",
-        "lease_expires_at": "2026-12-06T12:26:08.891353+00:00",
-        "run_id": "47594454560"
       }
     },
     "16709": {
@@ -243851,17 +243852,23 @@
           "attempted_at": "2026-11-24T04:27:11.917542+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "31909904",
-        "display_name": "Marlowe (1969) SD CZ Dabing",
-        "planned_at": "2026-12-06T06:26:09.376123+00:00"
-      },
       "previous_target_id": "31320090",
-      "prepared": {
+      "upload": {
         "target_video_id": "31320090",
+        "display_name": "Marlowe (1969) SD CZ Dabing",
+        "source_id": "31909904",
+        "source_url": "https://sdilej.cz/31909904/marlowe-sestricka-1969-james-garner-gayle-hunnicutt-carrol-o-connor-rita-moreno-cz-dab..mp4",
+        "source_filename": "Marlowe-Sestřička-1969 (James Garner,Gayle Hunnicutt,Carrol O´Connor,Rita Moreno) cz dab..mp4",
         "size_bytes": 1165328677,
-        "prepared_at": "2026-11-24T04:25:15.768304+00:00",
-        "relay_source_id": "31909904"
+        "width": 1024,
+        "height": 576,
+        "audio_language": "cs",
+        "language_probability": 0.9753360748291016,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/marlowe-1969-sd-cz-dabing-mp4/2876d6b3bf0d9bc5",
+        "uploaded_at": "2026-12-06T06:26:19.239690+00:00"
       }
     },
     "16033": {
@@ -243977,7 +243984,7 @@
       "last_plan": {
         "source_id": "30149404",
         "display_name": "Below the Surface SD CZ Dabing",
-        "planned_at": "2026-11-24T04:27:22.612253+00:00"
+        "planned_at": "2026-12-06T06:26:18.313039+00:00"
       },
       "previous_target_id": "31320184",
       "prepared": {
@@ -322843,7 +322850,7 @@
       "last_plan": {
         "source_id": "34103143",
         "display_name": "The Outback 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:26:13.257127+00:00"
+        "planned_at": "2026-12-06T06:26:18.844945+00:00"
       },
       "source_repair_requested": {
         "source_id": "34103143",
@@ -425619,5 +425626,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:26:13.257138+00:00"
+  "updated_at": "2026-12-06T06:26:19.239713+00:00"
 }
