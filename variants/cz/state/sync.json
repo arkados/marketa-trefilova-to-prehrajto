@@ -255310,7 +255310,7 @@
       "last_plan": {
         "source_id": "23093600",
         "display_name": "Cliffhanger 4K CZ Dabing",
-        "planned_at": "2026-11-24T13:43:53.705819+00:00"
+        "planned_at": "2026-12-06T08:36:17.614072+00:00"
       },
       "previous_target_id": "31337529",
       "prepared": {
@@ -255837,6 +255837,12 @@
         "size_bytes": 10583521896,
         "prepared_at": "2026-11-24T14:50:11.395204+00:00",
         "relay_source_id": "13762312"
+      },
+      "claim": {
+        "worker_id": "454494ac496b4a64840389d439e31bf2-shard-0",
+        "claimed_at": "2026-12-06T08:36:16.009351+00:00",
+        "lease_expires_at": "2026-12-06T14:36:16.009351+00:00",
+        "run_id": "47624850121"
       }
     },
     "12792": {
@@ -307494,13 +307500,6 @@
     "5302": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33807361",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:35:01.314759+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33807361",
           "reason": "Source detail has no authenticated download link; source_id=33807361",
@@ -307513,6 +307512,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33807361",
           "permanent": false,
           "attempted_at": "2026-12-06T06:16:42.026234+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33807361",
+          "reason": "Source detail has no authenticated download link; source_id=33807361",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:36:17.874153+00:00"
         }
       ],
       "last_plan": {
@@ -307522,7 +307528,7 @@
       },
       "source_repair_requested": {
         "source_id": "33807361",
-        "requested_at": "2026-12-06T06:16:42.026214+00:00"
+        "requested_at": "2026-12-06T08:36:17.874126+00:00"
       }
     },
     "29469": {
@@ -427796,5 +427802,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:36:11.944213+00:00"
+  "updated_at": "2026-12-06T08:36:17.874161+00:00"
 }
