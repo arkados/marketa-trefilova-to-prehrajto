@@ -76049,6 +76049,12 @@
       "source_repair_requested": {
         "source_id": "32114505",
         "requested_at": "2026-12-06T07:51:51.460889+00:00"
+      },
+      "claim": {
+        "worker_id": "0d4c8e49d030483d80f0d7ee88e409df-shard-0",
+        "claimed_at": "2026-12-06T09:30:26.636899+00:00",
+        "lease_expires_at": "2026-12-06T15:30:26.636899+00:00",
+        "run_id": "47624850121"
       }
     },
     "15970": {
@@ -79039,7 +79045,7 @@
       "last_plan": {
         "source_id": "29074976",
         "display_name": "The Tuskegee Airmen 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:30:22.342651+00:00"
+        "planned_at": "2026-12-06T09:30:28.023858+00:00"
       },
       "source_repair_requested": {
         "source_id": "29074976",
@@ -264354,17 +264360,23 @@
           "attempted_at": "2026-11-24T23:13:53.754083+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33799040",
-        "display_name": "Shining Through 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:30:21.636310+00:00"
-      },
       "previous_target_id": "31352105",
-      "prepared": {
+      "upload": {
         "target_video_id": "31352105",
+        "display_name": "Shining Through 1080p CZ Dabing",
+        "source_id": "33799040",
+        "source_url": "https://sdilej.cz/33799040/zablesk-1992-1080p-cz.mp4",
+        "source_filename": "Záblesk (1992) 1080p, cz.mp4",
         "size_bytes": 3173264242,
-        "prepared_at": "2026-11-24T23:09:14.237963+00:00",
-        "relay_source_id": "33799040"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9177591800689697,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/shining-through-1080p-cz-dabing-mp4/a5bb404db0ed1330",
+        "uploaded_at": "2026-12-06T09:30:28.348081+00:00"
       }
     },
     "13307": {
@@ -264447,7 +264459,7 @@
       "last_plan": {
         "source_id": "34829323",
         "display_name": "Emperor (2020) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T23:12:57.604889+00:00"
+        "planned_at": "2026-12-06T09:30:27.598818+00:00"
       },
       "previous_target_id": "31352231",
       "prepared": {
@@ -429237,5 +429249,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:30:22.342664+00:00"
+  "updated_at": "2026-12-06T09:30:28.348107+00:00"
 }
