@@ -243792,6 +243792,12 @@
         "size_bytes": 3097483403,
         "prepared_at": "2026-11-24T04:22:45.914316+00:00",
         "relay_source_id": "25952619"
+      },
+      "claim": {
+        "worker_id": "ddd042b4b856448a851b0c55203a1b79-shard-0",
+        "claimed_at": "2026-12-06T06:26:08.891353+00:00",
+        "lease_expires_at": "2026-12-06T12:26:08.891353+00:00",
+        "run_id": "47594454560"
       }
     },
     "16709": {
@@ -243848,7 +243854,7 @@
       "last_plan": {
         "source_id": "31909904",
         "display_name": "Marlowe (1969) SD CZ Dabing",
-        "planned_at": "2026-11-24T04:25:07.761365+00:00"
+        "planned_at": "2026-12-06T06:26:09.376123+00:00"
       },
       "previous_target_id": "31320090",
       "prepared": {
@@ -322537,13 +322543,6 @@
     "18436": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "22295551",
-          "reason": "Source detail has no authenticated download link; source_id=22295551",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:04:42.384597+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "22295551",
@@ -322556,6 +322555,13 @@
           "reason": "Source detail has no authenticated download link; source_id=22295551",
           "permanent": false,
           "attempted_at": "2026-12-05T23:49:03.280387+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "22295551",
+          "reason": "Source detail has no authenticated download link; source_id=22295551",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:26:09.917435+00:00"
         }
       ],
       "last_plan": {
@@ -322565,7 +322571,7 @@
       },
       "source_repair_requested": {
         "source_id": "22295551",
-        "requested_at": "2026-12-05T23:49:03.280369+00:00"
+        "requested_at": "2026-12-06T06:26:09.917418+00:00"
       }
     },
     "16372": {
@@ -425613,5 +425619,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:26:04.705508+00:00"
+  "updated_at": "2026-12-06T06:26:09.917440+00:00"
 }
