@@ -137951,13 +137951,6 @@
     "2890": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34009743",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T17:00:59.572280+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34009743",
           "reason": "Source detail has no authenticated download link; source_id=34009743",
@@ -137970,16 +137963,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34009743",
           "permanent": false,
           "attempted_at": "2026-12-05T22:08:31.733525+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34009743",
+          "reason": "Source detail has no authenticated download link; source_id=34009743",
+          "permanent": false,
+          "attempted_at": "2026-12-06T03:35:46.180891+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34009743",
         "display_name": "The Champion (Mistrz) (2020) SD CZ Dabing",
-        "planned_at": "2026-12-06T03:35:31.019645+00:00"
+        "planned_at": "2026-12-06T03:35:43.890445+00:00"
       },
       "source_repair_requested": {
         "source_id": "34009743",
-        "requested_at": "2026-12-05T22:08:31.733507+00:00"
+        "requested_at": "2026-12-06T03:35:46.180877+00:00"
       }
     },
     "34780": {
@@ -241583,7 +241583,7 @@
       "last_plan": {
         "source_id": "34779548",
         "display_name": "Snake and Mongoose (Snake & Mongoose) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T03:35:30.480059+00:00"
+        "planned_at": "2026-12-06T03:35:43.342249+00:00"
       },
       "previous_target_id": "31317201",
       "prepared": {
@@ -424766,5 +424766,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T03:35:31.019658+00:00"
+  "updated_at": "2026-12-06T03:35:46.180896+00:00"
 }
