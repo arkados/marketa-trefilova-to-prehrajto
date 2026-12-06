@@ -44014,13 +44014,6 @@
           "source_id": "31099025",
           "reason": "Source detail has no authenticated download link; source_id=31099025",
           "permanent": false,
-          "attempted_at": "2026-12-06T02:35:08.162449+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31099025",
-          "reason": "Source detail has no authenticated download link; source_id=31099025",
-          "permanent": false,
           "attempted_at": "2026-12-06T07:04:52.906753+00:00"
         },
         {
@@ -44029,16 +44022,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31099025",
           "permanent": false,
           "attempted_at": "2026-12-06T09:24:17.275484+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31099025",
+          "reason": "Source detail has no authenticated download link; source_id=31099025",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:01:42.239622+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31099025",
         "display_name": "Wonder Woman (2017) 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:01:27.949668+00:00"
+        "planned_at": "2026-12-06T11:01:40.345092+00:00"
       },
       "source_repair_requested": {
         "source_id": "31099025",
-        "requested_at": "2026-12-06T09:24:17.275463+00:00"
+        "requested_at": "2026-12-06T11:01:42.239606+00:00"
       }
     },
     "16430": {
@@ -44572,7 +44572,7 @@
       "last_plan": {
         "source_id": "34143566",
         "display_name": "Despicable Me 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T09:24:28.126659+00:00"
+        "planned_at": "2026-12-06T11:01:40.612187+00:00"
       },
       "source_repair_requested": {
         "source_id": "34143566",
@@ -278028,7 +278028,7 @@
       "last_plan": {
         "source_id": "13067827",
         "display_name": "The Trouble With You (En liberté !) SD CZ Dabing",
-        "planned_at": "2026-11-25T10:27:04.119890+00:00"
+        "planned_at": "2026-12-06T11:01:39.892778+00:00"
       },
       "previous_target_id": "31366652",
       "prepared": {
@@ -278036,6 +278036,12 @@
         "size_bytes": 1368039280,
         "prepared_at": "2026-11-25T10:27:08.565390+00:00",
         "relay_source_id": "13067827"
+      },
+      "claim": {
+        "worker_id": "868f664a9bf74b5288eb295fa4e20759-shard-0",
+        "claimed_at": "2026-12-06T11:01:41.528355+00:00",
+        "lease_expires_at": "2026-12-06T17:01:41.528355+00:00",
+        "run_id": "47624850121"
       }
     },
     "25314": {
@@ -431648,5 +431654,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:01:35.387800+00:00"
+  "updated_at": "2026-12-06T11:01:42.239626+00:00"
 }
