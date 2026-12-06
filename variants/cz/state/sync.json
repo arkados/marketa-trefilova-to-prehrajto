@@ -255501,6 +255501,12 @@
         "size_bytes": 2138774220,
         "prepared_at": "2026-11-24T13:58:00.664873+00:00",
         "relay_source_id": "33483441"
+      },
+      "claim": {
+        "worker_id": "ca464d2170a14ec7ab044d3d06b72c23-shard-0",
+        "claimed_at": "2026-12-06T08:34:37.940857+00:00",
+        "lease_expires_at": "2026-12-06T14:34:37.940857+00:00",
+        "run_id": "47624850121"
       }
     },
     "4353": {
@@ -255539,7 +255545,7 @@
       "last_plan": {
         "source_id": "33806098",
         "display_name": "Antz 1080p CZ Dabing",
-        "planned_at": "2026-11-24T14:01:54.874018+00:00"
+        "planned_at": "2026-12-06T08:34:38.310993+00:00"
       },
       "previous_target_id": "31338213",
       "prepared": {
@@ -301117,13 +301123,6 @@
     "34030": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "15230940",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:32:25.489040+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "15230940",
           "reason": "Source detail has no authenticated download link; source_id=15230940",
@@ -301136,6 +301135,13 @@
           "reason": "Source detail has no authenticated download link; source_id=15230940",
           "permanent": false,
           "attempted_at": "2026-12-06T06:15:17.995289+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "15230940",
+          "reason": "Source detail has no authenticated download link; source_id=15230940",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:34:39.389335+00:00"
         }
       ],
       "last_plan": {
@@ -301145,7 +301151,7 @@
       },
       "source_repair_requested": {
         "source_id": "15230940",
-        "requested_at": "2026-12-06T06:15:17.995272+00:00"
+        "requested_at": "2026-12-06T08:34:39.389306+00:00"
       }
     },
     "15652": {
@@ -302707,7 +302713,7 @@
       "last_plan": {
         "source_id": "30132662",
         "display_name": "Christmas on the Farm 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:34:34.106867+00:00"
+        "planned_at": "2026-12-06T08:34:38.743625+00:00"
       },
       "source_repair_requested": {
         "source_id": "30132662",
@@ -427736,5 +427742,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:34:34.106881+00:00"
+  "updated_at": "2026-12-06T08:34:39.389344+00:00"
 }
