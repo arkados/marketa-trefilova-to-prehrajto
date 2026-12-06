@@ -18013,6 +18013,12 @@
       "source_repair_requested": {
         "source_id": "32998783",
         "requested_at": "2026-12-06T07:02:18.501807+00:00"
+      },
+      "claim": {
+        "worker_id": "0bc8f4f2bc5943b99a67bba460a699e4-shard-0",
+        "claimed_at": "2026-12-06T09:22:44.902743+00:00",
+        "lease_expires_at": "2026-12-06T15:22:44.902743+00:00",
+        "run_id": "47624850121"
       }
     },
     "640": {
@@ -263882,17 +263888,23 @@
           "attempted_at": "2026-11-24T22:53:46.803545+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "21005809",
-        "display_name": "Stalked by My Patient 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:22:38.531855+00:00"
-      },
       "previous_target_id": "31351582",
-      "prepared": {
+      "upload": {
         "target_video_id": "31351582",
+        "display_name": "Stalked by My Patient 1080p CZ Dabing",
+        "source_id": "21005809",
+        "source_url": "https://sdilej.cz/21005809/posedly-pacient-intensive.care.2018.1080p-cz-dabing.mkv",
+        "source_filename": "Posedly pacient - Intensive.Care.2018.1080p - CZ dabing.mkv",
         "size_bytes": 2620259196,
-        "prepared_at": "2026-11-24T22:50:59.067542+00:00",
-        "relay_source_id": "21005809"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.847527801990509,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/stalked-by-my-patient-1080p-cz-dabing-mkv/36f6c2755a7b46f9",
+        "uploaded_at": "2026-12-06T09:22:45.895975+00:00"
       }
     },
     "32189": {
@@ -429149,5 +429161,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:22:39.414114+00:00"
+  "updated_at": "2026-12-06T09:22:45.895999+00:00"
 }
