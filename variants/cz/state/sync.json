@@ -238279,6 +238279,12 @@
       "source_repair_requested": {
         "source_id": "24502663",
         "requested_at": "2026-12-06T09:58:02.305333+00:00"
+      },
+      "claim": {
+        "worker_id": "056db8b5008f451093bbc7e2136d19e9-shard-0",
+        "claimed_at": "2026-12-06T11:37:31.285250+00:00",
+        "lease_expires_at": "2026-12-06T17:37:31.285250+00:00",
+        "run_id": "47624850121"
       }
     },
     "11485": {
@@ -283270,17 +283276,23 @@
           "attempted_at": "2026-11-25T14:23:32.084726+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34218341",
-        "display_name": "Pitch Perfect 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:37:22.052183+00:00"
-      },
       "previous_target_id": "31372466",
-      "prepared": {
+      "upload": {
         "target_video_id": "31372466",
+        "display_name": "Pitch Perfect 2 4K CZ Dabing",
+        "source_id": "34218341",
+        "source_url": "https://sdilej.cz/34218341/ladime-2-2015-hudebni-komedie-anna-kendrick-hailee-steinfeld-czdab.uhdr.mkv",
+        "source_filename": "Ladíme 2 (2015) hudební-komedie Anna Kendrick, Hailee Steinfeld CZdab.UHDR.mkv",
         "size_bytes": 5622660345,
-        "prepared_at": "2026-11-25T14:17:59.082006+00:00",
-        "relay_source_id": "34218341"
+        "width": 3840,
+        "height": 2076,
+        "audio_language": "cs",
+        "language_probability": 0.9582498073577881,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/pitch-perfect-2-4k-cz-dabing-mkv/c277a83623fd97b1",
+        "uploaded_at": "2026-12-06T11:37:31.875944+00:00"
       }
     },
     "4817": {
@@ -432608,5 +432620,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:37:26.300888+00:00"
+  "updated_at": "2026-12-06T11:37:31.875967+00:00"
 }
