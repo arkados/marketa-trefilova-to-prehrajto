@@ -326372,13 +326372,6 @@
     "6115": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34358053",
-          "reason": "Source detail has no authenticated download link; source_id=34358053",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:06:18.615588+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "34358053",
@@ -326391,16 +326384,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34358053",
           "permanent": false,
           "attempted_at": "2026-12-06T00:08:04.886361+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34358053",
+          "reason": "Source detail has no authenticated download link; source_id=34358053",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:27:07.781529+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34358053",
         "display_name": "Transporter 3 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:26:50.754960+00:00"
+        "planned_at": "2026-12-06T06:27:04.596840+00:00"
       },
       "source_repair_requested": {
         "source_id": "34358053",
-        "requested_at": "2026-12-06T00:08:04.886343+00:00"
+        "requested_at": "2026-12-06T06:27:07.781513+00:00"
       }
     },
     "11816": {
@@ -327439,11 +327439,17 @@
       "last_plan": {
         "source_id": "32097343",
         "display_name": "Thor: Love and Thunder 4K CZ Dabing",
-        "planned_at": "2026-12-06T00:08:20.910950+00:00"
+        "planned_at": "2026-12-06T06:27:04.985012+00:00"
       },
       "source_repair_requested": {
         "source_id": "32097343",
         "requested_at": "2026-12-06T00:08:23.300458+00:00"
+      },
+      "claim": {
+        "worker_id": "68564d714a624717a57efe9f96f5b5ea-shard-0",
+        "claimed_at": "2026-12-06T06:27:06.678305+00:00",
+        "lease_expires_at": "2026-12-06T12:27:06.678305+00:00",
+        "run_id": "47594454560"
       }
     },
     "27349": {
@@ -328079,7 +328085,7 @@
       "last_plan": {
         "source_id": "30812558",
         "display_name": "Little Siberia (Pikku Siperia) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T00:08:40.980506+00:00"
+        "planned_at": "2026-12-06T06:27:05.343371+00:00"
       },
       "source_repair_requested": {
         "source_id": "30812558",
@@ -425529,7 +425535,7 @@
       "last_plan": {
         "source_id": "34660036",
         "display_name": "A Time for Bravery (La hora de los valientes) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T04:31:28.922765+00:00"
+        "planned_at": "2026-12-06T06:27:04.067522+00:00"
       },
       "previous_target_id": "31320373",
       "prepared": {
@@ -425640,5 +425646,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:26:59.539494+00:00"
+  "updated_at": "2026-12-06T06:27:07.781534+00:00"
 }
