@@ -244596,6 +244596,14 @@
           "target_video_id": "31321422",
           "permanent": false,
           "attempted_at": "2026-11-24T05:14:50.262028+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34883252",
+          "target_video_id": "31321422",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:33:22.299443+00:00"
         }
       ],
       "last_plan": {
@@ -244603,13 +244611,7 @@
         "display_name": "Rescue Under Fire (Zona hostil) 1080p CZ Dabing",
         "planned_at": "2026-12-06T06:33:06.642768+00:00"
       },
-      "previous_target_id": "31321422",
-      "prepared": {
-        "target_video_id": "31321422",
-        "size_bytes": 4126776119,
-        "prepared_at": "2026-11-24T05:08:31.493052+00:00",
-        "relay_source_id": "34883252"
-      }
+      "previous_target_id": "31321422"
     },
     "4054": {
       "attempts": []
@@ -244650,7 +244652,7 @@
       "last_plan": {
         "source_id": "30310867",
         "display_name": "Wild Chicks in Love SD CZ Dabing",
-        "planned_at": "2026-11-24T05:14:58.271497+00:00"
+        "planned_at": "2026-12-06T06:33:18.980537+00:00"
       },
       "previous_target_id": "31321650",
       "prepared": {
@@ -244658,6 +244660,12 @@
         "size_bytes": 945063212,
         "prepared_at": "2026-11-24T05:15:02.699889+00:00",
         "relay_source_id": "30310867"
+      },
+      "claim": {
+        "worker_id": "e5808667f8154906bedd642a7a690d29-shard-0",
+        "claimed_at": "2026-12-06T06:33:21.606737+00:00",
+        "lease_expires_at": "2026-12-06T12:33:21.606737+00:00",
+        "run_id": "47594454560"
       }
     },
     "16255": {
@@ -352038,11 +352046,17 @@
       "last_plan": {
         "source_id": "31322148",
         "display_name": "Final Destination 3 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:33:07.330371+00:00"
+        "planned_at": "2026-12-06T06:33:19.670161+00:00"
       },
       "source_repair_requested": {
         "source_id": "31322148",
         "requested_at": "2026-12-06T00:40:23.083285+00:00"
+      },
+      "claim": {
+        "worker_id": "9145378148604de98fa8bcf5a002d20c-shard-0",
+        "claimed_at": "2026-12-06T06:33:21.087797+00:00",
+        "lease_expires_at": "2026-12-06T12:33:21.087797+00:00",
+        "run_id": "47594454560"
       }
     },
     "14307": {
@@ -352844,7 +352858,7 @@
       "last_plan": {
         "source_id": "33823080",
         "display_name": "The Ray (Run & Gun) 720p CZ Dabing",
-        "planned_at": "2026-12-06T00:43:18.299639+00:00"
+        "planned_at": "2026-12-06T06:33:20.183584+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823080",
@@ -425749,5 +425763,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:33:11.478418+00:00"
+  "updated_at": "2026-12-06T06:33:22.299461+00:00"
 }
