@@ -328055,13 +328055,6 @@
     "8636": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "30812558",
-          "reason": "Source detail has no authenticated download link; source_id=30812558",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:08:14.619357+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "30812558",
@@ -328074,16 +328067,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30812558",
           "permanent": false,
           "attempted_at": "2026-12-06T00:08:43.316996+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30812558",
+          "reason": "Source detail has no authenticated download link; source_id=30812558",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:27:22.321441+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30812558",
         "display_name": "Little Siberia (Pikku Siperia) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:27:05.343371+00:00"
+        "planned_at": "2026-12-06T06:27:19.364694+00:00"
       },
       "source_repair_requested": {
         "source_id": "30812558",
-        "requested_at": "2026-12-06T00:08:43.316979+00:00"
+        "requested_at": "2026-12-06T06:27:22.321423+00:00"
       }
     },
     "20435": {
@@ -328284,11 +328284,17 @@
       "last_plan": {
         "source_id": "30167353",
         "display_name": "Earthquake 1080p CZ Dabing",
-        "planned_at": "2026-12-06T00:10:35.427535+00:00"
+        "planned_at": "2026-12-06T06:27:19.736815+00:00"
       },
       "source_repair_requested": {
         "source_id": "30167353",
         "requested_at": "2026-12-06T00:10:38.483897+00:00"
+      },
+      "claim": {
+        "worker_id": "43f4f5cbe58843f9814eb0f31a2af682-shard-0",
+        "claimed_at": "2026-12-06T06:27:21.415984+00:00",
+        "lease_expires_at": "2026-12-06T12:27:21.415984+00:00",
+        "run_id": "47594454560"
       }
     },
     "33904": {
@@ -330123,7 +330129,7 @@
       "last_plan": {
         "source_id": "32838288",
         "display_name": "A Big Bold Beautiful Journey 4K CZ Dabing",
-        "planned_at": "2026-12-06T00:11:00.380216+00:00"
+        "planned_at": "2026-12-06T06:27:20.103851+00:00"
       },
       "source_repair_requested": {
         "source_id": "32838288",
@@ -425529,7 +425535,7 @@
       "last_plan": {
         "source_id": "34660036",
         "display_name": "A Time for Bravery (La hora de los valientes) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:27:04.067522+00:00"
+        "planned_at": "2026-12-06T06:27:18.826769+00:00"
       },
       "previous_target_id": "31320373",
       "prepared": {
@@ -425640,5 +425646,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:27:11.514287+00:00"
+  "updated_at": "2026-12-06T06:27:22.321445+00:00"
 }
