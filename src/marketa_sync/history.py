@@ -6,9 +6,19 @@ from pathlib import Path
 VARIANTS = ("cz", "en", "en_plain")
 
 
-def owns_target(row):
-    return (any(row.get(k) for k in ("upload", "prepared", "previous_target_id", "claim", "allocation_intent"))
+def owns_target(row, *, include_claim=True):
+    return ((include_claim and bool(row.get("claim")))
+            or any(row.get(k) for k in ("upload", "prepared", "previous_target_id", "allocation_intent"))
             or any(a.get("target_video_id") for a in row.get("attempts", ())))
+
+
+def target_source_ids(row):
+    """Read current and historical source bindings from an owned target row."""
+    plan = row.get("last_plan") or {}
+    ids = [(row.get("upload") or {}).get("source_id"), (row.get("prepared") or {}).get("relay_source_id"),
+           plan.get("source_id"), (plan.get("selected") or {}).get("source_id")]
+    ids.extend(a.get("source_id") for a in row.get("attempts", ()) if a.get("target_video_id"))
+    return {str(source_id) for source_id in ids if source_id}
 
 
 def source_owners(pipelines, histories):
@@ -18,12 +28,9 @@ def source_owners(pipelines, histories):
         for film_id, source_id in pipeline.selected_sources.source_ids().items():
             owners[source_id].add((lane, film_id))
         for film_id, row in histories[lane].items():
-            upload_id = (row.get("upload") or {}).get("source_id")
-            prepared_id = (row.get("prepared") or {}).get("relay_source_id")
-            planned_id = (row.get("last_plan") or {}).get("source_id") if owns_target(row) else None
-            for source_id in (upload_id, prepared_id, planned_id):
-                if source_id:
-                    owners[str(source_id)].add((lane, int(film_id)))
+            if owns_target(row):
+                for source_id in target_source_ids(row):
+                    owners[source_id].add((lane, int(film_id)))
     return owners
 
 

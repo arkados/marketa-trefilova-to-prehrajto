@@ -71,7 +71,7 @@ def seed_source(root, variant, film_id, source):
 
 def test_same_film_uploads_independently_by_variant(tmp_path):
     cz, film=seed_source(tmp_path,"cz",1,candidate(language="cs"))
-    en,_=seed_source(tmp_path,"en",1,candidate(subtitles=True))
+    en,_=seed_source(tmp_path,"en",1,candidate("456", subtitles=True))
     assert [v for v,_ in ordered_plans({"cz":cz,"en":en},[film],10)] == ["cz","en"]
     cz.state.record_success(1,{"target_video_id":"777"})
     assert [v for v,_ in ordered_plans({"cz":cz,"en":en},[film],10)] == ["en"]
@@ -588,7 +588,7 @@ def test_existing_verified_english_source_remains_uploadable_after_policy_upgrad
 
 def test_both_variants_can_transfer_concurrently_with_private_sessions(tmp_path, monkeypatch):
     cz, film = seed_source(tmp_path, "cz", 1, candidate(language="cs"))
-    en, _ = seed_source(tmp_path, "en", 1, candidate(subtitles=True))
+    en, _ = seed_source(tmp_path, "en", 1, candidate("456", subtitles=True))
     barrier = threading.Barrier(2)
     sessions = []
     lock = threading.Lock()

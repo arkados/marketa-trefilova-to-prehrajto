@@ -127,6 +127,7 @@ class SyncPipeline:
         *,
         max_scan: int | None = None,
         verified_only: bool = False,
+        excluded_sources: set[str] | None = None,
     ) -> list[dict]:
         if limit < 1:
             raise ValueError("Limit must be positive")
@@ -164,6 +165,8 @@ class SyncPipeline:
                 ):
                     continue
             cached = self.selected_sources.candidate(film.cr_film_id)
+            if cached and excluded_sources is not None and str(cached.source_id) in excluded_sources:
+                continue
             if self.state.deferred(
                 film.cr_film_id,
                 source_id=cached.source_id if cached is not None else None,
@@ -220,6 +223,8 @@ class SyncPipeline:
                 self._record_verified_source(film, selected, row["display_name"])
                 self.state.persist_external("source")
             plan.append(row)
+            if excluded_sources is not None:
+                excluded_sources.add(str(selected.source_id))
             self.state.record_plan(film.cr_film_id, row)
             if len(plan) >= limit:
                 break

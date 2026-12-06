@@ -35,6 +35,16 @@ def test_existing_target_can_still_reconcile_despite_duplicate_pending_manifest(
     assert [(lane, row["film"]["cr_film_id"]) for lane, row in planned] == [("cz", 1)]
 
 
+def test_aliases_in_one_variant_leave_room_for_the_next_distinct_source(tmp_path):
+    pipeline, film = seed_source(tmp_path, "cz", 1, candidate("123", language="cs"))
+    alias, other = (replace(film, cr_film_id=n, priority_rank=n) for n in (2, 3))
+    pipeline.name_builder = lambda film, _: f"Film {film.cr_film_id}"
+    pipeline._record_verified_source(alias, candidate("123", language="cs"), "Alias")
+    pipeline._record_verified_source(other, candidate("456", language="cs"), "Other")
+    planned = ordered_plans({"cz": pipeline}, [film, alias, other], 2)
+    assert [row["selected"]["source_id"] for _, row in planned] == ["123", "456"]
+
+
 def test_parallel_refill_keeps_a_source_reserved_while_an_alias_arrives(tmp_path, monkeypatch):
     cz, first = seed_source(tmp_path, "cz", 1, candidate("123", language="cs"))
     en, alias = seed_source(tmp_path, "en", 2, candidate("123", subtitles=True))
