@@ -11,6 +11,9 @@ on:
       limit:
         type: number
         default: 2
+      prepare_minutes:
+        type: number
+        default: 210
       workers:
         type: number
         default: 3
@@ -47,6 +50,7 @@ jobs:
     env:
       MODE: ${{ inputs.mode }}
       BATCH_LIMIT: ${{ inputs.limit }}
+      PREPARE_MINUTES: ${{ inputs.prepare_minutes || 210 }}
       UPLOAD_WORKERS: ${{ inputs.workers || '3' }}
       HF_HOME: /tmp/huggingface
       WHISPER_CPU_THREADS: "2"
@@ -97,7 +101,7 @@ jobs:
         env:
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
-        run: marketa-sync prepare --limit "$BATCH_LIMIT" --runtime-minutes 210 --persist-git-state
+        run: marketa-sync prepare --limit "$BATCH_LIMIT" --runtime-minutes "$PREPARE_MINUTES" --persist-git-state
       - name: Transfer variants with parallel workers
         if: env.MODE == 'upload'
         env:

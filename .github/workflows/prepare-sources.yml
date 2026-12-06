@@ -2,6 +2,10 @@ name: prepare-sources
 on:
   workflow_dispatch:
     inputs:
+      runtime_minutes:
+        description: Minutes to search before the next preparation run
+        type: number
+        default: 210
       automatic:
         description: Continue time-limited source discovery
         type: boolean
@@ -17,6 +21,7 @@ jobs:
     with:
       mode: prepare
       limit: 0
+      prepare_minutes: ${{ github.event_name == 'workflow_dispatch' && inputs.runtime_minutes || 210 }}
     secrets: inherit
   resume:
     needs: prepare

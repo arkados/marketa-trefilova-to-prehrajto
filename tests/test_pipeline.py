@@ -519,7 +519,7 @@ def test_continuous_queue_rotates_retries_behind_unvisited_films(tmp_path) -> No
     assert [film.cr_film_id for film in films] == [1, 2, 3, 4]
 
 
-def test_execute_distributes_rows_across_four_session_shards(
+def test_concurrent_transfers_use_all_six_session_pairs(
     tmp_path, monkeypatch
 ) -> None:
     state = StateStore(tmp_path / "state.json")
@@ -560,10 +560,12 @@ def test_execute_distributes_rows_across_four_session_shards(
         )
 
     used_sources = []
+    transfers_started = threading.Barrier(6)
 
     def fake_relay(
         _target, source, candidate, _name, _description, *, on_prepared, **_options
     ):
+        transfers_started.wait(timeout=15)
         used_sources.append(source)
         on_prepared(candidate.source_id, 100)
         return UploadResult(candidate.source_id, 100, 100)

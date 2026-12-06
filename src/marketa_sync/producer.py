@@ -1,12 +1,19 @@
 """Discover three independent film variants using only this project's catalog."""
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor
+from copy import copy
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import threading
 from datetime import datetime, timedelta, timezone
 import json
 import time
 
 from .catalog import EnglishTitles
-from .discovery import EnglishProvider, discover_for_lanes, display_name
+from .discovery import EnglishProvider, search_for_lanes, verify_for_lanes, display_name
 from .history import VARIANTS, owns_target, source_owners
 from .media.language import WhisperLanguageDetector
+from .media.models import Candidate
 from .media.sdilej import DiscoveryThrottle
 from .media.subtitle_backfill import atomic_write
 
@@ -60,36 +67,40 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                       for v in VARIANTS)
         return covered, progress.get(key, {}).get("checked_at", ""), film.priority_rank or 10**9
 
-    def publish_progress():
-        atomic_write(progress_path, json.dumps(progress, sort_keys=True) + "\n")
-        if persist:
-            persist(progress_path, "flush")
+    checkpoint_lock = threading.RLock()
+    # Search and verification own their deadlines. Both use the same throttled
+    # _get, whose lock also serializes all access to the authenticated session.
+    searchers = {kind: copy(provider) for kind, provider in providers.items()}
+    for provider in providers.values():
+        provider.checkpoint_lock = checkpoint_lock
 
-    attempted = 0
-    for film in sorted(films, key=priority):
-        if (limit and attempted >= limit) or clock() >= deadline:
-            break
-        key = str(film.cr_film_id)
-        if progress.get(key, {}).get("retry_after", "") > datetime.now(timezone.utc).isoformat():
-            continue
+    def publish_progress():
+        nonlocal pending, last_checkpoint
+        with checkpoint_lock:
+            atomic_write(progress_path, json.dumps(progress, sort_keys=True) + "\n")
+            if persist:
+                persist(progress_path, "flush")
+        pending = 0
+        last_checkpoint = clock()
+
+    def refresh_histories():
+        nonlocal histories, known_ids, next_refresh
         if persist and clock() >= next_refresh:
             histories = upload_histories(root, persist)
             known_ids = set(source_owners(pipelines, histories))
             next_refresh = clock() + 120
-        wanted = []
-        for lane, pipeline in pipelines.items():
-            state = histories[lane].get(key, {})
-            if (not pipeline.selected_sources.candidate(film.cr_film_id)
-                    and not owns_target(state)):
-                wanted.append(lane)
-        if not wanted:
-            continue
-        attempted += 1
-        single_lane = "en_plain" if len(wanted) == len(VARIANTS) else None
-        selected, statuses = discover_for_lanes(film, wanted, providers, deadline,
-                                                 single_lane=single_lane, clock=clock)
+
+    def wanted_lanes(film):
+        return [v for v, pipeline in pipelines.items()
+                if not owns_target(histories[v].get(str(film.cr_film_id), {}))
+                and not pipeline.selected_sources.candidate(film.cr_film_id)]
+
+    def record_result(film, selected, statuses):
+        nonlocal pending
+        refresh_histories()
+        wanted = wanted_lanes(film)
         for lane, candidate in selected.items():
-            if candidate.source_id in known_ids:
+            if lane not in wanted or candidate.source_id in known_ids:
                 statuses[lane] = "not_found"
                 continue
             pipeline = pipelines[lane]
@@ -97,17 +108,86 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
             pipeline.selected_sources.compact()
             known_ids.add(candidate.source_id)
         now = datetime.now(timezone.utc)
-        failed = any(s not in {"verified", "not_found"} for s in statuses.values())
+        key = str(film.cr_film_id)
+        failed = any(status not in {"verified", "not_found"} for status in statuses.values())
+        queued_at = progress.get(key, {}).get("verification_pending_at")
         progress[key] = {"checked_at": now.isoformat(), "variants": statuses,
                          "retry_after": (now + timedelta(hours=1 if failed else 6)).isoformat()}
+        if failed and queued_at:
+            progress[key]["verification_pending_at"] = queued_at
+            if clock() >= deadline and "TimeoutError" in statuses.values():
+                progress[key]["retry_after"] = now.isoformat()
         pending += 1
-        # One commit publishes the manifest(s) and progress together. Make
-        # newly selected sources visible to the running uploader immediately.
-        if ("verified" in statuses.values() or pending >= 20 or clock() - last_checkpoint >= 120):
+        if "verified" in statuses.values() or pending >= 20 or clock() - last_checkpoint >= 120:
             publish_progress()
-            pending = 0
-            last_checkpoint = clock()
         print(f"film_discovery film={key} variants={json.dumps(statuses, sort_keys=True)}", flush=True)
+
+    def pending_since(film):
+        return progress.get(str(film.cr_film_id), {}).get("verification_pending_at", "")
+
+    now = datetime.now(timezone.utc).isoformat()
+    eligible = [f for f in films if progress.get(str(f.cr_film_id), {}).get("retry_after", "") <= now]
+    waiting = deque(sorted((f for f in eligible if pending_since(f)), key=pending_since))
+    fresh = deque(sorted((f for f in eligible if not pending_since(f)), key=priority))
+    attempted = 0
+    active = None
+    with TemporaryDirectory(prefix="marketa-candidates-") as directory, ThreadPoolExecutor(max_workers=1) as verifier:
+        while active or waiting or fresh:
+            if active and active[1].done():
+                film, future = active
+                record_result(film, *future.result())
+                active = None
+            if clock() >= deadline or (limit and attempted >= limit):
+                break
+            if waiting and active is None:
+                film = waiting.popleft()
+            elif fresh:
+                film = fresh.popleft()
+            elif active:
+                film, future = active
+                record_result(film, *future.result())
+                active = None
+                continue
+            else:
+                break
+            refresh_histories()
+            wanted = wanted_lanes(film)
+            if not wanted:
+                if pending_since(film):
+                    record_result(film, {}, {})
+                continue
+            key = str(film.cr_film_id)
+            spool = Path(directory) / key
+            if spool.exists():
+                candidates = [Candidate.from_dict(row) for row in json.loads(spool.read_text())]
+                spool.unlink()
+            else:
+                attempted += 1
+                single_lane = "en_plain" if len(wanted) == len(VARIANTS) else None
+                result = search_for_lanes(film, wanted, searchers["cz" if "cz" in wanted else "original"],
+                                          deadline, single_lane=single_lane, clock=clock)
+                if not result.to_verify:
+                    record_result(film, result.selected, result.statuses)
+                    continue
+                candidates = result.to_verify
+                if not pending_since(film):
+                    now = datetime.now(timezone.utc).isoformat()
+                    progress[key] = {"checked_at": now, "verification_pending_at": now}
+                    publish_progress()
+                    print(f"verification_queued film={key}", flush=True)
+            if clock() >= deadline:
+                break
+            if active is None:
+                future = verifier.submit(verify_for_lanes, film, wanted, providers, candidates, deadline, clock=clock)
+                active = (film, future)
+            else:
+                # The durable queue contains IDs only. Reuse this complete
+                # search within the run without keeping all matches in RAM.
+                spool.write_text(json.dumps([c.to_dict() for c in candidates]))
+                waiting.append(film)
+        if active:
+            film, future = active
+            record_result(film, *future.result())
     if pending:
         publish_progress()
     return attempted
