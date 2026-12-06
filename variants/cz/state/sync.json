@@ -330099,13 +330099,6 @@
     "6134": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "32838288",
-          "reason": "Source detail has no authenticated download link; source_id=32838288",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:09:15.301181+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "32838288",
@@ -330118,16 +330111,23 @@
           "reason": "Source detail has no authenticated download link; source_id=32838288",
           "permanent": false,
           "attempted_at": "2026-12-06T00:11:03.370660+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32838288",
+          "reason": "Source detail has no authenticated download link; source_id=32838288",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:27:33.668795+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32838288",
         "display_name": "A Big Bold Beautiful Journey 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:27:20.103851+00:00"
+        "planned_at": "2026-12-06T06:27:30.912716+00:00"
       },
       "source_repair_requested": {
         "source_id": "32838288",
-        "requested_at": "2026-12-06T00:11:03.370643+00:00"
+        "requested_at": "2026-12-06T06:27:33.668779+00:00"
       }
     },
     "6189": {
@@ -330429,7 +330429,7 @@
       "last_plan": {
         "source_id": "34041523",
         "display_name": "Queen Sized SD CZ Dabing",
-        "planned_at": "2026-12-06T00:12:13.125253+00:00"
+        "planned_at": "2026-12-06T06:27:31.284025+00:00"
       },
       "source_repair_requested": {
         "source_id": "34041523",
@@ -425529,7 +425529,7 @@
       "last_plan": {
         "source_id": "34660036",
         "display_name": "A Time for Bravery (La hora de los valientes) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:27:18.826769+00:00"
+        "planned_at": "2026-12-06T06:27:30.328460+00:00"
       },
       "previous_target_id": "31320373",
       "prepared": {
@@ -425537,6 +425537,12 @@
         "size_bytes": 2411194852,
         "prepared_at": "2026-11-24T04:31:37.111859+00:00",
         "relay_source_id": "34660036"
+      },
+      "claim": {
+        "worker_id": "87952af0e3df4b6193d6348efecb30ce-shard-0",
+        "claimed_at": "2026-12-06T06:27:32.500727+00:00",
+        "lease_expires_at": "2026-12-06T12:27:32.500727+00:00",
+        "run_id": "47594454560"
       }
     },
     "7897": {
@@ -425640,5 +425646,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:27:25.984641+00:00"
+  "updated_at": "2026-12-06T06:27:33.668800+00:00"
 }
