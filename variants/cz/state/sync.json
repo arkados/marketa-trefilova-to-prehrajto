@@ -246550,6 +246550,12 @@
         "size_bytes": 1196824837,
         "prepared_at": "2026-11-24T06:49:09.104688+00:00",
         "relay_source_id": "26987256"
+      },
+      "claim": {
+        "worker_id": "d3cdf08b31a64d338909b654c952b44b-shard-0",
+        "claimed_at": "2026-12-06T06:47:26.980348+00:00",
+        "lease_expires_at": "2026-12-06T12:47:26.980348+00:00",
+        "run_id": "47594454560"
       }
     },
     "14326": {
@@ -246594,17 +246600,23 @@
           "attempted_at": "2026-11-24T06:51:36.364690+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34713434",
-        "display_name": "Black Dawn (1997) SD CZ Dabing",
-        "planned_at": "2026-11-24T06:50:20.835793+00:00"
-      },
       "previous_target_id": "31324782",
-      "prepared": {
+      "upload": {
         "target_video_id": "31324782",
+        "display_name": "Black Dawn (1997) SD CZ Dabing",
+        "source_id": "34713434",
+        "source_url": "https://sdilej.cz/34713434/temny-usvit-1997-cz-dabing.mp4",
+        "source_filename": "Temný úsvit (1997) CZ Dabing.mp4",
         "size_bytes": 1056443062,
-        "prepared_at": "2026-11-24T06:50:26.216069+00:00",
-        "relay_source_id": "34713434"
+        "width": 720,
+        "height": 394,
+        "audio_language": "cs",
+        "language_probability": 0.9630768299102783,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/black-dawn-1997-sd-cz-dabing-mp4/64087051ef7dae50",
+        "uploaded_at": "2026-12-06T06:47:31.340685+00:00"
       }
     },
     "31277": {
@@ -390193,11 +390205,17 @@
       "last_plan": {
         "source_id": "31913822",
         "display_name": "The Day the Earth Stood Still (2008) 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:47:18.959408+00:00"
+        "planned_at": "2026-12-06T06:47:28.044398+00:00"
       },
       "source_repair_requested": {
         "source_id": "31913822",
         "requested_at": "2026-12-06T01:20:24.407068+00:00"
+      },
+      "claim": {
+        "worker_id": "5f342b3edba74185b223eef89bbbb82e-shard-0",
+        "claimed_at": "2026-12-06T06:47:29.604020+00:00",
+        "lease_expires_at": "2026-12-06T12:47:29.604020+00:00",
+        "run_id": "47594454560"
       }
     },
     "12640": {
@@ -390305,7 +390323,7 @@
       "last_plan": {
         "source_id": "33793443",
         "display_name": "Annabelle 4K CZ Dabing",
-        "planned_at": "2026-12-06T01:20:39.582906+00:00"
+        "planned_at": "2026-12-06T06:47:28.407640+00:00"
       },
       "source_repair_requested": {
         "source_id": "33793443",
@@ -426097,5 +426115,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:47:22.647505+00:00"
+  "updated_at": "2026-12-06T06:47:31.340701+00:00"
 }
