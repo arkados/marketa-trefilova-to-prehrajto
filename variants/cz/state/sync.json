@@ -9892,6 +9892,12 @@
       "source_repair_requested": {
         "source_id": "34836329",
         "requested_at": "2026-12-06T06:57:37.158397+00:00"
+      },
+      "claim": {
+        "worker_id": "a0814df0aab24353890cf24d40f377c1-shard-0",
+        "claimed_at": "2026-12-06T09:17:24.325646+00:00",
+        "lease_expires_at": "2026-12-06T15:17:24.325646+00:00",
+        "run_id": "47624850121"
       }
     },
     "356": {
@@ -262798,17 +262804,23 @@
           "attempted_at": "2026-11-24T22:11:53.628064+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32528443",
-        "display_name": "The Girl in the Park 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:17:19.671423+00:00"
-      },
       "previous_target_id": "31350489",
-      "prepared": {
+      "upload": {
         "target_video_id": "31350489",
+        "display_name": "The Girl in the Park 1080p CZ Dabing",
+        "source_id": "32528443",
+        "source_url": "https://sdilej.cz/32528443/divka-v-parku-2007-fhd-cz-en.mkv",
+        "source_filename": "Dívka v parku (2007) FHD cz en.mkv",
         "size_bytes": 2582696256,
-        "prepared_at": "2026-11-24T22:09:41.597294+00:00",
-        "relay_source_id": "32528443"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.9853339195251465,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-girl-in-the-park-1080p-cz-dabing-mkv/03d9705221410077",
+        "uploaded_at": "2026-12-06T09:17:26.027448+00:00"
       }
     },
     "25964": {
@@ -262856,7 +262868,7 @@
       "last_plan": {
         "source_id": "3023461",
         "display_name": "Barbie in the Nutcracker SD CZ Dabing",
-        "planned_at": "2026-11-24T22:11:27.872025+00:00"
+        "planned_at": "2026-12-06T09:17:25.295066+00:00"
       },
       "previous_target_id": "31350538",
       "prepared": {
@@ -423924,7 +423936,7 @@
       "last_plan": {
         "source_id": "34063786",
         "display_name": "Basic Instinct 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T09:17:20.088860+00:00"
+        "planned_at": "2026-12-06T09:17:25.709897+00:00"
       },
       "source_repair_requested": {
         "source_id": "34063786",
@@ -428973,5 +428985,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:17:20.361842+00:00"
+  "updated_at": "2026-12-06T09:17:26.027479+00:00"
 }
