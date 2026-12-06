@@ -214841,6 +214841,12 @@
       "source_repair_requested": {
         "source_id": "31950649",
         "requested_at": "2026-12-06T04:20:48.792351+00:00"
+      },
+      "claim": {
+        "worker_id": "174fb832721944879d9dfc5f404bd318-shard-0",
+        "claimed_at": "2026-12-06T08:08:50.659945+00:00",
+        "lease_expires_at": "2026-12-06T14:08:50.659945+00:00",
+        "run_id": "47624850121"
       }
     },
     "7557": {
@@ -251746,17 +251752,23 @@
           "attempted_at": "2026-11-24T10:17:47.439168+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "11703193",
-        "display_name": "Executive Decision 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:08:46.239248+00:00"
-      },
       "previous_target_id": "31331019",
-      "prepared": {
+      "upload": {
         "target_video_id": "31331019",
+        "display_name": "Executive Decision 1080p CZ Dabing",
+        "source_id": "11703193",
+        "source_url": "https://sdilej.cz/11703193/boeing-747-v-ohrozeni-executive-decision-1996-cz-dab-tit-1080p-bluray-1.mkv",
+        "source_filename": "Boeing 747 v ohrožení ( Executive Decision 1996 ) CZ dab + tit 1080p BluRay 1.mkv",
         "size_bytes": 2935518769,
-        "prepared_at": "2026-11-24T10:14:40.099003+00:00",
-        "relay_source_id": "11703193"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.992263674736023,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/executive-decision-1080p-cz-dabing-mkv/b088640161943b89",
+        "uploaded_at": "2026-12-06T08:08:51.291300+00:00"
       }
     },
     "36991": {
@@ -251830,7 +251842,7 @@
       "last_plan": {
         "source_id": "22922226",
         "display_name": "Diorama 1080p CZ Dabing",
-        "planned_at": "2026-11-24T10:17:43.152339+00:00"
+        "planned_at": "2026-12-06T08:08:51.007861+00:00"
       },
       "previous_target_id": "31331092",
       "prepared": {
@@ -427066,5 +427078,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:08:46.897912+00:00"
+  "updated_at": "2026-12-06T08:08:51.291319+00:00"
 }
