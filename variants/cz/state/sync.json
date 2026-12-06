@@ -16613,13 +16613,6 @@
           "source_id": "34040803",
           "reason": "Source detail has no authenticated download link; source_id=34040803",
           "permanent": false,
-          "attempted_at": "2026-12-05T21:42:56.458789+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040803",
-          "reason": "Source detail has no authenticated download link; source_id=34040803",
-          "permanent": false,
           "attempted_at": "2026-12-06T02:20:47.588127+00:00"
         },
         {
@@ -16628,6 +16621,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34040803",
           "permanent": false,
           "attempted_at": "2026-12-06T07:01:28.840145+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040803",
+          "reason": "Source detail has no authenticated download link; source_id=34040803",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:21:51.145763+00:00"
         }
       ],
       "last_plan": {
@@ -16637,7 +16637,7 @@
       },
       "source_repair_requested": {
         "source_id": "34040803",
-        "requested_at": "2026-12-06T07:01:28.840128+00:00"
+        "requested_at": "2026-12-06T09:21:51.145734+00:00"
       }
     },
     "32655": {
@@ -263557,6 +263557,12 @@
         "size_bytes": 4107978234,
         "prepared_at": "2026-11-24T22:39:51.261850+00:00",
         "relay_source_id": "31192607"
+      },
+      "claim": {
+        "worker_id": "0a17b165aef14b16a2ee7a3ceef28931-shard-0",
+        "claimed_at": "2026-12-06T09:21:50.087017+00:00",
+        "lease_expires_at": "2026-12-06T15:21:50.087017+00:00",
+        "run_id": "47624850121"
       }
     },
     "13731": {
@@ -263786,7 +263792,7 @@
       "last_plan": {
         "source_id": "34714096",
         "display_name": "Bloodfist V: Human Target 720p CZ Dabing",
-        "planned_at": "2026-11-24T22:46:31.640465+00:00"
+        "planned_at": "2026-12-06T09:21:50.441654+00:00"
       },
       "previous_target_id": "31351419",
       "prepared": {
@@ -426812,7 +426818,7 @@
       "last_plan": {
         "source_id": "34058888",
         "display_name": "Halloween: Resurrection 4K CZ Dabing",
-        "planned_at": "2026-12-06T09:21:45.935778+00:00"
+        "planned_at": "2026-12-06T09:21:50.843793+00:00"
       },
       "source_repair_requested": {
         "source_id": "34058888",
@@ -429125,5 +429131,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:21:46.195504+00:00"
+  "updated_at": "2026-12-06T09:21:51.145771+00:00"
 }
