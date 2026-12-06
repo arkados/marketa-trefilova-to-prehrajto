@@ -229314,13 +229314,6 @@
     "3893": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33639853",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:58:54.709317+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33639853",
           "reason": "Source detail has no authenticated download link; source_id=33639853",
@@ -229333,6 +229326,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33639853",
           "permanent": false,
           "attempted_at": "2026-12-06T04:32:14.229556+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33639853",
+          "reason": "Source detail has no authenticated download link; source_id=33639853",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:15:04.965887+00:00"
         }
       ],
       "last_plan": {
@@ -229342,7 +229342,7 @@
       },
       "source_repair_requested": {
         "source_id": "33639853",
-        "requested_at": "2026-12-06T04:32:14.229539+00:00"
+        "requested_at": "2026-12-06T08:15:04.965855+00:00"
       }
     },
     "3853": {
@@ -229603,7 +229603,7 @@
       "last_plan": {
         "source_id": "31763917",
         "display_name": "Glass 4K CZ Dabing",
-        "planned_at": "2026-12-06T08:14:59.230457+00:00"
+        "planned_at": "2026-12-06T08:15:04.579967+00:00"
       },
       "source_repair_requested": {
         "source_id": "31763917",
@@ -252909,6 +252909,12 @@
         "size_bytes": 2060064465,
         "prepared_at": "2026-11-24T11:19:14.526480+00:00",
         "relay_source_id": "32263769"
+      },
+      "claim": {
+        "worker_id": "5aa2293da5904734b3459b3c93b78012-shard-0",
+        "claimed_at": "2026-12-06T08:15:03.806913+00:00",
+        "lease_expires_at": "2026-12-06T14:15:03.806913+00:00",
+        "run_id": "47624850121"
       }
     },
     "33273": {
@@ -252976,7 +252982,7 @@
       "last_plan": {
         "source_id": "34700574",
         "display_name": "Cannon for Cordoba SD CZ Dabing",
-        "planned_at": "2026-11-24T11:21:45.417787+00:00"
+        "planned_at": "2026-12-06T08:15:04.170081+00:00"
       },
       "previous_target_id": "31332925",
       "prepared": {
@@ -427273,5 +427279,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:14:59.532014+00:00"
+  "updated_at": "2026-12-06T08:15:04.965896+00:00"
 }
