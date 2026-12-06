@@ -229589,13 +229589,6 @@
           "source_id": "31763917",
           "reason": "Source detail has no authenticated download link; source_id=31763917",
           "permanent": false,
-          "attempted_at": "2026-12-06T04:32:52.743902+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31763917",
-          "reason": "Source detail has no authenticated download link; source_id=31763917",
-          "permanent": false,
           "attempted_at": "2026-12-06T08:15:25.041969+00:00"
         },
         {
@@ -229604,16 +229597,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31763917",
           "permanent": false,
           "attempted_at": "2026-12-06T09:56:34.162397+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31763917",
+          "reason": "Source detail has no authenticated download link; source_id=31763917",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:33:49.710638+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31763917",
         "display_name": "Glass 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:33:35.744479+00:00"
+        "planned_at": "2026-12-06T11:33:47.259162+00:00"
       },
       "source_repair_requested": {
         "source_id": "31763917",
-        "requested_at": "2026-12-06T09:56:34.162387+00:00"
+        "requested_at": "2026-12-06T11:33:49.710620+00:00"
       }
     },
     "3993": {
@@ -229730,7 +229730,7 @@
       "last_plan": {
         "source_id": "33821092",
         "display_name": "The Bourne Legacy 4K CZ Dabing",
-        "planned_at": "2026-12-06T09:56:32.322531+00:00"
+        "planned_at": "2026-12-06T11:33:47.686315+00:00"
       },
       "source_repair_requested": {
         "source_id": "33821092",
@@ -282684,7 +282684,7 @@
       "last_plan": {
         "source_id": "28759496",
         "display_name": "Accepted 1080p CZ Dabing",
-        "planned_at": "2026-11-25T13:46:24.468838+00:00"
+        "planned_at": "2026-12-06T11:33:46.815175+00:00"
       },
       "previous_target_id": "31371882",
       "prepared": {
@@ -282692,6 +282692,12 @@
         "size_bytes": 1755572369,
         "prepared_at": "2026-11-25T13:46:41.213567+00:00",
         "relay_source_id": "28759496"
+      },
+      "claim": {
+        "worker_id": "8b700383676d48448eca39370c291db2-shard-0",
+        "claimed_at": "2026-12-06T11:33:49.043193+00:00",
+        "lease_expires_at": "2026-12-06T17:33:49.043193+00:00",
+        "run_id": "47624850121"
       }
     },
     "30664": {
@@ -432508,5 +432514,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:33:43.373622+00:00"
+  "updated_at": "2026-12-06T11:33:49.710643+00:00"
 }
