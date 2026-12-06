@@ -266751,6 +266751,12 @@
       "source_repair_requested": {
         "source_id": "33853167",
         "requested_at": "2026-12-06T08:24:16.994525+00:00"
+      },
+      "claim": {
+        "worker_id": "9ab94836114b4959a24d386b82a53123-shard-0",
+        "claimed_at": "2026-12-06T10:02:29.961319+00:00",
+        "lease_expires_at": "2026-12-06T16:02:29.961319+00:00",
+        "run_id": "47624850121"
       }
     },
     "26285": {
@@ -269402,17 +269408,23 @@
           "attempted_at": "2026-11-25T03:12:57.576902+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34527799",
-        "display_name": "Aces Go Places 3 (ZuiJiaPaiDangIIIZhiNuHuangMiLing) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T10:02:25.405494+00:00"
-      },
       "previous_target_id": "31357217",
-      "prepared": {
+      "upload": {
         "target_video_id": "31357217",
+        "display_name": "Aces Go Places 3 (ZuiJiaPaiDangIIIZhiNuHuangMiLing) 1080p CZ Dabing",
+        "source_id": "34527799",
+        "source_url": "https://sdilej.cz/34527799/blazniva-mise-3-samuel-hui-karl-maka-sylvia-chang-1984-akcni-komedie-bdrip.-1080p.-cz-dabing.mkv",
+        "source_filename": "Bláznivá mise 3 (Samuel Hui,Karl Maka,Sylvia Chang-1984 Akční Komedie Bdrip.-1080p.) Cz dabing.mkv",
         "size_bytes": 3049621133,
-        "prepared_at": "2026-11-25T03:08:13.523058+00:00",
-        "relay_source_id": "34527799"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9877276420593262,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/aces-go-places-3-zuijiapaidangiiizhinuhuangmiling-1080p-cz-dabing-mkv/b71366b1d6ea9577",
+        "uploaded_at": "2026-12-06T10:02:30.608276+00:00"
       }
     },
     "33506": {
@@ -269431,7 +269443,7 @@
       "last_plan": {
         "source_id": "34285347",
         "display_name": "CJ7 1080p CZ Dabing",
-        "planned_at": "2026-11-25T03:08:27.678413+00:00"
+        "planned_at": "2026-12-06T10:02:30.329445+00:00"
       },
       "previous_target_id": "31357227",
       "prepared": {
@@ -430105,5 +430117,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:02:26.110522+00:00"
+  "updated_at": "2026-12-06T10:02:30.608299+00:00"
 }
