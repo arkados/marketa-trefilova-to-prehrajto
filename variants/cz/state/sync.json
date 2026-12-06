@@ -224764,6 +224764,12 @@
       "source_repair_requested": {
         "source_id": "33040464",
         "requested_at": "2026-12-06T08:12:45.653353+00:00"
+      },
+      "claim": {
+        "worker_id": "110faf20f3aa431b92f7314208385970-shard-0",
+        "claimed_at": "2026-12-06T09:55:02.308837+00:00",
+        "lease_expires_at": "2026-12-06T15:55:02.308837+00:00",
+        "run_id": "47624850121"
       }
     },
     "25569": {
@@ -225502,7 +225508,7 @@
       "last_plan": {
         "source_id": "34041222",
         "display_name": "Jackie 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:54:58.627388+00:00"
+        "planned_at": "2026-12-06T09:55:03.086779+00:00"
       },
       "source_repair_requested": {
         "source_id": "34041222",
@@ -268812,7 +268818,7 @@
       "last_plan": {
         "source_id": "18312420",
         "display_name": "The Starling 1080p CZ Dabing",
-        "planned_at": "2026-11-25T02:51:14.025240+00:00"
+        "planned_at": "2026-12-06T09:55:02.674969+00:00"
       },
       "previous_target_id": "31356927",
       "prepared": {
@@ -268838,17 +268844,23 @@
           "attempted_at": "2026-11-25T02:52:23.253183+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "27547840",
-        "display_name": "Shrek the Halls 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:54:57.965817+00:00"
-      },
       "previous_target_id": "31356928",
-      "prepared": {
+      "upload": {
         "target_video_id": "31356928",
+        "display_name": "Shrek the Halls 1080p CZ Dabing",
+        "source_id": "27547840",
+        "source_url": "https://sdilej.cz/27547840/shrek.the.halls.2007.1080p.bluray.hevc.10bit.x265-hxd.mkv",
+        "source_filename": "Shrek.the.Halls.2007.1080p.BluRay.HEVC.10bit.x265-HxD.mkv",
         "size_bytes": 855393681,
-        "prepared_at": "2026-11-25T02:51:25.622190+00:00",
-        "relay_source_id": "27547840"
+        "width": 1904,
+        "height": 1072,
+        "audio_language": "cs",
+        "language_probability": 0.973899781703949,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/shrek-the-halls-1080p-cz-dabing-mkv/1cfef7e787c3b4fe",
+        "uploaded_at": "2026-12-06T09:55:03.398292+00:00"
       }
     },
     "29299": {
@@ -429995,5 +430007,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:54:58.627399+00:00"
+  "updated_at": "2026-12-06T09:55:03.398311+00:00"
 }
