@@ -124138,6 +124138,12 @@
       "source_repair_requested": {
         "source_id": "32927099",
         "requested_at": "2026-12-06T09:38:24.412995+00:00"
+      },
+      "claim": {
+        "worker_id": "e306e2b108cb4b80aaf44a1373ea4005-shard-0",
+        "claimed_at": "2026-12-06T11:18:11.577437+00:00",
+        "lease_expires_at": "2026-12-06T17:18:11.577437+00:00",
+        "run_id": "47624850121"
       }
     },
     "3115": {
@@ -125047,7 +125053,7 @@
       "last_plan": {
         "source_id": "32857178",
         "display_name": "The Mask of Zorro 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:18:07.270866+00:00"
+        "planned_at": "2026-12-06T11:18:12.928754+00:00"
       },
       "source_repair_requested": {
         "source_id": "32857178",
@@ -280863,17 +280869,23 @@
           "attempted_at": "2026-11-25T12:35:18.365933+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32872660",
-        "display_name": "Snitch 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:18:06.246954+00:00"
-      },
       "previous_target_id": "31369755",
-      "prepared": {
+      "upload": {
         "target_video_id": "31369755",
+        "display_name": "Snitch 1080p CZ Dabing",
+        "source_id": "32872660",
+        "source_url": "https://sdilej.cz/32872660/praskac-2013-.mkv",
+        "source_filename": "Práskač (2013).mkv",
         "size_bytes": 3409648737,
-        "prepared_at": "2026-11-25T12:31:48.132136+00:00",
-        "relay_source_id": "32872660"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.8493644595146179,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/snitch-1080p-cz-dabing-mkv/93a95be5debf45d2",
+        "uploaded_at": "2026-12-06T11:18:13.245898+00:00"
       }
     },
     "16807": {
@@ -280892,7 +280904,7 @@
       "last_plan": {
         "source_id": "27944024",
         "display_name": "Be Kind Rewind SD CZ Dabing",
-        "planned_at": "2026-11-25T12:33:36.697148+00:00"
+        "planned_at": "2026-12-06T11:18:12.506902+00:00"
       },
       "previous_target_id": "31369783",
       "prepared": {
@@ -432177,5 +432189,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:18:07.270878+00:00"
+  "updated_at": "2026-12-06T11:18:13.245922+00:00"
 }
