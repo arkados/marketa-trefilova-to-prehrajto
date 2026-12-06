@@ -254370,6 +254370,12 @@
       "source_repair_requested": {
         "source_id": "34160137",
         "requested_at": "2026-12-06T09:59:18.572020+00:00"
+      },
+      "claim": {
+        "worker_id": "d04731080b2746f9bb0182a95d52ceb8-shard-0",
+        "claimed_at": "2026-12-06T11:41:00.048276+00:00",
+        "lease_expires_at": "2026-12-06T17:41:00.048276+00:00",
+        "run_id": "47624850121"
       }
     },
     "4025": {
@@ -283977,17 +283983,23 @@
           "attempted_at": "2026-11-25T14:54:24.121916+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34794314",
-        "display_name": "Death Race 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:40:51.718111+00:00"
-      },
       "previous_target_id": "31373016",
-      "prepared": {
+      "upload": {
         "target_video_id": "31373016",
+        "display_name": "Death Race 1080p CZ Dabing",
+        "source_id": "34794314",
+        "source_url": "https://sdilej.cz/34794314/rallye-smrti-1-2008-1080p-h265-aac-cz-dab.mkv",
+        "source_filename": "Rallye smrti 1 (2008) 1080p h265 AAC CZ dab.mkv",
         "size_bytes": 2271996786,
-        "prepared_at": "2026-11-25T14:52:04.405490+00:00",
-        "relay_source_id": "34794314"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.9702658653259277,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/death-race-1080p-cz-dabing-mkv/65c600b6b2534f42",
+        "uploaded_at": "2026-12-06T11:41:00.862560+00:00"
       }
     },
     "17179": {
@@ -432729,5 +432741,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:40:55.499805+00:00"
+  "updated_at": "2026-12-06T11:41:00.862582+00:00"
 }
