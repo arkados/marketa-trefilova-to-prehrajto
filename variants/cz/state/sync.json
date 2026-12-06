@@ -193037,6 +193037,12 @@
       "source_repair_requested": {
         "source_id": "34059564",
         "requested_at": "2026-12-06T03:40:34.167062+00:00"
+      },
+      "claim": {
+        "worker_id": "cfa74101793e4c36bd6d550fc0541831-shard-0",
+        "claimed_at": "2026-12-06T08:04:17.338468+00:00",
+        "lease_expires_at": "2026-12-06T14:04:17.338468+00:00",
+        "run_id": "47624850121"
       }
     },
     "3435": {
@@ -250956,17 +250962,23 @@
           "attempted_at": "2026-11-24T09:47:23.884795+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "27264639",
-        "display_name": "Communion (film) (Kommunioun) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:04:12.421476+00:00"
-      },
       "previous_target_id": "31330103",
-      "prepared": {
+      "upload": {
         "target_video_id": "31330103",
+        "display_name": "Communion (film) (Kommunioun) 1080p CZ Dabing",
+        "source_id": "27264639",
+        "source_url": "https://sdilej.cz/27264639/wolfkin-kommunioun-1080p-webrip-x264-ac3-5.1-lb-ac3-cz-2022-.mkv",
+        "source_filename": "Wolfkin Kommunioun 1080p WEBRip x264 AC3 5.1 LB AC3 CZ 2022 .mkv",
         "size_bytes": 2249257856,
-        "prepared_at": "2026-11-24T09:44:39.444102+00:00",
-        "relay_source_id": "27264639"
+        "width": 1920,
+        "height": 804,
+        "audio_language": "cs",
+        "language_probability": 0.9340685606002808,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/communion-film-kommunioun-1080p-cz-dabing-mkv/fc272a52d34a563a",
+        "uploaded_at": "2026-12-06T08:04:17.911091+00:00"
       }
     },
     "20242": {
@@ -426911,5 +426923,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:04:13.095171+00:00"
+  "updated_at": "2026-12-06T08:04:17.911114+00:00"
 }
