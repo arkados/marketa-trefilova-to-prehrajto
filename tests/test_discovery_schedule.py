@@ -113,3 +113,12 @@ esac
     assert result.returncode == returncode
     assert (calls.read_text().splitlines() if calls.exists() else []) == (
         ["workflow run prepare-sources.yml --repo fixture/movies --ref main -f automatic=true"] if dispatch else [])
+
+
+def test_dispatch_duration_decodes_event_text_for_numeric_workflow_call():
+    workflow = Path(__file__).resolve().parents[1] / ".github/workflows/prepare-sources.yml"
+    value = next(line.split("prepare_minutes:", 1)[1].strip()
+                 for line in workflow.read_text().splitlines() if line.strip().startswith("prepare_minutes:"))
+    # workflow_dispatch sends e.g. "3" as text. GitHub rejects it before starting
+    # a job if passed directly to a reusable workflow's numeric input.
+    assert value == "${{ fromJSON(github.event.inputs.runtime_minutes || '210') }}"
