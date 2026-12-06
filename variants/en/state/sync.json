@@ -10097,7 +10097,7 @@
       "last_plan": {
         "source_id": "19346570",
         "display_name": "Erin Brockovich 1080p CZ titulky",
-        "planned_at": "2026-12-06T19:45:41.927893+00:00"
+        "planned_at": "2026-12-06T19:46:49.460672+00:00"
       },
       "previous_target_id": "30715404",
       "prepared": {
@@ -10105,6 +10105,12 @@
         "size_bytes": 6200000000,
         "prepared_at": "2026-11-02T03:41:03.364348+00:00",
         "relay_source_id": "19346570"
+      },
+      "claim": {
+        "worker_id": "317ec8263f0446828e23cadfbe83c1e4-shard-0",
+        "claimed_at": "2026-12-06T19:46:49.653079+00:00",
+        "lease_expires_at": "2026-12-07T01:46:49.653079+00:00",
+        "run_id": "47670746374"
       }
     },
     "944": {
@@ -18654,13 +18660,6 @@
           "source_id": "25583722",
           "target_video_id": "30903877",
           "permanent": false,
-          "attempted_at": "2026-12-06T17:06:45.387769+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "25583722",
-          "target_video_id": "30903877",
-          "permanent": false,
           "attempted_at": "2026-12-06T17:55:12.217401+00:00"
         },
         {
@@ -18669,6 +18668,14 @@
           "target_video_id": "30903877",
           "permanent": false,
           "attempted_at": "2026-12-06T18:48:04.831982+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "25583722",
+          "target_video_id": "30903877",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-06T19:47:11.569133+00:00"
         }
       ],
       "last_plan": {
@@ -18682,12 +18689,6 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-08T01:33:25.661957+00:00",
         "relay_source_id": "25583722"
-      },
-      "claim": {
-        "worker_id": "da501e151eee4801b74eb4570591a837-shard-0",
-        "claimed_at": "2026-12-06T19:45:17.857653+00:00",
-        "lease_expires_at": "2026-12-07T01:45:17.857653+00:00",
-        "run_id": "47670746374"
       }
     },
     "1721": {
@@ -101260,5 +101261,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:45:41.927906+00:00"
+  "updated_at": "2026-12-06T19:47:11.569154+00:00"
 }
