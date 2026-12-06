@@ -197984,6 +197984,12 @@
       "source_repair_requested": {
         "source_id": "34841855",
         "requested_at": "2026-12-06T04:08:10.895011+00:00"
+      },
+      "claim": {
+        "worker_id": "5dd82f938ca14208a5478af6f0edeb8e-shard-0",
+        "claimed_at": "2026-12-06T08:05:41.329075+00:00",
+        "lease_expires_at": "2026-12-06T14:05:41.329075+00:00",
+        "run_id": "47624850121"
       }
     },
     "28317": {
@@ -251217,17 +251223,23 @@
           "attempted_at": "2026-11-24T09:58:18.451910+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29857695",
-        "display_name": "Can't Hardly Wait SD CZ Dabing",
-        "planned_at": "2026-12-06T08:05:33.264952+00:00"
-      },
       "previous_target_id": "31330486",
-      "prepared": {
+      "upload": {
         "target_video_id": "31330486",
+        "display_name": "Can't Hardly Wait SD CZ Dabing",
+        "source_id": "29857695",
+        "source_url": "https://sdilej.cz/29857695/posledni-mejdan-uz-sa-neviem-dockat-can-t-hardly-wait-1998-480p-ac3-cz.avi",
+        "source_filename": "Posledni mejdan (Uz sa neviem dockat, Can't Hardly Wait 1998) 480p AC3 Cz.avi",
         "size_bytes": 1475908048,
-        "prepared_at": "2026-11-24T09:56:43.519462+00:00",
-        "relay_source_id": "29857695"
+        "width": 720,
+        "height": 404,
+        "audio_language": "cs",
+        "language_probability": 0.9642239809036255,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/can-t-hardly-wait-sd-cz-dabing-avi/32f746b095092302",
+        "uploaded_at": "2026-12-06T08:05:42.106004+00:00"
       }
     },
     "19374": {
@@ -426955,5 +426967,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:05:37.071548+00:00"
+  "updated_at": "2026-12-06T08:05:42.106023+00:00"
 }
