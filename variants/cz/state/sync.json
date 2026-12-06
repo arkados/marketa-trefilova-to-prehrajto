@@ -65965,6 +65965,12 @@
       "source_repair_requested": {
         "source_id": "35186775",
         "requested_at": "2026-12-06T09:28:08.278166+00:00"
+      },
+      "claim": {
+        "worker_id": "c34e77f117fa423480fa15b85ca08f2d-shard-0",
+        "claimed_at": "2026-12-06T11:06:36.110783+00:00",
+        "lease_expires_at": "2026-12-06T17:06:36.110783+00:00",
+        "run_id": "47624850121"
       }
     },
     "32503": {
@@ -66572,7 +66578,7 @@
       "last_plan": {
         "source_id": "34025950",
         "display_name": "I, Robot 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:06:32.553889+00:00"
+        "planned_at": "2026-12-06T11:06:37.161353+00:00"
       },
       "source_repair_requested": {
         "source_id": "34025950",
@@ -278688,17 +278694,23 @@
           "attempted_at": "2026-11-25T11:04:08.800977+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34440373",
-        "display_name": "The Three Musketeers (1993) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:06:31.857725+00:00"
-      },
       "previous_target_id": "31367050",
-      "prepared": {
+      "upload": {
         "target_video_id": "31367050",
+        "display_name": "The Three Musketeers (1993) 1080p CZ Dabing",
+        "source_id": "34440373",
+        "source_url": "https://sdilej.cz/34440373/tri-musketyri-1993-dobrodr.komedie-ch.-sheen-k.-sutherland-czdab.bluray.1080p.mkv",
+        "source_filename": "Tři mušketýři (1993) dobrodr.komedie Ch. Sheen, K. Sutherland CZdab.BluRay.1080p.mkv",
         "size_bytes": 12042496861,
-        "prepared_at": "2026-11-25T10:48:33.936870+00:00",
-        "relay_source_id": "34440373"
+        "width": 1920,
+        "height": 824,
+        "audio_language": "cs",
+        "language_probability": 0.9883019328117371,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-three-musketeers-1993-1080p-cz-dabing-mkv/1d7e31f0e2885641",
+        "uploaded_at": "2026-12-06T11:06:38.076226+00:00"
       }
     },
     "28104": {
@@ -278949,7 +278961,7 @@
       "last_plan": {
         "source_id": "33768300",
         "display_name": "The Money Pit 1080p CZ Dabing",
-        "planned_at": "2026-11-25T11:02:42.808819+00:00"
+        "planned_at": "2026-12-06T11:06:36.738872+00:00"
       },
       "previous_target_id": "31367367",
       "prepared": {
@@ -278957,6 +278969,12 @@
         "size_bytes": 2230047352,
         "prepared_at": "2026-11-25T11:02:50.748052+00:00",
         "relay_source_id": "33768300"
+      },
+      "claim": {
+        "worker_id": "6dcd56caa5fe4de6b4a815635c87cb9a-shard-0",
+        "claimed_at": "2026-12-06T11:06:37.795143+00:00",
+        "lease_expires_at": "2026-12-06T17:06:37.795143+00:00",
+        "run_id": "47624850121"
       }
     },
     "35546": {
@@ -431800,5 +431818,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:06:32.553904+00:00"
+  "updated_at": "2026-12-06T11:06:38.076248+00:00"
 }
