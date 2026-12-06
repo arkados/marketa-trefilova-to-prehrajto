@@ -257370,6 +257370,12 @@
       "source_repair_requested": {
         "source_id": "34059394",
         "requested_at": "2026-12-06T08:23:38.867698+00:00"
+      },
+      "claim": {
+        "worker_id": "491e6c433ab548d4a6fb6b631619f03e-shard-0",
+        "claimed_at": "2026-12-06T10:01:23.885190+00:00",
+        "lease_expires_at": "2026-12-06T16:01:23.885190+00:00",
+        "run_id": "47624850121"
       }
     },
     "4342": {
@@ -258240,7 +258246,7 @@
       "last_plan": {
         "source_id": "34847518",
         "display_name": "Star Wars: Episode I – The Phantom Menace (Star Wars: Episode I - The Phantom Menace) 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:01:20.523996+00:00"
+        "planned_at": "2026-12-06T10:01:24.964623+00:00"
       },
       "source_repair_requested": {
         "source_id": "34847518",
@@ -269167,17 +269173,23 @@
           "attempted_at": "2026-11-25T03:05:00.517504+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "23691917",
-        "display_name": "Phantasm II 1080p CZ Dabing",
-        "planned_at": "2026-12-06T10:01:19.827507+00:00"
-      },
       "previous_target_id": "31357094",
-      "prepared": {
+      "upload": {
         "target_video_id": "31357094",
+        "display_name": "Phantasm II 1080p CZ Dabing",
+        "source_id": "23691917",
+        "source_url": "https://sdilej.cz/23691917/phantasm-ii-1988-1080p-cz.eng.mkv",
+        "source_filename": "Phantasm II 1988 1080p CZ.ENG.mkv",
         "size_bytes": 2091517520,
-        "prepared_at": "2026-11-25T03:00:47.345838+00:00",
-        "relay_source_id": "23691917"
+        "width": 1920,
+        "height": 1040,
+        "audio_language": "cs",
+        "language_probability": 0.9902464151382446,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/phantasm-ii-1080p-cz-dabing-mkv/90c1f066f5a2fa41",
+        "uploaded_at": "2026-12-06T10:01:25.305686+00:00"
       }
     },
     "25582": {
@@ -269222,7 +269234,7 @@
       "last_plan": {
         "source_id": "25190126",
         "display_name": "Armageddon Time 1080p CZ Dabing",
-        "planned_at": "2026-11-25T03:02:05.310992+00:00"
+        "planned_at": "2026-12-06T10:01:24.532889+00:00"
       },
       "previous_target_id": "31357120",
       "prepared": {
@@ -430073,5 +430085,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:01:20.524012+00:00"
+  "updated_at": "2026-12-06T10:01:25.305729+00:00"
 }
