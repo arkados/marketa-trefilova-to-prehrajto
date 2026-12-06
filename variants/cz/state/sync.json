@@ -141346,13 +141346,6 @@
           "source_id": "34450608",
           "reason": "Source detail has no authenticated download link; source_id=34450608",
           "permanent": false,
-          "attempted_at": "2026-12-06T03:36:56.348519+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34450608",
-          "reason": "Source detail has no authenticated download link; source_id=34450608",
-          "permanent": false,
           "attempted_at": "2026-12-06T08:00:15.730691+00:00"
         },
         {
@@ -141361,6 +141354,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34450608",
           "permanent": false,
           "attempted_at": "2026-12-06T09:43:12.855904+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34450608",
+          "reason": "Source detail has no authenticated download link; source_id=34450608",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:22:36.911151+00:00"
         }
       ],
       "last_plan": {
@@ -141370,7 +141370,7 @@
       },
       "source_repair_requested": {
         "source_id": "34450608",
-        "requested_at": "2026-12-06T09:43:12.855877+00:00"
+        "requested_at": "2026-12-06T11:22:36.911131+00:00"
       }
     },
     "32726": {
@@ -281613,6 +281613,12 @@
         "size_bytes": 2169790140,
         "prepared_at": "2026-11-25T13:01:17.731421+00:00",
         "relay_source_id": "13153698"
+      },
+      "claim": {
+        "worker_id": "3061e0af72d346a1a6f05b2b587e876a-shard-0",
+        "claimed_at": "2026-12-06T11:22:36.144669+00:00",
+        "lease_expires_at": "2026-12-06T17:22:36.144669+00:00",
+        "run_id": "47624850121"
       }
     },
     "4740": {
@@ -281627,8 +281633,8 @@
       ],
       "last_plan": {
         "source_id": "33959894",
-        "display_name": "Faster (2010) 1080p CZ Dabing",
-        "planned_at": "2026-11-25T13:02:31.959122+00:00"
+        "display_name": "Faster 1080p CZ Dabing",
+        "planned_at": "2026-12-06T11:22:36.498102+00:00"
       },
       "previous_target_id": "31370633",
       "prepared": {
@@ -432320,5 +432326,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:22:32.355332+00:00"
+  "updated_at": "2026-12-06T11:22:36.911156+00:00"
 }
