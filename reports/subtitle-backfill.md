@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T20:01:33.932687+00:00
+Poslední aktualizace (UTC): 2026-12-06T20:01:37.696375+00:00
 
 Zkontrolováno videí: 784. Další stránka kontroly: 0.
 
@@ -71,7 +71,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 26. Důvo
 | [A Quiet Place: Part II (A Quiet Place Part II) 4K CZ Titulky](https://prehraj.to/a-quiet-place-part-ii-a-quiet-place-part-ii-4k-cz-titulky-mkv/c31f7fd8bdaedbc6) (ID 30855593) | [Sdílej 23371789](https://sdilej.cz/23371789/a-quiet-place-part-ii-2020-tiche-misto-cast-ii-bluray-uhd-4k-2160p-hevc-h-265-en-aac-7-1-titulky-cz.mkv) | target_unavailable | 2026-12-06T19:50:17.398955+00:00 |
 | [Aquaman 1080p CZ Titulky](https://prehraj.to/aquaman-1080p-cz-titulky-mkv/f64913e4467b40bc) (ID 31076066) | [Sdílej 11321745](https://sdilej.cz/11321745/aquaman-aquaman-2018-1080p-cztit.mkv) | target_unavailable | 2026-12-06T19:31:39.763035+00:00 |
 | [Arthur the King 1080p CZ titulky](https://prehraj.to/arthur-the-king-1080p-cz-titulky-mkv/81358047462d64ac) (ID 30984204) | [Sdílej 28930526](https://sdilej.cz/28930526/arthur-the-king-2024-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-06T19:51:14.574369+00:00 |
-| [Baramulla (baramula) 1080p CZ titulky](https://prehraj.to/baramulla-1080p-cz-titulky-mkv/6e86eb68d3269eed) (ID 30988608) | [Sdílej 32361142](https://sdilej.cz/32361142/baramulla-2025-horor-cztit.mkv) | target_unavailable | 2026-12-06T16:36:41.364642+00:00 |
+| [Baramulla (baramula) 1080p CZ titulky](https://prehraj.to/baramulla-1080p-cz-titulky-mkv/6e86eb68d3269eed) (ID 30988608) | [Sdílej 32361142](https://sdilej.cz/32361142/baramulla-2025-horor-cztit.mkv) | target_unavailable | 2026-12-06T20:01:37.696296+00:00 |
 | [Barbie 4K CZ Titulky](https://prehraj.to/barbie-4k-cz-titulky-mkv/24a106665f1096ca) (ID 31075505) | [Sdílej 27439387](https://sdilej.cz/27439387/barbie-2023-2160p-.mkv) | target_unavailable | 2026-12-06T19:31:36.054617+00:00 |
 | [Battle for Sevastopol (Битва за Севастополь) 1080p CZ Titulky](https://prehraj.to/battle-for-sevastopol-1080p-cz-titulky-mkv/6e49c046f24775f4) (ID 30987870) | [Sdílej 12196905](https://sdilej.cz/12196905/bitva-o-sevastopol-battle-for-sevastopol-2015-titulky.cz-1080p-dts.mkv) | target_unavailable | 2026-12-06T20:01:04.369746+00:00 |
 | [Beavis and Butt-Head Do the Universe 1080p CZ titulky](https://prehraj.to/beavis-and-butt-head-do-the-universe-1080p-cz-titulky-mkv/c2aab892b0bc65e3) (ID 30987932) | [Sdílej 23076909](https://sdilej.cz/23076909/beavis-and-butt-head-do-the-universe-2022-1080p.mkv) | target_unavailable | 2026-12-06T20:01:20.003522+00:00 |
