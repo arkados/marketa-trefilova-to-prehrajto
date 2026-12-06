@@ -264153,6 +264153,14 @@
           "target_video_id": "31351867",
           "permanent": false,
           "attempted_at": "2026-11-24T23:02:08.193717+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "15250742",
+          "target_video_id": "31351867",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:28:48.892405+00:00"
         }
       ],
       "last_plan": {
@@ -264160,19 +264168,7 @@
         "display_name": "Rogue Trader SD CZ Dabing",
         "planned_at": "2026-12-06T09:28:29.985428+00:00"
       },
-      "previous_target_id": "31351867",
-      "prepared": {
-        "target_video_id": "31351867",
-        "size_bytes": 1492052535,
-        "prepared_at": "2026-11-24T23:00:31.640750+00:00",
-        "relay_source_id": "15250742"
-      },
-      "claim": {
-        "worker_id": "e5964e884c3141b6afe029a08bbe26e3-shard-0",
-        "claimed_at": "2026-12-06T09:28:38.727245+00:00",
-        "lease_expires_at": "2026-12-06T15:28:38.727245+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31351867"
     },
     "5433": {
       "attempts": [
@@ -429197,5 +429193,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:28:45.916908+00:00"
+  "updated_at": "2026-12-06T09:28:48.892425+00:00"
 }
