@@ -262246,6 +262246,14 @@
           "target_video_id": "31350074",
           "permanent": false,
           "attempted_at": "2026-11-24T21:54:07.229545+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32152272",
+          "target_video_id": "31350074",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:14:33.330928+00:00"
         }
       ],
       "last_plan": {
@@ -262253,19 +262261,7 @@
         "display_name": "Shock and Awe 720p CZ Dabing",
         "planned_at": "2026-12-06T09:14:19.578747+00:00"
       },
-      "previous_target_id": "31350074",
-      "prepared": {
-        "target_video_id": "31350074",
-        "size_bytes": 1822480280,
-        "prepared_at": "2026-11-24T21:52:25.370787+00:00",
-        "relay_source_id": "32152272"
-      },
-      "claim": {
-        "worker_id": "8915dfe06b4c427a8625057a444bb900-shard-0",
-        "claimed_at": "2026-12-06T09:14:23.935091+00:00",
-        "lease_expires_at": "2026-12-06T15:14:23.935091+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31350074"
     },
     "23369": {
       "attempts": [
@@ -428881,5 +428877,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:14:30.287201+00:00"
+  "updated_at": "2026-12-06T09:14:33.330949+00:00"
 }
