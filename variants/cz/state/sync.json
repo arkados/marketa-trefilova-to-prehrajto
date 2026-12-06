@@ -256616,6 +256616,12 @@
         "size_bytes": 3811069721,
         "prepared_at": "2026-11-24T16:24:03.807857+00:00",
         "relay_source_id": "34724952"
+      },
+      "claim": {
+        "worker_id": "2549dcaea6444935b608b0e592844c63-shard-0",
+        "claimed_at": "2026-12-06T08:40:21.800021+00:00",
+        "lease_expires_at": "2026-12-06T14:40:21.800021+00:00",
+        "run_id": "47624850121"
       }
     },
     "4018": {
@@ -256631,7 +256637,7 @@
       "last_plan": {
         "source_id": "32998815",
         "display_name": "Longlegs 1080p CZ Dabing",
-        "planned_at": "2026-11-24T16:30:44.015195+00:00"
+        "planned_at": "2026-12-06T08:40:22.148963+00:00"
       },
       "previous_target_id": "31342515",
       "prepared": {
@@ -315848,13 +315854,6 @@
     "35465": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "31349186",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:41:05.690575+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "31349186",
           "reason": "Source detail has no authenticated download link; source_id=31349186",
@@ -315867,6 +315866,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31349186",
           "permanent": false,
           "attempted_at": "2026-12-06T06:21:58.189369+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31349186",
+          "reason": "Source detail has no authenticated download link; source_id=31349186",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:40:22.880784+00:00"
         }
       ],
       "last_plan": {
@@ -315876,7 +315882,7 @@
       },
       "source_repair_requested": {
         "source_id": "31349186",
-        "requested_at": "2026-12-06T06:21:58.189349+00:00"
+        "requested_at": "2026-12-06T08:40:22.880755+00:00"
       }
     },
     "11936": {
@@ -316855,7 +316861,7 @@
       "last_plan": {
         "source_id": "34849610",
         "display_name": "The Overnight 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:40:17.974857+00:00"
+        "planned_at": "2026-12-06T08:40:22.559855+00:00"
       },
       "source_repair_requested": {
         "source_id": "34849610",
@@ -427924,5 +427930,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:40:17.974868+00:00"
+  "updated_at": "2026-12-06T08:40:22.880794+00:00"
 }
