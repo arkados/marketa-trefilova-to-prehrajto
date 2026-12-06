@@ -223709,13 +223709,6 @@
     "17598": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30130452",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:53:02.716769+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "30130452",
           "reason": "Source detail has no authenticated download link; source_id=30130452",
@@ -223728,6 +223721,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30130452",
           "permanent": false,
           "attempted_at": "2026-12-06T04:24:39.354151+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30130452",
+          "reason": "Source detail has no authenticated download link; source_id=30130452",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:12:02.395200+00:00"
         }
       ],
       "last_plan": {
@@ -223737,7 +223737,7 @@
       },
       "source_repair_requested": {
         "source_id": "30130452",
-        "requested_at": "2026-12-06T04:24:39.354135+00:00"
+        "requested_at": "2026-12-06T08:12:02.395172+00:00"
       }
     },
     "13737": {
@@ -223954,7 +223954,7 @@
       "last_plan": {
         "source_id": "30311323",
         "display_name": "Revenge of the Nerds 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:11:56.825631+00:00"
+        "planned_at": "2026-12-06T08:12:02.094137+00:00"
       },
       "source_repair_requested": {
         "source_id": "30311323",
@@ -252358,6 +252358,12 @@
         "size_bytes": 3635866261,
         "prepared_at": "2026-11-24T10:56:05.709416+00:00",
         "relay_source_id": "33080832"
+      },
+      "claim": {
+        "worker_id": "0f806d467a994343ac5427752fa394cb-shard-0",
+        "claimed_at": "2026-12-06T08:12:01.200681+00:00",
+        "lease_expires_at": "2026-12-06T14:12:01.200681+00:00",
+        "run_id": "47624850121"
       }
     },
     "4382": {
@@ -252437,7 +252443,7 @@
       "last_plan": {
         "source_id": "32246009",
         "display_name": "Farewell to the Planet of the Apes SD CZ Dabing",
-        "planned_at": "2026-11-24T11:00:10.191895+00:00"
+        "planned_at": "2026-12-06T08:12:01.612607+00:00"
       },
       "previous_target_id": "31332190",
       "prepared": {
@@ -427169,5 +427175,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:11:56.825645+00:00"
+  "updated_at": "2026-12-06T08:12:02.395208+00:00"
 }
