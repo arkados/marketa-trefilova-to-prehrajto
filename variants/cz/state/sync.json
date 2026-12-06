@@ -226633,13 +226633,6 @@
     "3826": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34059079",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:57:16.820322+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34059079",
           "reason": "Source detail has no authenticated download link; source_id=34059079",
@@ -226652,6 +226645,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34059079",
           "permanent": false,
           "attempted_at": "2026-12-06T04:31:15.793740+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34059079",
+          "reason": "Source detail has no authenticated download link; source_id=34059079",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:13:54.051943+00:00"
         }
       ],
       "last_plan": {
@@ -226661,7 +226661,7 @@
       },
       "source_repair_requested": {
         "source_id": "34059079",
-        "requested_at": "2026-12-06T04:31:15.793724+00:00"
+        "requested_at": "2026-12-06T08:13:54.051917+00:00"
       }
     },
     "32063": {
@@ -227358,7 +227358,7 @@
       "last_plan": {
         "source_id": "29561514",
         "display_name": "The Santa Clause 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:13:49.282502+00:00"
+        "planned_at": "2026-12-06T08:13:53.764153+00:00"
       },
       "source_repair_requested": {
         "source_id": "29561514",
@@ -252258,6 +252258,12 @@
         "size_bytes": 20465668182,
         "prepared_at": "2026-11-24T10:52:20.394647+00:00",
         "relay_source_id": "32960704"
+      },
+      "claim": {
+        "worker_id": "5e3026c299764e67a72b5c58d04c84a8-shard-0",
+        "claimed_at": "2026-12-06T08:13:53.014869+00:00",
+        "lease_expires_at": "2026-12-06T14:13:53.014869+00:00",
+        "run_id": "47624850121"
       }
     },
     "4070": {
@@ -252686,7 +252692,7 @@
       "last_plan": {
         "source_id": "26941525",
         "display_name": "Arachnophobia 1080p CZ Dabing",
-        "planned_at": "2026-11-24T11:12:36.390459+00:00"
+        "planned_at": "2026-12-06T08:13:53.356015+00:00"
       },
       "previous_target_id": "31332548",
       "prepared": {
@@ -427225,5 +427231,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:13:49.282515+00:00"
+  "updated_at": "2026-12-06T08:13:54.051950+00:00"
 }
