@@ -138352,6 +138352,12 @@
       "source_repair_requested": {
         "source_id": "33956809",
         "requested_at": "2026-12-06T07:59:20.954174+00:00"
+      },
+      "claim": {
+        "worker_id": "272d87b271854f19b38ad5e27957d0fc-shard-0",
+        "claimed_at": "2026-12-06T09:42:06.927537+00:00",
+        "lease_expires_at": "2026-12-06T15:42:06.927537+00:00",
+        "run_id": "47624850121"
       }
     },
     "29213": {
@@ -266547,17 +266553,23 @@
           "attempted_at": "2026-11-25T00:55:44.402063+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34596270",
-        "display_name": "You Won't Be Alone 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:42:01.653029+00:00"
-      },
       "previous_target_id": "31354625",
-      "prepared": {
+      "upload": {
         "target_video_id": "31354625",
+        "display_name": "You Won't Be Alone 1080p CZ Dabing",
+        "source_id": "34596270",
+        "source_url": "https://sdilej.cz/34596270/nebudes-sama-2022.mp4",
+        "source_filename": "Nebudes sama 2022.mp4",
         "size_bytes": 2982167336,
-        "prepared_at": "2026-11-25T00:52:02.194508+00:00",
-        "relay_source_id": "34596270"
+        "width": 1556,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.7479344606399536,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/you-won-t-be-alone-1080p-cz-dabing-mp4/06ed54649f30f966",
+        "uploaded_at": "2026-12-06T09:42:07.792842+00:00"
       }
     },
     "12044": {
@@ -429611,5 +429623,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:42:02.388763+00:00"
+  "updated_at": "2026-12-06T09:42:07.792866+00:00"
 }
