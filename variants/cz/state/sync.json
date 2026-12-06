@@ -60182,6 +60182,12 @@
       "source_repair_requested": {
         "source_id": "33875111",
         "requested_at": "2026-12-06T09:27:12.156621+00:00"
+      },
+      "claim": {
+        "worker_id": "df6efb03a51649e9aece7b4d3c7a1911-shard-0",
+        "claimed_at": "2026-12-06T11:05:20.772332+00:00",
+        "lease_expires_at": "2026-12-06T17:05:20.772332+00:00",
+        "run_id": "47624850121"
       }
     },
     "1638": {
@@ -278737,17 +278743,23 @@
           "attempted_at": "2026-11-25T10:51:43.427478+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "28380784",
-        "display_name": "Grudge Match 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:05:16.379027+00:00"
-      },
       "previous_target_id": "31367087",
-      "prepared": {
+      "upload": {
         "target_video_id": "31367087",
+        "display_name": "Grudge Match 1080p CZ Dabing",
+        "source_id": "28380784",
+        "source_url": "https://sdilej.cz/28380784/grudge-match-2013-1080p-blu-ray-cz-en.mkv",
+        "source_filename": "Grudge Match 2013 1080p Blu-ray CZ EN.mkv",
         "size_bytes": 2400708594,
-        "prepared_at": "2026-11-25T10:49:45.663314+00:00",
-        "relay_source_id": "28380784"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.8810693025588989,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/grudge-match-1080p-cz-dabing-mkv/408be22db162ecb9",
+        "uploaded_at": "2026-12-06T11:05:22.037908+00:00"
       }
     },
     "17142": {
@@ -431761,5 +431773,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:05:17.072129+00:00"
+  "updated_at": "2026-12-06T11:05:22.037930+00:00"
 }
