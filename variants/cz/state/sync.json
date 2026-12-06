@@ -33939,13 +33939,6 @@
           "permanent": false,
           "source_id": "30149612",
           "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T16:31:26.431238+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30149612",
-          "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:11:01.131829+00:00"
         },
         {
@@ -33954,12 +33947,23 @@
           "source_id": "30149612",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T21:48:28.548627+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30149612",
+          "reason": "Source detail has no authenticated download link; source_id=30149612",
+          "permanent": false,
+          "attempted_at": "2026-12-06T02:36:26.313604+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30149612",
         "display_name": "Tora! Tora! Tora! 1080p CZ Dabing",
-        "planned_at": "2026-12-06T02:36:11.602895+00:00"
+        "planned_at": "2026-12-06T02:36:22.472656+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30149612",
+        "requested_at": "2026-12-06T02:36:26.313586+00:00"
       }
     },
     "30736": {
@@ -240777,7 +240781,7 @@
       "last_plan": {
         "source_id": "33996077",
         "display_name": "The Last Warrior (Posledniy bogatyr') (2017) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T02:36:11.057336+00:00"
+        "planned_at": "2026-12-06T02:36:21.823951+00:00"
       },
       "previous_target_id": "31316240",
       "prepared": {
@@ -424542,5 +424546,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T02:36:11.602907+00:00"
+  "updated_at": "2026-12-06T02:36:26.313610+00:00"
 }
