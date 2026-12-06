@@ -243425,7 +243425,7 @@
       "last_plan": {
         "source_id": "34430060",
         "display_name": "Im Reich des silbernen Löwen (Im Reiche des silbernen Löwen) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:23:39.596546+00:00"
+        "planned_at": "2026-12-06T06:23:47.386530+00:00"
       },
       "previous_target_id": "31319372",
       "prepared": {
@@ -243433,6 +243433,12 @@
         "size_bytes": 4616880128,
         "prepared_at": "2026-11-24T04:08:27.306417+00:00",
         "relay_source_id": "34430060"
+      },
+      "claim": {
+        "worker_id": "f8c430b36e944045b59a24f8b1c45307-shard-0",
+        "claimed_at": "2026-12-06T06:23:49.511826+00:00",
+        "lease_expires_at": "2026-12-06T12:23:49.511826+00:00",
+        "run_id": "47594454560"
       }
     },
     "34790": {
@@ -319773,13 +319779,6 @@
     "24306": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "24510125",
-          "reason": "Source detail has no authenticated download link; source_id=24510125",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:02:29.156907+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "24510125",
@@ -319792,16 +319791,23 @@
           "reason": "Source detail has no authenticated download link; source_id=24510125",
           "permanent": false,
           "attempted_at": "2026-12-05T23:36:41.579569+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24510125",
+          "reason": "Source detail has no authenticated download link; source_id=24510125",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:23:50.543232+00:00"
         }
       ],
       "last_plan": {
         "source_id": "24510125",
         "display_name": "The Base SD CZ Dabing",
-        "planned_at": "2026-12-06T06:23:40.182125+00:00"
+        "planned_at": "2026-12-06T06:23:47.941347+00:00"
       },
       "source_repair_requested": {
         "source_id": "24510125",
-        "requested_at": "2026-12-05T23:36:41.579553+00:00"
+        "requested_at": "2026-12-06T06:23:50.543215+00:00"
       }
     },
     "22807": {
@@ -320140,7 +320146,7 @@
       "last_plan": {
         "source_id": "33077519",
         "display_name": "Nanny McPhee and the Big Bang 1080p CZ Dabing",
-        "planned_at": "2026-12-05T23:44:21.536483+00:00"
+        "planned_at": "2026-12-06T06:23:48.298089+00:00"
       },
       "source_repair_requested": {
         "source_id": "33077519",
@@ -425553,5 +425559,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:23:40.182138+00:00"
+  "updated_at": "2026-12-06T06:23:50.543242+00:00"
 }
