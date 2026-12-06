@@ -126876,6 +126876,12 @@
       "source_repair_requested": {
         "source_id": "34119572",
         "requested_at": "2026-12-06T07:57:26.375423+00:00"
+      },
+      "claim": {
+        "worker_id": "8700334ed40847e29f809350d56a50b3-shard-0",
+        "claimed_at": "2026-12-06T09:39:38.523558+00:00",
+        "lease_expires_at": "2026-12-06T15:39:38.523558+00:00",
+        "run_id": "47624850121"
       }
     },
     "2820": {
@@ -266029,17 +266035,23 @@
           "attempted_at": "2026-11-25T00:33:35.921489+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30754242",
-        "display_name": "Tuesday 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:39:34.222857+00:00"
-      },
       "previous_target_id": "31354191",
-      "prepared": {
+      "upload": {
         "target_video_id": "31354191",
+        "display_name": "Tuesday 1080p CZ Dabing",
+        "source_id": "30754242",
+        "source_url": "https://sdilej.cz/30754242/tuesday.web-dl.cz.en.2023.1080p.mkv",
+        "source_filename": "Tuesday.WEB-DL.CZ.EN.2023.1080p.mkv",
         "size_bytes": 4460457544,
-        "prepared_at": "2026-11-25T00:26:05.950143+00:00",
-        "relay_source_id": "30754242"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9730844497680664,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/tuesday-1080p-cz-dabing-mkv/8ecc0699b6346a2c",
+        "uploaded_at": "2026-12-06T09:39:39.615436+00:00"
       }
     },
     "25151": {
@@ -429527,5 +429539,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:39:34.911057+00:00"
+  "updated_at": "2026-12-06T09:39:39.615465+00:00"
 }
