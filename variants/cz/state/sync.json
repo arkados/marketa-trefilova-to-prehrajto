@@ -275095,6 +275095,14 @@
           "target_video_id": "31363768",
           "permanent": false,
           "attempted_at": "2026-11-25T08:26:00.954522+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "22438001",
+          "target_video_id": "31363768",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:40:19.700804+00:00"
         }
       ],
       "last_plan": {
@@ -275102,19 +275110,7 @@
         "display_name": "The Vault (Way Down) (2021) 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:40:04.696603+00:00"
       },
-      "previous_target_id": "31363768",
-      "prepared": {
-        "target_video_id": "31363768",
-        "size_bytes": 3465127834,
-        "prepared_at": "2026-11-25T08:23:38.596290+00:00",
-        "relay_source_id": "22438001"
-      },
-      "claim": {
-        "worker_id": "fd6a0d5755d14025b209d398e4c84f8d-shard-0",
-        "claimed_at": "2026-12-06T10:40:10.315567+00:00",
-        "lease_expires_at": "2026-12-06T16:40:10.315567+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31363768"
     },
     "33099": {
       "attempts": [
@@ -431129,5 +431125,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:40:16.560133+00:00"
+  "updated_at": "2026-12-06T10:40:19.700828+00:00"
 }
