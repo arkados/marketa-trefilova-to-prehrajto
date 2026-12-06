@@ -111876,13 +111876,6 @@
           "source_id": "31178117",
           "reason": "Source detail has no authenticated download link; source_id=31178117",
           "permanent": false,
-          "attempted_at": "2026-12-06T03:19:08.397244+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31178117",
-          "reason": "Source detail has no authenticated download link; source_id=31178117",
-          "permanent": false,
           "attempted_at": "2026-12-06T07:54:28.025731+00:00"
         },
         {
@@ -111891,16 +111884,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31178117",
           "permanent": false,
           "attempted_at": "2026-12-06T09:35:21.636464+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31178117",
+          "reason": "Source detail has no authenticated download link; source_id=31178117",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:14:21.458775+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31178117",
         "display_name": "The Etruscan Smile 720p CZ Dabing",
-        "planned_at": "2026-12-06T11:14:11.095298+00:00"
+        "planned_at": "2026-12-06T11:14:18.976974+00:00"
       },
       "source_repair_requested": {
         "source_id": "31178117",
-        "requested_at": "2026-12-06T09:35:21.636443+00:00"
+        "requested_at": "2026-12-06T11:14:21.458754+00:00"
       }
     },
     "1897": {
@@ -112485,7 +112485,7 @@
       "last_plan": {
         "source_id": "31441611",
         "display_name": "Wisdom of Happiness 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:35:35.660479+00:00"
+        "planned_at": "2026-12-06T11:14:19.696554+00:00"
       },
       "source_repair_requested": {
         "source_id": "31441611",
@@ -280271,7 +280271,7 @@
       "last_plan": {
         "source_id": "34714428",
         "display_name": "La daga de Rasputín 1080p CZ Dabing",
-        "planned_at": "2026-11-25T12:10:59.105753+00:00"
+        "planned_at": "2026-12-06T11:14:18.543643+00:00"
       },
       "previous_target_id": "31369209",
       "prepared": {
@@ -280279,6 +280279,12 @@
         "size_bytes": 2325783763,
         "prepared_at": "2026-11-25T12:11:09.287713+00:00",
         "relay_source_id": "34714428"
+      },
+      "claim": {
+        "worker_id": "e6a1fea3c3f04e2a8245cd8cbba6e63e-shard-0",
+        "claimed_at": "2026-12-06T11:14:20.687186+00:00",
+        "lease_expires_at": "2026-12-06T17:14:20.687186+00:00",
+        "run_id": "47624850121"
       }
     },
     "4465": {
@@ -432054,5 +432060,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:14:14.764641+00:00"
+  "updated_at": "2026-12-06T11:14:21.458779+00:00"
 }
