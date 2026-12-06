@@ -3487,13 +3487,6 @@
     "155": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33669371",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:56:34.929306+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33669371",
           "reason": "Source detail has no authenticated download link; source_id=33669371",
@@ -3506,16 +3499,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33669371",
           "permanent": false,
           "attempted_at": "2026-12-06T01:59:34.746456+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33669371",
+          "reason": "Source detail has no authenticated download link; source_id=33669371",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:55:51.053739+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33669371",
         "display_name": "The Sixth Sense 4K CZ Dabing",
-        "planned_at": "2026-12-06T01:59:31.945176+00:00"
+        "planned_at": "2026-12-06T06:55:48.006308+00:00"
       },
       "source_repair_requested": {
         "source_id": "33669371",
-        "requested_at": "2026-12-06T01:59:34.746439+00:00"
+        "requested_at": "2026-12-06T06:55:51.053723+00:00"
       }
     },
     "132": {
@@ -3575,11 +3575,17 @@
       "last_plan": {
         "source_id": "31102322",
         "display_name": "A Beautiful Mind 1080p CZ Dabing",
-        "planned_at": "2026-12-06T02:00:14.451090+00:00"
+        "planned_at": "2026-12-06T06:55:48.380556+00:00"
       },
       "source_repair_requested": {
         "source_id": "31102322",
         "requested_at": "2026-12-06T02:00:17.132433+00:00"
+      },
+      "claim": {
+        "worker_id": "b92640f45eee4eb9a3d731852b44bc7c-shard-0",
+        "claimed_at": "2026-12-06T06:55:49.906989+00:00",
+        "lease_expires_at": "2026-12-06T12:55:49.906989+00:00",
+        "run_id": "47594454560"
       }
     },
     "135": {
@@ -247674,7 +247680,7 @@
       "last_plan": {
         "source_id": "11212511",
         "display_name": "Operation Danube (Operation Dunaj) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T07:43:02.701584+00:00"
+        "planned_at": "2026-12-06T06:55:47.085035+00:00"
       },
       "previous_target_id": "31326335",
       "prepared": {
@@ -247682,6 +247688,12 @@
         "size_bytes": 2205447763,
         "prepared_at": "2026-11-24T07:43:08.390393+00:00",
         "relay_source_id": "11212511"
+      },
+      "claim": {
+        "worker_id": "b8746f237f2b49ceb2c3002a4ad068b2-shard-0",
+        "claimed_at": "2026-12-06T06:55:49.532255+00:00",
+        "lease_expires_at": "2026-12-06T12:55:49.532255+00:00",
+        "run_id": "47594454560"
       }
     },
     "28401": {
@@ -421253,7 +421265,7 @@
       "last_plan": {
         "source_id": "34063786",
         "display_name": "Basic Instinct 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:55:32.214168+00:00"
+        "planned_at": "2026-12-06T06:55:47.633234+00:00"
       },
       "source_repair_requested": {
         "source_id": "34063786",
@@ -426302,5 +426314,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:55:41.343557+00:00"
+  "updated_at": "2026-12-06T06:55:51.053745+00:00"
 }
