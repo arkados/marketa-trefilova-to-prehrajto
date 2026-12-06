@@ -237425,6 +237425,12 @@
       "source_repair_requested": {
         "source_id": "29565244",
         "requested_at": "2026-12-06T04:43:31.069226+00:00"
+      },
+      "claim": {
+        "worker_id": "ae7d0432752a4f2d867fb9085a1b1c33-shard-0",
+        "claimed_at": "2026-12-06T08:18:38.077316+00:00",
+        "lease_expires_at": "2026-12-06T14:18:38.077316+00:00",
+        "run_id": "47624850121"
       }
     },
     "30327": {
@@ -253542,6 +253548,14 @@
           "target_video_id": "31333844",
           "permanent": false,
           "attempted_at": "2026-11-24T11:55:23.725663+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31094188",
+          "target_video_id": "31333844",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:18:38.989686+00:00"
         }
       ],
       "last_plan": {
@@ -253549,19 +253563,7 @@
         "display_name": "Jackass Presents: Bad Grandpa 1080p CZ Dabing",
         "planned_at": "2026-12-06T08:18:26.427744+00:00"
       },
-      "previous_target_id": "31333844",
-      "prepared": {
-        "target_video_id": "31333844",
-        "size_bytes": 1918755083,
-        "prepared_at": "2026-11-24T11:52:43.145733+00:00",
-        "relay_source_id": "31094188"
-      },
-      "claim": {
-        "worker_id": "871433df2d8444b883b2b13d5a652d9d-shard-0",
-        "claimed_at": "2026-12-06T08:18:30.517498+00:00",
-        "lease_expires_at": "2026-12-06T14:18:30.517498+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31333844"
     },
     "4014": {
       "attempts": []
@@ -427401,5 +427403,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:18:34.491124+00:00"
+  "updated_at": "2026-12-06T08:18:38.989737+00:00"
 }
