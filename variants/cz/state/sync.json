@@ -129376,6 +129376,12 @@
       "source_repair_requested": {
         "source_id": "34883792",
         "requested_at": "2026-12-06T03:24:17.428775+00:00"
+      },
+      "claim": {
+        "worker_id": "fcf974df16714163b41163e07a6982e8-shard-0",
+        "claimed_at": "2026-12-06T07:57:59.089623+00:00",
+        "lease_expires_at": "2026-12-06T13:57:59.089623+00:00",
+        "run_id": "47624850121"
       }
     },
     "2780": {
@@ -130246,7 +130252,7 @@
       "last_plan": {
         "source_id": "31541828",
         "display_name": "Middle Men 1080p CZ Dabing",
-        "planned_at": "2026-12-06T07:57:55.626169+00:00"
+        "planned_at": "2026-12-06T07:58:00.061262+00:00"
       },
       "source_repair_requested": {
         "source_id": "31541828",
@@ -249742,17 +249748,23 @@
           "attempted_at": "2026-11-24T09:03:11.992466+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34713623",
-        "display_name": "A Song For Christmas (Christmas Solo) (2017) [ID 30649] 1080p CZ Dabing",
-        "planned_at": "2026-12-06T07:57:54.965590+00:00"
-      },
       "previous_target_id": "31328810",
-      "prepared": {
+      "upload": {
         "target_video_id": "31328810",
+        "display_name": "A Song For Christmas (Christmas Solo) (2017) [ID 30649] 1080p CZ Dabing",
+        "source_id": "34713623",
+        "source_url": "https://sdilej.cz/34713623/pisen-k-vanocum-2017-cz-dabing.mp4",
+        "source_filename": "Píseň k Vánocům (2017) CZ Dabing.mp4",
         "size_bytes": 2570771026,
-        "prepared_at": "2026-11-24T09:00:16.525913+00:00",
-        "relay_source_id": "34713623"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.938403844833374,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/a-song-for-christmas-christmas-solo-2017-id-30649-1080p-cz-dabing-mp4/b02bfab2f97d67f7",
+        "uploaded_at": "2026-12-06T07:58:00.571204+00:00"
       }
     },
     "32079": {
@@ -249771,7 +249783,7 @@
       "last_plan": {
         "source_id": "26385411",
         "display_name": "Tom and Jerry: Spy Quest 1080p CZ Dabing",
-        "planned_at": "2026-11-24T09:01:04.273855+00:00"
+        "planned_at": "2026-12-06T07:57:59.673408+00:00"
       },
       "previous_target_id": "31328831",
       "prepared": {
@@ -426697,5 +426709,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:57:55.626183+00:00"
+  "updated_at": "2026-12-06T07:58:00.571229+00:00"
 }
