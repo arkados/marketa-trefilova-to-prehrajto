@@ -223930,13 +223930,6 @@
     "11539": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30311323",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:53:59.491120+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "30311323",
           "reason": "Source detail has no authenticated download link; source_id=30311323",
@@ -223949,6 +223942,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30311323",
           "permanent": false,
           "attempted_at": "2026-12-06T04:30:03.551119+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30311323",
+          "reason": "Source detail has no authenticated download link; source_id=30311323",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:12:20.797409+00:00"
         }
       ],
       "last_plan": {
@@ -223958,7 +223958,7 @@
       },
       "source_repair_requested": {
         "source_id": "30311323",
-        "requested_at": "2026-12-06T04:30:03.551101+00:00"
+        "requested_at": "2026-12-06T08:12:20.797387+00:00"
       }
     },
     "22217": {
@@ -252414,7 +252414,7 @@
       "last_plan": {
         "source_id": "32940655",
         "display_name": "Bandits 4K CZ Dabing",
-        "planned_at": "2026-11-24T10:58:57.081262+00:00"
+        "planned_at": "2026-12-06T08:12:20.355997+00:00"
       },
       "previous_target_id": "31332163",
       "prepared": {
@@ -252480,6 +252480,12 @@
         "size_bytes": 940544000,
         "prepared_at": "2026-11-24T11:01:42.793036+00:00",
         "relay_source_id": "4989283"
+      },
+      "claim": {
+        "worker_id": "0a6f207dbb7d400dbef2b08fffc11681-shard-0",
+        "claimed_at": "2026-12-06T08:12:19.982661+00:00",
+        "lease_expires_at": "2026-12-06T14:12:19.982661+00:00",
+        "run_id": "47624850121"
       }
     },
     "4241": {
@@ -427181,5 +427187,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:12:14.559012+00:00"
+  "updated_at": "2026-12-06T08:12:20.797413+00:00"
 }
