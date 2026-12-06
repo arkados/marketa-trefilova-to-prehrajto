@@ -161753,6 +161753,12 @@
       "source_repair_requested": {
         "source_id": "32756165",
         "requested_at": "2026-12-06T03:37:36.042966+00:00"
+      },
+      "claim": {
+        "worker_id": "329941b05eb742d1abf70a548c238e90-shard-0",
+        "claimed_at": "2026-12-06T08:00:50.285869+00:00",
+        "lease_expires_at": "2026-12-06T14:00:50.285869+00:00",
+        "run_id": "47624850121"
       }
     },
     "12118": {
@@ -164644,7 +164650,7 @@
       "last_plan": {
         "source_id": "29487771",
         "display_name": "Krakonoš's secret (Krakonošovo tajemství) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:00:46.367160+00:00"
+        "planned_at": "2026-12-06T08:00:51.847952+00:00"
       },
       "source_repair_requested": {
         "source_id": "29487771",
@@ -250341,17 +250347,23 @@
           "attempted_at": "2026-11-24T09:26:51.366819+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32510440",
-        "display_name": "District 13: Ultimatum (Banlieue 13 - Ultimatum) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:00:42.615830+00:00"
-      },
       "previous_target_id": "31329450",
-      "prepared": {
+      "upload": {
         "target_video_id": "31329450",
+        "display_name": "District 13: Ultimatum (Banlieue 13 - Ultimatum) 1080p CZ Dabing",
+        "source_id": "32510440",
+        "source_url": "https://sdilej.cz/32510440/okrsek-13-ultimatum-2009-1080p-cz-sk-en.mkv",
+        "source_filename": "Okrsek 13 - Ultimátum (2009) 1080p cz sk en.mkv",
         "size_bytes": 2640573631,
-        "prepared_at": "2026-11-24T09:24:23.302752+00:00",
-        "relay_source_id": "32510440"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.9649927616119385,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/district-13-ultimatum-banlieue-13-ultimatum-1080p-cz-dabing-mkv/8f3860a41592ce32",
+        "uploaded_at": "2026-12-06T08:00:52.153848+00:00"
       }
     },
     "5141": {
@@ -250367,7 +250379,7 @@
       "last_plan": {
         "source_id": "34838282",
         "display_name": "Mr. Stein Goes Online (Un profil pour deux) SD CZ Dabing",
-        "planned_at": "2026-11-24T09:25:22.367479+00:00"
+        "planned_at": "2026-12-06T08:00:51.448603+00:00"
       },
       "previous_target_id": "31329484",
       "prepared": {
@@ -426805,5 +426817,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:00:46.367171+00:00"
+  "updated_at": "2026-12-06T08:00:52.153868+00:00"
 }
