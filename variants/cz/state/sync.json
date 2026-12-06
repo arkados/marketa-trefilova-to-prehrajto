@@ -291674,6 +291674,14 @@
           "target_video_id": "31379118",
           "permanent": false,
           "attempted_at": "2026-11-25T19:04:04.041744+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30855190",
+          "target_video_id": "31379118",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T12:24:00.521134+00:00"
         }
       ],
       "last_plan": {
@@ -291681,19 +291689,7 @@
         "display_name": "Blue Chips 1080p CZ Dabing",
         "planned_at": "2026-12-06T12:23:52.578587+00:00"
       },
-      "previous_target_id": "31379118",
-      "prepared": {
-        "target_video_id": "31379118",
-        "size_bytes": 3793900773,
-        "prepared_at": "2026-11-25T19:00:57.363899+00:00",
-        "relay_source_id": "30855190"
-      },
-      "claim": {
-        "worker_id": "9732359c5a1a4653a917f6897e51f2e7-shard-0",
-        "claimed_at": "2026-12-06T12:23:53.210538+00:00",
-        "lease_expires_at": "2026-12-06T18:23:53.210538+00:00",
-        "run_id": "47646180233"
-      }
+      "previous_target_id": "31379118"
     },
     "16798": {
       "attempts": [
@@ -433986,5 +433982,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T12:23:53.210584+00:00"
+  "updated_at": "2026-12-06T12:24:00.521163+00:00"
 }
