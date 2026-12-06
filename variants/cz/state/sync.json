@@ -254248,6 +254248,12 @@
       "source_repair_requested": {
         "source_id": "31296729",
         "requested_at": "2026-12-06T09:59:09.847518+00:00"
+      },
+      "claim": {
+        "worker_id": "0ef7d11f294a4c2fb7235fafa1adebef-shard-0",
+        "claimed_at": "2026-12-06T11:40:39.526452+00:00",
+        "lease_expires_at": "2026-12-06T17:40:39.526452+00:00",
+        "run_id": "47624850121"
       }
     },
     "25010": {
@@ -283919,17 +283925,23 @@
           "attempted_at": "2026-11-25T14:52:13.166405+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34545929",
-        "display_name": "The World Is Not Enough 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:40:34.583212+00:00"
-      },
       "previous_target_id": "31372961",
-      "prepared": {
+      "upload": {
         "target_video_id": "31372961",
+        "display_name": "The World Is Not Enough 1080p CZ Dabing",
+        "source_id": "34545929",
+        "source_url": "https://sdilej.cz/34545929/jeden-svet-nestaci-1999-cz-dabing-1080p-fhd.mp4",
+        "source_filename": "Jeden svět nestačí 1999 CZ dabing 1080p FHD.mp4",
         "size_bytes": 3075066784,
-        "prepared_at": "2026-11-25T14:49:09.275462+00:00",
-        "relay_source_id": "34545929"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.9954261183738708,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-world-is-not-enough-1080p-cz-dabing-mp4/409cd4aba9ef46bb",
+        "uploaded_at": "2026-12-06T11:40:40.124642+00:00"
       }
     },
     "4834": {
@@ -432717,5 +432729,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:40:35.282776+00:00"
+  "updated_at": "2026-12-06T11:40:40.124664+00:00"
 }
