@@ -123515,6 +123515,12 @@
       "source_repair_requested": {
         "source_id": "27019498",
         "requested_at": "2026-12-06T07:55:48.409201+00:00"
+      },
+      "claim": {
+        "worker_id": "21b33bd529a14d97a47055a5e91f4b01-shard-0",
+        "claimed_at": "2026-12-06T09:37:16.599894+00:00",
+        "lease_expires_at": "2026-12-06T15:37:16.599894+00:00",
+        "run_id": "47624850121"
       }
     },
     "2974": {
@@ -123692,7 +123698,7 @@
       "last_plan": {
         "source_id": "31634477",
         "display_name": "28 Weeks Later 4K CZ Dabing",
-        "planned_at": "2026-12-06T09:37:13.131900+00:00"
+        "planned_at": "2026-12-06T09:37:17.602259+00:00"
       },
       "source_repair_requested": {
         "source_id": "31634477",
@@ -265575,17 +265581,23 @@
           "attempted_at": "2026-11-25T00:10:18.783270+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29667807",
-        "display_name": "Taras Bulba (1962) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:37:12.454136+00:00"
-      },
       "previous_target_id": "31353681",
-      "prepared": {
+      "upload": {
         "target_video_id": "31353681",
+        "display_name": "Taras Bulba (1962) 1080p CZ Dabing",
+        "source_id": "29667807",
+        "source_url": "https://sdilej.cz/29667807/taras-bulba-1962-1080p-hevc-cz-dabing.mkv",
+        "source_filename": "Taras Bulba (1962) 1080p HEVC CZ dabing.mkv",
         "size_bytes": 4604150992,
-        "prepared_at": "2026-11-24T23:58:49.481440+00:00",
-        "relay_source_id": "29667807"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.953721821308136,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/taras-bulba-1962-1080p-cz-dabing-mkv/3811edb4aa066a94",
+        "uploaded_at": "2026-12-06T09:37:17.921440+00:00"
       }
     },
     "21161": {
@@ -265752,7 +265764,7 @@
       "last_plan": {
         "source_id": "33866639",
         "display_name": "The Three Musketeers: Milady (Les Trois Mousquetaires : Milady) 1080p CZ Dabing",
-        "planned_at": "2026-11-25T00:10:29.088795+00:00"
+        "planned_at": "2026-12-06T09:37:17.204551+00:00"
       },
       "previous_target_id": "31353914",
       "prepared": {
@@ -429451,5 +429463,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:37:13.131913+00:00"
+  "updated_at": "2026-12-06T09:37:17.921470+00:00"
 }
