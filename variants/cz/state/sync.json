@@ -14386,13 +14386,6 @@
           "source_id": "31642324",
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
-          "attempted_at": "2026-12-06T02:20:30.052328+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31642324",
-          "reason": "Source detail has no authenticated download link; source_id=31642324",
-          "permanent": false,
           "attempted_at": "2026-12-06T07:01:15.978585+00:00"
         },
         {
@@ -14401,6 +14394,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
           "attempted_at": "2026-12-06T09:21:34.008957+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31642324",
+          "reason": "Source detail has no authenticated download link; source_id=31642324",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:58:28.124464+00:00"
         }
       ],
       "last_plan": {
@@ -14410,7 +14410,7 @@
       },
       "source_repair_requested": {
         "source_id": "31642324",
-        "requested_at": "2026-12-06T09:21:34.008935+00:00"
+        "requested_at": "2026-12-06T10:58:28.124433+00:00"
       }
     },
     "515": {
@@ -277740,6 +277740,12 @@
         "size_bytes": 2428322823,
         "prepared_at": "2026-11-25T10:15:34.607716+00:00",
         "relay_source_id": "35154828"
+      },
+      "claim": {
+        "worker_id": "e5b2c79f4a89441ab05c80840e4ae081-shard-0",
+        "claimed_at": "2026-12-06T10:58:27.018486+00:00",
+        "lease_expires_at": "2026-12-06T16:58:27.018486+00:00",
+        "run_id": "47624850121"
       }
     },
     "4780": {
@@ -277755,7 +277761,7 @@
       "last_plan": {
         "source_id": "22173082",
         "display_name": "Black Death 1080p CZ Dabing",
-        "planned_at": "2026-11-25T10:16:17.934415+00:00"
+        "planned_at": "2026-12-06T10:58:27.382460+00:00"
       },
       "previous_target_id": "31366517",
       "prepared": {
@@ -427781,7 +427787,7 @@
       "last_plan": {
         "source_id": "34943701",
         "display_name": "Dirty Love 720p CZ Dabing",
-        "planned_at": "2026-12-06T10:58:21.953341+00:00"
+        "planned_at": "2026-12-06T10:58:27.806495+00:00"
       },
       "source_repair_requested": {
         "source_id": "34943701",
@@ -431594,5 +431600,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:58:22.221385+00:00"
+  "updated_at": "2026-12-06T10:58:28.124474+00:00"
 }
