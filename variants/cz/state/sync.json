@@ -126882,6 +126882,12 @@
       "source_repair_requested": {
         "source_id": "34119572",
         "requested_at": "2026-12-06T09:39:43.264596+00:00"
+      },
+      "claim": {
+        "worker_id": "2a293d884ea943449491e440bef844af-shard-0",
+        "claimed_at": "2026-12-06T11:19:20.058012+00:00",
+        "lease_expires_at": "2026-12-06T17:19:20.058012+00:00",
+        "run_id": "47624850121"
       }
     },
     "2820": {
@@ -127924,7 +127930,7 @@
       "last_plan": {
         "source_id": "34884217",
         "display_name": "Draft Day 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:19:16.432019+00:00"
+        "planned_at": "2026-12-06T11:19:21.116756+00:00"
       },
       "source_repair_requested": {
         "source_id": "34884217",
@@ -281070,7 +281076,7 @@
       "last_plan": {
         "source_id": "29667018",
         "display_name": "Here Comes the Boom 720p CZ Dabing",
-        "planned_at": "2026-11-25T12:39:30.979328+00:00"
+        "planned_at": "2026-12-06T11:19:20.667733+00:00"
       },
       "previous_target_id": "31369919",
       "prepared": {
@@ -281090,17 +281096,23 @@
           "attempted_at": "2026-11-25T12:42:35.123993+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33253522",
-        "display_name": "Burlesque 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:19:15.755114+00:00"
-      },
       "previous_target_id": "31369928",
-      "prepared": {
+      "upload": {
         "target_video_id": "31369928",
+        "display_name": "Burlesque 1080p CZ Dabing",
+        "source_id": "33253522",
+        "source_url": "https://sdilej.cz/33253522/variete-2010-cz-dab-1080p.mkv",
+        "source_filename": "Varieté 2010 CZ dab 1080p.mkv",
         "size_bytes": 2794838232,
-        "prepared_at": "2026-11-25T12:39:56.230666+00:00",
-        "relay_source_id": "33253522"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.8150685429573059,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/burlesque-1080p-cz-dabing-mkv/c55350deec5ff6cd",
+        "uploaded_at": "2026-12-06T11:19:21.421773+00:00"
       }
     },
     "11315": {
@@ -432211,5 +432223,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:19:16.432033+00:00"
+  "updated_at": "2026-12-06T11:19:21.421801+00:00"
 }
