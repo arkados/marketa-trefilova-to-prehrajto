@@ -274639,6 +274639,14 @@
           "target_video_id": "31363448",
           "permanent": false,
           "attempted_at": "2026-11-25T08:11:54.605548+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32585423",
+          "target_video_id": "31363448",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:37:37.902925+00:00"
         }
       ],
       "last_plan": {
@@ -274646,19 +274654,7 @@
         "display_name": "Retirement Home (Maison de retraite) 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:37:16.341895+00:00"
       },
-      "previous_target_id": "31363448",
-      "prepared": {
-        "target_video_id": "31363448",
-        "size_bytes": 3331487168,
-        "prepared_at": "2026-11-25T08:08:29.579196+00:00",
-        "relay_source_id": "32585423"
-      },
-      "claim": {
-        "worker_id": "64c1b9061e87405aa484b7f3fbd6daf8-shard-0",
-        "claimed_at": "2026-12-06T10:37:24.300699+00:00",
-        "lease_expires_at": "2026-12-06T16:37:24.300699+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31363448"
     },
     "30140": {
       "attempts": [
@@ -431045,5 +431041,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:37:34.614486+00:00"
+  "updated_at": "2026-12-06T10:37:37.902950+00:00"
 }
