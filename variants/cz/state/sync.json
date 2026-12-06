@@ -126118,6 +126118,12 @@
       "source_repair_requested": {
         "source_id": "32933361",
         "requested_at": "2026-12-06T09:39:01.372335+00:00"
+      },
+      "claim": {
+        "worker_id": "ad1c95e01da54cbf86c1aad73e8491aa-shard-0",
+        "claimed_at": "2026-12-06T11:18:50.385711+00:00",
+        "lease_expires_at": "2026-12-06T17:18:50.385711+00:00",
+        "run_id": "47624850121"
       }
     },
     "23658": {
@@ -280953,17 +280959,23 @@
           "attempted_at": "2026-11-25T12:39:21.083553+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "31105680",
-        "display_name": "The Fourth Passenger (El cuarto pasajero) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:18:41.687251+00:00"
-      },
       "previous_target_id": "31369822",
-      "prepared": {
+      "upload": {
         "target_video_id": "31369822",
+        "display_name": "The Fourth Passenger (El cuarto pasajero) 1080p CZ Dabing",
+        "source_id": "31105680",
+        "source_url": "https://sdilej.cz/31105680/ctvrty-pasazer-el-cuarto-pasajero-2022-esp-cz-dabing-1080p.mkv",
+        "source_filename": "Čtvrtý pasažér - El cuarto pasajero (2022) ESP+CZ DABING 1080p.mkv",
         "size_bytes": 3887962736,
-        "prepared_at": "2026-11-25T12:35:39.354528+00:00",
-        "relay_source_id": "31105680"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.870629072189331,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-fourth-passenger-el-cuarto-pasajero-1080p-cz-dabing-mkv/78cf75c3835d0cc4",
+        "uploaded_at": "2026-12-06T11:18:51.070579+00:00"
       }
     },
     "14498": {
@@ -281014,7 +281026,7 @@
       "last_plan": {
         "source_id": "11745085",
         "display_name": "Tad the Lost Explorer and the Secret of King Midas (Tadeo Jones 2: El secreto del rey Midas) 1080p CZ Dabing",
-        "planned_at": "2026-11-25T12:37:44.071357+00:00"
+        "planned_at": "2026-12-06T11:18:50.751521+00:00"
       },
       "previous_target_id": "31369861",
       "prepared": {
@@ -432201,5 +432213,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:18:45.548577+00:00"
+  "updated_at": "2026-12-06T11:18:51.070602+00:00"
 }
