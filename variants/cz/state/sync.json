@@ -247061,6 +247061,12 @@
         "size_bytes": 2103801414,
         "prepared_at": "2026-11-24T07:08:04.339364+00:00",
         "relay_source_id": "34670353"
+      },
+      "claim": {
+        "worker_id": "1265237414af4565ae551741e7d77d5e-shard-0",
+        "claimed_at": "2026-12-06T06:50:47.377771+00:00",
+        "lease_expires_at": "2026-12-06T12:50:47.377771+00:00",
+        "run_id": "47594454560"
       }
     },
     "13753": {
@@ -247111,7 +247117,7 @@
       "last_plan": {
         "source_id": "34695142",
         "display_name": "Lift Me Up 1080p CZ Dabing",
-        "planned_at": "2026-11-24T07:08:43.535293+00:00"
+        "planned_at": "2026-12-06T06:50:48.248114+00:00"
       },
       "previous_target_id": "31325334",
       "prepared": {
@@ -397849,13 +397855,6 @@
     "9069": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34064054",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:41:28.099744+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34064054",
           "reason": "Source detail has no authenticated download link; source_id=34064054",
@@ -397868,6 +397867,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34064054",
           "permanent": false,
           "attempted_at": "2026-12-06T01:34:21.987030+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34064054",
+          "reason": "Source detail has no authenticated download link; source_id=34064054",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:50:49.300651+00:00"
         }
       ],
       "last_plan": {
@@ -397877,7 +397883,7 @@
       },
       "source_repair_requested": {
         "source_id": "34064054",
-        "requested_at": "2026-12-06T01:34:21.987013+00:00"
+        "requested_at": "2026-12-06T06:50:49.300636+00:00"
       }
     },
     "18918": {
@@ -398553,7 +398559,7 @@
       "last_plan": {
         "source_id": "34942605",
         "display_name": "When Will I Be Loved 720p CZ Dabing",
-        "planned_at": "2026-12-06T06:50:43.602370+00:00"
+        "planned_at": "2026-12-06T06:50:48.824446+00:00"
       },
       "source_repair_requested": {
         "source_id": "34942605",
@@ -426195,5 +426201,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:50:43.602383+00:00"
+  "updated_at": "2026-12-06T06:50:49.300656+00:00"
 }
