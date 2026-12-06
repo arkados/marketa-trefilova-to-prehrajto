@@ -125046,6 +125046,12 @@
       "source_repair_requested": {
         "source_id": "32857178",
         "requested_at": "2026-12-06T07:56:44.652553+00:00"
+      },
+      "claim": {
+        "worker_id": "be8d3a5648c64d478c4e4d139e886890-shard-0",
+        "claimed_at": "2026-12-06T09:38:43.343994+00:00",
+        "lease_expires_at": "2026-12-06T15:38:43.343994+00:00",
+        "run_id": "47624850121"
       }
     },
     "12106": {
@@ -265911,17 +265917,23 @@
           "attempted_at": "2026-11-25T00:25:46.904806+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "24012307",
-        "display_name": "You Only Live Once (Sólo se vive una vez) 720p CZ Dabing",
-        "planned_at": "2026-12-06T09:38:38.837654+00:00"
-      },
       "previous_target_id": "31354093",
-      "prepared": {
+      "upload": {
         "target_video_id": "31354093",
+        "display_name": "You Only Live Once (Sólo se vive una vez) 720p CZ Dabing",
+        "source_id": "24012307",
+        "source_url": "https://sdilej.cz/24012307/zijeme-jen-jednou-2017-cz.mkv",
+        "source_filename": "Zijeme_jen_jednou_2017_CZ.mkv",
         "size_bytes": 2058856906,
-        "prepared_at": "2026-11-25T00:20:20.872854+00:00",
-        "relay_source_id": "24012307"
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9570550918579102,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/you-only-live-once-solo-se-vive-una-vez-720p-cz-dabing-mkv/765abf3ce7a0b002",
+        "uploaded_at": "2026-12-06T09:38:44.030523+00:00"
       }
     },
     "7080": {
@@ -265992,7 +266004,7 @@
       "last_plan": {
         "source_id": "26986283",
         "display_name": "The World to Come SD CZ Dabing",
-        "planned_at": "2026-11-25T00:24:06.054139+00:00"
+        "planned_at": "2026-12-06T09:38:43.721461+00:00"
       },
       "previous_target_id": "31354157",
       "prepared": {
@@ -429501,5 +429513,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:38:39.553148+00:00"
+  "updated_at": "2026-12-06T09:38:44.030551+00:00"
 }
