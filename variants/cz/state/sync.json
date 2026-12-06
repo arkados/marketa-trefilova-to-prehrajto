@@ -258131,6 +258131,12 @@
         "size_bytes": 2097439674,
         "prepared_at": "2026-11-24T18:44:59.632902+00:00",
         "relay_source_id": "26245329"
+      },
+      "claim": {
+        "worker_id": "a53c30a8111141fb832808f9e747d977-shard-0",
+        "claimed_at": "2026-12-06T08:48:13.634553+00:00",
+        "lease_expires_at": "2026-12-06T14:48:13.634553+00:00",
+        "run_id": "47624850121"
       }
     },
     "4376": {
@@ -258172,7 +258178,7 @@
       "last_plan": {
         "source_id": "34674504",
         "display_name": "Aces Go Places 4 (ZuiJiaPaiDangZhiQianLiJiuChaPo) SD CZ Dabing",
-        "planned_at": "2026-11-24T18:47:39.539173+00:00"
+        "planned_at": "2026-12-06T08:48:13.982734+00:00"
       },
       "previous_target_id": "31346005",
       "prepared": {
@@ -258180,6 +258186,12 @@
         "size_bytes": 1150387872,
         "prepared_at": "2026-11-24T18:47:45.058507+00:00",
         "relay_source_id": "34674504"
+      },
+      "claim": {
+        "worker_id": "e55753dc0262414dbe3e5fef2a3c8e78-shard-0",
+        "claimed_at": "2026-12-06T08:48:15.613394+00:00",
+        "lease_expires_at": "2026-12-06T14:48:15.613394+00:00",
+        "run_id": "47624850121"
       }
     },
     "29172": {
@@ -337041,13 +337053,6 @@
     "13805": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33884702",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T21:00:06.650255+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33884702",
           "reason": "Source detail has no authenticated download link; source_id=33884702",
@@ -337060,16 +337065,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33884702",
           "permanent": false,
           "attempted_at": "2026-12-06T06:28:05.210154+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33884702",
+          "reason": "Source detail has no authenticated download link; source_id=33884702",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:48:16.516644+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33884702",
         "display_name": "Baby Mama 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:48:09.672070+00:00"
+        "planned_at": "2026-12-06T08:48:14.405681+00:00"
       },
       "source_repair_requested": {
         "source_id": "33884702",
-        "requested_at": "2026-12-06T06:28:05.210136+00:00"
+        "requested_at": "2026-12-06T08:48:16.516624+00:00"
       }
     },
     "8170": {
@@ -337391,7 +337403,7 @@
       "last_plan": {
         "source_id": "34102641",
         "display_name": "Operation Christmas Drop 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:28:13.238192+00:00"
+        "planned_at": "2026-12-06T08:48:14.675692+00:00"
       },
       "source_repair_requested": {
         "source_id": "34102641",
@@ -428169,5 +428181,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:48:09.672087+00:00"
+  "updated_at": "2026-12-06T08:48:16.516648+00:00"
 }
