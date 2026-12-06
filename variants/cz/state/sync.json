@@ -282970,6 +282970,14 @@
           "target_video_id": "31372067",
           "permanent": false,
           "attempted_at": "2026-11-25T14:05:37.547339+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "26863696",
+          "target_video_id": "31372067",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:36:08.770703+00:00"
         }
       ],
       "last_plan": {
@@ -282977,19 +282985,7 @@
         "display_name": "Red Eye 4K CZ Dabing",
         "planned_at": "2026-12-06T11:35:59.122511+00:00"
       },
-      "previous_target_id": "31372067",
-      "prepared": {
-        "target_video_id": "31372067",
-        "size_bytes": 9343284928,
-        "prepared_at": "2026-11-25T13:57:04.162643+00:00",
-        "relay_source_id": "26863696"
-      },
-      "claim": {
-        "worker_id": "3236122a874c4f86ac3f995b772b6693-shard-0",
-        "claimed_at": "2026-12-06T11:36:00.771074+00:00",
-        "lease_expires_at": "2026-12-06T17:36:00.771074+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31372067"
     },
     "12389": {
       "attempts": [
@@ -432570,5 +432566,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:36:05.167074+00:00"
+  "updated_at": "2026-12-06T11:36:08.770739+00:00"
 }
