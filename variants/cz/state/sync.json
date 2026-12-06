@@ -251021,6 +251021,14 @@
           "target_video_id": "31330205",
           "permanent": false,
           "attempted_at": "2026-11-24T09:50:28.911846+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34465713",
+          "target_video_id": "31330205",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:04:44.520687+00:00"
         }
       ],
       "last_plan": {
@@ -251028,19 +251036,7 @@
         "display_name": "Lassie Come Home (Lassie - Eine abenteuerliche Reise) (2020) 720p CZ Dabing",
         "planned_at": "2026-12-06T08:04:34.005580+00:00"
       },
-      "previous_target_id": "31330205",
-      "prepared": {
-        "target_video_id": "31330205",
-        "size_bytes": 2266757956,
-        "prepared_at": "2026-11-24T09:47:38.067218+00:00",
-        "relay_source_id": "34465713"
-      },
-      "claim": {
-        "worker_id": "ad3ca3b1063e4ca7ab29fb02276174c0-shard-0",
-        "claimed_at": "2026-12-06T08:04:39.592497+00:00",
-        "lease_expires_at": "2026-12-06T14:04:39.592497+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31330205"
     },
     "7673": {
       "attempts": [
@@ -426929,5 +426925,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:04:40.690996+00:00"
+  "updated_at": "2026-12-06T08:04:44.520708+00:00"
 }
