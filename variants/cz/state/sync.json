@@ -136706,13 +136706,6 @@
           "source_id": "32203585",
           "target_video_id": "30986193",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:38:26.094595+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32203585",
-          "target_video_id": "30986193",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:21:17.630291+00:00"
         },
         {
@@ -136721,6 +136714,13 @@
           "target_video_id": "30986193",
           "permanent": false,
           "attempted_at": "2026-11-25T01:28:13.435708+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32203585",
+          "target_video_id": "30986193",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:46:41.068797+00:00"
         }
       ],
       "last_plan": {
@@ -136734,12 +136734,6 @@
         "size_bytes": 20800000000,
         "prepared_at": "2026-11-10T23:33:26.685582+00:00",
         "relay_source_id": "32203585"
-      },
-      "claim": {
-        "worker_id": "681bf133bfa64c83bb764b24b2b99cc0-shard-0",
-        "claimed_at": "2026-12-06T09:46:28.296850+00:00",
-        "lease_expires_at": "2026-12-06T15:46:28.296850+00:00",
-        "run_id": "47624850121"
       }
     },
     "35517": {
@@ -193718,7 +193712,7 @@
       "last_plan": {
         "source_id": "34060152",
         "display_name": "The Ninth Gate 4K CZ Dabing",
-        "planned_at": "2026-12-06T09:46:36.859324+00:00"
+        "planned_at": "2026-12-06T09:46:42.107148+00:00"
       },
       "source_repair_requested": {
         "source_id": "34060152",
@@ -267551,17 +267545,23 @@
           "attempted_at": "2026-11-25T01:30:34.857573+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34085031",
-        "display_name": "Happy Easter (Joyeuses Pâques) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:46:36.405925+00:00"
-      },
       "previous_target_id": "31355314",
-      "prepared": {
+      "upload": {
         "target_video_id": "31355314",
+        "display_name": "Happy Easter (Joyeuses Pâques) 1080p CZ Dabing",
+        "source_id": "34085031",
+        "source_url": "https://sdilej.cz/34085031/vesele-velikonoce-1984-komedie-jean-paul-belmondo-sophie-marceau-czdab.fhd.mkv",
+        "source_filename": "Veselé Velikonoce (1984) komedie Jean-Paul Belmondo, Sophie Marceau CZdab.FHD.mkv",
         "size_bytes": 1808052584,
-        "prepared_at": "2026-11-25T01:28:25.705968+00:00",
-        "relay_source_id": "34085031"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.9728983640670776,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/happy-easter-joyeuses-paques-1080p-cz-dabing-mkv/4c6ea62c24c27d19",
+        "uploaded_at": "2026-12-06T09:46:42.413267+00:00"
       }
     },
     "32136": {
@@ -267592,7 +267592,7 @@
       "last_plan": {
         "source_id": "32815058",
         "display_name": "Winter War SD CZ Dabing",
-        "planned_at": "2026-11-25T01:28:37.744379+00:00"
+        "planned_at": "2026-12-06T09:46:41.689659+00:00"
       },
       "previous_target_id": "31355318",
       "prepared": {
@@ -429760,5 +429760,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:46:36.859338+00:00"
+  "updated_at": "2026-12-06T09:46:42.413292+00:00"
 }
