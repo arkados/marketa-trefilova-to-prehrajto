@@ -65591,6 +65591,12 @@
       "source_repair_requested": {
         "source_id": "30175789",
         "requested_at": "2026-12-06T09:27:56.551325+00:00"
+      },
+      "claim": {
+        "worker_id": "cc9a0c26e9fc4ccc8d61a7d8758b8890-shard-0",
+        "claimed_at": "2026-12-06T11:06:13.346470+00:00",
+        "lease_expires_at": "2026-12-06T17:06:13.346470+00:00",
+        "run_id": "47624850121"
       }
     },
     "10940": {
@@ -278863,7 +278869,7 @@
       "last_plan": {
         "source_id": "31221946",
         "display_name": "Revenge (2017) 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:06:09.094530+00:00"
+        "planned_at": "2026-12-06T11:06:13.709086+00:00"
       },
       "previous_target_id": "31367271",
       "prepared": {
@@ -278881,6 +278887,14 @@
           "target_video_id": "31367274",
           "permanent": false,
           "attempted_at": "2026-11-25T11:00:59.356701+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29126681",
+          "target_video_id": "31367274",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:06:14.042173+00:00"
         }
       ],
       "last_plan": {
@@ -278888,19 +278902,7 @@
         "display_name": "Batman: The Killing Joke 720p CZ Dabing",
         "planned_at": "2026-12-06T11:06:04.219675+00:00"
       },
-      "previous_target_id": "31367274",
-      "prepared": {
-        "target_video_id": "31367274",
-        "size_bytes": 1727117802,
-        "prepared_at": "2026-11-25T10:58:13.198569+00:00",
-        "relay_source_id": "29126681"
-      },
-      "claim": {
-        "worker_id": "cf4a85b3b3bb43c1b6a35356742a8950-shard-0",
-        "claimed_at": "2026-12-06T11:06:08.729945+00:00",
-        "lease_expires_at": "2026-12-06T17:06:08.729945+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31367274"
     },
     "15137": {
       "attempts": []
@@ -431798,5 +431800,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:06:09.526534+00:00"
+  "updated_at": "2026-12-06T11:06:14.042195+00:00"
 }
