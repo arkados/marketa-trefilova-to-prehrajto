@@ -228160,6 +228160,12 @@
       "source_repair_requested": {
         "source_id": "35180344",
         "requested_at": "2026-12-06T09:56:11.434082+00:00"
+      },
+      "claim": {
+        "worker_id": "e2e35bd0efb04f789ce31db3353deb98-shard-0",
+        "claimed_at": "2026-12-06T11:33:11.592260+00:00",
+        "lease_expires_at": "2026-12-06T17:33:11.592260+00:00",
+        "run_id": "47624850121"
       }
     },
     "3840": {
@@ -282585,17 +282591,23 @@
           "attempted_at": "2026-11-25T13:45:01.687469+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34830810",
-        "display_name": "Disclosure Day 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:33:06.201519+00:00"
-      },
       "previous_target_id": "31371767",
-      "prepared": {
+      "upload": {
         "target_video_id": "31371767",
+        "display_name": "Disclosure Day 4K CZ Dabing",
+        "source_id": "34830810",
+        "source_url": "https://sdilej.cz/34830810/disclosure-day-2026.mkv",
+        "source_filename": "Disclosure day 2026.mkv",
         "size_bytes": 5683066237,
-        "prepared_at": "2026-11-25T13:38:34.869892+00:00",
-        "relay_source_id": "34830810"
+        "width": 3840,
+        "height": 1606,
+        "audio_language": "cs",
+        "language_probability": 0.9675957560539246,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/disclosure-day-4k-cz-dabing-mkv/d2fee887c09614ed",
+        "uploaded_at": "2026-12-06T11:33:12.191492+00:00"
       }
     },
     "4847": {
@@ -432484,5 +432496,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:33:06.898273+00:00"
+  "updated_at": "2026-12-06T11:33:12.191514+00:00"
 }
