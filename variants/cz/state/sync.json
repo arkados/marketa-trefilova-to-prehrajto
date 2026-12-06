@@ -267317,6 +267317,14 @@
           "target_video_id": "31355205",
           "permanent": false,
           "attempted_at": "2026-11-25T01:24:20.099162+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34389224",
+          "target_video_id": "31355205",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:45:40.780527+00:00"
         }
       ],
       "last_plan": {
@@ -267324,19 +267332,7 @@
         "display_name": "Fackham Hall 1080p CZ Dabing",
         "planned_at": "2026-12-06T09:45:27.030056+00:00"
       },
-      "previous_target_id": "31355205",
-      "prepared": {
-        "target_video_id": "31355205",
-        "size_bytes": 2119454640,
-        "prepared_at": "2026-11-25T01:22:21.245962+00:00",
-        "relay_source_id": "34389224"
-      },
-      "claim": {
-        "worker_id": "e0ba2d75f4a442b39ca7f6c8f80f1b30-shard-0",
-        "claimed_at": "2026-12-06T09:45:31.467162+00:00",
-        "lease_expires_at": "2026-12-06T15:45:31.467162+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31355205"
     },
     "25571": {
       "attempts": []
@@ -429733,5 +429729,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:45:37.650839+00:00"
+  "updated_at": "2026-12-06T09:45:40.780549+00:00"
 }
