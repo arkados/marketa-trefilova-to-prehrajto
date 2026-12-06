@@ -250791,6 +250791,14 @@
           "target_video_id": "31329858",
           "permanent": false,
           "attempted_at": "2026-11-24T09:38:13.839086+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "17304348",
+          "target_video_id": "31329858",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:03:27.013000+00:00"
         }
       ],
       "last_plan": {
@@ -250798,19 +250806,7 @@
         "display_name": "Barbie in a Mermaid Tale 2 SD CZ Dabing",
         "planned_at": "2026-12-06T08:03:09.452364+00:00"
       },
-      "previous_target_id": "31329858",
-      "prepared": {
-        "target_video_id": "31329858",
-        "size_bytes": 870801408,
-        "prepared_at": "2026-11-24T09:37:14.649430+00:00",
-        "relay_source_id": "17304348"
-      },
-      "claim": {
-        "worker_id": "e8185d03657245edb3d08427d59c4c4b-shard-0",
-        "claimed_at": "2026-12-06T08:03:13.469988+00:00",
-        "lease_expires_at": "2026-12-06T14:03:13.469988+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31329858"
     },
     "26211": {
       "attempts": [
@@ -426895,5 +426891,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:03:23.633865+00:00"
+  "updated_at": "2026-12-06T08:03:27.013023+00:00"
 }
