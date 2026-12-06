@@ -271902,6 +271902,14 @@
           "target_video_id": "31359397",
           "permanent": false,
           "attempted_at": "2026-11-25T05:14:01.980259+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "17331049",
+          "target_video_id": "31359397",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:16:11.937704+00:00"
         }
       ],
       "last_plan": {
@@ -271909,19 +271917,7 @@
         "display_name": "Beauty and the Beast (La belle et la bête) (2014) 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:15:56.903412+00:00"
       },
-      "previous_target_id": "31359397",
-      "prepared": {
-        "target_video_id": "31359397",
-        "size_bytes": 3515305984,
-        "prepared_at": "2026-11-25T05:08:51.496209+00:00",
-        "relay_source_id": "17331049"
-      },
-      "claim": {
-        "worker_id": "8b64d46d636547e8a5cd6d53094f60dc-shard-0",
-        "claimed_at": "2026-12-06T10:16:02.368691+00:00",
-        "lease_expires_at": "2026-12-06T16:16:02.368691+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31359397"
     },
     "25432": {
       "attempts": []
@@ -430567,5 +430563,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:16:08.888974+00:00"
+  "updated_at": "2026-12-06T10:16:11.937739+00:00"
 }
