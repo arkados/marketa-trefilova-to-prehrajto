@@ -230350,6 +230350,12 @@
       "source_repair_requested": {
         "source_id": "34847558",
         "requested_at": "2026-12-06T04:34:38.741467+00:00"
+      },
+      "claim": {
+        "worker_id": "f2b7c236125d42a2ba20731da7e0ec1d-shard-0",
+        "claimed_at": "2026-12-06T08:17:06.116854+00:00",
+        "lease_expires_at": "2026-12-06T14:17:06.116854+00:00",
+        "run_id": "47624850121"
       }
     },
     "27506": {
@@ -230483,7 +230489,7 @@
       "last_plan": {
         "source_id": "30137261",
         "display_name": "Christmas in Love 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:17:02.525296+00:00"
+        "planned_at": "2026-12-06T08:17:07.167479+00:00"
       },
       "source_repair_requested": {
         "source_id": "30137261",
@@ -253229,7 +253235,7 @@
       "last_plan": {
         "source_id": "34207979",
         "display_name": "The Thursday Murder Club 4K CZ Dabing",
-        "planned_at": "2026-11-24T11:33:47.473330+00:00"
+        "planned_at": "2026-12-06T08:17:06.770935+00:00"
       },
       "previous_target_id": "31333332",
       "prepared": {
@@ -253237,6 +253243,12 @@
         "size_bytes": 7618017002,
         "prepared_at": "2026-11-24T11:33:51.902355+00:00",
         "relay_source_id": "34207979"
+      },
+      "claim": {
+        "worker_id": "b8c94a151c6248428e2339db8f7c9ee1-shard-0",
+        "claimed_at": "2026-12-06T08:17:07.786629+00:00",
+        "lease_expires_at": "2026-12-06T14:17:07.786629+00:00",
+        "run_id": "47624850121"
       }
     },
     "4042": {
@@ -253301,17 +253313,23 @@
           "attempted_at": "2026-11-24T11:42:38.022246+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29780370",
-        "display_name": "The Casagrandes Movie 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:17:01.870011+00:00"
-      },
       "previous_target_id": "31333522",
-      "prepared": {
+      "upload": {
         "target_video_id": "31333522",
+        "display_name": "The Casagrandes Movie 1080p CZ Dabing",
+        "source_id": "29780370",
+        "source_url": "https://sdilej.cz/29780370/casagrandovi-ve-filmu-2024.mkv",
+        "source_filename": "Casagrandovi ve filmu 2024.mkv",
         "size_bytes": 2108896656,
-        "prepared_at": "2026-11-24T11:40:45.264317+00:00",
-        "relay_source_id": "29780370"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9700578451156616,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-casagrandes-movie-1080p-cz-dabing-mkv/323bc2352f2d1f8f",
+        "uploaded_at": "2026-12-06T08:17:08.191547+00:00"
       }
     },
     "13770": {
@@ -427345,5 +427363,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:17:02.525310+00:00"
+  "updated_at": "2026-12-06T08:17:08.191567+00:00"
 }
