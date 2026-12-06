@@ -73344,13 +73344,6 @@
           "source_id": "34087334",
           "reason": "Source detail has no authenticated download link; source_id=34087334",
           "permanent": false,
-          "attempted_at": "2026-12-06T02:56:07.883046+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34087334",
-          "reason": "Source detail has no authenticated download link; source_id=34087334",
-          "permanent": false,
           "attempted_at": "2026-12-06T07:10:30.833140+00:00"
         },
         {
@@ -73359,16 +73352,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34087334",
           "permanent": false,
           "attempted_at": "2026-12-06T09:29:22.001406+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34087334",
+          "reason": "Source detail has no authenticated download link; source_id=34087334",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:07:50.227453+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34087334",
         "display_name": "One Night in Miami... 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:07:35.868971+00:00"
+        "planned_at": "2026-12-06T11:07:48.205184+00:00"
       },
       "source_repair_requested": {
         "source_id": "34087334",
-        "requested_at": "2026-12-06T09:29:22.001385+00:00"
+        "requested_at": "2026-12-06T11:07:50.227434+00:00"
       }
     },
     "18906": {
@@ -75466,7 +75466,7 @@
       "last_plan": {
         "source_id": "30766872",
         "display_name": "36 Quai des Orfèvres 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:29:36.013482+00:00"
+        "planned_at": "2026-12-06T11:07:48.497379+00:00"
       },
       "source_repair_requested": {
         "source_id": "30766872",
@@ -279160,7 +279160,7 @@
       "last_plan": {
         "source_id": "33745572",
         "display_name": "Red Dawn (1984) 1080p CZ Dabing",
-        "planned_at": "2026-11-25T11:15:03.164435+00:00"
+        "planned_at": "2026-12-06T11:07:47.731664+00:00"
       },
       "previous_target_id": "31367842",
       "prepared": {
@@ -279168,6 +279168,12 @@
         "size_bytes": 2731310854,
         "prepared_at": "2026-11-25T11:15:09.207274+00:00",
         "relay_source_id": "33745572"
+      },
+      "claim": {
+        "worker_id": "a7d469a0d74647d1ad92943aa72fe6e1-shard-0",
+        "claimed_at": "2026-12-06T11:07:49.440628+00:00",
+        "lease_expires_at": "2026-12-06T17:07:49.440628+00:00",
+        "run_id": "47624850121"
       }
     },
     "13084": {
@@ -431844,5 +431850,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:07:43.403354+00:00"
+  "updated_at": "2026-12-06T11:07:50.227458+00:00"
 }
