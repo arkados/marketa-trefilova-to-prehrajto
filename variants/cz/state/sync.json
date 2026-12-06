@@ -253820,6 +253820,12 @@
       "source_repair_requested": {
         "source_id": "34177286",
         "requested_at": "2026-12-06T04:58:10.267762+00:00"
+      },
+      "claim": {
+        "worker_id": "1a16b7b273d546caa666e28912c51ad3-shard-0",
+        "claimed_at": "2026-12-06T08:21:48.403708+00:00",
+        "lease_expires_at": "2026-12-06T14:21:48.403708+00:00",
+        "run_id": "47624850121"
       }
     },
     "4183": {
@@ -254124,17 +254130,23 @@
           "attempted_at": "2026-11-24T12:23:55.996269+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34008738",
-        "display_name": "The Forbidden Kingdom 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:21:44.071675+00:00"
-      },
       "previous_target_id": "31334729",
-      "prepared": {
+      "upload": {
         "target_video_id": "31334729",
+        "display_name": "The Forbidden Kingdom 1080p CZ Dabing",
+        "source_id": "34008738",
+        "source_url": "https://sdilej.cz/34008738/zakazane-kralovstvi-2008-cz-dab-1080p.mkv",
+        "source_filename": "Zakázané království 2008 CZ dab 1080p.mkv",
         "size_bytes": 2200369083,
-        "prepared_at": "2026-11-24T12:21:15.501850+00:00",
-        "relay_source_id": "34008738"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9827661514282227,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-forbidden-kingdom-1080p-cz-dabing-mkv/0865fd75ddcfabcc",
+        "uploaded_at": "2026-12-06T08:21:49.463878+00:00"
       }
     },
     "4248": {
@@ -254173,7 +254185,7 @@
       "last_plan": {
         "source_id": "25725640",
         "display_name": "Letters to Juliet 1080p CZ Dabing",
-        "planned_at": "2026-11-24T12:23:51.731801+00:00"
+        "planned_at": "2026-12-06T08:21:48.748390+00:00"
       },
       "previous_target_id": "31334800",
       "prepared": {
@@ -254213,7 +254225,7 @@
       "last_plan": {
         "source_id": "31296729",
         "display_name": "Bad Boys: Ride or Die 4K CZ Dabing",
-        "planned_at": "2026-12-06T08:21:44.741414+00:00"
+        "planned_at": "2026-12-06T08:21:49.164931+00:00"
       },
       "source_repair_requested": {
         "source_id": "31296729",
@@ -427495,5 +427507,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:21:44.741427+00:00"
+  "updated_at": "2026-12-06T08:21:49.463911+00:00"
 }
