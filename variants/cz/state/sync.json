@@ -249683,6 +249683,14 @@
           "target_video_id": "31328709",
           "permanent": false,
           "attempted_at": "2026-11-24T09:00:56.874242+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34596844",
+          "target_video_id": "31328709",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T07:57:50.262261+00:00"
         }
       ],
       "last_plan": {
@@ -249690,19 +249698,7 @@
         "display_name": "Cycle of Time 1080p CZ Dabing",
         "planned_at": "2026-12-06T07:57:33.990332+00:00"
       },
-      "previous_target_id": "31328709",
-      "prepared": {
-        "target_video_id": "31328709",
-        "size_bytes": 3775453214,
-        "prepared_at": "2026-11-24T08:56:45.790056+00:00",
-        "relay_source_id": "34596844"
-      },
-      "claim": {
-        "worker_id": "4612d57d73e244268121f6f4b7433213-shard-0",
-        "claimed_at": "2026-12-06T07:57:37.929780+00:00",
-        "lease_expires_at": "2026-12-06T13:57:37.929780+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31328709"
     },
     "5473": {
       "attempts": [
@@ -426701,5 +426697,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:57:47.203728+00:00"
+  "updated_at": "2026-12-06T07:57:50.262283+00:00"
 }
