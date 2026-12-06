@@ -98346,6 +98346,12 @@
       "source_repair_requested": {
         "source_id": "31441620",
         "requested_at": "2026-12-06T07:53:18.465695+00:00"
+      },
+      "claim": {
+        "worker_id": "6d51a45772d746a082921371f0933307-shard-0",
+        "claimed_at": "2026-12-06T09:33:29.707833+00:00",
+        "lease_expires_at": "2026-12-06T15:33:29.707833+00:00",
+        "run_id": "47624850121"
       }
     },
     "2655": {
@@ -264961,17 +264967,23 @@
           "attempted_at": "2026-11-24T23:33:37.729663+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29538587",
-        "display_name": "Little Witch on a Broomstick (Saxána a Lexikon kouzel) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:33:24.757388+00:00"
-      },
       "previous_target_id": "31352793",
-      "prepared": {
+      "upload": {
         "target_video_id": "31352793",
+        "display_name": "Little Witch on a Broomstick (Saxána a Lexikon kouzel) 1080p CZ Dabing",
+        "source_id": "29538587",
+        "source_url": "https://sdilej.cz/29538587/02.saxana-a-lexikon-kouzel-2011.hd.mkv",
+        "source_filename": "02.Saxana a Lexikon kouzel 2011.HD.mkv",
         "size_bytes": 2366712635,
-        "prepared_at": "2026-11-24T23:31:07.297400+00:00",
-        "relay_source_id": "29538587"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9700435996055603,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/little-witch-on-a-broomstick-saxana-a-lexikon-kouzel-1080p-cz-dabing-mkv/b31029d98a2bfe38",
+        "uploaded_at": "2026-12-06T09:33:31.431815+00:00"
       }
     },
     "33344": {
@@ -265067,7 +265079,7 @@
       "last_plan": {
         "source_id": "18510679",
         "display_name": "The Right One SD CZ Dabing",
-        "planned_at": "2026-11-24T23:33:06.945006+00:00"
+        "planned_at": "2026-12-06T09:33:31.147743+00:00"
       },
       "previous_target_id": "31352847",
       "prepared": {
@@ -429332,5 +429344,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:33:25.511679+00:00"
+  "updated_at": "2026-12-06T09:33:31.431833+00:00"
 }
