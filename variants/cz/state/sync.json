@@ -257148,6 +257148,12 @@
         "size_bytes": 2233677214,
         "prepared_at": "2026-11-24T17:23:52.064890+00:00",
         "relay_source_id": "34850911"
+      },
+      "claim": {
+        "worker_id": "a0dc93fe4ec042a09eef9a50f69541c3-shard-0",
+        "claimed_at": "2026-12-06T08:43:49.161253+00:00",
+        "lease_expires_at": "2026-12-06T14:43:49.161253+00:00",
+        "run_id": "47624850121"
       }
     },
     "25864": {
@@ -257166,7 +257172,7 @@
       "last_plan": {
         "source_id": "30195356",
         "display_name": "One Christmas Eve 1080p CZ Dabing",
-        "planned_at": "2026-11-24T17:23:55.340465+00:00"
+        "planned_at": "2026-12-06T08:43:49.520255+00:00"
       },
       "previous_target_id": "31343694",
       "prepared": {
@@ -323494,13 +323500,6 @@
     "6099": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32633935",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:47:58.818312+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "32633935",
           "reason": "Source detail has no authenticated download link; source_id=32633935",
@@ -323513,6 +323512,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32633935",
           "permanent": false,
           "attempted_at": "2026-12-06T06:25:19.903451+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32633935",
+          "reason": "Source detail has no authenticated download link; source_id=32633935",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:43:50.313862+00:00"
         }
       ],
       "last_plan": {
@@ -323522,7 +323528,7 @@
       },
       "source_repair_requested": {
         "source_id": "32633935",
-        "requested_at": "2026-12-06T06:25:19.903429+00:00"
+        "requested_at": "2026-12-06T08:43:50.313833+00:00"
       }
     },
     "5300": {
@@ -324785,7 +324791,7 @@
       "last_plan": {
         "source_id": "30652528",
         "display_name": "La Dolce Villa 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:43:45.309391+00:00"
+        "planned_at": "2026-12-06T08:43:49.939380+00:00"
       },
       "source_repair_requested": {
         "source_id": "30652528",
@@ -428022,5 +428028,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:43:45.309404+00:00"
+  "updated_at": "2026-12-06T08:43:50.313870+00:00"
 }
