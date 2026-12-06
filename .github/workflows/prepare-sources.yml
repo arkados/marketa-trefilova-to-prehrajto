@@ -21,7 +21,7 @@ jobs:
     with:
       mode: prepare
       limit: 0
-      prepare_minutes: ${{ github.event_name == 'workflow_dispatch' && inputs.runtime_minutes || 210 }}
+      prepare_minutes: ${{ fromJSON(github.event.inputs.runtime_minutes || '210') }}
     secrets: inherit
   resume:
     needs: prepare
