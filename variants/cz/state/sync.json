@@ -257545,7 +257545,7 @@
       "last_plan": {
         "source_id": "34957211",
         "display_name": "Salt 4K CZ Dabing",
-        "planned_at": "2026-11-24T17:45:43.687061+00:00"
+        "planned_at": "2026-12-06T08:45:18.566702+00:00"
       },
       "previous_target_id": "31344352",
       "prepared": {
@@ -257605,6 +257605,12 @@
         "size_bytes": 1758563259,
         "prepared_at": "2026-11-24T17:50:10.325543+00:00",
         "relay_source_id": "26233682"
+      },
+      "claim": {
+        "worker_id": "62515ec4a0374abaa122982a414cb2b1-shard-0",
+        "claimed_at": "2026-12-06T08:45:18.198554+00:00",
+        "lease_expires_at": "2026-12-06T14:45:18.198554+00:00",
+        "run_id": "47624850121"
       }
     },
     "4341": {
@@ -327436,13 +327442,6 @@
     "22745": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33855140",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:51:24.570767+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33855140",
           "reason": "Source detail has no authenticated download link; source_id=33855140",
@@ -327455,6 +327454,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33855140",
           "permanent": false,
           "attempted_at": "2026-12-06T06:26:59.539485+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33855140",
+          "reason": "Source detail has no authenticated download link; source_id=33855140",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:45:19.277797+00:00"
         }
       ],
       "last_plan": {
@@ -327464,7 +327470,7 @@
       },
       "source_repair_requested": {
         "source_id": "33855140",
-        "requested_at": "2026-12-06T06:26:59.539467+00:00"
+        "requested_at": "2026-12-06T08:45:19.277768+00:00"
       }
     },
     "12403": {
@@ -328815,7 +328821,7 @@
       "last_plan": {
         "source_id": "34358053",
         "display_name": "Transporter 3 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:45:14.128416+00:00"
+        "planned_at": "2026-12-06T08:45:18.988770+00:00"
       },
       "source_repair_requested": {
         "source_id": "34358053",
@@ -428071,5 +428077,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:45:14.128430+00:00"
+  "updated_at": "2026-12-06T08:45:19.277807+00:00"
 }
