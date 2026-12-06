@@ -139644,13 +139644,6 @@
           "source_id": "35139939",
           "reason": "Source detail has no authenticated download link; source_id=35139939",
           "permanent": false,
-          "attempted_at": "2026-12-06T03:36:38.931245+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35139939",
-          "reason": "Source detail has no authenticated download link; source_id=35139939",
-          "permanent": false,
           "attempted_at": "2026-12-06T07:59:56.354460+00:00"
         },
         {
@@ -139659,6 +139652,13 @@
           "reason": "Source detail has no authenticated download link; source_id=35139939",
           "permanent": false,
           "attempted_at": "2026-12-06T09:42:48.181112+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35139939",
+          "reason": "Source detail has no authenticated download link; source_id=35139939",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:22:15.658397+00:00"
         }
       ],
       "last_plan": {
@@ -139668,7 +139668,7 @@
       },
       "source_repair_requested": {
         "source_id": "35139939",
-        "requested_at": "2026-12-06T09:42:48.181083+00:00"
+        "requested_at": "2026-12-06T11:22:15.658367+00:00"
       }
     },
     "21950": {
@@ -281526,6 +281526,12 @@
         "size_bytes": 4736193800,
         "prepared_at": "2026-11-25T12:57:50.328909+00:00",
         "relay_source_id": "34192586"
+      },
+      "claim": {
+        "worker_id": "2b63a2b039eb40e3970cdffa4d132040-shard-0",
+        "claimed_at": "2026-12-06T11:22:14.963558+00:00",
+        "lease_expires_at": "2026-12-06T17:22:14.963558+00:00",
+        "run_id": "47624850121"
       }
     },
     "25160": {
@@ -281570,7 +281576,7 @@
       "last_plan": {
         "source_id": "32456971",
         "display_name": "The Iron Lady 1080p CZ Dabing",
-        "planned_at": "2026-11-25T12:59:36.485203+00:00"
+        "planned_at": "2026-12-06T11:22:15.322174+00:00"
       },
       "previous_target_id": "31370563",
       "prepared": {
@@ -432308,5 +432314,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:22:11.171944+00:00"
+  "updated_at": "2026-12-06T11:22:15.658406+00:00"
 }
