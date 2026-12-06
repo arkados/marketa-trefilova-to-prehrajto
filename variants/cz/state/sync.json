@@ -247048,6 +247048,14 @@
           "target_video_id": "31325317",
           "permanent": false,
           "attempted_at": "2026-11-24T07:10:27.410283+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34670353",
+          "target_video_id": "31325317",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:50:53.936734+00:00"
         }
       ],
       "last_plan": {
@@ -247055,19 +247063,7 @@
         "display_name": "Tiny Christmas 1080p CZ Dabing",
         "planned_at": "2026-12-06T06:50:42.686023+00:00"
       },
-      "previous_target_id": "31325317",
-      "prepared": {
-        "target_video_id": "31325317",
-        "size_bytes": 2103801414,
-        "prepared_at": "2026-11-24T07:08:04.339364+00:00",
-        "relay_source_id": "34670353"
-      },
-      "claim": {
-        "worker_id": "1265237414af4565ae551741e7d77d5e-shard-0",
-        "claimed_at": "2026-12-06T06:50:47.377771+00:00",
-        "lease_expires_at": "2026-12-06T12:50:47.377771+00:00",
-        "run_id": "47594454560"
-      }
+      "previous_target_id": "31325317"
     },
     "13753": {
       "attempts": []
@@ -247125,6 +247121,12 @@
         "size_bytes": 2361802192,
         "prepared_at": "2026-11-24T07:08:47.928051+00:00",
         "relay_source_id": "34695142"
+      },
+      "claim": {
+        "worker_id": "9efa3d517d154672a6fd1dbec6397abe-shard-0",
+        "claimed_at": "2026-12-06T06:50:53.574568+00:00",
+        "lease_expires_at": "2026-12-06T12:50:53.574568+00:00",
+        "run_id": "47594454560"
       }
     },
     "21788": {
@@ -426201,5 +426203,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:50:49.300656+00:00"
+  "updated_at": "2026-12-06T06:50:53.936753+00:00"
 }
