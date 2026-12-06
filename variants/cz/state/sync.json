@@ -44523,13 +44523,6 @@
           "source_id": "34143566",
           "reason": "Source detail has no authenticated download link; source_id=34143566",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:11:18.404904+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34143566",
-          "reason": "Source detail has no authenticated download link; source_id=34143566",
-          "permanent": false,
           "attempted_at": "2026-12-05T21:47:51.124222+00:00"
         },
         {
@@ -44538,16 +44531,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34143566",
           "permanent": false,
           "attempted_at": "2026-12-06T02:35:27.492837+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34143566",
+          "reason": "Source detail has no authenticated download link; source_id=34143566",
+          "permanent": false,
+          "attempted_at": "2026-12-06T07:05:03.579503+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34143566",
         "display_name": "Despicable Me 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T07:04:50.864198+00:00"
+        "planned_at": "2026-12-06T07:05:01.155930+00:00"
       },
       "source_repair_requested": {
         "source_id": "34143566",
-        "requested_at": "2026-12-06T02:35:27.492820+00:00"
+        "requested_at": "2026-12-06T07:05:03.579487+00:00"
       }
     },
     "1528": {
@@ -44971,7 +44971,7 @@
       "last_plan": {
         "source_id": "34853020",
         "display_name": "Kung Fu Panda 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T02:35:44.249662+00:00"
+        "planned_at": "2026-12-06T07:05:01.524273+00:00"
       },
       "source_repair_requested": {
         "source_id": "34853020",
@@ -248745,7 +248745,7 @@
       "last_plan": {
         "source_id": "34176870",
         "display_name": "The Cross and the Switchblade 1080p CZ Dabing",
-        "planned_at": "2026-11-24T08:16:43.714173+00:00"
+        "planned_at": "2026-12-06T07:05:00.613655+00:00"
       },
       "previous_target_id": "31327405",
       "prepared": {
@@ -248753,6 +248753,12 @@
         "size_bytes": 3373330605,
         "prepared_at": "2026-11-24T08:16:50.007591+00:00",
         "relay_source_id": "34176870"
+      },
+      "claim": {
+        "worker_id": "26992fc0ba7349af89b2bb05ca2a73d9-shard-0",
+        "claimed_at": "2026-12-06T07:05:02.687554+00:00",
+        "lease_expires_at": "2026-12-06T13:05:02.687554+00:00",
+        "run_id": "47594454560"
       }
     },
     "31167": {
@@ -426515,5 +426521,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:04:56.387655+00:00"
+  "updated_at": "2026-12-06T07:05:03.579508+00:00"
 }
