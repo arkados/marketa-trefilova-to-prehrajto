@@ -13273,6 +13273,12 @@
       "source_repair_requested": {
         "source_id": "34059408",
         "requested_at": "2026-12-06T07:00:03.084872+00:00"
+      },
+      "claim": {
+        "worker_id": "e7142fb8898e46d5a93bdba1e88c434a-shard-0",
+        "claimed_at": "2026-12-06T09:20:05.486999+00:00",
+        "lease_expires_at": "2026-12-06T15:20:05.486999+00:00",
+        "run_id": "47624850121"
       }
     },
     "512": {
@@ -263376,17 +263382,23 @@
           "attempted_at": "2026-11-24T22:36:19.004032+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "26655304",
-        "display_name": "The Battle of El Alamein (La battaglia di El Alamein) SD CZ Dabing",
-        "planned_at": "2026-12-06T09:20:00.277553+00:00"
-      },
       "previous_target_id": "31351112",
-      "prepared": {
+      "upload": {
         "target_video_id": "31351112",
+        "display_name": "The Battle of El Alamein (La battaglia di El Alamein) SD CZ Dabing",
+        "source_id": "26655304",
+        "source_url": "https://sdilej.cz/26655304/bitva-u-el-alameinu-1969-valecny-czdab.avi",
+        "source_filename": "Bitva u El Alameinu (1969) válečný czdab.avi",
         "size_bytes": 996729416,
-        "prepared_at": "2026-11-24T22:35:07.236889+00:00",
-        "relay_source_id": "26655304"
+        "width": 640,
+        "height": 360,
+        "audio_language": "cs",
+        "language_probability": 0.988423764705658,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-battle-of-el-alamein-la-battaglia-di-el-alamein-sd-cz-dabing-avi/e9fb27ffcdc4b798",
+        "uploaded_at": "2026-12-06T09:20:06.125870+00:00"
       }
     },
     "34820": {
@@ -429069,5 +429081,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:20:00.964630+00:00"
+  "updated_at": "2026-12-06T09:20:06.125893+00:00"
 }
