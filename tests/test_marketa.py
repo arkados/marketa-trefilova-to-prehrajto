@@ -1,6 +1,6 @@
 import json
 import threading
-from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutureTimeout
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutureTimeout, wait
 from dataclasses import replace
 from pathlib import Path
 from types import SimpleNamespace
@@ -305,6 +305,45 @@ def test_continuous_single_slot_alternates_fresh_transfers_and_reconciliation(tm
     drain_queue(tmp_path, {"cz": pipeline}, films, limit=1, runtime_minutes=1,
                 continuous=True, clock=lambda: 60 if len(calls) == 3 else 0)
     assert calls == [1, 3, 2]
+
+
+def test_continuous_upload_refreshes_sources_when_a_worker_becomes_available(tmp_path, monkeypatch):
+    pipeline, film = seed_source(tmp_path, "cz", 1, candidate(language="cs"))
+    second = replace(film, cr_film_id=2)
+    pipeline.name_builder = lambda film, _: f"Film {film.cr_film_id}"
+    release = threading.Event()
+    now = [0]
+    refresh_times = []
+
+    def refresh():
+        refresh_times.append(now[0])
+        if release.is_set() and not pipeline.selected_sources.get(2):
+            pipeline._record_verified_source(second, candidate("456", language="cs"), "Second")
+        return [film, second]
+
+    def execute(rows):
+        film_id = rows[0]["film"]["cr_film_id"]
+        if film_id == 1:
+            assert release.wait(timeout=5)
+        pipeline.state.record_success(film_id, {"target_video_id": str(700 + film_id)})
+
+    def poll(active, **kwargs):
+        if now[0] == 0:
+            now[0] = 20  # The refresh interval expires while the only slot is busy.
+            return
+        if now[0] == 20:
+            now[0] = 40
+            release.set()
+        else:
+            now[0] = 60
+        wait(active, timeout=5)
+
+    monkeypatch.setattr(pipeline, "execute", execute)
+    monkeypatch.setattr("marketa_sync.cli.wait", poll)
+    counts = drain_queue(tmp_path, {"cz": pipeline}, [film], limit=1, runtime_minutes=1,
+                         continuous=True, refresh=refresh, clock=lambda: now[0])
+    assert counts["uploaded"] == 2
+    assert refresh_times == [0, 40]
 
 
 @pytest.mark.parametrize("english,original,expected", [
@@ -804,35 +843,43 @@ def test_cached_bitmap_metadata_cannot_bypass_visual_verification(monkeypatch):
 
 def test_single_original_reaches_the_upload_plan_after_deduplication(tmp_path, monkeypatch):
     from marketa_sync.producer import prepare_films
+    from marketa_sync.naming import reconcile_resolution_names
 
     film = Film(1, "film", "The Film", None, 2000, 120, "en")
-    provider = EnglishProvider(None, None, english_titles={1: "The Film"})
+    provider = EnglishProvider(None, None, english_titles={1: "The Film"}, czech_audio=True)
     matched = candidate()
     wrong_year = replace(matched, source_id="456", title="The Film 2001")
-    probes = []
+    original_name = "The.Film (2000) - CZ.mkv"
+    pages = []
+    def results(query):
+        pages.append(query)
+        return [matched, wrong_year, matched]
+    def fail_probe(*_):
+        pytest.fail("A single source must bypass language, subtitle and quality checks")
 
-    def verify(_film, item):
-        probes.append(item.source_id)
-        return item
-
-    def ranking_key(*args):
-        pytest.fail("A single eligible candidate should skip comparative ranking")
-
-    monkeypatch.setattr(provider, "search_by_quality", lambda query: [matched, wrong_year, matched])
-    monkeypatch.setattr(provider, "verify_english", verify)
-    monkeypatch.setattr("marketa_sync.discovery.resolution_rank", ranking_key)
+    monkeypatch.setattr(provider, "search_by_quality", results)
+    monkeypatch.setattr(provider, "verify_english", fail_probe)
+    monkeypatch.setattr(provider, "refresh_approved", lambda c: replace(c, filename=original_name, title=original_name))
+    monkeypatch.setattr("marketa_sync.discovery.resolution_rank", fail_probe)
     names = {1: "The Film"}
     pipelines = {lane: make_pipeline(tmp_path, lane, names) for lane in ("cz", "en", "en_plain")}
     for pipeline in pipelines.values():
         pipeline.state.save("fixture")
-    pipelines["cz"].state.record_success(1, {"target_video_id": "700"})
 
     assert prepare_films(tmp_path, [film], names, None, limit=1, runtime_minutes=1,
-                         providers={"original": provider}) == 1
-    assert probes == [matched.source_id]
+                         providers={"cz": provider}) == 1
+    assert len(pages) == len(set(pages)) > 1
     reloaded = {lane: make_pipeline(tmp_path, lane, names) for lane in pipelines}
     plan = ordered_plans(reloaded, [film], 10)
     assert [(lane, row["selected"]["source_id"]) for lane, row in plan] == [("en_plain", "123")]
-    state = reloaded["en_plain"].state
-    assert state.claim_upload(1, "first-worker")
-    assert not make_pipeline(tmp_path, "en_plain", names).state.claim_upload(1, "second-worker")
+    lane, row = plan[0]
+    assert row["display_name"] == original_name
+    assert not row["needs_czech_subtitles"] and row["selected"]["audio_language"] is None
+    pipeline = reloaded[lane]
+    assert pipeline.state.claim_upload(1, "first-worker")
+    assert not make_pipeline(tmp_path, lane, names).state.claim_upload(1, "second-worker")
+    selected = pipeline.selected_sources.candidate(1)
+    upload = pipeline._upload_record(row, selected, video_id="777", size_bytes=123, completion_evidence="relay_completed")
+    pipeline.state.record_success(1, upload)
+    assert reconcile_resolution_names(reloaded, None) == 0
+    assert pipeline.state.snapshot(1)["upload"]["display_name"] == original_name

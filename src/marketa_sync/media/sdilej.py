@@ -15,7 +15,7 @@ from typing import Any, Callable
 import requests
 from bs4 import BeautifulSoup
 
-from .http_recovery import request as http_request
+from .http_recovery import request as http_request, retry_after_seconds
 from .matching import classify_candidate
 from .models import Candidate, Film, LanguageTier, MatchTier
 from .ranking import (
@@ -279,11 +279,11 @@ class DiscoveryThrottle:
         self.retry_after = 0.0
         self.search_failures = 0
 
-    def search_failed(self):
+    def search_failed(self, minimum_delay=0):
         with self.lock:
             self.search_failures = min(self.search_failures + 1, 4)
-            delay = min(300, 60 * 2 ** (self.search_failures - 1))
-            self.retry_after = time.monotonic() + delay
+            delay = max(minimum_delay, min(300, 60 * 2 ** (self.search_failures - 1)))
+            self.retry_after = max(self.retry_after, time.monotonic() + delay)
             print(f"source_search_backoff_seconds={delay}", flush=True)
 
     def search_succeeded(self):
@@ -393,6 +393,8 @@ class SdilejProvider:
                 response.raise_for_status()
             except requests.RequestException as error:
                 status = getattr(error.response, "status_code", None)
+                if status == 429:
+                    throttle.search_failed(retry_after_seconds(error.response))
                 if status in {404, 410}:
                     raise SourceUnavailable("Source detail is unavailable") from None
                 raise SdilejError(f"Request failed for {safe_url(url)} (HTTP {status})") from None
@@ -406,7 +408,24 @@ class SdilejProvider:
         return parse_search_html(self._get(url).text, query=query)
 
     def search_by_quality(self, query: str) -> list[Candidate]:
-        response = self._get(f"{BASE_URL}/{slugify(query)}/s/-6")
+        # -6 sorts by quality. The site uses -6-4k/-6-1080/-6-720 to filter it.
+        url = f"{BASE_URL}/{slugify(query)}/s/-6"
+        seen = set()
+        candidates = {}
+        while url:
+            if url in seen or len(seen) >= 100 or (
+                seen and time.monotonic() >= getattr(self, "discovery_deadline", float("inf"))
+            ):
+                raise SdilejError("Source search pagination incomplete")
+            seen.add(url)
+            rows, url = self._search_page(url, query)
+            for candidate in rows:
+                candidates.setdefault(candidate.source_id, candidate)
+        self.discovery_throttle.search_succeeded()
+        return list(candidates.values())
+
+    def _search_page(self, url: str, query: str):
+        response = self._get(url)
         soup = BeautifulSoup(response.text, "html.parser")
         rows = parse_search_html(response.text, query=query)
         if not rows and not soup.select("div.videobox"):
@@ -425,8 +444,14 @@ class SdilejProvider:
                     f"Unrecognized search response; refusing empty result; title={title!r}; "
                     f"bytes={len(response.text)}; notice={excerpt}"
                 )
-        self.discovery_throttle.search_succeeded()
-        return rows
+        next_link = soup.select_one('a[rel~="next"][href]')
+        next_url = urllib.parse.urljoin(url, next_link["href"]) if next_link else None
+        if next_url:
+            target = urllib.parse.urlsplit(next_url)
+            if (target.scheme != "https" or target.netloc != urllib.parse.urlsplit(BASE_URL).netloc
+                    or not target.path.startswith(f"/{slugify(query)}/s/")):
+                raise SdilejError("Unexpected search pagination address")
+        return rows, next_url
 
     def refresh_approved(
         self,

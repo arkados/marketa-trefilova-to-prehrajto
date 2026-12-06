@@ -178,6 +178,8 @@ def followup_report(root: Path):
         if not upload and not pending:
             continue
         plan = entry.get("last_plan") or {}
+        if upload.get("preserve_source_name") or plan.get("preserve_source_name"):
+            continue
         source = sources.get(int(film_id)) or {}
         title = upload.get("display_name") or plan.get("display_name") or film_id
         subtitle_evidence = source.get("match_evidence", {}).get("marketa", {})
@@ -221,6 +223,8 @@ def run_subtitles(root, source, target, persist, limit, runtime_minutes, checkpo
             upload = entry.get("upload") or {}
             prepared = entry.get("prepared") or {}
             source_evidence = row.get("source", {})
+            if (upload or entry.get("last_plan") or {}).get("preserve_source_name"):
+                return
             record = upload or (prepared if source_evidence.get("visual_subtitle_status") else {})
             title = upload.get("display_name") or (entry.get("last_plan") or {}).get("display_name", "")
             if (str(record.get("target_video_id")) != row["target_video_id"] or not title
@@ -317,7 +321,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
                 subtitle_future = None
 
             plans = []
-            if clock() < deadline:
+            if free_slots and clock() < deadline:
                 if refresh and clock() >= next_refresh:
                     films = refresh()
                     next_refresh = clock() + poll_interval_seconds
@@ -368,8 +372,9 @@ def main():
     parser.add_argument("--workers", type=int, default=int(os.environ.get("UPLOAD_WORKERS", "3")))
     parser.add_argument("--persist-git-state", action="store_true")
     args = parser.parse_args()
-    if not 1 <= args.limit <= 200 or not 1 <= args.runtime_minutes <= 330 or not 1 <= args.workers <= 6:
-        parser.error("limit must be 1..200; runtime-minutes must be 1..330; workers must be 1..6")
+    minimum_limit = 0 if args.mode == "prepare" else 1
+    if not minimum_limit <= args.limit <= 200 or not 1 <= args.runtime_minutes <= 330 or not 1 <= args.workers <= 6:
+        parser.error(f"limit must be {minimum_limit}..200; runtime-minutes must be 1..330; workers must be 1..6")
     root = args.root.resolve()
     print(json.dumps({"history": audit_history(root)}), flush=True)
     extra = checkpoint_paths(root, args.mode)
@@ -390,7 +395,14 @@ def main():
         return 0
     films, names = named_films(rows, titles)
     if args.mode == "prepare":
-        prepare_films(root, films, names, source_session(), args.limit, args.runtime_minutes, persist)
+        session = source_session()
+        started = time.monotonic()
+        attempted = prepare_films(root, films, names, session, args.limit, args.runtime_minutes, persist)
+        budget_used = (0 < args.limit <= attempted or time.monotonic() - started >= args.runtime_minutes * 60)
+        if output := os.environ.get("GITHUB_OUTPUT"):
+            with open(output, "a", encoding="utf-8") as handle:
+                print(f"continue_preparation={str(bool(attempted and budget_used)).lower()}", file=handle)
+        print(f"preparation_checked={attempted} budget_used={budget_used}", flush=True)
         return 0
     if args.mode == "repair-sources":
         repair_sources(root, films, names, providers_for(root, films, source_session(), repair=True),

@@ -1,15 +1,39 @@
 name: prepare-sources
 on:
   workflow_dispatch:
+    inputs:
+      automatic:
+        description: Continue time-limited source discovery
+        type: boolean
+        default: false
   schedule:
     - cron: "7 * * * *"
 permissions:
   contents: write
 jobs:
   prepare:
-    if: github.event_name == 'workflow_dispatch' || vars.AUTOMATION_ENABLED == 'true'
+    if: vars.AUTOMATION_ENABLED == 'true' || (github.event_name == 'workflow_dispatch' && !inputs.automatic)
     uses: ./.github/workflows/sync.yml
     with:
       mode: prepare
-      limit: 200
+      limit: 0
     secrets: inherit
+  resume:
+    needs: prepare
+    if: needs.prepare.outputs.continue_preparation == 'true' && github.ref == 'refs/heads/main' && vars.AUTOMATION_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Continue discovery if no newer run is waiting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          active=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow prepare-sources.yml --branch main \
+            --limit 30 --json number,status \
+            --jq "[.[] | select(.number > $GITHUB_RUN_NUMBER and .status != \"completed\")] | length")
+          if [[ "$active" == 0 ]]; then
+            gh workflow run prepare-sources.yml --repo "$GITHUB_REPOSITORY" --ref main -f automatic=true
+          fi

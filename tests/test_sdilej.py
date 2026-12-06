@@ -623,3 +623,21 @@ def test_discovery_retries_transient_language_failure_for_best_source() -> None:
     assert detector.calls == 2
     assert len(discovered) == 1
     assert (discovered[0].width, discovered[0].height) == (3840, 2160)
+
+
+def test_discovery_rate_limit_honors_server_delay_across_language_providers(monkeypatch):
+    throttle = DiscoveryThrottle()
+    monkeypatch.setattr("marketa_sync.media.sdilej.time.monotonic", lambda: 1000)
+    limited = requests.Response()
+    limited.url = "https://sdilej.cz/film/s/-6"
+    limited.status_code = 429
+    limited.headers["Retry-After"] = "360"
+    session = requests.Session()
+    monkeypatch.setattr(session, "get", lambda *a, **k: limited)
+    first = SdilejProvider(session, None, discovery_throttle=throttle)
+    with pytest.raises(SdilejError, match="HTTP 429"):
+        first.search_by_quality("Film")
+    waits = []
+    monkeypatch.setattr("marketa_sync.media.sdilej.time.sleep", waits.append)
+    SdilejProvider(FakeSession(), None, discovery_throttle=throttle).search_by_quality("Film")
+    assert waits == [360]

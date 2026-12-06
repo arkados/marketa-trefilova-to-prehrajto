@@ -14,24 +14,23 @@ MAX_ATTEMPTS = 3
 MAX_RETRY_DELAY = 120
 
 
-def retry_delay(response: requests.Response | None, attempt: int) -> float | None:
-    delay = 5 * 2 ** (attempt - 1)
-    if response is None:
-        return delay
+def retry_after_seconds(response: requests.Response) -> float:
     value = response.headers.get("Retry-After", "")
     if value:
         try:
-            seconds = int(value) if value.isdigit() else (
+            return float(int(value)) if value.isdigit() else (
                 parsedate_to_datetime(value) - datetime.now(timezone.utc)
             ).total_seconds()
-            # Do not retry earlier than requested by the server. A longer
-            # cooldown belongs to a later scheduled run, not this batch.
-            if seconds > MAX_RETRY_DELAY:
-                return None
-            delay = max(delay, seconds)
         except (TypeError, ValueError, OverflowError):
             pass
-    return delay
+    return 0
+
+
+def retry_delay(response: requests.Response | None, attempt: int) -> float | None:
+    delay = 5 * 2 ** (attempt - 1)
+    seconds = retry_after_seconds(response) if response is not None else 0
+    # Long server cooldowns belong to a later scheduled run.
+    return None if seconds > MAX_RETRY_DELAY else max(delay, seconds)
 
 
 def log_failure(phase: str, error: requests.RequestException) -> None:

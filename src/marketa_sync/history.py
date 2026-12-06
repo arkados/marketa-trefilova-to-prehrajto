@@ -1,9 +1,30 @@
 """Validate durable target ownership before contacting either service."""
-from collections import Counter
+from collections import Counter, defaultdict
 import json
 from pathlib import Path
 
 VARIANTS = ("cz", "en", "en_plain")
+
+
+def owns_target(row):
+    return (any(row.get(k) for k in ("upload", "prepared", "previous_target_id", "claim", "allocation_intent"))
+            or any(a.get("target_video_id") for a in row.get("attempts", ())))
+
+
+def source_owners(pipelines, histories):
+    """Index source IDs already queued or bound to a target, including catalog aliases."""
+    owners = defaultdict(set)
+    for lane, pipeline in pipelines.items():
+        for film_id, source_id in pipeline.selected_sources.source_ids().items():
+            owners[source_id].add((lane, film_id))
+        for film_id, row in histories[lane].items():
+            upload_id = (row.get("upload") or {}).get("source_id")
+            prepared_id = (row.get("prepared") or {}).get("relay_source_id")
+            planned_id = (row.get("last_plan") or {}).get("source_id") if owns_target(row) else None
+            for source_id in (upload_id, prepared_id, planned_id):
+                if source_id:
+                    owners[str(source_id)].add((lane, int(film_id)))
+    return owners
 
 
 def audit_history(root: Path):

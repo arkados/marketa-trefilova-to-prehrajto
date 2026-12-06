@@ -57,6 +57,8 @@ def source_map(root: Path) -> dict[str, dict]:
     mapped = {}
     for film_id, row in films.items():
         upload = row.get("upload") or {}
+        if upload.get("preserve_source_name") or (row.get("last_plan") or {}).get("preserve_source_name"):
+            continue
         target_id = str(upload.get("target_video_id", ""))
         prepared = row.get("prepared") or {}
         if not target_id and prepared.get("target_video_id"):
@@ -223,7 +225,8 @@ class Backfill:
         with self.checkpoint_lock:
             transfers = list(json.loads((self.root / "state/sync.json").read_text())["films"].values())
             uploads = [row.get("upload") or {**(row.get("prepared") or {}), **(row.get("last_plan") or {})}
-                       for row in transfers]
+                       for row in transfers
+                       if not (row.get("upload") or row.get("last_plan") or {}).get("preserve_source_name")]
             queued = list(jsonl(self.root / "plans/subtitle-followup.jsonl"))
         candidates = queued + [row for row in uploads if row.get("needs_czech_subtitles") or re.search(r"CZ\s+Titulky", row.get("display_name", ""), re.I)
                                or str(row.get("target_video_id", "")) in self.sources]

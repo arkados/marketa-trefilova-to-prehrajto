@@ -619,6 +619,26 @@ def test_transient_transfer_failure_is_retried_after_thirty_minutes(tmp_path) ->
     )
 
 
+@pytest.mark.parametrize("reason", [
+    "Source detail has no authenticated download link; source_id=123",
+    "Source detail is unavailable",
+])
+def test_repeatedly_missing_source_leaves_workers_available_until_daily_recheck(tmp_path, reason):
+    state = StateStore(tmp_path / "state.json")
+    for _ in range(3):
+        state.record_upload_failure(1, {"status": "source_refresh_failed", "source_id": "123", "reason": reason})
+
+    # Read a persisted legacy checkpoint, as the next production runner does.
+    state = StateStore(state.path)
+    last = datetime.fromisoformat(state.snapshot(1)["attempts"][-1]["attempted_at"])
+    assert state.deferred(1, source_id="123", at=last + timedelta(hours=2))
+    assert not state.deferred(1, source_id="456", at=last + timedelta(minutes=1))
+    assert not state.deferred(1, source_id="123", at=last + timedelta(days=1))
+
+    state.record_upload_failure(1, {"status": "source_refresh_failed", "source_id": "123", "reason": "Timeout"})
+    assert not state.deferred(1, source_id="123", at=last + timedelta(hours=2))
+
+
 def test_transient_source_discovery_failure_is_retried_after_thirty_minutes(
     tmp_path,
 ) -> None:

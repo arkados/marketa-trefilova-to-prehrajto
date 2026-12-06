@@ -9,6 +9,8 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable
 
+from .models import SINGLE_SOURCE_POLICY
+
 
 def now_iso() -> str:
     return datetime.now(UTC).isoformat()
@@ -177,6 +179,17 @@ class StateStore:
             status = latest.get("status")
             if status == "target_lookup_failed":
                 cooldown = timedelta(minutes=5)
+            elif status == "source_refresh_failed" and source_id and len(attempts) >= 3 and all(
+                attempt.get("status") == status and attempt.get("source_id") == source_id
+                and attempt.get("reason") in {
+                    "Source detail is unavailable",
+                    f"Source detail has no authenticated download link; source_id={source_id}",
+                }
+                for attempt in attempts[-3:]
+            ):
+                # The repair producer can publish a different source immediately.
+                # Revisit the same repeatedly missing file daily in case it returns.
+                cooldown = timedelta(days=1)
             elif status == "no_acceptable_source":
                 # Older discovery code used the same status for a genuinely
                 # empty search and for interrupted candidate verification.
@@ -250,6 +263,11 @@ class StateStore:
                 "display_name": plan["display_name"],
                 "planned_at": now_iso(),
             }
+            selected = plan["selected"]
+            if selected.get("match_evidence", {}).get("marketa", {}).get("policy") == SINGLE_SOURCE_POLICY:
+                self.film(film_id)["last_plan"]["preserve_source_name"] = True
+            if (self.film(film_id).get("source_repair") or {}).get("replacement_source_id") == selected["source_id"]:
+                self.film(film_id)["last_plan"]["selected"] = {key: selected[key] for key in ("source_id", "url", "title")}
             self.save("plan")
 
     def persist_external(self, event: str) -> None:

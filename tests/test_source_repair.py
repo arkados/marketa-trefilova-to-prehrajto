@@ -92,7 +92,8 @@ def test_repair_worker_writes_only_its_feed_and_progress(tmp_path):
     before = {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
     c = candidate("456", language="cs")
     c.download_url = "https://invalid.test/?session=private"
-    provider = SimpleNamespace(discover=lambda _: [c])
+    provider = SimpleNamespace(search_candidates=lambda *_: [c, candidate("999")],
+                               discover=lambda *_: [c])
     assert repair_sources(tmp_path, [film], {1: "The Film"}, {"cz": provider}, 1, 1) == 1
     assert provider.excluded_sources == {"123"}
     assert all(p.read_bytes() == content for p, content in before.items())
@@ -136,8 +137,9 @@ def test_standalone_producer_fills_all_lanes_without_writing_upload_histories(tm
     film, pipelines = setup(tmp_path)
     before = {v: p.state.path.read_bytes() for v, p in pipelines.items()}
     cz, sub, plain = candidate("123", language="cs"), candidate("456", subtitles=True), candidate("789")
-    providers = {"cz": SimpleNamespace(discover=lambda _: [cz]),
-                 "original": SimpleNamespace(discover_variants=lambda _: {"en": sub, "en_plain": plain})}
+    providers = {"cz": SimpleNamespace(search_candidates=lambda *_: [cz, sub, plain],
+                                       discover=lambda *_: [cz]),
+                 "original": SimpleNamespace(discover_variants=lambda *_: {"en": sub, "en_plain": plain})}
     assert prepare_films(tmp_path, [film], {1: "The Film"}, None, 1, 1, providers=providers) == 1
     for lane in VARIANTS:
         fresh = make_pipeline(tmp_path, lane, {1: "The Film"})

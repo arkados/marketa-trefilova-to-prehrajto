@@ -6,16 +6,15 @@ from pathlib import Path
 import time
 
 from .catalog import VariantSourceStore, source_candidate, stable_source
-from .discovery import has_subtitles, allowed_audio
-from .history import VARIANTS
-from .media.models import MatchTier
+from .discovery import discover_for_lanes, has_subtitles, allowed_audio
+from .history import VARIANTS, owns_target, source_owners
+from .media.models import SINGLE_SOURCE_POLICY, MatchTier
 from .media.ranking import quality_acceptable
 from .media.subtitle_backfill import atomic_write
 
 FEED_PATH = "state/source-repairs.json"
 SEARCH_PATH = "state/source-repair-search.json"
 POLICY = "verified-film-source-repair-v1"
-LOCKED = ("upload", "prepared", "previous_target_id", "claim")
 
 
 def load(path):
@@ -29,8 +28,11 @@ def fingerprint(record):
 
 
 def eligible(candidate, lane):
-    if (candidate.match_tier not in {MatchTier.SOLID, MatchTier.STRONG}
-            or not quality_acceptable(candidate) or (candidate.language_probability or 0) < 0.65):
+    if candidate.match_tier not in {MatchTier.SOLID, MatchTier.STRONG}:
+        return False
+    if candidate.match_evidence.get("marketa", {}).get("policy") == SINGLE_SOURCE_POLICY:
+        return bool(candidate.filename and not candidate.audio_language)
+    if not quality_acceptable(candidate) or (candidate.language_probability or 0) < 0.65:
         return False
     if lane == "cz":
         return candidate.audio_language == "cs"
@@ -49,7 +51,7 @@ def requests_for(histories, manifests, feed, progress, at=None):
     now = at or datetime.now(timezone.utc)
     for lane in VARIANTS:
         for film_id, row in histories[lane].get("films", {}).items():
-            if any(row.get(k) for k in LOCKED):
+            if owns_target(row):
                 continue
             attempt = (row.get("attempts") or [{}])[-1]
             source = effective_source(row, manifests[lane].get(int(film_id)))
@@ -71,6 +73,10 @@ def requests_for(histories, manifests, feed, progress, at=None):
 
 def apply_replacements(pipelines, feed):
     """The uploader alone accepts a replacement, under its checkpoint lock."""
+    if not feed:
+        return 0
+    histories = {lane: pipeline.state.data["films"] for lane, pipeline in pipelines.items()}
+    owners = source_owners(pipelines, histories)
     changed = 0
     for key, proof in feed.items():
         lane = proof.get("variant")
@@ -92,17 +98,28 @@ def apply_replacements(pipelines, feed):
         with pipeline.state._lock:
             row = pipeline.state.snapshot(film_id)
             current = effective_source(row, pipeline.selected_sources.get(film_id) or {})
-            if any(row.get(k) for k in LOCKED):
+            checksum = fingerprint(proof)
+            already_accepted = row.get("source_repair", {}).get("checksum") == checksum
+            if owns_target(row):
+                prepared = row.get("prepared") or {}
+                if already_accepted and str(prepared.get("relay_source_id")) == candidate.source_id:
+                    pipeline.selected_sources._rows[film_id] = dict(source)
+                continue
+            if owners[candidate.source_id] - {(lane, film_id)}:
+                continue
+            if (candidate.match_evidence.get("marketa", {}).get("policy") == SINGLE_SOURCE_POLICY
+                    and any(owns_target(state.get(str(film_id), {})) for other_lane, state in histories.items()
+                            if other_lane != lane)):
                 continue
             bound = (str(current.get("source_id")) == proof.get("base_source_id")
                      and current.get("source_url") == proof.get("base_source_url"))
-            checksum = fingerprint(proof)
-            if not bound and row.get("source_repair", {}).get("checksum") != checksum:
+            if not bound and not already_accepted:
                 continue
             if bound and (row.get("attempts") or [{}])[-1].get("status") != "source_refresh_failed":
                 continue
             # Replace only the in-memory source. Producers exclusively own manifests.
             pipeline.selected_sources._rows[film_id] = dict(source)
+            owners[candidate.source_id].add((lane, film_id))
             if row.get("source_repair", {}).get("checksum") != checksum:
                 pipeline.state.film(film_id)["source_repair"] = {
                     "checksum": checksum, "base_source_id": proof["base_source_id"],
@@ -115,7 +132,7 @@ def apply_replacements(pipelines, feed):
 
 def repair_sources(root, films, names, providers, limit, runtime_minutes, persist=None,
                    poll_seconds=30, clock=time.monotonic, sleep=time.sleep):
-    """Publish stable, fully verified alternatives; never write target histories."""
+    """Publish a stable alternate source for an unallocated film."""
     feed = load(root / FEED_PATH)
     progress = load(root / SEARCH_PATH)
     film_map = {f.cr_film_id: f for f in films}
@@ -149,12 +166,16 @@ def repair_sources(root, films, names, providers, limit, runtime_minutes, persis
             provider.discovery_timeout_seconds = min(600, max(1, deadline - clock()))
             key = f"{lane}:{film_id}"
             try:
-                if lane == "cz":
-                    result = provider.discover(film_map[film_id])
-                    selected = result[0] if result else None
-                else:
-                    selected = provider.discover_variants(film_map[film_id]).get(lane)
-                status = "verified" if selected and eligible(selected, lane) else "not_found"
+                single_lane = None if any(
+                    owns_target(histories[v]["films"].get(str(film_id), {}))
+                    for v in VARIANTS if v != lane
+                ) else lane
+                choices, statuses = discover_for_lanes(film_map[film_id], [lane], providers, deadline,
+                                                        single_lane=single_lane, clock=clock)
+                selected = choices.get(lane)
+                status = statuses[lane]
+                if selected and not eligible(selected, lane):
+                    status = "not_found"
                 if status == "verified":
                     replacement = selected.to_dict()
                     replacement.update(cr_film_id=film_id, source_url=replacement.pop("url"),

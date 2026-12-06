@@ -12,7 +12,7 @@ from typing import Callable
 
 import requests
 
-from .models import Candidate, Film, LanguageTier
+from .models import SINGLE_SOURCE_POLICY, Candidate, Film, LanguageTier
 from .prehrajto import (
     PrehrajtoError,
     relay_upload,
@@ -102,7 +102,7 @@ class SyncPipeline:
                 "mime_type": candidate.mime_type,
                 "video_codec": candidate.video_codec,
                 "average_bitrate_mbps": candidate.average_bitrate_mbps,
-                "minimum_bitrate_mbps": minimum_bitrate_mbps(candidate),
+                "minimum_bitrate_mbps": minimum_bitrate_mbps(candidate) if candidate.width or candidate.height else None,
                 "selection_policy": SELECTION_POLICY,
                 "display_name": selected_name,
                 "source_status": "verified",
@@ -360,6 +360,7 @@ class SyncPipeline:
             "language_tier": candidate.language_tier.name.lower(),
             "needs_czech_subtitles": row["needs_czech_subtitles"],
             "completion_evidence": completion_evidence,
+            **({"preserve_source_name": True} if candidate.match_evidence.get("marketa", {}).get("policy") == SINGLE_SOURCE_POLICY else {}),
         }
 
     @staticmethod

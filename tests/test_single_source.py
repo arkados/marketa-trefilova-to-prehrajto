@@ -1,0 +1,141 @@
+from dataclasses import replace
+import json
+from types import SimpleNamespace
+import time
+
+import pytest
+
+from marketa_sync.cli import make_pipeline, ordered_plans
+from marketa_sync.discovery import EnglishProvider, discover_for_lanes
+from marketa_sync.history import VARIANTS
+from marketa_sync.media.prehrajto import relay_upload, uploaded_video_id_by_name
+from marketa_sync.media.sdilej import SdilejError
+from marketa_sync.media.subtitle_backfill import source_map
+from marketa_sync.source_repair import FEED_PATH, apply_replacements, repair_sources
+from test_marketa import candidate
+from test_source_repair import failed, setup
+from test_transfer_state import SourceSession, TargetSession
+
+
+def test_later_search_page_requires_language_check_and_all_lanes_share_search(tmp_path, monkeypatch):
+    film, _ = setup(tmp_path)
+    cz = EnglishProvider(None, None, english_titles={1: "The Film"}, czech_audio=True)
+    original = EnglishProvider(None, None, english_titles={1: "The Film"})
+    pages = []
+    def get(url):
+        pages.append(url)
+        second_page = url.endswith("?page=2")
+        source = "2" if second_page else "1"
+        html = (f'<div class="videobox"><a href="/{source}/film.mkv" title="The Film 2000"></a>'
+                '<p>Délka 02:00:00</p></div>')
+        if not second_page:
+            html += '<a rel="next" href="?page=2">Next</a>'
+        return SimpleNamespace(text=html)
+    monkeypatch.setattr(cz, "_get", get)
+    checked = []
+    def verify(provider, _, c):
+        checked.append((provider.czech_audio, c.source_id))
+        if provider.czech_audio == (c.source_id == "1"):
+            return candidate(c.source_id, language="cs" if provider.czech_audio else "en")
+    monkeypatch.setattr(EnglishProvider, "verify_english", verify)
+    selected, statuses = discover_for_lanes(film, VARIANTS, {"cz": cz, "original": original},
+                                             time.monotonic() + 40, single_lane="en_plain")
+    assert set(checked) == {(cz_audio, source_id) for cz_audio in [True, False] for source_id in ["1", "2"]}
+    assert len(pages) == len(set(pages)) and any("page=2" in page for page in pages)
+    assert {v: c.source_id for v, c in selected.items()} == {"cz": "1", "en_plain": "2"}
+    assert statuses == {"cz": "verified", "en": "not_found", "en_plain": "verified"}
+
+
+@pytest.mark.parametrize("next_link", ["?page=2", "https://example.org/other"])
+def test_failed_or_untrusted_next_page_cannot_promote_a_lone_hit(tmp_path, monkeypatch, next_link):
+    film, _ = setup(tmp_path)
+    p = EnglishProvider(None, None, english_titles={1: "The Film"})
+    def get(url):
+        if url.endswith("?page=2"):
+            raise SdilejError("Search unavailable")
+        assert "example.org" not in url
+        return SimpleNamespace(text=f'<div class="videobox"><a href="/1/f.mkv" title="The Film 2000"></a></div>'
+                                    f'<a rel="next" href="{next_link}">Next</a>')
+    monkeypatch.setattr(p, "_get", get)
+    monkeypatch.setattr(p, "refresh_approved", lambda _: pytest.fail("Incomplete result must be deferred"))
+    choices, statuses = discover_for_lanes(film, ["en_plain"], {"original": p}, time.monotonic() + 60,
+                                            single_lane="en_plain")
+    assert choices == {} and statuses == {"en_plain": "SdilejError"}
+
+
+def test_single_source_repair_keeps_one_original_filename_on_transfer_and_restart(tmp_path, monkeypatch):
+    film, pipelines = failed(tmp_path)
+    source = candidate("456")
+    source_name = "The.Film (2000) CZ titulky.MKV"
+    provider = EnglishProvider(None, None, english_titles={1: "The Film"}, czech_audio=True)
+    monkeypatch.setattr(provider, "search_by_quality", lambda _: [source])
+    monkeypatch.setattr(provider, "verify_english", lambda *_: pytest.fail("Single repair must bypass media checks"))
+    monkeypatch.setattr(provider, "refresh_approved", lambda c: replace(c, filename=source_name, title=source_name))
+    assert repair_sources(tmp_path, [film], {}, {"cz": provider}, 1, 1) == 1
+    feed = json.loads((tmp_path / FEED_PATH).read_text())
+    assert apply_replacements(pipelines, feed) == 1
+    [(lane, plan)] = ordered_plans(pipelines, [film], 3)
+    assert lane == "cz" and plan["display_name"] == source_name and not plan["needs_czech_subtitles"]
+    pipelines[lane].state.record_prepared(1, "777", 7)
+    restarted = {v: make_pipeline(tmp_path, v, {1: "The Film"}) for v in VARIANTS}
+    assert apply_replacements(restarted, feed) == 0
+    p = restarted[lane]
+    assert p.selected_sources.candidate(1).source_id == "456"
+    target = TargetSession()
+    c = replace(p.selected_sources.candidate(1), download_url="https://data.sdilej.cz/file")
+    receipt = relay_upload(target, SourceSession(b"payload"), c, plan["display_name"],
+                           require_gateway_receipt=True, upload_requester=target.post)
+    assert receipt.completed and b'filename="The.Film (2000) CZ titulky.MKV"' in target.uploaded_body
+    assert b".MKV.mkv" not in target.uploaded_body
+    target.renamed_to = source_name
+    assert uploaded_video_id_by_name(target, source_name) == "777"
+    p.target_session = target
+    p.load_approved_plan([plan])
+    p.execute([plan])
+    upload = p.state.snapshot(1)["upload"]
+    assert upload["target_video_id"] == "777" and upload["display_name"] == source_name
+    assert upload["source_id"] == "456" and upload["preserve_source_name"]
+    assert not source_map(p.state.path.parents[1])
+    assert ordered_plans(restarted, [film], 3) == []
+
+
+@pytest.mark.parametrize("preexisting", ["manifest", "allocated"])
+def test_single_repair_cannot_duplicate_file_owned_by_another_lane(tmp_path, monkeypatch, preexisting):
+    film, pipelines = failed(tmp_path)
+    source = candidate("456")
+    provider = EnglishProvider(None, None, english_titles={1: "The Film"}, czech_audio=True)
+    monkeypatch.setattr(provider, "search_by_quality", lambda _: [source])
+    monkeypatch.setattr(provider, "refresh_approved", lambda c: replace(c, filename="Original.MKV"))
+    assert repair_sources(tmp_path, [film], {}, {"cz": provider}, 1, 1) == 1
+    feed = json.loads((tmp_path / FEED_PATH).read_text())
+    other = pipelines["en_plain"]
+    if preexisting == "manifest":
+        other._record_verified_source(film, source, "The Film")
+    else:
+        other.state.record_success(1, {"target_video_id": "42", "source_id": "456"})
+    assert apply_replacements(pipelines, feed) == 0
+    assert pipelines["cz"].selected_sources.candidate(1).source_id == "123"
+
+
+def test_completed_source_under_another_catalog_id_is_not_uploaded_again(tmp_path, monkeypatch):
+    from marketa_sync.producer import prepare_films
+    film, pipelines = setup(tmp_path)
+    source = candidate("456")
+    pipelines["cz"].state.record_success(987, {"target_video_id": "42", "source_id": "456"})
+    provider = EnglishProvider(None, None, english_titles={1: "The Film"}, czech_audio=True)
+    monkeypatch.setattr(provider, "search_by_quality", lambda _: [source])
+    monkeypatch.setattr(provider, "refresh_approved", lambda c: replace(c, filename="Original.MKV"))
+    prepare_films(tmp_path, [film], {1: "The Film"}, None, 1, 1, providers={"cz": provider})
+    fresh = {v: make_pipeline(tmp_path, v, {1: "The Film"}) for v in VARIANTS}
+    assert ordered_plans(fresh, [film], 3) == []
+
+
+def test_previously_verified_czech_audio_does_not_repeat_subtitle_or_language_checks(monkeypatch):
+    from marketa_sync.discovery import POLICY
+    from marketa_sync.media.models import Film
+    film = Film(1, "film", "The Film", None, 2000, 120, "en")
+    p = EnglishProvider(None, None, english_titles={1: "The Film"}, czech_audio=True)
+    cached = candidate("456", language="cs")
+    p.cache["1"] = {"456": {"policy": POLICY, "original_language": "en", "candidate": cached.to_dict()}}
+    monkeypatch.setattr(p, "verify_english", lambda *_: pytest.fail("Czech audio needs no subtitle review"))
+    assert p.discover(film, [cached]) == [cached]

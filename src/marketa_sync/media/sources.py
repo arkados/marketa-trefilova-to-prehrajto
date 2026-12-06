@@ -94,6 +94,10 @@ class SelectedSourceStore:
             row = self._rows.get(int(film_id))
             return dict(row) if row else None
 
+    def source_ids(self) -> dict[int, str]:
+        with self._lock:
+            return {film_id: str(row["source_id"]) for film_id, row in self._rows.items() if row.get("source_id")}
+
     def uploaded(self, film_id: int) -> bool:
         row = self.get(film_id)
         return bool(row and row.get("upload_status") == "success")

@@ -232,7 +232,7 @@ def _visible_uploaded_name(element) -> str:
 
 def _normalized_uploaded_name(element) -> str:
     visible_name = PROCESSING_SUFFIX_RE.sub("", _visible_uploaded_name(element))
-    return film_name_identity(re.sub(r"\.[a-z0-9]{1,8}$", "", visible_name))
+    return film_name_identity(re.sub(r"\.[a-z0-9]{1,8}$", "", visible_name, flags=re.I))
 
 
 def film_name_identity(name: str) -> str:
@@ -251,7 +251,10 @@ def _uploaded_video_id_from_html(
     allow_filename_extension: bool = True,
 ) -> str | None:
     """Find an exact uploaded name and ID belonging to the same listing row."""
-    wanted = film_name_identity(display_name) if allow_filename_extension else display_name.casefold().strip()
+    # The source-preserving plan may already contain the extension shown in the listing.
+    title_stem = re.sub(r"\.(?:avi|m2ts|m4v|mkv|mov|mp4|mpeg|mpg|ts|webm|wmv)$", "", display_name, flags=re.I)
+    wanted_identity = film_name_identity(title_stem)
+    wanted = wanted_identity if allow_filename_extension else display_name.casefold().strip()
     soup = BeautifulSoup(html_text, "html.parser")
     named_elements = soup.find_all(["h1", "h2", "h3", "input"])
     for element in named_elements:
@@ -288,7 +291,7 @@ def _uploaded_video_id_from_html(
                 for item in node.find_all(["h1", "h2", "h3", "input"])
                 if item is not element and _normalized_uploaded_name(item)
             }
-            if other_names - {film_name_identity(display_name)}:
+            if other_names - {wanted_identity}:
                 break
             match = re.search(r"(?:videoId|video-id)[=/\"':-]+(\d+)", str(node), re.I)
             if match:
@@ -441,7 +444,7 @@ def relay_upload(
         extension = "." + candidate.filename.rsplit(".", 1)[1].lower()
     if not extension:
         extension = mimetypes.guess_extension(candidate.mime_type or "") or ".bin"
-    upload_name = display_name + extension
+    upload_name = display_name if display_name.lower().endswith(extension) else display_name + extension
     mime_type = candidate.mime_type or mimetypes.guess_type(upload_name)[0]
     mime_type = mime_type or "application/octet-stream"
 
