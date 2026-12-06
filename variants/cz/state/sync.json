@@ -113084,13 +113084,6 @@
           "source_id": "30653211",
           "reason": "Source detail has no authenticated download link; source_id=30653211",
           "permanent": false,
-          "attempted_at": "2026-12-05T22:02:38.019118+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30653211",
-          "reason": "Source detail has no authenticated download link; source_id=30653211",
-          "permanent": false,
           "attempted_at": "2026-12-06T03:19:47.740496+00:00"
         },
         {
@@ -113099,16 +113092,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30653211",
           "permanent": false,
           "attempted_at": "2026-12-06T07:54:50.477483+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30653211",
+          "reason": "Source detail has no authenticated download link; source_id=30653211",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:35:54.145115+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30653211",
         "display_name": "Lucca's World (Los dos hemisferios de Lucca) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:35:47.674160+00:00"
+        "planned_at": "2026-12-06T09:35:52.160384+00:00"
       },
       "source_repair_requested": {
         "source_id": "30653211",
-        "requested_at": "2026-12-06T07:54:50.477463+00:00"
+        "requested_at": "2026-12-06T09:35:54.145100+00:00"
       }
     },
     "31719": {
@@ -115874,7 +115874,7 @@
       "last_plan": {
         "source_id": "30224289",
         "display_name": "The World Is Ours (Svět patří nám) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T07:54:58.519592+00:00"
+        "planned_at": "2026-12-06T09:35:52.465841+00:00"
       },
       "source_repair_requested": {
         "source_id": "30224289",
@@ -265428,6 +265428,12 @@
         "size_bytes": 3189162192,
         "prepared_at": "2026-11-24T23:50:32.447978+00:00",
         "relay_source_id": "18870739"
+      },
+      "claim": {
+        "worker_id": "7deed4cc909d43bfbe439daba21b264c-shard-0",
+        "claimed_at": "2026-12-06T09:35:51.411188+00:00",
+        "lease_expires_at": "2026-12-06T15:35:51.411188+00:00",
+        "run_id": "47624850121"
       }
     },
     "11209": {
@@ -265446,7 +265452,7 @@
       "last_plan": {
         "source_id": "26530261",
         "display_name": "A Million Little Pieces 720p CZ Dabing",
-        "planned_at": "2026-11-24T23:52:17.705335+00:00"
+        "planned_at": "2026-12-06T09:35:51.749178+00:00"
       },
       "previous_target_id": "31353500",
       "prepared": {
@@ -265454,6 +265460,12 @@
         "size_bytes": 2762159011,
         "prepared_at": "2026-11-24T23:52:22.016876+00:00",
         "relay_source_id": "26530261"
+      },
+      "claim": {
+        "worker_id": "f81834ccecb9489a8fa1d6fa248b2cec-shard-0",
+        "claimed_at": "2026-12-06T09:35:53.340515+00:00",
+        "lease_expires_at": "2026-12-06T15:35:53.340515+00:00",
+        "run_id": "47624850121"
       }
     },
     "13463": {
@@ -429411,5 +429423,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:35:47.674173+00:00"
+  "updated_at": "2026-12-06T09:35:54.145119+00:00"
 }
