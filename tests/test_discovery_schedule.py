@@ -1,0 +1,86 @@
+import json
+import time
+from dataclasses import replace
+from pathlib import Path
+
+import pytest
+
+from marketa_sync import cli
+from marketa_sync.discovery import EnglishProvider
+from marketa_sync.producer import prepare_films
+from test_source_repair import setup
+
+
+class Checkpoints:
+    def __init__(self, root):
+        self.root = root
+        self.reads = 0
+        self.published = []
+
+    def read_remote_files(self, paths):
+        self.reads += 1
+        return {p: (self.root / p).read_text() for p in paths}
+
+    def __call__(self, path, event):
+        assert event == "flush"
+        self.published.append(len(json.loads(path.read_text())))
+
+
+def empty_search(films, monkeypatch):
+    providers = {
+        kind: EnglishProvider(None, None, english_titles={f.cr_film_id: f.title for f in films},
+                              czech_audio=kind == "cz")
+        for kind in ("cz", "original")
+    }
+    for provider in providers.values():
+        monkeypatch.setattr(provider, "search_by_quality", lambda query: [])
+    return providers
+
+
+def test_preparation_fills_empty_films_before_more_versions_and_batches_negative_results(tmp_path, monkeypatch):
+    film, pipelines = setup(tmp_path)
+    films = [replace(film, cr_film_id=i, priority_rank=i) for i in range(1, 204)]
+    pipelines["cz"].state.record_success(1, {"target_video_id": "777"})
+    names = {f.cr_film_id: f.title for f in films}
+    persist = Checkpoints(tmp_path)
+    providers = empty_search(films, monkeypatch)
+    now = time.monotonic()
+    assert prepare_films(tmp_path, films, names, None, 1, 1, persist, providers, clock=lambda: now) == 1
+    assert set(json.loads((tmp_path / "state/film-discovery.json").read_text())) == {"2"}
+    assert prepare_films(tmp_path, films, names, None, 0, 1, persist, providers, clock=lambda: now) == 202
+    assert set(json.loads((tmp_path / "state/film-discovery.json").read_text())["2"]["variants"].values()) == {"not_found"}
+    assert persist.reads == 2
+    assert persist.published == [1, *range(21, 202, 20), 203]
+
+
+@pytest.mark.parametrize(("attempted", "elapsed", "expected"), [(2, 60, "true"), (2, 20, "false"), (0, 60, "false")])
+def test_prepare_requests_successor_only_for_active_work_that_exhausted_budget(
+        tmp_path, monkeypatch, attempted, elapsed, expected):
+    calls = []
+    output = tmp_path / "outputs"
+    monkeypatch.setenv("GITHUB_OUTPUT", str(output))
+    monkeypatch.setattr("sys.argv", ["marketa-sync", "prepare", "--limit", "0", "--runtime-minutes", "1"])
+    monkeypatch.setattr(cli, "audit_history", lambda _: {})
+    monkeypatch.setattr(cli, "read_rows", lambda _: [])
+    monkeypatch.setattr(cli, "EnglishTitles", lambda _: None)
+    monkeypatch.setattr(cli, "named_films", lambda *_: ([], {}))
+    monkeypatch.setattr(cli, "source_session", lambda: None)
+    monkeypatch.setattr(cli, "prepare_films", lambda *args: calls.append(args[4:6]) or attempted)
+    clock = iter([100, 100 + elapsed])
+    monkeypatch.setattr(cli.time, "monotonic", lambda: next(clock))
+    assert cli.main() == 0
+    assert calls == [(0, 1)]
+    assert output.read_text().strip() == f"continue_preparation={expected}"
+
+
+def test_production_prepare_propagates_unbounded_limit_and_successor_signal():
+    workflows = Path(__file__).resolve().parents[1] / ".github/workflows"
+    caller = (workflows / "prepare-sources.yml").read_text()
+    reusable = (workflows / "sync.yml").read_text()
+    assert "limit: 0" in caller
+    assert 'BATCH_LIMIT: ${{ inputs.limit }}' in reusable
+    assert "steps.prepare.outputs.continue_preparation" in reusable
+    assert "jobs.sync.outputs.continue_preparation" in reusable
+    assert "needs.prepare.outputs.continue_preparation == 'true'" in caller
+    assert "gh workflow run prepare-sources.yml" in caller
+    assert '.number > $GITHUB_RUN_NUMBER' in caller

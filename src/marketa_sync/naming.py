@@ -108,6 +108,8 @@ def reconcile_resolution_names(pipelines, session, *, limit=20, deadline=None):
                 continue
             if upload.get("completion_evidence") not in OWNED_SOURCE_EVIDENCE:
                 continue
+            if upload.get("preserve_source_name"):
+                continue
             old = upload["display_name"]
             wanted = with_resolution(old, upload.get("width", 0), upload.get("height", 0))
             if old == wanted:

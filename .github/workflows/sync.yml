@@ -1,6 +1,9 @@
 name: marketa-sync
 on:
   workflow_call:
+    outputs:
+      continue_preparation:
+        value: ${{ jobs.sync.outputs.continue_preparation }}
     inputs:
       mode:
         type: string
@@ -38,10 +41,12 @@ jobs:
   sync:
     if: github.event_name == 'workflow_dispatch' || vars.AUTOMATION_ENABLED == 'true'
     runs-on: ubuntu-latest
+    outputs:
+      continue_preparation: ${{ steps.prepare.outputs.continue_preparation }}
     timeout-minutes: 350
     env:
       MODE: ${{ inputs.mode }}
-      BATCH_LIMIT: ${{ inputs.limit || '2' }}
+      BATCH_LIMIT: ${{ inputs.limit }}
       UPLOAD_WORKERS: ${{ inputs.workers || '3' }}
       HF_HOME: /tmp/huggingface
       WHISPER_CPU_THREADS: "2"
@@ -87,6 +92,7 @@ jobs:
         if: env.MODE == 'plan'
         run: marketa-sync plan --limit "$BATCH_LIMIT"
       - name: Prepare Czech and both original-language variants
+        id: prepare
         if: env.MODE == 'prepare'
         env:
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}

@@ -5,6 +5,9 @@ from enum import IntEnum, StrEnum
 from typing import Any
 
 
+SINGLE_SOURCE_POLICY = "single-matching-source-v1"
+
+
 class LanguageTier(IntEnum):
     CZECH_AUDIO = 1
     SLOVAK_AUDIO = 2

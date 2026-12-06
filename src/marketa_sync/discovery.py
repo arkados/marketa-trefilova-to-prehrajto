@@ -20,6 +20,7 @@ from marketa_sync.media.subtitle_media import choose_stream, run_media, Subtitle
 from marketa_sync.media.subtitle_backfill import atomic_write
 from .subtitle_visual import inspect_burned_in, VISUAL_POLICY
 from .naming import with_resolution
+from .media.models import SINGLE_SOURCE_POLICY
 
 LEGACY_POLICY = "english-subtitles-first-v1"
 POLICY = "original-subtitles-first-v2"
@@ -201,8 +202,7 @@ class EnglishProvider(SdilejProvider):
         }
         return detail
 
-    def discover_all(self, film: Film) -> list[Candidate]:
-        deadline = time.monotonic() + self.discovery_timeout_seconds
+    def search_candidates(self, film: Film, deadline: float) -> list[Candidate]:
         self.discovery_deadline = deadline
         english_title = self.english_titles[film.cr_film_id]
         candidates = {}
@@ -213,7 +213,12 @@ class EnglishProvider(SdilejProvider):
             queries.extend([f"{title} {film.year}" if film.year else title, title])
         if slugify(english_title):
             queries.extend(f"{english_title} {suffix}" for suffix in ("en", "eng", "cz titulky", "cz tit"))
-        for query in dict.fromkeys(queries):
+        seen_queries = set()
+        for query in queries:
+            slug = slugify(query)
+            if slug in seen_queries:
+                continue
+            seen_queries.add(slug)
             if time.monotonic() >= deadline:
                 raise SdilejError("English search incomplete; fallback deferred")
             for candidate in self.search_by_quality(query):
@@ -221,13 +226,22 @@ class EnglishProvider(SdilejProvider):
                     continue
                 match = self._match(film, candidate.title, candidate.duration_sec)
                 if match.tier in {MatchTier.STRONG, MatchTier.SOLID}:
-                    candidates[candidate.source_id] = candidate
+                    candidates[candidate.source_id] = (candidate, match)
+        return [replace(candidate, match_tier=match.tier, match_evidence={
+            **candidate.match_evidence, **match.evidence,
+        }) for candidate, match in candidates.values()]
+
+    def discover_all(self, film: Film, candidates=None) -> list[Candidate]:
+        deadline = time.monotonic() + self.discovery_timeout_seconds
+        self.discovery_deadline = deadline
+        if candidates is None:
+            candidates = self.search_candidates(film, deadline)
         resolved = []
         incomplete = False
         cached = self.cache.setdefault(str(film.cr_film_id), {})
         # Visit unchecked candidates before retrying failures from a previous
         # run. A broken high-resolution file must not hide all later sources.
-        ordered = list(candidates.values())
+        ordered = list(candidates)
         if len(ordered) > 1:
             ordered.sort(key=lambda c: (
                 not bool(cached.get(c.source_id, {}).get("candidate")),
@@ -247,7 +261,7 @@ class EnglishProvider(SdilejProvider):
                 evidence = record["candidate"].get("match_evidence", {}).get("marketa", {})
                 needs_visual = (not evidence.get("czech_subtitles")
                                 or bitmap_subtitles(Candidate.from_dict(record["candidate"])))
-                if needs_visual and evidence.get("visual_policy") != VISUAL_POLICY:
+                if not self.czech_audio and needs_visual and evidence.get("visual_policy") != VISUAL_POLICY:
                     current = False
             if current and record.get("error") and record.get("retry_after", "") > datetime.now(timezone.utc).isoformat():
                 incomplete = True
@@ -285,8 +299,8 @@ class EnglishProvider(SdilejProvider):
             raise SdilejError("Original source verification incomplete; selection deferred")
         return resolved
 
-    def discover(self, film: Film) -> list[Candidate]:
-        resolved = self.discover_all(film)
+    def discover(self, film: Film, candidates=None) -> list[Candidate]:
+        resolved = self.discover_all(film, candidates)
         if self.czech_audio:
             if len(resolved) < 2:
                 return resolved
@@ -296,13 +310,75 @@ class EnglishProvider(SdilejProvider):
             selected = choose_english(resolved)
         return [selected] if selected else []
 
-    def discover_variants(self, film: Film) -> dict[str, Candidate]:
-        resolved = self.discover_all(film)
+    def discover_variants(self, film: Film, candidates=None) -> dict[str, Candidate]:
+        resolved = self.discover_all(film, candidates)
         return {lane: selected for lane in ("en", "en_plain")
                 if (selected := choose_english(resolved, lane)) is not None}
 
 
+def discover_for_lanes(film, wanted, providers, deadline, *, single_lane=None, clock=time.monotonic):
+    """Count distinct identity matches across the entire search before inspecting any media."""
+    searcher = providers["cz" if "cz" in wanted else "original"]
+    statuses = dict.fromkeys(wanted, "not_found")
+    selected = {}
+    phase = "search"
+    try:
+        search_deadline = time.monotonic() + min(600, max(0, deadline - clock()))
+        candidates = searcher.search_candidates(film, search_deadline)
+        print(f"source_search film={film.cr_film_id} unique_matches={len(candidates)}", flush=True)
+        if not candidates:
+            return selected, statuses
+        if len(candidates) == 1:
+            if single_lane in wanted:
+                # The results list strips punctuation. The original filename is in the detail heading.
+                phase = "source_details"
+                detail = searcher.refresh_approved(candidates[0])
+                if not detail.filename:
+                    raise SdilejError("Original source filename missing")
+                selected[single_lane] = replace(
+                    detail, language_tier=LanguageTier.UNKNOWN, audio_language=None,
+                    language_probability=None, language_evidence=None,
+                    match_evidence={**detail.match_evidence, "marketa": {"policy": SINGLE_SOURCE_POLICY}},
+                )
+                statuses[single_lane] = "verified"
+            return selected, statuses
+    except PremiumRequiredError:
+        raise
+    except (SdilejError, requests.RequestException, TimeoutError) as error:
+        print(f"source_discovery_error phase={phase} error={type(error).__name__}", flush=True)
+        return {}, dict.fromkeys(wanted, type(error).__name__)
+
+    for kind, lanes in (("cz", [v for v in wanted if v == "cz"]),
+                        ("original", [v for v in wanted if v != "cz"])):
+        if not lanes:
+            continue
+        remaining = deadline - clock()
+        if remaining <= 0:
+            statuses.update(dict.fromkeys(lanes, "TimeoutError"))
+            continue
+        provider = providers[kind]
+        provider.discovery_timeout_seconds = min(600, remaining)
+        try:
+            if kind == "cz":
+                result = provider.discover(film, candidates)
+                choices = {"cz": result[0]} if result else {}
+            else:
+                choices = provider.discover_variants(film, candidates)
+            for lane in lanes:
+                if lane in choices:
+                    selected[lane] = choices[lane]
+                    statuses[lane] = "verified"
+        except PremiumRequiredError:
+            raise
+        except (SdilejError, LanguageDetectionError, SubtitleUnavailable, requests.RequestException, TimeoutError) as error:
+            print(f"source_discovery_error phase={kind}_verification error={type(error).__name__}", flush=True)
+            statuses.update(dict.fromkeys(lanes, type(error).__name__))
+    return selected, statuses
+
+
 def display_name(english_title: str, variant: str, candidate: Candidate) -> str:
+    if candidate.match_evidence.get("marketa", {}).get("policy") == SINGLE_SOURCE_POLICY:
+        return candidate.filename or candidate.title
     if variant == "cz":
         if candidate.audio_language != "cs":
             raise ValueError("Czech dubbing requires verified Czech audio")

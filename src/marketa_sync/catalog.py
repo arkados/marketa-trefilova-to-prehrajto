@@ -20,6 +20,7 @@ from marketa_sync.media.prehrajto import film_name_identity
 from marketa_sync.media.sources import SelectedSourceStore
 from marketa_sync.media.subtitle_backfill import atomic_write
 from .discovery import POLICY, LEGACY_POLICY, allowed_audio, has_subtitles
+from .media.models import SINGLE_SOURCE_POLICY
 
 USER_AGENT = "MarketaFilmCatalog/0.1 (https://github.com/arkados/marketa-trefilova-to-prehrajto)"
 
@@ -63,6 +64,8 @@ class VariantSourceStore(SelectedSourceStore):
         if not row or not stable_source(row) or row.get("match_tier") not in {"solid", "strong"}:
             return None
         candidate = source_candidate(row)
+        if candidate.match_evidence.get("marketa", {}).get("policy") == SINGLE_SOURCE_POLICY:
+            return candidate if candidate.filename and not candidate.audio_language else None
         if self.variant == "cz" and candidate.audio_language != "cs":
             return None
         if self.variant in {"en", "en_plain"} and (not allowed_audio(candidate) or

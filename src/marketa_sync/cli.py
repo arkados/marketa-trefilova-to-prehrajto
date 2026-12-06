@@ -27,7 +27,7 @@ from .catalog import EnglishTitles, VariantSourceStore, import_sources, named_fi
 from .discovery import EnglishProvider, display_name, has_subtitles, bitmap_subtitles
 from .subtitle_visual import VISUAL_POLICY
 from .naming import MarketaPipeline, with_resolution, reconcile_resolution_names
-from .history import VARIANTS, audit_history
+from .history import VARIANTS, audit_history, owns_target, target_source_ids
 from .source_repair import FEED_PATH, SEARCH_PATH, apply_replacements, repair_sources, load
 from .producer import prepare_films, providers_for
 
@@ -60,16 +60,33 @@ def make_pipeline(root, variant, names, source=None, target=None, provider=None,
     )
 
 
-def ordered_plans(pipelines, films, limit, *, excluded=(), prefer_fresh=False):
+def ordered_plans(pipelines, films, limit, *, excluded=(), reserved_sources=(), prefer_fresh=False):
     pending_plans = []
     fresh_plans = []
+    bound = set(reserved_sources)
+    manifests = {}
     for variant, pipeline in pipelines.items():
-        available = [film for film in films if (variant, film.cr_film_id) not in excluded]
+        manifest = manifests[variant] = pipeline.selected_sources.source_ids()
+        bound.update(pipeline.selected_sources.source_ids(uploaded_only=True).values())
+        with pipeline.state._lock:
+            for film_id, row in pipeline.state.data["films"].items():
+                if owns_target(row, include_claim=False) or (
+                    row.get("claim") and pipeline.state.actively_claimed(int(film_id))
+                ):
+                    ids = target_source_ids(row)
+                    if not ids and int(film_id) in manifest:
+                        ids.add(manifest[int(film_id)])
+                    bound.update(ids)
+
+    for variant, pipeline in pipelines.items():
+        available = [film for film in films if film.cr_film_id in manifests[variant]
+                     and (variant, film.cr_film_id) not in excluded and not pipeline.state.uploaded(film.cr_film_id)]
         pending = [film for film in available if pipeline.state.pending_prepared(film.cr_film_id)]
         pending_ids = {film.cr_film_id for film in pending}
         fresh = [film for film in available if film.cr_film_id not in pending_ids]
         pending_plans.extend((variant, row) for row in pipeline.build_plan(pending, 1, verified_only=True))
-        fresh_plans.extend((variant, row) for row in pipeline.build_plan(fresh, limit, verified_only=True))
+        fresh_plans.extend((variant, row) for row in pipeline.build_plan(
+            fresh, limit, verified_only=True, excluded_sources=bound.copy()))
 
     def priority(item):
         variant, row = item
@@ -77,10 +94,16 @@ def ordered_plans(pipelines, films, limit, *, excluded=(), prefer_fresh=False):
 
     pending_plans.sort(key=priority)
     fresh_plans.sort(key=priority)
-    if prefer_fresh and fresh_plans:
+    unique_fresh = []
+    for variant, row in fresh_plans:
+        source_id = str(row["selected"]["source_id"])
+        if source_id not in bound:
+            unique_fresh.append((variant, row))
+            bound.add(source_id)
+    if prefer_fresh and unique_fresh:
         fresh_slots = max(1, limit - 1)
-        return [*fresh_plans[:fresh_slots], *pending_plans, *fresh_plans[fresh_slots:]][:limit]
-    return (pending_plans + fresh_plans)[:limit]
+        return [*unique_fresh[:fresh_slots], *pending_plans, *unique_fresh[fresh_slots:]][:limit]
+    return (pending_plans + unique_fresh)[:limit]
 
 
 def prepare(root, films, names, limit, persist, runtime_minutes):
@@ -178,6 +201,8 @@ def followup_report(root: Path):
         if not upload and not pending:
             continue
         plan = entry.get("last_plan") or {}
+        if upload.get("preserve_source_name") or plan.get("preserve_source_name"):
+            continue
         source = sources.get(int(film_id)) or {}
         title = upload.get("display_name") or plan.get("display_name") or film_id
         subtitle_evidence = source.get("match_evidence", {}).get("marketa", {})
@@ -221,6 +246,8 @@ def run_subtitles(root, source, target, persist, limit, runtime_minutes, checkpo
             upload = entry.get("upload") or {}
             prepared = entry.get("prepared") or {}
             source_evidence = row.get("source", {})
+            if (upload or entry.get("last_plan") or {}).get("preserve_source_name"):
+                return
             record = upload or (prepared if source_evidence.get("visual_subtitle_status") else {})
             title = upload.get("display_name") or (entry.get("last_plan") or {}).get("display_name", "")
             if (str(record.get("target_video_id")) != row["target_video_id"] or not title
@@ -273,7 +300,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
     lock = checkpoint_lock if checkpoint_lock is not None else threading.RLock()
     free_slots = deque(range(len(pairs)))
     pending = {}
-    reserved = set()
+    reserved = {}
     next_refresh = clock()
     next_subtitles = clock()
     subtitle_future = None
@@ -298,7 +325,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
                 variant, row, slot = pending.pop(future)
                 future.result()
                 film_id = row["film"]["cr_film_id"]
-                reserved.remove((variant, film_id))
+                del reserved[variant, film_id]
                 free_slots.append(slot)
                 counts["planned"] += 1
                 pipeline = pipelines[variant]
@@ -317,7 +344,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
                 subtitle_future = None
 
             plans = []
-            if clock() < deadline:
+            if free_slots and clock() < deadline:
                 if refresh and clock() >= next_refresh:
                     films = refresh()
                     next_refresh = clock() + poll_interval_seconds
@@ -326,7 +353,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
                 if capacity:
                     # With multiple slots, leave room for both kinds of work.
                     # When slots free up one at a time, alternate priorities.
-                    plans = ordered_plans(pipelines, films, capacity, excluded=reserved,
+                    plans = ordered_plans(pipelines, films, capacity, excluded=reserved, reserved_sources=reserved.values(),
                                           prefer_fresh=continuous and (capacity > 1 or prefer_fresh))
                 if continuous and plans:
                     variant, row = plans[0]
@@ -335,7 +362,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
                     if clock() >= deadline:
                         break
                     slot = free_slots.popleft()
-                    reserved.add((variant, row["film"]["cr_film_id"]))
+                    reserved[variant, row["film"]["cr_film_id"]] = str(row["selected"]["source_id"])
                     future = transfers.submit(execute, variant, row, slot)
                     pending[future] = (variant, row, slot)
             remaining_minutes = int((subtitle_deadline - clock()) / 60)
@@ -368,8 +395,9 @@ def main():
     parser.add_argument("--workers", type=int, default=int(os.environ.get("UPLOAD_WORKERS", "3")))
     parser.add_argument("--persist-git-state", action="store_true")
     args = parser.parse_args()
-    if not 1 <= args.limit <= 200 or not 1 <= args.runtime_minutes <= 330 or not 1 <= args.workers <= 6:
-        parser.error("limit must be 1..200; runtime-minutes must be 1..330; workers must be 1..6")
+    minimum_limit = 0 if args.mode == "prepare" else 1
+    if not minimum_limit <= args.limit <= 200 or not 1 <= args.runtime_minutes <= 330 or not 1 <= args.workers <= 6:
+        parser.error(f"limit must be {minimum_limit}..200; runtime-minutes must be 1..330; workers must be 1..6")
     root = args.root.resolve()
     print(json.dumps({"history": audit_history(root)}), flush=True)
     extra = checkpoint_paths(root, args.mode)
@@ -390,7 +418,14 @@ def main():
         return 0
     films, names = named_films(rows, titles)
     if args.mode == "prepare":
-        prepare_films(root, films, names, source_session(), args.limit, args.runtime_minutes, persist)
+        session = source_session()
+        started = time.monotonic()
+        attempted = prepare_films(root, films, names, session, args.limit, args.runtime_minutes, persist)
+        budget_used = (0 < args.limit <= attempted or time.monotonic() - started >= args.runtime_minutes * 60)
+        if output := os.environ.get("GITHUB_OUTPUT"):
+            with open(output, "a", encoding="utf-8") as handle:
+                print(f"continue_preparation={str(bool(attempted and budget_used)).lower()}", file=handle)
+        print(f"preparation_checked={attempted} budget_used={budget_used}", flush=True)
         return 0
     if args.mode == "repair-sources":
         repair_sources(root, films, names, providers_for(root, films, source_session(), repair=True),
