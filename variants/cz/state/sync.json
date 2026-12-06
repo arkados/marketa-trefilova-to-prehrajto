@@ -230716,13 +230716,6 @@
           "source_id": "34468495",
           "reason": "Source detail has no authenticated download link; source_id=34468495",
           "permanent": false,
-          "attempted_at": "2026-12-06T04:42:31.154647+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34468495",
-          "reason": "Source detail has no authenticated download link; source_id=34468495",
-          "permanent": false,
           "attempted_at": "2026-12-06T08:17:48.414113+00:00"
         },
         {
@@ -230731,16 +230724,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34468495",
           "permanent": false,
           "attempted_at": "2026-12-06T09:57:26.350673+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34468495",
+          "reason": "Source detail has no authenticated download link; source_id=34468495",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:36:01.704776+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34468495",
         "display_name": "Hercules in the Underworld 720p CZ Dabing",
-        "planned_at": "2026-12-06T11:35:49.857874+00:00"
+        "planned_at": "2026-12-06T11:35:59.549835+00:00"
       },
       "source_repair_requested": {
         "source_id": "34468495",
-        "requested_at": "2026-12-06T09:57:26.350659+00:00"
+        "requested_at": "2026-12-06T11:36:01.704756+00:00"
       }
     },
     "10770": {
@@ -234208,7 +234208,7 @@
       "last_plan": {
         "source_id": "30146840",
         "display_name": "Once Upon a Forest SD CZ Dabing",
-        "planned_at": "2026-12-06T09:57:33.471451+00:00"
+        "planned_at": "2026-12-06T11:35:59.879113+00:00"
       },
       "source_repair_requested": {
         "source_id": "30146840",
@@ -282975,7 +282975,7 @@
       "last_plan": {
         "source_id": "26863696",
         "display_name": "Red Eye 4K CZ Dabing",
-        "planned_at": "2026-11-25T13:56:57.042301+00:00"
+        "planned_at": "2026-12-06T11:35:59.122511+00:00"
       },
       "previous_target_id": "31372067",
       "prepared": {
@@ -282983,6 +282983,12 @@
         "size_bytes": 9343284928,
         "prepared_at": "2026-11-25T13:57:04.162643+00:00",
         "relay_source_id": "26863696"
+      },
+      "claim": {
+        "worker_id": "3236122a874c4f86ac3f995b772b6693-shard-0",
+        "claimed_at": "2026-12-06T11:36:00.771074+00:00",
+        "lease_expires_at": "2026-12-06T17:36:00.771074+00:00",
+        "run_id": "47624850121"
       }
     },
     "12389": {
@@ -283064,6 +283070,12 @@
         "size_bytes": 2127808194,
         "prepared_at": "2026-11-25T14:00:49.494118+00:00",
         "relay_source_id": "23660241"
+      },
+      "claim": {
+        "worker_id": "7768fc8bba5e4bcea78f1648cdff7556-shard-0",
+        "claimed_at": "2026-12-06T11:35:57.747624+00:00",
+        "lease_expires_at": "2026-12-06T17:35:57.747624+00:00",
+        "run_id": "47624850121"
       }
     },
     "4792": {
@@ -432558,5 +432570,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:35:53.411561+00:00"
+  "updated_at": "2026-12-06T11:36:01.704780+00:00"
 }
