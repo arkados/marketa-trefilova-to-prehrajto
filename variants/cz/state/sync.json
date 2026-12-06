@@ -230265,6 +230265,12 @@
       "source_repair_requested": {
         "source_id": "33348694",
         "requested_at": "2026-12-06T09:57:04.091521+00:00"
+      },
+      "claim": {
+        "worker_id": "23815fd5b93c41cd88f3f2a54ae1ac19-shard-0",
+        "claimed_at": "2026-12-06T11:35:08.777202+00:00",
+        "lease_expires_at": "2026-12-06T17:35:08.777202+00:00",
+        "run_id": "47624850121"
       }
     },
     "3820": {
@@ -230351,7 +230357,7 @@
       "last_plan": {
         "source_id": "34847558",
         "display_name": "Star Wars: Episode II – Attack of the Clones (Star Wars: Episode II - Attack of the Clones) 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:35:04.328762+00:00"
+        "planned_at": "2026-12-06T11:35:09.574589+00:00"
       },
       "source_repair_requested": {
         "source_id": "34847558",
@@ -282883,17 +282889,23 @@
           "attempted_at": "2026-11-25T13:56:41.748786+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "26323010",
-        "display_name": "I Care a Lot 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:35:03.897854+00:00"
-      },
       "previous_target_id": "31372008",
-      "prepared": {
+      "upload": {
         "target_video_id": "31372008",
+        "display_name": "I Care a Lot 1080p CZ Dabing",
+        "source_id": "26323010",
+        "source_url": "https://sdilej.cz/26323010/jako-v-bavlnce-2020-krimi-drama-thriller-cz-dabing.mkv",
+        "source_filename": "Jako v bavlnce (2020 Krimi-drama-thriller) cz dabing.mkv",
         "size_bytes": 2601811530,
-        "prepared_at": "2026-11-25T13:53:44.910122+00:00",
-        "relay_source_id": "26323010"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9720773696899414,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/i-care-a-lot-1080p-cz-dabing-mkv/3263c914abdb5e9b",
+        "uploaded_at": "2026-12-06T11:35:09.885684+00:00"
       }
     },
     "4659": {
@@ -282909,7 +282921,7 @@
       "last_plan": {
         "source_id": "27820890",
         "display_name": "Escape Room (2019) 1080p CZ Dabing",
-        "planned_at": "2026-11-25T13:54:41.211980+00:00"
+        "planned_at": "2026-12-06T11:35:09.145194+00:00"
       },
       "previous_target_id": "31372024",
       "prepared": {
@@ -432532,5 +432544,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:35:04.608011+00:00"
+  "updated_at": "2026-12-06T11:35:09.885711+00:00"
 }
