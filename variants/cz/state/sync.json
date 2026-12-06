@@ -89206,13 +89206,6 @@
           "source_id": "24749155",
           "reason": "Source detail has no authenticated download link; source_id=24749155",
           "permanent": false,
-          "attempted_at": "2026-12-06T02:58:24.300775+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "24749155",
-          "reason": "Source detail has no authenticated download link; source_id=24749155",
-          "permanent": false,
           "attempted_at": "2026-12-06T07:52:18.749711+00:00"
         },
         {
@@ -89221,6 +89214,13 @@
           "reason": "Source detail has no authenticated download link; source_id=24749155",
           "permanent": false,
           "attempted_at": "2026-12-06T09:31:36.531188+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24749155",
+          "reason": "Source detail has no authenticated download link; source_id=24749155",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:10:01.401414+00:00"
         }
       ],
       "last_plan": {
@@ -89230,7 +89230,7 @@
       },
       "source_repair_requested": {
         "source_id": "24749155",
-        "requested_at": "2026-12-06T09:31:36.531158+00:00"
+        "requested_at": "2026-12-06T11:10:01.401394+00:00"
       }
     },
     "32607": {
@@ -279549,6 +279549,12 @@
         "size_bytes": 2218398436,
         "prepared_at": "2026-11-25T11:30:23.527573+00:00",
         "relay_source_id": "33770412"
+      },
+      "claim": {
+        "worker_id": "c6a1e77b259a431291d716430c73e344-shard-0",
+        "claimed_at": "2026-12-06T11:10:00.578574+00:00",
+        "lease_expires_at": "2026-12-06T17:10:00.578574+00:00",
+        "run_id": "47624850121"
       }
     },
     "4473": {
@@ -279564,7 +279570,7 @@
       "last_plan": {
         "source_id": "28977112",
         "display_name": "Dinosaur 1080p CZ Dabing",
-        "planned_at": "2026-11-25T11:31:13.181200+00:00"
+        "planned_at": "2026-12-06T11:10:00.944810+00:00"
       },
       "previous_target_id": "31368191",
       "prepared": {
@@ -431909,5 +431915,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:09:56.468567+00:00"
+  "updated_at": "2026-12-06T11:10:01.401419+00:00"
 }
