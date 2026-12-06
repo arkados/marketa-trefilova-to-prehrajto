@@ -6827,7 +6827,7 @@
       "last_plan": {
         "source_id": "29667772",
         "display_name": "Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky",
-        "planned_at": "2026-12-06T19:35:25.140877+00:00"
+        "planned_at": "2026-12-06T19:36:08.872061+00:00"
       },
       "previous_target_id": "30661597",
       "prepared": {
@@ -6835,6 +6835,12 @@
         "size_bytes": 8700000000,
         "prepared_at": "2026-10-31T08:34:47.262597+00:00",
         "relay_source_id": "29667772"
+      },
+      "claim": {
+        "worker_id": "de357fe5e6ca400596c132be72803013-shard-0",
+        "claimed_at": "2026-12-06T19:36:09.067878+00:00",
+        "lease_expires_at": "2026-12-07T01:36:09.067878+00:00",
+        "run_id": "47670746374"
       }
     },
     "655": {
@@ -22409,13 +22415,6 @@
           "source_id": "35468703",
           "target_video_id": "30986211",
           "permanent": false,
-          "attempted_at": "2026-12-06T16:56:02.835189+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35468703",
-          "target_video_id": "30986211",
-          "permanent": false,
           "attempted_at": "2026-12-06T17:42:40.537701+00:00"
         },
         {
@@ -22424,6 +22423,14 @@
           "target_video_id": "30986211",
           "permanent": false,
           "attempted_at": "2026-12-06T18:33:49.075882+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "35468703",
+          "target_video_id": "30986211",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-06T19:36:59.408249+00:00"
         }
       ],
       "last_plan": {
@@ -22437,12 +22444,6 @@
         "size_bytes": 7000000000,
         "prepared_at": "2026-11-10T23:36:41.333188+00:00",
         "relay_source_id": "35468703"
-      },
-      "claim": {
-        "worker_id": "bb0f803224c34c4d9dd870a33a7ab9c9-shard-0",
-        "claimed_at": "2026-12-06T19:35:07.284912+00:00",
-        "lease_expires_at": "2026-12-07T01:35:07.284912+00:00",
-        "run_id": "47670746374"
       }
     },
     "28024": {
@@ -101254,5 +101255,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:35:25.140890+00:00"
+  "updated_at": "2026-12-06T19:36:59.408269+00:00"
 }
