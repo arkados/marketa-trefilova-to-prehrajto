@@ -245357,6 +245357,12 @@
       "source_repair_requested": {
         "source_id": "34061123",
         "requested_at": "2026-12-06T09:58:39.601813+00:00"
+      },
+      "claim": {
+        "worker_id": "fe34f44028414967a4c5e9c9a2f0438a-shard-0",
+        "claimed_at": "2026-12-06T11:38:51.057316+00:00",
+        "lease_expires_at": "2026-12-06T17:38:51.057316+00:00",
+        "run_id": "47624850121"
       }
     },
     "25901": {
@@ -283543,17 +283549,23 @@
           "attempted_at": "2026-11-25T14:38:43.331881+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "35000736",
-        "display_name": "The Hills Have Eyes (2006) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:38:43.178105+00:00"
-      },
       "previous_target_id": "31372738",
-      "prepared": {
+      "upload": {
         "target_video_id": "31372738",
+        "display_name": "The Hills Have Eyes (2006) 1080p CZ Dabing",
+        "source_id": "35000736",
+        "source_url": "https://sdilej.cz/35000736/hory-maji-oci-1-cz-dabing-.mp4",
+        "source_filename": "Hory mají oči 1 CZ DABING .mp4",
         "size_bytes": 3131024264,
-        "prepared_at": "2026-11-25T14:35:39.197747+00:00",
-        "relay_source_id": "35000736"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.8980141878128052,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-hills-have-eyes-2006-1080p-cz-dabing-mp4/90cd3a11f85c9b5c",
+        "uploaded_at": "2026-12-06T11:38:52.000382+00:00"
       }
     },
     "11424": {
@@ -432656,5 +432668,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:38:47.108451+00:00"
+  "updated_at": "2026-12-06T11:38:52.000414+00:00"
 }
