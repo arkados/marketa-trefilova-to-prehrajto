@@ -256014,7 +256014,7 @@
       "last_plan": {
         "source_id": "11631804",
         "display_name": "Santa & Cie (Christmas & Co.) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T15:22:57.303000+00:00"
+        "planned_at": "2026-12-06T08:38:07.762789+00:00"
       },
       "previous_target_id": "31340880",
       "prepared": {
@@ -256103,6 +256103,12 @@
         "size_bytes": 4925930858,
         "prepared_at": "2026-11-24T15:28:42.288611+00:00",
         "relay_source_id": "30136238"
+      },
+      "claim": {
+        "worker_id": "8f97cfc9955e4d8dbf5311fe362cc12c-shard-0",
+        "claimed_at": "2026-12-06T08:38:07.399750+00:00",
+        "lease_expires_at": "2026-12-06T14:38:07.399750+00:00",
+        "run_id": "47624850121"
       }
     },
     "16591": {
@@ -312428,13 +312434,6 @@
     "7217": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "31093557",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:37:29.358074+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "31093557",
           "reason": "Source detail has no authenticated download link; source_id=31093557",
@@ -312447,6 +312446,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31093557",
           "permanent": false,
           "attempted_at": "2026-12-06T06:18:49.953924+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31093557",
+          "reason": "Source detail has no authenticated download link; source_id=31093557",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:38:08.438974+00:00"
         }
       ],
       "last_plan": {
@@ -312456,7 +312462,7 @@
       },
       "source_repair_requested": {
         "source_id": "31093557",
-        "requested_at": "2026-12-06T06:18:49.953908+00:00"
+        "requested_at": "2026-12-06T08:38:08.438943+00:00"
       }
     },
     "24391": {
@@ -312697,7 +312703,7 @@
       "last_plan": {
         "source_id": "34971687",
         "display_name": "Flirting with Forty 720p CZ Dabing",
-        "planned_at": "2026-12-06T08:38:03.587579+00:00"
+        "planned_at": "2026-12-06T08:38:08.164877+00:00"
       },
       "source_repair_requested": {
         "source_id": "34971687",
@@ -427844,5 +427850,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:38:03.587591+00:00"
+  "updated_at": "2026-12-06T08:38:08.438982+00:00"
 }
