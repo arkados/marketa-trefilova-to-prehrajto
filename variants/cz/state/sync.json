@@ -247505,7 +247505,7 @@
       "last_plan": {
         "source_id": "30854254",
         "display_name": "The Inventor 720p CZ Dabing",
-        "planned_at": "2026-12-06T06:54:27.783222+00:00"
+        "planned_at": "2026-12-06T06:54:41.520168+00:00"
       },
       "previous_target_id": "31326156",
       "prepared": {
@@ -247513,6 +247513,12 @@
         "size_bytes": 2322661501,
         "prepared_at": "2026-11-24T07:36:45.848299+00:00",
         "relay_source_id": "30854254"
+      },
+      "claim": {
+        "worker_id": "3b28572fc73d417f8724eca1d82d79b8-shard-0",
+        "claimed_at": "2026-12-06T06:54:43.944637+00:00",
+        "lease_expires_at": "2026-12-06T12:54:43.944637+00:00",
+        "run_id": "47594454560"
       }
     },
     "37523": {
@@ -410106,13 +410112,6 @@
     "8972": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33823975",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:50:04.807482+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "33823975",
           "reason": "Source detail has no authenticated download link; source_id=33823975",
@@ -410125,16 +410124,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33823975",
           "permanent": false,
           "attempted_at": "2026-12-06T01:56:22.351131+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823975",
+          "reason": "Source detail has no authenticated download link; source_id=33823975",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:54:45.072478+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33823975",
         "display_name": "The Twilight Saga: Eclipse 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:54:29.063902+00:00"
+        "planned_at": "2026-12-06T06:54:42.053001+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823975",
-        "requested_at": "2026-12-06T01:56:22.351113+00:00"
+        "requested_at": "2026-12-06T06:54:45.072461+00:00"
       }
     },
     "9436": {
@@ -411730,11 +411736,17 @@
       "last_plan": {
         "source_id": "32111633",
         "display_name": "Halloween Ends 4K CZ Dabing",
-        "planned_at": "2026-12-06T01:56:38.864229+00:00"
+        "planned_at": "2026-12-06T06:54:42.431623+00:00"
       },
       "source_repair_requested": {
         "source_id": "32111633",
         "requested_at": "2026-12-06T01:56:41.171263+00:00"
+      },
+      "claim": {
+        "worker_id": "3de72919474e4cd5bc844cd1ad649354-shard-0",
+        "claimed_at": "2026-12-06T06:54:44.304448+00:00",
+        "lease_expires_at": "2026-12-06T12:54:44.304448+00:00",
+        "run_id": "47594454560"
       }
     },
     "27601": {
@@ -412236,7 +412248,7 @@
       "last_plan": {
         "source_id": "34234161",
         "display_name": "Gotti (2018) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T01:56:56.315557+00:00"
+        "planned_at": "2026-12-06T06:54:42.788970+00:00"
       },
       "source_repair_requested": {
         "source_id": "34234161",
@@ -426271,5 +426283,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:54:35.676591+00:00"
+  "updated_at": "2026-12-06T06:54:45.072483+00:00"
 }
