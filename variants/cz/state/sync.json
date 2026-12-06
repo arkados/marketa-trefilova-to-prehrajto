@@ -147753,6 +147753,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-11T05:58:19.913357+00:00",
         "relay_source_id": "28002795"
+      },
+      "claim": {
+        "worker_id": "3001739fb0964d5ea22bd6bd3485d962-shard-0",
+        "claimed_at": "2026-12-06T08:11:16.389629+00:00",
+        "lease_expires_at": "2026-12-06T14:11:16.389629+00:00",
+        "run_id": "47624850121"
       }
     },
     "17658": {
@@ -220707,13 +220713,6 @@
     "6512": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30137345",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:50:58.513163+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "30137345",
           "reason": "Source detail has no authenticated download link; source_id=30137345",
@@ -220726,6 +220725,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30137345",
           "permanent": false,
           "attempted_at": "2026-12-06T04:23:43.356137+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30137345",
+          "reason": "Source detail has no authenticated download link; source_id=30137345",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:11:16.960905+00:00"
         }
       ],
       "last_plan": {
@@ -220735,7 +220741,7 @@
       },
       "source_repair_requested": {
         "source_id": "30137345",
-        "requested_at": "2026-12-06T04:23:43.356120+00:00"
+        "requested_at": "2026-12-06T08:11:16.960882+00:00"
       }
     },
     "13176": {
@@ -427151,5 +427157,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:11:11.909472+00:00"
+  "updated_at": "2026-12-06T08:11:16.960911+00:00"
 }
