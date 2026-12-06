@@ -22747,6 +22747,12 @@
       "source_repair_requested": {
         "source_id": "34013840",
         "requested_at": "2026-12-06T02:22:27.619581+00:00"
+      },
+      "claim": {
+        "worker_id": "b04bdafffa2e4b92a557735b9c8cd38f-shard-0",
+        "claimed_at": "2026-12-06T07:02:45.781140+00:00",
+        "lease_expires_at": "2026-12-06T13:02:45.781140+00:00",
+        "run_id": "47594454560"
       }
     },
     "796": {
@@ -31668,7 +31674,7 @@
       "last_plan": {
         "source_id": "34823408",
         "display_name": "Dead Man Walking 1080p CZ Dabing",
-        "planned_at": "2026-12-06T07:02:42.027191+00:00"
+        "planned_at": "2026-12-06T07:02:47.157655+00:00"
       },
       "source_repair": {
         "checksum": "c65dcbbbaf359d9f92f582b15cf7b9195b8771eeb53479e2e72c9bf33684787d",
@@ -248442,17 +248448,23 @@
           "attempted_at": "2026-11-24T08:12:06.677112+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "9826830",
-        "display_name": "Stealing Beauty SD CZ Dabing",
-        "planned_at": "2026-12-06T07:02:41.129121+00:00"
-      },
       "previous_target_id": "31327207",
-      "prepared": {
+      "upload": {
         "target_video_id": "31327207",
+        "display_name": "Stealing Beauty SD CZ Dabing",
+        "source_id": "9826830",
+        "source_url": "https://sdilej.cz/9826830/svudna-krasa-1996-cz-akcny.avi",
+        "source_filename": "Svůdná krása (1996) Cz -akčný.avi",
         "size_bytes": 1566341120,
-        "prepared_at": "2026-11-24T08:10:00.204810+00:00",
-        "relay_source_id": "9826830"
+        "width": 720,
+        "height": 304,
+        "audio_language": "cs",
+        "language_probability": 0.9757911562919617,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/stealing-beauty-sd-cz-dabing-avi/e0b235a3f939e7fb",
+        "uploaded_at": "2026-12-06T07:02:47.583459+00:00"
       }
     },
     "29984": {
@@ -248477,7 +248489,7 @@
       "last_plan": {
         "source_id": "26204443",
         "display_name": "Stretch 1080p CZ Dabing",
-        "planned_at": "2026-11-24T08:10:21.456771+00:00"
+        "planned_at": "2026-12-06T07:02:46.623737+00:00"
       },
       "previous_target_id": "31327217",
       "prepared": {
@@ -426442,5 +426454,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:02:42.027207+00:00"
+  "updated_at": "2026-12-06T07:02:47.583481+00:00"
 }
