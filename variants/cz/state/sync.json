@@ -246098,6 +246098,13 @@
           "target_video_id": "31323444",
           "permanent": false,
           "attempted_at": "2026-11-24T06:24:01.934625+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "28834750",
+          "target_video_id": "31323444",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:43:40.254047+00:00"
         }
       ],
       "last_plan": {
@@ -246111,12 +246118,6 @@
         "size_bytes": 3203358405,
         "prepared_at": "2026-11-24T06:20:26.290019+00:00",
         "relay_source_id": "28834750"
-      },
-      "claim": {
-        "worker_id": "e656b49622e642d4a742b7c6eae06202-shard-0",
-        "claimed_at": "2026-12-06T06:43:26.726931+00:00",
-        "lease_expires_at": "2026-12-06T12:43:26.726931+00:00",
-        "run_id": "47594454560"
       }
     },
     "20876": {
@@ -246138,7 +246139,7 @@
       "last_plan": {
         "source_id": "34774779",
         "display_name": "Parthenope 1080p CZ Dabing",
-        "planned_at": "2026-11-24T06:21:46.731433+00:00"
+        "planned_at": "2026-12-06T06:43:42.725569+00:00"
       },
       "previous_target_id": "31323873",
       "prepared": {
@@ -246161,17 +246162,23 @@
           "attempted_at": "2026-11-24T06:25:39.176854+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "31346499",
-        "display_name": "Zorro SD CZ Dabing",
-        "planned_at": "2026-12-06T06:43:35.175744+00:00"
-      },
       "previous_target_id": "31323932",
-      "prepared": {
+      "upload": {
         "target_video_id": "31323932",
+        "display_name": "Zorro SD CZ Dabing",
+        "source_id": "31346499",
+        "source_url": "https://sdilej.cz/31346499/zorro-1975-dobr-alain-delon-czdab.avi",
+        "source_filename": "Zorro-1975-dobr,Alain Delon,CZdab.avi",
         "size_bytes": 1215841794,
-        "prepared_at": "2026-11-24T06:24:21.292294+00:00",
-        "relay_source_id": "31346499"
+        "width": 576,
+        "height": 320,
+        "audio_language": "cs",
+        "language_probability": 0.9665070176124573,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/zorro-sd-cz-dabing-avi/ca7df5999689aca9",
+        "uploaded_at": "2026-12-06T06:43:44.041610+00:00"
       }
     },
     "10847": {
@@ -377898,7 +377905,7 @@
       "last_plan": {
         "source_id": "34219635",
         "display_name": "Lamborghini: The Man Behind the Legend 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:43:35.875379+00:00"
+        "planned_at": "2026-12-06T06:43:43.264719+00:00"
       },
       "source_repair_requested": {
         "source_id": "34219635",
@@ -426021,5 +426028,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:43:35.875390+00:00"
+  "updated_at": "2026-12-06T06:43:44.041627+00:00"
 }
