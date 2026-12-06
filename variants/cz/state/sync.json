@@ -323289,13 +323289,6 @@
     "22097": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "31654231",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:47:30.037066+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "31654231",
           "reason": "Source detail has no authenticated download link; source_id=31654231",
@@ -323308,6 +323301,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31654231",
           "permanent": false,
           "attempted_at": "2026-12-06T06:24:59.178121+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31654231",
+          "reason": "Source detail has no authenticated download link; source_id=31654231",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:43:30.037835+00:00"
         }
       ],
       "last_plan": {
@@ -323317,13 +323317,7 @@
       },
       "source_repair_requested": {
         "source_id": "31654231",
-        "requested_at": "2026-12-06T06:24:59.178104+00:00"
-      },
-      "claim": {
-        "worker_id": "6ab0c18b3963469387c50afc24332acf-shard-0",
-        "claimed_at": "2026-12-06T08:43:22.134165+00:00",
-        "lease_expires_at": "2026-12-06T14:43:22.134165+00:00",
-        "run_id": "47624850121"
+        "requested_at": "2026-12-06T08:43:30.037813+00:00"
       }
     },
     "14193": {
@@ -428022,5 +428016,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:43:25.097747+00:00"
+  "updated_at": "2026-12-06T08:43:30.037840+00:00"
 }
