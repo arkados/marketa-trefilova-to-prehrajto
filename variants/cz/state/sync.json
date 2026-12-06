@@ -13210,6 +13210,12 @@
       "source_repair_requested": {
         "source_id": "33589416",
         "requested_at": "2026-12-06T06:59:51.265507+00:00"
+      },
+      "claim": {
+        "worker_id": "2b0b0e62a721426a8118d0a953636c95-shard-0",
+        "claimed_at": "2026-12-06T09:19:44.548828+00:00",
+        "lease_expires_at": "2026-12-06T15:19:44.548828+00:00",
+        "run_id": "47624850121"
       }
     },
     "423": {
@@ -262897,17 +262903,23 @@
           "attempted_at": "2026-11-24T22:35:04.734502+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32203556",
-        "display_name": "Old Shatterhand 4K CZ Dabing",
-        "planned_at": "2026-12-06T09:19:36.037454+00:00"
-      },
       "previous_target_id": "31350554",
-      "prepared": {
+      "upload": {
         "target_video_id": "31350554",
+        "display_name": "Old Shatterhand 4K CZ Dabing",
+        "source_id": "32203556",
+        "source_url": "https://sdilej.cz/32203556/old.shatterhand.1964.cz.bluray.ai.upscale.2160p.x265.mkv",
+        "source_filename": "Old.Shatterhand.1964.CZ.BluRay.AI.Upscale.2160p.x265.mkv",
         "size_bytes": 17729250556,
-        "prepared_at": "2026-11-24T22:12:07.815235+00:00",
-        "relay_source_id": "32203556"
+        "width": 3840,
+        "height": 1632,
+        "audio_language": "cs",
+        "language_probability": 0.9824255108833313,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/old-shatterhand-4k-cz-dabing-mkv/795ce29f8e7258eb",
+        "uploaded_at": "2026-12-06T09:19:46.263287+00:00"
       }
     },
     "28948": {
@@ -263341,7 +263353,7 @@
       "last_plan": {
         "source_id": "34663748",
         "display_name": "Epic Tails (Pattie et la colère de Poséidon) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T22:33:30.084278+00:00"
+        "planned_at": "2026-12-06T09:19:45.533988+00:00"
       },
       "previous_target_id": "31351071",
       "prepared": {
@@ -425244,7 +425256,7 @@
       "last_plan": {
         "source_id": "34943701",
         "display_name": "Dirty Love 720p CZ Dabing",
-        "planned_at": "2026-12-06T09:19:36.506624+00:00"
+        "planned_at": "2026-12-06T09:19:45.957978+00:00"
       },
       "source_repair_requested": {
         "source_id": "34943701",
@@ -429057,5 +429069,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:19:39.984241+00:00"
+  "updated_at": "2026-12-06T09:19:46.263317+00:00"
 }
