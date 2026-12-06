@@ -274896,6 +274896,14 @@
           "target_video_id": "31363619",
           "permanent": false,
           "attempted_at": "2026-11-25T08:20:11.911692+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "25266066",
+          "target_video_id": "31363619",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:39:15.433387+00:00"
         }
       ],
       "last_plan": {
@@ -274903,19 +274911,7 @@
         "display_name": "Legends of the Hidden Temple 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:39:05.209357+00:00"
       },
-      "previous_target_id": "31363619",
-      "prepared": {
-        "target_video_id": "31363619",
-        "size_bytes": 3867482981,
-        "prepared_at": "2026-11-25T08:17:05.416876+00:00",
-        "relay_source_id": "25266066"
-      },
-      "claim": {
-        "worker_id": "df3224295925417cad55d62a483fe0db-shard-0",
-        "claimed_at": "2026-12-06T10:39:09.526596+00:00",
-        "lease_expires_at": "2026-12-06T16:39:09.526596+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31363619"
     },
     "12835": {
       "attempts": [
@@ -431091,5 +431087,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:39:12.143328+00:00"
+  "updated_at": "2026-12-06T10:39:15.433411+00:00"
 }
