@@ -205738,6 +205738,12 @@
       "source_repair_requested": {
         "source_id": "34040578",
         "requested_at": "2026-12-06T04:10:44.926706+00:00"
+      },
+      "claim": {
+        "worker_id": "804b638b03a14069b35a2bcc9b23aeaa-shard-0",
+        "claimed_at": "2026-12-06T08:07:30.361189+00:00",
+        "lease_expires_at": "2026-12-06T14:07:30.361189+00:00",
+        "run_id": "47624850121"
       }
     },
     "31586": {
@@ -207220,7 +207226,7 @@
       "last_plan": {
         "source_id": "33867156",
         "display_name": "Band Aid 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:07:26.601745+00:00"
+        "planned_at": "2026-12-06T08:07:31.100688+00:00"
       },
       "source_repair_requested": {
         "source_id": "33867156",
@@ -251555,7 +251561,7 @@
       "last_plan": {
         "source_id": "29401929",
         "display_name": "Taxi 2 1080p CZ Dabing",
-        "planned_at": "2026-11-24T10:08:34.756805+00:00"
+        "planned_at": "2026-12-06T08:07:30.704058+00:00"
       },
       "previous_target_id": "31330856",
       "prepared": {
@@ -251575,17 +251581,23 @@
           "attempted_at": "2026-11-24T10:09:54.107791+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "22344836",
-        "display_name": "The Art of Getting By SD CZ Dabing",
-        "planned_at": "2026-12-06T08:07:25.931826+00:00"
-      },
       "previous_target_id": "31330861",
-      "prepared": {
+      "upload": {
         "target_video_id": "31330861",
+        "display_name": "The Art of Getting By SD CZ Dabing",
+        "source_id": "22344836",
+        "source_url": "https://sdilej.cz/22344836/umeni-zapadnout-2011-czdab.avi",
+        "source_filename": "Umění zapadnout (2011)CZdab.avi",
         "size_bytes": 902987776,
-        "prepared_at": "2026-11-24T10:08:50.264450+00:00",
-        "relay_source_id": "22344836"
+        "width": 720,
+        "height": 302,
+        "audio_language": "cs",
+        "language_probability": 0.9515100717544556,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-art-of-getting-by-sd-cz-dabing-avi/d23240dbc44a1adb",
+        "uploaded_at": "2026-12-06T08:07:31.612078+00:00"
       }
     },
     "4246": {
@@ -427022,5 +427034,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:07:26.601758+00:00"
+  "updated_at": "2026-12-06T08:07:31.612108+00:00"
 }
