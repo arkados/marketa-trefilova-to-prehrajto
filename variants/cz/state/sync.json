@@ -242459,6 +242459,12 @@
         "size_bytes": 3379642368,
         "prepared_at": "2026-11-24T03:18:37.858851+00:00",
         "relay_source_id": "30820700"
+      },
+      "claim": {
+        "worker_id": "d665497ea7f147f3ba81c8e867feca30-shard-0",
+        "claimed_at": "2026-12-06T06:16:11.068532+00:00",
+        "lease_expires_at": "2026-12-06T12:16:11.068532+00:00",
+        "run_id": "47594454560"
       }
     },
     "28113": {
@@ -242557,7 +242563,7 @@
       "last_plan": {
         "source_id": "34773128",
         "display_name": "Homemade Christmas 1080p CZ Dabing",
-        "planned_at": "2026-11-24T03:23:39.538277+00:00"
+        "planned_at": "2026-12-06T06:16:11.923976+00:00"
       },
       "previous_target_id": "31317919",
       "prepared": {
@@ -304709,13 +304715,6 @@
     "22396": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "33870578",
-          "reason": "Source detail has no authenticated download link; source_id=33870578",
-          "permanent": false,
-          "attempted_at": "2026-12-05T17:53:17.866720+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33870578",
@@ -304728,16 +304727,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33870578",
           "permanent": false,
           "attempted_at": "2026-12-05T23:07:12.578342+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33870578",
+          "reason": "Source detail has no authenticated download link; source_id=33870578",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:16:14.768177+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33870578",
         "display_name": "Damien: Omen II (Damien - Omen II) 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:16:05.712738+00:00"
+        "planned_at": "2026-12-06T06:16:12.467731+00:00"
       },
       "source_repair_requested": {
         "source_id": "33870578",
-        "requested_at": "2026-12-05T23:07:12.578324+00:00"
+        "requested_at": "2026-12-06T06:16:14.768160+00:00"
       }
     },
     "23548": {
@@ -425356,5 +425362,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:16:06.152629+00:00"
+  "updated_at": "2026-12-06T06:16:14.768182+00:00"
 }
