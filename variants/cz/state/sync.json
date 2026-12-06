@@ -229579,13 +229579,6 @@
     "3796": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "31763917",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:59:53.661425+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "31763917",
           "reason": "Source detail has no authenticated download link; source_id=31763917",
@@ -229598,6 +229591,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31763917",
           "permanent": false,
           "attempted_at": "2026-12-06T04:32:52.743902+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31763917",
+          "reason": "Source detail has no authenticated download link; source_id=31763917",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:15:25.041969+00:00"
         }
       ],
       "last_plan": {
@@ -229607,7 +229607,7 @@
       },
       "source_repair_requested": {
         "source_id": "31763917",
-        "requested_at": "2026-12-06T04:32:52.743885+00:00"
+        "requested_at": "2026-12-06T08:15:25.041945+00:00"
       }
     },
     "3993": {
@@ -252933,7 +252933,7 @@
       "last_plan": {
         "source_id": "34722715",
         "display_name": "The Lego Movie 2: The Second Part 4K CZ Dabing",
-        "planned_at": "2026-11-24T11:20:54.887524+00:00"
+        "planned_at": "2026-12-06T08:15:24.626380+00:00"
       },
       "previous_target_id": "31332885",
       "prepared": {
@@ -252967,6 +252967,12 @@
         "size_bytes": 2620273304,
         "prepared_at": "2026-11-24T11:21:28.681378+00:00",
         "relay_source_id": "19228268"
+      },
+      "claim": {
+        "worker_id": "9fb0c2414dd542269672c08d4b90b267-shard-0",
+        "claimed_at": "2026-12-06T08:15:24.232594+00:00",
+        "lease_expires_at": "2026-12-06T14:15:24.232594+00:00",
+        "run_id": "47624850121"
       }
     },
     "21997": {
@@ -427285,5 +427291,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:15:19.843708+00:00"
+  "updated_at": "2026-12-06T08:15:25.041974+00:00"
 }
