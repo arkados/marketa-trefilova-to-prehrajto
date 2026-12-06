@@ -256705,6 +256705,12 @@
         "size_bytes": 5929122639,
         "prepared_at": "2026-11-24T16:42:39.729776+00:00",
         "relay_source_id": "27567394"
+      },
+      "claim": {
+        "worker_id": "cc6a05dcaea04c3088525b6d6cf5e051-shard-0",
+        "claimed_at": "2026-12-06T08:41:11.945578+00:00",
+        "lease_expires_at": "2026-12-06T14:41:11.945578+00:00",
+        "run_id": "47624850121"
       }
     },
     "35339": {
@@ -256775,7 +256781,7 @@
       "last_plan": {
         "source_id": "31982401",
         "display_name": "What Women Want 1080p CZ Dabing",
-        "planned_at": "2026-11-24T16:52:26.300570+00:00"
+        "planned_at": "2026-12-06T08:41:13.842950+00:00"
       },
       "previous_target_id": "31342920",
       "prepared": {
@@ -318035,13 +318041,6 @@
     "6871": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32138217",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:43:02.187481+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "32138217",
           "reason": "Source detail has no authenticated download link; source_id=32138217",
@@ -318054,6 +318053,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32138217",
           "permanent": false,
           "attempted_at": "2026-12-06T06:22:39.275972+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32138217",
+          "reason": "Source detail has no authenticated download link; source_id=32138217",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:41:14.726373+00:00"
         }
       ],
       "last_plan": {
@@ -318063,7 +318069,7 @@
       },
       "source_repair_requested": {
         "source_id": "32138217",
-        "requested_at": "2026-12-06T06:22:39.275955+00:00"
+        "requested_at": "2026-12-06T08:41:14.726352+00:00"
       }
     },
     "22990": {
@@ -320017,7 +320023,7 @@
       "last_plan": {
         "source_id": "34911276",
         "display_name": "Trapped 720p CZ Dabing",
-        "planned_at": "2026-12-06T08:41:08.415925+00:00"
+        "planned_at": "2026-12-06T08:41:14.271130+00:00"
       },
       "source_repair_requested": {
         "source_id": "34911276",
@@ -427950,5 +427956,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:41:08.415936+00:00"
+  "updated_at": "2026-12-06T08:41:14.726378+00:00"
 }
