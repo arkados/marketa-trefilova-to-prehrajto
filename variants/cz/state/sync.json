@@ -242536,6 +242536,12 @@
       "source_repair_requested": {
         "source_id": "32943092",
         "requested_at": "2026-12-06T04:54:29.318190+00:00"
+      },
+      "claim": {
+        "worker_id": "555f868bd7294272847f68a31f280992-shard-0",
+        "claimed_at": "2026-12-06T08:20:01.813955+00:00",
+        "lease_expires_at": "2026-12-06T14:20:01.813955+00:00",
+        "run_id": "47624850121"
       }
     },
     "4681": {
@@ -245340,7 +245346,7 @@
       "last_plan": {
         "source_id": "34061123",
         "display_name": "Mayerling 720p CZ Dabing",
-        "planned_at": "2026-12-06T08:19:57.582673+00:00"
+        "planned_at": "2026-12-06T08:20:03.143384+00:00"
       },
       "source_repair_requested": {
         "source_id": "34061123",
@@ -253832,17 +253838,23 @@
           "attempted_at": "2026-11-24T12:08:25.185931+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34941779",
-        "display_name": "The Last House on the Left 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:19:56.934388+00:00"
-      },
       "previous_target_id": "31334205",
-      "prepared": {
+      "upload": {
         "target_video_id": "31334205",
+        "display_name": "The Last House on the Left 1080p CZ Dabing",
+        "source_id": "34941779",
+        "source_url": "https://sdilej.cz/34941779/posledni-dum-nalevo-2009-.mkv",
+        "source_filename": "Poslední dům nalevo (2009).mkv",
         "size_bytes": 2786318760,
-        "prepared_at": "2026-11-24T12:05:18.850140+00:00",
-        "relay_source_id": "34941779"
+        "width": 1920,
+        "height": 1040,
+        "audio_language": "cs",
+        "language_probability": 0.8499979972839355,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-last-house-on-the-left-1080p-cz-dabing-mkv/09cd1ba27b4003b1",
+        "uploaded_at": "2026-12-06T08:20:03.731771+00:00"
       }
     },
     "4088": {
@@ -253881,7 +253893,7 @@
       "last_plan": {
         "source_id": "33541639",
         "display_name": "Cellular 1080p CZ Dabing",
-        "planned_at": "2026-11-24T12:08:03.168167+00:00"
+        "planned_at": "2026-12-06T08:20:02.745097+00:00"
       },
       "previous_target_id": "31334299",
       "prepared": {
@@ -427439,5 +427451,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:19:57.582686+00:00"
+  "updated_at": "2026-12-06T08:20:03.731802+00:00"
 }
