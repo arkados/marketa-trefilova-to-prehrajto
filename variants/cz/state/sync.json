@@ -266992,6 +266992,12 @@
       "source_repair_requested": {
         "source_id": "32908755",
         "requested_at": "2026-12-06T08:24:43.908538+00:00"
+      },
+      "claim": {
+        "worker_id": "0e9158bf869a43f891446e0a903d9f01-shard-0",
+        "claimed_at": "2026-12-06T10:03:11.353632+00:00",
+        "lease_expires_at": "2026-12-06T16:03:11.353632+00:00",
+        "run_id": "47624850121"
       }
     },
     "26313": {
@@ -269588,17 +269594,23 @@
           "attempted_at": "2026-11-25T03:16:15.210967+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34721381",
-        "display_name": "Message from the King 720p CZ Dabing",
-        "planned_at": "2026-12-06T10:03:01.937288+00:00"
-      },
       "previous_target_id": "31357312",
-      "prepared": {
+      "upload": {
         "target_video_id": "31357312",
+        "display_name": "Message from the King 720p CZ Dabing",
+        "source_id": "34721381",
+        "source_url": "https://sdilej.cz/34721381/kingova-pomsta-2017-cz-dabing.mp4",
+        "source_filename": "Kingova pomsta (2017) CZ Dabing.mp4",
         "size_bytes": 2204204844,
-        "prepared_at": "2026-11-25T03:13:57.456776+00:00",
-        "relay_source_id": "34721381"
+        "width": 1720,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9099458456039429,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/message-from-the-king-720p-cz-dabing-mp4/622bbb91dcafa52e",
+        "uploaded_at": "2026-12-06T10:03:12.041259+00:00"
       }
     },
     "32245": {
@@ -430129,5 +430141,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:03:06.287585+00:00"
+  "updated_at": "2026-12-06T10:03:12.041280+00:00"
 }
