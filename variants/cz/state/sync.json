@@ -257969,6 +257969,12 @@
       "source_repair_requested": {
         "source_id": "31913624",
         "requested_at": "2026-12-06T10:01:45.235005+00:00"
+      },
+      "claim": {
+        "worker_id": "9a2aedd75479439f8985bafb826fbd38-shard-0",
+        "claimed_at": "2026-12-06T11:43:27.767573+00:00",
+        "lease_expires_at": "2026-12-06T17:43:27.767573+00:00",
+        "run_id": "47624850121"
       }
     },
     "4908": {
@@ -258252,7 +258258,7 @@
       "last_plan": {
         "source_id": "34847518",
         "display_name": "Star Wars: Episode I – The Phantom Menace (Star Wars: Episode I - The Phantom Menace) 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:43:23.294814+00:00"
+        "planned_at": "2026-12-06T11:43:28.799158+00:00"
       },
       "source_repair_requested": {
         "source_id": "34847518",
@@ -284435,7 +284441,7 @@
       "last_plan": {
         "source_id": "31064498",
         "display_name": "Hobbs & Shaw (Fast & Furious Presents: Hobbs & Shaw) 4K CZ Dabing",
-        "planned_at": "2026-11-25T15:16:10.087008+00:00"
+        "planned_at": "2026-12-06T11:43:28.376571+00:00"
       },
       "previous_target_id": "31373373",
       "prepared": {
@@ -284455,17 +284461,23 @@
           "attempted_at": "2026-11-25T15:21:44.205058+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34814925",
-        "display_name": "Mars Attacks! 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:43:22.617444+00:00"
-      },
       "previous_target_id": "31373392",
-      "prepared": {
+      "upload": {
         "target_video_id": "31373392",
+        "display_name": "Mars Attacks! 4K CZ Dabing",
+        "source_id": "34814925",
+        "source_url": "https://sdilej.cz/34814925/mars-utoci-1996-uhdrdv-cz-en.mkv",
+        "source_filename": "Mars útočí! (1996) UHDRDV cz en.mkv",
         "size_bytes": 4702011997,
-        "prepared_at": "2026-11-25T15:17:30.101939+00:00",
-        "relay_source_id": "34814925"
+        "width": 3840,
+        "height": 1608,
+        "audio_language": "cs",
+        "language_probability": 0.9807681441307068,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/mars-attacks-4k-cz-dabing-mkv/89161eb67241d137",
+        "uploaded_at": "2026-12-06T11:43:29.100281+00:00"
       }
     },
     "4672": {
@@ -432802,5 +432814,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:43:23.861154+00:00"
+  "updated_at": "2026-12-06T11:43:29.100309+00:00"
 }
