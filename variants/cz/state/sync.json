@@ -228125,13 +228125,6 @@
     "3638": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "35180344",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:58:26.315582+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "35180344",
           "reason": "Source detail has no authenticated download link; source_id=35180344",
@@ -228144,6 +228137,13 @@
           "reason": "Source detail has no authenticated download link; source_id=35180344",
           "permanent": false,
           "attempted_at": "2026-12-06T04:31:52.964657+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35180344",
+          "reason": "Source detail has no authenticated download link; source_id=35180344",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:14:30.751278+00:00"
         }
       ],
       "last_plan": {
@@ -228153,7 +228153,7 @@
       },
       "source_repair_requested": {
         "source_id": "35180344",
-        "requested_at": "2026-12-06T04:31:52.964641+00:00"
+        "requested_at": "2026-12-06T08:14:30.751256+00:00"
       }
     },
     "3840": {
@@ -252782,7 +252782,7 @@
       "last_plan": {
         "source_id": "28518945",
         "display_name": "A Perfect Getaway 1080p CZ Dabing",
-        "planned_at": "2026-11-24T11:16:54.908977+00:00"
+        "planned_at": "2026-12-06T08:14:30.381702+00:00"
       },
       "previous_target_id": "31332738",
       "prepared": {
@@ -252813,6 +252813,12 @@
         "size_bytes": 1134721653,
         "prepared_at": "2026-11-24T11:17:31.049032+00:00",
         "relay_source_id": "25692509"
+      },
+      "claim": {
+        "worker_id": "581af50742d9489cbb7cc6aa4b525ae6-shard-0",
+        "claimed_at": "2026-12-06T08:14:30.042333+00:00",
+        "lease_expires_at": "2026-12-06T14:14:30.042333+00:00",
+        "run_id": "47624850121"
       }
     },
     "32350": {
@@ -427249,5 +427255,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:14:25.177592+00:00"
+  "updated_at": "2026-12-06T08:14:30.751282+00:00"
 }
