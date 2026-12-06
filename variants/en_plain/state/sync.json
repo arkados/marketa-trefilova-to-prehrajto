@@ -20880,7 +20880,13 @@
         "target_video_id": "31797902",
         "size_bytes": 1059858241,
         "prepared_at": "2026-12-06T20:01:14.677989+00:00",
-        "relay_source_id": "20958111"
+        "relay_source_id": "20958111",
+        "transfer_receipt": {
+          "target_video_id": "31797902",
+          "size_bytes": 1059858241,
+          "source_bytes_read": 1059858241,
+          "http_status": 201
+        }
       }
     },
     "16842": {
@@ -20924,8 +20930,14 @@
       "last_plan": {
         "source_id": "34699946",
         "display_name": "Kozara (1962) CZ.mp4",
-        "planned_at": "2026-12-06T20:02:15.009196+00:00",
+        "planned_at": "2026-12-06T20:02:24.353173+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "71c750578fee4ebda72250982cd0238a-shard-0",
+        "claimed_at": "2026-12-06T20:02:24.454004+00:00",
+        "lease_expires_at": "2026-12-07T02:02:24.454004+00:00",
+        "run_id": "47670746374"
       }
     },
     "24192": {
@@ -83153,5 +83165,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T20:02:15.009214+00:00"
+  "updated_at": "2026-12-06T20:02:26.364444+00:00"
 }
