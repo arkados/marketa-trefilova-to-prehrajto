@@ -123848,6 +123848,12 @@
       "source_repair_requested": {
         "source_id": "32938636",
         "requested_at": "2026-12-06T09:37:48.620112+00:00"
+      },
+      "claim": {
+        "worker_id": "683a9813063146ab92a837a6bffcc605-shard-0",
+        "claimed_at": "2026-12-06T11:17:27.726595+00:00",
+        "lease_expires_at": "2026-12-06T17:17:27.726595+00:00",
+        "run_id": "47624850121"
       }
     },
     "18149": {
@@ -280715,17 +280721,23 @@
           "attempted_at": "2026-11-25T12:31:08.518163+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29287355",
-        "display_name": "Blue Streak 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:17:22.501415+00:00"
-      },
       "previous_target_id": "31369656",
-      "prepared": {
+      "upload": {
         "target_video_id": "31369656",
+        "display_name": "Blue Streak 1080p CZ Dabing",
+        "source_id": "29287355",
+        "source_url": "https://sdilej.cz/29287355/modry-blesk-1080p-.mp4",
+        "source_filename": "Modrý blesk 1080p .mp4",
         "size_bytes": 4600110329,
-        "prepared_at": "2026-11-25T12:26:24.446704+00:00",
-        "relay_source_id": "29287355"
+        "width": 1920,
+        "height": 1040,
+        "audio_language": "cs",
+        "language_probability": 0.9765239357948303,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/blue-streak-1080p-cz-dabing-mp4/a08dde611902e738",
+        "uploaded_at": "2026-12-06T11:17:28.317850+00:00"
       }
     },
     "32042": {
@@ -432153,5 +432165,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:17:23.193705+00:00"
+  "updated_at": "2026-12-06T11:17:28.317870+00:00"
 }
