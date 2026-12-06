@@ -115885,6 +115885,12 @@
       "source_repair_requested": {
         "source_id": "30224289",
         "requested_at": "2026-12-06T09:36:14.029235+00:00"
+      },
+      "claim": {
+        "worker_id": "d3548a58f83543cd948d1e0860796ed6-shard-0",
+        "claimed_at": "2026-12-06T11:15:27.585965+00:00",
+        "lease_expires_at": "2026-12-06T17:15:27.585965+00:00",
+        "run_id": "47624850121"
       }
     },
     "11680": {
@@ -118097,7 +118103,7 @@
       "last_plan": {
         "source_id": "32575918",
         "display_name": "Popelka 720p CZ Dabing",
-        "planned_at": "2026-12-06T11:15:24.088925+00:00"
+        "planned_at": "2026-12-06T11:15:28.639319+00:00"
       },
       "source_repair_requested": {
         "source_id": "32575918",
@@ -280389,17 +280395,23 @@
           "attempted_at": "2026-11-25T12:19:32.498850+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "20651180",
-        "display_name": "Project Almanac 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:15:23.398239+00:00"
-      },
       "previous_target_id": "31369342",
-      "prepared": {
+      "upload": {
         "target_video_id": "31369342",
+        "display_name": "Project Almanac 1080p CZ Dabing",
+        "source_id": "20651180",
+        "source_url": "https://sdilej.cz/20651180/projekt-minulost-project-almanac-2015-sci-fi-cz-dab-1920x800p.mkv",
+        "source_filename": "Projekt minulost - Project Almanac (2015) Sci-Fi Cz dab 1920x800p.mkv",
         "size_bytes": 2493946233,
-        "prepared_at": "2026-11-25T12:16:58.014367+00:00",
-        "relay_source_id": "20651180"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9646449089050293,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/project-almanac-1080p-cz-dabing-mkv/94c01b8d8af212e3",
+        "uploaded_at": "2026-12-06T11:15:28.940591+00:00"
       }
     },
     "19840": {
@@ -280415,7 +280427,7 @@
       "last_plan": {
         "source_id": "19575167",
         "display_name": "The Raven 1080p CZ Dabing",
-        "planned_at": "2026-11-25T12:17:32.080907+00:00"
+        "planned_at": "2026-12-06T11:15:28.219106+00:00"
       },
       "previous_target_id": "31369361",
       "prepared": {
@@ -432080,5 +432092,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:15:24.088938+00:00"
+  "updated_at": "2026-12-06T11:15:28.940612+00:00"
 }
