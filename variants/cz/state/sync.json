@@ -161759,6 +161759,12 @@
       "source_repair_requested": {
         "source_id": "32756165",
         "requested_at": "2026-12-06T09:44:03.047651+00:00"
+      },
+      "claim": {
+        "worker_id": "7659c355ea8a492ca82eff08ac9893f1-shard-0",
+        "claimed_at": "2026-12-06T11:23:05.994837+00:00",
+        "lease_expires_at": "2026-12-06T17:23:05.994837+00:00",
+        "run_id": "47624850121"
       }
     },
     "12118": {
@@ -281659,6 +281665,14 @@
           "target_video_id": "31370647",
           "permanent": false,
           "attempted_at": "2026-11-25T13:05:18.874878+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34779921",
+          "target_video_id": "31370647",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:23:06.582183+00:00"
         }
       ],
       "last_plan": {
@@ -281666,19 +281680,7 @@
         "display_name": "The Lucky One 720p CZ Dabing",
         "planned_at": "2026-12-06T11:22:53.126296+00:00"
       },
-      "previous_target_id": "31370647",
-      "prepared": {
-        "target_video_id": "31370647",
-        "size_bytes": 2160959842,
-        "prepared_at": "2026-11-25T13:03:03.852577+00:00",
-        "relay_source_id": "34779921"
-      },
-      "claim": {
-        "worker_id": "6152724afc5c4ed6ab02768288cde404-shard-0",
-        "claimed_at": "2026-12-06T11:23:00.640072+00:00",
-        "lease_expires_at": "2026-12-06T17:23:00.640072+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31370647"
     },
     "15784": {
       "attempts": [
@@ -432339,5 +432341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:23:01.430207+00:00"
+  "updated_at": "2026-12-06T11:23:06.582204+00:00"
 }
