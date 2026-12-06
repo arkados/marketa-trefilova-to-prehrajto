@@ -272862,6 +272862,14 @@
           "target_video_id": "31361395",
           "permanent": false,
           "attempted_at": "2026-11-25T06:39:34.188371+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30063452",
+          "target_video_id": "31361395",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:21:22.371842+00:00"
         }
       ],
       "last_plan": {
@@ -272869,19 +272877,7 @@
         "display_name": "Open Season (Chasse gardée) (2023) 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:21:06.340531+00:00"
       },
-      "previous_target_id": "31361395",
-      "prepared": {
-        "target_video_id": "31361395",
-        "size_bytes": 2629995254,
-        "prepared_at": "2026-11-25T06:34:41.237211+00:00",
-        "relay_source_id": "30063452"
-      },
-      "claim": {
-        "worker_id": "373ccf56e1b847d493418a56258c6767-shard-0",
-        "claimed_at": "2026-12-06T10:21:14.826013+00:00",
-        "lease_expires_at": "2026-12-06T16:21:14.826013+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31361395"
     },
     "33560": {
       "attempts": []
@@ -430731,5 +430727,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:21:18.903452+00:00"
+  "updated_at": "2026-12-06T10:21:22.371865+00:00"
 }
