@@ -43918,6 +43918,12 @@
       "source_repair_requested": {
         "source_id": "33652634",
         "requested_at": "2026-12-06T09:24:20.544886+00:00"
+      },
+      "claim": {
+        "worker_id": "2402bc8f453242e3806364bd0e1d99ed-shard-0",
+        "claimed_at": "2026-12-06T11:01:26.897960+00:00",
+        "lease_expires_at": "2026-12-06T17:01:26.897960+00:00",
+        "run_id": "47624850121"
       }
     },
     "1408": {
@@ -44034,7 +44040,7 @@
       "last_plan": {
         "source_id": "31099025",
         "display_name": "Wonder Woman (2017) 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:01:23.053490+00:00"
+        "planned_at": "2026-12-06T11:01:27.949668+00:00"
       },
       "source_repair_requested": {
         "source_id": "31099025",
@@ -277969,8 +277975,8 @@
       ],
       "last_plan": {
         "source_id": "34848488",
-        "display_name": "Perfect Match (2015) 720p CZ Dabing",
-        "planned_at": "2026-11-25T10:24:48.524371+00:00"
+        "display_name": "Perfect Match 720p CZ Dabing",
+        "planned_at": "2026-12-06T11:01:27.532794+00:00"
       },
       "previous_target_id": "31366618",
       "prepared": {
@@ -277990,17 +277996,23 @@
           "attempted_at": "2026-11-25T10:26:53.267951+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34681234",
-        "display_name": "Southern Belles 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:01:22.624074+00:00"
-      },
       "previous_target_id": "31366623",
-      "prepared": {
+      "upload": {
         "target_video_id": "31366623",
+        "display_name": "Southern Belles 1080p CZ Dabing",
+        "source_id": "34681234",
+        "source_url": "https://sdilej.cz/34681234/southern-belles-2005-cz-dabing.mp4",
+        "source_filename": "Southern Belles (2005) CZ Dabing.mp4",
         "size_bytes": 2108877027,
-        "prepared_at": "2026-11-25T10:25:13.641818+00:00",
-        "relay_source_id": "34681234"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.6542953848838806,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/southern-belles-1080p-cz-dabing-mp4/71179d027b8c2c18",
+        "uploaded_at": "2026-12-06T11:01:28.257945+00:00"
       }
     },
     "17238": {
@@ -431636,5 +431648,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:01:23.329870+00:00"
+  "updated_at": "2026-12-06T11:01:28.257969+00:00"
 }
