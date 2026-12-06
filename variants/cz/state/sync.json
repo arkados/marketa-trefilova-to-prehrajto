@@ -249772,6 +249772,14 @@
           "target_video_id": "31328831",
           "permanent": false,
           "attempted_at": "2026-11-24T09:04:39.259098+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "26385411",
+          "target_video_id": "31328831",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T07:58:20.875300+00:00"
         }
       ],
       "last_plan": {
@@ -249779,19 +249787,7 @@
         "display_name": "Tom and Jerry: Spy Quest 1080p CZ Dabing",
         "planned_at": "2026-12-06T07:57:59.673408+00:00"
       },
-      "previous_target_id": "31328831",
-      "prepared": {
-        "target_video_id": "31328831",
-        "size_bytes": 3204250947,
-        "prepared_at": "2026-11-24T09:01:10.879187+00:00",
-        "relay_source_id": "26385411"
-      },
-      "claim": {
-        "worker_id": "04bff10a87aa44bf98cf0fa6e38f5c11-shard-0",
-        "claimed_at": "2026-12-06T07:58:07.865905+00:00",
-        "lease_expires_at": "2026-12-06T13:58:07.865905+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31328831"
     },
     "24598": {
       "attempts": []
@@ -426715,5 +426711,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:58:17.644020+00:00"
+  "updated_at": "2026-12-06T07:58:20.875325+00:00"
 }
