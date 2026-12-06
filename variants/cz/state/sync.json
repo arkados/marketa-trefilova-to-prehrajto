@@ -42914,6 +42914,12 @@
       "source_repair_requested": {
         "source_id": "35159661",
         "requested_at": "2026-12-06T09:24:06.657055+00:00"
+      },
+      "claim": {
+        "worker_id": "5014028c3d3540c1b6525baf77539f65-shard-0",
+        "claimed_at": "2026-12-06T11:01:04.032963+00:00",
+        "lease_expires_at": "2026-12-06T17:01:04.032963+00:00",
+        "run_id": "47624850121"
       }
     },
     "33735": {
@@ -277880,17 +277886,23 @@
           "attempted_at": "2026-11-25T10:24:35.610091+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "11878253",
-        "display_name": "The Double (2013) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:00:59.791387+00:00"
-      },
       "previous_target_id": "31366550",
-      "prepared": {
+      "upload": {
         "target_video_id": "31366550",
+        "display_name": "The Double (2013) 1080p CZ Dabing",
+        "source_id": "11878253",
+        "source_url": "https://sdilej.cz/11878253/dvojnik-2013-hd-cz-dabing-cz-forced-titulky.mkv",
+        "source_filename": "Dvojnik 2013 HD CZ dabing CZ Forced titulky.mkv",
         "size_bytes": 6163947275,
-        "prepared_at": "2026-11-25T10:19:49.349874+00:00",
-        "relay_source_id": "11878253"
+        "width": 1920,
+        "height": 1040,
+        "audio_language": "cs",
+        "language_probability": 0.9912621974945068,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-double-2013-1080p-cz-dabing-mkv/dc293f267895ae49",
+        "uploaded_at": "2026-12-06T11:01:04.689818+00:00"
       }
     },
     "4448": {
@@ -277932,7 +277944,7 @@
       "last_plan": {
         "source_id": "34784589",
         "display_name": "Tin Cup 1080p CZ Dabing",
-        "planned_at": "2026-11-25T10:22:12.750984+00:00"
+        "planned_at": "2026-12-06T11:01:04.384986+00:00"
       },
       "previous_target_id": "31366583",
       "prepared": {
@@ -431624,5 +431636,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:01:00.490432+00:00"
+  "updated_at": "2026-12-06T11:01:04.689837+00:00"
 }
