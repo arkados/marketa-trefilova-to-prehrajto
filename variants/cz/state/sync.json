@@ -8315,13 +8315,6 @@
     "28058": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34887784",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T19:00:48.490962+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34887784",
           "reason": "Source detail has no authenticated download link; source_id=34887784",
@@ -8334,6 +8327,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34887784",
           "permanent": false,
           "attempted_at": "2026-12-06T02:04:12.120731+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34887784",
+          "reason": "Source detail has no authenticated download link; source_id=34887784",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:56:51.833711+00:00"
         }
       ],
       "last_plan": {
@@ -8343,7 +8343,7 @@
       },
       "source_repair_requested": {
         "source_id": "34887784",
-        "requested_at": "2026-12-06T02:04:12.120713+00:00"
+        "requested_at": "2026-12-06T06:56:51.833694+00:00"
       }
     },
     "21921": {
@@ -247791,6 +247791,12 @@
         "size_bytes": 2252227378,
         "prepared_at": "2026-11-24T07:47:02.329535+00:00",
         "relay_source_id": "13680490"
+      },
+      "claim": {
+        "worker_id": "91fb711b2131411786eae46a4980fbf7-shard-0",
+        "claimed_at": "2026-12-06T06:56:50.950121+00:00",
+        "lease_expires_at": "2026-12-06T12:56:50.950121+00:00",
+        "run_id": "47594454560"
       }
     },
     "21429": {
@@ -247844,7 +247850,7 @@
       "last_plan": {
         "source_id": "34706996",
         "display_name": "Springtime with Roo (Winnie the Pooh: Springtime with Roo) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T07:48:52.079991+00:00"
+        "planned_at": "2026-12-06T06:56:51.430275+00:00"
       },
       "previous_target_id": "31326512",
       "prepared": {
@@ -426327,5 +426333,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:56:45.738542+00:00"
+  "updated_at": "2026-12-06T06:56:51.833716+00:00"
 }
