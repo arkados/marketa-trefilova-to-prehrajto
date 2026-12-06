@@ -256785,6 +256785,12 @@
         "size_bytes": 2665304353,
         "prepared_at": "2026-11-24T16:52:32.289150+00:00",
         "relay_source_id": "31982401"
+      },
+      "claim": {
+        "worker_id": "0840101cfbbd4b7ba072364dc96ff801-shard-0",
+        "claimed_at": "2026-12-06T08:41:22.100535+00:00",
+        "lease_expires_at": "2026-12-06T14:41:22.100535+00:00",
+        "run_id": "47624850121"
       }
     },
     "36706": {
@@ -256803,7 +256809,7 @@
       "last_plan": {
         "source_id": "33770096",
         "display_name": "The Chronicles of Narnia: Prince Caspian 1080p CZ Dabing",
-        "planned_at": "2026-11-24T16:57:12.500783+00:00"
+        "planned_at": "2026-12-06T08:41:22.475610+00:00"
       },
       "previous_target_id": "31343030",
       "prepared": {
@@ -256811,6 +256817,12 @@
         "size_bytes": 3509386272,
         "prepared_at": "2026-11-24T16:57:18.199353+00:00",
         "relay_source_id": "33770096"
+      },
+      "claim": {
+        "worker_id": "e25beea8993d49fb95a6fc78564334df-shard-0",
+        "claimed_at": "2026-12-06T08:41:24.144532+00:00",
+        "lease_expires_at": "2026-12-06T14:41:24.144532+00:00",
+        "run_id": "47624850121"
       }
     },
     "4390": {
@@ -319995,13 +320007,6 @@
     "24702": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34911276",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:43:32.864887+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34911276",
           "reason": "Source detail has no authenticated download link; source_id=34911276",
@@ -320014,16 +320019,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34911276",
           "permanent": false,
           "attempted_at": "2026-12-06T06:22:57.320397+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34911276",
+          "reason": "Source detail has no authenticated download link; source_id=34911276",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:41:24.960220+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34911276",
         "display_name": "Trapped 720p CZ Dabing",
-        "planned_at": "2026-12-06T08:41:14.271130+00:00"
+        "planned_at": "2026-12-06T08:41:22.887640+00:00"
       },
       "source_repair_requested": {
         "source_id": "34911276",
-        "requested_at": "2026-12-06T06:22:57.320380+00:00"
+        "requested_at": "2026-12-06T08:41:24.960198+00:00"
       }
     },
     "22558": {
@@ -321189,7 +321201,7 @@
       "last_plan": {
         "source_id": "34285191",
         "display_name": "Trolls World Tour 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:23:06.375846+00:00"
+        "planned_at": "2026-12-06T08:41:23.157960+00:00"
       },
       "source_repair_requested": {
         "source_id": "34285191",
@@ -427952,5 +427964,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:41:17.924440+00:00"
+  "updated_at": "2026-12-06T08:41:24.960224+00:00"
 }
