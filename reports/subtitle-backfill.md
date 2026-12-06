@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T19:01:51.772907+00:00
+Poslední aktualizace (UTC): 2026-12-06T19:02:00.333342+00:00
 
 Zkontrolováno videí: 784. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 623, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 8, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 74, `upload_unconfirmed`: 9
+Stavy: `already_has_czech`: 624, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 17, `source_czech_text_missing`: 12, `source_unavailable`: 7, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 74, `upload_unconfirmed`: 9
 
 ## Poslední dávka
 
@@ -65,7 +65,6 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 
 | Film | Původní zdroj | Důvod | Poslední ověření (UTC) |
 | --- | --- | --- | --- |
-| [12 Mighty Orphans 1080p CZ Titulky](https://prehraj.to/12-mighty-orphans-1080p-cz-titulky-mkv/41c5998d93b07046) (ID 31015540) | [Sdílej 24553606](https://sdilej.cz/24553606/12-nezdolnych-sirotku-webrip-en-tit-cz-2021.mkv) | source_unavailable | 2026-12-06T15:51:57.827853+00:00 |
 | [12 Years a Slave SD](https://prehraj.to/12-years-a-slave-sd-mkv/6a887f8343b9c0e0) (ID 30616683) | [Sdílej 31885004](https://sdilej.cz/31885004/12-let-v-retezech-twelve-years-a-slave-2013-cz-dabing.mkv) | target_unavailable | 2026-12-06T16:17:06.254603+00:00 |
 | [28 Years Later: The Bone Temple 4K CZ Titulky](https://prehraj.to/28-years-later-the-bone-temple-4k-cz-titulky-mkv/3ae858459f11bfe9) (ID 30869550) | [Sdílej 33601012](https://sdilej.cz/33601012/28-let-pote-chram-z-kosti-4k-2026-cz-tit-rebelant.mkv) | target_unavailable | 2026-12-06T16:17:14.149584+00:00 |
 | [A Hard Day's Night 1080p CZ titulky](https://prehraj.to/a-hard-day-s-night-1080p-cz-titulky-mkv/5ee085f36b73998f) (ID 30735890) | [Sdílej 33222569](https://sdilej.cz/33222569/the-beatles-a-hard-day-s-night-1964-fhd-en-cz-tit.mkv) | target_unavailable | 2026-12-06T16:16:34.296237+00:00 |
