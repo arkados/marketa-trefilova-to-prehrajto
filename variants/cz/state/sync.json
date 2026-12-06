@@ -4009,6 +4009,12 @@
       "source_repair_requested": {
         "source_id": "34040749",
         "requested_at": "2026-12-06T06:56:06.926555+00:00"
+      },
+      "claim": {
+        "worker_id": "8521db13c37b40ab8bb45e1fec3e0d0c-shard-0",
+        "claimed_at": "2026-12-06T09:15:46.492521+00:00",
+        "lease_expires_at": "2026-12-06T15:15:46.492521+00:00",
+        "run_id": "47624850121"
       }
     },
     "169": {
@@ -262398,7 +262404,7 @@
       "last_plan": {
         "source_id": "30853600",
         "display_name": "Rodencia y el diente de la princesa (A Mouse's Tale) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T21:58:14.566491+00:00"
+        "planned_at": "2026-12-06T09:15:46.850727+00:00"
       },
       "previous_target_id": "31350209",
       "prepared": {
@@ -262476,17 +262482,23 @@
           "attempted_at": "2026-11-24T22:01:08.021231+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "21030312",
-        "display_name": "Bubble (baburu) (2022) [ID 27445] SD CZ Dabing",
-        "planned_at": "2026-12-06T09:15:41.281462+00:00"
-      },
       "previous_target_id": "31350251",
-      "prepared": {
+      "upload": {
         "target_video_id": "31350251",
+        "display_name": "Bubble (baburu) (2022) [ID 27445] SD CZ Dabing",
+        "source_id": "21030312",
+        "source_url": "https://sdilej.cz/21030312/v-bubline-the-bubble-2022.cz-dabing.mkv",
+        "source_filename": "V bubline The Bubble 2022.CZ dabing.mkv",
         "size_bytes": 1465429873,
-        "prepared_at": "2026-11-24T21:59:44.892351+00:00",
-        "relay_source_id": "21030312"
+        "width": 720,
+        "height": 302,
+        "audio_language": "cs",
+        "language_probability": 0.9591505527496338,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/bubble-baburu-2022-id-27445-sd-cz-dabing-mkv/e4963d5a98638a14",
+        "uploaded_at": "2026-12-06T09:15:47.521699+00:00"
       }
     },
     "37193": {
@@ -428913,5 +428925,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:15:41.969829+00:00"
+  "updated_at": "2026-12-06T09:15:47.521733+00:00"
 }
