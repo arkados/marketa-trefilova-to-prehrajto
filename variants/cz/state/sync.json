@@ -130251,6 +130251,12 @@
       "source_repair_requested": {
         "source_id": "31541828",
         "requested_at": "2026-12-06T07:58:14.376325+00:00"
+      },
+      "claim": {
+        "worker_id": "dc2f4dea3ac34e78992229853863e011-shard-0",
+        "claimed_at": "2026-12-06T09:40:40.951060+00:00",
+        "lease_expires_at": "2026-12-06T15:40:40.951060+00:00",
+        "run_id": "47624850121"
       }
     },
     "2773": {
@@ -132904,7 +132910,7 @@
       "last_plan": {
         "source_id": "28050708",
         "display_name": "Zero Effect 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:40:36.502087+00:00"
+        "planned_at": "2026-12-06T09:40:42.291611+00:00"
       },
       "source_repair_requested": {
         "source_id": "28050708",
@@ -266273,17 +266279,23 @@
           "attempted_at": "2026-11-25T00:44:01.499856+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "17709542",
-        "display_name": "Saving Flora 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:40:32.362259+00:00"
-      },
       "previous_target_id": "31354388",
-      "prepared": {
+      "upload": {
         "target_video_id": "31354388",
+        "display_name": "Saving Flora 1080p CZ Dabing",
+        "source_id": "17709542",
+        "source_url": "https://sdilej.cz/17709542/slon-na-uteku-saving.flora.2018.1080p.bluray.cz.dabing.mkv",
+        "source_filename": "Slon na uteku - Saving.Flora.2018.1080p.BluRay.CZ.dabing.mkv",
         "size_bytes": 2589345697,
-        "prepared_at": "2026-11-25T00:37:57.395289+00:00",
-        "relay_source_id": "17709542"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9700304269790649,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/saving-flora-1080p-cz-dabing-mkv/6e0ec4fe927e7801",
+        "uploaded_at": "2026-12-06T09:40:42.600268+00:00"
       }
     },
     "25188": {
@@ -266325,7 +266337,7 @@
       "last_plan": {
         "source_id": "30772584",
         "display_name": "Blow the Man Down 1080p CZ Dabing",
-        "planned_at": "2026-11-25T00:43:18.179815+00:00"
+        "planned_at": "2026-12-06T09:40:41.874540+00:00"
       },
       "previous_target_id": "31354473",
       "prepared": {
@@ -429563,5 +429575,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:40:36.502099+00:00"
+  "updated_at": "2026-12-06T09:40:42.600295+00:00"
 }
