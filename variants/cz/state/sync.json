@@ -17482,6 +17482,12 @@
       "source_repair_requested": {
         "source_id": "34836355",
         "requested_at": "2026-12-06T02:21:30.918511+00:00"
+      },
+      "claim": {
+        "worker_id": "6e4c609a34e34fd6abd01bde07e452ba-shard-0",
+        "claimed_at": "2026-12-06T07:01:58.280347+00:00",
+        "lease_expires_at": "2026-12-06T13:01:58.280347+00:00",
+        "run_id": "47594454560"
       }
     },
     "634": {
@@ -18008,7 +18014,7 @@
       "last_plan": {
         "source_id": "32998783",
         "display_name": "The Theory of Everything 1080p CZ Dabing",
-        "planned_at": "2026-12-06T07:01:54.496609+00:00"
+        "planned_at": "2026-12-06T07:01:59.677320+00:00"
       },
       "source_repair_requested": {
         "source_id": "32998783",
@@ -248343,17 +248349,23 @@
           "attempted_at": "2026-11-24T08:10:04.640754+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "35155835",
-        "display_name": "Fire in the Sky 720p CZ Dabing",
-        "planned_at": "2026-12-06T07:01:53.577384+00:00"
-      },
       "previous_target_id": "31326982",
-      "prepared": {
+      "upload": {
         "target_video_id": "31326982",
+        "display_name": "Fire in the Sky 720p CZ Dabing",
+        "source_id": "35155835",
+        "source_url": "https://sdilej.cz/35155835/ohen-v-oblacich-1993-cz-dabing-1080p.-bedobi.mkv",
+        "source_filename": "Oheň v oblacích (1993) CZ Dabing 1080p.-BeDobi.mkv",
         "size_bytes": 3731791460,
-        "prepared_at": "2026-11-24T08:03:33.498343+00:00",
-        "relay_source_id": "35155835"
+        "width": 1280,
+        "height": 544,
+        "audio_language": "cs",
+        "language_probability": 0.9575300812721252,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/fire-in-the-sky-720p-cz-dabing-mkv/2447b4ac6c8bcd7d",
+        "uploaded_at": "2026-12-06T07:02:00.077253+00:00"
       }
     },
     "23329": {
@@ -248378,7 +248390,7 @@
       "last_plan": {
         "source_id": "29185156",
         "display_name": "Under Suspicion (1991) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T08:04:57.844478+00:00"
+        "planned_at": "2026-12-06T07:01:59.135265+00:00"
       },
       "previous_target_id": "31327017",
       "prepared": {
@@ -426430,5 +426442,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:01:54.496620+00:00"
+  "updated_at": "2026-12-06T07:02:00.077276+00:00"
 }
