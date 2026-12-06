@@ -276039,6 +276039,14 @@
           "target_video_id": "31364633",
           "permanent": false,
           "attempted_at": "2026-11-25T08:59:35.927370+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29623850",
+          "target_video_id": "31364633",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:45:32.651036+00:00"
         }
       ],
       "last_plan": {
@@ -276046,19 +276054,7 @@
         "display_name": "Boy Kills World 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:45:10.901220+00:00"
       },
-      "previous_target_id": "31364633",
-      "prepared": {
-        "target_video_id": "31364633",
-        "size_bytes": 1985751783,
-        "prepared_at": "2026-11-25T08:57:56.220755+00:00",
-        "relay_source_id": "29623850"
-      },
-      "claim": {
-        "worker_id": "f29c7633d3694c10bb59e0cc3310a216-shard-0",
-        "claimed_at": "2026-12-06T10:45:18.637459+00:00",
-        "lease_expires_at": "2026-12-06T16:45:18.637459+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31364633"
     },
     "18779": {
       "attempts": []
@@ -431288,5 +431284,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:45:29.185024+00:00"
+  "updated_at": "2026-12-06T10:45:32.651056+00:00"
 }
