@@ -243933,6 +243933,14 @@
           "target_video_id": "31320131",
           "permanent": false,
           "attempted_at": "2026-11-24T04:31:18.108668+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30854862",
+          "target_video_id": "31320131",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:26:52.667716+00:00"
         }
       ],
       "last_plan": {
@@ -243940,19 +243948,7 @@
         "display_name": "Joseph: King of Dreams 1080p CZ Dabing",
         "planned_at": "2026-12-06T06:26:36.666060+00:00"
       },
-      "previous_target_id": "31320131",
-      "prepared": {
-        "target_video_id": "31320131",
-        "size_bytes": 3987615629,
-        "prepared_at": "2026-11-24T04:26:20.583790+00:00",
-        "relay_source_id": "30854862"
-      },
-      "claim": {
-        "worker_id": "f229de9239634b72bbe983f7dc358ddf-shard-0",
-        "claimed_at": "2026-12-06T06:26:45.186079+00:00",
-        "lease_expires_at": "2026-12-06T12:26:45.186079+00:00",
-        "run_id": "47594454560"
-      }
+      "previous_target_id": "31320131"
     },
     "37333": {
       "attempts": [
@@ -244025,7 +244021,7 @@
       "last_plan": {
         "source_id": "34695330",
         "display_name": "A Stranger with My Kids 1080p CZ Dabing",
-        "planned_at": "2026-11-24T04:29:17.497943+00:00"
+        "planned_at": "2026-12-06T06:26:49.818439+00:00"
       },
       "previous_target_id": "31320278",
       "prepared": {
@@ -244033,6 +244029,12 @@
         "size_bytes": 1905858299,
         "prepared_at": "2026-11-24T04:29:28.800110+00:00",
         "relay_source_id": "34695330"
+      },
+      "claim": {
+        "worker_id": "2286b7dee01d40c08969fadc4897abb4-shard-0",
+        "claimed_at": "2026-12-06T06:26:51.940250+00:00",
+        "lease_expires_at": "2026-12-06T12:26:51.940250+00:00",
+        "run_id": "47594454560"
       }
     },
     "21023": {
@@ -325039,11 +325041,17 @@
       "last_plan": {
         "source_id": "33855140",
         "display_name": "Murder Rock (Murder-Rock: Dancing Death) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:26:37.207535+00:00"
+        "planned_at": "2026-12-06T06:26:50.368815+00:00"
       },
       "source_repair_requested": {
         "source_id": "33855140",
         "requested_at": "2026-12-05T23:56:00.108179+00:00"
+      },
+      "claim": {
+        "worker_id": "44b0f913159545cca09d040f67c7e601-shard-0",
+        "claimed_at": "2026-12-06T06:26:51.564358+00:00",
+        "lease_expires_at": "2026-12-06T12:26:51.564358+00:00",
+        "run_id": "47594454560"
       }
     },
     "12403": {
@@ -326394,7 +326402,7 @@
       "last_plan": {
         "source_id": "34358053",
         "display_name": "Transporter 3 1080p CZ Dabing",
-        "planned_at": "2026-12-06T00:08:02.253326+00:00"
+        "planned_at": "2026-12-06T06:26:50.754960+00:00"
       },
       "source_repair_requested": {
         "source_id": "34358053",
@@ -425638,5 +425646,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:26:45.186104+00:00"
+  "updated_at": "2026-12-06T06:26:52.667732+00:00"
 }
