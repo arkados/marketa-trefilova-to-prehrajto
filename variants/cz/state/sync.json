@@ -161753,6 +161753,12 @@
       "source_repair_requested": {
         "source_id": "32756165",
         "requested_at": "2026-12-06T08:00:55.002265+00:00"
+      },
+      "claim": {
+        "worker_id": "c74846b474064606967e9b8682862045-shard-0",
+        "claimed_at": "2026-12-06T09:43:58.113318+00:00",
+        "lease_expires_at": "2026-12-06T15:43:58.113318+00:00",
+        "run_id": "47624850121"
       }
     },
     "12118": {
@@ -267048,17 +267054,23 @@
           "attempted_at": "2026-11-25T01:15:11.544666+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34721309",
-        "display_name": "Liliane Susewind - Ein tierisches Abenteuer 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:43:52.288236+00:00"
-      },
       "previous_target_id": "31355006",
-      "prepared": {
+      "upload": {
         "target_video_id": "31355006",
+        "display_name": "Liliane Susewind - Ein tierisches Abenteuer 1080p CZ Dabing",
+        "source_id": "34721309",
+        "source_url": "https://sdilej.cz/34721309/slecna-dolittlova-2018-cz-dabing.mp4",
+        "source_filename": "Slečna Dolittlová (2018) CZ Dabing.mp4",
         "size_bytes": 2568788139,
-        "prepared_at": "2026-11-25T01:12:05.468425+00:00",
-        "relay_source_id": "34721309"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9115577340126038,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/liliane-susewind-ein-tierisches-abenteuer-1080p-cz-dabing-mp4/4a17fe2294960e36",
+        "uploaded_at": "2026-12-06T09:43:59.887776+00:00"
       }
     },
     "13716": {
@@ -429667,5 +429679,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:43:52.988357+00:00"
+  "updated_at": "2026-12-06T09:43:59.887799+00:00"
 }
