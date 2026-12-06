@@ -689,7 +689,7 @@ Attach subtitles only after target processing has finished.
 | C'est la vie! (Le Sens de la fête) 1080p CZ Titulky | 31014523 | https://sdilej.cz/34972763/le.sens.de.la.fete.2017.1080p.bluray.dl.dts.x264-majo.mkv | Extract Czech track from exact source after processing |
 | Chisum 1080p CZ Titulky | 31014978 | https://sdilej.cz/30779927/john-chisum-hraji-john-wayne-1970-cz-dab-leg.mkv | Extract Czech track from exact source after processing |
 | Officer Black Belt (무도실무관) 1080p CZ Titulky | 31015032 | https://sdilej.cz/29683351/officer.black.belt.2024.1080p.web.h264-edith.mkv | Extract Czech track from exact source after processing |
-| 12 Mighty Orphans 1080p CZ Titulky | 31015540 | https://sdilej.cz/24553606/12-nezdolnych-sirotku-webrip-en-tit-cz-2021.mkv | Extract Czech track from exact source after processing |
+| 12 Mighty Orphans 1080p CZ titulky | 31015540 | https://sdilej.cz/24553606/12-nezdolnych-sirotku-webrip-en-tit-cz-2021.mkv | Complete: Czech subtitles verified |
 | Godzilla vs. Destoroyah (ゴジラvsデストロイア) 1080p CZ Titulky | 31017298 | https://sdilej.cz/35320512/godzilla-vs-destroyah-r.1995.1080p-jap-engdab-cz-engtit-.mkv | Extract Czech track from exact source after processing |
 | The Fourth Phase 1080p CZ Titulky | 31017820 | https://sdilej.cz/6841800/ctvrta-faze-the-fourth-phase-2016-titulky.cz-1080p.mkv | Extract Czech track from exact source after processing |
 | Inside the Mind of a Cat 720p CZ titulky | 31018003 | https://sdilej.cz/22592958/inside.the.mind.of.a.cat.2022.720p.nf.web-dl.ddp5.1.h.264-smurf-cz-titulky.mkv | Complete: Czech subtitles verified |
