@@ -278538,6 +278538,14 @@
           "target_video_id": "31366899",
           "permanent": false,
           "attempted_at": "2026-11-25T10:46:07.629137+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "26251466",
+          "target_video_id": "31366899",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:04:29.594521+00:00"
         }
       ],
       "last_plan": {
@@ -278545,19 +278553,7 @@
         "display_name": "Shaft (2019) 1080p CZ Dabing",
         "planned_at": "2026-12-06T11:04:18.253462+00:00"
       },
-      "previous_target_id": "31366899",
-      "prepared": {
-        "target_video_id": "31366899",
-        "size_bytes": 2435225995,
-        "prepared_at": "2026-11-25T10:43:47.573218+00:00",
-        "relay_source_id": "26251466"
-      },
-      "claim": {
-        "worker_id": "44d1cbc33d5b46fa871549477dce54f9-shard-0",
-        "claimed_at": "2026-12-06T11:04:23.827183+00:00",
-        "lease_expires_at": "2026-12-06T17:04:23.827183+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31366899"
     },
     "12317": {
       "attempts": [
@@ -431740,5 +431736,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:04:25.234314+00:00"
+  "updated_at": "2026-12-06T11:04:29.594543+00:00"
 }
