@@ -281040,6 +281040,14 @@
           "target_video_id": "31369892",
           "permanent": false,
           "attempted_at": "2026-11-25T12:41:14.298781+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "28356278",
+          "target_video_id": "31369892",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:19:10.788808+00:00"
         }
       ],
       "last_plan": {
@@ -281047,19 +281055,7 @@
         "display_name": "24 Hours with Gaspar (24 Jam Bersama Gaspar) 1080p CZ Dabing",
         "planned_at": "2026-12-06T11:19:01.767304+00:00"
       },
-      "previous_target_id": "31369892",
-      "prepared": {
-        "target_video_id": "31369892",
-        "size_bytes": 2339464421,
-        "prepared_at": "2026-11-25T12:38:48.751361+00:00",
-        "relay_source_id": "28356278"
-      },
-      "claim": {
-        "worker_id": "a473b6c144f544d693e5303ae4a75e15-shard-0",
-        "claimed_at": "2026-12-06T11:19:03.463046+00:00",
-        "lease_expires_at": "2026-12-06T17:19:03.463046+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31369892"
     },
     "4660": {
       "attempts": [
@@ -432215,5 +432211,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:19:07.630912+00:00"
+  "updated_at": "2026-12-06T11:19:10.788831+00:00"
 }
