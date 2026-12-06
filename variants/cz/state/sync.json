@@ -102150,7 +102150,7 @@
       "last_plan": {
         "source_id": "29089459",
         "display_name": "Traitor SD CZ Dabing",
-        "planned_at": "2026-12-06T09:33:58.407246+00:00"
+        "planned_at": "2026-12-06T09:34:02.827476+00:00"
       },
       "source_repair_requested": {
         "source_id": "29089459",
@@ -265045,6 +265045,13 @@
           "target_video_id": "31352838",
           "permanent": false,
           "attempted_at": "2026-11-24T23:36:52.420299+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32817582",
+          "target_video_id": "31352838",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:34:01.817276+00:00"
         }
       ],
       "last_plan": {
@@ -265058,12 +265065,6 @@
         "size_bytes": 2642305024,
         "prepared_at": "2026-11-24T23:32:40.232113+00:00",
         "relay_source_id": "32817582"
-      },
-      "claim": {
-        "worker_id": "53d513fc8d334d9bb7ff7c7dc43b5fd3-shard-0",
-        "claimed_at": "2026-12-06T09:33:54.182929+00:00",
-        "lease_expires_at": "2026-12-06T15:33:54.182929+00:00",
-        "run_id": "47624850121"
       }
     },
     "8483": {
@@ -265105,17 +265106,23 @@
           "attempted_at": "2026-11-24T23:37:27.459241+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34719767",
-        "display_name": "Extremities 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:33:58.019319+00:00"
-      },
       "previous_target_id": "31352861",
-      "prepared": {
+      "upload": {
         "target_video_id": "31352861",
+        "display_name": "Extremities 1080p CZ Dabing",
+        "source_id": "34719767",
+        "source_url": "https://sdilej.cz/34719767/krajni-situace-1986-cz-dabing.mp4",
+        "source_filename": "Krajní situace (1986) CZ Dabing.mp4",
         "size_bytes": 3088342290,
-        "prepared_at": "2026-11-24T23:33:52.456254+00:00",
-        "relay_source_id": "34719767"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.8886856436729431,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/extremities-1080p-cz-dabing-mp4/e4cedb4cd5c6edf4",
+        "uploaded_at": "2026-12-06T09:34:03.129618+00:00"
       }
     },
     "22181": {
@@ -265131,7 +265138,7 @@
       "last_plan": {
         "source_id": "32940986",
         "display_name": "Sadsacks Go to War (Rookies Go to War) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T23:35:50.669426+00:00"
+        "planned_at": "2026-12-06T09:34:02.437599+00:00"
       },
       "previous_target_id": "31352926",
       "prepared": {
@@ -429350,5 +429357,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:33:58.407259+00:00"
+  "updated_at": "2026-12-06T09:34:03.129636+00:00"
 }
