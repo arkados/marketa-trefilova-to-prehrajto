@@ -279126,6 +279126,14 @@
           "target_video_id": "31367820",
           "permanent": false,
           "attempted_at": "2026-11-25T11:16:52.840207+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "22529092",
+          "target_video_id": "31367820",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:07:56.942802+00:00"
         }
       ],
       "last_plan": {
@@ -279133,19 +279141,7 @@
         "display_name": "The Last Warrior: Root of Evil (Posledniy bogatyr': Koren' zla) 1080p CZ Dabing",
         "planned_at": "2026-12-06T11:07:35.428188+00:00"
       },
-      "previous_target_id": "31367820",
-      "prepared": {
-        "target_video_id": "31367820",
-        "size_bytes": 2689872937,
-        "prepared_at": "2026-11-25T11:14:31.722222+00:00",
-        "relay_source_id": "22529092"
-      },
-      "claim": {
-        "worker_id": "3a9057e41dba4259a51b966a5a40f9b6-shard-0",
-        "claimed_at": "2026-12-06T11:07:43.403325+00:00",
-        "lease_expires_at": "2026-12-06T17:07:43.403325+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31367820"
     },
     "11538": {
       "attempts": [
@@ -431850,5 +431846,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:07:53.710149+00:00"
+  "updated_at": "2026-12-06T11:07:56.942826+00:00"
 }
