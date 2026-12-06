@@ -265519,6 +265519,14 @@
           "target_video_id": "31353594",
           "permanent": false,
           "attempted_at": "2026-11-25T00:01:37.630860+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30175658",
+          "target_video_id": "31353594",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T09:36:34.163936+00:00"
         }
       ],
       "last_plan": {
@@ -265526,19 +265534,7 @@
         "display_name": "The Wolf and the Lion (Le Loup et le Lion) 1080p CZ Dabing",
         "planned_at": "2026-12-06T09:36:18.475841+00:00"
       },
-      "previous_target_id": "31353594",
-      "prepared": {
-        "target_video_id": "31353594",
-        "size_bytes": 2170995840,
-        "prepared_at": "2026-11-24T23:56:21.248554+00:00",
-        "relay_source_id": "30175658"
-      },
-      "claim": {
-        "worker_id": "833db73c2edb407aa92e36733a6544f3-shard-0",
-        "claimed_at": "2026-12-06T09:36:25.743637+00:00",
-        "lease_expires_at": "2026-12-06T15:36:25.743637+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31353594"
     },
     "22634": {
       "attempts": [
@@ -429437,5 +429433,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:36:30.720898+00:00"
+  "updated_at": "2026-12-06T09:36:34.163953+00:00"
 }
