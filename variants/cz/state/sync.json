@@ -252560,6 +252560,14 @@
           "target_video_id": "31332392",
           "permanent": false,
           "attempted_at": "2026-11-24T11:11:02.392022+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "22579537",
+          "target_video_id": "31332392",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:13:33.111213+00:00"
         }
       ],
       "last_plan": {
@@ -252567,19 +252575,7 @@
         "display_name": "Changing Lanes 1080p CZ Dabing",
         "planned_at": "2026-12-06T08:13:16.615801+00:00"
       },
-      "previous_target_id": "31332392",
-      "prepared": {
-        "target_video_id": "31332392",
-        "size_bytes": 3292240540,
-        "prepared_at": "2026-11-24T11:07:37.591997+00:00",
-        "relay_source_id": "22579537"
-      },
-      "claim": {
-        "worker_id": "8cb728bfb5c74e3c963092bda8da6b63-shard-0",
-        "claimed_at": "2026-12-06T08:13:20.733045+00:00",
-        "lease_expires_at": "2026-12-06T14:13:20.733045+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31332392"
     },
     "4019": {
       "attempts": [
@@ -427223,5 +427219,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:13:30.072797+00:00"
+  "updated_at": "2026-12-06T08:13:33.111239+00:00"
 }
