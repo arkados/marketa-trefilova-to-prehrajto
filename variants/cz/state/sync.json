@@ -3980,13 +3980,6 @@
     "36596": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34040749",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:57:37.329895+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34040749",
           "reason": "Source detail has no authenticated download link; source_id=34040749",
@@ -3999,16 +3992,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
           "attempted_at": "2026-12-06T02:00:37.439354+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040749",
+          "reason": "Source detail has no authenticated download link; source_id=34040749",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:56:06.926571+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34040749",
         "display_name": "Citizen Kane 720p CZ Dabing",
-        "planned_at": "2026-12-06T02:00:35.123362+00:00"
+        "planned_at": "2026-12-06T06:56:04.429491+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040749",
-        "requested_at": "2026-12-06T02:00:37.439337+00:00"
+        "requested_at": "2026-12-06T06:56:06.926555+00:00"
       }
     },
     "169": {
@@ -247707,7 +247707,7 @@
       "last_plan": {
         "source_id": "30548014",
         "display_name": "Super Crazy (Re loca) 1080p CZ Dabing",
-        "planned_at": "2026-11-24T07:43:16.094544+00:00"
+        "planned_at": "2026-12-06T06:56:03.510038+00:00"
       },
       "previous_target_id": "31326342",
       "prepared": {
@@ -247715,6 +247715,12 @@
         "size_bytes": 3498520222,
         "prepared_at": "2026-11-24T07:43:21.503411+00:00",
         "relay_source_id": "30548014"
+      },
+      "claim": {
+        "worker_id": "0f9f58d25d244006b61b7766af536cc7-shard-0",
+        "claimed_at": "2026-12-06T06:56:05.947177+00:00",
+        "lease_expires_at": "2026-12-06T12:56:05.947177+00:00",
+        "run_id": "47594454560"
       }
     },
     "33582": {
@@ -421260,11 +421266,17 @@
       "last_plan": {
         "source_id": "34063786",
         "display_name": "Basic Instinct 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T06:55:47.633234+00:00"
+        "planned_at": "2026-12-06T06:56:04.047221+00:00"
       },
       "source_repair_requested": {
         "source_id": "34063786",
         "requested_at": "2026-12-06T01:58:56.180247+00:00"
+      },
+      "claim": {
+        "worker_id": "f41bf61b49ee4b6b926224cdfd5de14a-shard-0",
+        "claimed_at": "2026-12-06T06:56:06.304419+00:00",
+        "lease_expires_at": "2026-12-06T12:56:06.304419+00:00",
+        "run_id": "47594454560"
       }
     },
     "11975": {
@@ -422496,7 +422508,7 @@
       "last_plan": {
         "source_id": "34943701",
         "display_name": "Dirty Love 720p CZ Dabing",
-        "planned_at": "2026-12-06T02:03:11.726441+00:00"
+        "planned_at": "2026-12-06T06:56:04.800324+00:00"
       },
       "source_repair_requested": {
         "source_id": "34943701",
@@ -426309,5 +426321,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:55:58.442663+00:00"
+  "updated_at": "2026-12-06T06:56:06.926576+00:00"
 }
