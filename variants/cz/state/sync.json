@@ -240513,6 +240513,14 @@
           "target_video_id": "31314765",
           "permanent": false,
           "attempted_at": "2026-11-24T01:55:48.928374+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31536198",
+          "target_video_id": "31314765",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T01:09:33.084711+00:00"
         }
       ],
       "last_plan": {
@@ -240520,13 +240528,7 @@
         "display_name": "Moon le panda 1080p CZ Dabing",
         "planned_at": "2026-12-06T01:09:23.102946+00:00"
       },
-      "previous_target_id": "31314765",
-      "prepared": {
-        "target_video_id": "31314765",
-        "size_bytes": 3662827005,
-        "prepared_at": "2026-11-24T01:49:01.661356+00:00",
-        "relay_source_id": "31536198"
-      }
+      "previous_target_id": "31314765"
     },
     "17333": {
       "attempts": []
@@ -240547,7 +240549,7 @@
       "last_plan": {
         "source_id": "35313821",
         "display_name": "Jailbreak: Love on the Run 1080p CZ Dabing",
-        "planned_at": "2026-11-24T01:52:00.121894+00:00"
+        "planned_at": "2026-12-06T01:09:30.119388+00:00"
       },
       "previous_target_id": "31314874",
       "prepared": {
@@ -374174,7 +374176,13 @@
       "last_plan": {
         "source_id": "29494971",
         "display_name": "Scoob! 1080p CZ Dabing",
-        "planned_at": "2026-12-06T01:09:23.630369+00:00"
+        "planned_at": "2026-12-06T01:09:30.695056+00:00"
+      },
+      "claim": {
+        "worker_id": "e82e3341f53b40a0bfd5f5ab222ba51a-shard-0",
+        "claimed_at": "2026-12-06T01:09:31.516004+00:00",
+        "lease_expires_at": "2026-12-06T07:09:31.516004+00:00",
+        "run_id": "47579773969"
       }
     },
     "13139": {
@@ -424165,5 +424173,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T01:09:24.014287+00:00"
+  "updated_at": "2026-12-06T01:09:33.084728+00:00"
 }
