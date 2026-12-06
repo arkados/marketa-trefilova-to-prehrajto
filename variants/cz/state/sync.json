@@ -271660,6 +271660,14 @@
           "target_video_id": "31359069",
           "permanent": false,
           "attempted_at": "2026-11-25T04:58:15.069613+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34147737",
+          "target_video_id": "31359069",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:15:09.511800+00:00"
         }
       ],
       "last_plan": {
@@ -271667,19 +271675,7 @@
         "display_name": "The Personal History of David Copperfield 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:14:47.788423+00:00"
       },
-      "previous_target_id": "31359069",
-      "prepared": {
-        "target_video_id": "31359069",
-        "size_bytes": 2590134217,
-        "prepared_at": "2026-11-25T04:54:39.938718+00:00",
-        "relay_source_id": "34147737"
-      },
-      "claim": {
-        "worker_id": "74c57f8e85da451ba47081f10ab63a5f-shard-0",
-        "claimed_at": "2026-12-06T10:14:56.118087+00:00",
-        "lease_expires_at": "2026-12-06T16:14:56.118087+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31359069"
     },
     "36611": {
       "attempts": [
@@ -430535,5 +430531,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:15:06.351013+00:00"
+  "updated_at": "2026-12-06T10:15:09.511824+00:00"
 }
