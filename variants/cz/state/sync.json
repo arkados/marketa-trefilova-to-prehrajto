@@ -245552,6 +245552,14 @@
           "target_video_id": "31322703",
           "permanent": false,
           "attempted_at": "2026-11-24T05:57:24.090453+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33466775",
+          "target_video_id": "31322703",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:38:45.595667+00:00"
         }
       ],
       "last_plan": {
@@ -245559,19 +245567,7 @@
         "display_name": "Red Flags 1080p CZ Dabing",
         "planned_at": "2026-12-06T06:38:29.752985+00:00"
       },
-      "previous_target_id": "31322703",
-      "prepared": {
-        "target_video_id": "31322703",
-        "size_bytes": 3858934549,
-        "prepared_at": "2026-11-24T05:53:26.942205+00:00",
-        "relay_source_id": "33466775"
-      },
-      "claim": {
-        "worker_id": "5a82c2a7d5f44d09bc2e66f089a6cfce-shard-0",
-        "claimed_at": "2026-12-06T06:38:35.082864+00:00",
-        "lease_expires_at": "2026-12-06T12:38:35.082864+00:00",
-        "run_id": "47594454560"
-      }
+      "previous_target_id": "31322703"
     },
     "16875": {
       "attempts": [
@@ -425922,5 +425918,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:38:42.130341+00:00"
+  "updated_at": "2026-12-06T06:38:45.595685+00:00"
 }
