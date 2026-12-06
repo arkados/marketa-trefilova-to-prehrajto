@@ -7249,13 +7249,6 @@
     "306": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34840905",
-          "reason": "Source detail has no authenticated download link; source_id=34840905",
-          "permanent": false,
-          "attempted_at": "2026-12-05T16:22:24.540948+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "34840905",
@@ -7268,16 +7261,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34840905",
           "permanent": false,
           "attempted_at": "2026-12-05T21:38:51.288493+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34840905",
+          "reason": "Source detail has no authenticated download link; source_id=34840905",
+          "permanent": false,
+          "attempted_at": "2026-12-06T02:03:52.300954+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34840905",
         "display_name": "The Martian 4K CZ Dabing",
-        "planned_at": "2026-12-06T02:03:37.931736+00:00"
+        "planned_at": "2026-12-06T02:03:49.965524+00:00"
       },
       "source_repair_requested": {
         "source_id": "34840905",
-        "requested_at": "2026-12-05T21:38:51.288476+00:00"
+        "requested_at": "2026-12-06T02:03:52.300937+00:00"
       }
     },
     "206": {
@@ -240603,7 +240603,7 @@
       "last_plan": {
         "source_id": "34658426",
         "display_name": "The Sweet East 1080p CZ Dabing",
-        "planned_at": "2026-12-06T02:03:37.373941+00:00"
+        "planned_at": "2026-12-06T02:03:49.425852+00:00"
       },
       "previous_target_id": "31316042",
       "prepared": {
@@ -424410,5 +424410,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T02:03:37.931841+00:00"
+  "updated_at": "2026-12-06T02:03:52.300959+00:00"
 }
