@@ -230735,6 +230735,12 @@
       "source_repair_requested": {
         "source_id": "34468495",
         "requested_at": "2026-12-06T04:42:31.154631+00:00"
+      },
+      "claim": {
+        "worker_id": "29d69ac5a6984bb1ae6472dcbf89a32c-shard-0",
+        "claimed_at": "2026-12-06T08:17:44.051240+00:00",
+        "lease_expires_at": "2026-12-06T14:17:44.051240+00:00",
+        "run_id": "47624850121"
       }
     },
     "10770": {
@@ -234202,7 +234208,7 @@
       "last_plan": {
         "source_id": "30146840",
         "display_name": "Once Upon a Forest SD CZ Dabing",
-        "planned_at": "2026-12-06T08:17:40.403972+00:00"
+        "planned_at": "2026-12-06T08:17:45.056318+00:00"
       },
       "source_repair_requested": {
         "source_id": "30146840",
@@ -253420,17 +253426,23 @@
           "attempted_at": "2026-11-24T11:48:30.539102+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29816378",
-        "display_name": "Above the Law (Tueurs) (2017) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:17:39.709977+00:00"
-      },
       "previous_target_id": "31333658",
-      "prepared": {
+      "upload": {
         "target_video_id": "31333658",
+        "display_name": "Above the Law (Tueurs) (2017) 1080p CZ Dabing",
+        "source_id": "29816378",
+        "source_url": "https://sdilej.cz/29816378/vic-nez-zakon-zabijaci-fantasy-scifi-2017-cz-dab.mkv",
+        "source_filename": "Víc než zákon Zabijaci - Fantasy SciFi 2017 Cz dab.mkv",
         "size_bytes": 2012588026,
-        "prepared_at": "2026-11-24T11:46:05.564621+00:00",
-        "relay_source_id": "29816378"
+        "width": 1920,
+        "height": 808,
+        "audio_language": "cs",
+        "language_probability": 0.9465872645378113,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/above-the-law-tueurs-2017-1080p-cz-dabing-mkv/6822a5a83bc9fcd7",
+        "uploaded_at": "2026-12-06T08:17:45.366835+00:00"
       }
     },
     "14369": {
@@ -253446,7 +253458,7 @@
       "last_plan": {
         "source_id": "11538315",
         "display_name": "Hereafter SD CZ Dabing",
-        "planned_at": "2026-11-24T11:48:38.883369+00:00"
+        "planned_at": "2026-12-06T08:17:44.653597+00:00"
       },
       "previous_target_id": "31333733",
       "prepared": {
@@ -427369,5 +427381,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:17:40.403985+00:00"
+  "updated_at": "2026-12-06T08:17:45.366866+00:00"
 }
