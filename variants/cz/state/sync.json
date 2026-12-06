@@ -243963,7 +243963,7 @@
       "last_plan": {
         "source_id": "29891315",
         "display_name": "Switchback 1080p CZ Dabing",
-        "planned_at": "2026-11-24T04:26:39.064986+00:00"
+        "planned_at": "2026-12-06T06:27:43.371847+00:00"
       },
       "previous_target_id": "31320155",
       "prepared": {
@@ -330405,13 +330405,6 @@
     "26451": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34041523",
-          "reason": "Source detail has no authenticated download link; source_id=34041523",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:09:43.381584+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "34041523",
@@ -330424,16 +330417,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34041523",
           "permanent": false,
           "attempted_at": "2026-12-06T00:12:15.336771+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34041523",
+          "reason": "Source detail has no authenticated download link; source_id=34041523",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:27:46.972377+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34041523",
         "display_name": "Queen Sized SD CZ Dabing",
-        "planned_at": "2026-12-06T06:27:31.284025+00:00"
+        "planned_at": "2026-12-06T06:27:43.907737+00:00"
       },
       "source_repair_requested": {
         "source_id": "34041523",
-        "requested_at": "2026-12-06T00:12:15.336755+00:00"
+        "requested_at": "2026-12-06T06:27:46.972362+00:00"
       }
     },
     "6244": {
@@ -331986,11 +331986,17 @@
       "last_plan": {
         "source_id": "30436722",
         "display_name": "Ad Vitam 1080p CZ Dabing",
-        "planned_at": "2026-12-06T00:19:08.032837+00:00"
+        "planned_at": "2026-12-06T06:27:44.279831+00:00"
       },
       "source_repair_requested": {
         "source_id": "30436722",
         "requested_at": "2026-12-06T00:19:10.652582+00:00"
+      },
+      "claim": {
+        "worker_id": "73c26ce138584814a53316c2999229f2-shard-0",
+        "claimed_at": "2026-12-06T06:27:45.886009+00:00",
+        "lease_expires_at": "2026-12-06T12:27:45.886009+00:00",
+        "run_id": "47594454560"
       }
     },
     "26546": {
@@ -332288,7 +332294,7 @@
       "last_plan": {
         "source_id": "34965843",
         "display_name": "Bastard 1080p CZ Dabing",
-        "planned_at": "2026-12-06T00:19:26.594604+00:00"
+        "planned_at": "2026-12-06T06:27:44.647889+00:00"
       },
       "source_repair_requested": {
         "source_id": "34965843",
@@ -425646,5 +425652,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:27:37.447571+00:00"
+  "updated_at": "2026-12-06T06:27:46.972381+00:00"
 }
