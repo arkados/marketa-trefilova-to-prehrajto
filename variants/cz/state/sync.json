@@ -115879,6 +115879,12 @@
       "source_repair_requested": {
         "source_id": "30224289",
         "requested_at": "2026-12-06T07:55:01.323250+00:00"
+      },
+      "claim": {
+        "worker_id": "538de012c3e54bbd8613977f1d040098-shard-0",
+        "claimed_at": "2026-12-06T09:36:09.521882+00:00",
+        "lease_expires_at": "2026-12-06T15:36:09.521882+00:00",
+        "run_id": "47624850121"
       }
     },
     "11680": {
@@ -118091,7 +118097,7 @@
       "last_plan": {
         "source_id": "32575918",
         "display_name": "Popelka 720p CZ Dabing",
-        "planned_at": "2026-12-06T09:36:05.837512+00:00"
+        "planned_at": "2026-12-06T09:36:10.522414+00:00"
       },
       "source_repair_requested": {
         "source_id": "32575918",
@@ -265474,17 +265480,23 @@
           "attempted_at": "2026-11-24T23:58:33.969677+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34782189",
-        "display_name": "Choking Hazard 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:36:05.182159+00:00"
-      },
       "previous_target_id": "31353561",
-      "prepared": {
+      "upload": {
         "target_video_id": "31353561",
+        "display_name": "Choking Hazard 1080p CZ Dabing",
+        "source_id": "34782189",
+        "source_url": "https://sdilej.cz/34782189/choking-hazard-2004-.mp4",
+        "source_filename": "Choking Hazard (2004).mp4",
         "size_bytes": 2401456300,
-        "prepared_at": "2026-11-24T23:55:16.920528+00:00",
-        "relay_source_id": "34782189"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9791107773780823,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/choking-hazard-1080p-cz-dabing-mp4/48f3b1909fa04c9d",
+        "uploaded_at": "2026-12-06T09:36:10.847440+00:00"
       }
     },
     "33615": {
@@ -265541,7 +265553,7 @@
       "last_plan": {
         "source_id": "33734723",
         "display_name": "Dragon Lord 1080p CZ Dabing",
-        "planned_at": "2026-11-24T23:58:02.621792+00:00"
+        "planned_at": "2026-12-06T09:36:10.130803+00:00"
       },
       "previous_target_id": "31353650",
       "prepared": {
@@ -429419,5 +429431,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:36:05.837523+00:00"
+  "updated_at": "2026-12-06T09:36:10.847459+00:00"
 }
