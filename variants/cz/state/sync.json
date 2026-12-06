@@ -106132,7 +106132,7 @@
       "last_plan": {
         "source_id": "33847432",
         "display_name": "My Sunshine 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:13:27.926566+00:00"
+        "planned_at": "2026-12-06T11:13:32.475393+00:00"
       },
       "source_repair_requested": {
         "source_id": "33847432",
@@ -153418,13 +153418,6 @@
           "source_id": "34911160",
           "target_video_id": "30988583",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:38:42.190626+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34911160",
-          "target_video_id": "30988583",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:21:35.470870+00:00"
         },
         {
@@ -153433,6 +153426,13 @@
           "target_video_id": "30988583",
           "permanent": false,
           "attempted_at": "2026-11-25T12:04:38.390919+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34911160",
+          "target_video_id": "30988583",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:13:31.427272+00:00"
         }
       ],
       "last_plan": {
@@ -153446,12 +153446,6 @@
         "size_bytes": 911400000,
         "prepared_at": "2026-11-11T08:47:33.336086+00:00",
         "relay_source_id": "34911160"
-      },
-      "claim": {
-        "worker_id": "d0e49cda57ed4753af133af1c2e95378-shard-0",
-        "claimed_at": "2026-12-06T11:13:24.026733+00:00",
-        "lease_expires_at": "2026-12-06T17:13:24.026733+00:00",
-        "run_id": "47624850121"
       }
     },
     "14630": {
@@ -280100,17 +280094,23 @@
           "attempted_at": "2026-11-25T12:07:06.975045+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "12107564",
-        "display_name": "The Siege SD CZ Dabing",
-        "planned_at": "2026-12-06T11:13:24.386074+00:00"
-      },
       "previous_target_id": "31369069",
-      "prepared": {
+      "upload": {
         "target_video_id": "31369069",
+        "display_name": "The Siege SD CZ Dabing",
+        "source_id": "12107564",
+        "source_url": "https://sdilej.cz/12107564/stav-oblezeni-thriller-cz-dab.-1998-jad.avi",
+        "source_filename": "Stav obležení-thriller-cz dab.-1998-jad.avi",
         "size_bytes": 1493505034,
-        "prepared_at": "2026-11-25T12:04:41.714144+00:00",
-        "relay_source_id": "12107564"
+        "width": 688,
+        "height": 304,
+        "audio_language": "cs",
+        "language_probability": 0.7088519334793091,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-siege-sd-cz-dabing-avi/e1b0bda461de2764",
+        "uploaded_at": "2026-12-06T11:13:32.777096+00:00"
       }
     },
     "12441": {
@@ -280149,7 +280149,7 @@
       "last_plan": {
         "source_id": "34716629",
         "display_name": "The Lion King II: Simba's Pride 1080p CZ Dabing",
-        "planned_at": "2026-11-25T12:05:06.769988+00:00"
+        "planned_at": "2026-12-06T11:13:32.048573+00:00"
       },
       "previous_target_id": "31369080",
       "prepared": {
@@ -432030,5 +432030,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:13:27.926581+00:00"
+  "updated_at": "2026-12-06T11:13:32.777126+00:00"
 }
