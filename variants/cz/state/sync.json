@@ -133282,6 +133282,12 @@
       "source_repair_requested": {
         "source_id": "32448157",
         "requested_at": "2026-12-06T03:28:06.955987+00:00"
+      },
+      "claim": {
+        "worker_id": "2133ce9b7dc840c08af464673da57fce-shard-0",
+        "claimed_at": "2026-12-06T07:58:49.780522+00:00",
+        "lease_expires_at": "2026-12-06T13:58:49.780522+00:00",
+        "run_id": "47624850121"
       }
     },
     "3009": {
@@ -249831,17 +249837,23 @@
           "attempted_at": "2026-11-24T09:09:46.852993+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32581073",
-        "display_name": "Jay Kelly 4K CZ Dabing",
-        "planned_at": "2026-12-06T07:58:41.384497+00:00"
-      },
       "previous_target_id": "31328890",
-      "prepared": {
+      "upload": {
         "target_video_id": "31328890",
+        "display_name": "Jay Kelly 4K CZ Dabing",
+        "source_id": "32581073",
+        "source_url": "https://sdilej.cz/32581073/jay-kelly-2025-uhdrdv-cz-en.mkv",
+        "source_filename": "Jay Kelly (2025) UHDRDV cz en.mkv",
         "size_bytes": 6270301234,
-        "prepared_at": "2026-11-24T09:03:25.006213+00:00",
-        "relay_source_id": "32581073"
+        "width": 3588,
+        "height": 2160,
+        "audio_language": "cs",
+        "language_probability": 0.9585127234458923,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/jay-kelly-4k-cz-dabing-mkv/a532a302d555634b",
+        "uploaded_at": "2026-12-06T07:58:50.589222+00:00"
       }
     },
     "13423": {
@@ -426723,5 +426735,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:58:45.308800+00:00"
+  "updated_at": "2026-12-06T07:58:50.589244+00:00"
 }
