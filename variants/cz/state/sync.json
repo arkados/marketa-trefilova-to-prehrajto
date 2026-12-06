@@ -284260,6 +284260,12 @@
       "source_repair_requested": {
         "source_id": "12976900",
         "requested_at": "2026-12-06T10:07:11.612296+00:00"
+      },
+      "claim": {
+        "worker_id": "6c7f09f524884cddb9f8ad8c5884d7fb-shard-0",
+        "claimed_at": "2026-12-06T11:49:57.993670+00:00",
+        "lease_expires_at": "2026-12-06T17:49:57.993670+00:00",
+        "run_id": "47624850121"
       }
     },
     "6236": {
@@ -284513,7 +284519,7 @@
       "last_plan": {
         "source_id": "32457317",
         "display_name": "Predators 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:49:53.835623+00:00"
+        "planned_at": "2026-12-06T11:49:59.399608+00:00"
       },
       "source_repair_requested": {
         "source_id": "32457317",
@@ -285621,17 +285627,23 @@
           "attempted_at": "2026-11-25T16:21:01.975454+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34376320",
-        "display_name": "Proxima 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:49:49.924272+00:00"
-      },
       "previous_target_id": "31374770",
-      "prepared": {
+      "upload": {
         "target_video_id": "31374770",
+        "display_name": "Proxima 1080p CZ Dabing",
+        "source_id": "34376320",
+        "source_url": "https://sdilej.cz/34376320/2019-proxima-drama-66-.avi",
+        "source_filename": "2019 - Proxima - Drama – 66%.avi",
         "size_bytes": 3407441482,
-        "prepared_at": "2026-11-25T16:18:08.663326+00:00",
-        "relay_source_id": "34376320"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9615391492843628,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/proxima-1080p-cz-dabing-avi/822da135a7ec4f1b",
+        "uploaded_at": "2026-12-06T11:49:59.735950+00:00"
       }
     },
     "30994": {
@@ -285705,7 +285717,7 @@
       "last_plan": {
         "source_id": "6794290",
         "display_name": "Gruesome School Trip SD CZ Dabing",
-        "planned_at": "2026-11-25T16:21:12.185242+00:00"
+        "planned_at": "2026-12-06T11:49:58.965378+00:00"
       },
       "previous_target_id": "31374867",
       "prepared": {
@@ -432999,5 +433011,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:49:53.835633+00:00"
+  "updated_at": "2026-12-06T11:49:59.735979+00:00"
 }
