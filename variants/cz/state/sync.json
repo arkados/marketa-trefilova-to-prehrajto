@@ -138327,13 +138327,6 @@
           "source_id": "33956809",
           "reason": "Source detail has no authenticated download link; source_id=33956809",
           "permanent": false,
-          "attempted_at": "2026-12-05T19:33:24.175165+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33956809",
-          "reason": "Source detail has no authenticated download link; source_id=33956809",
-          "permanent": false,
           "attempted_at": "2026-12-05T22:08:36.290548+00:00"
         },
         {
@@ -138342,16 +138335,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33956809",
           "permanent": false,
           "attempted_at": "2026-12-06T03:36:03.727944+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33956809",
+          "reason": "Source detail has no authenticated download link; source_id=33956809",
+          "permanent": false,
+          "attempted_at": "2026-12-06T07:59:20.954193+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33956809",
         "display_name": "Second Best 720p CZ Dabing",
-        "planned_at": "2026-12-06T07:59:14.357019+00:00"
+        "planned_at": "2026-12-06T07:59:18.817053+00:00"
       },
       "source_repair_requested": {
         "source_id": "33956809",
-        "requested_at": "2026-12-06T03:36:03.727928+00:00"
+        "requested_at": "2026-12-06T07:59:20.954174+00:00"
       }
     },
     "29213": {
@@ -138599,7 +138599,7 @@
       "last_plan": {
         "source_id": "33886529",
         "display_name": "Brother (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T03:36:19.292333+00:00"
+        "planned_at": "2026-12-06T07:59:19.080582+00:00"
       },
       "source_repair_requested": {
         "source_id": "33886529",
@@ -249995,7 +249995,7 @@
       "last_plan": {
         "source_id": "12972529",
         "display_name": "Late Night 1080p CZ Dabing",
-        "planned_at": "2026-11-24T09:09:55.349726+00:00"
+        "planned_at": "2026-12-06T07:59:18.422766+00:00"
       },
       "previous_target_id": "31329038",
       "prepared": {
@@ -250003,6 +250003,12 @@
         "size_bytes": 4447748096,
         "prepared_at": "2026-11-24T09:10:00.076433+00:00",
         "relay_source_id": "12972529"
+      },
+      "claim": {
+        "worker_id": "82de9a4f4b594806abab0a60b4a14f72-shard-0",
+        "claimed_at": "2026-12-06T07:59:19.708959+00:00",
+        "lease_expires_at": "2026-12-06T13:59:19.708959+00:00",
+        "run_id": "47624850121"
       }
     },
     "30195": {
@@ -250032,6 +250038,12 @@
         "size_bytes": 2256303377,
         "prepared_at": "2026-11-24T09:11:17.989480+00:00",
         "relay_source_id": "24687934"
+      },
+      "claim": {
+        "worker_id": "5dd42692eb084c7dacf99304f55f3e24-shard-0",
+        "claimed_at": "2026-12-06T07:59:18.078180+00:00",
+        "lease_expires_at": "2026-12-06T13:59:18.078180+00:00",
+        "run_id": "47624850121"
       }
     },
     "11746": {
@@ -426742,5 +426754,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:59:14.357035+00:00"
+  "updated_at": "2026-12-06T07:59:20.954198+00:00"
 }
