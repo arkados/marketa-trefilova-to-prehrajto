@@ -165907,6 +165907,12 @@
       "source_repair_requested": {
         "source_id": "34903787",
         "requested_at": "2026-12-06T03:38:11.083063+00:00"
+      },
+      "claim": {
+        "worker_id": "36b4f45264bf482fb94898e5e283c222-shard-0",
+        "claimed_at": "2026-12-06T08:01:32.542135+00:00",
+        "lease_expires_at": "2026-12-06T14:01:32.542135+00:00",
+        "run_id": "47624850121"
       }
     },
     "21195": {
@@ -250440,17 +250446,23 @@
           "attempted_at": "2026-11-24T09:30:19.564074+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "16993550",
-        "display_name": "Oxygen (Oxygène) (2021) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:01:27.593007+00:00"
-      },
       "previous_target_id": "31329522",
-      "prepared": {
+      "upload": {
         "target_video_id": "31329522",
+        "display_name": "Oxygen (Oxygène) (2021) 1080p CZ Dabing",
+        "source_id": "16993550",
+        "source_url": "https://sdilej.cz/16993550/kyslik-drama-2021-cz-dabing.mkv",
+        "source_filename": "Kyslík-(drama)-(2021)--cz-dabing.mkv",
         "size_bytes": 2139849483,
-        "prepared_at": "2026-11-24T09:27:14.719410+00:00",
-        "relay_source_id": "16993550"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9851213693618774,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/oxygen-oxygene-2021-1080p-cz-dabing-mkv/b48fee826a5ed583",
+        "uploaded_at": "2026-12-06T08:01:33.143100+00:00"
       }
     },
     "4270": {
@@ -426829,5 +426841,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:01:28.257960+00:00"
+  "updated_at": "2026-12-06T08:01:33.143121+00:00"
 }
