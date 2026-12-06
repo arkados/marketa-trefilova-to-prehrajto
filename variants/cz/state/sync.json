@@ -256545,13 +256545,6 @@
           "source_id": "33846152",
           "reason": "Source detail has no authenticated download link; source_id=33846152",
           "permanent": false,
-          "attempted_at": "2026-12-05T22:37:47.723142+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33846152",
-          "reason": "Source detail has no authenticated download link; source_id=33846152",
-          "permanent": false,
           "attempted_at": "2026-12-06T05:06:38.053031+00:00"
         },
         {
@@ -256560,16 +256553,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33846152",
           "permanent": false,
           "attempted_at": "2026-12-06T08:23:22.856058+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33846152",
+          "reason": "Source detail has no authenticated download link; source_id=33846152",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:00:22.311317+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33846152",
         "display_name": "X 1080p CZ Dabing",
-        "planned_at": "2026-12-06T10:00:10.575959+00:00"
+        "planned_at": "2026-12-06T10:00:20.018664+00:00"
       },
       "source_repair_requested": {
         "source_id": "33846152",
-        "requested_at": "2026-12-06T08:23:22.856040+00:00"
+        "requested_at": "2026-12-06T10:00:22.311294+00:00"
       }
     },
     "4162": {
@@ -257120,7 +257120,7 @@
       "last_plan": {
         "source_id": "34809308",
         "display_name": "American Pie 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T08:23:20.729187+00:00"
+        "planned_at": "2026-12-06T10:00:20.311829+00:00"
       },
       "source_repair_requested": {
         "source_id": "34809308",
@@ -269047,6 +269047,12 @@
         "size_bytes": 2171747070,
         "prepared_at": "2026-11-25T02:56:16.282906+00:00",
         "relay_source_id": "35005090"
+      },
+      "claim": {
+        "worker_id": "43ffd3d4dd4f4a5da88425fbe5a0b7dd-shard-0",
+        "claimed_at": "2026-12-06T10:00:18.289410+00:00",
+        "lease_expires_at": "2026-12-06T16:00:18.289410+00:00",
+        "run_id": "47624850121"
       }
     },
     "25145": {
@@ -269062,7 +269068,7 @@
       "last_plan": {
         "source_id": "34706876",
         "display_name": "Scooby-Doo! and the Monster of Mexico 1080p CZ Dabing",
-        "planned_at": "2026-11-25T02:56:36.742521+00:00"
+        "planned_at": "2026-12-06T10:00:19.577676+00:00"
       },
       "previous_target_id": "31357027",
       "prepared": {
@@ -269070,6 +269076,12 @@
         "size_bytes": 1683911830,
         "prepared_at": "2026-11-25T02:56:41.277491+00:00",
         "relay_source_id": "34706876"
+      },
+      "claim": {
+        "worker_id": "8dda586f0beb450590d5d01621f7c32c-shard-0",
+        "claimed_at": "2026-12-06T10:00:21.296040+00:00",
+        "lease_expires_at": "2026-12-06T16:00:21.296040+00:00",
+        "run_id": "47624850121"
       }
     },
     "11637": {
@@ -430031,5 +430043,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:00:14.242394+00:00"
+  "updated_at": "2026-12-06T10:00:22.311322+00:00"
 }
