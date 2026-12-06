@@ -223744,6 +223744,12 @@
       "source_repair_requested": {
         "source_id": "30130452",
         "requested_at": "2026-12-06T09:54:39.130507+00:00"
+      },
+      "claim": {
+        "worker_id": "4f36532bd5044ed2971e338859fef83e-shard-0",
+        "claimed_at": "2026-12-06T11:30:56.837805+00:00",
+        "lease_expires_at": "2026-12-06T17:30:56.837805+00:00",
+        "run_id": "47624850121"
       }
     },
     "13737": {
@@ -223960,7 +223966,7 @@
       "last_plan": {
         "source_id": "30311323",
         "display_name": "Revenge of the Nerds 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:30:53.289985+00:00"
+        "planned_at": "2026-12-06T11:30:57.906878+00:00"
       },
       "source_repair_requested": {
         "source_id": "30311323",
@@ -282113,7 +282119,7 @@
       "last_plan": {
         "source_id": "16059929",
         "display_name": "Contraband 1080p CZ Dabing",
-        "planned_at": "2026-11-25T13:17:26.676213+00:00"
+        "planned_at": "2026-12-06T11:30:57.468704+00:00"
       },
       "previous_target_id": "31371165",
       "prepared": {
@@ -282162,17 +282168,23 @@
           "attempted_at": "2026-11-25T13:22:30.253082+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34455417",
-        "display_name": "The Giver 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:30:52.578100+00:00"
-      },
       "previous_target_id": "31371260",
-      "prepared": {
+      "upload": {
         "target_video_id": "31371260",
+        "display_name": "The Giver 1080p CZ Dabing",
+        "source_id": "34455417",
+        "source_url": "https://sdilej.cz/34455417/2014-darce-sci-fi-drama-60-.mp4",
+        "source_filename": "2014 - Dárce - Sci-Fi Drama – 60% - NEO.mp4",
         "size_bytes": 2470552075,
-        "prepared_at": "2026-11-25T13:19:56.513903+00:00",
-        "relay_source_id": "34455417"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9754160046577454,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-giver-1080p-cz-dabing-mp4/38ea18c369930bcb",
+        "uploaded_at": "2026-12-06T11:30:58.225142+00:00"
       }
     },
     "12378": {
@@ -432406,5 +432418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:30:53.289998+00:00"
+  "updated_at": "2026-12-06T11:30:58.225175+00:00"
 }
