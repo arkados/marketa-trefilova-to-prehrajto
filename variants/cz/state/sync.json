@@ -112484,6 +112484,12 @@
       "source_repair_requested": {
         "source_id": "31441611",
         "requested_at": "2026-12-06T07:54:37.815559+00:00"
+      },
+      "claim": {
+        "worker_id": "dde8ee33c00b4ab581437cf2ad947a7d-shard-0",
+        "claimed_at": "2026-12-06T09:35:40.377034+00:00",
+        "lease_expires_at": "2026-12-06T15:35:40.377034+00:00",
+        "run_id": "47624850121"
       }
     },
     "2367": {
@@ -265359,17 +265365,23 @@
           "attempted_at": "2026-11-24T23:54:57.049472+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32764172",
-        "display_name": "Ah! The Beautiful Priestesses of Bacchus (Ah ! Les belles bacchantes) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:35:35.258059+00:00"
-      },
       "previous_target_id": "31353362",
-      "prepared": {
+      "upload": {
         "target_video_id": "31353362",
+        "display_name": "Ah! The Beautiful Priestesses of Bacchus (Ah ! Les belles bacchantes) 1080p CZ Dabing",
+        "source_id": "32764172",
+        "source_url": "https://sdilej.cz/32764172/poprask-v-kabaretu-ah-les-belles-bacchantes-1954-ger-cz-fre.mkv",
+        "source_filename": "Poprask v kabaretu-Ah! Les belles bacchantes(1954)GER-CZ-FRE.mkv",
         "size_bytes": 3764809802,
-        "prepared_at": "2026-11-24T23:48:42.904583+00:00",
-        "relay_source_id": "32764172"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9890704154968262,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/ah-the-beautiful-priestesses-of-bacchus-ah-les-belles-bacchantes-1080p-cz-dabing-mkv/74e3d65381f4ce9b",
+        "uploaded_at": "2026-12-06T09:35:41.166979+00:00"
       }
     },
     "4553": {
@@ -429405,5 +429417,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:35:35.923239+00:00"
+  "updated_at": "2026-12-06T09:35:41.166997+00:00"
 }
