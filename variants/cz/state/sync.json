@@ -284376,6 +284376,14 @@
           "target_video_id": "31373340",
           "permanent": false,
           "attempted_at": "2026-11-25T15:15:53.145844+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "35012744",
+          "target_video_id": "31373340",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T11:43:13.470260+00:00"
         }
       ],
       "last_plan": {
@@ -284383,19 +284391,7 @@
         "display_name": "The Burning Sea (Nordsjøen) 1080p CZ Dabing",
         "planned_at": "2026-12-06T11:42:59.175031+00:00"
       },
-      "previous_target_id": "31373340",
-      "prepared": {
-        "target_video_id": "31373340",
-        "size_bytes": 2174930508,
-        "prepared_at": "2026-11-25T15:13:37.381584+00:00",
-        "relay_source_id": "35012744"
-      },
-      "claim": {
-        "worker_id": "36eb36a42e764d029239784b625c01d5-shard-0",
-        "claimed_at": "2026-12-06T11:43:04.086380+00:00",
-        "lease_expires_at": "2026-12-06T17:43:04.086380+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31373340"
     },
     "4860": {
       "attempts": [
@@ -432800,5 +432796,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:43:10.092500+00:00"
+  "updated_at": "2026-12-06T11:43:13.470285+00:00"
 }
