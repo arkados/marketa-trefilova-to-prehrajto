@@ -257428,6 +257428,12 @@
         "size_bytes": 2305368378,
         "prepared_at": "2026-11-24T17:29:20.524702+00:00",
         "relay_source_id": "33551809"
+      },
+      "claim": {
+        "worker_id": "cb4b755af75e44c7a19eaebd40d00ffc-shard-0",
+        "claimed_at": "2026-12-06T08:44:36.250812+00:00",
+        "lease_expires_at": "2026-12-06T14:44:36.250812+00:00",
+        "run_id": "47624850121"
       }
     },
     "20338": {
@@ -257446,7 +257452,7 @@
       "last_plan": {
         "source_id": "32571768",
         "display_name": "Murder on the Orient Express (2017) 4K CZ Dabing",
-        "planned_at": "2026-11-24T17:31:28.548341+00:00"
+        "planned_at": "2026-12-06T08:44:36.698525+00:00"
       },
       "previous_target_id": "31343941",
       "prepared": {
@@ -325235,13 +325241,6 @@
     "35652": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34103143",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T20:49:53.866903+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34103143",
           "reason": "Source detail has no authenticated download link; source_id=34103143",
@@ -325254,6 +325253,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34103143",
           "permanent": false,
           "attempted_at": "2026-12-06T06:26:26.652452+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34103143",
+          "reason": "Source detail has no authenticated download link; source_id=34103143",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:44:37.457072+00:00"
         }
       ],
       "last_plan": {
@@ -325263,7 +325269,7 @@
       },
       "source_repair_requested": {
         "source_id": "34103143",
-        "requested_at": "2026-12-06T06:26:26.652434+00:00"
+        "requested_at": "2026-12-06T08:44:37.457042+00:00"
       }
     },
     "12558": {
@@ -327088,7 +327094,7 @@
       "last_plan": {
         "source_id": "31936111",
         "display_name": "Ghostbusters: Frozen Empire 4K CZ Dabing",
-        "planned_at": "2026-12-06T08:44:32.070199+00:00"
+        "planned_at": "2026-12-06T08:44:37.131280+00:00"
       },
       "source_repair_requested": {
         "source_id": "31936111",
@@ -428047,5 +428053,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:44:32.070214+00:00"
+  "updated_at": "2026-12-06T08:44:37.457081+00:00"
 }
