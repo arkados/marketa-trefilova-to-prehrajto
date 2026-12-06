@@ -8344,6 +8344,12 @@
       "source_repair_requested": {
         "source_id": "34887784",
         "requested_at": "2026-12-06T06:56:51.833694+00:00"
+      },
+      "claim": {
+        "worker_id": "154e09e1ab1640d1af999f2ef4bbd851-shard-0",
+        "claimed_at": "2026-12-06T09:16:44.778329+00:00",
+        "lease_expires_at": "2026-12-06T15:16:44.778329+00:00",
+        "run_id": "47624850121"
       }
     },
     "21921": {
@@ -262555,17 +262561,23 @@
           "attempted_at": "2026-11-24T22:09:04.725884+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29561791",
-        "display_name": "Cast a Giant Shadow 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:16:40.375897+00:00"
-      },
       "previous_target_id": "31350300",
-      "prepared": {
+      "upload": {
         "target_video_id": "31350300",
+        "display_name": "Cast a Giant Shadow 1080p CZ Dabing",
+        "source_id": "29561791",
+        "source_url": "https://sdilej.cz/29561791/velky-zal-1966-cast-a-giant-shadow-kirk-douglas-senta-berger-eng-cz-dab..mkv",
+        "source_filename": "Velký žal-1966 (Cast a Giant Shadow-Kirk Douglas,Senta Berger) eng+cz dab..mkv",
         "size_bytes": 5441731204,
-        "prepared_at": "2026-11-24T22:02:22.599580+00:00",
-        "relay_source_id": "29561791"
+        "width": 1920,
+        "height": 818,
+        "audio_language": "cs",
+        "language_probability": 0.9755305647850037,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/cast-a-giant-shadow-1080p-cz-dabing-mkv/6ea865100ebd6b9c",
+        "uploaded_at": "2026-12-06T09:16:45.706322+00:00"
       }
     },
     "31132": {
@@ -428949,5 +428961,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:16:41.039187+00:00"
+  "updated_at": "2026-12-06T09:16:45.706351+00:00"
 }
