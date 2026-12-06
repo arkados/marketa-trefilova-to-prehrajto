@@ -247908,7 +247908,7 @@
       "last_plan": {
         "source_id": "30686333",
         "display_name": "Hollywood Ending SD CZ Dabing",
-        "planned_at": "2026-12-06T06:57:41.396158+00:00"
+        "planned_at": "2026-12-06T06:57:48.082181+00:00"
       },
       "previous_target_id": "31326542",
       "prepared": {
@@ -247916,6 +247916,12 @@
         "size_bytes": 2103213236,
         "prepared_at": "2026-11-24T07:50:25.159802+00:00",
         "relay_source_id": "30686333"
+      },
+      "claim": {
+        "worker_id": "ea4ea33a572048aca95dc9472e137077-shard-0",
+        "claimed_at": "2026-12-06T06:57:50.262476+00:00",
+        "lease_expires_at": "2026-12-06T12:57:50.262476+00:00",
+        "run_id": "47594454560"
       }
     },
     "18470": {
@@ -422514,13 +422520,6 @@
     "13277": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34943701",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:58:43.450788+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "34943701",
           "reason": "Source detail has no authenticated download link; source_id=34943701",
@@ -422533,16 +422532,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34943701",
           "permanent": false,
           "attempted_at": "2026-12-06T02:03:14.011980+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34943701",
+          "reason": "Source detail has no authenticated download link; source_id=34943701",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:57:51.261049+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34943701",
         "display_name": "Dirty Love 720p CZ Dabing",
-        "planned_at": "2026-12-06T06:57:41.951377+00:00"
+        "planned_at": "2026-12-06T06:57:48.688202+00:00"
       },
       "source_repair_requested": {
         "source_id": "34943701",
-        "requested_at": "2026-12-06T02:03:14.011963+00:00"
+        "requested_at": "2026-12-06T06:57:51.261034+00:00"
       }
     },
     "10231": {
@@ -424038,7 +424044,7 @@
       "last_plan": {
         "source_id": "34058888",
         "display_name": "Halloween: Resurrection 4K CZ Dabing",
-        "planned_at": "2026-12-06T02:10:47.387000+00:00"
+        "planned_at": "2026-12-06T06:57:49.059932+00:00"
       },
       "source_repair_requested": {
         "source_id": "34058888",
@@ -426351,5 +426357,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:57:41.951390+00:00"
+  "updated_at": "2026-12-06T06:57:51.261054+00:00"
 }
