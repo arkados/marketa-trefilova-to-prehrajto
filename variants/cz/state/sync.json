@@ -277462,6 +277462,14 @@
           "target_video_id": "31366099",
           "permanent": false,
           "attempted_at": "2026-11-25T10:06:48.446129+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "35377559",
+          "target_video_id": "31366099",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:53:50.208049+00:00"
         }
       ],
       "last_plan": {
@@ -277469,19 +277477,7 @@
         "display_name": "Surge 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:53:30.244755+00:00"
       },
-      "previous_target_id": "31366099",
-      "prepared": {
-        "target_video_id": "31366099",
-        "size_bytes": 3719938319,
-        "prepared_at": "2026-11-25T10:01:05.578531+00:00",
-        "relay_source_id": "35377559"
-      },
-      "claim": {
-        "worker_id": "578023d7ed41459fa31e9909fb73a043-shard-0",
-        "claimed_at": "2026-12-06T10:53:38.411187+00:00",
-        "lease_expires_at": "2026-12-06T16:53:38.411187+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31366099"
     },
     "24618": {
       "attempts": [
@@ -431560,5 +431556,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:53:46.030479+00:00"
+  "updated_at": "2026-12-06T10:53:50.208072+00:00"
 }
