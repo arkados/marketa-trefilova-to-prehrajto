@@ -129376,6 +129376,12 @@
       "source_repair_requested": {
         "source_id": "34883792",
         "requested_at": "2026-12-06T07:58:03.844670+00:00"
+      },
+      "claim": {
+        "worker_id": "b734c76a7aa6411b85905ddcd8b3d470-shard-0",
+        "claimed_at": "2026-12-06T09:40:22.882946+00:00",
+        "lease_expires_at": "2026-12-06T15:40:22.882946+00:00",
+        "run_id": "47624850121"
       }
     },
     "2780": {
@@ -130246,7 +130252,7 @@
       "last_plan": {
         "source_id": "31541828",
         "display_name": "Middle Men 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:40:18.755500+00:00"
+        "planned_at": "2026-12-06T09:40:24.276120+00:00"
       },
       "source_repair_requested": {
         "source_id": "31541828",
@@ -266154,17 +266160,23 @@
           "attempted_at": "2026-11-25T00:41:35.961845+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30129073",
-        "display_name": "Navajo Joe 1080p CZ Dabing",
-        "planned_at": "2026-12-06T09:40:18.072238+00:00"
-      },
       "previous_target_id": "31354300",
-      "prepared": {
+      "upload": {
         "target_video_id": "31354300",
+        "display_name": "Navajo Joe 1080p CZ Dabing",
+        "source_id": "30129073",
+        "source_url": "https://sdilej.cz/30129073/navajo-joe-spaghetti.western.it.spanel.1966.tvrip.cz.mkv",
+        "source_filename": "Navajo Joe - spaghetti.western.It.Španěl.1966.TVRip.CZ.mkv",
         "size_bytes": 4283966094,
-        "prepared_at": "2026-11-25T00:32:32.891210+00:00",
-        "relay_source_id": "30129073"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9891397356987,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/navajo-joe-1080p-cz-dabing-mkv/416790cad3daf04c",
+        "uploaded_at": "2026-12-06T09:40:24.591888+00:00"
       }
     },
     "15607": {
@@ -266241,7 +266253,7 @@
       "last_plan": {
         "source_id": "21158080",
         "display_name": "Magic Camp 1080p CZ Dabing",
-        "planned_at": "2026-11-25T00:35:46.244421+00:00"
+        "planned_at": "2026-12-06T09:40:23.851961+00:00"
       },
       "previous_target_id": "31354352",
       "prepared": {
@@ -429551,5 +429563,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:40:18.755513+00:00"
+  "updated_at": "2026-12-06T09:40:24.591921+00:00"
 }
