@@ -234207,6 +234207,12 @@
       "source_repair_requested": {
         "source_id": "30146840",
         "requested_at": "2026-12-06T04:42:52.212386+00:00"
+      },
+      "claim": {
+        "worker_id": "3acd377dd9e34cdaab415b23416d4bd8-shard-0",
+        "claimed_at": "2026-12-06T08:18:01.286278+00:00",
+        "lease_expires_at": "2026-12-06T14:18:01.286278+00:00",
+        "run_id": "47624850121"
       }
     },
     "25932": {
@@ -234695,7 +234701,7 @@
       "last_plan": {
         "source_id": "30135052",
         "display_name": "A Christmas Romance SD CZ Dabing",
-        "planned_at": "2026-12-06T08:17:56.830928+00:00"
+        "planned_at": "2026-12-06T08:18:02.664970+00:00"
       },
       "source_repair_requested": {
         "source_id": "30135052",
@@ -253394,17 +253400,23 @@
           "attempted_at": "2026-11-24T11:50:57.723187+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "26705493",
-        "display_name": "Slither 1080p CZ Dabing",
-        "planned_at": "2026-12-06T08:17:52.927580+00:00"
-      },
       "previous_target_id": "31333629",
-      "prepared": {
+      "upload": {
         "target_video_id": "31333629",
+        "display_name": "Slither 1080p CZ Dabing",
+        "source_id": "26705493",
+        "source_url": "https://sdilej.cz/26705493/slimak-slither-2006-cz-dabing-1080p.mkv",
+        "source_filename": "Slimák Slither 2006 CZ Dabing 1080p.mkv",
         "size_bytes": 3719702541,
-        "prepared_at": "2026-11-24T11:45:07.706201+00:00",
-        "relay_source_id": "26705493"
+        "width": 1920,
+        "height": 1040,
+        "audio_language": "cs",
+        "language_probability": 0.9751113653182983,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/slither-1080p-cz-dabing-mkv/4aafaa46858cfe14",
+        "uploaded_at": "2026-12-06T08:18:02.958928+00:00"
       }
     },
     "4394": {
@@ -253487,7 +253499,7 @@
       "last_plan": {
         "source_id": "34667936",
         "display_name": "Dancing Through the Snow 1080p CZ Dabing",
-        "planned_at": "2026-11-24T11:50:14.239597+00:00"
+        "planned_at": "2026-12-06T08:18:02.258976+00:00"
       },
       "previous_target_id": "31333772",
       "prepared": {
@@ -427381,5 +427393,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:17:56.830940+00:00"
+  "updated_at": "2026-12-06T08:18:02.958960+00:00"
 }
