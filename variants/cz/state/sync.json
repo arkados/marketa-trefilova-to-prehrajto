@@ -135824,13 +135824,6 @@
           "source_id": "4983288",
           "target_video_id": "30985832",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:38:37.728535+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "4983288",
-          "target_video_id": "30985832",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:21:33.123847+00:00"
         },
         {
@@ -135839,6 +135832,13 @@
           "target_video_id": "30985832",
           "permanent": false,
           "attempted_at": "2026-11-25T07:52:14.615112+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "4983288",
+          "target_video_id": "30985832",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:35:11.194185+00:00"
         }
       ],
       "last_plan": {
@@ -135852,12 +135852,6 @@
         "size_bytes": 908800000,
         "prepared_at": "2026-11-10T22:08:23.706259+00:00",
         "relay_source_id": "4983288"
-      },
-      "claim": {
-        "worker_id": "b393a4d4500a4221814b692a35d3203e-shard-0",
-        "claimed_at": "2026-12-06T10:35:03.592803+00:00",
-        "lease_expires_at": "2026-12-06T16:35:03.592803+00:00",
-        "run_id": "47624850121"
       }
     },
     "22024": {
@@ -274220,6 +274214,12 @@
         "size_bytes": 2273942781,
         "prepared_at": "2026-11-25T07:52:14.890338+00:00",
         "relay_source_id": "30106543"
+      },
+      "claim": {
+        "worker_id": "0860b758c20a4720a331accd54b69d9e-shard-0",
+        "claimed_at": "2026-12-06T10:35:09.186635+00:00",
+        "lease_expires_at": "2026-12-06T16:35:09.186635+00:00",
+        "run_id": "47624850121"
       }
     },
     "25457": {
@@ -274284,7 +274284,7 @@
       "last_plan": {
         "source_id": "35155435",
         "display_name": "Rewind SD CZ Dabing",
-        "planned_at": "2026-11-25T07:54:15.692795+00:00"
+        "planned_at": "2026-12-06T10:35:09.549033+00:00"
       },
       "previous_target_id": "31362904",
       "prepared": {
@@ -372887,11 +372887,17 @@
       "last_plan": {
         "source_id": "33254603",
         "display_name": "The Atticus Institute 1080p CZ Dabing",
-        "planned_at": "2026-12-06T10:35:04.389977+00:00"
+        "planned_at": "2026-12-06T10:35:10.006391+00:00"
       },
       "source_repair_requested": {
         "source_id": "33254603",
         "requested_at": "2026-12-06T08:56:59.714451+00:00"
+      },
+      "claim": {
+        "worker_id": "078698e2d8b843e8815795be0b5c51ad-shard-0",
+        "claimed_at": "2026-12-06T10:35:10.785544+00:00",
+        "lease_expires_at": "2026-12-06T16:35:10.785544+00:00",
+        "run_id": "47624850121"
       }
     },
     "37128": {
@@ -430965,5 +430971,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:35:04.938779+00:00"
+  "updated_at": "2026-12-06T10:35:11.194206+00:00"
 }
