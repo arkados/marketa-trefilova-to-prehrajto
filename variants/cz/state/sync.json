@@ -243963,7 +243963,7 @@
       "last_plan": {
         "source_id": "29891315",
         "display_name": "Switchback 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:27:57.768069+00:00"
+        "planned_at": "2026-12-06T06:28:12.699189+00:00"
       },
       "previous_target_id": "31320155",
       "prepared": {
@@ -334850,13 +334850,6 @@
     "6594": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34102641",
-          "reason": "Source detail has no authenticated download link; source_id=34102641",
-          "permanent": false,
-          "attempted_at": "2026-12-05T18:11:20.694152+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "34102641",
@@ -334869,16 +334862,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34102641",
           "permanent": false,
           "attempted_at": "2026-12-06T00:20:05.582079+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34102641",
+          "reason": "Source detail has no authenticated download link; source_id=34102641",
+          "permanent": false,
+          "attempted_at": "2026-12-06T06:28:16.343009+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34102641",
         "display_name": "Operation Christmas Drop 1080p CZ Dabing",
-        "planned_at": "2026-12-06T06:27:59.032188+00:00"
+        "planned_at": "2026-12-06T06:28:13.238192+00:00"
       },
       "source_repair_requested": {
         "source_id": "34102641",
-        "requested_at": "2026-12-06T00:20:05.582062+00:00"
+        "requested_at": "2026-12-06T06:28:16.342984+00:00"
       }
     },
     "23542": {
@@ -335502,11 +335502,17 @@
       "last_plan": {
         "source_id": "30135343",
         "display_name": "Call Me Claus 1080p CZ Dabing",
-        "planned_at": "2026-12-06T00:23:46.420940+00:00"
+        "planned_at": "2026-12-06T06:28:13.619244+00:00"
       },
       "source_repair_requested": {
         "source_id": "30135343",
         "requested_at": "2026-12-06T00:23:48.846723+00:00"
+      },
+      "claim": {
+        "worker_id": "d8b02f3af532438fb3da7d16c630576d-shard-0",
+        "claimed_at": "2026-12-06T06:28:15.306898+00:00",
+        "lease_expires_at": "2026-12-06T12:28:15.306898+00:00",
+        "run_id": "47594454560"
       }
     },
     "36930": {
@@ -336271,7 +336277,7 @@
       "last_plan": {
         "source_id": "34477489",
         "display_name": "Black Phone 2 4K CZ Dabing",
-        "planned_at": "2026-12-06T00:24:04.140570+00:00"
+        "planned_at": "2026-12-06T06:28:13.985505+00:00"
       },
       "source_repair_requested": {
         "source_id": "34477489",
@@ -425646,5 +425652,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:28:05.210161+00:00"
+  "updated_at": "2026-12-06T06:28:16.343014+00:00"
 }
