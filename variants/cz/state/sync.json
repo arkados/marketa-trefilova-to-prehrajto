@@ -277519,6 +277519,14 @@
           "target_video_id": "31366190",
           "permanent": false,
           "attempted_at": "2026-11-25T10:07:42.306982+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33048623",
+          "target_video_id": "31366190",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T10:54:21.429145+00:00"
         }
       ],
       "last_plan": {
@@ -277526,19 +277534,7 @@
         "display_name": "Good Fortune 1080p CZ Dabing",
         "planned_at": "2026-12-06T10:54:02.823145+00:00"
       },
-      "previous_target_id": "31366190",
-      "prepared": {
-        "target_video_id": "31366190",
-        "size_bytes": 2128114960,
-        "prepared_at": "2026-11-25T10:04:56.155130+00:00",
-        "relay_source_id": "33048623"
-      },
-      "claim": {
-        "worker_id": "096967f893a349838cade437c183b0c3-shard-0",
-        "claimed_at": "2026-12-06T10:54:10.465489+00:00",
-        "lease_expires_at": "2026-12-06T16:54:10.465489+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31366190"
     },
     "12621": {
       "attempts": [
@@ -431562,5 +431558,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:54:17.620085+00:00"
+  "updated_at": "2026-12-06T10:54:21.429167+00:00"
 }
