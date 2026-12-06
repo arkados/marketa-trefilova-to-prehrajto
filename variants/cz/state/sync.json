@@ -290728,6 +290728,14 @@
           "target_video_id": "31378245",
           "permanent": false,
           "attempted_at": "2026-11-25T18:29:01.800211+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "22363184",
+          "target_video_id": "31378245",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T12:21:02.222749+00:00"
         }
       ],
       "last_plan": {
@@ -290735,19 +290743,7 @@
         "display_name": "Bad Grandpa .5 (Jackass Presents: Bad Grandpa .5) SD CZ Dabing",
         "planned_at": "2026-12-06T12:20:52.980411+00:00"
       },
-      "previous_target_id": "31378245",
-      "prepared": {
-        "target_video_id": "31378245",
-        "size_bytes": 1043315169,
-        "prepared_at": "2026-11-25T18:27:58.579019+00:00",
-        "relay_source_id": "22363184"
-      },
-      "claim": {
-        "worker_id": "e81799577ae040388565ee6ac3bd9890-shard-0",
-        "claimed_at": "2026-12-06T12:20:56.622259+00:00",
-        "lease_expires_at": "2026-12-06T18:20:56.622259+00:00",
-        "run_id": "47646180233"
-      }
+      "previous_target_id": "31378245"
     },
     "27704": {
       "attempts": [
@@ -433834,5 +433830,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T12:20:58.702937+00:00"
+  "updated_at": "2026-12-06T12:21:02.222773+00:00"
 }
