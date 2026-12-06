@@ -1,12 +1,13 @@
 """Select English or original audio, preferring verified Czech subtitles."""
 from __future__ import annotations
 
-from dataclasses import replace
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import re
 import time
+import threading
 
 from bs4 import BeautifulSoup
 import requests
@@ -92,6 +93,7 @@ class EnglishProvider(SdilejProvider):
         self.visual_inspector = visual_inspector or inspect_burned_in
         self.visual_report_path = visual_report_path
         self.visual_results = json.loads(visual_report_path.read_text()) if visual_report_path and visual_report_path.exists() else {}
+        self.checkpoint_lock = threading.RLock()
         self.cache_path = cache_path
         self.cache = json.loads(cache_path.read_text()) if cache_path and cache_path.exists() else {}
         self.czech_audio = czech_audio
@@ -104,7 +106,8 @@ class EnglishProvider(SdilejProvider):
             self.visual_results[str(film.cr_film_id)] = {
                 "cr_film_id": film.cr_film_id, "source_id": candidate.source_id,
                 "checked_at": datetime.now(timezone.utc).isoformat(), **evidence}
-            atomic_write(self.visual_report_path, json.dumps(self.visual_results, sort_keys=True, indent=2) + "\n")
+            with self.checkpoint_lock:
+                atomic_write(self.visual_report_path, json.dumps(self.visual_results, sort_keys=True, indent=2) + "\n")
 
     def _match(self, film: Film, title: str, duration_sec: int | None):
         aliases = dict.fromkeys(alias for alias in (
@@ -284,13 +287,11 @@ class EnglishProvider(SdilejProvider):
                         "error": type(error).__name__,
                         "retry_after": (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat(),
                     }
-                    if self.cache_path:
-                        atomic_write(self.cache_path, json.dumps(self.cache, ensure_ascii=False, sort_keys=True) + "\n")
+                    self.save_cache()
                     continue
                 cached[candidate.source_id] = {"policy": POLICY, "original_language": film.original_language,
                                                "candidate": verified.to_dict() if verified else None}
-                if self.cache_path:
-                    atomic_write(self.cache_path, json.dumps(self.cache, ensure_ascii=False, sort_keys=True) + "\n")
+                self.save_cache()
             if verified:
                 resolved.append(verified)
         # Each lane ranks quality independently. An unresolved candidate may
@@ -298,6 +299,11 @@ class EnglishProvider(SdilejProvider):
         if incomplete:
             raise SdilejError("Original source verification incomplete; selection deferred")
         return resolved
+
+    def save_cache(self):
+        if self.cache_path:
+            with self.checkpoint_lock:
+                atomic_write(self.cache_path, json.dumps(self.cache, ensure_ascii=False, sort_keys=True) + "\n")
 
     def discover(self, film: Film, candidates=None) -> list[Candidate]:
         resolved = self.discover_all(film, candidates)
@@ -316,18 +322,23 @@ class EnglishProvider(SdilejProvider):
                 if (selected := choose_english(resolved, lane)) is not None}
 
 
-def discover_for_lanes(film, wanted, providers, deadline, *, single_lane=None, clock=time.monotonic):
+@dataclass
+class SearchResult:
+    statuses: dict[str, str]
+    selected: dict[str, Candidate] = field(default_factory=dict)
+    to_verify: list[Candidate] = field(default_factory=list)
+
+
+def search_for_lanes(film, wanted, searcher, deadline, *, single_lane=None, clock=time.monotonic):
     """Count distinct identity matches across the entire search before inspecting any media."""
-    searcher = providers["cz" if "cz" in wanted else "original"]
-    statuses = dict.fromkeys(wanted, "not_found")
-    selected = {}
+    result = SearchResult(dict.fromkeys(wanted, "not_found"))
     phase = "search"
     try:
         search_deadline = time.monotonic() + min(600, max(0, deadline - clock()))
         candidates = searcher.search_candidates(film, search_deadline)
         print(f"source_search film={film.cr_film_id} unique_matches={len(candidates)}", flush=True)
         if not candidates:
-            return selected, statuses
+            return result
         if len(candidates) == 1:
             if single_lane in wanted:
                 # The results list strips punctuation. The original filename is in the detail heading.
@@ -335,19 +346,26 @@ def discover_for_lanes(film, wanted, providers, deadline, *, single_lane=None, c
                 detail = searcher.refresh_approved(candidates[0])
                 if not detail.filename:
                     raise SdilejError("Original source filename missing")
-                selected[single_lane] = replace(
+                result.selected[single_lane] = replace(
                     detail, language_tier=LanguageTier.UNKNOWN, audio_language=None,
                     language_probability=None, language_evidence=None,
                     match_evidence={**detail.match_evidence, "marketa": {"policy": SINGLE_SOURCE_POLICY}},
                 )
-                statuses[single_lane] = "verified"
-            return selected, statuses
+                result.statuses[single_lane] = "verified"
+            return result
     except PremiumRequiredError:
         raise
     except (SdilejError, requests.RequestException, TimeoutError) as error:
         print(f"source_discovery_error phase={phase} error={type(error).__name__}", flush=True)
-        return {}, dict.fromkeys(wanted, type(error).__name__)
+        return SearchResult(dict.fromkeys(wanted, type(error).__name__))
+    result.to_verify = candidates
+    return result
 
+
+def verify_for_lanes(film, wanted, providers, candidates, deadline, *, clock=time.monotonic):
+    print(f"source_verification_started film={film.cr_film_id}", flush=True)
+    selected = {}
+    statuses = dict.fromkeys(wanted, "not_found")
     for kind, lanes in (("cz", [v for v in wanted if v == "cz"]),
                         ("original", [v for v in wanted if v != "cz"])):
         if not lanes:
@@ -374,6 +392,14 @@ def discover_for_lanes(film, wanted, providers, deadline, *, single_lane=None, c
             print(f"source_discovery_error phase={kind}_verification error={type(error).__name__}", flush=True)
             statuses.update(dict.fromkeys(lanes, type(error).__name__))
     return selected, statuses
+
+
+def discover_for_lanes(film, wanted, providers, deadline, *, single_lane=None, clock=time.monotonic):
+    searcher = providers["cz" if "cz" in wanted else "original"]
+    result = search_for_lanes(film, wanted, searcher, deadline, single_lane=single_lane, clock=clock)
+    if result.to_verify:
+        return verify_for_lanes(film, wanted, providers, result.to_verify, deadline, clock=clock)
+    return result.selected, result.statuses
 
 
 def display_name(english_title: str, variant: str, candidate: Candidate) -> str:

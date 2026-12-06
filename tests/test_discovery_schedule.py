@@ -1,4 +1,7 @@
 import json
+import os
+import subprocess
+from textwrap import dedent
 import time
 from dataclasses import replace
 from pathlib import Path
@@ -82,5 +85,31 @@ def test_production_prepare_propagates_unbounded_limit_and_successor_signal():
     assert "steps.prepare.outputs.continue_preparation" in reusable
     assert "jobs.sync.outputs.continue_preparation" in reusable
     assert "needs.prepare.outputs.continue_preparation == 'true'" in caller
+    assert "prepare_minutes:" in caller and "inputs.runtime_minutes" in caller
+    assert 'marketa-sync prepare --limit "$BATCH_LIMIT" --runtime-minutes "$PREPARE_MINUTES"' in reusable
     assert "gh workflow run prepare-sources.yml" in caller
     assert '.number > $GITHUB_RUN_NUMBER' in caller
+
+@pytest.mark.parametrize(("active", "dispatch", "returncode"), [("0", True, 0), ("1", False, 0), ("error", False, 9)])
+def test_resume_step_dispatches_once_only_after_checking_for_a_successor(tmp_path, active, dispatch, returncode):
+    workflow = Path(__file__).resolve().parents[1] / ".github/workflows/prepare-sources.yml"
+    shell = dedent(workflow.read_text().split("run: |\n", 1)[1])
+    gh = tmp_path / "gh"
+    gh.write_text("""#!/bin/sh
+case "$1 $2" in
+  'run list')
+    if [ "$ACTIVE" = error ]; then exit 9; fi
+    echo "$ACTIVE" ;;
+  'workflow run')
+    echo "$*" >> "$CALLS" ;;
+  *) exit 99 ;;
+esac
+""")
+    gh.chmod(0o755)
+    calls = tmp_path / "dispatches"
+    env = dict(os.environ, PATH=f"{tmp_path}:{os.environ['PATH']}", ACTIVE=active, CALLS=str(calls),
+               GITHUB_REPOSITORY="fixture/movies", GITHUB_RUN_NUMBER="42")
+    result = subprocess.run(["bash", "-c", shell], env=env)
+    assert result.returncode == returncode
+    assert (calls.read_text().splitlines() if calls.exists() else []) == (
+        ["workflow run prepare-sources.yml --repo fixture/movies --ref main -f automatic=true"] if dispatch else [])
