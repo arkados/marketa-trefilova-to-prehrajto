@@ -253517,6 +253517,14 @@
           "target_video_id": "31333800",
           "permanent": false,
           "attempted_at": "2026-11-24T11:53:18.932224+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31983024",
+          "target_video_id": "31333800",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-06T08:18:30.799680+00:00"
         }
       ],
       "last_plan": {
@@ -253524,19 +253532,7 @@
         "display_name": "Mia and Me: The Hero of Centopia 1080p CZ Dabing",
         "planned_at": "2026-12-06T08:18:17.037401+00:00"
       },
-      "previous_target_id": "31333800",
-      "prepared": {
-        "target_video_id": "31333800",
-        "size_bytes": 1789540838,
-        "prepared_at": "2026-11-24T11:51:10.694389+00:00",
-        "relay_source_id": "31983024"
-      },
-      "claim": {
-        "worker_id": "c50921f285594719be61160277e17bb9-shard-0",
-        "claimed_at": "2026-12-06T08:18:22.195443+00:00",
-        "lease_expires_at": "2026-12-06T14:18:22.195443+00:00",
-        "run_id": "47624850121"
-      }
+      "previous_target_id": "31333800"
     },
     "4387": {
       "attempts": [
@@ -253559,6 +253555,12 @@
         "size_bytes": 1918755083,
         "prepared_at": "2026-11-24T11:52:43.145733+00:00",
         "relay_source_id": "31094188"
+      },
+      "claim": {
+        "worker_id": "871433df2d8444b883b2b13d5a652d9d-shard-0",
+        "claimed_at": "2026-12-06T08:18:30.517498+00:00",
+        "lease_expires_at": "2026-12-06T14:18:30.517498+00:00",
+        "run_id": "47624850121"
       }
     },
     "4014": {
@@ -427399,5 +427401,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:18:26.823415+00:00"
+  "updated_at": "2026-12-06T08:18:30.799701+00:00"
 }
