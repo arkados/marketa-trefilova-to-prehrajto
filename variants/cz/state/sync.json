@@ -133187,13 +133187,6 @@
     "11094": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32448157",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T17:00:32.555798+00:00"
-        },
-        {
           "status": "source_refresh_failed",
           "source_id": "32448157",
           "reason": "Source detail has no authenticated download link; source_id=32448157",
@@ -133206,16 +133199,23 @@
           "reason": "Source detail has no authenticated download link; source_id=32448157",
           "permanent": false,
           "attempted_at": "2026-12-05T22:08:15.122097+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32448157",
+          "reason": "Source detail has no authenticated download link; source_id=32448157",
+          "permanent": false,
+          "attempted_at": "2026-12-06T03:28:06.956014+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32448157",
         "display_name": "Slaughterhouse-Five 1080p CZ Dabing",
-        "planned_at": "2026-12-06T03:27:55.259650+00:00"
+        "planned_at": "2026-12-06T03:28:04.586952+00:00"
       },
       "source_repair_requested": {
         "source_id": "32448157",
-        "requested_at": "2026-12-05T22:08:15.122078+00:00"
+        "requested_at": "2026-12-06T03:28:06.955987+00:00"
       }
     },
     "3009": {
@@ -241565,7 +241565,7 @@
       "last_plan": {
         "source_id": "34779548",
         "display_name": "Snake and Mongoose (Snake & Mongoose) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T03:27:54.701667+00:00"
+        "planned_at": "2026-12-06T03:28:04.022295+00:00"
       },
       "previous_target_id": "31317201",
       "prepared": {
@@ -424748,5 +424748,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T03:27:55.259663+00:00"
+  "updated_at": "2026-12-06T03:28:06.956020+00:00"
 }
