@@ -303362,6 +303362,14 @@
           "target_video_id": "31399898",
           "permanent": false,
           "attempted_at": "2026-11-26T05:19:40.943159+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33094548",
+          "target_video_id": "31399898",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-07T01:18:24.354924+00:00"
         }
       ],
       "last_plan": {
@@ -303369,19 +303377,7 @@
         "display_name": "Centurion 1080p CZ Dabing",
         "planned_at": "2026-12-07T01:18:17.688637+00:00"
       },
-      "previous_target_id": "31399898",
-      "prepared": {
-        "target_video_id": "31399898",
-        "size_bytes": 1769998309,
-        "prepared_at": "2026-11-26T05:16:46.367592+00:00",
-        "relay_source_id": "33094548"
-      },
-      "claim": {
-        "worker_id": "00a7a7d7b00e44db80ab46f8b6cd1077-shard-0",
-        "claimed_at": "2026-12-07T01:18:18.126355+00:00",
-        "lease_expires_at": "2026-12-07T07:18:18.126355+00:00",
-        "run_id": "47721993991"
-      }
+      "previous_target_id": "31399898"
     },
     "13689": {
       "attempts": []
@@ -436190,5 +436186,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:18:18.126377+00:00"
+  "updated_at": "2026-12-07T01:18:24.354942+00:00"
 }
