@@ -305806,6 +305806,14 @@
           "target_video_id": "31402443",
           "permanent": false,
           "attempted_at": "2026-11-26T07:40:21.148577+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "23614937",
+          "target_video_id": "31402443",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-07T01:42:06.118378+00:00"
         }
       ],
       "last_plan": {
@@ -305813,19 +305821,7 @@
         "display_name": "Don't Worry Darling 1080p CZ Dabing",
         "planned_at": "2026-12-07T01:41:56.596612+00:00"
       },
-      "previous_target_id": "31402443",
-      "prepared": {
-        "target_video_id": "31402443",
-        "size_bytes": 2849728200,
-        "prepared_at": "2026-11-26T07:37:18.678155+00:00",
-        "relay_source_id": "23614937"
-      },
-      "claim": {
-        "worker_id": "490714bd3d434611ab51c0ec824fe98c-shard-0",
-        "claimed_at": "2026-12-07T01:41:57.030562+00:00",
-        "lease_expires_at": "2026-12-07T07:41:57.030562+00:00",
-        "run_id": "47721993991"
-      }
+      "previous_target_id": "31402443"
     },
     "4929": {
       "attempts": [
@@ -436629,5 +436625,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:42:02.801799+00:00"
+  "updated_at": "2026-12-07T01:42:06.118398+00:00"
 }
