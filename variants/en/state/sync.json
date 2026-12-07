@@ -22426,14 +22426,6 @@
           "source_id": "35468703",
           "target_video_id": "30986211",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-07T19:48:08.317705+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "35468703",
-          "target_video_id": "30986211",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-07T20:34:40.013657+00:00"
         },
         {
@@ -22442,12 +22434,19 @@
           "target_video_id": "30986211",
           "permanent": false,
           "attempted_at": "2026-12-07T21:19:19.156128+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35468703",
+          "target_video_id": "30986211",
+          "permanent": false,
+          "attempted_at": "2026-12-07T22:11:34.851070+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35468703",
         "display_name": "The Great Hack 1080p CZ titulky",
-        "planned_at": "2026-12-07T22:10:48.043369+00:00"
+        "planned_at": "2026-12-07T22:11:30.236665+00:00"
       },
       "previous_target_id": "30986211",
       "prepared": {
@@ -101291,5 +101290,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T22:10:48.043382+00:00"
+  "updated_at": "2026-12-07T22:11:34.851086+00:00"
 }
