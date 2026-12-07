@@ -42295,12 +42295,24 @@
       "attempts": []
     },
     "14283": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34686063",
+          "reason": "Request failed for https://sdilej.cz/34686063/muj-zivot-s-ruby-2021-cz-dabing.mp4 (HTTP None)",
+          "permanent": false,
+          "attempted_at": "2026-12-07T11:01:57.654371+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34686063",
         "display_name": "Můj život s Ruby (2021) CZ Dabing.mp4",
-        "planned_at": "2026-12-07T11:01:47.388498+00:00",
+        "planned_at": "2026-12-07T11:01:57.456861+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34686063",
+        "requested_at": "2026-12-07T11:01:57.654362+00:00"
       }
     },
     "20893": {
@@ -95393,5 +95405,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:01:47.388516+00:00"
+  "updated_at": "2026-12-07T11:01:57.654376+00:00"
 }
