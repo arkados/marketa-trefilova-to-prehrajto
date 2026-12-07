@@ -305211,6 +305211,12 @@
         "size_bytes": 2740550493,
         "prepared_at": "2026-11-26T07:01:20.791769+00:00",
         "relay_source_id": "23679147"
+      },
+      "claim": {
+        "worker_id": "37635644b36a428eac5238b01365e88d-shard-0",
+        "claimed_at": "2026-12-07T01:39:29.002141+00:00",
+        "lease_expires_at": "2026-12-07T07:39:29.002141+00:00",
+        "run_id": "47721993991"
       }
     },
     "5217": {
@@ -305223,17 +305229,23 @@
           "attempted_at": "2026-11-26T07:06:06.755023+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32999707",
-        "display_name": "The Thing (2011) 1080p CZ Dabing",
-        "planned_at": "2026-11-26T07:03:29.068577+00:00"
-      },
       "previous_target_id": "31401793",
-      "prepared": {
+      "upload": {
         "target_video_id": "31401793",
+        "display_name": "The Thing (2011) 1080p CZ Dabing",
+        "source_id": "32999707",
+        "source_url": "https://sdilej.cz/32999707/vec-pocatek-2011-fhd-cz-en.mkv",
+        "source_filename": "Věc Počátek (2011) FHD cz en.mkv",
         "size_bytes": 2541156295,
-        "prepared_at": "2026-11-26T07:03:33.611553+00:00",
-        "relay_source_id": "32999707"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9871271848678589,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-thing-2011-1080p-cz-dabing-mkv/8fa4b6502ae11b16",
+        "uploaded_at": "2026-12-07T01:39:31.511807+00:00"
       }
     },
     "28059": {
@@ -436501,5 +436513,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:39:25.370209+00:00"
+  "updated_at": "2026-12-07T01:39:31.511824+00:00"
 }
