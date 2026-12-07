@@ -18171,14 +18171,6 @@
     "31339": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "25662574",
-          "target_video_id": "30893092",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-07T20:56:22.514781+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "25662574",
           "target_video_id": "30893092",
@@ -18191,12 +18183,19 @@
           "target_video_id": "30893092",
           "permanent": false,
           "attempted_at": "2026-12-07T22:21:25.715461+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25662574",
+          "target_video_id": "30893092",
+          "permanent": false,
+          "attempted_at": "2026-12-07T23:05:36.641233+00:00"
         }
       ],
       "last_plan": {
         "source_id": "25662574",
         "display_name": "Rye Lane 1080p CZ titulky",
-        "planned_at": "2026-12-07T23:02:30.070824+00:00"
+        "planned_at": "2026-12-07T23:05:30.766969+00:00"
       },
       "previous_target_id": "30893092",
       "prepared": {
@@ -101267,5 +101266,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T23:02:30.070838+00:00"
+  "updated_at": "2026-12-07T23:05:36.641250+00:00"
 }
