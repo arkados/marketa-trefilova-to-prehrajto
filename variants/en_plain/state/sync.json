@@ -46964,7 +46964,13 @@
         "target_video_id": "31829249",
         "size_bytes": 1472988425,
         "prepared_at": "2026-12-07T15:43:38.852550+00:00",
-        "relay_source_id": "34674220"
+        "relay_source_id": "34674220",
+        "transfer_receipt": {
+          "target_video_id": "31829249",
+          "size_bytes": 1472988425,
+          "source_bytes_read": 1472988425,
+          "http_status": 201
+        }
       }
     },
     "15117": {
@@ -47138,8 +47144,14 @@
       "last_plan": {
         "source_id": "34772744",
         "display_name": "Plan B (2021).mp4",
-        "planned_at": "2026-12-07T15:52:12.442400+00:00",
+        "planned_at": "2026-12-07T15:52:26.192155+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "cfb0c35b828e4262b954a53980a46d76-shard-0",
+        "claimed_at": "2026-12-07T15:52:26.286672+00:00",
+        "lease_expires_at": "2026-12-07T21:52:26.286672+00:00",
+        "run_id": "47829492811"
       }
     },
     "37445": {
@@ -98285,5 +98297,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T15:52:12.442418+00:00"
+  "updated_at": "2026-12-07T15:52:26.530174+00:00"
 }
