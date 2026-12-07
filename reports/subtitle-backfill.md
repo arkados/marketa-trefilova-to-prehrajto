@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-07T19:48:48.511699+00:00
+Poslední aktualizace (UTC): 2026-12-07T19:48:52.452056+00:00
 
 Zkontrolováno videí: 785. Další stránka kontroly: 0.
 
@@ -76,7 +76,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Battle for Sevastopol (Битва за Севастополь) 1080p CZ Titulky](https://prehraj.to/battle-for-sevastopol-1080p-cz-titulky-mkv/6e49c046f24775f4) (ID 30987870) | [Sdílej 12196905](https://sdilej.cz/12196905/bitva-o-sevastopol-battle-for-sevastopol-2015-titulky.cz-1080p-dts.mkv) | target_unavailable | 2026-12-07T19:03:26.326734+00:00 |
 | [Beavis and Butt-Head Do the Universe 1080p CZ titulky](https://prehraj.to/beavis-and-butt-head-do-the-universe-1080p-cz-titulky-mkv/c2aab892b0bc65e3) (ID 30987932) | [Sdílej 23076909](https://sdilej.cz/23076909/beavis-and-butt-head-do-the-universe-2022-1080p.mkv) | target_unavailable | 2026-12-07T19:03:38.872142+00:00 |
 | [Blue Jasmine 1080p CZ Titulky](https://prehraj.to/blue-jasmine-1080p-cz-titulky-mp4/128065231f04a621) (ID 30790802) | [Sdílej 22631501](https://sdilej.cz/22631501/jasmininy-slzy-1080p-hd-.mp4) | upload_unconfirmed | 2026-12-07T18:44:20.481143+00:00 |
-| [Bones and All 1080p CZ titulky](https://prehraj.to/bones-and-all-1080p-cz-titulky-mkv/17296e4677218474) (ID 31093982) | [Sdílej 24332922](https://sdilej.cz/24332922/bones-and-all-1080p-2022-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-07T18:37:59.378174+00:00 |
+| [Bones and All 1080p CZ titulky](https://prehraj.to/bones-and-all-1080p-cz-titulky-mkv/17296e4677218474) (ID 31093982) | [Sdílej 24332922](https://sdilej.cz/24332922/bones-and-all-1080p-2022-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-07T19:48:52.451994+00:00 |
 | [Border (Gräns) 1080p CZ titulky](https://prehraj.to/border-graens-1080p-cz-titulky-mkv/d88637eb60db39ce) (ID 30984466) | [Sdílej 11267704](https://sdilej.cz/11267704/apvral-border.1080p-1-.mkv) | target_unavailable | 2026-12-07T18:55:31.688563+00:00 |
 | [Braveheart 4K CZ titulky](https://prehraj.to/braveheart-cz-titulky-mkv/10f7acffe0116d49) (ID 30597835) | [Sdílej 33013175](https://sdilej.cz/33013175/braveheart-1995-2160p-en-truehd-radecek.mkv) | target_unavailable | 2026-12-07T18:44:45.923905+00:00 |
 | [Buko 1080p CZ Titulky](https://prehraj.to/buko-1080p-cz-titulky-mkv/51db92178e47233d) (ID 31070846) | [Sdílej 29318297](https://sdilej.cz/29318297/buko-2022.mkv) | target_unavailable | 2026-12-07T19:48:29.104540+00:00 |
