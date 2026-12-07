@@ -306178,6 +306178,14 @@
           "target_video_id": "31403007",
           "permanent": false,
           "attempted_at": "2026-11-26T08:11:56.275916+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31244591",
+          "target_video_id": "31403007",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-07T01:43:33.861275+00:00"
         }
       ],
       "last_plan": {
@@ -306185,19 +306193,7 @@
         "display_name": "Scream (2022) 4K CZ Dabing",
         "planned_at": "2026-12-07T01:43:27.641693+00:00"
       },
-      "previous_target_id": "31403007",
-      "prepared": {
-        "target_video_id": "31403007",
-        "size_bytes": 5368848810,
-        "prepared_at": "2026-11-26T08:04:41.515968+00:00",
-        "relay_source_id": "31244591"
-      },
-      "claim": {
-        "worker_id": "10fe0720d08f47f9944f526b1aa07b93-shard-0",
-        "claimed_at": "2026-12-07T01:43:28.220256+00:00",
-        "lease_expires_at": "2026-12-07T07:43:28.220256+00:00",
-        "run_id": "47721993991"
-      }
+      "previous_target_id": "31403007"
     },
     "5246": {
       "attempts": [
@@ -436693,5 +436689,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:43:28.220276+00:00"
+  "updated_at": "2026-12-07T01:43:33.861293+00:00"
 }
