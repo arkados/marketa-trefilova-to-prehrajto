@@ -39504,7 +39504,13 @@
         "target_video_id": "31814616",
         "size_bytes": 285334095,
         "prepared_at": "2026-12-07T06:58:13.188548+00:00",
-        "relay_source_id": "34714513"
+        "relay_source_id": "34714513",
+        "transfer_receipt": {
+          "target_video_id": "31814616",
+          "size_bytes": 285334095,
+          "source_bytes_read": 285334095,
+          "http_status": 201
+        }
       }
     },
     "25440": {
@@ -39515,8 +39521,14 @@
       "last_plan": {
         "source_id": "34780399",
         "display_name": "Achtung Arzt (2011).mp4",
-        "planned_at": "2026-12-07T06:59:04.352001+00:00",
+        "planned_at": "2026-12-07T06:59:16.776562+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "bde490253d7342928d4fe0fcbc46c1b8-shard-0",
+        "claimed_at": "2026-12-07T06:59:16.875310+00:00",
+        "lease_expires_at": "2026-12-07T12:59:16.875310+00:00",
+        "run_id": "47731911161"
       }
     },
     "32355": {
@@ -93737,5 +93749,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T06:59:04.352018+00:00"
+  "updated_at": "2026-12-07T06:59:17.405092+00:00"
 }
