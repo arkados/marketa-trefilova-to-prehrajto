@@ -764,3 +764,4 @@ Attach subtitles only after target processing has finished.
 | The Front Page 1080p CZ titulky | 31760016 | https://sdilej.cz/29062353/na-titulni-strane-the-front-page-1974-hd-cz-en-dabing.mkv | Complete: Czech subtitles verified |
 | The Hour-Glass Sanatorium (The Hourglass Sanatorium) 720p CZ titulky | 31760833 | https://sdilej.cz/35489595/sanatorium-pod-klepsydr-1973-720p-cz.tit.mkv | Complete: Czech subtitles verified |
 | Loft (2008) 1080p CZ titulky | 31787710 | https://sdilej.cz/34973571/loft.2008.1080p.bluray.dutch.dts.x264-majo.mkv | Complete: Czech subtitles verified |
+| The Connection (La French) 1080p CZ titulky | 31830454 | https://sdilej.cz/35495274/la-french-2014-1080p-cz.tit.mkv | Extract Czech track from exact source after processing |
