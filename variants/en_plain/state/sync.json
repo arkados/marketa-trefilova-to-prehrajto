@@ -42728,7 +42728,13 @@
         "target_video_id": "31822119",
         "size_bytes": 1251852555,
         "prepared_at": "2026-12-07T11:38:38.249581+00:00",
-        "relay_source_id": "28623690"
+        "relay_source_id": "28623690",
+        "transfer_receipt": {
+          "target_video_id": "31822119",
+          "size_bytes": 1251852555,
+          "source_bytes_read": 1251852555,
+          "http_status": 201
+        }
       }
     },
     "16606": {
@@ -42821,8 +42827,14 @@
       "last_plan": {
         "source_id": "34780498",
         "display_name": "Revenge: A Love Story (2010).mp4",
-        "planned_at": "2026-12-07T11:39:57.117164+00:00",
+        "planned_at": "2026-12-07T11:40:10.471106+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "3d4a3dcec0994f80b0144ae66a56c8d6-shard-0",
+        "claimed_at": "2026-12-07T11:40:10.600050+00:00",
+        "lease_expires_at": "2026-12-07T17:40:10.600050+00:00",
+        "run_id": "47785597918"
       }
     },
     "32137": {
@@ -95723,5 +95735,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:39:57.117179+00:00"
+  "updated_at": "2026-12-07T11:40:13.041628+00:00"
 }
