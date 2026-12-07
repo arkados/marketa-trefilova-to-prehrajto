@@ -22311,13 +22311,6 @@
           "source_id": "7004752",
           "target_video_id": "30984744",
           "permanent": false,
-          "attempted_at": "2026-12-07T17:30:54.926354+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "7004752",
-          "target_video_id": "30984744",
-          "permanent": false,
           "attempted_at": "2026-12-07T18:24:41.133044+00:00"
         },
         {
@@ -22326,6 +22319,14 @@
           "target_video_id": "30984744",
           "permanent": false,
           "attempted_at": "2026-12-07T19:19:13.144100+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "7004752",
+          "target_video_id": "30984744",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-07T20:01:44.032999+00:00"
         }
       ],
       "last_plan": {
@@ -22339,12 +22340,6 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-10T17:31:13.062687+00:00",
         "relay_source_id": "7004752"
-      },
-      "claim": {
-        "worker_id": "acec0d6a3ebf46fb80e8cd8769eafbf5-shard-0",
-        "claimed_at": "2026-12-07T19:59:33.937812+00:00",
-        "lease_expires_at": "2026-12-08T01:59:33.937812+00:00",
-        "run_id": "47879425447"
       }
     },
     "22652": {
@@ -22486,7 +22481,7 @@
       "last_plan": {
         "source_id": "34285530",
         "display_name": "Truth & Treason 4K CZ titulky",
-        "planned_at": "2026-12-07T19:59:47.875294+00:00"
+        "planned_at": "2026-12-07T20:01:03.807508+00:00"
       },
       "previous_target_id": "30986247",
       "prepared": {
@@ -22494,6 +22489,12 @@
         "size_bytes": 5800000000,
         "prepared_at": "2026-11-10T23:43:36.905558+00:00",
         "relay_source_id": "34285530"
+      },
+      "claim": {
+        "worker_id": "efa7553b18ce429b819fd1e12463d21e-shard-0",
+        "claimed_at": "2026-12-07T20:01:04.013417+00:00",
+        "lease_expires_at": "2026-12-08T02:01:04.013417+00:00",
+        "run_id": "47879425447"
       }
     },
     "18655": {
@@ -101294,5 +101295,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T19:59:47.875308+00:00"
+  "updated_at": "2026-12-07T20:01:44.033018+00:00"
 }
