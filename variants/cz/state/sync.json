@@ -14406,7 +14406,7 @@
       "last_plan": {
         "source_id": "31642324",
         "display_name": "Serenity (2005) 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:58:22.221372+00:00"
+        "planned_at": "2026-12-08T19:33:11.977274+00:00"
       },
       "source_repair_requested": {
         "source_id": "31642324",
@@ -312040,6 +312040,14 @@
           "target_video_id": "31415700",
           "permanent": false,
           "attempted_at": "2026-11-26T12:58:05.704009+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "23244118",
+          "target_video_id": "31415700",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T19:34:07.575296+00:00"
         }
       ],
       "last_plan": {
@@ -312053,12 +312061,6 @@
         "size_bytes": 2411959814,
         "prepared_at": "2026-11-26T12:55:36.065255+00:00",
         "relay_source_id": "23244118"
-      },
-      "claim": {
-        "worker_id": "6f2db1000e4b414f873cef0b885fa745-shard-0",
-        "claimed_at": "2026-12-08T19:32:14.749257+00:00",
-        "lease_expires_at": "2026-12-09T01:32:14.749257+00:00",
-        "run_id": "48125739384"
       }
     },
     "11872": {
@@ -312173,7 +312175,7 @@
       "last_plan": {
         "source_id": "34670219",
         "display_name": "Dating in New York (Dating & New York) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T19:33:03.955902+00:00"
+        "planned_at": "2026-12-08T19:33:11.579842+00:00"
       },
       "previous_target_id": "31415770",
       "prepared": {
@@ -312181,6 +312183,12 @@
         "size_bytes": 2137195500,
         "prepared_at": "2026-11-26T12:58:43.244216+00:00",
         "relay_source_id": "34670219"
+      },
+      "claim": {
+        "worker_id": "f260348e1efa4b47b5ab313c1c48bfb4-shard-0",
+        "claimed_at": "2026-12-08T19:33:12.381751+00:00",
+        "lease_expires_at": "2026-12-09T01:33:12.381751+00:00",
+        "run_id": "48125739384"
       }
     },
     "17443": {
@@ -437701,5 +437709,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:33:06.278261+00:00"
+  "updated_at": "2026-12-08T19:34:07.575315+00:00"
 }
