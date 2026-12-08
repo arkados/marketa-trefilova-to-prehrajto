@@ -141478,13 +141478,6 @@
           "source_id": "34450608",
           "reason": "Source detail has no authenticated download link; source_id=34450608",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:00:15.730691+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34450608",
-          "reason": "Source detail has no authenticated download link; source_id=34450608",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:43:12.855904+00:00"
         },
         {
@@ -141493,6 +141486,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34450608",
           "permanent": false,
           "attempted_at": "2026-12-06T11:22:36.911151+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34450608",
+          "reason": "Source detail has no authenticated download link; source_id=34450608",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:24:23.197162+00:00"
         }
       ],
       "last_plan": {
@@ -141502,7 +141502,7 @@
       },
       "source_repair_requested": {
         "source_id": "34450608",
-        "requested_at": "2026-12-06T11:22:36.911131+00:00"
+        "requested_at": "2026-12-08T20:24:23.197142+00:00"
       }
     },
     "32726": {
@@ -313437,6 +313437,12 @@
         "size_bytes": 7825187124,
         "prepared_at": "2026-11-26T13:42:54.489901+00:00",
         "relay_source_id": "32711645"
+      },
+      "claim": {
+        "worker_id": "a27cc9cc5a40457eb13161e6c823ecdc-shard-0",
+        "claimed_at": "2026-12-08T20:24:22.222064+00:00",
+        "lease_expires_at": "2026-12-09T02:24:22.222064+00:00",
+        "run_id": "48125739384"
       }
     },
     "23098": {
@@ -313704,7 +313710,7 @@
       "last_plan": {
         "source_id": "27923899",
         "display_name": "The Last Mimzy SD CZ Dabing",
-        "planned_at": "2026-11-26T13:54:47.223524+00:00"
+        "planned_at": "2026-12-08T20:24:22.806056+00:00"
       },
       "previous_target_id": "31417008",
       "prepared": {
@@ -437961,5 +437967,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:24:17.584716+00:00"
+  "updated_at": "2026-12-08T20:24:23.197169+00:00"
 }
