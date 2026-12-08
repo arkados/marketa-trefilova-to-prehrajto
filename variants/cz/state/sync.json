@@ -178404,13 +178404,6 @@
           "source_id": "35073670",
           "reason": "Source detail has no authenticated download link; source_id=35073670",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:03:04.313568+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35073670",
-          "reason": "Source detail has no authenticated download link; source_id=35073670",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:45:32.566245+00:00"
         },
         {
@@ -178419,16 +178412,23 @@
           "reason": "Source detail has no authenticated download link; source_id=35073670",
           "permanent": false,
           "attempted_at": "2026-12-06T11:24:34.426294+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35073670",
+          "reason": "Source detail has no authenticated download link; source_id=35073670",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:26:04.221294+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35073670",
         "display_name": "Enchanted Feather (Zakleté pírko) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:25:42.680342+00:00"
+        "planned_at": "2026-12-08T20:26:01.553477+00:00"
       },
       "source_repair_requested": {
         "source_id": "35073670",
-        "requested_at": "2026-12-06T11:24:34.426274+00:00"
+        "requested_at": "2026-12-08T20:26:04.221276+00:00"
       }
     },
     "31672": {
@@ -180198,11 +180198,17 @@
       "last_plan": {
         "source_id": "33846398",
         "display_name": "St. Peter's Key (Klíč svatého Petra) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:24:50.328683+00:00"
+        "planned_at": "2026-12-08T20:26:01.961525+00:00"
       },
       "source_repair_requested": {
         "source_id": "33846398",
         "requested_at": "2026-12-06T11:24:55.683154+00:00"
+      },
+      "claim": {
+        "worker_id": "16c43f8bdf7b48bdafdda88f11e4c0de-shard-0",
+        "claimed_at": "2026-12-08T20:26:03.839514+00:00",
+        "lease_expires_at": "2026-12-09T02:26:03.839514+00:00",
+        "run_id": "48125739384"
       }
     },
     "23234": {
@@ -182891,7 +182897,7 @@
       "last_plan": {
         "source_id": "33856169",
         "display_name": "Dirty Soul (Duše jako kaviár) 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:25:07.376749+00:00"
+        "planned_at": "2026-12-08T20:26:02.340474+00:00"
       },
       "source_repair_requested": {
         "source_id": "33856169",
@@ -313938,7 +313944,7 @@
       "last_plan": {
         "source_id": "34784229",
         "display_name": "Escape from Atlantis SD CZ Dabing",
-        "planned_at": "2026-11-26T13:59:17.525235+00:00"
+        "planned_at": "2026-12-08T20:26:01.150631+00:00"
       },
       "previous_target_id": "31417113",
       "prepared": {
@@ -313946,6 +313952,12 @@
         "size_bytes": 1357399046,
         "prepared_at": "2026-11-26T13:59:23.481588+00:00",
         "relay_source_id": "34784229"
+      },
+      "claim": {
+        "worker_id": "cb73a5a62c284799a1d67966237ef044-shard-0",
+        "claimed_at": "2026-12-08T20:26:03.450846+00:00",
+        "lease_expires_at": "2026-12-09T02:26:03.450846+00:00",
+        "run_id": "48125739384"
       }
     },
     "13836": {
@@ -438003,5 +438015,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:25:55.078812+00:00"
+  "updated_at": "2026-12-08T20:26:04.221300+00:00"
 }
