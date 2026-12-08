@@ -130364,13 +130364,6 @@
           "source_id": "31541828",
           "reason": "Source detail has no authenticated download link; source_id=31541828",
           "permanent": false,
-          "attempted_at": "2026-12-06T07:58:14.376344+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31541828",
-          "reason": "Source detail has no authenticated download link; source_id=31541828",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:40:45.851665+00:00"
         },
         {
@@ -130379,16 +130372,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31541828",
           "permanent": false,
           "attempted_at": "2026-12-06T11:20:21.039427+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31541828",
+          "reason": "Source detail has no authenticated download link; source_id=31541828",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:21:10.196739+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31541828",
         "display_name": "Middle Men 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:21:01.430357+00:00"
+        "planned_at": "2026-12-08T20:21:08.065450+00:00"
       },
       "source_repair_requested": {
         "source_id": "31541828",
-        "requested_at": "2026-12-06T11:20:21.039407+00:00"
+        "requested_at": "2026-12-08T20:21:10.196723+00:00"
       }
     },
     "2773": {
@@ -133042,7 +133042,7 @@
       "last_plan": {
         "source_id": "28050708",
         "display_name": "Zero Effect 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:20:25.943815+00:00"
+        "planned_at": "2026-12-08T20:21:08.445814+00:00"
       },
       "source_repair_requested": {
         "source_id": "28050708",
@@ -313235,7 +313235,7 @@
       "last_plan": {
         "source_id": "12501585",
         "display_name": "Yesterday (YeSeuTeoDeI) (2002) 1080p CZ Dabing",
-        "planned_at": "2026-11-26T13:32:26.179829+00:00"
+        "planned_at": "2026-12-08T20:21:07.588348+00:00"
       },
       "previous_target_id": "31416502",
       "prepared": {
@@ -313243,6 +313243,12 @@
         "size_bytes": 9498185774,
         "prepared_at": "2026-11-26T13:32:31.556288+00:00",
         "relay_source_id": "12501585"
+      },
+      "claim": {
+        "worker_id": "094c875ea7dc4b21801698cbd78a76fb-shard-0",
+        "claimed_at": "2026-12-08T20:21:09.466576+00:00",
+        "lease_expires_at": "2026-12-09T02:21:09.466576+00:00",
+        "run_id": "48125739384"
       }
     },
     "36791": {
@@ -313278,6 +313284,12 @@
         "size_bytes": 6717028887,
         "prepared_at": "2026-11-26T13:33:47.512380+00:00",
         "relay_source_id": "30237009"
+      },
+      "claim": {
+        "worker_id": "a65b2a46f5fc40e5a748712de4e8541a-shard-0",
+        "claimed_at": "2026-12-08T20:21:05.613271+00:00",
+        "lease_expires_at": "2026-12-09T02:21:05.613271+00:00",
+        "run_id": "48125739384"
       }
     },
     "33621": {
@@ -437900,5 +437912,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:21:01.430369+00:00"
+  "updated_at": "2026-12-08T20:21:10.196744+00:00"
 }
