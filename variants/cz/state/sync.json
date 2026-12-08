@@ -112028,11 +112028,17 @@
       "last_plan": {
         "source_id": "31178117",
         "display_name": "The Etruscan Smile 720p CZ Dabing",
-        "planned_at": "2026-12-08T20:13:27.262970+00:00"
+        "planned_at": "2026-12-08T20:13:39.213440+00:00"
       },
       "source_repair_requested": {
         "source_id": "31178117",
         "requested_at": "2026-12-06T11:14:21.458754+00:00"
+      },
+      "claim": {
+        "worker_id": "d3318321fef84878b96fec5e0b9204ad-shard-0",
+        "claimed_at": "2026-12-08T20:13:40.227412+00:00",
+        "lease_expires_at": "2026-12-09T02:13:40.227412+00:00",
+        "run_id": "48125739384"
       }
     },
     "1897": {
@@ -112617,7 +112623,7 @@
       "last_plan": {
         "source_id": "31441611",
         "display_name": "Wisdom of Happiness 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:14:34.050695+00:00"
+        "planned_at": "2026-12-08T20:13:39.612392+00:00"
       },
       "source_repair_requested": {
         "source_id": "31441611",
@@ -312270,6 +312276,14 @@
           "target_video_id": "31415893",
           "permanent": false,
           "attempted_at": "2026-11-26T13:06:48.158030+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30251852",
+          "target_video_id": "31415893",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:13:41.255504+00:00"
         }
       ],
       "last_plan": {
@@ -312277,19 +312291,7 @@
         "display_name": "Vice Academy Part 2 1080p CZ Dabing",
         "planned_at": "2026-12-08T20:13:26.869829+00:00"
       },
-      "previous_target_id": "31415893",
-      "prepared": {
-        "target_video_id": "31415893",
-        "size_bytes": 3494964388,
-        "prepared_at": "2026-11-26T13:03:43.949303+00:00",
-        "relay_source_id": "30251852"
-      },
-      "claim": {
-        "worker_id": "85c526605f68444288fc1e73ee4412bb-shard-0",
-        "claimed_at": "2026-12-08T20:13:33.475117+00:00",
-        "lease_expires_at": "2026-12-09T02:13:33.475117+00:00",
-        "run_id": "48125739384"
-      }
+      "previous_target_id": "31415893"
     },
     "20992": {
       "attempts": []
@@ -312330,7 +312332,7 @@
       "last_plan": {
         "source_id": "34541422",
         "display_name": "Your Fault: London 1080p CZ Dabing",
-        "planned_at": "2026-11-26T13:05:22.263100+00:00"
+        "planned_at": "2026-12-08T20:13:38.806987+00:00"
       },
       "previous_target_id": "31415924",
       "prepared": {
@@ -312338,6 +312340,12 @@
         "size_bytes": 2732368930,
         "prepared_at": "2026-11-26T13:05:27.046440+00:00",
         "relay_source_id": "34541422"
+      },
+      "claim": {
+        "worker_id": "3a7fff63c719430495c4259c4426c8ff-shard-0",
+        "claimed_at": "2026-12-08T20:13:40.636884+00:00",
+        "lease_expires_at": "2026-12-09T02:13:40.636884+00:00",
+        "run_id": "48125739384"
       }
     },
     "12953": {
@@ -437733,5 +437741,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:13:33.475147+00:00"
+  "updated_at": "2026-12-08T20:13:41.255522+00:00"
 }
