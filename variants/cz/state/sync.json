@@ -308078,6 +308078,14 @@
           "target_video_id": "31405239",
           "permanent": false,
           "attempted_at": "2026-11-26T10:20:56.145864+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33024717",
+          "target_video_id": "31405239",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-08T10:12:08.392266+00:00"
         }
       ],
       "last_plan": {
@@ -308085,19 +308093,7 @@
         "display_name": "Borders of Love (Hranice lásky) 1080p CZ Dabing",
         "planned_at": "2026-12-08T10:11:48.070915+00:00"
       },
-      "previous_target_id": "31405239",
-      "prepared": {
-        "target_video_id": "31405239",
-        "size_bytes": 4243092045,
-        "prepared_at": "2026-11-26T10:16:04.152438+00:00",
-        "relay_source_id": "33024717"
-      },
-      "claim": {
-        "worker_id": "df5c9977e47f4c218c823ac57e7c3f43-shard-0",
-        "claimed_at": "2026-12-08T10:11:52.682349+00:00",
-        "lease_expires_at": "2026-12-08T16:11:52.682349+00:00",
-        "run_id": "48033178350"
-      }
+      "previous_target_id": "31405239"
     },
     "22027": {
       "attempts": []
@@ -437041,5 +437037,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T10:12:04.867578+00:00"
+  "updated_at": "2026-12-08T10:12:08.392285+00:00"
 }
