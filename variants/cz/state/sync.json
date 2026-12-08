@@ -5069,13 +5069,6 @@
           "source_id": "31461476",
           "reason": "Source detail has no authenticated download link; source_id=31461476",
           "permanent": false,
-          "attempted_at": "2026-12-06T06:56:25.140289+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31461476",
-          "reason": "Source detail has no authenticated download link; source_id=31461476",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:16:13.457195+00:00"
         },
         {
@@ -5084,16 +5077,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31461476",
           "permanent": false,
           "attempted_at": "2026-12-06T10:55:11.337571+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31461476",
+          "reason": "Source detail has no authenticated download link; source_id=31461476",
+          "permanent": false,
+          "attempted_at": "2026-12-08T19:23:00.551388+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31461476",
         "display_name": "The Big Lebowski 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:55:06.315101+00:00"
+        "planned_at": "2026-12-08T19:22:58.423231+00:00"
       },
       "source_repair_requested": {
         "source_id": "31461476",
-        "requested_at": "2026-12-06T10:55:11.337551+00:00"
+        "requested_at": "2026-12-08T19:23:00.551370+00:00"
       }
     },
     "246": {
@@ -7273,11 +7273,17 @@
       "last_plan": {
         "source_id": "34840905",
         "display_name": "The Martian 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:55:23.249046+00:00"
+        "planned_at": "2026-12-08T19:22:58.801406+00:00"
       },
       "source_repair_requested": {
         "source_id": "34840905",
         "requested_at": "2026-12-06T10:55:25.193548+00:00"
+      },
+      "claim": {
+        "worker_id": "7f491e5516a14a7298bcda4c5972075e-shard-0",
+        "claimed_at": "2026-12-08T19:23:00.002183+00:00",
+        "lease_expires_at": "2026-12-09T01:23:00.002183+00:00",
+        "run_id": "48125739384"
       }
     },
     "206": {
@@ -311573,7 +311579,7 @@
       "last_plan": {
         "source_id": "26913738",
         "display_name": "Wrong Turn at Tahoe 720p CZ Dabing",
-        "planned_at": "2026-11-26T12:38:02.466490+00:00"
+        "planned_at": "2026-12-08T19:22:57.600228+00:00"
       },
       "previous_target_id": "31415202",
       "prepared": {
@@ -311581,6 +311587,12 @@
         "size_bytes": 2166498614,
         "prepared_at": "2026-11-26T12:38:07.879855+00:00",
         "relay_source_id": "26913738"
+      },
+      "claim": {
+        "worker_id": "ee36e611ed7c41799b988929e556adea-shard-0",
+        "claimed_at": "2026-12-08T19:22:59.625579+00:00",
+        "lease_expires_at": "2026-12-09T01:22:59.625579+00:00",
+        "run_id": "48125739384"
       }
     },
     "5503": {
@@ -428807,7 +428819,7 @@
       "last_plan": {
         "source_id": "33823865",
         "display_name": "The Twilight Saga: New Moon 4K CZ Dabing",
-        "planned_at": "2026-12-08T19:22:37.343300+00:00"
+        "planned_at": "2026-12-08T19:22:58.046103+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823865",
@@ -437581,5 +437593,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:22:49.773840+00:00"
+  "updated_at": "2026-12-08T19:23:00.551393+00:00"
 }
