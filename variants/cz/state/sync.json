@@ -218571,13 +218571,6 @@
           "source_id": "35180344",
           "reason": "Source detail has no authenticated download link; source_id=35180344",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:10:09.110210+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35180344",
-          "reason": "Source detail has no authenticated download link; source_id=35180344",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:52:43.486218+00:00"
         },
         {
@@ -218586,16 +218579,23 @@
           "reason": "Source detail has no authenticated download link; source_id=35180344",
           "permanent": false,
           "attempted_at": "2026-12-06T11:29:27.622619+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35180344",
+          "reason": "Source detail has no authenticated download link; source_id=35180344",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:32:53.362736+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35180344",
         "display_name": "Hunger (2023) 4K CZ Dabing",
-        "planned_at": "2026-12-08T20:32:38.514296+00:00"
+        "planned_at": "2026-12-08T20:32:50.794066+00:00"
       },
       "source_repair_requested": {
         "source_id": "35180344",
-        "requested_at": "2026-12-06T11:29:27.622599+00:00"
+        "requested_at": "2026-12-08T20:32:53.362721+00:00"
       }
     },
     "20573": {
@@ -218654,7 +218654,7 @@
       "last_plan": {
         "source_id": "29500998",
         "display_name": "Gympl 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:29:36.302489+00:00"
+        "planned_at": "2026-12-08T20:32:51.176460+00:00"
       },
       "source_repair_requested": {
         "source_id": "29500998",
@@ -314462,7 +314462,7 @@
       "last_plan": {
         "source_id": "34661339",
         "display_name": "Largo Winch II 1080p CZ Dabing",
-        "planned_at": "2026-11-26T14:20:32.795250+00:00"
+        "planned_at": "2026-12-08T20:32:50.392053+00:00"
       },
       "previous_target_id": "31417594",
       "prepared": {
@@ -314470,6 +314470,12 @@
         "size_bytes": 2896665196,
         "prepared_at": "2026-11-26T14:20:38.001231+00:00",
         "relay_source_id": "34661339"
+      },
+      "claim": {
+        "worker_id": "06efcb50e683421783b02366f286430e-shard-0",
+        "claimed_at": "2026-12-08T20:32:51.784286+00:00",
+        "lease_expires_at": "2026-12-09T02:32:51.784286+00:00",
+        "run_id": "48125739384"
       }
     },
     "6534": {
@@ -438117,5 +438123,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:32:42.929808+00:00"
+  "updated_at": "2026-12-08T20:32:53.362741+00:00"
 }
