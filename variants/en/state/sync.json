@@ -1755,14 +1755,6 @@
     "118": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33013175",
-          "target_video_id": "30597835",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-08T20:57:58.241039+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "33013175",
           "target_video_id": "30597835",
@@ -1775,12 +1767,19 @@
           "target_video_id": "30597835",
           "permanent": false,
           "attempted_at": "2026-12-08T22:13:42.258791+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33013175",
+          "target_video_id": "30597835",
+          "permanent": false,
+          "attempted_at": "2026-12-08T22:48:12.359475+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33013175",
         "display_name": "Braveheart 4K CZ titulky",
-        "planned_at": "2026-12-08T22:44:19.856665+00:00"
+        "planned_at": "2026-12-08T22:48:07.454801+00:00"
       },
       "previous_target_id": "30597835",
       "prepared": {
@@ -101288,5 +101287,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T22:44:19.856680+00:00"
+  "updated_at": "2026-12-08T22:48:12.359493+00:00"
 }
