@@ -22123,14 +22123,6 @@
     "2196": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "28930526",
-          "target_video_id": "30984204",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-08T20:00:18.893828+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "28930526",
           "target_video_id": "30984204",
@@ -22144,6 +22136,13 @@
           "target_video_id": "30984204",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-08T21:02:33.639124+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "28930526",
+          "target_video_id": "30984204",
+          "permanent": false,
+          "attempted_at": "2026-12-08T21:13:17.221490+00:00"
         }
       ],
       "last_plan": {
@@ -22157,12 +22156,6 @@
         "size_bytes": 6100000000,
         "prepared_at": "2026-11-10T15:46:16.176627+00:00",
         "relay_source_id": "28930526"
-      },
-      "claim": {
-        "worker_id": "75496c933fa443db994f25fc4fc82d27-shard-0",
-        "claimed_at": "2026-12-08T21:13:10.929753+00:00",
-        "lease_expires_at": "2026-12-09T03:13:10.929753+00:00",
-        "run_id": "48125739384"
       }
     },
     "19061": {
@@ -22307,7 +22300,7 @@
       "last_plan": {
         "source_id": "11947495",
         "display_name": "The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky",
-        "planned_at": "2026-12-08T21:01:04.154533+00:00"
+        "planned_at": "2026-12-08T21:13:15.831747+00:00"
       },
       "previous_target_id": "30984719",
       "prepared": {
@@ -22315,6 +22308,12 @@
         "size_bytes": 4600000000,
         "prepared_at": "2026-11-10T17:23:36.346391+00:00",
         "relay_source_id": "11947495"
+      },
+      "claim": {
+        "worker_id": "1b2c78e87eaf4e9aaf0a17ba11308cad-shard-0",
+        "claimed_at": "2026-12-08T21:13:16.525081+00:00",
+        "lease_expires_at": "2026-12-09T03:13:16.525081+00:00",
+        "run_id": "48125739384"
       }
     },
     "18960": {
@@ -101308,5 +101307,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:13:10.929783+00:00"
+  "updated_at": "2026-12-08T21:13:17.221507+00:00"
 }
