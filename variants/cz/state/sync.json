@@ -13959,7 +13959,7 @@
       "last_plan": {
         "source_id": "34796933",
         "display_name": "The Gentlemen 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:57:56.318234+00:00"
+        "planned_at": "2026-12-08T19:32:14.347736+00:00"
       },
       "source_repair_requested": {
         "source_id": "34796933",
@@ -311960,6 +311960,14 @@
           "target_video_id": "31415660",
           "permanent": false,
           "attempted_at": "2026-11-26T12:55:42.549625+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "31216469",
+          "target_video_id": "31415660",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T19:32:44.471387+00:00"
         }
       ],
       "last_plan": {
@@ -311973,12 +311981,6 @@
         "size_bytes": 1911822043,
         "prepared_at": "2026-11-26T12:53:31.383513+00:00",
         "relay_source_id": "31216469"
-      },
-      "claim": {
-        "worker_id": "83dd8c9f46e647159f98ff6d924a155b-shard-0",
-        "claimed_at": "2026-12-08T19:30:49.386631+00:00",
-        "lease_expires_at": "2026-12-09T01:30:49.386631+00:00",
-        "run_id": "48125739384"
       }
     },
     "35275": {
@@ -312041,7 +312043,7 @@
       "last_plan": {
         "source_id": "23244118",
         "display_name": "Rise of the Footsoldier 3 (Rise of the Footsoldier 3: The Pat Tate Story) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T19:32:07.570200+00:00"
+        "planned_at": "2026-12-08T19:32:13.951627+00:00"
       },
       "previous_target_id": "31415700",
       "prepared": {
@@ -312049,6 +312051,12 @@
         "size_bytes": 2411959814,
         "prepared_at": "2026-11-26T12:55:36.065255+00:00",
         "relay_source_id": "23244118"
+      },
+      "claim": {
+        "worker_id": "6f2db1000e4b414f873cef0b885fa745-shard-0",
+        "claimed_at": "2026-12-08T19:32:14.749257+00:00",
+        "lease_expires_at": "2026-12-09T01:32:14.749257+00:00",
+        "run_id": "48125739384"
       }
     },
     "11872": {
@@ -437685,5 +437693,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:32:09.777186+00:00"
+  "updated_at": "2026-12-08T19:32:44.471401+00:00"
 }
