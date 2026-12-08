@@ -208892,6 +208892,12 @@
       "source_repair_requested": {
         "source_id": "32732534",
         "requested_at": "2026-12-06T11:27:58.119174+00:00"
+      },
+      "claim": {
+        "worker_id": "a3bf49dfb1904bde834aec0c7af6c324-shard-0",
+        "claimed_at": "2026-12-08T20:29:13.114752+00:00",
+        "lease_expires_at": "2026-12-09T02:29:13.114752+00:00",
+        "run_id": "48125739384"
       }
     },
     "35206": {
@@ -314174,7 +314180,7 @@
       "last_plan": {
         "source_id": "30968478",
         "display_name": "Closed Circuit 720p CZ Dabing",
-        "planned_at": "2026-11-26T14:07:35.553350+00:00"
+        "planned_at": "2026-12-08T20:29:13.614592+00:00"
       },
       "previous_target_id": "31417308",
       "prepared": {
@@ -314194,17 +314200,23 @@
           "attempted_at": "2026-11-26T14:12:35.521470+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33530827",
-        "display_name": "The Librarian: Quest for the Spear 4K CZ Dabing",
-        "planned_at": "2026-12-08T20:29:07.543494+00:00"
-      },
       "previous_target_id": "31417326",
-      "prepared": {
+      "upload": {
         "target_video_id": "31417326",
+        "display_name": "The Librarian: Quest for the Spear 4K CZ Dabing",
+        "source_id": "33530827",
+        "source_url": "https://sdilej.cz/33530827/flynn-carsen-1-honba-za-kopim-osudu-2004-up-uhdr-cz-en.mkv",
+        "source_filename": "Flynn Carsen 1 Honba za kopím osudu (2004) UP UHDR cz en.mkv",
         "size_bytes": 4691493043,
-        "prepared_at": "2026-11-26T14:08:28.337007+00:00",
-        "relay_source_id": "33530827"
+        "width": 3840,
+        "height": 2160,
+        "audio_language": "cs",
+        "language_probability": 0.9608749151229858,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-librarian-quest-for-the-spear-4k-cz-dabing-mkv/be1d311957e3e60e",
+        "uploaded_at": "2026-12-08T20:29:14.031574+00:00"
       }
     },
     "24519": {
@@ -438063,5 +438075,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:29:08.317239+00:00"
+  "updated_at": "2026-12-08T20:29:14.031594+00:00"
 }
