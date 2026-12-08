@@ -133395,13 +133395,6 @@
           "source_id": "32448157",
           "reason": "Source detail has no authenticated download link; source_id=32448157",
           "permanent": false,
-          "attempted_at": "2026-12-06T07:58:53.537317+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32448157",
-          "reason": "Source detail has no authenticated download link; source_id=32448157",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:41:25.403208+00:00"
         },
         {
@@ -133410,6 +133403,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32448157",
           "permanent": false,
           "attempted_at": "2026-12-06T11:20:51.955567+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32448157",
+          "reason": "Source detail has no authenticated download link; source_id=32448157",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:22:10.645267+00:00"
         }
       ],
       "last_plan": {
@@ -133419,7 +133419,7 @@
       },
       "source_repair_requested": {
         "source_id": "32448157",
-        "requested_at": "2026-12-06T11:20:51.955534+00:00"
+        "requested_at": "2026-12-08T20:22:10.645248+00:00"
       }
     },
     "3009": {
@@ -313368,7 +313368,7 @@
       "last_plan": {
         "source_id": "32702682",
         "display_name": "Clerks III 1080p CZ Dabing",
-        "planned_at": "2026-11-26T13:41:03.620823+00:00"
+        "planned_at": "2026-12-08T20:22:10.253663+00:00"
       },
       "previous_target_id": "31416655",
       "prepared": {
@@ -313402,6 +313402,12 @@
         "size_bytes": 2169731359,
         "prepared_at": "2026-11-26T13:42:17.946703+00:00",
         "relay_source_id": "23956691"
+      },
+      "claim": {
+        "worker_id": "aabafde8256b4d98a1485b7c4aaa7a58-shard-0",
+        "claimed_at": "2026-12-08T20:22:09.757162+00:00",
+        "lease_expires_at": "2026-12-09T02:22:09.757162+00:00",
+        "run_id": "48125739384"
       }
     },
     "23305": {
@@ -437920,5 +437926,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:21:57.502896+00:00"
+  "updated_at": "2026-12-08T20:22:10.645273+00:00"
 }
