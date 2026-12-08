@@ -196133,13 +196133,6 @@
           "source_id": "35324034",
           "reason": "Source detail has no authenticated download link; source_id=35324034",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:05:25.721481+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35324034",
-          "reason": "Source detail has no authenticated download link; source_id=35324034",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:47:44.962196+00:00"
         },
         {
@@ -196148,16 +196141,23 @@
           "reason": "Source detail has no authenticated download link; source_id=35324034",
           "permanent": false,
           "attempted_at": "2026-12-06T11:26:12.845947+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35324034",
+          "reason": "Source detail has no authenticated download link; source_id=35324034",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:27:17.562301+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35324034",
         "display_name": "I Wake Up Yesterday (Probudím se včera) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:26:55.988483+00:00"
+        "planned_at": "2026-12-08T20:27:14.156839+00:00"
       },
       "source_repair_requested": {
         "source_id": "35324034",
-        "requested_at": "2026-12-06T11:26:12.845926+00:00"
+        "requested_at": "2026-12-08T20:27:17.562283+00:00"
       }
     },
     "27960": {
@@ -198117,11 +198117,17 @@
       "last_plan": {
         "source_id": "34841855",
         "display_name": "Free Fall 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:26:10.701207+00:00"
+        "planned_at": "2026-12-08T20:27:14.537355+00:00"
       },
       "source_repair_requested": {
         "source_id": "34841855",
         "requested_at": "2026-12-06T11:26:17.006946+00:00"
+      },
+      "claim": {
+        "worker_id": "49771a16ae054a16901db77a67abb76f-shard-0",
+        "claimed_at": "2026-12-08T20:27:17.172028+00:00",
+        "lease_expires_at": "2026-12-09T02:27:17.172028+00:00",
+        "run_id": "48125739384"
       }
     },
     "28317": {
@@ -198989,7 +198995,7 @@
       "last_plan": {
         "source_id": "35298374",
         "display_name": "Young Goethe in Love 720p CZ Dabing",
-        "planned_at": "2026-12-06T11:26:22.834176+00:00"
+        "planned_at": "2026-12-08T20:27:14.914855+00:00"
       },
       "source_repair_requested": {
         "source_id": "35298374",
@@ -313979,7 +313985,7 @@
       "last_plan": {
         "source_id": "11688495",
         "display_name": "Eichmann 1080p CZ Dabing",
-        "planned_at": "2026-11-26T14:00:45.288535+00:00"
+        "planned_at": "2026-12-08T20:27:13.602530+00:00"
       },
       "previous_target_id": "31417150",
       "prepared": {
@@ -313987,6 +313993,12 @@
         "size_bytes": 2024578257,
         "prepared_at": "2026-11-26T14:00:50.022481+00:00",
         "relay_source_id": "11688495"
+      },
+      "claim": {
+        "worker_id": "2a82c91bbe214f58b12ca516f34ae334-shard-0",
+        "claimed_at": "2026-12-08T20:27:16.648340+00:00",
+        "lease_expires_at": "2026-12-09T02:27:16.648340+00:00",
+        "run_id": "48125739384"
       }
     },
     "12308": {
@@ -438027,5 +438039,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:27:06.682494+00:00"
+  "updated_at": "2026-12-08T20:27:17.562306+00:00"
 }
