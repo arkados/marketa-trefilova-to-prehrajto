@@ -75025,12 +75025,24 @@
       "attempts": []
     },
     "28007": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34710507",
+          "reason": "Request failed for https://sdilej.cz/34710507/kazda-smula-jednou-konci-2012-cz-dabing.mp4 (HTTP None)",
+          "permanent": false,
+          "attempted_at": "2026-12-08T07:03:31.357225+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34710507",
         "display_name": "Každá smůla jednou končí (2012) CZ Dabing.mp4",
-        "planned_at": "2026-12-08T07:03:19.244013+00:00",
+        "planned_at": "2026-12-08T07:03:31.159208+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34710507",
+        "requested_at": "2026-12-08T07:03:31.357213+00:00"
       }
     },
     "22006": {
@@ -114389,5 +114401,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T07:03:19.244030+00:00"
+  "updated_at": "2026-12-08T07:03:31.357229+00:00"
 }
