@@ -193150,13 +193150,6 @@
           "source_id": "34059564",
           "reason": "Source detail has no authenticated download link; source_id=34059564",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:04:20.946133+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34059564",
-          "reason": "Source detail has no authenticated download link; source_id=34059564",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:46:29.144901+00:00"
         },
         {
@@ -193165,16 +193158,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34059564",
           "permanent": false,
           "attempted_at": "2026-12-06T11:25:40.892635+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34059564",
+          "reason": "Source detail has no authenticated download link; source_id=34059564",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:26:40.441143+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34059564",
         "display_name": "Smile 2 4K CZ Dabing",
-        "planned_at": "2026-12-08T20:26:19.013373+00:00"
+        "planned_at": "2026-12-08T20:26:37.781013+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059564",
-        "requested_at": "2026-12-06T11:25:40.892613+00:00"
+        "requested_at": "2026-12-08T20:26:40.441125+00:00"
       }
     },
     "3435": {
@@ -193850,11 +193850,17 @@
       "last_plan": {
         "source_id": "34060152",
         "display_name": "The Ninth Gate 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:25:46.237926+00:00"
+        "planned_at": "2026-12-08T20:26:38.158646+00:00"
       },
       "source_repair_requested": {
         "source_id": "34060152",
         "requested_at": "2026-12-06T11:25:48.403855+00:00"
+      },
+      "claim": {
+        "worker_id": "d2b922c401824f5cb61cfa1f9d9a4eb0-shard-0",
+        "claimed_at": "2026-12-08T20:26:39.974813+00:00",
+        "lease_expires_at": "2026-12-09T02:26:39.974813+00:00",
+        "run_id": "48125739384"
       }
     },
     "3366": {
@@ -194072,7 +194078,7 @@
       "last_plan": {
         "source_id": "34270992",
         "display_name": "The Killer (2023) 4K CZ Dabing",
-        "planned_at": "2026-12-06T11:25:57.779507+00:00"
+        "planned_at": "2026-12-08T20:26:38.524013+00:00"
       },
       "source_repair_requested": {
         "source_id": "34270992",
@@ -313996,7 +314002,7 @@
       "last_plan": {
         "source_id": "31577113",
         "display_name": "Le Jaguar 1080p CZ Dabing",
-        "planned_at": "2026-11-26T14:01:20.236427+00:00"
+        "planned_at": "2026-12-08T20:26:37.385710+00:00"
       },
       "previous_target_id": "31417163",
       "prepared": {
@@ -314004,6 +314010,12 @@
         "size_bytes": 2315962985,
         "prepared_at": "2026-11-26T14:01:27.723001+00:00",
         "relay_source_id": "31577113"
+      },
+      "claim": {
+        "worker_id": "2eb61d0330ec4a5da103a66e645f3e69-shard-0",
+        "claimed_at": "2026-12-08T20:26:39.601169+00:00",
+        "lease_expires_at": "2026-12-09T02:26:39.601169+00:00",
+        "run_id": "48125739384"
       }
     },
     "32295": {
@@ -438015,5 +438027,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:26:31.578293+00:00"
+  "updated_at": "2026-12-08T20:26:40.441148+00:00"
 }
