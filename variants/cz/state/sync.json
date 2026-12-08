@@ -314742,6 +314742,14 @@
           "target_video_id": "31417822",
           "permanent": false,
           "attempted_at": "2026-11-26T14:58:38.568509+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34922365",
+          "target_video_id": "31417822",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-08T21:18:33.091128+00:00"
         }
       ],
       "last_plan": {
@@ -314749,19 +314757,7 @@
         "display_name": "Mike & Nick & Nick & Alice 4K CZ Dabing",
         "planned_at": "2026-12-08T21:18:22.093601+00:00"
       },
-      "previous_target_id": "31417822",
-      "prepared": {
-        "target_video_id": "31417822",
-        "size_bytes": 13019389793,
-        "prepared_at": "2026-11-26T14:33:12.746784+00:00",
-        "relay_source_id": "34922365"
-      },
-      "claim": {
-        "worker_id": "c9cde31564d446b2842823ac77e8cf16-shard-0",
-        "claimed_at": "2026-12-08T21:18:27.759746+00:00",
-        "lease_expires_at": "2026-12-09T03:18:27.759746+00:00",
-        "run_id": "48125739384"
-      }
+      "previous_target_id": "31417822"
     },
     "11750": {
       "attempts": [
@@ -438238,5 +438234,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:18:29.022442+00:00"
+  "updated_at": "2026-12-08T21:18:33.091149+00:00"
 }
