@@ -24859,14 +24859,6 @@
     "2646": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33551012",
-          "target_video_id": "31009004",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-08T20:49:28.973318+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "33551012",
           "target_video_id": "31009004",
@@ -24879,12 +24871,19 @@
           "target_video_id": "31009004",
           "permanent": false,
           "attempted_at": "2026-12-08T22:03:15.746480+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33551012",
+          "target_video_id": "31009004",
+          "permanent": false,
+          "attempted_at": "2026-12-08T22:36:37.128542+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33551012",
         "display_name": "The 33 720p CZ titulky",
-        "planned_at": "2026-12-08T22:35:46.132052+00:00"
+        "planned_at": "2026-12-08T22:36:32.342694+00:00"
       },
       "previous_target_id": "31009004",
       "prepared": {
@@ -101298,5 +101297,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T22:35:46.132065+00:00"
+  "updated_at": "2026-12-08T22:36:37.128559+00:00"
 }
