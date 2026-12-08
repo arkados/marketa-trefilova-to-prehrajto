@@ -3575,11 +3575,17 @@
       "last_plan": {
         "source_id": "31102322",
         "display_name": "A Beautiful Mind 1080p CZ Dabing",
-        "planned_at": "2026-12-06T10:54:15.162211+00:00"
+        "planned_at": "2026-12-08T19:22:19.762854+00:00"
       },
       "source_repair_requested": {
         "source_id": "31102322",
         "requested_at": "2026-12-06T10:54:17.620062+00:00"
+      },
+      "claim": {
+        "worker_id": "32fc86a6aecb4306a2862c354e4663b6-shard-0",
+        "claimed_at": "2026-12-08T19:22:20.196985+00:00",
+        "lease_expires_at": "2026-12-09T01:22:20.196985+00:00",
+        "run_id": "48125739384"
       }
     },
     "135": {
@@ -311424,6 +311430,14 @@
           "target_video_id": "31415043",
           "permanent": false,
           "attempted_at": "2026-11-26T12:37:22.703098+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34935218",
+          "target_video_id": "31415043",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-08T19:22:21.135448+00:00"
         }
       ],
       "last_plan": {
@@ -311431,19 +311445,7 @@
         "display_name": "In the Blink of an Eye 1080p CZ Dabing",
         "planned_at": "2026-12-08T19:22:00.829275+00:00"
       },
-      "previous_target_id": "31415043",
-      "prepared": {
-        "target_video_id": "31415043",
-        "size_bytes": 3623739764,
-        "prepared_at": "2026-11-26T12:33:08.187145+00:00",
-        "relay_source_id": "34935218"
-      },
-      "claim": {
-        "worker_id": "c81bab92c0df4f12acefb4a2e637fd23-shard-0",
-        "claimed_at": "2026-12-08T19:22:13.323342+00:00",
-        "lease_expires_at": "2026-12-09T01:22:13.323342+00:00",
-        "run_id": "48125739384"
-      }
+      "previous_target_id": "31415043"
     },
     "16398": {
       "attempts": []
@@ -311492,8 +311494,8 @@
       ],
       "last_plan": {
         "source_id": "30430336",
-        "display_name": "Rescue Me (1992) 1080p CZ Dabing",
-        "planned_at": "2026-11-26T12:34:15.012427+00:00"
+        "display_name": "Rescue Me 1080p CZ Dabing",
+        "planned_at": "2026-12-08T19:22:18.934916+00:00"
       },
       "previous_target_id": "31415092",
       "prepared": {
@@ -311501,6 +311503,12 @@
         "size_bytes": 2381126530,
         "prepared_at": "2026-11-26T12:34:20.110882+00:00",
         "relay_source_id": "30430336"
+      },
+      "claim": {
+        "worker_id": "728e3a69754b41978b2e8a9068040328-shard-0",
+        "claimed_at": "2026-12-08T19:22:20.619357+00:00",
+        "lease_expires_at": "2026-12-09T01:22:20.619357+00:00",
+        "run_id": "48125739384"
       }
     },
     "27899": {
@@ -424086,7 +424094,7 @@
       "last_plan": {
         "source_id": "34904417",
         "display_name": "102 Dalmatians 720p CZ Dabing",
-        "planned_at": "2026-12-08T19:22:09.565365+00:00"
+        "planned_at": "2026-12-08T19:22:19.369445+00:00"
       },
       "source_repair_requested": {
         "source_id": "34904417",
@@ -437573,5 +437581,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:22:13.323367+00:00"
+  "updated_at": "2026-12-08T19:22:21.135467+00:00"
 }
