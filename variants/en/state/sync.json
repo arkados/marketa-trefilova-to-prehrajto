@@ -10076,13 +10076,6 @@
           "source_id": "19346570",
           "target_video_id": "30715404",
           "permanent": false,
-          "attempted_at": "2026-12-08T16:50:41.648431+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "19346570",
-          "target_video_id": "30715404",
-          "permanent": false,
           "attempted_at": "2026-12-08T17:34:22.504218+00:00"
         },
         {
@@ -10091,12 +10084,20 @@
           "target_video_id": "30715404",
           "permanent": false,
           "attempted_at": "2026-12-08T18:14:10.438675+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "19346570",
+          "target_video_id": "30715404",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T19:02:20.359868+00:00"
         }
       ],
       "last_plan": {
         "source_id": "19346570",
         "display_name": "Erin Brockovich 1080p CZ titulky",
-        "planned_at": "2026-12-08T18:59:38.912358+00:00"
+        "planned_at": "2026-12-08T19:00:26.920628+00:00"
       },
       "previous_target_id": "30715404",
       "prepared": {
@@ -101275,5 +101276,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:00:22.066020+00:00"
+  "updated_at": "2026-12-08T19:02:20.359888+00:00"
 }
