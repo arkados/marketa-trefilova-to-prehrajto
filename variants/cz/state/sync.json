@@ -218654,7 +218654,7 @@
       "last_plan": {
         "source_id": "29500998",
         "display_name": "Gympl 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:32:51.176460+00:00"
+        "planned_at": "2026-12-08T20:32:59.110982+00:00"
       },
       "source_repair_requested": {
         "source_id": "29500998",
@@ -314388,6 +314388,14 @@
           "target_video_id": "31417521",
           "permanent": false,
           "attempted_at": "2026-11-26T14:24:36.375940+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30716691",
+          "target_video_id": "31417521",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T20:34:35.112347+00:00"
         }
       ],
       "last_plan": {
@@ -314401,12 +314409,6 @@
         "size_bytes": 7205981835,
         "prepared_at": "2026-11-26T14:17:04.047772+00:00",
         "relay_source_id": "30716691"
-      },
-      "claim": {
-        "worker_id": "1a246c0d609c420d8def497104242807-shard-0",
-        "claimed_at": "2026-12-08T20:32:42.929781+00:00",
-        "lease_expires_at": "2026-12-09T02:32:42.929781+00:00",
-        "run_id": "48125739384"
       }
     },
     "20548": {
@@ -314491,7 +314493,7 @@
       "last_plan": {
         "source_id": "25963081",
         "display_name": "Maigret 1080p CZ Dabing",
-        "planned_at": "2026-11-26T14:21:11.803062+00:00"
+        "planned_at": "2026-12-08T20:32:58.705973+00:00"
       },
       "previous_target_id": "31417602",
       "prepared": {
@@ -314499,6 +314501,12 @@
         "size_bytes": 3496556021,
         "prepared_at": "2026-11-26T14:21:17.231959+00:00",
         "relay_source_id": "25963081"
+      },
+      "claim": {
+        "worker_id": "e411b2a44bb040d99f78168e1af37b30-shard-0",
+        "claimed_at": "2026-12-08T20:32:59.617831+00:00",
+        "lease_expires_at": "2026-12-09T02:32:59.617831+00:00",
+        "run_id": "48125739384"
       }
     },
     "17720": {
@@ -438123,5 +438131,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:32:53.362741+00:00"
+  "updated_at": "2026-12-08T20:34:35.112365+00:00"
 }
