@@ -314797,6 +314797,13 @@
           "target_video_id": "31417925",
           "permanent": false,
           "attempted_at": "2026-11-26T14:42:15.218264+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "12093850",
+          "target_video_id": "31417925",
+          "permanent": false,
+          "attempted_at": "2026-12-08T21:16:20.503130+00:00"
         }
       ],
       "last_plan": {
@@ -314810,12 +314817,6 @@
         "size_bytes": 2613956803,
         "prepared_at": "2026-11-26T14:39:31.055430+00:00",
         "relay_source_id": "12093850"
-      },
-      "claim": {
-        "worker_id": "e3ae1d87d27847249a95344dc2935ef1-shard-0",
-        "claimed_at": "2026-12-08T21:16:09.283068+00:00",
-        "lease_expires_at": "2026-12-09T03:16:09.283068+00:00",
-        "run_id": "48125739384"
       }
     },
     "23695": {
@@ -314843,17 +314844,23 @@
           "attempted_at": "2026-11-26T14:44:00.222982+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33734096",
-        "display_name": "The Ice Harvest 1080p CZ Dabing",
-        "planned_at": "2026-12-08T21:16:10.165245+00:00"
-      },
       "previous_target_id": "31417959",
-      "prepared": {
+      "upload": {
         "target_video_id": "31417959",
+        "display_name": "The Ice Harvest 1080p CZ Dabing",
+        "source_id": "33734096",
+        "source_url": "https://sdilej.cz/33734096/ledova-sklizen-2005-akcni-krimi-komedie-usa-john-cusack-czdab-1080p.mkv",
+        "source_filename": "Ledová sklizeň (2005) akční-krimi-komedie USA John Cusack CZdab 1080p.mkv",
         "size_bytes": 1843554156,
-        "prepared_at": "2026-11-26T14:41:45.311893+00:00",
-        "relay_source_id": "33734096"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9768267273902893,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-ice-harvest-1080p-cz-dabing-mkv/ade59eaad01ce79a",
+        "uploaded_at": "2026-12-08T21:16:21.682794+00:00"
       }
     },
     "24388": {
@@ -438189,5 +438196,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:16:15.588925+00:00"
+  "updated_at": "2026-12-08T21:16:21.682820+00:00"
 }
