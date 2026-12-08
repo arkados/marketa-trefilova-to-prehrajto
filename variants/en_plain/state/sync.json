@@ -90353,7 +90353,13 @@
         "target_video_id": "31882448",
         "size_bytes": 405178709,
         "prepared_at": "2026-12-08T15:39:40.349256+00:00",
-        "relay_source_id": "34720490"
+        "relay_source_id": "34720490",
+        "transfer_receipt": {
+          "target_video_id": "31882448",
+          "size_bytes": 405178709,
+          "source_bytes_read": 405178709,
+          "http_status": 201
+        }
       }
     },
     "33545": {
@@ -90361,8 +90367,14 @@
       "last_plan": {
         "source_id": "34781071",
         "display_name": "Cropsey (2009).mp4",
-        "planned_at": "2026-12-08T15:40:58.311305+00:00",
+        "planned_at": "2026-12-08T15:41:51.374793+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "46772ef612b744e7824b5f8571dee33a-shard-0",
+        "claimed_at": "2026-12-08T15:41:51.498642+00:00",
+        "lease_expires_at": "2026-12-08T21:41:51.498642+00:00",
+        "run_id": "48068260984"
       }
     },
     "11604": {
@@ -122722,5 +122734,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T15:40:58.311316+00:00"
+  "updated_at": "2026-12-08T15:41:52.948501+00:00"
 }
