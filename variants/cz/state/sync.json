@@ -11377,13 +11377,6 @@
           "source_id": "30399075",
           "reason": "Source detail has no authenticated download link; source_id=30399075",
           "permanent": false,
-          "attempted_at": "2026-12-06T06:59:05.079581+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30399075",
-          "reason": "Source detail has no authenticated download link; source_id=30399075",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:19:07.413076+00:00"
         },
         {
@@ -11392,16 +11385,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30399075",
           "permanent": false,
           "attempted_at": "2026-12-06T10:56:55.664647+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30399075",
+          "reason": "Source detail has no authenticated download link; source_id=30399075",
+          "permanent": false,
+          "attempted_at": "2026-12-08T19:27:04.120637+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30399075",
         "display_name": "My Name Is Khan 720p CZ Dabing",
-        "planned_at": "2026-12-08T19:26:55.927201+00:00"
+        "planned_at": "2026-12-08T19:27:02.322021+00:00"
       },
       "source_repair_requested": {
         "source_id": "30399075",
-        "requested_at": "2026-12-06T10:56:55.664625+00:00"
+        "requested_at": "2026-12-08T19:27:04.120620+00:00"
       }
     },
     "24760": {
@@ -311806,6 +311806,12 @@
         "size_bytes": 4510821724,
         "prepared_at": "2026-11-26T12:48:09.301811+00:00",
         "relay_source_id": "34041119"
+      },
+      "claim": {
+        "worker_id": "389fedf8f1014bb3902bd6c84bd11229-shard-0",
+        "claimed_at": "2026-12-08T19:27:01.016543+00:00",
+        "lease_expires_at": "2026-12-09T01:27:01.016543+00:00",
+        "run_id": "48125739384"
       }
     },
     "18585": {
@@ -311907,7 +311913,7 @@
       "last_plan": {
         "source_id": "34660732",
         "display_name": "Batman: The Doom That Came to Gotham 1080p CZ Dabing",
-        "planned_at": "2026-11-26T12:52:47.670215+00:00"
+        "planned_at": "2026-12-08T19:27:01.929786+00:00"
       },
       "previous_target_id": "31415646",
       "prepared": {
@@ -437647,5 +437653,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:26:55.927215+00:00"
+  "updated_at": "2026-12-08T19:27:04.120642+00:00"
 }
