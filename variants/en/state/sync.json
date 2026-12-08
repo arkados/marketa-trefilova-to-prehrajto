@@ -8276,14 +8276,6 @@
     "523": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32388547",
-          "target_video_id": "30681595",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-08T18:56:42.903151+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32388547",
           "target_video_id": "30681595",
@@ -8296,6 +8288,14 @@
           "target_video_id": "30681595",
           "permanent": false,
           "attempted_at": "2026-12-08T20:03:35.487250+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32388547",
+          "target_video_id": "30681595",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T20:37:01.556911+00:00"
         }
       ],
       "last_plan": {
@@ -8309,12 +8309,6 @@
         "size_bytes": 18100000000,
         "prepared_at": "2026-11-01T00:33:09.657864+00:00",
         "relay_source_id": "32388547"
-      },
-      "claim": {
-        "worker_id": "f904a21d0b1f49ac8a6bdf6f1cbd2788-shard-0",
-        "claimed_at": "2026-12-08T20:35:08.231250+00:00",
-        "lease_expires_at": "2026-12-09T02:35:08.231250+00:00",
-        "run_id": "48125739384"
       }
     },
     "692": {
@@ -16598,7 +16592,7 @@
       "last_plan": {
         "source_id": "34220031",
         "display_name": "Chocolat (2000) 1080p CZ titulky",
-        "planned_at": "2026-12-08T20:35:17.673962+00:00"
+        "planned_at": "2026-12-08T20:35:24.971992+00:00"
       },
       "previous_target_id": "30859204",
       "prepared": {
@@ -16606,6 +16600,12 @@
         "size_bytes": 11800000000,
         "prepared_at": "2026-11-06T12:37:47.237046+00:00",
         "relay_source_id": "34220031"
+      },
+      "claim": {
+        "worker_id": "7a71330dabcc41e7ae0c761f861732fc-shard-0",
+        "claimed_at": "2026-12-08T20:35:25.172335+00:00",
+        "lease_expires_at": "2026-12-09T02:35:25.172335+00:00",
+        "run_id": "48125739384"
       }
     },
     "1744": {
@@ -101311,5 +101311,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:35:17.673975+00:00"
+  "updated_at": "2026-12-08T20:37:01.556930+00:00"
 }
