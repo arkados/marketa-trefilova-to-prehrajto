@@ -3984,13 +3984,6 @@
           "source_id": "34040749",
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
-          "attempted_at": "2026-12-06T06:56:06.926571+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040749",
-          "reason": "Source detail has no authenticated download link; source_id=34040749",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:15:50.599874+00:00"
         },
         {
@@ -3999,16 +3992,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
           "attempted_at": "2026-12-06T10:54:57.723278+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040749",
+          "reason": "Source detail has no authenticated download link; source_id=34040749",
+          "permanent": false,
+          "attempted_at": "2026-12-08T19:22:39.250143+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34040749",
         "display_name": "Citizen Kane 720p CZ Dabing",
-        "planned_at": "2026-12-06T10:54:52.573829+00:00"
+        "planned_at": "2026-12-08T19:22:37.725099+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040749",
-        "requested_at": "2026-12-06T10:54:57.723256+00:00"
+        "requested_at": "2026-12-08T19:22:39.250125+00:00"
       }
     },
     "169": {
@@ -311518,7 +311518,7 @@
       "last_plan": {
         "source_id": "30760470",
         "display_name": "Home Run 1080p CZ Dabing",
-        "planned_at": "2026-11-26T12:35:32.625484+00:00"
+        "planned_at": "2026-12-08T19:22:36.564793+00:00"
       },
       "previous_target_id": "31415132",
       "prepared": {
@@ -311526,6 +311526,12 @@
         "size_bytes": 3165551108,
         "prepared_at": "2026-11-26T12:35:37.999673+00:00",
         "relay_source_id": "30760470"
+      },
+      "claim": {
+        "worker_id": "c793e6f379cc406b8e0bfdb7902c086f-shard-0",
+        "claimed_at": "2026-12-08T19:22:38.883516+00:00",
+        "lease_expires_at": "2026-12-09T01:22:38.883516+00:00",
+        "run_id": "48125739384"
       }
     },
     "15259": {
@@ -424088,11 +424094,17 @@
       "last_plan": {
         "source_id": "34904417",
         "display_name": "102 Dalmatians 720p CZ Dabing",
-        "planned_at": "2026-12-08T19:22:19.369445+00:00"
+        "planned_at": "2026-12-08T19:22:36.961477+00:00"
       },
       "source_repair_requested": {
         "source_id": "34904417",
         "requested_at": "2026-12-06T10:53:30.994012+00:00"
+      },
+      "claim": {
+        "worker_id": "0a7cd622a4fc409790267e79d2e27582-shard-0",
+        "claimed_at": "2026-12-08T19:22:38.497933+00:00",
+        "lease_expires_at": "2026-12-09T01:22:38.497933+00:00",
+        "run_id": "48125739384"
       }
     },
     "16416": {
@@ -428801,7 +428813,7 @@
       "last_plan": {
         "source_id": "33823865",
         "display_name": "The Twilight Saga: New Moon 4K CZ Dabing",
-        "planned_at": "2026-12-06T10:54:29.045111+00:00"
+        "planned_at": "2026-12-08T19:22:37.343300+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823865",
@@ -437575,5 +437587,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:22:30.141113+00:00"
+  "updated_at": "2026-12-08T19:22:39.250148+00:00"
 }
