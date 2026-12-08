@@ -311054,7 +311054,7 @@
       "last_plan": {
         "source_id": "27045408",
         "display_name": "All I Want for Christmas Is You (Mariah Carey's All I Want for Christmas Is You) 720p CZ Dabing",
-        "planned_at": "2026-11-26T12:18:37.547808+00:00"
+        "planned_at": "2026-12-08T19:19:15.941818+00:00"
       },
       "previous_target_id": "31414491",
       "prepared": {
@@ -311062,6 +311062,12 @@
         "size_bytes": 3412033259,
         "prepared_at": "2026-11-26T12:18:42.523939+00:00",
         "relay_source_id": "27045408"
+      },
+      "claim": {
+        "worker_id": "6ee541d717c6411c8f20bd327aa0d66c-shard-0",
+        "claimed_at": "2026-12-08T19:19:17.563825+00:00",
+        "lease_expires_at": "2026-12-09T01:19:17.563825+00:00",
+        "run_id": "48125739384"
       }
     },
     "34956": {
@@ -311095,6 +311101,13 @@
           "target_video_id": "31414622",
           "permanent": false,
           "attempted_at": "2026-11-26T12:21:49.167722+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "6596497",
+          "target_video_id": "31414622",
+          "permanent": false,
+          "attempted_at": "2026-12-08T19:19:17.961753+00:00"
         }
       ],
       "last_plan": {
@@ -311108,12 +311121,6 @@
         "size_bytes": 846745290,
         "prepared_at": "2026-11-26T12:20:51.926462+00:00",
         "relay_source_id": "6596497"
-      },
-      "claim": {
-        "worker_id": "8060e2c355ea4151b46a98546f41fb2a-shard-0",
-        "claimed_at": "2026-12-08T19:19:10.089898+00:00",
-        "lease_expires_at": "2026-12-09T01:19:10.089898+00:00",
-        "run_id": "48125739384"
       }
     },
     "19496": {
@@ -416615,13 +416622,6 @@
           "source_id": "34943644",
           "reason": "Source detail has no authenticated download link; source_id=34943644",
           "permanent": false,
-          "attempted_at": "2026-12-06T06:53:58.901304+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34943644",
-          "reason": "Source detail has no authenticated download link; source_id=34943644",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:11:45.325130+00:00"
         },
         {
@@ -416630,16 +416630,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34943644",
           "permanent": false,
           "attempted_at": "2026-12-06T10:51:08.066489+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34943644",
+          "reason": "Source detail has no authenticated download link; source_id=34943644",
+          "permanent": false,
+          "attempted_at": "2026-12-08T19:19:18.339165+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34943644",
         "display_name": "8mm 2 720p CZ Dabing",
-        "planned_at": "2026-12-08T19:19:04.723751+00:00"
+        "planned_at": "2026-12-08T19:19:16.370176+00:00"
       },
       "source_repair_requested": {
         "source_id": "34943644",
-        "requested_at": "2026-12-06T10:51:08.066468+00:00"
+        "requested_at": "2026-12-08T19:19:18.339147+00:00"
       }
     },
     "13656": {
@@ -417539,7 +417546,7 @@
       "last_plan": {
         "source_id": "33849152",
         "display_name": "Labor Pains 720p CZ Dabing",
-        "planned_at": "2026-12-06T10:51:16.837430+00:00"
+        "planned_at": "2026-12-08T19:19:16.782420+00:00"
       },
       "source_repair_requested": {
         "source_id": "33849152",
@@ -437498,5 +437505,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:19:10.089924+00:00"
+  "updated_at": "2026-12-08T19:19:18.339171+00:00"
 }
