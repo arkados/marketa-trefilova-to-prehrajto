@@ -123653,6 +123653,12 @@
       "source_repair_requested": {
         "source_id": "27019498",
         "requested_at": "2026-12-06T11:16:49.747730+00:00"
+      },
+      "claim": {
+        "worker_id": "f6f4e5f1b3614d8e9540536c368dcd16-shard-0",
+        "claimed_at": "2026-12-08T20:16:03.516419+00:00",
+        "lease_expires_at": "2026-12-09T02:16:03.516419+00:00",
+        "run_id": "48125739384"
       }
     },
     "2974": {
@@ -312582,17 +312588,23 @@
           "attempted_at": "2026-11-26T13:15:26.060134+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "18912510",
-        "display_name": "The Nest (2020) SD CZ Dabing",
-        "planned_at": "2026-12-08T20:15:58.079309+00:00"
-      },
       "previous_target_id": "31416090",
-      "prepared": {
+      "upload": {
         "target_video_id": "31416090",
+        "display_name": "The Nest (2020) SD CZ Dabing",
+        "source_id": "18912510",
+        "source_url": "https://sdilej.cz/18912510/klicka-the.nest.2020.480p.bluray.cz.dabing.mkv",
+        "source_filename": "Klícka - The.Nest.2020.480p.BluRay.CZ.dabing.mkv",
         "size_bytes": 1296386879,
-        "prepared_at": "2026-11-26T13:14:13.116340+00:00",
-        "relay_source_id": "18912510"
+        "width": 720,
+        "height": 392,
+        "audio_language": "cs",
+        "language_probability": 0.9568172097206116,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-nest-2020-sd-cz-dabing-mkv/a903d7978f1047c8",
+        "uploaded_at": "2026-12-08T20:16:04.451493+00:00"
       }
     },
     "32657": {
@@ -312614,7 +312626,7 @@
       "last_plan": {
         "source_id": "16077971",
         "display_name": "One Missed Call (2003) SD CZ Dabing",
-        "planned_at": "2026-11-26T13:15:16.870864+00:00"
+        "planned_at": "2026-12-08T20:16:04.035812+00:00"
       },
       "previous_target_id": "31416116",
       "prepared": {
@@ -437777,5 +437789,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:15:58.873686+00:00"
+  "updated_at": "2026-12-08T20:16:04.451512+00:00"
 }
