@@ -133022,13 +133022,6 @@
           "source_id": "28050708",
           "reason": "Source detail has no authenticated download link; source_id=28050708",
           "permanent": false,
-          "attempted_at": "2026-12-06T07:58:33.611277+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "28050708",
-          "reason": "Source detail has no authenticated download link; source_id=28050708",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:41:02.240341+00:00"
         },
         {
@@ -133037,6 +133030,13 @@
           "reason": "Source detail has no authenticated download link; source_id=28050708",
           "permanent": false,
           "attempted_at": "2026-12-06T11:20:34.551399+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28050708",
+          "reason": "Source detail has no authenticated download link; source_id=28050708",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:21:33.789947+00:00"
         }
       ],
       "last_plan": {
@@ -133046,7 +133046,7 @@
       },
       "source_repair_requested": {
         "source_id": "28050708",
-        "requested_at": "2026-12-06T11:20:34.551376+00:00"
+        "requested_at": "2026-12-08T20:21:33.789927+00:00"
       }
     },
     "30007": {
@@ -313312,6 +313312,12 @@
         "size_bytes": 5125867860,
         "prepared_at": "2026-11-26T13:37:00.094701+00:00",
         "relay_source_id": "29073778"
+      },
+      "claim": {
+        "worker_id": "10eb34f27c79483bb8d8e5156ba9819d-shard-0",
+        "claimed_at": "2026-12-08T20:21:32.852631+00:00",
+        "lease_expires_at": "2026-12-09T02:21:32.852631+00:00",
+        "run_id": "48125739384"
       }
     },
     "35212": {
@@ -313330,7 +313336,7 @@
       "last_plan": {
         "source_id": "32962551",
         "display_name": "Love and a .45 1080p CZ Dabing",
-        "planned_at": "2026-11-26T13:40:23.315852+00:00"
+        "planned_at": "2026-12-08T20:21:33.392176+00:00"
       },
       "previous_target_id": "31416647",
       "prepared": {
@@ -437908,5 +437914,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:21:22.831857+00:00"
+  "updated_at": "2026-12-08T20:21:33.789955+00:00"
 }
