@@ -313546,6 +313546,14 @@
           "target_video_id": "31416877",
           "permanent": false,
           "attempted_at": "2026-11-26T13:51:16.728394+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29303478",
+          "target_video_id": "31416877",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:23:42.452085+00:00"
         }
       ],
       "last_plan": {
@@ -313553,19 +313561,7 @@
         "display_name": "Ladybug & Cat Noir: The Movie (Miraculous - le film) 1080p CZ Dabing",
         "planned_at": "2026-12-08T20:23:15.628429+00:00"
       },
-      "previous_target_id": "31416877",
-      "prepared": {
-        "target_video_id": "31416877",
-        "size_bytes": 2521420224,
-        "prepared_at": "2026-11-26T13:49:09.335258+00:00",
-        "relay_source_id": "29303478"
-      },
-      "claim": {
-        "worker_id": "deb13ca723384d51b2a0d46d564e4f72-shard-0",
-        "claimed_at": "2026-12-08T20:23:22.489994+00:00",
-        "lease_expires_at": "2026-12-09T02:23:22.489994+00:00",
-        "run_id": "48125739384"
-      }
+      "previous_target_id": "31416877"
     },
     "11866": {
       "attempts": [
@@ -437953,5 +437949,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:23:38.148950+00:00"
+  "updated_at": "2026-12-08T20:23:42.452107+00:00"
 }
