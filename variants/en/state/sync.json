@@ -22242,13 +22242,6 @@
     "21341": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "13368212",
-          "target_video_id": "30984580",
-          "permanent": false,
-          "attempted_at": "2026-12-08T19:07:24.701801+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "13368212",
@@ -22262,6 +22255,14 @@
           "target_video_id": "30984580",
           "permanent": false,
           "attempted_at": "2026-12-08T20:06:53.116341+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "13368212",
+          "target_video_id": "30984580",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T20:47:16.498697+00:00"
         }
       ],
       "last_plan": {
@@ -22275,12 +22276,6 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-10T16:54:02.689081+00:00",
         "relay_source_id": "13368212"
-      },
-      "claim": {
-        "worker_id": "4a925804e66a4d9092ebf54d2ba57edd-shard-0",
-        "claimed_at": "2026-12-08T20:45:22.911626+00:00",
-        "lease_expires_at": "2026-12-09T02:45:22.911626+00:00",
-        "run_id": "48125739384"
       }
     },
     "2294": {
@@ -22805,7 +22800,7 @@
       "last_plan": {
         "source_id": "34014919",
         "display_name": "Skyking (#SKYKING) 1080p CZ titulky",
-        "planned_at": "2026-12-08T20:46:40.557079+00:00"
+        "planned_at": "2026-12-08T20:46:53.978899+00:00"
       },
       "previous_target_id": "30987918",
       "prepared": {
@@ -22813,6 +22808,12 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-11T06:46:10.895941+00:00",
         "relay_source_id": "34014919"
+      },
+      "claim": {
+        "worker_id": "214541bea54e43e6aafe1db25e4f34c4-shard-0",
+        "claimed_at": "2026-12-08T20:46:54.176116+00:00",
+        "lease_expires_at": "2026-12-09T02:46:54.176116+00:00",
+        "run_id": "48125739384"
       }
     },
     "14755": {
@@ -101318,5 +101319,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:46:40.557090+00:00"
+  "updated_at": "2026-12-08T20:47:16.498716+00:00"
 }
