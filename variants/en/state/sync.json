@@ -8277,13 +8277,6 @@
           "source_id": "32388547",
           "target_video_id": "30681595",
           "permanent": false,
-          "attempted_at": "2026-12-08T16:47:52.666697+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32388547",
-          "target_video_id": "30681595",
-          "permanent": false,
           "attempted_at": "2026-12-08T17:30:30.992498+00:00"
         },
         {
@@ -8292,6 +8285,14 @@
           "target_video_id": "30681595",
           "permanent": false,
           "attempted_at": "2026-12-08T18:07:53.896710+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32388547",
+          "target_video_id": "30681595",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T18:56:42.903151+00:00"
         }
       ],
       "last_plan": {
@@ -8305,12 +8306,6 @@
         "size_bytes": 18100000000,
         "prepared_at": "2026-11-01T00:33:09.657864+00:00",
         "relay_source_id": "32388547"
-      },
-      "claim": {
-        "worker_id": "6af78d83d49a484990b02ae389a91c23-shard-0",
-        "claimed_at": "2026-12-08T18:54:43.123308+00:00",
-        "lease_expires_at": "2026-12-09T00:54:43.123308+00:00",
-        "run_id": "48125739384"
       }
     },
     "692": {
@@ -22661,7 +22656,7 @@
       "last_plan": {
         "source_id": "27648883",
         "display_name": "The Most Dangerous Game 1080p CZ titulky",
-        "planned_at": "2026-12-08T18:54:56.830428+00:00"
+        "planned_at": "2026-12-08T18:56:30.507514+00:00"
       },
       "previous_target_id": "30987757",
       "prepared": {
@@ -22669,6 +22664,12 @@
         "size_bytes": 4800000000,
         "prepared_at": "2026-11-11T05:56:20.471775+00:00",
         "relay_source_id": "27648883"
+      },
+      "claim": {
+        "worker_id": "0116b9a6cfee4898a7e0d8bd662e6c6a-shard-0",
+        "claimed_at": "2026-12-08T18:56:30.713810+00:00",
+        "lease_expires_at": "2026-12-09T00:56:30.713810+00:00",
+        "run_id": "48125739384"
       }
     },
     "2378": {
@@ -101277,5 +101278,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T18:54:56.830441+00:00"
+  "updated_at": "2026-12-08T18:56:42.903170+00:00"
 }
