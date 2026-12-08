@@ -22715,14 +22715,6 @@
     "18118": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32154189",
-          "target_video_id": "30987911",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-08T21:00:41.284047+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32154189",
           "target_video_id": "30987911",
@@ -22735,12 +22727,19 @@
           "target_video_id": "30987911",
           "permanent": false,
           "attempted_at": "2026-12-08T22:17:09.117233+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32154189",
+          "target_video_id": "30987911",
+          "permanent": false,
+          "attempted_at": "2026-12-08T22:53:55.801256+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32154189",
         "display_name": "Ferry 720p CZ titulky",
-        "planned_at": "2026-12-08T22:53:11.708503+00:00"
+        "planned_at": "2026-12-08T22:53:51.389150+00:00"
       },
       "previous_target_id": "30987911",
       "prepared": {
@@ -101284,5 +101283,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T22:53:11.708518+00:00"
+  "updated_at": "2026-12-08T22:53:55.801274+00:00"
 }
