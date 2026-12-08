@@ -12295,13 +12295,6 @@
     "10956": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "7674339",
-          "target_video_id": "30763383",
-          "permanent": false,
-          "attempted_at": "2026-12-08T17:53:30.433682+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "7674339",
@@ -12315,6 +12308,14 @@
           "target_video_id": "30763383",
           "permanent": false,
           "attempted_at": "2026-12-08T19:11:45.411083+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "7674339",
+          "target_video_id": "30763383",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T19:58:35.914979+00:00"
         }
       ],
       "last_plan": {
@@ -12328,12 +12329,6 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-03T14:13:54.051993+00:00",
         "relay_source_id": "7674339"
-      },
-      "claim": {
-        "worker_id": "74cd2c44102a4de7b72264ce6064503c-shard-0",
-        "claimed_at": "2026-12-08T19:56:43.500994+00:00",
-        "lease_expires_at": "2026-12-09T01:56:43.500994+00:00",
-        "run_id": "48125739384"
       }
     },
     "11203": {
@@ -22153,7 +22148,7 @@
       "last_plan": {
         "source_id": "28930526",
         "display_name": "Arthur the King 1080p CZ titulky",
-        "planned_at": "2026-12-08T19:57:34.061790+00:00"
+        "planned_at": "2026-12-08T19:58:23.059033+00:00"
       },
       "previous_target_id": "30984204",
       "prepared": {
@@ -22161,6 +22156,12 @@
         "size_bytes": 6100000000,
         "prepared_at": "2026-11-10T15:46:16.176627+00:00",
         "relay_source_id": "28930526"
+      },
+      "claim": {
+        "worker_id": "13991ee610544aa59abd6979c8882462-shard-0",
+        "claimed_at": "2026-12-08T19:58:23.158621+00:00",
+        "lease_expires_at": "2026-12-09T01:58:23.158621+00:00",
+        "run_id": "48125739384"
       }
     },
     "19061": {
@@ -101306,5 +101307,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:57:34.061803+00:00"
+  "updated_at": "2026-12-08T19:58:35.914997+00:00"
 }
