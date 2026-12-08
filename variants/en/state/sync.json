@@ -10077,13 +10077,6 @@
     "958": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "19346570",
-          "target_video_id": "30715404",
-          "permanent": false,
-          "attempted_at": "2026-12-08T20:04:38.657471+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "19346570",
@@ -10097,6 +10090,14 @@
           "target_video_id": "30715404",
           "permanent": false,
           "attempted_at": "2026-12-08T21:05:35.086402+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "19346570",
+          "target_video_id": "30715404",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T21:49:20.176335+00:00"
         }
       ],
       "last_plan": {
@@ -10110,12 +10111,6 @@
         "size_bytes": 6200000000,
         "prepared_at": "2026-11-02T03:41:03.364348+00:00",
         "relay_source_id": "19346570"
-      },
-      "claim": {
-        "worker_id": "9bee8e30f8e8458692067caacc4bf250-shard-0",
-        "claimed_at": "2026-12-08T21:47:27.718923+00:00",
-        "lease_expires_at": "2026-12-09T03:47:27.718923+00:00",
-        "run_id": "48125739384"
       }
     },
     "944": {
@@ -22496,7 +22491,7 @@
       "last_plan": {
         "source_id": "34285530",
         "display_name": "Truth & Treason 4K CZ titulky",
-        "planned_at": "2026-12-08T21:47:28.434122+00:00"
+        "planned_at": "2026-12-08T21:48:34.804216+00:00"
       },
       "previous_target_id": "30986247",
       "prepared": {
@@ -22504,6 +22499,12 @@
         "size_bytes": 5800000000,
         "prepared_at": "2026-11-10T23:43:36.905558+00:00",
         "relay_source_id": "34285530"
+      },
+      "claim": {
+        "worker_id": "a2e7e3c5d6f04071b380f9630945d5aa-shard-0",
+        "claimed_at": "2026-12-08T21:48:35.013195+00:00",
+        "lease_expires_at": "2026-12-09T03:48:35.013195+00:00",
+        "run_id": "48125739384"
       }
     },
     "18655": {
@@ -101310,5 +101311,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:47:28.434135+00:00"
+  "updated_at": "2026-12-08T21:49:20.176352+00:00"
 }
