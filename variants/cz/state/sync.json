@@ -166020,13 +166020,6 @@
           "source_id": "34903787",
           "reason": "Source detail has no authenticated download link; source_id=34903787",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:01:36.180995+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34903787",
-          "reason": "Source detail has no authenticated download link; source_id=34903787",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:44:46.900532+00:00"
         },
         {
@@ -166035,16 +166028,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34903787",
           "permanent": false,
           "attempted_at": "2026-12-06T11:23:38.277769+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34903787",
+          "reason": "Source detail has no authenticated download link; source_id=34903787",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:25:26.240527+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34903787",
         "display_name": "Zázračný nos 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:25:09.916302+00:00"
+        "planned_at": "2026-12-08T20:25:23.571654+00:00"
       },
       "source_repair_requested": {
         "source_id": "34903787",
-        "requested_at": "2026-12-06T11:23:38.277746+00:00"
+        "requested_at": "2026-12-08T20:25:26.240512+00:00"
       }
     },
     "21195": {
@@ -171920,11 +171920,17 @@
       "last_plan": {
         "source_id": "33903301",
         "display_name": "The Heart Is a Muscle 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:23:43.547297+00:00"
+        "planned_at": "2026-12-08T20:25:23.954223+00:00"
       },
       "source_repair_requested": {
         "source_id": "33903301",
         "requested_at": "2026-12-06T11:23:51.304069+00:00"
+      },
+      "claim": {
+        "worker_id": "60c931058e7545df8f95a3394f519c7d-shard-0",
+        "claimed_at": "2026-12-08T20:25:25.806836+00:00",
+        "lease_expires_at": "2026-12-09T02:25:25.806836+00:00",
+        "run_id": "48125739384"
       }
     },
     "3252": {
@@ -177714,7 +177720,7 @@
       "last_plan": {
         "source_id": "33806769",
         "display_name": "The Country I Come From 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:23:55.611337+00:00"
+        "planned_at": "2026-12-08T20:25:24.338497+00:00"
       },
       "source_repair_requested": {
         "source_id": "33806769",
@@ -313786,7 +313792,7 @@
       "last_plan": {
         "source_id": "29300113",
         "display_name": "The Cursed 1080p CZ Dabing",
-        "planned_at": "2026-11-26T13:56:47.766084+00:00"
+        "planned_at": "2026-12-08T20:25:23.168882+00:00"
       },
       "previous_target_id": "31417053",
       "prepared": {
@@ -313794,6 +313800,12 @@
         "size_bytes": 2200165351,
         "prepared_at": "2026-11-26T13:56:52.479490+00:00",
         "relay_source_id": "29300113"
+      },
+      "claim": {
+        "worker_id": "10dec1b53562450d86f8e7a1314a3e8e-shard-0",
+        "claimed_at": "2026-12-08T20:25:25.432634+00:00",
+        "lease_expires_at": "2026-12-09T02:25:25.432634+00:00",
+        "run_id": "48125739384"
       }
     },
     "5469": {
@@ -437991,5 +438003,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:25:19.000926+00:00"
+  "updated_at": "2026-12-08T20:25:26.240532+00:00"
 }
