@@ -123835,6 +123835,12 @@
       "source_repair_requested": {
         "source_id": "31634477",
         "requested_at": "2026-12-06T11:17:09.053062+00:00"
+      },
+      "claim": {
+        "worker_id": "f618d4e9f74c48899e472d75a4044601-shard-0",
+        "claimed_at": "2026-12-08T20:16:28.593217+00:00",
+        "lease_expires_at": "2026-12-09T02:16:28.593217+00:00",
+        "run_id": "48125739384"
       }
     },
     "3102": {
@@ -312556,17 +312562,23 @@
           "attempted_at": "2026-11-26T13:17:01.106595+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30780201",
-        "display_name": "A Town Called Bastard 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:16:23.732568+00:00"
-      },
       "previous_target_id": "31416072",
-      "prepared": {
+      "upload": {
         "target_video_id": "31416072",
+        "display_name": "A Town Called Bastard 1080p CZ Dabing",
+        "source_id": "30780201",
+        "source_url": "https://sdilej.cz/30780201/mesto-bastardu-hraji-telly-savalas-robert-shaw-1971-cz-dab-leg.mkv",
+        "source_filename": "Město bastardů - (Hrají Telly Savalas, Robert Shaw)(1971) CZ dab Leg.mkv",
         "size_bytes": 4360948240,
-        "prepared_at": "2026-11-26T13:13:05.466932+00:00",
-        "relay_source_id": "30780201"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9946855306625366,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/a-town-called-bastard-1080p-cz-dabing-mkv/2f9b5f545665f425",
+        "uploaded_at": "2026-12-08T20:16:29.915661+00:00"
       }
     },
     "6254": {
@@ -312672,7 +312684,7 @@
       "last_plan": {
         "source_id": "5975172",
         "display_name": "My Sassy Girl (2008) SD CZ Dabing",
-        "planned_at": "2026-11-26T13:16:31.123667+00:00"
+        "planned_at": "2026-12-08T20:16:29.526904+00:00"
       },
       "previous_target_id": "31416134",
       "prepared": {
@@ -437789,5 +437801,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:16:24.515056+00:00"
+  "updated_at": "2026-12-08T20:16:29.915677+00:00"
 }
