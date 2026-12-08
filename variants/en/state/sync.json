@@ -22845,13 +22845,6 @@
           "source_id": "9657833",
           "target_video_id": "30988255",
           "permanent": false,
-          "attempted_at": "2026-12-08T17:46:41.534022+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "9657833",
-          "target_video_id": "30988255",
-          "permanent": false,
           "attempted_at": "2026-12-08T18:34:04.358406+00:00"
         },
         {
@@ -22860,6 +22853,14 @@
           "target_video_id": "30988255",
           "permanent": false,
           "attempted_at": "2026-12-08T19:10:04.883744+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "9657833",
+          "target_video_id": "30988255",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T19:48:16.077005+00:00"
         }
       ],
       "last_plan": {
@@ -22873,12 +22874,6 @@
         "size_bytes": 1300000000,
         "prepared_at": "2026-11-11T07:59:47.278610+00:00",
         "relay_source_id": "9657833"
-      },
-      "claim": {
-        "worker_id": "ee60b651ebbf481a9801673f403dd2dd-shard-0",
-        "claimed_at": "2026-12-08T19:46:23.090278+00:00",
-        "lease_expires_at": "2026-12-09T01:46:23.090278+00:00",
-        "run_id": "48125739384"
       }
     },
     "2220": {
@@ -22908,7 +22903,7 @@
       "last_plan": {
         "source_id": "26365359",
         "display_name": "The Night of the 12th (La Nuit du 12) 1080p CZ titulky",
-        "planned_at": "2026-12-08T19:47:16.769006+00:00"
+        "planned_at": "2026-12-08T19:47:29.662790+00:00"
       },
       "previous_target_id": "30988430",
       "prepared": {
@@ -22916,6 +22911,12 @@
         "size_bytes": 13500000000,
         "prepared_at": "2026-11-11T08:26:55.170536+00:00",
         "relay_source_id": "26365359"
+      },
+      "claim": {
+        "worker_id": "1cd9354bd91f43f2b223d99415f33e40-shard-0",
+        "claimed_at": "2026-12-08T19:47:29.858233+00:00",
+        "lease_expires_at": "2026-12-09T01:47:29.858233+00:00",
+        "run_id": "48125739384"
       }
     },
     "27052": {
@@ -101303,5 +101304,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:47:16.769019+00:00"
+  "updated_at": "2026-12-08T19:48:16.077023+00:00"
 }
