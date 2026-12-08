@@ -10821,13 +10821,6 @@
     "33397": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "33222569",
-          "target_video_id": "30735890",
-          "permanent": false,
-          "attempted_at": "2026-12-08T19:10:20.121141+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33222569",
@@ -10841,6 +10834,14 @@
           "target_video_id": "30735890",
           "permanent": false,
           "attempted_at": "2026-12-08T20:09:50.563139+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33222569",
+          "target_video_id": "30735890",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T20:55:33.848512+00:00"
         }
       ],
       "last_plan": {
@@ -10854,12 +10855,6 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-02T16:05:44.247867+00:00",
         "relay_source_id": "33222569"
-      },
-      "claim": {
-        "worker_id": "5c1d38a126cd40348385943f51ace6f9-shard-0",
-        "claimed_at": "2026-12-08T20:53:40.607303+00:00",
-        "lease_expires_at": "2026-12-09T02:53:40.607303+00:00",
-        "run_id": "48125739384"
       }
     },
     "32466": {
@@ -11408,7 +11403,7 @@
       "last_plan": {
         "source_id": "13881903",
         "display_name": "Volhynia (Wołyń) 720p CZ titulky",
-        "planned_at": "2026-12-08T20:54:01.533935+00:00"
+        "planned_at": "2026-12-08T20:54:07.913914+00:00"
       },
       "previous_target_id": "30745166",
       "prepared": {
@@ -11416,6 +11411,12 @@
         "size_bytes": 3900000000,
         "prepared_at": "2026-11-02T23:48:48.234894+00:00",
         "relay_source_id": "13881903"
+      },
+      "claim": {
+        "worker_id": "2e1ec34012084f42add7cc5e199262db-shard-0",
+        "claimed_at": "2026-12-08T20:54:08.114063+00:00",
+        "lease_expires_at": "2026-12-09T02:54:08.114063+00:00",
+        "run_id": "48125739384"
       }
     },
     "938": {
@@ -101328,5 +101329,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:54:01.533947+00:00"
+  "updated_at": "2026-12-08T20:55:33.848530+00:00"
 }
