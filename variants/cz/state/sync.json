@@ -161866,13 +161866,6 @@
           "source_id": "32756165",
           "reason": "Source detail has no authenticated download link; source_id=32756165",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:00:55.002286+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32756165",
-          "reason": "Source detail has no authenticated download link; source_id=32756165",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:44:03.047672+00:00"
         },
         {
@@ -161881,16 +161874,23 @@
           "reason": "Source detail has no authenticated download link; source_id=32756165",
           "permanent": false,
           "attempted_at": "2026-12-06T11:23:10.031093+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32756165",
+          "reason": "Source detail has no authenticated download link; source_id=32756165",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:25:11.779072+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32756165",
         "display_name": "Healing Waters (O liečivej vode) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:24:54.741097+00:00"
+        "planned_at": "2026-12-08T20:25:09.151941+00:00"
       },
       "source_repair_requested": {
         "source_id": "32756165",
-        "requested_at": "2026-12-06T11:23:10.031071+00:00"
+        "requested_at": "2026-12-08T20:25:11.779055+00:00"
       }
     },
     "12118": {
@@ -164782,11 +164782,17 @@
       "last_plan": {
         "source_id": "29487771",
         "display_name": "Krakonoš's secret (Krakonošovo tajemství) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:23:20.224601+00:00"
+        "planned_at": "2026-12-08T20:25:09.538227+00:00"
       },
       "source_repair_requested": {
         "source_id": "29487771",
         "requested_at": "2026-12-06T11:23:22.206848+00:00"
+      },
+      "claim": {
+        "worker_id": "6bc306cb3c44469c9610bbf2ed54b73a-shard-0",
+        "claimed_at": "2026-12-08T20:25:11.402010+00:00",
+        "lease_expires_at": "2026-12-09T02:25:11.402010+00:00",
+        "run_id": "48125739384"
       }
     },
     "12987": {
@@ -166040,7 +166046,7 @@
       "last_plan": {
         "source_id": "34903787",
         "display_name": "Zázračný nos 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:23:32.504559+00:00"
+        "planned_at": "2026-12-08T20:25:09.916302+00:00"
       },
       "source_repair_requested": {
         "source_id": "34903787",
@@ -313751,7 +313757,7 @@
       "last_plan": {
         "source_id": "26856948",
         "display_name": "Ricochet 720p CZ Dabing",
-        "planned_at": "2026-11-26T13:56:02.088233+00:00"
+        "planned_at": "2026-12-08T20:25:08.742063+00:00"
       },
       "previous_target_id": "31417030",
       "prepared": {
@@ -313759,6 +313765,12 @@
         "size_bytes": 2924738725,
         "prepared_at": "2026-11-26T13:56:07.169852+00:00",
         "relay_source_id": "26856948"
+      },
+      "claim": {
+        "worker_id": "918a7e1a93cd48e0b797f356dbd38c0e-shard-0",
+        "claimed_at": "2026-12-08T20:25:10.993043+00:00",
+        "lease_expires_at": "2026-12-09T02:25:10.993043+00:00",
+        "run_id": "48125739384"
       }
     },
     "28787": {
@@ -437985,5 +437997,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:25:03.036186+00:00"
+  "updated_at": "2026-12-08T20:25:11.779079+00:00"
 }
