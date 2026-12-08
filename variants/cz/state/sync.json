@@ -48693,13 +48693,6 @@
           "source_id": "33771966",
           "reason": "Source detail has no authenticated download link; source_id=33771966",
           "permanent": false,
-          "attempted_at": "2026-12-06T09:25:14.213941+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33771966",
-          "reason": "Source detail has no authenticated download link; source_id=33771966",
-          "permanent": false,
           "attempted_at": "2026-12-06T11:02:36.723606+00:00"
         },
         {
@@ -48708,6 +48701,13 @@
           "reason": "Request failed for https://sdilej.cz/33771966/oko-v-oblacich-2015-1080p-cz.mp4 (HTTP None)",
           "permanent": false,
           "attempted_at": "2026-12-08T19:45:09.107520+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33771966",
+          "reason": "Source detail has no authenticated download link; source_id=33771966",
+          "permanent": false,
+          "attempted_at": "2026-12-08T21:20:33.068602+00:00"
         }
       ],
       "last_plan": {
@@ -48717,7 +48717,7 @@
       },
       "source_repair_requested": {
         "source_id": "33771966",
-        "requested_at": "2026-12-08T19:45:09.107507+00:00"
+        "requested_at": "2026-12-08T21:20:33.068580+00:00"
       }
     },
     "33010": {
@@ -315250,6 +315250,12 @@
         "size_bytes": 2495579855,
         "prepared_at": "2026-11-26T15:03:05.808692+00:00",
         "relay_source_id": "26952049"
+      },
+      "claim": {
+        "worker_id": "7ec1aec64aa6422daf7b0718c5696ea5-shard-0",
+        "claimed_at": "2026-12-08T21:20:32.472254+00:00",
+        "lease_expires_at": "2026-12-09T03:20:32.472254+00:00",
+        "run_id": "48125739384"
       }
     },
     "23145": {
@@ -438264,5 +438270,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:20:27.045597+00:00"
+  "updated_at": "2026-12-08T21:20:33.068610+00:00"
 }
