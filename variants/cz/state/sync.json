@@ -198969,13 +198969,6 @@
           "source_id": "35298374",
           "reason": "Source detail has no authenticated download link; source_id=35298374",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:06:02.521170+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35298374",
-          "reason": "Source detail has no authenticated download link; source_id=35298374",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:48:24.022302+00:00"
         },
         {
@@ -198984,16 +198977,23 @@
           "reason": "Source detail has no authenticated download link; source_id=35298374",
           "permanent": false,
           "attempted_at": "2026-12-06T11:26:24.908120+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35298374",
+          "reason": "Source detail has no authenticated download link; source_id=35298374",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:27:38.366315+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35298374",
         "display_name": "Young Goethe in Love 720p CZ Dabing",
-        "planned_at": "2026-12-08T20:27:14.914855+00:00"
+        "planned_at": "2026-12-08T20:27:35.256798+00:00"
       },
       "source_repair_requested": {
         "source_id": "35298374",
-        "requested_at": "2026-12-06T11:26:24.908099+00:00"
+        "requested_at": "2026-12-08T20:27:38.366283+00:00"
       }
     },
     "12272": {
@@ -199432,11 +199432,17 @@
       "last_plan": {
         "source_id": "33852925",
         "display_name": "Rob Peace 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:26:36.492961+00:00"
+        "planned_at": "2026-12-08T20:27:35.678292+00:00"
       },
       "source_repair_requested": {
         "source_id": "33852925",
         "requested_at": "2026-12-06T11:26:38.663479+00:00"
+      },
+      "claim": {
+        "worker_id": "fe91533ecaa64ec1b8ecb227da1c8434-shard-0",
+        "claimed_at": "2026-12-08T20:27:37.842603+00:00",
+        "lease_expires_at": "2026-12-09T02:27:37.842603+00:00",
+        "run_id": "48125739384"
       }
     },
     "16831": {
@@ -200276,7 +200282,7 @@
       "last_plan": {
         "source_id": "30661368",
         "display_name": "Hostel (The Dorm) (2021) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:26:46.418553+00:00"
+        "planned_at": "2026-12-08T20:27:36.123454+00:00"
       },
       "source_repair_requested": {
         "source_id": "30661368",
@@ -314052,7 +314058,7 @@
       "last_plan": {
         "source_id": "28623673",
         "display_name": "Love, Divided (Pared con pared) 1080p CZ Dabing",
-        "planned_at": "2026-11-26T14:03:36.709991+00:00"
+        "planned_at": "2026-12-08T20:27:34.326913+00:00"
       },
       "previous_target_id": "31417215",
       "prepared": {
@@ -314060,6 +314066,12 @@
         "size_bytes": 2166433995,
         "prepared_at": "2026-11-26T14:03:41.742020+00:00",
         "relay_source_id": "28623673"
+      },
+      "claim": {
+        "worker_id": "05138b7899b54112a54c8bd2ee8bf223-shard-0",
+        "claimed_at": "2026-12-08T20:27:37.416158+00:00",
+        "lease_expires_at": "2026-12-09T02:27:37.416158+00:00",
+        "run_id": "48125739384"
       }
     },
     "37132": {
@@ -438033,5 +438045,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:27:27.971767+00:00"
+  "updated_at": "2026-12-08T20:27:38.366326+00:00"
 }
