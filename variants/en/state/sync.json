@@ -18199,7 +18199,7 @@
       "last_plan": {
         "source_id": "25662574",
         "display_name": "Rye Lane 1080p CZ titulky",
-        "planned_at": "2026-12-08T19:37:26.030028+00:00"
+        "planned_at": "2026-12-08T19:37:33.870146+00:00"
       },
       "previous_target_id": "30893092",
       "prepared": {
@@ -18207,6 +18207,12 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-07T14:59:11.292082+00:00",
         "relay_source_id": "25662574"
+      },
+      "claim": {
+        "worker_id": "7055d73eab8b44d2a05772e21cbfa4fa-shard-0",
+        "claimed_at": "2026-12-08T19:37:33.963685+00:00",
+        "lease_expires_at": "2026-12-09T01:37:33.963685+00:00",
+        "run_id": "48125739384"
       }
     },
     "27154": {
@@ -22493,13 +22499,6 @@
           "source_id": "6556256",
           "target_video_id": "30986677",
           "permanent": false,
-          "attempted_at": "2026-12-08T17:37:40.768070+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "6556256",
-          "target_video_id": "30986677",
-          "permanent": false,
           "attempted_at": "2026-12-08T18:20:35.158967+00:00"
         },
         {
@@ -22508,6 +22507,14 @@
           "target_video_id": "30986677",
           "permanent": false,
           "attempted_at": "2026-12-08T19:05:01.768081+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "6556256",
+          "target_video_id": "30986677",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T19:38:18.633530+00:00"
         }
       ],
       "last_plan": {
@@ -22521,12 +22528,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T01:31:10.412995+00:00",
         "relay_source_id": "6556256"
-      },
-      "claim": {
-        "worker_id": "a632dd16834c4de38abe49241b8ffe9d-shard-0",
-        "claimed_at": "2026-12-08T19:36:25.644515+00:00",
-        "lease_expires_at": "2026-12-09T01:36:25.644515+00:00",
-        "run_id": "48125739384"
       }
     },
     "2293": {
@@ -101290,5 +101291,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:37:26.030041+00:00"
+  "updated_at": "2026-12-08T19:38:18.633548+00:00"
 }
