@@ -200256,13 +200256,6 @@
           "source_id": "30661368",
           "reason": "Source detail has no authenticated download link; source_id=30661368",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:06:42.956304+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30661368",
-          "reason": "Source detail has no authenticated download link; source_id=30661368",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:49:09.141509+00:00"
         },
         {
@@ -200271,16 +200264,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30661368",
           "permanent": false,
           "attempted_at": "2026-12-06T11:26:52.236314+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30661368",
+          "reason": "Source detail has no authenticated download link; source_id=30661368",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:27:56.763409+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30661368",
         "display_name": "Hostel (The Dorm) (2021) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:27:36.123454+00:00"
+        "planned_at": "2026-12-08T20:27:53.845517+00:00"
       },
       "source_repair_requested": {
         "source_id": "30661368",
-        "requested_at": "2026-12-06T11:26:52.236287+00:00"
+        "requested_at": "2026-12-08T20:27:56.763392+00:00"
       }
     },
     "15574": {
@@ -204245,11 +204245,17 @@
       "last_plan": {
         "source_id": "34144514",
         "display_name": "The Body (2024) 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:26:59.241134+00:00"
+        "planned_at": "2026-12-08T20:27:54.261059+00:00"
       },
       "source_repair_requested": {
         "source_id": "34144514",
         "requested_at": "2026-12-06T11:27:01.358378+00:00"
+      },
+      "claim": {
+        "worker_id": "27f299eaecd04518b3197af5361a15a0-shard-0",
+        "claimed_at": "2026-12-08T20:27:55.915261+00:00",
+        "lease_expires_at": "2026-12-09T02:27:55.915261+00:00",
+        "run_id": "48125739384"
       }
     },
     "31003": {
@@ -204706,7 +204712,7 @@
       "last_plan": {
         "source_id": "31102791",
         "display_name": "Kvaska 1080p CZ Dabing",
-        "planned_at": "2026-12-06T11:27:09.203336+00:00"
+        "planned_at": "2026-12-08T20:27:54.646903+00:00"
       },
       "source_repair_requested": {
         "source_id": "31102791",
@@ -314081,7 +314087,7 @@
       "last_plan": {
         "source_id": "28585196",
         "display_name": "Crazy Hong Kong (The Gods Must Be Crazy IV) 720p CZ Dabing",
-        "planned_at": "2026-11-26T14:04:13.016790+00:00"
+        "planned_at": "2026-12-08T20:27:53.403538+00:00"
       },
       "previous_target_id": "31417242",
       "prepared": {
@@ -314089,6 +314095,12 @@
         "size_bytes": 3565945442,
         "prepared_at": "2026-11-26T14:04:26.499543+00:00",
         "relay_source_id": "28585196"
+      },
+      "claim": {
+        "worker_id": "67360c685a044cd9bdbe803d733fbaf5-shard-0",
+        "claimed_at": "2026-12-08T20:27:56.297696+00:00",
+        "lease_expires_at": "2026-12-09T02:27:56.297696+00:00",
+        "run_id": "48125739384"
       }
     },
     "24827": {
@@ -438039,5 +438051,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:27:46.665185+00:00"
+  "updated_at": "2026-12-08T20:27:56.763416+00:00"
 }
