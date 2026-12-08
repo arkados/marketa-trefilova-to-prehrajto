@@ -284619,13 +284619,6 @@
           "source_id": "32457317",
           "reason": "Source detail has no authenticated download link; source_id=32457317",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:27:40.496936+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32457317",
-          "reason": "Source detail has no authenticated download link; source_id=32457317",
-          "permanent": false,
           "attempted_at": "2026-12-06T10:07:34.517335+00:00"
         },
         {
@@ -284634,6 +284627,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32457317",
           "permanent": false,
           "attempted_at": "2026-12-06T11:50:20.729873+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32457317",
+          "reason": "Source detail has no authenticated download link; source_id=32457317",
+          "permanent": false,
+          "attempted_at": "2026-12-08T21:16:10.857602+00:00"
         }
       ],
       "last_plan": {
@@ -284643,7 +284643,7 @@
       },
       "source_repair_requested": {
         "source_id": "32457317",
-        "requested_at": "2026-12-06T11:50:20.729848+00:00"
+        "requested_at": "2026-12-08T21:16:10.857580+00:00"
       }
     },
     "27257": {
@@ -314810,6 +314810,12 @@
         "size_bytes": 2613956803,
         "prepared_at": "2026-11-26T14:39:31.055430+00:00",
         "relay_source_id": "12093850"
+      },
+      "claim": {
+        "worker_id": "e3ae1d87d27847249a95344dc2935ef1-shard-0",
+        "claimed_at": "2026-12-08T21:16:09.283068+00:00",
+        "lease_expires_at": "2026-12-09T03:16:09.283068+00:00",
+        "run_id": "48125739384"
       }
     },
     "23695": {
@@ -314840,7 +314846,7 @@
       "last_plan": {
         "source_id": "33734096",
         "display_name": "The Ice Harvest 1080p CZ Dabing",
-        "planned_at": "2026-11-26T14:41:40.220139+00:00"
+        "planned_at": "2026-12-08T21:16:10.165245+00:00"
       },
       "previous_target_id": "31417959",
       "prepared": {
@@ -438183,5 +438189,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:16:04.638029+00:00"
+  "updated_at": "2026-12-08T21:16:10.857609+00:00"
 }
