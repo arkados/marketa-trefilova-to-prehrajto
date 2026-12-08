@@ -18182,13 +18182,6 @@
     "31339": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "25662574",
-          "target_video_id": "30893092",
-          "permanent": false,
-          "attempted_at": "2026-12-08T19:06:28.443909+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "25662574",
@@ -18202,6 +18195,14 @@
           "target_video_id": "30893092",
           "permanent": false,
           "attempted_at": "2026-12-08T20:05:58.690959+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "25662574",
+          "target_video_id": "30893092",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-08T20:46:05.588408+00:00"
         }
       ],
       "last_plan": {
@@ -18215,12 +18216,6 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-07T14:59:11.292082+00:00",
         "relay_source_id": "25662574"
-      },
-      "claim": {
-        "worker_id": "1d744ad8c5d948d68b20e1ed3c6af30c-shard-0",
-        "claimed_at": "2026-12-08T20:44:05.504264+00:00",
-        "lease_expires_at": "2026-12-09T02:44:05.504264+00:00",
-        "run_id": "48125739384"
       }
     },
     "27154": {
@@ -22266,7 +22261,7 @@
       "last_plan": {
         "source_id": "13368212",
         "display_name": "The Thing from Another World SD CZ titulky",
-        "planned_at": "2026-12-08T20:45:15.866130+00:00"
+        "planned_at": "2026-12-08T20:45:22.715790+00:00"
       },
       "previous_target_id": "30984580",
       "prepared": {
@@ -22274,6 +22269,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-10T16:54:02.689081+00:00",
         "relay_source_id": "13368212"
+      },
+      "claim": {
+        "worker_id": "4a925804e66a4d9092ebf54d2ba57edd-shard-0",
+        "claimed_at": "2026-12-08T20:45:22.911626+00:00",
+        "lease_expires_at": "2026-12-09T02:45:22.911626+00:00",
+        "run_id": "48125739384"
       }
     },
     "2294": {
@@ -101316,5 +101317,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:45:15.866144+00:00"
+  "updated_at": "2026-12-08T20:46:05.588428+00:00"
 }
