@@ -60245,6 +60245,12 @@
       "source_repair_requested": {
         "source_id": "33875111",
         "requested_at": "2026-12-08T20:03:40.806058+00:00"
+      },
+      "claim": {
+        "worker_id": "61226d76252f4ae78c9fc0d625583c7c-shard-0",
+        "claimed_at": "2026-12-08T21:21:44.294638+00:00",
+        "lease_expires_at": "2026-12-09T03:21:44.294638+00:00",
+        "run_id": "48125739384"
       }
     },
     "1638": {
@@ -315298,17 +315304,23 @@
           "attempted_at": "2026-11-26T15:09:55.630940+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "11797420",
-        "display_name": "Welcome to Marwen 1080p CZ Dabing",
-        "planned_at": "2026-12-08T21:21:38.690645+00:00"
-      },
       "previous_target_id": "31418417",
-      "prepared": {
+      "upload": {
         "target_video_id": "31418417",
+        "display_name": "Welcome to Marwen 1080p CZ Dabing",
+        "source_id": "11797420",
+        "source_url": "https://sdilej.cz/11797420/vitejte-v-marwenu-welcome-to-marwen-2018-cz-dab.mkv",
+        "source_filename": "Vítejte v Marwenu -Welcome to Marwen-2018-Cz dab.mkv",
         "size_bytes": 2898740275,
-        "prepared_at": "2026-11-26T15:05:45.473303+00:00",
-        "relay_source_id": "11797420"
+        "width": 1920,
+        "height": 804,
+        "audio_language": "cs",
+        "language_probability": 0.9504683017730713,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/welcome-to-marwen-1080p-cz-dabing-mkv/a198224235213399",
+        "uploaded_at": "2026-12-08T21:21:45.246875+00:00"
       }
     },
     "26294": {
@@ -315356,7 +315368,7 @@
       "last_plan": {
         "source_id": "34713371",
         "display_name": "A Mother's Nightmare 1080p CZ Dabing",
-        "planned_at": "2026-11-26T15:07:50.430803+00:00"
+        "planned_at": "2026-12-08T21:21:44.819794+00:00"
       },
       "previous_target_id": "31418457",
       "prepared": {
@@ -438274,5 +438286,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:21:39.124959+00:00"
+  "updated_at": "2026-12-08T21:21:45.246895+00:00"
 }
