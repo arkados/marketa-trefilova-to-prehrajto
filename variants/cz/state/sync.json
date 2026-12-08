@@ -152719,13 +152719,6 @@
           "source_id": "35174211",
           "reason": "Source detail has no authenticated download link; source_id=35174211",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:00:38.298075+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35174211",
-          "reason": "Source detail has no authenticated download link; source_id=35174211",
-          "permanent": false,
           "attempted_at": "2026-12-06T09:43:37.709301+00:00"
         },
         {
@@ -152734,6 +152727,13 @@
           "reason": "Source detail has no authenticated download link; source_id=35174211",
           "permanent": false,
           "attempted_at": "2026-12-06T11:22:57.364010+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35174211",
+          "reason": "Source detail has no authenticated download link; source_id=35174211",
+          "permanent": false,
+          "attempted_at": "2026-12-08T20:24:55.797022+00:00"
         }
       ],
       "last_plan": {
@@ -152743,7 +152743,7 @@
       },
       "source_repair_requested": {
         "source_id": "35174211",
-        "requested_at": "2026-12-06T11:22:57.363986+00:00"
+        "requested_at": "2026-12-08T20:24:55.797007+00:00"
       }
     },
     "12958": {
@@ -161886,7 +161886,7 @@
       "last_plan": {
         "source_id": "32756165",
         "display_name": "Healing Waters (O liečivej vode) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:24:43.951688+00:00"
+        "planned_at": "2026-12-08T20:24:54.741097+00:00"
       },
       "source_repair_requested": {
         "source_id": "32756165",
@@ -313661,7 +313661,7 @@
       "last_plan": {
         "source_id": "21005809",
         "display_name": "Intensive Care 1080p CZ Dabing",
-        "planned_at": "2026-11-26T13:53:40.370732+00:00"
+        "planned_at": "2026-12-08T20:24:54.350623+00:00"
       },
       "previous_target_id": "31416986",
       "prepared": {
@@ -313669,6 +313669,12 @@
         "size_bytes": 2620259196,
         "prepared_at": "2026-11-26T13:53:47.679194+00:00",
         "relay_source_id": "21005809"
+      },
+      "claim": {
+        "worker_id": "58d25411e21140bf8fc70b61eb85f2d4-shard-0",
+        "claimed_at": "2026-12-08T20:24:55.366982+00:00",
+        "lease_expires_at": "2026-12-09T02:24:55.366982+00:00",
+        "run_id": "48125739384"
       }
     },
     "27026": {
@@ -313695,6 +313701,12 @@
         "size_bytes": 2972793460,
         "prepared_at": "2026-11-26T13:54:01.888110+00:00",
         "relay_source_id": "33741299"
+      },
+      "claim": {
+        "worker_id": "a121964287cf44d68468f75962d319c3-shard-0",
+        "claimed_at": "2026-12-08T20:24:53.802886+00:00",
+        "lease_expires_at": "2026-12-09T02:24:53.802886+00:00",
+        "run_id": "48125739384"
       }
     },
     "25841": {
@@ -437973,5 +437985,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:24:43.951701+00:00"
+  "updated_at": "2026-12-08T20:24:55.797029+00:00"
 }
