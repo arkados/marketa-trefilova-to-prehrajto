@@ -339826,6 +339826,14 @@
           "target_video_id": "31478046",
           "permanent": false,
           "attempted_at": "2026-11-27T21:18:44.934115+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34707982",
+          "target_video_id": "31478046",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T06:10:06.278463+00:00"
         }
       ],
       "last_plan": {
@@ -339833,19 +339841,7 @@
         "display_name": "Lee Cronin's The Mummy 4K CZ Dabing",
         "planned_at": "2026-12-09T06:09:57.470283+00:00"
       },
-      "previous_target_id": "31478046",
-      "prepared": {
-        "target_video_id": "31478046",
-        "size_bytes": 5145588883,
-        "prepared_at": "2026-11-27T21:14:38.360964+00:00",
-        "relay_source_id": "34707982"
-      },
-      "claim": {
-        "worker_id": "875587f7583c4e2390bd49c079cb1e3b-shard-0",
-        "claimed_at": "2026-12-09T06:09:58.081811+00:00",
-        "lease_expires_at": "2026-12-09T12:09:58.081811+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31478046"
     },
     "19596": {
       "attempts": [
@@ -442483,5 +442479,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:09:58.081836+00:00"
+  "updated_at": "2026-12-09T06:10:06.278482+00:00"
 }
