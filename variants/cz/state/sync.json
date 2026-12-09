@@ -371041,6 +371041,14 @@
           "target_video_id": "31533679",
           "permanent": false,
           "attempted_at": "2026-11-29T11:24:43.893050+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "28157936",
+          "target_video_id": "31533679",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T08:41:01.409466+00:00"
         }
       ],
       "last_plan": {
@@ -371048,19 +371056,7 @@
         "display_name": "The Dive 1080p CZ Dabing",
         "planned_at": "2026-12-09T08:40:50.004721+00:00"
       },
-      "previous_target_id": "31533679",
-      "prepared": {
-        "target_video_id": "31533679",
-        "size_bytes": 2365670798,
-        "prepared_at": "2026-11-29T11:21:29.750351+00:00",
-        "relay_source_id": "28157936"
-      },
-      "claim": {
-        "worker_id": "734a68aa743d417da8439d470de64b04-shard-0",
-        "claimed_at": "2026-12-09T08:40:53.407146+00:00",
-        "lease_expires_at": "2026-12-09T14:40:53.407146+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31533679"
     },
     "18632": {
       "attempts": []
@@ -371078,7 +371074,7 @@
       "last_plan": {
         "source_id": "29474103",
         "display_name": "The Man from Toronto 1080p CZ Dabing",
-        "planned_at": "2026-11-29T11:21:45.622145+00:00"
+        "planned_at": "2026-12-09T08:40:58.329726+00:00"
       },
       "previous_target_id": "31533694",
       "prepared": {
@@ -371086,6 +371082,12 @@
         "size_bytes": 2550462497,
         "prepared_at": "2026-11-29T11:21:51.128181+00:00",
         "relay_source_id": "29474103"
+      },
+      "claim": {
+        "worker_id": "e35688f7c83a4a0bb9fd331bf30728b6-shard-0",
+        "claimed_at": "2026-12-09T08:40:58.977063+00:00",
+        "lease_expires_at": "2026-12-09T14:40:58.977063+00:00",
+        "run_id": "48243087132"
       }
     },
     "6707": {
@@ -447948,5 +447950,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:40:53.407177+00:00"
+  "updated_at": "2026-12-09T08:41:01.409488+00:00"
 }
