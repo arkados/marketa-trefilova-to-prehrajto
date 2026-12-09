@@ -112649,6 +112649,12 @@
       "source_repair_requested": {
         "source_id": "31441611",
         "requested_at": "2026-12-08T20:13:59.251445+00:00"
+      },
+      "claim": {
+        "worker_id": "b06ab82225dd4fae888dbd61f5e13204-shard-0",
+        "claimed_at": "2026-12-09T21:26:41.119974+00:00",
+        "lease_expires_at": "2026-12-10T03:26:41.119974+00:00",
+        "run_id": "48375825114"
       }
     },
     "2367": {
@@ -455585,7 +455591,7 @@
       "last_plan": {
         "source_id": "34183139",
         "display_name": "Exposed 1080p CZ Dabing",
-        "planned_at": "2026-12-04T05:06:43.066512+00:00"
+        "planned_at": "2026-12-09T21:26:41.670904+00:00"
       },
       "previous_target_id": "31706864",
       "prepared": {
@@ -455605,17 +455611,23 @@
           "attempted_at": "2026-12-04T05:09:48.790447+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29765706",
-        "display_name": "Saving Bikini Bottom: The Sandy Cheeks Movie 1080p CZ Dabing",
-        "planned_at": "2026-12-09T21:26:29.165829+00:00"
-      },
       "previous_target_id": "31706869",
-      "prepared": {
+      "upload": {
         "target_video_id": "31706869",
+        "display_name": "Saving Bikini Bottom: The Sandy Cheeks Movie 1080p CZ Dabing",
+        "source_id": "29765706",
+        "source_url": "https://sdilej.cz/29765706/zachrana-zatisi-bikin-veverka-sandy-zasahuje-2024-.mkv",
+        "source_filename": "Záchrana Zátiší Bikin Veverka Sandy zasahuje (2024).mkv",
         "size_bytes": 2144559336,
-        "prepared_at": "2026-12-04T05:07:14.783978+00:00",
-        "relay_source_id": "29765706"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9942479133605957,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/saving-bikini-bottom-the-sandy-cheeks-movie-1080p-cz-dabing-mkv/664bfe303e7e927d",
+        "uploaded_at": "2026-12-09T21:26:42.180824+00:00"
       }
     },
     "12485": {
@@ -462610,5 +462622,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:26:30.085475+00:00"
+  "updated_at": "2026-12-09T21:26:42.180843+00:00"
 }
