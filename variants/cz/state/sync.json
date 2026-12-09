@@ -88474,6 +88474,12 @@
       "source_repair_requested": {
         "source_id": "33952462",
         "requested_at": "2026-12-08T20:09:23.142547+00:00"
+      },
+      "claim": {
+        "worker_id": "4e9e55e17c1e4148b5f4f4ac27303bb6-shard-0",
+        "claimed_at": "2026-12-09T21:16:59.066614+00:00",
+        "lease_expires_at": "2026-12-10T03:16:59.066614+00:00",
+        "run_id": "48375825114"
       }
     },
     "26144": {
@@ -454691,17 +454697,23 @@
           "attempted_at": "2026-12-04T04:25:54.099227+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34704541",
-        "display_name": "The Next Karate Kid 1080p CZ Dabing",
-        "planned_at": "2026-12-09T21:16:52.632784+00:00"
-      },
       "previous_target_id": "31706153",
-      "prepared": {
+      "upload": {
         "target_video_id": "31706153",
+        "display_name": "The Next Karate Kid 1080p CZ Dabing",
+        "source_id": "34704541",
+        "source_url": "https://sdilej.cz/34704541/novy-karate-kid-1994-cz-dabing.mp4",
+        "source_filename": "Nový Karate Kid (1994) CZ Dabing.mp4",
         "size_bytes": 5433537147,
-        "prepared_at": "2026-12-04T04:19:19.378787+00:00",
-        "relay_source_id": "34704541"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9623300433158875,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-next-karate-kid-1080p-cz-dabing-mp4/c2b58629a2e63caf",
+        "uploaded_at": "2026-12-09T21:17:00.225901+00:00"
       }
     },
     "34850": {
@@ -462450,5 +462462,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:16:53.578085+00:00"
+  "updated_at": "2026-12-09T21:17:00.225920+00:00"
 }
