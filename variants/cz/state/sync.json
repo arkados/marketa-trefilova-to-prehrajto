@@ -354067,6 +354067,14 @@
           "target_video_id": "31514428",
           "permanent": false,
           "attempted_at": "2026-11-28T22:26:31.755309+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "16045186",
+          "target_video_id": "31514428",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T07:29:07.616536+00:00"
         }
       ],
       "last_plan": {
@@ -354074,19 +354082,7 @@
         "display_name": "A Cinderella Story: If the Shoe Fits 1080p CZ Dabing",
         "planned_at": "2026-12-09T07:28:53.930745+00:00"
       },
-      "previous_target_id": "31514428",
-      "prepared": {
-        "target_video_id": "31514428",
-        "size_bytes": 2089402006,
-        "prepared_at": "2026-11-28T22:23:52.492512+00:00",
-        "relay_source_id": "16045186"
-      },
-      "claim": {
-        "worker_id": "ae0bdefcaf164d2b87cfdd2b44e2bca0-shard-0",
-        "claimed_at": "2026-12-09T07:28:58.230370+00:00",
-        "lease_expires_at": "2026-12-09T13:28:58.230370+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31514428"
     },
     "6554": {
       "attempts": []
@@ -444936,5 +444932,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:29:03.819294+00:00"
+  "updated_at": "2026-12-09T07:29:07.616565+00:00"
 }
