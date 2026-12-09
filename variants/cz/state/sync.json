@@ -330731,6 +330731,14 @@
           "target_video_id": "31467401",
           "permanent": false,
           "attempted_at": "2026-11-27T13:28:38.046630+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32069167",
+          "target_video_id": "31467401",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:01:09.590218+00:00"
         }
       ],
       "last_plan": {
@@ -330738,19 +330746,7 @@
         "display_name": "3 Days max (3 jours max) 1080p CZ Dabing",
         "planned_at": "2026-12-09T05:00:54.595086+00:00"
       },
-      "previous_target_id": "31467401",
-      "prepared": {
-        "target_video_id": "31467401",
-        "size_bytes": 3736864249,
-        "prepared_at": "2026-11-27T13:10:56.379620+00:00",
-        "relay_source_id": "32069167"
-      },
-      "claim": {
-        "worker_id": "3a37fc82c086472281159c6d47d99120-shard-0",
-        "claimed_at": "2026-12-09T05:00:58.636172+00:00",
-        "lease_expires_at": "2026-12-09T11:00:58.636172+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31467401"
     },
     "24855": {
       "attempts": [
@@ -440943,5 +440939,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:01:02.094762+00:00"
+  "updated_at": "2026-12-09T05:01:09.590235+00:00"
 }
