@@ -6828,7 +6828,7 @@
       "last_plan": {
         "source_id": "29667772",
         "display_name": "Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky",
-        "planned_at": "2026-12-09T22:51:27.728596+00:00"
+        "planned_at": "2026-12-09T23:21:38.179878+00:00"
       },
       "previous_target_id": "30661597",
       "prepared": {
@@ -6836,6 +6836,12 @@
         "size_bytes": 8700000000,
         "prepared_at": "2026-10-31T08:34:47.262597+00:00",
         "relay_source_id": "29667772"
+      },
+      "claim": {
+        "worker_id": "39c834b9d0294470acc3fe8f9263ea9d-shard-0",
+        "claimed_at": "2026-12-09T23:21:38.373283+00:00",
+        "lease_expires_at": "2026-12-10T05:21:38.373283+00:00",
+        "run_id": "48422807913"
       }
     },
     "655": {
@@ -10070,14 +10076,6 @@
     "958": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "19346570",
-          "target_video_id": "30715404",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-09T22:02:32.072185+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "19346570",
           "target_video_id": "30715404",
@@ -10090,6 +10088,13 @@
           "target_video_id": "30715404",
           "permanent": false,
           "attempted_at": "2026-12-09T22:51:18.062816+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "19346570",
+          "target_video_id": "30715404",
+          "permanent": false,
+          "attempted_at": "2026-12-09T23:21:42.077210+00:00"
         }
       ],
       "last_plan": {
@@ -101264,5 +101269,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:21:33.584351+00:00"
+  "updated_at": "2026-12-09T23:21:42.077224+00:00"
 }
