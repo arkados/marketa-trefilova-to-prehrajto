@@ -23872,6 +23872,14 @@
           "target_video_id": "31719458",
           "permanent": false,
           "attempted_at": "2026-12-04T15:26:35.884800+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31192258",
+          "target_video_id": "31719458",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T23:44:16.129187+00:00"
         }
       ],
       "last_plan": {
@@ -23879,19 +23887,7 @@
         "display_name": "Lethal Weapon 4K CZ Dabing",
         "planned_at": "2026-12-09T23:43:59.919496+00:00"
       },
-      "previous_target_id": "31719458",
-      "prepared": {
-        "target_video_id": "31719458",
-        "size_bytes": 4688678168,
-        "prepared_at": "2026-12-04T15:22:16.918822+00:00",
-        "relay_source_id": "31192258"
-      },
-      "claim": {
-        "worker_id": "9f4c59776e21404bb6b416d89a1600e0-shard-0",
-        "claimed_at": "2026-12-09T23:44:04.619725+00:00",
-        "lease_expires_at": "2026-12-10T05:44:04.619725+00:00",
-        "run_id": "48422807913"
-      }
+      "previous_target_id": "31719458"
     },
     "815": {
       "attempts": [
@@ -464686,5 +464682,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:44:08.315339+00:00"
+  "updated_at": "2026-12-09T23:44:16.129205+00:00"
 }
