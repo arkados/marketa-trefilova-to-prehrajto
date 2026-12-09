@@ -22434,6 +22434,12 @@
         "size_bytes": 7000000000,
         "prepared_at": "2026-11-10T23:36:41.333188+00:00",
         "relay_source_id": "35468703"
+      },
+      "claim": {
+        "worker_id": "3b8655d8b60c4f3f9049f1f4d3f9bdf5-shard-0",
+        "claimed_at": "2026-12-09T17:39:02.018170+00:00",
+        "lease_expires_at": "2026-12-09T23:39:02.018170+00:00",
+        "run_id": "48291740698"
       }
     },
     "28024": {
@@ -22628,13 +22634,6 @@
           "source_id": "27648883",
           "target_video_id": "30987757",
           "permanent": false,
-          "attempted_at": "2026-12-09T16:04:23.048168+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "27648883",
-          "target_video_id": "30987757",
-          "permanent": false,
           "attempted_at": "2026-12-09T16:38:17.478656+00:00"
         },
         {
@@ -22643,6 +22642,13 @@
           "target_video_id": "30987757",
           "permanent": false,
           "attempted_at": "2026-12-09T17:08:45.798874+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "27648883",
+          "target_video_id": "30987757",
+          "permanent": false,
+          "attempted_at": "2026-12-09T17:39:02.741361+00:00"
         }
       ],
       "last_plan": {
@@ -22656,12 +22662,6 @@
         "size_bytes": 4800000000,
         "prepared_at": "2026-11-11T05:56:20.471775+00:00",
         "relay_source_id": "27648883"
-      },
-      "claim": {
-        "worker_id": "ba6463a90e1a4ed0a7c2ed84d2b3d344-shard-0",
-        "claimed_at": "2026-12-09T17:38:53.850460+00:00",
-        "lease_expires_at": "2026-12-09T23:38:53.850460+00:00",
-        "run_id": "48291740698"
       }
     },
     "2378": {
@@ -101268,5 +101268,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T17:38:58.717878+00:00"
+  "updated_at": "2026-12-09T17:39:02.741384+00:00"
 }
