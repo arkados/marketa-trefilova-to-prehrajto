@@ -297089,13 +297089,6 @@
           "source_id": "34119293",
           "reason": "Source detail has no authenticated download link; source_id=34119293",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:31:33.470135+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34119293",
-          "reason": "Source detail has no authenticated download link; source_id=34119293",
-          "permanent": false,
           "attempted_at": "2026-12-06T10:11:26.709613+00:00"
         },
         {
@@ -297104,16 +297097,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34119293",
           "permanent": false,
           "attempted_at": "2026-12-08T10:04:47.394790+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34119293",
+          "reason": "Source detail has no authenticated download link; source_id=34119293",
+          "permanent": false,
+          "attempted_at": "2026-12-09T10:05:04.036023+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34119293",
         "display_name": "Needful Things 4K CZ Dabing",
-        "planned_at": "2026-12-09T10:04:52.128400+00:00"
+        "planned_at": "2026-12-09T10:05:01.634803+00:00"
       },
       "source_repair_requested": {
         "source_id": "34119293",
-        "requested_at": "2026-12-08T10:04:47.394776+00:00"
+        "requested_at": "2026-12-09T10:05:04.036003+00:00"
       }
     },
     "19804": {
@@ -389528,7 +389528,7 @@
       "last_plan": {
         "source_id": "34206595",
         "display_name": "The Perfect Score 1080p CZ Dabing",
-        "planned_at": "2026-11-30T09:21:40.731045+00:00"
+        "planned_at": "2026-12-09T10:05:01.216106+00:00"
       },
       "previous_target_id": "31568657",
       "prepared": {
@@ -389536,6 +389536,12 @@
         "size_bytes": 5985271638,
         "prepared_at": "2026-11-30T09:21:52.823154+00:00",
         "relay_source_id": "34206595"
+      },
+      "claim": {
+        "worker_id": "108df9ba044641d5972e43e4882e8072-shard-0",
+        "claimed_at": "2026-12-09T10:05:02.603078+00:00",
+        "lease_expires_at": "2026-12-09T16:05:02.603078+00:00",
+        "run_id": "48243087132"
       }
     },
     "25879": {
@@ -389619,6 +389625,13 @@
           "target_video_id": "31568708",
           "permanent": false,
           "attempted_at": "2026-11-30T09:27:34.953839+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "20452421",
+          "target_video_id": "31568708",
+          "permanent": false,
+          "attempted_at": "2026-12-09T10:05:03.591328+00:00"
         }
       ],
       "last_plan": {
@@ -389632,12 +389645,6 @@
         "size_bytes": 3027406200,
         "prepared_at": "2026-11-30T09:23:53.289162+00:00",
         "relay_source_id": "20452421"
-      },
-      "claim": {
-        "worker_id": "fd6ad963412f4be9958b30bb50379542-shard-0",
-        "claimed_at": "2026-12-09T10:04:56.138648+00:00",
-        "lease_expires_at": "2026-12-09T16:04:56.138648+00:00",
-        "run_id": "48243087132"
       }
     },
     "28283": {
@@ -451177,5 +451184,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T10:04:56.138672+00:00"
+  "updated_at": "2026-12-09T10:05:04.036030+00:00"
 }
