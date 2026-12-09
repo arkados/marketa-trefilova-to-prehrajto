@@ -360211,6 +360211,14 @@
           "target_video_id": "31522642",
           "permanent": false,
           "attempted_at": "2026-11-29T03:18:55.905207+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30200116",
+          "target_video_id": "31522642",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T07:54:31.269264+00:00"
         }
       ],
       "last_plan": {
@@ -360218,19 +360226,7 @@
         "display_name": "Love Again 1080p CZ Dabing",
         "planned_at": "2026-12-09T07:54:22.159050+00:00"
       },
-      "previous_target_id": "31522642",
-      "prepared": {
-        "target_video_id": "31522642",
-        "size_bytes": 4406891576,
-        "prepared_at": "2026-11-29T03:14:49.930332+00:00",
-        "relay_source_id": "30200116"
-      },
-      "claim": {
-        "worker_id": "b3eef86befb34fa1aaba49c0c342eaf7-shard-0",
-        "claimed_at": "2026-12-09T07:54:25.379290+00:00",
-        "lease_expires_at": "2026-12-09T13:54:25.379290+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31522642"
     },
     "23071": {
       "attempts": [
@@ -446045,5 +446041,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:54:27.778444+00:00"
+  "updated_at": "2026-12-09T07:54:31.269289+00:00"
 }
