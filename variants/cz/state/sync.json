@@ -356051,7 +356051,7 @@
       "last_plan": {
         "source_id": "32457780",
         "display_name": "Medieval 4K CZ Dabing",
-        "planned_at": "2026-11-28T23:55:52.059569+00:00"
+        "planned_at": "2026-12-09T07:37:04.400759+00:00"
       },
       "previous_target_id": "31516725",
       "prepared": {
@@ -356059,6 +356059,12 @@
         "size_bytes": 5848608847,
         "prepared_at": "2026-11-28T23:55:57.384176+00:00",
         "relay_source_id": "32457780"
+      },
+      "claim": {
+        "worker_id": "b1f48fef5560451cbda12b82af29c4ba-shard-0",
+        "claimed_at": "2026-12-09T07:37:04.829228+00:00",
+        "lease_expires_at": "2026-12-09T13:37:04.829228+00:00",
+        "run_id": "48243087132"
       }
     },
     "17864": {
@@ -356142,6 +356148,14 @@
           "target_video_id": "31516865",
           "permanent": false,
           "attempted_at": "2026-11-29T00:04:38.053821+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34721159",
+          "target_video_id": "31516865",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T07:37:10.108738+00:00"
         }
       ],
       "last_plan": {
@@ -356149,13 +356163,7 @@
         "display_name": "French Girl 1080p CZ Dabing",
         "planned_at": "2026-12-09T07:36:58.909949+00:00"
       },
-      "previous_target_id": "31516865",
-      "prepared": {
-        "target_video_id": "31516865",
-        "size_bytes": 2732833760,
-        "prepared_at": "2026-11-29T00:01:21.835924+00:00",
-        "relay_source_id": "34721159"
-      }
+      "previous_target_id": "31516865"
     },
     "35189": {
       "attempts": [
@@ -445282,5 +445290,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:36:58.909963+00:00"
+  "updated_at": "2026-12-09T07:37:10.108755+00:00"
 }
