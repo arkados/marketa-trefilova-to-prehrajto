@@ -272751,6 +272751,12 @@
       "source_repair_requested": {
         "source_id": "34915398",
         "requested_at": "2026-12-08T21:11:26.786518+00:00"
+      },
+      "claim": {
+        "worker_id": "6f3a53a3f52d4369a5a6fd5de1cd3799-shard-0",
+        "claimed_at": "2026-12-09T22:28:09.914791+00:00",
+        "lease_expires_at": "2026-12-10T04:28:09.914791+00:00",
+        "run_id": "48375825114"
       }
     },
     "15950": {
@@ -457731,7 +457737,7 @@
       "last_plan": {
         "source_id": "34397695",
         "display_name": "Extraction (2015) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T06:25:59.345110+00:00"
+        "planned_at": "2026-12-09T22:28:10.457340+00:00"
       },
       "previous_target_id": "31707576",
       "prepared": {
@@ -458004,17 +458010,23 @@
           "attempted_at": "2026-12-04T06:37:10.654232+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34471027",
-        "display_name": "Howling III (Howling III: The Marsupials) SD CZ Dabing",
-        "planned_at": "2026-12-09T22:28:03.484037+00:00"
-      },
       "previous_target_id": "31707676",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707676",
+        "display_name": "Howling III (Howling III: The Marsupials) SD CZ Dabing",
+        "source_id": "34471027",
+        "source_url": "https://sdilej.cz/34471027/kvileni-vlkodlaku-3.mp4",
+        "source_filename": "Kvílení vlkodlaků 3.mp4",
         "size_bytes": 1200196809,
-        "prepared_at": "2026-12-04T06:36:00.347913+00:00",
-        "relay_source_id": "34471027"
+        "width": 624,
+        "height": 480,
+        "audio_language": "cs",
+        "language_probability": 0.9433960914611816,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/howling-iii-howling-iii-the-marsupials-sd-cz-dabing-mp4/a732a6e5cec467b6",
+        "uploaded_at": "2026-12-09T22:28:11.146411+00:00"
       }
     },
     "16413": {
@@ -463047,5 +463059,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:28:04.414174+00:00"
+  "updated_at": "2026-12-09T22:28:11.146430+00:00"
 }
