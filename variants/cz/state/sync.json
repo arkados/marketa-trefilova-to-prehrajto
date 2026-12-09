@@ -362746,6 +362746,14 @@
           "target_video_id": "31524756",
           "permanent": false,
           "attempted_at": "2026-11-29T04:47:59.066535+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30850696",
+          "target_video_id": "31524756",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T08:07:22.601668+00:00"
         }
       ],
       "last_plan": {
@@ -362753,19 +362761,7 @@
         "display_name": "The Sacrifice Game 1080p CZ Dabing",
         "planned_at": "2026-12-09T08:07:12.924619+00:00"
       },
-      "previous_target_id": "31524756",
-      "prepared": {
-        "target_video_id": "31524756",
-        "size_bytes": 4279316013,
-        "prepared_at": "2026-11-29T04:42:10.626086+00:00",
-        "relay_source_id": "30850696"
-      },
-      "claim": {
-        "worker_id": "baf1890019fc4cf08a263f0af5bfb5fd-shard-0",
-        "claimed_at": "2026-12-09T08:07:13.480949+00:00",
-        "lease_expires_at": "2026-12-09T14:07:13.480949+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31524756"
     },
     "7914": {
       "attempts": [
@@ -362803,7 +362799,7 @@
       "last_plan": {
         "source_id": "14156198",
         "display_name": "Bad Asses on the Bayou SD CZ Dabing",
-        "planned_at": "2026-11-29T04:48:04.245962+00:00"
+        "planned_at": "2026-12-09T08:07:18.468982+00:00"
       },
       "previous_target_id": "31524963",
       "prepared": {
@@ -362811,6 +362807,12 @@
         "size_bytes": 808630682,
         "prepared_at": "2026-11-29T04:48:10.440762+00:00",
         "relay_source_id": "14156198"
+      },
+      "claim": {
+        "worker_id": "cacd74ffa1154e8cb49464b5f6af782d-shard-0",
+        "claimed_at": "2026-12-09T08:07:19.062577+00:00",
+        "lease_expires_at": "2026-12-09T14:07:19.062577+00:00",
+        "run_id": "48243087132"
       }
     },
     "30108": {
@@ -446481,5 +446483,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:07:14.272834+00:00"
+  "updated_at": "2026-12-09T08:07:22.601685+00:00"
 }
