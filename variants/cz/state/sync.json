@@ -239415,6 +239415,12 @@
       "source_repair_requested": {
         "source_id": "30132386",
         "requested_at": "2026-12-08T20:58:46.466063+00:00"
+      },
+      "claim": {
+        "worker_id": "34a059208c0d42488289cc374f61f23d-shard-0",
+        "claimed_at": "2026-12-09T22:17:25.431916+00:00",
+        "lease_expires_at": "2026-12-10T04:17:25.431916+00:00",
+        "run_id": "48375825114"
       }
     },
     "32927": {
@@ -456717,17 +456723,23 @@
           "attempted_at": "2026-12-04T05:54:05.352808+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "25555521",
-        "display_name": "Area 51 720p CZ Dabing",
-        "planned_at": "2026-12-09T22:17:18.795545+00:00"
-      },
       "previous_target_id": "31707245",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707245",
+        "display_name": "Area 51 720p CZ Dabing",
+        "source_id": "25555521",
+        "source_url": "https://sdilej.cz/25555521/oblast-51-2015-hd-cz.mkv",
+        "source_filename": "Oblast 51 2015 HD CZ.mkv",
         "size_bytes": 3380346211,
-        "prepared_at": "2026-12-04T05:51:27.436993+00:00",
-        "relay_source_id": "25555521"
+        "width": 1280,
+        "height": 718,
+        "audio_language": "cs",
+        "language_probability": 0.9777759909629822,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/area-51-720p-cz-dabing-mkv/ed5279d98b133bfa",
+        "uploaded_at": "2026-12-09T22:17:26.678126+00:00"
       }
     },
     "32375": {
@@ -456755,7 +456767,7 @@
       "last_plan": {
         "source_id": "35098029",
         "display_name": "Are We Done Yet? 1080p CZ Dabing",
-        "planned_at": "2026-12-04T05:52:51.442657+00:00"
+        "planned_at": "2026-12-09T22:17:25.971570+00:00"
       },
       "previous_target_id": "31707258",
       "prepared": {
@@ -462824,5 +462836,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:17:19.725877+00:00"
+  "updated_at": "2026-12-09T22:17:26.678144+00:00"
 }
