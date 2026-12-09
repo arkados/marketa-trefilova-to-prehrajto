@@ -346404,6 +346404,14 @@
           "target_video_id": "31487292",
           "permanent": false,
           "attempted_at": "2026-11-28T05:13:30.204499+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34721085",
+          "target_video_id": "31487292",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T06:59:25.313962+00:00"
         }
       ],
       "last_plan": {
@@ -346411,19 +346419,7 @@
         "display_name": "Aztec Batman: Clash of Empires 1080p CZ Dabing",
         "planned_at": "2026-12-09T06:59:16.610958+00:00"
       },
-      "previous_target_id": "31487292",
-      "prepared": {
-        "target_video_id": "31487292",
-        "size_bytes": 1947587479,
-        "prepared_at": "2026-11-28T05:06:21.794661+00:00",
-        "relay_source_id": "34721085"
-      },
-      "claim": {
-        "worker_id": "b2f2ee7859f64153be8652caa34223b2-shard-0",
-        "claimed_at": "2026-12-09T06:59:17.029502+00:00",
-        "lease_expires_at": "2026-12-09T12:59:17.029502+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31487292"
     },
     "24785": {
       "attempts": []
@@ -443563,5 +443559,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:59:21.301037+00:00"
+  "updated_at": "2026-12-09T06:59:25.313983+00:00"
 }
