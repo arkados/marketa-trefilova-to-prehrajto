@@ -456975,6 +456975,12 @@
         "size_bytes": 5139019328,
         "prepared_at": "2026-12-04T05:58:04.570337+00:00",
         "relay_source_id": "22856857"
+      },
+      "claim": {
+        "worker_id": "f647e9cad1b6411484a9ee5df55f6130-shard-0",
+        "claimed_at": "2026-12-09T22:19:51.980228+00:00",
+        "lease_expires_at": "2026-12-10T04:19:51.980228+00:00",
+        "run_id": "48375825114"
       }
     },
     "10123": {
@@ -457015,6 +457021,14 @@
           "target_video_id": "31707357",
           "permanent": false,
           "attempted_at": "2026-12-04T06:03:01.955713+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "35010530",
+          "target_video_id": "31707357",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T22:19:52.429861+00:00"
         }
       ],
       "last_plan": {
@@ -457022,19 +457036,7 @@
         "display_name": "Project Gemini (Zvezdnyy razum) 1080p CZ Dabing",
         "planned_at": "2026-12-09T22:19:22.480613+00:00"
       },
-      "previous_target_id": "31707357",
-      "prepared": {
-        "target_video_id": "31707357",
-        "size_bytes": 1999761164,
-        "prepared_at": "2026-12-04T06:01:27.476346+00:00",
-        "relay_source_id": "35010530"
-      },
-      "claim": {
-        "worker_id": "0958d12779a94df9a3735ca0eb535226-shard-0",
-        "claimed_at": "2026-12-09T22:19:30.229883+00:00",
-        "lease_expires_at": "2026-12-10T04:19:30.229883+00:00",
-        "run_id": "48375825114"
-      }
+      "previous_target_id": "31707357"
     },
     "10371": {
       "attempts": []
@@ -462876,5 +462878,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:19:37.908732+00:00"
+  "updated_at": "2026-12-09T22:19:52.429879+00:00"
 }
