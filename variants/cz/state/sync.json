@@ -338416,6 +338416,14 @@
           "target_video_id": "31476711",
           "permanent": false,
           "attempted_at": "2026-11-27T20:18:15.021969+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33632022",
+          "target_video_id": "31476711",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:54:23.832580+00:00"
         }
       ],
       "last_plan": {
@@ -338423,19 +338431,7 @@
         "display_name": "Cujo 720p CZ Dabing",
         "planned_at": "2026-12-09T05:54:09.959351+00:00"
       },
-      "previous_target_id": "31476711",
-      "prepared": {
-        "target_video_id": "31476711",
-        "size_bytes": 2309039730,
-        "prepared_at": "2026-11-27T20:16:32.960564+00:00",
-        "relay_source_id": "33632022"
-      },
-      "claim": {
-        "worker_id": "d58289541d73465b8acee81fe3733c01-shard-0",
-        "claimed_at": "2026-12-09T05:54:10.554600+00:00",
-        "lease_expires_at": "2026-12-09T11:54:10.554600+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31476711"
     },
     "18858": {
       "attempts": [
@@ -442251,5 +442247,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:54:10.554621+00:00"
+  "updated_at": "2026-12-09T05:54:23.832596+00:00"
 }
