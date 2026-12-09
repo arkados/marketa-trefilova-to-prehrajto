@@ -87015,11 +87015,17 @@
       "last_plan": {
         "source_id": "32982602",
         "display_name": "The Trouble with Harry 4K CZ Dabing",
-        "planned_at": "2026-12-09T21:15:56.152741+00:00"
+        "planned_at": "2026-12-09T21:16:09.497912+00:00"
       },
       "source_repair_requested": {
         "source_id": "32982602",
         "requested_at": "2026-12-08T20:08:49.776142+00:00"
+      },
+      "claim": {
+        "worker_id": "9d4de2cc44da42c1be3a939ccdf350e4-shard-0",
+        "claimed_at": "2026-12-09T21:16:10.464206+00:00",
+        "lease_expires_at": "2026-12-10T03:16:10.464206+00:00",
+        "run_id": "48375825114"
       }
     },
     "2466": {
@@ -88469,7 +88475,7 @@
       "last_plan": {
         "source_id": "33952462",
         "display_name": "The Bad Guys 2 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:09:06.743006+00:00"
+        "planned_at": "2026-12-09T21:16:09.950651+00:00"
       },
       "source_repair_requested": {
         "source_id": "33952462",
@@ -454719,6 +454725,12 @@
         "size_bytes": 782977578,
         "prepared_at": "2026-12-04T04:20:00.213159+00:00",
         "relay_source_id": "28099346"
+      },
+      "claim": {
+        "worker_id": "60b5e7b336a34c7c80fcab9fa6bf5f36-shard-0",
+        "claimed_at": "2026-12-09T21:16:06.775134+00:00",
+        "lease_expires_at": "2026-12-10T03:16:06.775134+00:00",
+        "run_id": "48375825114"
       }
     },
     "9735": {
@@ -454731,17 +454743,23 @@
           "attempted_at": "2026-12-04T04:23:54.164923+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34839286",
-        "display_name": "Hostel: Part III 720p CZ Dabing",
-        "planned_at": "2026-12-04T04:20:52.420047+00:00"
-      },
       "previous_target_id": "31706177",
-      "prepared": {
+      "upload": {
         "target_video_id": "31706177",
+        "display_name": "Hostel: Part III 720p CZ Dabing",
+        "source_id": "34839286",
+        "source_url": "https://sdilej.cz/34839286/hostel-iii-2011-horor-mysteriozni-thriller-czdab.avi",
+        "source_filename": "Hostel III (2011) horor mysteriózní thriller czdab.avi",
         "size_bytes": 2396661760,
-        "prepared_at": "2026-12-04T04:20:59.168542+00:00",
-        "relay_source_id": "34839286"
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9579601287841797,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/hostel-part-iii-720p-cz-dabing-avi/ab3a2ec38455dfd4",
+        "uploaded_at": "2026-12-09T21:16:11.965162+00:00"
       }
     },
     "34058": {
@@ -462436,5 +462454,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:15:56.152755+00:00"
+  "updated_at": "2026-12-09T21:16:11.965177+00:00"
 }
