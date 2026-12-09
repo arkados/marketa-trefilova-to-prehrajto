@@ -429558,6 +429558,14 @@
           "target_video_id": "31633606",
           "permanent": false,
           "attempted_at": "2026-12-02T07:27:22.127874+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30753813",
+          "target_video_id": "31633606",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T15:14:45.628089+00:00"
         }
       ],
       "last_plan": {
@@ -429565,19 +429573,7 @@
         "display_name": "The Invitation (2022) 1080p CZ Dabing",
         "planned_at": "2026-12-09T15:14:39.175537+00:00"
       },
-      "previous_target_id": "31633606",
-      "prepared": {
-        "target_video_id": "31633606",
-        "size_bytes": 4216261034,
-        "prepared_at": "2026-12-02T07:17:58.784711+00:00",
-        "relay_source_id": "30753813"
-      },
-      "claim": {
-        "worker_id": "d1792a5a4bb64b8385cea3e469fe4791-shard-0",
-        "claimed_at": "2026-12-09T15:14:39.720451+00:00",
-        "lease_expires_at": "2026-12-09T21:14:39.720451+00:00",
-        "run_id": "48291740698"
-      }
+      "previous_target_id": "31633606"
     },
     "9069": {
       "attempts": [
@@ -457948,5 +457944,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:14:39.720474+00:00"
+  "updated_at": "2026-12-09T15:14:45.628109+00:00"
 }
