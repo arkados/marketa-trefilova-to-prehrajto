@@ -300783,11 +300783,17 @@
       "last_plan": {
         "source_id": "35276493",
         "display_name": "The Rebound 720p CZ Dabing",
-        "planned_at": "2026-12-08T10:05:24.823401+00:00"
+        "planned_at": "2026-12-09T10:05:35.430032+00:00"
       },
       "source_repair_requested": {
         "source_id": "35276493",
         "requested_at": "2026-12-08T10:05:26.917550+00:00"
+      },
+      "claim": {
+        "worker_id": "dd3b757a1bb343d3b99cb0e2c37cc7cb-shard-0",
+        "claimed_at": "2026-12-09T10:05:36.253250+00:00",
+        "lease_expires_at": "2026-12-09T16:05:36.253250+00:00",
+        "run_id": "48243087132"
       }
     },
     "24689": {
@@ -389758,17 +389764,23 @@
           "attempted_at": "2026-11-30T09:31:53.722095+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "25052503",
-        "display_name": "Man About Town SD CZ Dabing",
-        "planned_at": "2026-12-09T10:05:31.566615+00:00"
-      },
       "previous_target_id": "31568779",
-      "prepared": {
+      "upload": {
         "target_video_id": "31568779",
+        "display_name": "Man About Town SD CZ Dabing",
+        "source_id": "25052503",
+        "source_url": "https://sdilej.cz/25052503/svetak-2006-cz.avi",
+        "source_filename": "Světák =2006-CZ.avi",
         "size_bytes": 1389643240,
-        "prepared_at": "2026-11-30T09:29:14.440018+00:00",
-        "relay_source_id": "25052503"
+        "width": 720,
+        "height": 304,
+        "audio_language": "cs",
+        "language_probability": 0.9844657182693481,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/man-about-town-sd-cz-dabing-avi/2b1503bc4b001201",
+        "uploaded_at": "2026-12-09T10:05:36.942291+00:00"
       }
     },
     "12604": {
@@ -451190,5 +451202,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T10:05:31.566630+00:00"
+  "updated_at": "2026-12-09T10:05:36.942308+00:00"
 }
