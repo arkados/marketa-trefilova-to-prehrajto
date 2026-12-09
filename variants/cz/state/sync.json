@@ -445792,6 +445792,14 @@
           "target_video_id": "31685733",
           "permanent": false,
           "attempted_at": "2026-12-03T15:04:16.550670+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34861334",
+          "target_video_id": "31685733",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T17:41:17.548827+00:00"
         }
       ],
       "last_plan": {
@@ -445799,19 +445807,7 @@
         "display_name": "After Ever Happy 1080p CZ Dabing",
         "planned_at": "2026-12-09T17:41:05.730793+00:00"
       },
-      "previous_target_id": "31685733",
-      "prepared": {
-        "target_video_id": "31685733",
-        "size_bytes": 4193209576,
-        "prepared_at": "2026-12-03T14:39:39.770150+00:00",
-        "relay_source_id": "34861334"
-      },
-      "claim": {
-        "worker_id": "b985aff3524545a7a4af6736ca813193-shard-0",
-        "claimed_at": "2026-12-09T17:41:06.223685+00:00",
-        "lease_expires_at": "2026-12-09T23:41:06.223685+00:00",
-        "run_id": "48291740698"
-      }
+      "previous_target_id": "31685733"
     },
     "16249": {
       "attempts": [
@@ -460935,5 +460931,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T17:41:12.900273+00:00"
+  "updated_at": "2026-12-09T17:41:17.548843+00:00"
 }
