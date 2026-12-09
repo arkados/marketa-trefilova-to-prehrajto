@@ -18689,7 +18689,7 @@
       "last_plan": {
         "source_id": "25583722",
         "display_name": "Glass Onion: A Knives Out Mystery 1080p CZ titulky",
-        "planned_at": "2026-12-09T20:35:31.311929+00:00"
+        "planned_at": "2026-12-09T20:35:41.378475+00:00"
       },
       "previous_target_id": "30903877",
       "prepared": {
@@ -18697,6 +18697,12 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-08T01:33:25.661957+00:00",
         "relay_source_id": "25583722"
+      },
+      "claim": {
+        "worker_id": "219c750ad3664c179f3e3e54239d7ad1-shard-0",
+        "claimed_at": "2026-12-09T20:35:41.490030+00:00",
+        "lease_expires_at": "2026-12-10T02:35:41.490030+00:00",
+        "run_id": "48375825114"
       }
     },
     "1721": {
@@ -22434,13 +22440,6 @@
           "source_id": "35468703",
           "target_video_id": "30986211",
           "permanent": false,
-          "attempted_at": "2026-12-09T18:40:41.015796+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35468703",
-          "target_video_id": "30986211",
-          "permanent": false,
           "attempted_at": "2026-12-09T19:19:23.162956+00:00"
         },
         {
@@ -22449,6 +22448,14 @@
           "target_video_id": "30986211",
           "permanent": false,
           "attempted_at": "2026-12-09T20:03:26.647013+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "35468703",
+          "target_video_id": "30986211",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T20:36:57.869998+00:00"
         }
       ],
       "last_plan": {
@@ -22462,12 +22469,6 @@
         "size_bytes": 7000000000,
         "prepared_at": "2026-11-10T23:36:41.333188+00:00",
         "relay_source_id": "35468703"
-      },
-      "claim": {
-        "worker_id": "63923e31e3954141b4b20d9ea55a778c-shard-0",
-        "claimed_at": "2026-12-09T20:34:59.701824+00:00",
-        "lease_expires_at": "2026-12-10T02:34:59.701824+00:00",
-        "run_id": "48375825114"
       }
     },
     "28024": {
@@ -101317,5 +101318,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:35:31.311942+00:00"
+  "updated_at": "2026-12-09T20:36:57.870018+00:00"
 }
