@@ -316187,6 +316187,14 @@
           "target_video_id": "31419084",
           "permanent": false,
           "attempted_at": "2026-11-26T15:35:25.890509+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33874154",
+          "target_video_id": "31419084",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T03:42:00.718194+00:00"
         }
       ],
       "last_plan": {
@@ -316194,19 +316202,7 @@
         "display_name": "One Night at McCool's 1080p CZ Dabing",
         "planned_at": "2026-12-09T03:41:49.879814+00:00"
       },
-      "previous_target_id": "31419084",
-      "prepared": {
-        "target_video_id": "31419084",
-        "size_bytes": 1976684394,
-        "prepared_at": "2026-11-26T15:32:19.506392+00:00",
-        "relay_source_id": "33874154"
-      },
-      "claim": {
-        "worker_id": "5ae9cb85f9424e34b4332930b514c09c-shard-0",
-        "claimed_at": "2026-12-09T03:41:54.165283+00:00",
-        "lease_expires_at": "2026-12-09T09:41:54.165283+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31419084"
     },
     "25459": {
       "attempts": []
@@ -438440,5 +438436,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T03:41:56.428293+00:00"
+  "updated_at": "2026-12-09T03:42:00.718213+00:00"
 }
