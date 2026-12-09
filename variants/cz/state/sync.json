@@ -385562,6 +385562,14 @@
           "target_video_id": "31565525",
           "permanent": false,
           "attempted_at": "2026-11-30T06:20:01.335085+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29490174",
+          "target_video_id": "31565525",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T09:43:42.221221+00:00"
         }
       ],
       "last_plan": {
@@ -385569,19 +385577,7 @@
         "display_name": "Paranormal Activity 3 1080p CZ Dabing",
         "planned_at": "2026-12-09T09:43:30.824232+00:00"
       },
-      "previous_target_id": "31565525",
-      "prepared": {
-        "target_video_id": "31565525",
-        "size_bytes": 3088599678,
-        "prepared_at": "2026-11-30T06:17:06.078321+00:00",
-        "relay_source_id": "29490174"
-      },
-      "claim": {
-        "worker_id": "678fb59ef0224308bb477069271bd028-shard-0",
-        "claimed_at": "2026-12-09T09:43:31.264556+00:00",
-        "lease_expires_at": "2026-12-09T15:43:31.264556+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31565525"
     },
     "10087": {
       "attempts": [
@@ -450470,5 +450466,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:43:38.014786+00:00"
+  "updated_at": "2026-12-09T09:43:42.221240+00:00"
 }
