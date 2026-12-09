@@ -454286,7 +454286,7 @@
       "last_plan": {
         "source_id": "34060200",
         "display_name": "Paranormal Activity 4 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:31:16.314478+00:00"
+        "planned_at": "2026-12-09T20:32:56.574479+00:00"
       },
       "source_repair_requested": {
         "source_id": "34060200",
@@ -454481,7 +454481,7 @@
       "last_plan": {
         "source_id": "27461163",
         "display_name": "Elektra 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:31:15.845065+00:00"
+        "planned_at": "2026-12-09T20:32:56.012973+00:00"
       },
       "previous_target_id": "31706064",
       "prepared": {
@@ -454489,6 +454489,12 @@
         "size_bytes": 2021820782,
         "prepared_at": "2026-12-04T04:11:10.761903+00:00",
         "relay_source_id": "27461163"
+      },
+      "claim": {
+        "worker_id": "a12c2209da4542f7893b73728f9ab55f-shard-0",
+        "claimed_at": "2026-12-09T20:32:57.290247+00:00",
+        "lease_expires_at": "2026-12-10T02:32:57.290247+00:00",
+        "run_id": "48375825114"
       }
     },
     "12226": {
@@ -454499,6 +454505,14 @@
           "target_video_id": "31706075",
           "permanent": false,
           "attempted_at": "2026-12-04T04:14:05.654193+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "15442231",
+          "target_video_id": "31706075",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T20:32:57.759668+00:00"
         }
       ],
       "last_plan": {
@@ -454512,12 +454526,6 @@
         "size_bytes": 2152743499,
         "prepared_at": "2026-12-04T04:11:58.596446+00:00",
         "relay_source_id": "15442231"
-      },
-      "claim": {
-        "worker_id": "b10bd25282fa408c9a402d3f9fa2b546-shard-0",
-        "claimed_at": "2026-12-09T20:31:00.534803+00:00",
-        "lease_expires_at": "2026-12-10T02:31:00.534803+00:00",
-        "run_id": "48375825114"
       }
     },
     "29589": {
@@ -462402,5 +462410,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:32:45.832795+00:00"
+  "updated_at": "2026-12-09T20:32:57.759688+00:00"
 }
