@@ -22557,13 +22557,6 @@
           "source_id": "10716193",
           "target_video_id": "30987615",
           "permanent": false,
-          "attempted_at": "2026-12-09T14:12:50.084451+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "10716193",
-          "target_video_id": "30987615",
-          "permanent": false,
           "attempted_at": "2026-12-09T14:42:57.236888+00:00"
         },
         {
@@ -22572,6 +22565,14 @@
           "target_video_id": "30987615",
           "permanent": false,
           "attempted_at": "2026-12-09T15:13:22.868152+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "10716193",
+          "target_video_id": "30987615",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T15:51:09.982036+00:00"
         }
       ],
       "last_plan": {
@@ -22585,12 +22586,6 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-11-11T05:26:18.941626+00:00",
         "relay_source_id": "10716193"
-      },
-      "claim": {
-        "worker_id": "44890b63398740ecb0af17f6e88e6985-shard-0",
-        "claimed_at": "2026-12-09T15:49:17.016132+00:00",
-        "lease_expires_at": "2026-12-09T21:49:17.016132+00:00",
-        "run_id": "48291740698"
       }
     },
     "2216": {
@@ -22844,7 +22839,7 @@
       "last_plan": {
         "source_id": "9657833",
         "display_name": "The Place SD CZ titulky",
-        "planned_at": "2026-12-09T15:13:48.293830+00:00"
+        "planned_at": "2026-12-09T15:50:56.514199+00:00"
       },
       "previous_target_id": "30988255",
       "prepared": {
@@ -22852,6 +22847,12 @@
         "size_bytes": 1300000000,
         "prepared_at": "2026-11-11T07:59:47.278610+00:00",
         "relay_source_id": "9657833"
+      },
+      "claim": {
+        "worker_id": "e3ae9cab96e248a291600770af6409eb-shard-0",
+        "claimed_at": "2026-12-09T15:50:56.683768+00:00",
+        "lease_expires_at": "2026-12-09T21:50:56.683768+00:00",
+        "run_id": "48291740698"
       }
     },
     "2220": {
@@ -101274,5 +101275,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:50:48.577598+00:00"
+  "updated_at": "2026-12-09T15:51:09.982055+00:00"
 }
