@@ -413880,6 +413880,14 @@
           "target_video_id": "31602263",
           "permanent": false,
           "attempted_at": "2026-12-01T14:34:39.951779+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33254245",
+          "target_video_id": "31602263",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T13:13:35.642259+00:00"
         }
       ],
       "last_plan": {
@@ -413887,19 +413895,7 @@
         "display_name": "Cellar Door 1080p CZ Dabing",
         "planned_at": "2026-12-09T13:13:15.289100+00:00"
       },
-      "previous_target_id": "31602263",
-      "prepared": {
-        "target_video_id": "31602263",
-        "size_bytes": 2362817462,
-        "prepared_at": "2026-12-01T14:25:43.754738+00:00",
-        "relay_source_id": "33254245"
-      },
-      "claim": {
-        "worker_id": "9f4aa6a28ca4471e8d28cb2d3b03967d-shard-0",
-        "claimed_at": "2026-12-09T13:13:27.698357+00:00",
-        "lease_expires_at": "2026-12-09T19:13:27.698357+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31602263"
     },
     "24434": {
       "attempts": [
@@ -455359,5 +455355,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:13:31.657439+00:00"
+  "updated_at": "2026-12-09T13:13:35.642284+00:00"
 }
