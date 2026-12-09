@@ -385886,6 +385886,14 @@
           "target_video_id": "31565843",
           "permanent": false,
           "attempted_at": "2026-11-30T06:37:34.677080+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33819534",
+          "target_video_id": "31565843",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T09:45:13.644259+00:00"
         }
       ],
       "last_plan": {
@@ -385893,19 +385901,7 @@
         "display_name": "Gothika 1080p CZ Dabing",
         "planned_at": "2026-12-09T09:45:05.293534+00:00"
       },
-      "previous_target_id": "31565843",
-      "prepared": {
-        "target_video_id": "31565843",
-        "size_bytes": 1912351504,
-        "prepared_at": "2026-11-30T06:34:34.149417+00:00",
-        "relay_source_id": "33819534"
-      },
-      "claim": {
-        "worker_id": "c324649f931f4049a3067684f441374f-shard-0",
-        "claimed_at": "2026-12-09T09:45:05.964564+00:00",
-        "lease_expires_at": "2026-12-09T15:45:05.964564+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31565843"
     },
     "12268": {
       "attempts": [
@@ -450514,5 +450510,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:45:05.964584+00:00"
+  "updated_at": "2026-12-09T09:45:13.644276+00:00"
 }
