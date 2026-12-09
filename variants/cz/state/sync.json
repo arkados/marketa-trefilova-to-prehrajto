@@ -401720,6 +401720,14 @@
           "target_video_id": "31579773",
           "permanent": false,
           "attempted_at": "2026-11-30T19:59:01.969363+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33685768",
+          "target_video_id": "31579773",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T12:15:46.626224+00:00"
         }
       ],
       "last_plan": {
@@ -401727,13 +401735,7 @@
         "display_name": "Desperate Hours 1080p CZ Dabing",
         "planned_at": "2026-12-09T12:15:36.667942+00:00"
       },
-      "previous_target_id": "31579773",
-      "prepared": {
-        "target_video_id": "31579773",
-        "size_bytes": 2517968356,
-        "prepared_at": "2026-11-30T19:56:16.909666+00:00",
-        "relay_source_id": "33685768"
-      }
+      "previous_target_id": "31579773"
     },
     "25497": {
       "attempts": [
@@ -401743,12 +401745,19 @@
           "target_video_id": "31579806",
           "permanent": false,
           "attempted_at": "2026-11-30T20:01:20.365508+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "21849750",
+          "target_video_id": "31579806",
+          "permanent": false,
+          "attempted_at": "2026-12-09T12:15:46.127515+00:00"
         }
       ],
       "last_plan": {
         "source_id": "21849750",
         "display_name": "Tarzan II 1080p CZ Dabing",
-        "planned_at": "2026-11-30T19:57:29.304728+00:00"
+        "planned_at": "2026-12-09T12:15:41.355739+00:00"
       },
       "previous_target_id": "31579806",
       "prepared": {
@@ -453263,5 +453272,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:15:36.667959+00:00"
+  "updated_at": "2026-12-09T12:15:46.626250+00:00"
 }
