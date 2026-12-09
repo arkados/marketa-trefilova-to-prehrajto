@@ -359273,6 +359273,14 @@
           "target_video_id": "31522326",
           "permanent": false,
           "attempted_at": "2026-11-29T02:51:10.081263+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34771328",
+          "target_video_id": "31522326",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T07:50:30.765256+00:00"
         }
       ],
       "last_plan": {
@@ -359280,19 +359288,7 @@
         "display_name": "Alexander and the Terrible, Horrible, No Good, Very Bad Road Trip 1080p CZ Dabing",
         "planned_at": "2026-12-09T07:50:21.770000+00:00"
       },
-      "previous_target_id": "31522326",
-      "prepared": {
-        "target_video_id": "31522326",
-        "size_bytes": 2346310345,
-        "prepared_at": "2026-11-29T02:48:45.389935+00:00",
-        "relay_source_id": "34771328"
-      },
-      "claim": {
-        "worker_id": "1833703cfcf745768f99de5cbbfbc7dc-shard-0",
-        "claimed_at": "2026-12-09T07:50:22.473681+00:00",
-        "lease_expires_at": "2026-12-09T13:50:22.473681+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31522326"
     },
     "13228": {
       "attempts": [
@@ -445876,5 +445872,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:50:22.473704+00:00"
+  "updated_at": "2026-12-09T07:50:30.765271+00:00"
 }
