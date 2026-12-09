@@ -373281,6 +373281,12 @@
         "size_bytes": 2570265900,
         "prepared_at": "2026-11-29T13:24:20.755979+00:00",
         "relay_source_id": "26645682"
+      },
+      "claim": {
+        "worker_id": "93e48a44887949f68a23ef2a4cce8da5-shard-0",
+        "claimed_at": "2026-12-09T08:49:39.692305+00:00",
+        "lease_expires_at": "2026-12-09T14:49:39.692305+00:00",
+        "run_id": "48243087132"
       }
     },
     "26475": {
@@ -373322,17 +373328,23 @@
           "attempted_at": "2026-11-29T13:29:29.693074+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "21024028",
-        "display_name": "Moonshot (2022) 1080p CZ Dabing",
-        "planned_at": "2026-11-29T13:26:47.726132+00:00"
-      },
       "previous_target_id": "31535800",
-      "prepared": {
+      "upload": {
         "target_video_id": "31535800",
+        "display_name": "Moonshot (2022) 1080p CZ Dabing",
+        "source_id": "21024028",
+        "source_url": "https://sdilej.cz/21024028/moonshot-webrip-cz-dab-2022.mkv",
+        "source_filename": "Moonshot WEBRip CZ dab 2022.mkv",
         "size_bytes": 2254406238,
-        "prepared_at": "2026-11-29T13:26:52.965717+00:00",
-        "relay_source_id": "21024028"
+        "width": 1920,
+        "height": 804,
+        "audio_language": "cs",
+        "language_probability": 0.9522343873977661,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/moonshot-2022-1080p-cz-dabing-mkv/6a13fc7890670881",
+        "uploaded_at": "2026-12-09T08:49:42.074854+00:00"
       }
     },
     "16740": {
@@ -448328,5 +448340,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:49:36.211740+00:00"
+  "updated_at": "2026-12-09T08:49:42.074873+00:00"
 }
