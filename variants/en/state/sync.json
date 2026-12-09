@@ -22973,13 +22973,6 @@
     "16074": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "32361142",
-          "target_video_id": "30988608",
-          "permanent": false,
-          "attempted_at": "2026-12-09T20:06:41.115869+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "32361142",
@@ -22993,6 +22986,14 @@
           "target_video_id": "30988608",
           "permanent": false,
           "attempted_at": "2026-12-09T21:11:12.498091+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32361142",
+          "target_video_id": "30988608",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T21:58:12.900671+00:00"
         }
       ],
       "last_plan": {
@@ -23006,12 +23007,6 @@
         "size_bytes": 3500000000,
         "prepared_at": "2026-11-11T08:54:59.112446+00:00",
         "relay_source_id": "32361142"
-      },
-      "claim": {
-        "worker_id": "ff7b59304e6e46b39f62a9363c81dbde-shard-0",
-        "claimed_at": "2026-12-09T21:56:20.446628+00:00",
-        "lease_expires_at": "2026-12-10T03:56:20.446628+00:00",
-        "run_id": "48375825114"
       }
     },
     "19714": {
@@ -23042,7 +23037,7 @@
       "last_plan": {
         "source_id": "23240065",
         "display_name": "Paris, 13th District (Les Olympiades, Paris 13e) 1080p CZ titulky",
-        "planned_at": "2026-12-09T21:57:40.280209+00:00"
+        "planned_at": "2026-12-09T21:57:48.475593+00:00"
       },
       "previous_target_id": "30988745",
       "prepared": {
@@ -23050,6 +23045,12 @@
         "size_bytes": 8199999999,
         "prepared_at": "2026-11-11T09:46:13.396689+00:00",
         "relay_source_id": "23240065"
+      },
+      "claim": {
+        "worker_id": "083819f0e52e41f49f0a6afec202ba25-shard-0",
+        "claimed_at": "2026-12-09T21:57:48.727761+00:00",
+        "lease_expires_at": "2026-12-10T03:57:48.727761+00:00",
+        "run_id": "48375825114"
       }
     },
     "10731": {
@@ -101325,5 +101326,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:57:40.280222+00:00"
+  "updated_at": "2026-12-09T21:58:12.900690+00:00"
 }
