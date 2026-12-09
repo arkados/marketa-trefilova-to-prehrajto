@@ -29176,6 +29176,14 @@
           "target_video_id": "31422912",
           "permanent": false,
           "attempted_at": "2026-11-26T18:29:29.300292+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "35563675",
+          "target_video_id": "31422912",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T03:56:34.424811+00:00"
         }
       ],
       "last_plan": {
@@ -29183,19 +29191,7 @@
         "display_name": "Jackie Brown 720p CZ Dabing",
         "planned_at": "2026-12-09T03:56:18.557873+00:00"
       },
-      "previous_target_id": "31422912",
-      "prepared": {
-        "target_video_id": "31422912",
-        "size_bytes": 2974540184,
-        "prepared_at": "2026-11-26T18:24:55.123983+00:00",
-        "relay_source_id": "35563675"
-      },
-      "claim": {
-        "worker_id": "66ef9f67ecc64dc29c16f8326112d5f0-shard-0",
-        "claimed_at": "2026-12-09T03:56:22.997418+00:00",
-        "lease_expires_at": "2026-12-09T09:56:22.997418+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31422912"
     },
     "988": {
       "attempts": [
@@ -439058,5 +439054,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T03:56:27.069084+00:00"
+  "updated_at": "2026-12-09T03:56:34.424828+00:00"
 }
