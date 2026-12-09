@@ -397103,6 +397103,12 @@
         "size_bytes": 18437663731,
         "prepared_at": "2026-11-30T15:27:22.996269+00:00",
         "relay_source_id": "31604948"
+      },
+      "claim": {
+        "worker_id": "e5d8926dcea340ae8c09c8a937b38417-shard-0",
+        "claimed_at": "2026-12-09T11:57:17.743776+00:00",
+        "lease_expires_at": "2026-12-09T17:57:17.743776+00:00",
+        "run_id": "48281681027"
       }
     },
     "36715": {
@@ -397448,17 +397454,23 @@
           "attempted_at": "2026-11-30T15:54:05.190516+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "26248749",
-        "display_name": "The Pink Panther (2006) 1080p CZ Dabing",
-        "planned_at": "2026-11-30T15:51:42.523073+00:00"
-      },
       "previous_target_id": "31575622",
-      "prepared": {
+      "upload": {
         "target_video_id": "31575622",
+        "display_name": "The Pink Panther (2006) 1080p CZ Dabing",
+        "source_id": "26248749",
+        "source_url": "https://sdilej.cz/26248749/ruzovy-panter-2006-.mkv",
+        "source_filename": "Růžový panter (2006).mkv",
         "size_bytes": 2567593656,
-        "prepared_at": "2026-11-30T15:51:47.163027+00:00",
-        "relay_source_id": "26248749"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9741294980049133,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-pink-panther-2006-1080p-cz-dabing-mkv/90fb07749fe11426",
+        "uploaded_at": "2026-12-09T11:57:20.123978+00:00"
       }
     },
     "13728": {
@@ -452539,5 +452551,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:57:13.359323+00:00"
+  "updated_at": "2026-12-09T11:57:20.124001+00:00"
 }
