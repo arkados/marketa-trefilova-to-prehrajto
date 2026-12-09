@@ -8301,7 +8301,7 @@
       "last_plan": {
         "source_id": "32388547",
         "display_name": "One Battle After Another 4K CZ titulky",
-        "planned_at": "2026-12-09T22:07:11.218107+00:00"
+        "planned_at": "2026-12-09T22:37:37.071729+00:00"
       },
       "previous_target_id": "30681595",
       "prepared": {
@@ -8309,6 +8309,12 @@
         "size_bytes": 18100000000,
         "prepared_at": "2026-11-01T00:33:09.657864+00:00",
         "relay_source_id": "32388547"
+      },
+      "claim": {
+        "worker_id": "c69613af287848f1854e139fb244a76a-shard-0",
+        "claimed_at": "2026-12-09T22:37:38.121098+00:00",
+        "lease_expires_at": "2026-12-10T04:37:38.121098+00:00",
+        "run_id": "48375825114"
       }
     },
     "692": {
@@ -11571,13 +11577,6 @@
     "1252": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "33537783",
-          "target_video_id": "30747251",
-          "permanent": false,
-          "attempted_at": "2026-12-09T21:06:48.177859+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33537783",
@@ -11591,6 +11590,13 @@
           "target_video_id": "30747251",
           "permanent": false,
           "attempted_at": "2026-12-09T22:07:05.509884+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33537783",
+          "target_video_id": "30747251",
+          "permanent": false,
+          "attempted_at": "2026-12-09T22:37:38.022416+00:00"
         }
       ],
       "last_plan": {
@@ -11604,12 +11610,6 @@
         "size_bytes": 7300000000,
         "prepared_at": "2026-11-03T01:38:25.775623+00:00",
         "relay_source_id": "33537783"
-      },
-      "claim": {
-        "worker_id": "351687c93b0a40ad9c4d7638cae19ee1-shard-0",
-        "claimed_at": "2026-12-09T22:37:32.102107+00:00",
-        "lease_expires_at": "2026-12-10T04:37:32.102107+00:00",
-        "run_id": "48375825114"
       }
     },
     "1171": {
@@ -101301,5 +101301,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:37:32.102136+00:00"
+  "updated_at": "2026-12-09T22:37:38.121125+00:00"
 }
