@@ -391985,6 +391985,14 @@
           "target_video_id": "31570732",
           "permanent": false,
           "attempted_at": "2026-11-30T11:21:47.575998+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34694790",
+          "target_video_id": "31570732",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T11:12:47.862524+00:00"
         }
       ],
       "last_plan": {
@@ -391992,19 +392000,7 @@
         "display_name": "Madea's Destination Wedding 1080p CZ Dabing",
         "planned_at": "2026-12-09T11:12:28.542378+00:00"
       },
-      "previous_target_id": "31570732",
-      "prepared": {
-        "target_video_id": "31570732",
-        "size_bytes": 3092668113,
-        "prepared_at": "2026-11-30T11:17:15.067466+00:00",
-        "relay_source_id": "34694790"
-      },
-      "claim": {
-        "worker_id": "432c09ed9822485a99ef4b07d62e0efa-shard-0",
-        "claimed_at": "2026-12-09T11:12:34.080504+00:00",
-        "lease_expires_at": "2026-12-09T17:12:34.080504+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31570732"
     },
     "24621": {
       "attempts": [
@@ -451596,5 +451592,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:12:41.155465+00:00"
+  "updated_at": "2026-12-09T11:12:47.862552+00:00"
 }
