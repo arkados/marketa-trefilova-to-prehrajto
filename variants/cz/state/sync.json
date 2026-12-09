@@ -412813,6 +412813,12 @@
         "size_bytes": 2269880827,
         "prepared_at": "2026-12-01T13:35:04.955895+00:00",
         "relay_source_id": "30151642"
+      },
+      "claim": {
+        "worker_id": "f72e0509989c474fa26041961e63ff89-shard-0",
+        "claimed_at": "2026-12-09T13:05:17.073734+00:00",
+        "lease_expires_at": "2026-12-09T19:05:17.073734+00:00",
+        "run_id": "48281681027"
       }
     },
     "23804": {
@@ -412825,17 +412831,23 @@
           "attempted_at": "2026-12-01T13:39:24.179543+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "22347640",
-        "display_name": "Excess Baggage SD CZ Dabing",
-        "planned_at": "2026-12-01T13:36:25.255830+00:00"
-      },
       "previous_target_id": "31600789",
-      "prepared": {
+      "upload": {
         "target_video_id": "31600789",
+        "display_name": "Excess Baggage SD CZ Dabing",
+        "source_id": "22347640",
+        "source_url": "https://sdilej.cz/22347640/vyderaci-1997-czdab.avi",
+        "source_filename": "Vyděrači (1997)CZdab.avi",
         "size_bytes": 1469773824,
-        "prepared_at": "2026-12-01T13:36:31.300837+00:00",
-        "relay_source_id": "22347640"
+        "width": 720,
+        "height": 400,
+        "audio_language": "cs",
+        "language_probability": 0.9838719964027405,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/excess-baggage-sd-cz-dabing-avi/9fae3c29a536d8e0",
+        "uploaded_at": "2026-12-09T13:05:19.399172+00:00"
       }
     },
     "20534": {
@@ -455180,5 +455192,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:05:12.813897+00:00"
+  "updated_at": "2026-12-09T13:05:19.399193+00:00"
 }
