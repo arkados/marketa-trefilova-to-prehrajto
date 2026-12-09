@@ -180651,13 +180651,6 @@
           "source_id": "25585197",
           "target_video_id": "31122892",
           "permanent": false,
-          "attempted_at": "2026-11-22T20:40:01.268982+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "25585197",
-          "target_video_id": "31122892",
-          "permanent": false,
           "attempted_at": "2026-11-22T22:23:03.302915+00:00"
         },
         {
@@ -180666,6 +180659,13 @@
           "target_video_id": "31122892",
           "permanent": false,
           "attempted_at": "2026-11-26T17:23:16.745792+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25585197",
+          "target_video_id": "31122892",
+          "permanent": false,
+          "attempted_at": "2026-12-09T03:51:01.808556+00:00"
         }
       ],
       "last_plan": {
@@ -180679,12 +180679,6 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-17T16:33:07.227180+00:00",
         "relay_source_id": "25585197"
-      },
-      "claim": {
-        "worker_id": "1d946315261d46de96381540ab96a22e-shard-0",
-        "claimed_at": "2026-12-09T03:50:54.185808+00:00",
-        "lease_expires_at": "2026-12-09T09:50:54.185808+00:00",
-        "run_id": "48193526281"
       }
     },
     "33238": {
@@ -318498,17 +318492,23 @@
           "attempted_at": "2026-11-26T17:25:54.248591+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "22224349",
-        "display_name": "Deadfall (2012) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T03:50:56.349568+00:00"
-      },
       "previous_target_id": "31421684",
-      "prepared": {
+      "upload": {
         "target_video_id": "31421684",
+        "display_name": "Deadfall (2012) 1080p CZ Dabing",
+        "source_id": "22224349",
+        "source_url": "https://sdilej.cz/22224349/chladnokrevny-2012-krimi-thriller-drama-1080p.-en-cz-dabing.avi",
+        "source_filename": "Chladnokrevný (2012 Krimi-Thriller-Drama-1080p.) en+cz dabing.avi",
         "size_bytes": 1998566750,
-        "prepared_at": "2026-11-26T17:23:20.325041+00:00",
-        "relay_source_id": "22224349"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9729207158088684,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/deadfall-2012-1080p-cz-dabing-avi/e60004767442492f",
+        "uploaded_at": "2026-12-09T03:51:04.401058+00:00"
       }
     },
     "33567": {
@@ -438844,5 +438844,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T03:50:56.349588+00:00"
+  "updated_at": "2026-12-09T03:51:04.401079+00:00"
 }
