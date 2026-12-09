@@ -266917,6 +266917,12 @@
       "source_repair_requested": {
         "source_id": "33853167",
         "requested_at": "2026-12-08T21:09:35.171215+00:00"
+      },
+      "claim": {
+        "worker_id": "3c5c8f2f659945f191f6aafae4ad33f6-shard-0",
+        "claimed_at": "2026-12-09T22:25:56.786199+00:00",
+        "lease_expires_at": "2026-12-10T04:25:56.786199+00:00",
+        "run_id": "48375825114"
       }
     },
     "26285": {
@@ -457538,17 +457544,23 @@
           "attempted_at": "2026-12-04T06:24:47.141118+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33434561",
-        "display_name": "Escape Room (2017) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:25:49.983412+00:00"
-      },
       "previous_target_id": "31707528",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707528",
+        "display_name": "Escape Room (2017) 1080p CZ Dabing",
+        "source_id": "33434561",
+        "source_url": "https://sdilej.cz/33434561/u-nikova-mi-stnost-2017.mp4",
+        "source_filename": "Úniková místnost 2017.mp4",
         "size_bytes": 3411333336,
-        "prepared_at": "2026-12-04T06:21:01.823981+00:00",
-        "relay_source_id": "33434561"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.9788656830787659,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/escape-room-2017-1080p-cz-dabing-mp4/1109e6b135c91572",
+        "uploaded_at": "2026-12-09T22:25:57.834469+00:00"
       }
     },
     "9832": {
@@ -457651,7 +457663,7 @@
       "last_plan": {
         "source_id": "29856287",
         "display_name": "Wishmaster 3: Beyond the Gates of Hell SD CZ Dabing",
-        "planned_at": "2026-12-04T06:24:37.942068+00:00"
+        "planned_at": "2026-12-09T22:25:57.332051+00:00"
       },
       "previous_target_id": "31707563",
       "prepared": {
@@ -462985,5 +462997,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:25:50.907103+00:00"
+  "updated_at": "2026-12-09T22:25:57.834490+00:00"
 }
