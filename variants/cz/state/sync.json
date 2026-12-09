@@ -337620,6 +337620,14 @@
           "target_video_id": "31476242",
           "permanent": false,
           "attempted_at": "2026-11-27T19:50:28.191599+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34449446",
+          "target_video_id": "31476242",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:50:23.689036+00:00"
         }
       ],
       "last_plan": {
@@ -337627,19 +337635,7 @@
         "display_name": "Shelter (2026) 1080p CZ Dabing",
         "planned_at": "2026-12-09T05:50:10.866355+00:00"
       },
-      "previous_target_id": "31476242",
-      "prepared": {
-        "target_video_id": "31476242",
-        "size_bytes": 2415236045,
-        "prepared_at": "2026-11-27T19:48:28.797044+00:00",
-        "relay_source_id": "34449446"
-      },
-      "claim": {
-        "worker_id": "61657c0c814a4c95a78ab63c69d361f6-shard-0",
-        "claimed_at": "2026-12-09T05:50:15.207933+00:00",
-        "lease_expires_at": "2026-12-09T11:50:15.207933+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31476242"
     },
     "31409": {
       "attempts": []
@@ -442117,5 +442113,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:50:16.450331+00:00"
+  "updated_at": "2026-12-09T05:50:23.689052+00:00"
 }
