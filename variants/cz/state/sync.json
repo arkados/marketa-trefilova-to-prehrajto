@@ -324008,6 +324008,14 @@
           "target_video_id": "31439169",
           "permanent": false,
           "attempted_at": "2026-11-27T00:10:01.347872+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34240005",
+          "target_video_id": "31439169",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T04:22:48.554651+00:00"
         }
       ],
       "last_plan": {
@@ -324015,19 +324023,7 @@
         "display_name": "Materialists 1080p CZ Dabing",
         "planned_at": "2026-12-09T04:22:39.882144+00:00"
       },
-      "previous_target_id": "31439169",
-      "prepared": {
-        "target_video_id": "31439169",
-        "size_bytes": 2545535340,
-        "prepared_at": "2026-11-27T00:03:44.816712+00:00",
-        "relay_source_id": "34240005"
-      },
-      "claim": {
-        "worker_id": "33a99f9f5fba4c24aa05c02ed6be94cd-shard-0",
-        "claimed_at": "2026-12-09T04:22:40.452115+00:00",
-        "lease_expires_at": "2026-12-09T10:22:40.452115+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31439169"
     },
     "5711": {
       "attempts": [
@@ -439802,5 +439798,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T04:22:40.452137+00:00"
+  "updated_at": "2026-12-09T04:22:48.554669+00:00"
 }
