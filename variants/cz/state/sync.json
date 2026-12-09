@@ -370958,6 +370958,14 @@
           "target_video_id": "31533536",
           "permanent": false,
           "attempted_at": "2026-11-29T11:21:33.864576+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32817474",
+          "target_video_id": "31533536",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T08:40:45.622825+00:00"
         }
       ],
       "last_plan": {
@@ -370965,19 +370973,7 @@
         "display_name": "Riff Raff 1080p CZ Dabing",
         "planned_at": "2026-12-09T08:40:29.577318+00:00"
       },
-      "previous_target_id": "31533536",
-      "prepared": {
-        "target_video_id": "31533536",
-        "size_bytes": 3084259132,
-        "prepared_at": "2026-11-29T11:17:26.094499+00:00",
-        "relay_source_id": "32817474"
-      },
-      "claim": {
-        "worker_id": "b48170fc0fc644dab784187ccb1c920f-shard-0",
-        "claimed_at": "2026-12-09T08:40:30.009565+00:00",
-        "lease_expires_at": "2026-12-09T14:40:30.009565+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31533536"
     },
     "7027": {
       "attempts": [
@@ -447946,5 +447942,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:40:41.625478+00:00"
+  "updated_at": "2026-12-09T08:40:45.622849+00:00"
 }
