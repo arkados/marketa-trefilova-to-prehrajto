@@ -402731,6 +402731,14 @@
           "target_video_id": "31582714",
           "permanent": false,
           "attempted_at": "2026-11-30T22:25:47.006482+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34237679",
+          "target_video_id": "31582714",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T12:20:33.256862+00:00"
         }
       ],
       "last_plan": {
@@ -402738,13 +402746,7 @@
         "display_name": "Intersection 1080p CZ Dabing",
         "planned_at": "2026-12-09T12:20:24.214965+00:00"
       },
-      "previous_target_id": "31582714",
-      "prepared": {
-        "target_video_id": "31582714",
-        "size_bytes": 2398050714,
-        "prepared_at": "2026-11-30T22:20:09.836727+00:00",
-        "relay_source_id": "34237679"
-      }
+      "previous_target_id": "31582714"
     },
     "8700": {
       "attempts": [
@@ -402758,8 +402760,8 @@
       ],
       "last_plan": {
         "source_id": "32704030",
-        "display_name": "Play Dead (2022) 1080p CZ Dabing",
-        "planned_at": "2026-11-30T22:25:04.122231+00:00"
+        "display_name": "Play Dead 1080p CZ Dabing",
+        "planned_at": "2026-12-09T12:20:28.631264+00:00"
       },
       "previous_target_id": "31582790",
       "prepared": {
@@ -402767,6 +402769,12 @@
         "size_bytes": 2432909183,
         "prepared_at": "2026-11-30T22:25:08.676177+00:00",
         "relay_source_id": "32704030"
+      },
+      "claim": {
+        "worker_id": "61658982f45e41a3be38aa12340f8733-shard-0",
+        "claimed_at": "2026-12-09T12:20:29.163267+00:00",
+        "lease_expires_at": "2026-12-09T18:20:29.163267+00:00",
+        "run_id": "48281681027"
       }
     },
     "29616": {
@@ -453423,5 +453431,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:20:24.214983+00:00"
+  "updated_at": "2026-12-09T12:20:33.256885+00:00"
 }
