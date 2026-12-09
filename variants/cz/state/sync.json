@@ -256381,6 +256381,12 @@
       "source_repair_requested": {
         "source_id": "32032294",
         "requested_at": "2026-12-08T21:06:20.247800+00:00"
+      },
+      "claim": {
+        "worker_id": "9c415f79397e4ea687760b3bc4f63b4e-shard-0",
+        "claimed_at": "2026-12-09T22:22:09.734070+00:00",
+        "lease_expires_at": "2026-12-10T04:22:09.734070+00:00",
+        "run_id": "48375825114"
       }
     },
     "5088": {
@@ -457172,17 +457178,23 @@
           "attempted_at": "2026-12-04T06:10:55.289162+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "26227431",
-        "display_name": "Ouija 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:21:57.811919+00:00"
-      },
       "previous_target_id": "31707396",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707396",
+        "display_name": "Ouija 1080p CZ Dabing",
+        "source_id": "26227431",
+        "source_url": "https://sdilej.cz/26227431/ouija-2014-.mkv",
+        "source_filename": "Ouija (2014).mkv",
         "size_bytes": 2336431069,
-        "prepared_at": "2026-12-04T06:07:06.867391+00:00",
-        "relay_source_id": "26227431"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.9801022410392761,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/ouija-1080p-cz-dabing-mkv/28b354f5d0bbc209",
+        "uploaded_at": "2026-12-09T22:22:10.394828+00:00"
       }
     },
     "10249": {
@@ -462904,5 +462916,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:22:02.681466+00:00"
+  "updated_at": "2026-12-09T22:22:10.394847+00:00"
 }
