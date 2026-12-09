@@ -371651,6 +371651,14 @@
           "target_video_id": "31534350",
           "permanent": false,
           "attempted_at": "2026-11-29T12:04:12.399215+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33218061",
+          "target_video_id": "31534350",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T08:43:31.101459+00:00"
         }
       ],
       "last_plan": {
@@ -371658,19 +371666,7 @@
         "display_name": "Now You See Me: Now You Don't 4K CZ Dabing",
         "planned_at": "2026-12-09T08:43:22.768764+00:00"
       },
-      "previous_target_id": "31534350",
-      "prepared": {
-        "target_video_id": "31534350",
-        "size_bytes": 5110152020,
-        "prepared_at": "2026-11-29T11:57:34.556133+00:00",
-        "relay_source_id": "33218061"
-      },
-      "claim": {
-        "worker_id": "10748ae770434c52a136e9ddafeb5cc5-shard-0",
-        "claimed_at": "2026-12-09T08:43:23.290212+00:00",
-        "lease_expires_at": "2026-12-09T14:43:23.290212+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31534350"
     },
     "20270": {
       "attempts": []
@@ -448050,5 +448046,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:43:23.290241+00:00"
+  "updated_at": "2026-12-09T08:43:31.101480+00:00"
 }
