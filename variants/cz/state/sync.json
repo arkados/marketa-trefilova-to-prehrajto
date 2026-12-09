@@ -354079,6 +354079,12 @@
         "size_bytes": 2089402006,
         "prepared_at": "2026-11-28T22:23:52.492512+00:00",
         "relay_source_id": "16045186"
+      },
+      "claim": {
+        "worker_id": "ae0bdefcaf164d2b87cfdd2b44e2bca0-shard-0",
+        "claimed_at": "2026-12-09T07:28:58.230370+00:00",
+        "lease_expires_at": "2026-12-09T13:28:58.230370+00:00",
+        "run_id": "48243087132"
       }
     },
     "6554": {
@@ -354100,17 +354106,23 @@
           "attempted_at": "2026-11-28T22:28:34.261770+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34830395",
-        "display_name": "2 Alone in Paris (Seuls Two) 720p CZ Dabing",
-        "planned_at": "2026-11-28T22:26:06.029451+00:00"
-      },
       "previous_target_id": "31514462",
-      "prepared": {
+      "upload": {
         "target_video_id": "31514462",
+        "display_name": "2 Alone in Paris (Seuls Two) 720p CZ Dabing",
+        "source_id": "34830395",
+        "source_url": "https://sdilej.cz/34830395/2-blbouni-v-parizi-2008-cz-dabing-720p-hd.avi",
+        "source_filename": "2 blbouni v Paříži 2008 CZ dabing 720p HD.avi",
         "size_bytes": 1952119072,
-        "prepared_at": "2026-11-28T22:26:11.173840+00:00",
-        "relay_source_id": "34830395"
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9384337663650513,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/2-alone-in-paris-seuls-two-720p-cz-dabing-avi/662c9f4876ceba3f",
+        "uploaded_at": "2026-12-09T07:29:00.333293+00:00"
       }
     },
     "17711": {
@@ -444923,5 +444935,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:28:53.930760+00:00"
+  "updated_at": "2026-12-09T07:29:00.333309+00:00"
 }
