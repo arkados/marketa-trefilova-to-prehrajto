@@ -454887,6 +454887,14 @@
           "target_video_id": "31706281",
           "permanent": false,
           "attempted_at": "2026-12-04T04:31:49.802330+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31094273",
+          "target_video_id": "31706281",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T21:18:23.505781+00:00"
         }
       ],
       "last_plan": {
@@ -454894,19 +454902,7 @@
         "display_name": "Panama 1080p CZ Dabing",
         "planned_at": "2026-12-09T21:17:53.278985+00:00"
       },
-      "previous_target_id": "31706281",
-      "prepared": {
-        "target_video_id": "31706281",
-        "size_bytes": 3509423486,
-        "prepared_at": "2026-12-04T04:27:41.023613+00:00",
-        "relay_source_id": "31094273"
-      },
-      "claim": {
-        "worker_id": "bd9b5300ee024a0981f25ab9e88e0f63-shard-0",
-        "claimed_at": "2026-12-09T21:17:55.372672+00:00",
-        "lease_expires_at": "2026-12-10T03:17:55.372672+00:00",
-        "run_id": "48375825114"
-      }
+      "previous_target_id": "31706281"
     },
     "10253": {
       "attempts": []
@@ -462482,5 +462478,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:18:19.751567+00:00"
+  "updated_at": "2026-12-09T21:18:23.505799+00:00"
 }
