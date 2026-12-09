@@ -7266,14 +7266,6 @@
           "source_id": "28240998",
           "target_video_id": "30664033",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-09T19:24:12.025789+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "28240998",
-          "target_video_id": "30664033",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-09T19:33:12.490725+00:00"
         },
         {
@@ -7282,6 +7274,14 @@
           "target_video_id": "30664033",
           "permanent": false,
           "attempted_at": "2026-12-09T20:06:04.521748+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28240998",
+          "target_video_id": "30664033",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T20:47:13.798514+00:00"
         }
       ],
       "last_plan": {
@@ -7295,12 +7295,6 @@
         "size_bytes": 4600000000,
         "prepared_at": "2026-10-31T11:06:21.476853+00:00",
         "relay_source_id": "28240998"
-      },
-      "claim": {
-        "worker_id": "a5aedffc6fa949efb03c06341fc89516-shard-0",
-        "claimed_at": "2026-12-09T20:45:22.158464+00:00",
-        "lease_expires_at": "2026-12-10T02:45:22.158464+00:00",
-        "run_id": "48375825114"
       }
     },
     "606": {
@@ -12331,7 +12325,7 @@
       "last_plan": {
         "source_id": "7674339",
         "display_name": "Bullitt 720p CZ titulky",
-        "planned_at": "2026-12-09T20:46:14.243230+00:00"
+        "planned_at": "2026-12-09T20:46:22.469234+00:00"
       },
       "previous_target_id": "30763383",
       "prepared": {
@@ -12339,6 +12333,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-03T14:13:54.051993+00:00",
         "relay_source_id": "7674339"
+      },
+      "claim": {
+        "worker_id": "fa5af231f7d94b2cae96b09a8d349d66-shard-0",
+        "claimed_at": "2026-12-09T20:46:22.588827+00:00",
+        "lease_expires_at": "2026-12-10T02:46:22.588827+00:00",
+        "run_id": "48375825114"
       }
     },
     "11203": {
@@ -101313,5 +101313,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:46:14.243243+00:00"
+  "updated_at": "2026-12-09T20:47:13.798538+00:00"
 }
