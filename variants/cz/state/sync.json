@@ -72887,7 +72887,7 @@
       "last_plan": {
         "source_id": "22557019",
         "display_name": "Red Rocket 1080p CZ Dabing",
-        "planned_at": "2026-12-02T22:52:56.072464+00:00"
+        "planned_at": "2026-12-09T16:15:00.753116+00:00"
       },
       "previous_target_id": "30840608",
       "prepared": {
@@ -72895,6 +72895,12 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-06T01:22:25.472864+00:00",
         "relay_source_id": "22557019"
+      },
+      "claim": {
+        "worker_id": "41bc4ab0080f46569d790b028ec4acb5-shard-0",
+        "claimed_at": "2026-12-09T16:15:01.303737+00:00",
+        "lease_expires_at": "2026-12-09T22:15:01.303737+00:00",
+        "run_id": "48291740698"
       }
     },
     "1894": {
@@ -437517,6 +437523,14 @@
           "target_video_id": "31662948",
           "permanent": false,
           "attempted_at": "2026-12-02T22:52:46.629467+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33222456",
+          "target_video_id": "31662948",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T16:15:03.225207+00:00"
         }
       ],
       "last_plan": {
@@ -437524,19 +437538,7 @@
         "display_name": "Spiral (Spiral: From the Book of Saw) (2021) 4K CZ Dabing",
         "planned_at": "2026-12-09T16:14:52.753066+00:00"
       },
-      "previous_target_id": "31662948",
-      "prepared": {
-        "target_video_id": "31662948",
-        "size_bytes": 4108310260,
-        "prepared_at": "2026-12-02T22:47:17.145158+00:00",
-        "relay_source_id": "33222456"
-      },
-      "claim": {
-        "worker_id": "88773f585cd945d591a83bd513417204-shard-0",
-        "claimed_at": "2026-12-09T16:14:53.358620+00:00",
-        "lease_expires_at": "2026-12-09T22:14:53.358620+00:00",
-        "run_id": "48291740698"
-      }
+      "previous_target_id": "31662948"
     },
     "8657": {
       "attempts": [
@@ -459387,5 +459389,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T16:14:53.814156+00:00"
+  "updated_at": "2026-12-09T16:15:03.225229+00:00"
 }
