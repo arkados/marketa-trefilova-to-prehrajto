@@ -320703,6 +320703,12 @@
         "size_bytes": 1934154309,
         "prepared_at": "2026-11-26T19:27:00.272663+00:00",
         "relay_source_id": "34689189"
+      },
+      "claim": {
+        "worker_id": "a95dc6400ebc4375a6c346113ded6a9d-shard-0",
+        "claimed_at": "2026-12-09T04:01:48.769964+00:00",
+        "lease_expires_at": "2026-12-09T10:01:48.769964+00:00",
+        "run_id": "48193526281"
       }
     },
     "16920": {
@@ -320718,17 +320724,23 @@
           "attempted_at": "2026-11-26T19:30:10.439724+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "22221242",
-        "display_name": "Centauro 1080p CZ Dabing",
-        "planned_at": "2026-11-26T19:28:05.843108+00:00"
-      },
       "previous_target_id": "31424411",
-      "prepared": {
+      "upload": {
         "target_video_id": "31424411",
+        "display_name": "Centauro 1080p CZ Dabing",
+        "source_id": "22221242",
+        "source_url": "https://sdilej.cz/22221242/centauro-2022-akcni-krimi-thriller-1080p.-cz-dabing.avi",
+        "source_filename": "Centauro (2022 Akční-Krimi-Thriller-1080p.) cz dabing.avi",
         "size_bytes": 1945623724,
-        "prepared_at": "2026-11-26T19:28:10.399483+00:00",
-        "relay_source_id": "22221242"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9763762950897217,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/centauro-1080p-cz-dabing-avi/f84a7e10241af2d5",
+        "uploaded_at": "2026-12-09T04:01:51.289809+00:00"
       }
     },
     "5713": {
@@ -439220,5 +439232,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T04:01:44.695378+00:00"
+  "updated_at": "2026-12-09T04:01:51.289826+00:00"
 }
