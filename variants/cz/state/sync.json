@@ -440930,6 +440930,14 @@
           "target_video_id": "31667741",
           "permanent": false,
           "attempted_at": "2026-12-03T02:29:26.748319+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "31839610",
+          "target_video_id": "31667741",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T16:55:01.707892+00:00"
         }
       ],
       "last_plan": {
@@ -440943,12 +440951,6 @@
         "size_bytes": 3891694939,
         "prepared_at": "2026-12-03T02:23:18.297230+00:00",
         "relay_source_id": "31839610"
-      },
-      "claim": {
-        "worker_id": "58fdf0c34d684e488669cdf28b929928-shard-0",
-        "claimed_at": "2026-12-09T16:53:08.496046+00:00",
-        "lease_expires_at": "2026-12-09T22:53:08.496046+00:00",
-        "run_id": "48291740698"
       }
     },
     "35684": {
@@ -440998,7 +441000,7 @@
       "last_plan": {
         "source_id": "27550615",
         "display_name": "Pinocchio (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-03T02:24:51.166245+00:00"
+        "planned_at": "2026-12-09T16:54:54.255183+00:00"
       },
       "previous_target_id": "31667772",
       "prepared": {
@@ -441006,6 +441008,12 @@
         "size_bytes": 3070086125,
         "prepared_at": "2026-12-03T02:24:57.219247+00:00",
         "relay_source_id": "27550615"
+      },
+      "claim": {
+        "worker_id": "701bbb1113b4407282077f357a61e82f-shard-0",
+        "claimed_at": "2026-12-09T16:54:54.794360+00:00",
+        "lease_expires_at": "2026-12-09T22:54:54.794360+00:00",
+        "run_id": "48291740698"
       }
     },
     "9375": {
@@ -460014,5 +460022,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T16:54:44.416217+00:00"
+  "updated_at": "2026-12-09T16:55:01.707909+00:00"
 }
