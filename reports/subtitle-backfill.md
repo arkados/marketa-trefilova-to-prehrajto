@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-09T20:54:58.989608+00:00
+Poslední aktualizace (UTC): 2026-12-09T20:55:25.178934+00:00
 
 Zkontrolováno videí: 785. Další stránka kontroly: 0.
 
@@ -153,7 +153,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Volhynia (Wołyń) 720p CZ titulky](https://prehraj.to/volhynia-wolyn-720p-cz-titulky-mkv/a7372a0be8306f2c) (ID 30745166) | [Sdílej 13881903](https://sdilej.cz/13881903/volyn-2016-polsky-cz-tit.mkv) | target_unavailable | 2026-12-09T20:03:20.939451+00:00 |
 | [When Evil Lurks (Cuando acecha la maldad) 1080p CZ Titulky](https://prehraj.to/when-evil-lurks-cuando-acecha-la-maldad-1080p-cz-titulky-mkv/ed964c363b3daa75) (ID 31007827) | [Sdílej 27144377](https://sdilej.cz/27144377/when-evil-lurks-webrip-es-titulky-cz-2023.mkv) | target_unavailable | 2026-12-09T20:31:53.236055+00:00 |
 | [Your Name (Kimi no na wa.) 1080p CZ Titulky](https://prehraj.to/your-name-kimi-no-na-wa-cz-titulky-mkv/5008a4b452be6fa9) (ID 30595306) | [Sdílej 35309289](https://sdilej.cz/35309289/kimi.no.na.wa.2016.cz.titulky.mkv) | upload_unconfirmed | 2026-12-09T20:01:46.637112+00:00 |
-| [Zítra to roztočíme, drahoušku…! 1080p CZ Titulky](https://prehraj.to/zitra-to-roztocime-drahousku-1080p-cz-titulky-mkv/fe0703727ec748f9) (ID 31035642) | [Sdílej 32837775](https://sdilej.cz/32837775/zitra-to-roztocime-drahousku-1976.mkv) | source_unavailable | 2026-12-09T19:54:39.660569+00:00 |
+| [Zítra to roztočíme, drahoušku…! 1080p CZ Titulky](https://prehraj.to/zitra-to-roztocime-drahousku-1080p-cz-titulky-mkv/fe0703727ec748f9) (ID 31035642) | [Sdílej 32837775](https://sdilej.cz/32837775/zitra-to-roztocime-drahousku-1976.mkv) | source_unavailable | 2026-12-09T20:55:25.177367+00:00 |
 
 Zpracovávaná videa se kontrolují znovu. Chybějící zdrojové stopy se znovu prověřují nejdříve za sedm dní.
 
