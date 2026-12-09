@@ -339851,6 +339851,14 @@
           "target_video_id": "31478053",
           "permanent": false,
           "attempted_at": "2026-11-27T21:19:19.600125+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34878727",
+          "target_video_id": "31478053",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T06:10:28.921374+00:00"
         }
       ],
       "last_plan": {
@@ -339858,19 +339866,7 @@
         "display_name": "Wild Child 1080p CZ Dabing",
         "planned_at": "2026-12-09T06:10:13.730785+00:00"
       },
-      "previous_target_id": "31478053",
-      "prepared": {
-        "target_video_id": "31478053",
-        "size_bytes": 4310435413,
-        "prepared_at": "2026-11-27T21:15:00.115382+00:00",
-        "relay_source_id": "34878727"
-      },
-      "claim": {
-        "worker_id": "a6ddc269cd7b4db1b694bccca4b2bd0e-shard-0",
-        "claimed_at": "2026-12-09T06:10:21.854874+00:00",
-        "lease_expires_at": "2026-12-09T12:10:21.854874+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31478053"
     },
     "6620": {
       "attempts": [
@@ -442485,5 +442481,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:10:24.248760+00:00"
+  "updated_at": "2026-12-09T06:10:28.921393+00:00"
 }
