@@ -343741,6 +343741,14 @@
           "target_video_id": "31482172",
           "permanent": false,
           "attempted_at": "2026-11-28T00:27:11.468341+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34667298",
+          "target_video_id": "31482172",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T06:48:42.438101+00:00"
         }
       ],
       "last_plan": {
@@ -343748,13 +343756,7 @@
         "display_name": "Christmas Eve in Miller's Point 1080p CZ Dabing",
         "planned_at": "2026-12-09T06:48:28.446962+00:00"
       },
-      "previous_target_id": "31482172",
-      "prepared": {
-        "target_video_id": "31482172",
-        "size_bytes": 3009597589,
-        "prepared_at": "2026-11-28T00:22:09.066604+00:00",
-        "relay_source_id": "34667298"
-      }
+      "previous_target_id": "31482172"
     },
     "5878": {
       "attempts": [
@@ -343815,7 +343817,7 @@
       "last_plan": {
         "source_id": "12903538",
         "display_name": "The Promise (2016) SD CZ Dabing",
-        "planned_at": "2026-11-28T00:27:22.204066+00:00"
+        "planned_at": "2026-12-09T06:48:32.713486+00:00"
       },
       "previous_target_id": "31482270",
       "prepared": {
@@ -343823,6 +343825,12 @@
         "size_bytes": 1667918982,
         "prepared_at": "2026-11-28T00:27:27.146295+00:00",
         "relay_source_id": "12903538"
+      },
+      "claim": {
+        "worker_id": "710779495bc046d4a7c0f118402b0ed7-shard-0",
+        "claimed_at": "2026-12-09T06:48:33.136316+00:00",
+        "lease_expires_at": "2026-12-09T12:48:33.136316+00:00",
+        "run_id": "48243087132"
       }
     },
     "7620": {
@@ -443113,5 +443121,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:48:28.446977+00:00"
+  "updated_at": "2026-12-09T06:48:42.438118+00:00"
 }
