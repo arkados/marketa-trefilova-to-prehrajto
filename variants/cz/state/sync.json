@@ -370461,6 +370461,14 @@
           "target_video_id": "31532989",
           "permanent": false,
           "attempted_at": "2026-11-29T10:54:58.148367+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29033221",
+          "target_video_id": "31532989",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T08:38:16.218985+00:00"
         }
       ],
       "last_plan": {
@@ -370468,19 +370476,7 @@
         "display_name": "Englemageren 1080p CZ Dabing",
         "planned_at": "2026-12-09T08:38:04.426133+00:00"
       },
-      "previous_target_id": "31532989",
-      "prepared": {
-        "target_video_id": "31532989",
-        "size_bytes": 1977959087,
-        "prepared_at": "2026-11-29T10:52:59.378158+00:00",
-        "relay_source_id": "29033221"
-      },
-      "claim": {
-        "worker_id": "36c4bc0c239e472c96cc5d60d26ff784-shard-0",
-        "claimed_at": "2026-12-09T08:38:08.647112+00:00",
-        "lease_expires_at": "2026-12-09T14:38:08.647112+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31532989"
     },
     "33925": {
       "attempts": []
@@ -447835,5 +447831,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:38:11.135292+00:00"
+  "updated_at": "2026-12-09T08:38:16.219004+00:00"
 }
