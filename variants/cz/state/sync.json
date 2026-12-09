@@ -381308,6 +381308,12 @@
         "size_bytes": 4937878766,
         "prepared_at": "2026-11-30T02:18:25.743951+00:00",
         "relay_source_id": "35174166"
+      },
+      "claim": {
+        "worker_id": "320bafd9fb904f80a35d6bd62e026835-shard-0",
+        "claimed_at": "2026-12-09T09:23:30.534127+00:00",
+        "lease_expires_at": "2026-12-09T15:23:30.534127+00:00",
+        "run_id": "48243087132"
       }
     },
     "23440": {
@@ -381320,17 +381326,23 @@
           "attempted_at": "2026-11-30T02:26:12.795990+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34704426",
-        "display_name": "TC 2000 720p CZ Dabing",
-        "planned_at": "2026-11-30T02:20:10.997206+00:00"
-      },
       "previous_target_id": "31558416",
-      "prepared": {
+      "upload": {
         "target_video_id": "31558416",
+        "display_name": "TC 2000 720p CZ Dabing",
+        "source_id": "34704426",
+        "source_url": "https://sdilej.cz/34704426/tygri-spary-2-1993-cz-dabing.mp4",
+        "source_filename": "Tygří spáry 2 (1993) CZ Dabing.mp4",
         "size_bytes": 2435102993,
-        "prepared_at": "2026-11-30T02:20:15.811589+00:00",
-        "relay_source_id": "34704426"
+        "width": 1334,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9270845651626587,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/tc-2000-720p-cz-dabing-mp4/829da8dd4e16ae22",
+        "uploaded_at": "2026-12-09T09:23:34.752464+00:00"
       }
     },
     "24443": {
@@ -449733,5 +449745,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:23:26.914641+00:00"
+  "updated_at": "2026-12-09T09:23:34.752481+00:00"
 }
