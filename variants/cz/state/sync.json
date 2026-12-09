@@ -439904,6 +439904,14 @@
           "target_video_id": "31666077",
           "permanent": false,
           "attempted_at": "2026-12-03T01:26:06.748371+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "27033620",
+          "target_video_id": "31666077",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T16:25:38.097504+00:00"
         }
       ],
       "last_plan": {
@@ -439911,19 +439919,7 @@
         "display_name": "Fool's Paradise 1080p CZ Dabing",
         "planned_at": "2026-12-09T16:25:29.315472+00:00"
       },
-      "previous_target_id": "31666077",
-      "prepared": {
-        "target_video_id": "31666077",
-        "size_bytes": 2548093886,
-        "prepared_at": "2026-12-03T01:19:35.895271+00:00",
-        "relay_source_id": "27033620"
-      },
-      "claim": {
-        "worker_id": "1bf02324562d485e801c250dbb7aa85e-shard-0",
-        "claimed_at": "2026-12-09T16:25:29.867175+00:00",
-        "lease_expires_at": "2026-12-09T22:25:29.867175+00:00",
-        "run_id": "48291740698"
-      }
+      "previous_target_id": "31666077"
     },
     "28880": {
       "attempts": [
@@ -459819,5 +459815,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T16:25:29.867195+00:00"
+  "updated_at": "2026-12-09T16:25:38.097513+00:00"
 }
