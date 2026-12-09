@@ -327285,6 +327285,14 @@
           "target_video_id": "31458805",
           "permanent": false,
           "attempted_at": "2026-11-27T06:45:29.222269+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "11462124",
+          "target_video_id": "31458805",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T04:43:59.839451+00:00"
         }
       ],
       "last_plan": {
@@ -327292,19 +327300,7 @@
         "display_name": "A Star Is Born (1976) 1080p CZ Dabing",
         "planned_at": "2026-12-09T04:43:50.328553+00:00"
       },
-      "previous_target_id": "31458805",
-      "prepared": {
-        "target_video_id": "31458805",
-        "size_bytes": 3078174828,
-        "prepared_at": "2026-11-27T06:39:02.999561+00:00",
-        "relay_source_id": "11462124"
-      },
-      "claim": {
-        "worker_id": "2bacf48ef3384499b9cd29a49572d6f4-shard-0",
-        "claimed_at": "2026-12-09T04:43:53.849312+00:00",
-        "lease_expires_at": "2026-12-09T10:43:53.849312+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31458805"
     },
     "9092": {
       "attempts": [
@@ -440346,5 +440342,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T04:43:56.250188+00:00"
+  "updated_at": "2026-12-09T04:43:59.839468+00:00"
 }
