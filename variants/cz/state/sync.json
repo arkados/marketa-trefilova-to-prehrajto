@@ -444819,6 +444819,12 @@
         "size_bytes": 2343619874,
         "prepared_at": "2026-12-03T11:49:45.172459+00:00",
         "relay_source_id": "33238275"
+      },
+      "claim": {
+        "worker_id": "ab8a380b3c6040e195650faa69749b19-shard-0",
+        "claimed_at": "2026-12-09T17:35:28.766843+00:00",
+        "lease_expires_at": "2026-12-09T23:35:28.766843+00:00",
+        "run_id": "48291740698"
       }
     },
     "19936": {
@@ -444892,17 +444898,23 @@
           "attempted_at": "2026-12-03T12:07:36.354044+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30907384",
-        "display_name": "Supernova (2000) 720p CZ Dabing",
-        "planned_at": "2026-12-03T11:57:43.655365+00:00"
-      },
       "previous_target_id": "31680899",
-      "prepared": {
+      "upload": {
         "target_video_id": "31680899",
+        "display_name": "Supernova (2000) 720p CZ Dabing",
+        "source_id": "30907384",
+        "source_url": "https://sdilej.cz/30907384/supernova-2000-cz.avi",
+        "source_filename": "Supernova-(2000)cz.avi",
         "size_bytes": 1655418302,
-        "prepared_at": "2026-12-03T11:57:49.531165+00:00",
-        "relay_source_id": "30907384"
+        "width": 1280,
+        "height": 544,
+        "audio_language": "cs",
+        "language_probability": 0.9064968824386597,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/supernova-2000-720p-cz-dabing-avi/67f1c3a0661cd5bc",
+        "uploaded_at": "2026-12-09T17:35:32.052115+00:00"
       }
     },
     "27517": {
@@ -460733,5 +460745,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T17:35:20.529189+00:00"
+  "updated_at": "2026-12-09T17:35:32.052131+00:00"
 }
