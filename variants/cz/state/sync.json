@@ -337276,6 +337276,14 @@
           "target_video_id": "31476120",
           "permanent": false,
           "attempted_at": "2026-11-27T19:42:30.130668+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33204399",
+          "target_video_id": "31476120",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:48:13.739413+00:00"
         }
       ],
       "last_plan": {
@@ -337283,19 +337291,7 @@
         "display_name": "The Protégé 1080p CZ Dabing",
         "planned_at": "2026-12-09T05:48:02.018929+00:00"
       },
-      "previous_target_id": "31476120",
-      "prepared": {
-        "target_video_id": "31476120",
-        "size_bytes": 2398682909,
-        "prepared_at": "2026-11-27T19:40:28.995262+00:00",
-        "relay_source_id": "33204399"
-      },
-      "claim": {
-        "worker_id": "1fa214cd5394488b88b2e68748bf3b69-shard-0",
-        "claimed_at": "2026-12-09T05:48:02.505234+00:00",
-        "lease_expires_at": "2026-12-09T11:48:02.505234+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31476120"
     },
     "30769": {
       "attempts": []
@@ -442067,5 +442063,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:48:08.857282+00:00"
+  "updated_at": "2026-12-09T05:48:13.739440+00:00"
 }
