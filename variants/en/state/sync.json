@@ -22154,7 +22154,7 @@
       "last_plan": {
         "source_id": "28930526",
         "display_name": "Arthur the King 1080p CZ titulky",
-        "planned_at": "2026-12-09T21:58:20.634356+00:00"
+        "planned_at": "2026-12-09T21:58:29.082739+00:00"
       },
       "previous_target_id": "30984204",
       "prepared": {
@@ -22162,17 +22162,16 @@
         "size_bytes": 6100000000,
         "prepared_at": "2026-11-10T15:46:16.176627+00:00",
         "relay_source_id": "28930526"
+      },
+      "claim": {
+        "worker_id": "b9877d79137d4453acbe4c0d3779b7ce-shard-0",
+        "claimed_at": "2026-12-09T21:58:29.337071+00:00",
+        "lease_expires_at": "2026-12-10T03:58:29.337071+00:00",
+        "run_id": "48375825114"
       }
     },
     "19061": {
       "attempts": [
-        {
-          "status": "target_processing",
-          "source_id": "11267704",
-          "target_video_id": "30984466",
-          "permanent": false,
-          "attempted_at": "2026-12-09T20:06:59.314182+00:00"
-        },
         {
           "status": "target_lookup_failed",
           "permanent": false,
@@ -22187,6 +22186,14 @@
           "target_video_id": "30984466",
           "permanent": false,
           "attempted_at": "2026-12-09T21:11:42.540533+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "11267704",
+          "target_video_id": "30984466",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T21:59:02.706652+00:00"
         }
       ],
       "last_plan": {
@@ -22200,12 +22207,6 @@
         "size_bytes": 7000000000,
         "prepared_at": "2026-11-10T16:31:37.585049+00:00",
         "relay_source_id": "11267704"
-      },
-      "claim": {
-        "worker_id": "3d1f7bbc7f854cee9271cf921560fa19-shard-0",
-        "claimed_at": "2026-12-09T21:57:10.537826+00:00",
-        "lease_expires_at": "2026-12-10T03:57:10.537826+00:00",
-        "run_id": "48375825114"
       }
     },
     "13483": {
@@ -101326,5 +101327,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:58:20.634369+00:00"
+  "updated_at": "2026-12-09T21:59:02.706670+00:00"
 }
