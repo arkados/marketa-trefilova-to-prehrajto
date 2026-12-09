@@ -9892,6 +9892,12 @@
       "source_repair_requested": {
         "source_id": "34836329",
         "requested_at": "2026-12-08T19:23:43.732637+00:00"
+      },
+      "claim": {
+        "worker_id": "ce79083f7faf44ffa2be86994bd56dbc-shard-0",
+        "claimed_at": "2026-12-09T20:20:52.049867+00:00",
+        "lease_expires_at": "2026-12-10T02:20:52.049867+00:00",
+        "run_id": "48375825114"
       }
     },
     "356": {
@@ -453855,7 +453861,7 @@
       "last_plan": {
         "source_id": "35074957",
         "display_name": "Blonde Ambition 1080p CZ Dabing",
-        "planned_at": "2026-12-04T03:39:44.026153+00:00"
+        "planned_at": "2026-12-09T20:20:53.470460+00:00"
       },
       "previous_target_id": "31705466",
       "prepared": {
@@ -453933,17 +453939,23 @@
           "attempted_at": "2026-12-04T03:47:49.404218+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "26233653",
-        "display_name": "Deuce Bigalow: European Gigolo 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:20:45.674412+00:00"
-      },
       "previous_target_id": "31705563",
-      "prepared": {
+      "upload": {
         "target_video_id": "31705563",
+        "display_name": "Deuce Bigalow: European Gigolo 1080p CZ Dabing",
+        "source_id": "26233653",
+        "source_url": "https://sdilej.cz/26233653/deuce-bigalow-evropsky-gigolo-2005-.mkv",
+        "source_filename": "Deuce Bigalow Evropský gigolo (2005).mkv",
         "size_bytes": 2296065433,
-        "prepared_at": "2026-12-04T03:44:49.346777+00:00",
-        "relay_source_id": "26233653"
+        "width": 1920,
+        "height": 1024,
+        "audio_language": "cs",
+        "language_probability": 0.9400990009307861,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/deuce-bigalow-european-gigolo-1080p-cz-dabing-mkv/91e8bc4cc605857f",
+        "uploaded_at": "2026-12-09T20:20:53.978320+00:00"
       }
     },
     "28155": {
@@ -462292,5 +462304,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:20:46.733854+00:00"
+  "updated_at": "2026-12-09T20:20:53.978339+00:00"
 }
