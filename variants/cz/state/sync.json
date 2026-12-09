@@ -407429,6 +407429,12 @@
         "size_bytes": 3549312730,
         "prepared_at": "2026-12-01T02:47:02.049920+00:00",
         "relay_source_id": "34681987"
+      },
+      "claim": {
+        "worker_id": "20d4b9c0037242d199dce14a2ccabb32-shard-0",
+        "claimed_at": "2026-12-09T12:39:34.696821+00:00",
+        "lease_expires_at": "2026-12-09T18:39:34.696821+00:00",
+        "run_id": "48281681027"
       }
     },
     "7736": {
@@ -407467,17 +407473,23 @@
           "attempted_at": "2026-12-01T02:54:01.268295+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30754401",
-        "display_name": "Ewoks: The Battle for Endor 1080p CZ Dabing",
-        "planned_at": "2026-12-01T02:50:18.034786+00:00"
-      },
       "previous_target_id": "31586653",
-      "prepared": {
+      "upload": {
         "target_video_id": "31586653",
+        "display_name": "Ewoks: The Battle for Endor 1080p CZ Dabing",
+        "source_id": "30754401",
+        "source_url": "https://sdilej.cz/30754401/star-wars-bitva-o-planetu-endor-1985-czdab-h264.mkv",
+        "source_filename": "Star Wars Bitva o planetu Endor (1985) CZdab H264.mkv",
         "size_bytes": 3065970832,
-        "prepared_at": "2026-12-01T02:50:23.537131+00:00",
-        "relay_source_id": "30754401"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9192929863929749,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/ewoks-the-battle-for-endor-1080p-cz-dabing-mkv/b4b9d5e28127e4aa",
+        "uploaded_at": "2026-12-09T12:39:36.941815+00:00"
       }
     },
     "20643": {
@@ -454237,5 +454249,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:39:30.758228+00:00"
+  "updated_at": "2026-12-09T12:39:36.941837+00:00"
 }
