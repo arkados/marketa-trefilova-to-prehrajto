@@ -12299,13 +12299,6 @@
     "10956": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "7674339",
-          "target_video_id": "30763383",
-          "permanent": false,
-          "attempted_at": "2026-12-09T20:06:25.696947+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "7674339",
@@ -12319,6 +12312,14 @@
           "target_video_id": "30763383",
           "permanent": false,
           "attempted_at": "2026-12-09T21:10:49.168892+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "7674339",
+          "target_video_id": "30763383",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T21:57:32.794882+00:00"
         }
       ],
       "last_plan": {
@@ -12332,12 +12333,6 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-03T14:13:54.051993+00:00",
         "relay_source_id": "7674339"
-      },
-      "claim": {
-        "worker_id": "82a33c4782904e5091f871c22e5e0c53-shard-0",
-        "claimed_at": "2026-12-09T21:55:27.575539+00:00",
-        "lease_expires_at": "2026-12-10T03:55:27.575539+00:00",
-        "run_id": "48375825114"
       }
     },
     "11203": {
@@ -22197,7 +22192,7 @@
       "last_plan": {
         "source_id": "11267704",
         "display_name": "Border (Gräns) 1080p CZ titulky",
-        "planned_at": "2026-12-09T21:57:01.758744+00:00"
+        "planned_at": "2026-12-09T21:57:10.286248+00:00"
       },
       "previous_target_id": "30984466",
       "prepared": {
@@ -22205,6 +22200,12 @@
         "size_bytes": 7000000000,
         "prepared_at": "2026-11-10T16:31:37.585049+00:00",
         "relay_source_id": "11267704"
+      },
+      "claim": {
+        "worker_id": "3d1f7bbc7f854cee9271cf921560fa19-shard-0",
+        "claimed_at": "2026-12-09T21:57:10.537826+00:00",
+        "lease_expires_at": "2026-12-10T03:57:10.537826+00:00",
+        "run_id": "48375825114"
       }
     },
     "13483": {
@@ -101324,5 +101325,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:57:01.758757+00:00"
+  "updated_at": "2026-12-09T21:57:32.794902+00:00"
 }
