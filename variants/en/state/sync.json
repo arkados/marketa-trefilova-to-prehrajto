@@ -8276,14 +8276,6 @@
     "523": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32388547",
-          "target_video_id": "30681595",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-09T20:03:03.864688+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32388547",
           "target_video_id": "30681595",
@@ -8296,6 +8288,14 @@
           "target_video_id": "30681595",
           "permanent": false,
           "attempted_at": "2026-12-09T21:06:58.942863+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32388547",
+          "target_video_id": "30681595",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T21:45:49.725464+00:00"
         }
       ],
       "last_plan": {
@@ -8309,12 +8309,6 @@
         "size_bytes": 18100000000,
         "prepared_at": "2026-11-01T00:33:09.657864+00:00",
         "relay_source_id": "32388547"
-      },
-      "claim": {
-        "worker_id": "9bf3c9edf82f489897c09be97c0c8e50-shard-0",
-        "claimed_at": "2026-12-09T21:43:53.760268+00:00",
-        "lease_expires_at": "2026-12-10T03:43:53.760268+00:00",
-        "run_id": "48375825114"
       }
     },
     "692": {
@@ -22454,7 +22448,7 @@
       "last_plan": {
         "source_id": "35468703",
         "display_name": "The Great Hack 1080p CZ titulky",
-        "planned_at": "2026-12-09T21:44:19.762398+00:00"
+        "planned_at": "2026-12-09T21:44:27.882333+00:00"
       },
       "previous_target_id": "30986211",
       "prepared": {
@@ -22462,6 +22456,12 @@
         "size_bytes": 7000000000,
         "prepared_at": "2026-11-10T23:36:41.333188+00:00",
         "relay_source_id": "35468703"
+      },
+      "claim": {
+        "worker_id": "60c18118214d4fe1be6724a4bc28c22c-shard-0",
+        "claimed_at": "2026-12-09T21:44:28.140347+00:00",
+        "lease_expires_at": "2026-12-10T03:44:28.140347+00:00",
+        "run_id": "48375825114"
       }
     },
     "28024": {
@@ -101311,5 +101311,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:44:19.762412+00:00"
+  "updated_at": "2026-12-09T21:45:49.725482+00:00"
 }
