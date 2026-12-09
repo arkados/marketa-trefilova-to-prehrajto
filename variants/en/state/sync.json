@@ -1755,14 +1755,6 @@
     "118": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33013175",
-          "target_video_id": "30597835",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-09T21:56:00.184488+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "33013175",
           "target_video_id": "30597835",
@@ -1775,6 +1767,13 @@
           "target_video_id": "30597835",
           "permanent": false,
           "attempted_at": "2026-12-09T22:49:28.634017+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33013175",
+          "target_video_id": "30597835",
+          "permanent": false,
+          "attempted_at": "2026-12-09T23:19:44.635574+00:00"
         }
       ],
       "last_plan": {
@@ -1788,12 +1787,6 @@
         "size_bytes": 35700000000,
         "prepared_at": "2026-10-28T23:45:04.154960+00:00",
         "relay_source_id": "33013175"
-      },
-      "claim": {
-        "worker_id": "2bca106add8a4bafb3fcea8b56ae02a2-shard-0",
-        "claimed_at": "2026-12-09T23:19:36.917094+00:00",
-        "lease_expires_at": "2026-12-10T05:19:36.917094+00:00",
-        "run_id": "48422807913"
       }
     },
     "125": {
@@ -7289,7 +7282,7 @@
       "last_plan": {
         "source_id": "28240998",
         "display_name": "Poor Things 1080p CZ titulky",
-        "planned_at": "2026-12-09T22:49:33.206991+00:00"
+        "planned_at": "2026-12-09T23:19:44.253939+00:00"
       },
       "previous_target_id": "30664033",
       "prepared": {
@@ -7297,6 +7290,12 @@
         "size_bytes": 4600000000,
         "prepared_at": "2026-10-31T11:06:21.476853+00:00",
         "relay_source_id": "28240998"
+      },
+      "claim": {
+        "worker_id": "fb2f8c7144c44faa9c9792b719c1f218-shard-0",
+        "claimed_at": "2026-12-09T23:19:44.368861+00:00",
+        "lease_expires_at": "2026-12-10T05:19:44.368861+00:00",
+        "run_id": "48422807913"
       }
     },
     "606": {
@@ -101279,5 +101278,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:19:36.917116+00:00"
+  "updated_at": "2026-12-09T23:19:44.635583+00:00"
 }
