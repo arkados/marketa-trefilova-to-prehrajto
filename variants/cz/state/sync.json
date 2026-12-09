@@ -326005,6 +326005,14 @@
           "target_video_id": "31453153",
           "permanent": false,
           "attempted_at": "2026-11-27T02:56:14.224127+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33079140",
+          "target_video_id": "31453153",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T04:34:59.214055+00:00"
         }
       ],
       "last_plan": {
@@ -326012,19 +326020,7 @@
         "display_name": "A Quiet Place: Day One 4K CZ Dabing",
         "planned_at": "2026-12-09T04:34:46.590097+00:00"
       },
-      "previous_target_id": "31453153",
-      "prepared": {
-        "target_video_id": "31453153",
-        "size_bytes": 4647232554,
-        "prepared_at": "2026-11-27T02:44:48.564915+00:00",
-        "relay_source_id": "33079140"
-      },
-      "claim": {
-        "worker_id": "86ba39bad240471e843cf2dfadf5a667-shard-0",
-        "claimed_at": "2026-12-09T04:34:51.177804+00:00",
-        "lease_expires_at": "2026-12-09T10:34:51.177804+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31453153"
     },
     "33280": {
       "attempts": []
@@ -440136,5 +440132,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T04:34:52.519595+00:00"
+  "updated_at": "2026-12-09T04:34:59.214076+00:00"
 }
