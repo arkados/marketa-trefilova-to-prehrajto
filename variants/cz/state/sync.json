@@ -458043,6 +458043,14 @@
           "target_video_id": "31707688",
           "permanent": false,
           "attempted_at": "2026-12-04T07:24:50.394297+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34704010",
+          "target_video_id": "31707688",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T22:54:11.698350+00:00"
         }
       ],
       "last_plan": {
@@ -458050,19 +458058,7 @@
         "display_name": "Vice (2015) 4K CZ Dabing",
         "planned_at": "2026-12-09T22:53:55.346208+00:00"
       },
-      "previous_target_id": "31707688",
-      "prepared": {
-        "target_video_id": "31707688",
-        "size_bytes": 41299412512,
-        "prepared_at": "2026-12-04T06:37:30.516240+00:00",
-        "relay_source_id": "34704010"
-      },
-      "claim": {
-        "worker_id": "6d2155d18d8d424690a97cd35d92d906-shard-0",
-        "claimed_at": "2026-12-09T22:54:00.904663+00:00",
-        "lease_expires_at": "2026-12-10T04:54:00.904663+00:00",
-        "run_id": "48422807913"
-      }
+      "previous_target_id": "31707688"
     },
     "11737": {
       "attempts": [
@@ -459179,7 +459175,7 @@
       "last_plan": {
         "source_id": "24658862",
         "display_name": "American Ninja V (American Ninja 5) SD CZ Dabing",
-        "planned_at": "2026-12-04T07:25:04.019309+00:00"
+        "planned_at": "2026-12-09T22:54:10.344950+00:00"
       },
       "previous_target_id": "31708117",
       "prepared": {
@@ -459187,6 +459183,12 @@
         "size_bytes": 1187583298,
         "prepared_at": "2026-12-04T07:25:09.052079+00:00",
         "relay_source_id": "24658862"
+      },
+      "claim": {
+        "worker_id": "26475730681540179e503929e12eb786-shard-0",
+        "claimed_at": "2026-12-09T22:54:11.080088+00:00",
+        "lease_expires_at": "2026-12-10T04:54:11.080088+00:00",
+        "run_id": "48422807913"
       }
     },
     "23370": {
@@ -463265,5 +463267,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:54:04.642646+00:00"
+  "updated_at": "2026-12-09T22:54:11.698369+00:00"
 }
