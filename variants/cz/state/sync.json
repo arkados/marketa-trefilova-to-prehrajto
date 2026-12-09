@@ -415671,6 +415671,14 @@
           "target_video_id": "31605184",
           "permanent": false,
           "attempted_at": "2026-12-01T16:32:11.790824+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34592920",
+          "target_video_id": "31605184",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T13:24:29.874846+00:00"
         }
       ],
       "last_plan": {
@@ -415678,19 +415686,7 @@
         "display_name": "The Spy Next Door 1080p CZ Dabing",
         "planned_at": "2026-12-09T13:24:19.636470+00:00"
       },
-      "previous_target_id": "31605184",
-      "prepared": {
-        "target_video_id": "31605184",
-        "size_bytes": 4102518884,
-        "prepared_at": "2026-12-01T16:23:56.437736+00:00",
-        "relay_source_id": "34592920"
-      },
-      "claim": {
-        "worker_id": "4efa49614b804b15a8647d74f322a229-shard-0",
-        "claimed_at": "2026-12-09T13:24:20.180289+00:00",
-        "lease_expires_at": "2026-12-09T19:24:20.180289+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31605184"
     },
     "10302": {
       "attempts": [
@@ -455601,5 +455597,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:24:20.180336+00:00"
+  "updated_at": "2026-12-09T13:24:29.874873+00:00"
 }
