@@ -383858,6 +383858,14 @@
           "target_video_id": "31563020",
           "permanent": false,
           "attempted_at": "2026-11-30T04:54:02.026323+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34883608",
+          "target_video_id": "31563020",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T09:36:20.922356+00:00"
         }
       ],
       "last_plan": {
@@ -383865,19 +383873,7 @@
         "display_name": "Something Borrowed 1080p CZ Dabing",
         "planned_at": "2026-12-09T09:36:11.591229+00:00"
       },
-      "previous_target_id": "31563020",
-      "prepared": {
-        "target_video_id": "31563020",
-        "size_bytes": 4935920621,
-        "prepared_at": "2026-11-30T04:48:16.061120+00:00",
-        "relay_source_id": "34883608"
-      },
-      "claim": {
-        "worker_id": "d78133252ce44d45a88fbcb22699184a-shard-0",
-        "claimed_at": "2026-12-09T09:36:12.028454+00:00",
-        "lease_expires_at": "2026-12-09T15:36:12.028454+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31563020"
     },
     "34239": {
       "attempts": []
@@ -450188,5 +450184,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:36:17.300982+00:00"
+  "updated_at": "2026-12-09T09:36:20.922378+00:00"
 }
