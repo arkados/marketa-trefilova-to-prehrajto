@@ -407416,6 +407416,14 @@
           "target_video_id": "31586600",
           "permanent": false,
           "attempted_at": "2026-12-01T02:51:56.139006+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34681987",
+          "target_video_id": "31586600",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T12:39:40.650488+00:00"
         }
       ],
       "last_plan": {
@@ -407423,19 +407431,7 @@
         "display_name": "Aftermath (2024) [ID 9034] 1080p CZ Dabing",
         "planned_at": "2026-12-09T12:39:30.758210+00:00"
       },
-      "previous_target_id": "31586600",
-      "prepared": {
-        "target_video_id": "31586600",
-        "size_bytes": 3549312730,
-        "prepared_at": "2026-12-01T02:47:02.049920+00:00",
-        "relay_source_id": "34681987"
-      },
-      "claim": {
-        "worker_id": "20d4b9c0037242d199dce14a2ccabb32-shard-0",
-        "claimed_at": "2026-12-09T12:39:34.696821+00:00",
-        "lease_expires_at": "2026-12-09T18:39:34.696821+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31586600"
     },
     "7736": {
       "attempts": [
@@ -454249,5 +454245,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:39:36.941837+00:00"
+  "updated_at": "2026-12-09T12:39:40.650512+00:00"
 }
