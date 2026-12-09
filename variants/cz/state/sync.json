@@ -342125,6 +342125,12 @@
         "size_bytes": 24653022680,
         "prepared_at": "2026-11-27T22:42:30.156593+00:00",
         "relay_source_id": "29053583"
+      },
+      "claim": {
+        "worker_id": "78f9e4599db542eab07b23b6a8c762be-shard-0",
+        "claimed_at": "2026-12-09T06:43:28.283361+00:00",
+        "lease_expires_at": "2026-12-09T12:43:28.283361+00:00",
+        "run_id": "48243087132"
       }
     },
     "19499": {
@@ -342614,17 +342620,23 @@
           "attempted_at": "2026-11-27T23:43:30.960337+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "12149421",
-        "display_name": "Brightburn 4K CZ Dabing",
-        "planned_at": "2026-11-27T23:19:28.721757+00:00"
-      },
       "previous_target_id": "31481015",
-      "prepared": {
+      "upload": {
         "target_video_id": "31481015",
+        "display_name": "Brightburn 4K CZ Dabing",
+        "source_id": "12149421",
+        "source_url": "https://sdilej.cz/12149421/brightburn.2019.2160p.bluray.x265.10bit.sdr.dts-hd.ma.truehd.5.1cz.eng.mkv",
+        "source_filename": "Brightburn.2019.2160p.BluRay.x265.10bit.SDR.DTS-HD.MA.TrueHD.5.1CZ.ENG.mkv",
         "size_bytes": 18968087183,
-        "prepared_at": "2026-11-27T23:19:37.023870+00:00",
-        "relay_source_id": "12149421"
+        "width": 3840,
+        "height": 1608,
+        "audio_language": "cs",
+        "language_probability": 0.8423411846160889,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/brightburn-4k-cz-dabing-mkv/9e322740f03c0bb1",
+        "uploaded_at": "2026-12-09T06:43:30.820475+00:00"
       }
     },
     "11125": {
@@ -442942,5 +442954,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:43:24.184768+00:00"
+  "updated_at": "2026-12-09T06:43:30.820492+00:00"
 }
