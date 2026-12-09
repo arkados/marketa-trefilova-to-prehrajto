@@ -115586,7 +115586,13 @@
         "target_video_id": "31911057",
         "size_bytes": 938756174,
         "prepared_at": "2026-12-09T09:57:03.023957+00:00",
-        "relay_source_id": "34787060"
+        "relay_source_id": "34787060",
+        "transfer_receipt": {
+          "target_video_id": "31911057",
+          "size_bytes": 938756174,
+          "source_bytes_read": 938756174,
+          "http_status": 201
+        }
       }
     },
     "14952": {
@@ -115596,7 +115602,19 @@
       "attempts": []
     },
     "18876": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34776042",
+        "display_name": "Darling (2015).mp4",
+        "planned_at": "2026-12-09T09:58:00.226774+00:00",
+        "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "f4fd687171bd400db5c56f09464bf4ad-shard-0",
+        "claimed_at": "2026-12-09T09:58:00.361294+00:00",
+        "lease_expires_at": "2026-12-09T15:58:00.361294+00:00",
+        "run_id": "48243087132"
+      }
     },
     "36640": {
       "attempts": []
@@ -136261,5 +136279,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:57:03.023978+00:00"
+  "updated_at": "2026-12-09T09:58:01.712207+00:00"
 }
