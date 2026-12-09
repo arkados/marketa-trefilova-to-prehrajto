@@ -378847,6 +378847,12 @@
         "size_bytes": 2063277642,
         "prepared_at": "2026-11-29T23:18:11.755835+00:00",
         "relay_source_id": "18635736"
+      },
+      "claim": {
+        "worker_id": "3c2a7d9895e848319eec0446acb5110b-shard-0",
+        "claimed_at": "2026-12-09T09:11:46.033222+00:00",
+        "lease_expires_at": "2026-12-09T15:11:46.033222+00:00",
+        "run_id": "48243087132"
       }
     },
     "30852": {
@@ -378929,17 +378935,23 @@
           "attempted_at": "2026-11-29T23:35:59.766486+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "26637772",
-        "display_name": "Dirty SD CZ Dabing",
-        "planned_at": "2026-11-29T23:28:41.887602+00:00"
-      },
       "previous_target_id": "31554007",
-      "prepared": {
+      "upload": {
         "target_video_id": "31554007",
+        "display_name": "Dirty SD CZ Dabing",
+        "source_id": "26637772",
+        "source_url": "https://sdilej.cz/26637772/spina-2005-cz.avi",
+        "source_filename": "Spina_2005_CZ.avi",
         "size_bytes": 931538572,
-        "prepared_at": "2026-11-29T23:28:52.931536+00:00",
-        "relay_source_id": "26637772"
+        "width": 720,
+        "height": 576,
+        "audio_language": "cs",
+        "language_probability": 0.9659024477005005,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/dirty-sd-cz-dabing-avi/64e0c2bb5e5f515e",
+        "uploaded_at": "2026-12-09T09:11:48.063175+00:00"
       }
     },
     "27787": {
@@ -449320,5 +449332,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:11:42.488455+00:00"
+  "updated_at": "2026-12-09T09:11:48.063194+00:00"
 }
