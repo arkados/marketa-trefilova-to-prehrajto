@@ -114803,7 +114803,13 @@
         "target_video_id": "31910264",
         "size_bytes": 581385216,
         "prepared_at": "2026-12-09T09:18:21.499042+00:00",
-        "relay_source_id": "34777066"
+        "relay_source_id": "34777066",
+        "transfer_receipt": {
+          "target_video_id": "31910264",
+          "size_bytes": 581385216,
+          "source_bytes_read": 581385216,
+          "http_status": 201
+        }
       }
     },
     "7805": {
@@ -114813,7 +114819,19 @@
       "attempts": []
     },
     "32368": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34774820",
+        "display_name": "Wiener-Dog (2016).mp4",
+        "planned_at": "2026-12-09T09:19:11.841260+00:00",
+        "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "f1d42abcf0da4ceaa17ed927b6525650-shard-0",
+        "claimed_at": "2026-12-09T09:19:11.953893+00:00",
+        "lease_expires_at": "2026-12-09T15:19:11.953893+00:00",
+        "run_id": "48243087132"
+      }
     },
     "13655": {
       "attempts": []
@@ -135901,5 +135919,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:18:21.499062+00:00"
+  "updated_at": "2026-12-09T09:19:12.063455+00:00"
 }
