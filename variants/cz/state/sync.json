@@ -455874,6 +455874,14 @@
           "target_video_id": "31706963",
           "permanent": false,
           "attempted_at": "2026-12-04T05:23:03.945385+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "20476305",
+          "target_video_id": "31706963",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T21:30:07.008515+00:00"
         }
       ],
       "last_plan": {
@@ -455881,19 +455889,7 @@
         "display_name": "Escape Plan: The Extractors 1080p CZ Dabing",
         "planned_at": "2026-12-09T21:29:47.838387+00:00"
       },
-      "previous_target_id": "31706963",
-      "prepared": {
-        "target_video_id": "31706963",
-        "size_bytes": 3244928733,
-        "prepared_at": "2026-12-04T05:19:09.557737+00:00",
-        "relay_source_id": "20476305"
-      },
-      "claim": {
-        "worker_id": "f3c5844443384205a9fabb9bc07dafab-shard-0",
-        "claimed_at": "2026-12-09T21:29:53.744173+00:00",
-        "lease_expires_at": "2026-12-10T03:29:53.744173+00:00",
-        "run_id": "48375825114"
-      }
+      "previous_target_id": "31706963"
     },
     "25384": {
       "attempts": [
@@ -462674,5 +462670,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:29:56.145520+00:00"
+  "updated_at": "2026-12-09T21:30:07.008534+00:00"
 }
