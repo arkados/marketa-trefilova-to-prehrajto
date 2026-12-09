@@ -332510,6 +332510,14 @@
           "target_video_id": "31471388",
           "permanent": false,
           "attempted_at": "2026-11-27T15:42:37.440210+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34164658",
+          "target_video_id": "31471388",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:13:04.903865+00:00"
         }
       ],
       "last_plan": {
@@ -332517,19 +332525,7 @@
         "display_name": "Capture the Flag (Atrapa la bandera) 1080p CZ Dabing",
         "planned_at": "2026-12-09T05:12:54.238993+00:00"
       },
-      "previous_target_id": "31471388",
-      "prepared": {
-        "target_video_id": "31471388",
-        "size_bytes": 1985250410,
-        "prepared_at": "2026-11-27T15:37:44.955586+00:00",
-        "relay_source_id": "34164658"
-      },
-      "claim": {
-        "worker_id": "d8c7ef3fdf614da088a6c95fa241ea13-shard-0",
-        "claimed_at": "2026-12-09T05:12:54.731630+00:00",
-        "lease_expires_at": "2026-12-09T11:12:54.731630+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31471388"
     },
     "27121": {
       "attempts": [
@@ -441247,5 +441243,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:13:01.352431+00:00"
+  "updated_at": "2026-12-09T05:13:04.903884+00:00"
 }
