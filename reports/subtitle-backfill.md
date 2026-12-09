@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-09T21:23:16.595697+00:00
+Poslední aktualizace (UTC): 2026-12-09T21:23:28.467227+00:00
 
 Zkontrolováno videí: 785. Další stránka kontroly: 0.
 
@@ -115,7 +115,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Paris, 13th District (Les Olympiades, Paris 13e) 1080p CZ titulky](https://prehraj.to/paris-13th-district-les-olympiades-paris-13e-1080p-cz-titulky-mkv/6e441a58f8608b99) (ID 30988745) | [Sdílej 23240065](https://sdilej.cz/23240065/pariz-13.-obvod-les-olympiades-1080p-2021-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-09T20:31:23.240866+00:00 |
 | [Pillion 1080p CZ Titulky](https://prehraj.to/pillion-1080p-cz-titulky-mkv/62a244197da04bbf) (ID 31013758) | [Sdílej 34465941](https://sdilej.cz/34465941/pillion-2025-.mkv) | upload_unconfirmed | 2026-12-09T20:32:07.081204+00:00 |
 | [Poor Things 1080p CZ titulky](https://prehraj.to/poor-things-1080p-cz-titulky-mkv/de58b83d9d75655d) (ID 30664033) | [Sdílej 28240998](https://sdilej.cz/28240998/poor.things-2023-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-09T21:03:01.838926+00:00 |
-| [Queen of Hearts (Dronningen) 1080p CZ titulky](https://prehraj.to/queen-of-hearts-dronningen-1080p-cz-titulky-mkv/add428a7f119488e) (ID 30987463) | [Sdílej 16607977](https://sdilej.cz/16607977/srdcova-kralovna-1080p-5.1dan-cz-titulky-2019.mkv) | target_unavailable | 2026-12-09T20:22:37.214796+00:00 |
+| [Queen of Hearts (Dronningen) 1080p CZ titulky](https://prehraj.to/queen-of-hearts-dronningen-1080p-cz-titulky-mkv/add428a7f119488e) (ID 30987463) | [Sdílej 16607977](https://sdilej.cz/16607977/srdcova-kralovna-1080p-5.1dan-cz-titulky-2019.mkv) | target_unavailable | 2026-12-09T21:23:20.581303+00:00 |
 | [Rental Family 1080p CZ Titulky](https://prehraj.to/rental-family-1080p-cz-titulky-mp4/a1a16ac5b338c17c) (ID 30699789) | [Sdílej 33092843](https://sdilej.cz/33092843/rental-family-2025-cz-titulky.mp4) | upload_unconfirmed | 2026-12-09T21:03:49.035418+00:00 |
 | [Requiem for a Dream 1080p CZ titulky](https://prehraj.to/requiem-for-a-dream-1080p-cz-titulky-mkv/c63b14022d43238e) (ID 30676098) | [Sdílej 22817696](https://sdilej.cz/22817696/requiem-for-a-dream-2000-bdrip-1080p-hevc-en-cz-commentary.mkv) | target_unavailable | 2026-12-09T21:03:22.832509+00:00 |
 | [Rose Island (L'incredibile storia dell'Isola delle Rose) 1080p CZ Titulky](https://prehraj.to/rose-island-l-incredibile-storia-dell-isola-delle-rose-1080p-cz-titulky-mkv/1a02e2a380215670) (ID 30985967) | [Sdílej 14916136](https://sdilej.cz/14916136/rose.island.2020.1080p.nf.web-dl.dd5.1.x264.en.ita.cz.tit.mkv) | target_unavailable | 2026-12-09T21:22:33.502883+00:00 |
