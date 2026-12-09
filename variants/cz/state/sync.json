@@ -417380,6 +417380,12 @@
         "size_bytes": 3379658932,
         "prepared_at": "2026-12-01T18:06:03.399758+00:00",
         "relay_source_id": "30188755"
+      },
+      "claim": {
+        "worker_id": "3b88731fc55f4d41b30a1022378f40d2-shard-0",
+        "claimed_at": "2026-12-09T13:32:48.592040+00:00",
+        "lease_expires_at": "2026-12-09T19:32:48.592040+00:00",
+        "run_id": "48281681027"
       }
     },
     "18103": {
@@ -417392,17 +417398,23 @@
           "attempted_at": "2026-12-01T18:15:20.714620+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "20378915",
-        "display_name": "The Final 1080p CZ Dabing",
-        "planned_at": "2026-12-01T18:09:03.374576+00:00"
-      },
       "previous_target_id": "31608312",
-      "prepared": {
+      "upload": {
         "target_video_id": "31608312",
+        "display_name": "The Final 1080p CZ Dabing",
+        "source_id": "20378915",
+        "source_url": "https://sdilej.cz/20378915/camp.rock.2.velky.koncert-camp.rock.2.the.final.jam.2010.1080p.bluray.h265.dd.2.0.cz.aac.5.1.en-mla.mkv",
+        "source_filename": "Camp.Rock.2.Velky.koncert-Camp.Rock.2.The.Final.Jam.2010.1080p.BluRay.H265.DD.2.0.CZ.AAC.5.1.EN-Mla.mkv",
         "size_bytes": 1890131833,
-        "prepared_at": "2026-12-01T18:09:08.988297+00:00",
-        "relay_source_id": "20378915"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9586028456687927,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-final-1080p-cz-dabing-mkv/3012c7bfa8c5cff1",
+        "uploaded_at": "2026-12-09T13:32:51.446157+00:00"
       }
     },
     "28640": {
@@ -455844,5 +455856,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:32:42.452058+00:00"
+  "updated_at": "2026-12-09T13:32:51.446179+00:00"
 }
