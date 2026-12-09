@@ -353874,6 +353874,12 @@
         "size_bytes": 3839337389,
         "prepared_at": "2026-11-28T22:08:22.372269+00:00",
         "relay_source_id": "34884267"
+      },
+      "claim": {
+        "worker_id": "f29e2bdd06a24945b2b74e19e43a0c5a-shard-0",
+        "claimed_at": "2026-12-09T07:28:18.173961+00:00",
+        "lease_expires_at": "2026-12-09T13:28:18.173961+00:00",
+        "run_id": "48243087132"
       }
     },
     "26744": {
@@ -353918,17 +353924,23 @@
           "attempted_at": "2026-11-28T22:21:09.355824+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "31071456",
-        "display_name": "A Man Apart 1080p CZ Dabing",
-        "planned_at": "2026-11-28T22:17:13.621982+00:00"
-      },
       "previous_target_id": "31514204",
-      "prepared": {
+      "upload": {
         "target_video_id": "31514204",
+        "display_name": "A Man Apart 1080p CZ Dabing",
+        "source_id": "31071456",
+        "source_url": "https://sdilej.cz/31071456/osamely-mstitel.mp4",
+        "source_filename": "Osamělý mstitel.mp4",
         "size_bytes": 2590588703,
-        "prepared_at": "2026-11-28T22:17:18.770449+00:00",
-        "relay_source_id": "31071456"
+        "width": 1920,
+        "height": 960,
+        "audio_language": "cs",
+        "language_probability": 0.965141236782074,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/a-man-apart-1080p-cz-dabing-mp4/bbae0c919017f526",
+        "uploaded_at": "2026-12-09T07:28:20.207641+00:00"
       }
     },
     "12942": {
@@ -444897,5 +444909,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:28:11.868156+00:00"
+  "updated_at": "2026-12-09T07:28:20.207659+00:00"
 }
