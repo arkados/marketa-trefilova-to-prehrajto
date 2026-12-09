@@ -369875,6 +369875,14 @@
           "target_video_id": "31532114",
           "permanent": false,
           "attempted_at": "2026-11-29T10:22:25.079119+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29547902",
+          "target_video_id": "31532114",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T08:35:57.541070+00:00"
         }
       ],
       "last_plan": {
@@ -369882,19 +369890,7 @@
         "display_name": "Without a Paddle 1080p CZ Dabing",
         "planned_at": "2026-12-09T08:35:49.206256+00:00"
       },
-      "previous_target_id": "31532114",
-      "prepared": {
-        "target_video_id": "31532114",
-        "size_bytes": 2542519650,
-        "prepared_at": "2026-11-29T10:19:57.025810+00:00",
-        "relay_source_id": "29547902"
-      },
-      "claim": {
-        "worker_id": "32e6d04924fc4179b77ce574456a85d3-shard-0",
-        "claimed_at": "2026-12-09T08:35:49.642637+00:00",
-        "lease_expires_at": "2026-12-09T14:35:49.642637+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31532114"
     },
     "7434": {
       "attempts": [
@@ -369932,7 +369928,7 @@
       "last_plan": {
         "source_id": "33348041",
         "display_name": "Orphan: First Kill 1080p CZ Dabing",
-        "planned_at": "2026-11-29T10:20:56.848949+00:00"
+        "planned_at": "2026-12-09T08:35:55.346943+00:00"
       },
       "previous_target_id": "31532133",
       "prepared": {
@@ -369940,6 +369936,12 @@
         "size_bytes": 2345603842,
         "prepared_at": "2026-11-29T10:21:01.546554+00:00",
         "relay_source_id": "33348041"
+      },
+      "claim": {
+        "worker_id": "de5d235c622a4dcfa40295367dbdd8df-shard-0",
+        "claimed_at": "2026-12-09T08:35:55.801945+00:00",
+        "lease_expires_at": "2026-12-09T14:35:55.801945+00:00",
+        "run_id": "48243087132"
       }
     },
     "23704": {
@@ -447734,5 +447736,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:35:50.051726+00:00"
+  "updated_at": "2026-12-09T08:35:57.541092+00:00"
 }
