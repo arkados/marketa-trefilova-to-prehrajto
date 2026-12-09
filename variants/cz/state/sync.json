@@ -98511,6 +98511,12 @@
       "source_repair_requested": {
         "source_id": "31441620",
         "requested_at": "2026-12-08T20:12:00.124008+00:00"
+      },
+      "claim": {
+        "worker_id": "2cc9e680ca7a4dfda0351d9d264f363b-shard-0",
+        "claimed_at": "2026-12-09T21:22:05.536497+00:00",
+        "lease_expires_at": "2026-12-10T03:22:05.536497+00:00",
+        "run_id": "48375825114"
       }
     },
     "2655": {
@@ -99438,7 +99444,7 @@
       "last_plan": {
         "source_id": "33205518",
         "display_name": "Ready or Not 4K CZ Dabing",
-        "planned_at": "2026-12-09T21:21:59.234172+00:00"
+        "planned_at": "2026-12-09T21:22:07.018805+00:00"
       },
       "source_repair_requested": {
         "source_id": "33205518",
@@ -455286,7 +455292,7 @@
       "last_plan": {
         "source_id": "32354342",
         "display_name": "Psycho (1998) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T04:48:17.803740+00:00"
+        "planned_at": "2026-12-09T21:22:06.553903+00:00"
       },
       "previous_target_id": "31706615",
       "prepared": {
@@ -455306,17 +455312,23 @@
           "attempted_at": "2026-12-04T04:51:14.213584+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34692048",
-        "display_name": "Vikingdom SD CZ Dabing",
-        "planned_at": "2026-12-09T21:21:54.765679+00:00"
-      },
       "previous_target_id": "31706650",
-      "prepared": {
+      "upload": {
         "target_video_id": "31706650",
+        "display_name": "Vikingdom SD CZ Dabing",
+        "source_id": "34692048",
+        "source_url": "https://sdilej.cz/34692048/kralovstvi-vikingu-2013-cz-dabing.mp4",
+        "source_filename": "Království Vikingů (2013) CZ Dabing.mp4",
         "size_bytes": 1163021023,
-        "prepared_at": "2026-12-04T04:50:15.332708+00:00",
-        "relay_source_id": "34692048"
+        "width": 720,
+        "height": 388,
+        "audio_language": "cs",
+        "language_probability": 0.9792832732200623,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/vikingdom-sd-cz-dabing-mp4/4e59a74dfcfef2cd",
+        "uploaded_at": "2026-12-09T21:22:07.562159+00:00"
       }
     },
     "31641": {
@@ -462544,5 +462556,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:21:59.234185+00:00"
+  "updated_at": "2026-12-09T21:22:07.562177+00:00"
 }
