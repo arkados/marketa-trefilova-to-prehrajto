@@ -397312,6 +397312,12 @@
         "size_bytes": 2216267712,
         "prepared_at": "2026-11-30T15:36:29.532833+00:00",
         "relay_source_id": "32152317"
+      },
+      "claim": {
+        "worker_id": "97dd60fa10334c61b1907290f0bdf81f-shard-0",
+        "claimed_at": "2026-12-09T11:56:39.029958+00:00",
+        "lease_expires_at": "2026-12-09T17:56:39.029958+00:00",
+        "run_id": "48281681027"
       }
     },
     "30752": {
@@ -397327,17 +397333,23 @@
           "attempted_at": "2026-11-30T15:43:39.581022+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34772945",
-        "display_name": "Seance 1080p CZ Dabing",
-        "planned_at": "2026-11-30T15:37:11.423059+00:00"
-      },
       "previous_target_id": "31575451",
-      "prepared": {
+      "upload": {
         "target_video_id": "31575451",
+        "display_name": "Seance 1080p CZ Dabing",
+        "source_id": "34772945",
+        "source_url": "https://sdilej.cz/34772945/france-2021-.mp4",
+        "source_filename": "France (2021).mp4",
         "size_bytes": 3790230057,
-        "prepared_at": "2026-11-30T15:37:15.666269+00:00",
-        "relay_source_id": "34772945"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.8213411569595337,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/seance-1080p-cz-dabing-mp4/4d326588f592464c",
+        "uploaded_at": "2026-12-09T11:56:41.547318+00:00"
       }
     },
     "8228": {
@@ -452519,5 +452531,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:56:30.840528+00:00"
+  "updated_at": "2026-12-09T11:56:41.547339+00:00"
 }
