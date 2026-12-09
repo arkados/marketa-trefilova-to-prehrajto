@@ -450400,6 +450400,14 @@
           "target_video_id": "31697334",
           "permanent": false,
           "attempted_at": "2026-12-03T23:11:16.758793+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30213776",
+          "target_video_id": "31697334",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T18:19:24.991860+00:00"
         }
       ],
       "last_plan": {
@@ -450407,13 +450415,7 @@
         "display_name": "Tarot 1080p CZ Dabing",
         "planned_at": "2026-12-09T18:19:15.012190+00:00"
       },
-      "previous_target_id": "31697334",
-      "prepared": {
-        "target_video_id": "31697334",
-        "size_bytes": 2031132608,
-        "prepared_at": "2026-12-03T23:05:03.908264+00:00",
-        "relay_source_id": "30213776"
-      }
+      "previous_target_id": "31697334"
     },
     "9716": {
       "attempts": [
@@ -450454,7 +450456,7 @@
       "last_plan": {
         "source_id": "31771428",
         "display_name": "Smurfs 1080p CZ Dabing",
-        "planned_at": "2026-12-03T23:07:27.572221+00:00"
+        "planned_at": "2026-12-09T18:19:21.256208+00:00"
       },
       "previous_target_id": "31697397",
       "prepared": {
@@ -450462,6 +450464,12 @@
         "size_bytes": 1961753736,
         "prepared_at": "2026-12-03T23:07:32.424741+00:00",
         "relay_source_id": "31771428"
+      },
+      "claim": {
+        "worker_id": "ca9516567d9341e3bfd93ddeafa165d8-shard-0",
+        "claimed_at": "2026-12-09T18:19:21.777875+00:00",
+        "lease_expires_at": "2026-12-10T00:19:21.777875+00:00",
+        "run_id": "48291740698"
       }
     },
     "20086": {
@@ -461644,5 +461652,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T18:19:15.012204+00:00"
+  "updated_at": "2026-12-09T18:19:24.991878+00:00"
 }
