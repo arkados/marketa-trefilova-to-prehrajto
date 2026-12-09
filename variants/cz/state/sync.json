@@ -393656,6 +393656,12 @@
         "size_bytes": 3837144070,
         "prepared_at": "2026-11-30T12:47:48.990388+00:00",
         "relay_source_id": "32778166"
+      },
+      "claim": {
+        "worker_id": "1aff63ce30984fd490b25f3c4179d447-shard-0",
+        "claimed_at": "2026-12-09T11:27:27.767721+00:00",
+        "lease_expires_at": "2026-12-09T17:27:27.767721+00:00",
+        "run_id": "48281681027"
       }
     },
     "8906": {
@@ -393700,17 +393706,23 @@
           "attempted_at": "2026-11-30T12:52:06.830902+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30145342",
-        "display_name": "Michael (1996) 1080p CZ Dabing",
-        "planned_at": "2026-11-30T12:49:04.896996+00:00"
-      },
       "previous_target_id": "31572775",
-      "prepared": {
+      "upload": {
         "target_video_id": "31572775",
+        "display_name": "Michael (1996) 1080p CZ Dabing",
+        "source_id": "30145342",
+        "source_url": "https://sdilej.cz/30145342/jako-vejce-vejci-1996-multiplicity-andie-mac-dowell-michael-keaton-eng-cz-dab.-eng-cz-ttl..mkv",
+        "source_filename": "Jako vejce vejci-1996 (Multiplicity-Andie Mac Dowell,Michael Keaton) eng+cz dab.,eng+cz ttl..mkv",
         "size_bytes": 2535706172,
-        "prepared_at": "2026-11-30T12:49:10.503604+00:00",
-        "relay_source_id": "30145342"
+        "width": 1920,
+        "height": 808,
+        "audio_language": "cs",
+        "language_probability": 0.9767743945121765,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/michael-1996-1080p-cz-dabing-mkv/4b116c1bdc2e46db",
+        "uploaded_at": "2026-12-09T11:27:30.340202+00:00"
       }
     },
     "29092": {
@@ -451878,5 +451890,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:27:24.156943+00:00"
+  "updated_at": "2026-12-09T11:27:30.340225+00:00"
 }
