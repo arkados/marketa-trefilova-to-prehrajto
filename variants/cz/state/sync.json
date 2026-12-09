@@ -124226,6 +124226,12 @@
       "source_repair_requested": {
         "source_id": "32962863",
         "requested_at": "2026-12-08T20:17:31.529775+00:00"
+      },
+      "claim": {
+        "worker_id": "47445fbef9684168ac71bdac54b023fa-shard-0",
+        "claimed_at": "2026-12-09T21:31:42.096403+00:00",
+        "lease_expires_at": "2026-12-10T03:31:42.096403+00:00",
+        "run_id": "48375825114"
       }
     },
     "2984": {
@@ -456110,17 +456116,23 @@
           "attempted_at": "2026-12-04T05:31:26.047736+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30694922",
-        "display_name": "Dr. Dolittle 3 1080p CZ Dabing",
-        "planned_at": "2026-12-09T21:31:30.154980+00:00"
-      },
       "previous_target_id": "31707047",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707047",
+        "display_name": "Dr. Dolittle 3 1080p CZ Dabing",
+        "source_id": "30694922",
+        "source_url": "https://sdilej.cz/30694922/dr.-dolittle-3-hraji-kyla-pratt-kristen-wilson-2006-cz-dab-leg.mkv",
+        "source_filename": "Dr. Dolittle 3 - (Hrají Kyla Pratt, Kristen Wilson)(2006) CZ dab Leg.mkv",
         "size_bytes": 1898699469,
-        "prepared_at": "2026-12-04T05:29:19.213284+00:00",
-        "relay_source_id": "30694922"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9589124321937561,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/dr-dolittle-3-1080p-cz-dabing-mkv/a17eed3913172155",
+        "uploaded_at": "2026-12-09T21:31:42.906460+00:00"
       }
     },
     "18125": {
@@ -462700,5 +462712,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:31:31.102849+00:00"
+  "updated_at": "2026-12-09T21:31:42.906478+00:00"
 }
