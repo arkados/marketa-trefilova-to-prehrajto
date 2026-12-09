@@ -278830,6 +278830,12 @@
       "source_repair_requested": {
         "source_id": "34083064",
         "requested_at": "2026-12-08T21:12:05.801033+00:00"
+      },
+      "claim": {
+        "worker_id": "ebd1a1e7db3140d4b70dfe9b2c0eeabb-shard-0",
+        "claimed_at": "2026-12-09T22:29:08.208281+00:00",
+        "lease_expires_at": "2026-12-10T04:29:08.208281+00:00",
+        "run_id": "48375825114"
       }
     },
     "7258": {
@@ -458068,17 +458074,23 @@
           "attempted_at": "2026-12-04T06:42:56.389428+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "21206564",
-        "display_name": "Black Eagle 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:29:01.596099+00:00"
-      },
       "previous_target_id": "31707718",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707718",
+        "display_name": "Black Eagle 1080p CZ Dabing",
+        "source_id": "21206564",
+        "source_url": "https://sdilej.cz/21206564/cerny-orel-1988-cz-dabong-zdeno791.mkv",
+        "source_filename": "Cerny orel 1988 Cz dabong Zdeno791.mkv",
         "size_bytes": 2348736908,
-        "prepared_at": "2026-12-04T06:41:05.717718+00:00",
-        "relay_source_id": "21206564"
+        "width": 1920,
+        "height": 1040,
+        "audio_language": "cs",
+        "language_probability": 0.7926925420761108,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/black-eagle-1080p-cz-dabing-mkv/6b3b4503ca1c92b7",
+        "uploaded_at": "2026-12-09T22:29:09.247444+00:00"
       }
     },
     "32387": {
@@ -458129,7 +458141,7 @@
       "last_plan": {
         "source_id": "32105220",
         "display_name": "A Day to Die 720p CZ Dabing",
-        "planned_at": "2026-12-04T06:42:34.554257+00:00"
+        "planned_at": "2026-12-09T22:29:08.749260+00:00"
       },
       "previous_target_id": "31707732",
       "prepared": {
@@ -463071,5 +463083,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:29:02.517464+00:00"
+  "updated_at": "2026-12-09T22:29:09.247465+00:00"
 }
