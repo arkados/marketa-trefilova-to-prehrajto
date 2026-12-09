@@ -243,7 +243,7 @@
       "last_plan": {
         "source_id": "26227362",
         "display_name": "The Lord of the Rings: The Fellowship of the Ring 1080p CZ titulky",
-        "planned_at": "2026-12-09T19:58:28.759611+00:00"
+        "planned_at": "2026-12-09T20:15:01.722512+00:00"
       },
       "previous_target_id": "30582771",
       "prepared": {
@@ -251,6 +251,12 @@
         "size_bytes": 4400000000,
         "prepared_at": "2026-10-28T09:35:24.990917+00:00",
         "relay_source_id": "26227362"
+      },
+      "claim": {
+        "worker_id": "b7c4b6f216b548d780d7b45f9e87214c-shard-0",
+        "claimed_at": "2026-12-09T20:15:01.836217+00:00",
+        "lease_expires_at": "2026-12-10T02:15:01.836217+00:00",
+        "run_id": "48375825114"
       }
     },
     "24": {
@@ -8320,13 +8326,6 @@
           "source_id": "26167173",
           "target_video_id": "30682158",
           "permanent": false,
-          "attempted_at": "2026-12-09T18:22:01.423066+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "26167173",
-          "target_video_id": "30682158",
-          "permanent": false,
           "attempted_at": "2026-12-09T19:17:47.858688+00:00"
         },
         {
@@ -8336,6 +8335,13 @@
           "target_video_id": "30682158",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-09T19:58:53.745766+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "26167173",
+          "target_video_id": "30682158",
+          "permanent": false,
+          "attempted_at": "2026-12-09T20:15:02.150661+00:00"
         }
       ],
       "last_plan": {
@@ -8349,12 +8355,6 @@
         "size_bytes": 31800000000,
         "prepared_at": "2026-11-01T01:19:47.061678+00:00",
         "relay_source_id": "26167173"
-      },
-      "claim": {
-        "worker_id": "8bd93d268adc4e2eaa0759ebe5112aaf-shard-0",
-        "claimed_at": "2026-12-09T20:14:46.840240+00:00",
-        "lease_expires_at": "2026-12-10T02:14:46.840240+00:00",
-        "run_id": "48375825114"
       }
     },
     "13416": {
@@ -101310,5 +101310,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:14:46.840261+00:00"
+  "updated_at": "2026-12-09T20:15:02.150677+00:00"
 }
