@@ -7278,6 +7278,12 @@
       "source_repair_requested": {
         "source_id": "34840905",
         "requested_at": "2026-12-08T19:23:10.052519+00:00"
+      },
+      "claim": {
+        "worker_id": "52325a4994df4b6199d0a16759e148fb-shard-0",
+        "claimed_at": "2026-12-09T20:18:57.846102+00:00",
+        "lease_expires_at": "2026-12-10T02:18:57.846102+00:00",
+        "run_id": "48375825114"
       }
     },
     "206": {
@@ -453750,17 +453756,23 @@
           "attempted_at": "2026-12-04T03:38:03.462593+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "28165002",
-        "display_name": "Firestarter (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:18:45.705859+00:00"
-      },
       "previous_target_id": "31705377",
-      "prepared": {
+      "upload": {
         "target_video_id": "31705377",
+        "display_name": "Firestarter (2022) 1080p CZ Dabing",
+        "source_id": "28165002",
+        "source_url": "https://sdilej.cz/28165002/zharka-2022-cz-dabing.mkv",
+        "source_filename": "Žhářka (2022) cz dabing.mkv",
         "size_bytes": 2003913040,
-        "prepared_at": "2026-12-04T03:35:44.606459+00:00",
-        "relay_source_id": "28165002"
+        "width": 1920,
+        "height": 804,
+        "audio_language": "cs",
+        "language_probability": 0.9900184869766235,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/firestarter-2022-1080p-cz-dabing-mkv/26c2f8568cb2e3a4",
+        "uploaded_at": "2026-12-09T20:18:58.963656+00:00"
       }
     },
     "32798": {
@@ -453779,7 +453791,7 @@
       "last_plan": {
         "source_id": "23549501",
         "display_name": "Freddy Got Fingered 720p CZ Dabing",
-        "planned_at": "2026-12-04T03:37:17.743226+00:00"
+        "planned_at": "2026-12-09T20:18:58.459267+00:00"
       },
       "previous_target_id": "31705412",
       "prepared": {
@@ -462256,5 +462268,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:18:46.627698+00:00"
+  "updated_at": "2026-12-09T20:18:58.963674+00:00"
 }
