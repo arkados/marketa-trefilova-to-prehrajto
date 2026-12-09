@@ -462780,6 +462780,14 @@
           "target_video_id": "31710263",
           "permanent": false,
           "attempted_at": "2026-12-04T09:58:49.188605+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "28786570",
+          "target_video_id": "31710263",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T23:22:50.797853+00:00"
         }
       ],
       "last_plan": {
@@ -462787,19 +462795,7 @@
         "display_name": "Jiu Jitsu SD CZ Dabing",
         "planned_at": "2026-12-09T23:22:18.247801+00:00"
       },
-      "previous_target_id": "31710263",
-      "prepared": {
-        "target_video_id": "31710263",
-        "size_bytes": 1635283140,
-        "prepared_at": "2026-12-04T09:57:18.162098+00:00",
-        "relay_source_id": "28786570"
-      },
-      "claim": {
-        "worker_id": "a714338674cd43fe9f457fc0fcf54565-shard-0",
-        "claimed_at": "2026-12-09T23:22:18.765108+00:00",
-        "lease_expires_at": "2026-12-10T05:22:18.765108+00:00",
-        "run_id": "48422807913"
-      }
+      "previous_target_id": "31710263"
     },
     "25470": {
       "attempts": []
@@ -463958,5 +463954,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:22:47.211168+00:00"
+  "updated_at": "2026-12-09T23:22:50.797872+00:00"
 }
