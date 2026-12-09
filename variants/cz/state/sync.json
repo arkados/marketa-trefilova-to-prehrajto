@@ -399328,6 +399328,14 @@
           "target_video_id": "31577219",
           "permanent": false,
           "attempted_at": "2026-11-30T17:48:21.647157+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34666491",
+          "target_video_id": "31577219",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T12:05:30.062669+00:00"
         }
       ],
       "last_plan": {
@@ -399335,19 +399343,7 @@
         "display_name": "G.I. Joe: Retaliation 1080p CZ Dabing",
         "planned_at": "2026-12-09T12:05:19.743082+00:00"
       },
-      "previous_target_id": "31577219",
-      "prepared": {
-        "target_video_id": "31577219",
-        "size_bytes": 3067465234,
-        "prepared_at": "2026-11-30T17:36:17.517253+00:00",
-        "relay_source_id": "34666491"
-      },
-      "claim": {
-        "worker_id": "1fd81d2941eb449ebecc79a434970586-shard-0",
-        "claimed_at": "2026-12-09T12:05:20.246944+00:00",
-        "lease_expires_at": "2026-12-09T18:05:20.246944+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31577219"
     },
     "7622": {
       "attempts": []
@@ -399368,7 +399364,7 @@
       "last_plan": {
         "source_id": "29807011",
         "display_name": "Sweepers SD CZ Dabing",
-        "planned_at": "2026-11-30T17:48:11.003414+00:00"
+        "planned_at": "2026-12-09T12:05:25.449873+00:00"
       },
       "previous_target_id": "31577442",
       "prepared": {
@@ -399376,6 +399372,12 @@
         "size_bytes": 1102961137,
         "prepared_at": "2026-11-30T17:48:17.132309+00:00",
         "relay_source_id": "29807011"
+      },
+      "claim": {
+        "worker_id": "66482cc2189243c88b1753e5558179e6-shard-0",
+        "claimed_at": "2026-12-09T12:05:25.948833+00:00",
+        "lease_expires_at": "2026-12-09T18:05:25.948833+00:00",
+        "run_id": "48281681027"
       }
     },
     "7189": {
@@ -452889,5 +452891,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:05:20.734910+00:00"
+  "updated_at": "2026-12-09T12:05:30.062692+00:00"
 }
