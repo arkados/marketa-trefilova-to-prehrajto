@@ -18182,14 +18182,6 @@
     "31339": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "25662574",
-          "target_video_id": "30893092",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-09T19:55:10.720533+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "25662574",
           "target_video_id": "30893092",
@@ -18202,6 +18194,14 @@
           "target_video_id": "30893092",
           "permanent": false,
           "attempted_at": "2026-12-09T21:05:50.044870+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "25662574",
+          "target_video_id": "30893092",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T21:40:57.573168+00:00"
         }
       ],
       "last_plan": {
@@ -18215,12 +18215,6 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-07T14:59:11.292082+00:00",
         "relay_source_id": "25662574"
-      },
-      "claim": {
-        "worker_id": "04ad5aec8be9475cb652ecc692872352-shard-0",
-        "claimed_at": "2026-12-09T21:39:02.478027+00:00",
-        "lease_expires_at": "2026-12-10T03:39:02.478027+00:00",
-        "run_id": "48375825114"
       }
     },
     "27154": {
@@ -22266,7 +22260,7 @@
       "last_plan": {
         "source_id": "13368212",
         "display_name": "The Thing from Another World SD CZ titulky",
-        "planned_at": "2026-12-09T21:39:24.094963+00:00"
+        "planned_at": "2026-12-09T21:39:37.871275+00:00"
       },
       "previous_target_id": "30984580",
       "prepared": {
@@ -22274,6 +22268,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-10T16:54:02.689081+00:00",
         "relay_source_id": "13368212"
+      },
+      "claim": {
+        "worker_id": "4f1bea2450ba4b7fbfadfd0c2ff97315-shard-0",
+        "claimed_at": "2026-12-09T21:39:38.123998+00:00",
+        "lease_expires_at": "2026-12-10T03:39:38.123998+00:00",
+        "run_id": "48375825114"
       }
     },
     "2294": {
@@ -101311,5 +101311,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:39:24.094978+00:00"
+  "updated_at": "2026-12-09T21:40:57.573189+00:00"
 }
