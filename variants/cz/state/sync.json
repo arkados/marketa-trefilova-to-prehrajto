@@ -256165,6 +256165,12 @@
       "source_repair_requested": {
         "source_id": "32500449",
         "requested_at": "2026-12-08T21:05:25.432054+00:00"
+      },
+      "claim": {
+        "worker_id": "ec8670a66b304b408ce6dbae7f89a53d-shard-0",
+        "claimed_at": "2026-12-09T22:20:50.794067+00:00",
+        "lease_expires_at": "2026-12-10T04:20:50.794067+00:00",
+        "run_id": "48375825114"
       }
     },
     "30590": {
@@ -457080,17 +457086,23 @@
           "attempted_at": "2026-12-04T06:05:38.720075+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34593030",
-        "display_name": "The Patriot (1998) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:20:43.549759+00:00"
-      },
       "previous_target_id": "31707374",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707374",
+        "display_name": "The Patriot (1998) 1080p CZ Dabing",
+        "source_id": "34593030",
+        "source_url": "https://sdilej.cz/34593030/patriot-1998-cz-dabing-1080p-fhd.mkv",
+        "source_filename": "Patriot 1998 CZ dabing 1080p FHD.mkv",
         "size_bytes": 2251549121,
-        "prepared_at": "2026-12-04T06:03:57.548036+00:00",
-        "relay_source_id": "34593030"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9391628503799438,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-patriot-1998-1080p-cz-dabing-mkv/3cbf05dca6e86a3c",
+        "uploaded_at": "2026-12-09T22:20:53.354003+00:00"
       }
     },
     "9993": {
@@ -457128,8 +457140,8 @@
       ],
       "last_plan": {
         "source_id": "34715158",
-        "display_name": "Redline SD CZ Dabing",
-        "planned_at": "2026-12-04T06:05:52.351610+00:00"
+        "display_name": "Redline (2007) SD CZ Dabing",
+        "planned_at": "2026-12-09T22:20:52.307134+00:00"
       },
       "previous_target_id": "31707391",
       "prepared": {
@@ -462884,5 +462896,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:20:45.108444+00:00"
+  "updated_at": "2026-12-09T22:20:53.354022+00:00"
 }
