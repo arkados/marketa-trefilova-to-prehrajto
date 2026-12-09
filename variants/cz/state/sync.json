@@ -113274,6 +113274,12 @@
       "source_repair_requested": {
         "source_id": "30653211",
         "requested_at": "2026-12-08T20:14:07.912838+00:00"
+      },
+      "claim": {
+        "worker_id": "03a7a6ecbf3d41c284060158ae6e87f1-shard-0",
+        "claimed_at": "2026-12-09T21:27:27.762189+00:00",
+        "lease_expires_at": "2026-12-10T03:27:27.762189+00:00",
+        "run_id": "48375825114"
       }
     },
     "31719": {
@@ -455640,17 +455646,23 @@
           "attempted_at": "2026-12-04T05:12:24.242691+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30011556",
-        "display_name": "Wing Commander 720p CZ Dabing",
-        "planned_at": "2026-12-09T21:27:14.871845+00:00"
-      },
       "previous_target_id": "31706874",
-      "prepared": {
+      "upload": {
         "target_video_id": "31706874",
+        "display_name": "Wing Commander 720p CZ Dabing",
+        "source_id": "30011556",
+        "source_url": "https://sdilej.cz/30011556/wing-commander-1999-eng-cz-dab.-eng-cz-ttl..mkv",
+        "source_filename": "Wing Commander-1999 Eng+cz dab.,eng+cz ttl..mkv",
         "size_bytes": 4260392340,
-        "prepared_at": "2026-12-04T05:08:03.469628+00:00",
-        "relay_source_id": "30011556"
+        "width": 1280,
+        "height": 546,
+        "audio_language": "cs",
+        "language_probability": 0.9826897382736206,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/wing-commander-720p-cz-dabing-mkv/40ca72f614f6a1fc",
+        "uploaded_at": "2026-12-09T21:27:28.978058+00:00"
       }
     },
     "10050": {
@@ -455666,7 +455678,7 @@
       "last_plan": {
         "source_id": "26077092",
         "display_name": "Rogue (2020) 720p CZ Dabing",
-        "planned_at": "2026-12-04T05:10:01.882724+00:00"
+        "planned_at": "2026-12-09T21:27:28.296954+00:00"
       },
       "previous_target_id": "31706889",
       "prepared": {
@@ -462622,5 +462634,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:27:15.796997+00:00"
+  "updated_at": "2026-12-09T21:27:28.978076+00:00"
 }
