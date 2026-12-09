@@ -335022,6 +335022,14 @@
           "target_video_id": "31474278",
           "permanent": false,
           "attempted_at": "2026-11-27T18:34:59.054892+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31104614",
+          "target_video_id": "31474278",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:28:28.534143+00:00"
         }
       ],
       "last_plan": {
@@ -335029,19 +335037,7 @@
         "display_name": "A Sudden Case of Christmas 1080p CZ Dabing",
         "planned_at": "2026-12-09T05:28:16.427819+00:00"
       },
-      "previous_target_id": "31474278",
-      "prepared": {
-        "target_video_id": "31474278",
-        "size_bytes": 2450315094,
-        "prepared_at": "2026-11-27T18:33:11.887754+00:00",
-        "relay_source_id": "31104614"
-      },
-      "claim": {
-        "worker_id": "01f3108f132f450fa6fdf9a436983b67-shard-0",
-        "claimed_at": "2026-12-09T05:28:21.434868+00:00",
-        "lease_expires_at": "2026-12-09T11:28:21.434868+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31474278"
     },
     "21959": {
       "attempts": []
@@ -441686,5 +441682,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:28:24.723744+00:00"
+  "updated_at": "2026-12-09T05:28:28.534167+00:00"
 }
