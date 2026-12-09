@@ -258123,6 +258123,12 @@
       "source_repair_requested": {
         "source_id": "31913624",
         "requested_at": "2026-12-08T21:07:44.711890+00:00"
+      },
+      "claim": {
+        "worker_id": "f07fdc3721154dfe94dcfa686d44dfa8-shard-0",
+        "claimed_at": "2026-12-09T22:24:23.297030+00:00",
+        "lease_expires_at": "2026-12-10T04:24:23.297030+00:00",
+        "run_id": "48375825114"
       }
     },
     "4908": {
@@ -258406,7 +258412,7 @@
       "last_plan": {
         "source_id": "34847518",
         "display_name": "Star Wars: Episode I – The Phantom Menace (Star Wars: Episode I - The Phantom Menace) 4K CZ Dabing",
-        "planned_at": "2026-12-09T22:24:17.215806+00:00"
+        "planned_at": "2026-12-09T22:24:24.825713+00:00"
       },
       "source_repair_requested": {
         "source_id": "34847518",
@@ -457422,17 +457428,23 @@
           "attempted_at": "2026-12-04T06:19:25.378160+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "31027665",
-        "display_name": "Tin Soldier 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:24:16.289261+00:00"
-      },
       "previous_target_id": "31707495",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707495",
+        "display_name": "Tin Soldier 1080p CZ Dabing",
+        "source_id": "31027665",
+        "source_url": "https://sdilej.cz/31027665/cinovy-vojacek-tin-soldier-2025-800p-cz-dabing.mkv",
+        "source_filename": "Cinovy vojacek - Tin Soldier 2025 800p CZ DABING.mkv",
         "size_bytes": 2042225742,
-        "prepared_at": "2026-12-04T06:17:20.410277+00:00",
-        "relay_source_id": "31027665"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.933168888092041,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/tin-soldier-1080p-cz-dabing-mkv/d0d9b20014b1ad0a",
+        "uploaded_at": "2026-12-09T22:24:25.564080+00:00"
       }
     },
     "9905": {
@@ -457494,7 +457506,7 @@
       "last_plan": {
         "source_id": "27026194",
         "display_name": "Killers Anonymous SD CZ Dabing",
-        "planned_at": "2026-12-04T06:19:37.770878+00:00"
+        "planned_at": "2026-12-09T22:24:24.356391+00:00"
       },
       "previous_target_id": "31707518",
       "prepared": {
@@ -462949,5 +462961,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:24:17.215819+00:00"
+  "updated_at": "2026-12-09T22:24:25.564100+00:00"
 }
