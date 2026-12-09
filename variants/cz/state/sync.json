@@ -303458,13 +303458,6 @@
           "source_id": "30136913",
           "reason": "Source detail has no authenticated download link; source_id=30136913",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:32:48.972543+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30136913",
-          "reason": "Source detail has no authenticated download link; source_id=30136913",
-          "permanent": false,
           "attempted_at": "2026-12-06T10:13:15.527475+00:00"
         },
         {
@@ -303473,16 +303466,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30136913",
           "permanent": false,
           "attempted_at": "2026-12-08T10:06:27.385287+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30136913",
+          "reason": "Source detail has no authenticated download link; source_id=30136913",
+          "permanent": false,
+          "attempted_at": "2026-12-09T10:06:30.959247+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30136913",
         "display_name": "The Family Stone 1080p CZ Dabing",
-        "planned_at": "2026-12-08T10:06:25.370868+00:00"
+        "planned_at": "2026-12-09T10:06:29.332737+00:00"
       },
       "source_repair_requested": {
         "source_id": "30136913",
-        "requested_at": "2026-12-08T10:06:27.385273+00:00"
+        "requested_at": "2026-12-09T10:06:30.959230+00:00"
       }
     },
     "5258": {
@@ -389886,7 +389886,7 @@
       "last_plan": {
         "source_id": "32108283",
         "display_name": "Clean 1080p CZ Dabing",
-        "planned_at": "2026-11-30T09:33:26.162873+00:00"
+        "planned_at": "2026-12-09T10:06:28.890273+00:00"
       },
       "previous_target_id": "31568855",
       "prepared": {
@@ -389894,6 +389894,12 @@
         "size_bytes": 4124816014,
         "prepared_at": "2026-11-30T09:33:31.495860+00:00",
         "relay_source_id": "32108283"
+      },
+      "claim": {
+        "worker_id": "5b4cc54d2a82473c9ec0208275e21fd6-shard-0",
+        "claimed_at": "2026-12-09T10:06:30.191233+00:00",
+        "lease_expires_at": "2026-12-09T16:06:30.191233+00:00",
+        "run_id": "48243087132"
       }
     },
     "7332": {
@@ -451214,5 +451220,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T10:06:22.981916+00:00"
+  "updated_at": "2026-12-09T10:06:30.959253+00:00"
 }
