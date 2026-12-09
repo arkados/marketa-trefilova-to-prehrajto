@@ -333112,6 +333112,14 @@
           "target_video_id": "31472518",
           "permanent": false,
           "attempted_at": "2026-11-27T16:33:12.477269+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "27907278",
+          "target_video_id": "31472518",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:16:02.636763+00:00"
         }
       ],
       "last_plan": {
@@ -333119,19 +333127,7 @@
         "display_name": "Tad, The Lost Explorer (Las aventuras de Tadeo Jones) 1080p CZ Dabing",
         "planned_at": "2026-12-09T05:15:50.488150+00:00"
       },
-      "previous_target_id": "31472518",
-      "prepared": {
-        "target_video_id": "31472518",
-        "size_bytes": 2315488872,
-        "prepared_at": "2026-11-27T16:28:19.912103+00:00",
-        "relay_source_id": "27907278"
-      },
-      "claim": {
-        "worker_id": "7e8fc620e05a47b8a7564e443e006632-shard-0",
-        "claimed_at": "2026-12-09T05:15:51.134207+00:00",
-        "lease_expires_at": "2026-12-09T11:15:51.134207+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31472518"
     },
     "5855": {
       "attempts": [
@@ -441343,5 +441339,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:15:53.803775+00:00"
+  "updated_at": "2026-12-09T05:16:02.636788+00:00"
 }
