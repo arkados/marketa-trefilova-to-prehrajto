@@ -417733,6 +417733,12 @@
         "size_bytes": 3721204780,
         "prepared_at": "2026-12-01T18:33:35.158508+00:00",
         "relay_source_id": "31387317"
+      },
+      "claim": {
+        "worker_id": "ea65d7f1d62d4cea9a28e4f5c5ca6631-shard-0",
+        "claimed_at": "2026-12-09T13:36:13.110192+00:00",
+        "lease_expires_at": "2026-12-09T19:36:13.110192+00:00",
+        "run_id": "48281681027"
       }
     },
     "27442": {
@@ -417780,17 +417786,23 @@
           "attempted_at": "2026-12-01T18:52:33.529719+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34668458",
-        "display_name": "The Royal Treatment 1080p CZ Dabing",
-        "planned_at": "2026-12-01T18:48:35.318094+00:00"
-      },
       "previous_target_id": "31609235",
-      "prepared": {
+      "upload": {
         "target_video_id": "31609235",
+        "display_name": "The Royal Treatment 1080p CZ Dabing",
+        "source_id": "34668458",
+        "source_url": "https://sdilej.cz/34668458/kralovske-zachazeni-2022-cz-dabing.mp4",
+        "source_filename": "Královské zacházení (2022) CZ Dabing.mp4",
         "size_bytes": 2160905546,
-        "prepared_at": "2026-12-01T18:48:40.183383+00:00",
-        "relay_source_id": "34668458"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9709827303886414,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/the-royal-treatment-1080p-cz-dabing-mp4/df3fbd744bd29f84",
+        "uploaded_at": "2026-12-09T13:36:15.855251+00:00"
       }
     },
     "13980": {
@@ -455898,5 +455910,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:36:08.279205+00:00"
+  "updated_at": "2026-12-09T13:36:15.855273+00:00"
 }
