@@ -80097,6 +80097,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-07T06:42:27.663683+00:00",
         "relay_source_id": "24984582"
+      },
+      "claim": {
+        "worker_id": "600f03967051458aa789808130c16882-shard-0",
+        "claimed_at": "2026-12-09T08:28:14.304524+00:00",
+        "lease_expires_at": "2026-12-09T14:28:14.304524+00:00",
+        "run_id": "48243087132"
       }
     },
     "21479": {
@@ -368027,17 +368033,23 @@
           "attempted_at": "2026-11-29T08:54:48.395278+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34898821",
-        "display_name": "Airport '77 720p CZ Dabing",
-        "planned_at": "2026-11-29T08:52:28.855282+00:00"
-      },
       "previous_target_id": "31530456",
-      "prepared": {
+      "upload": {
         "target_video_id": "31530456",
+        "display_name": "Airport '77 720p CZ Dabing",
+        "source_id": "34898821",
+        "source_url": "https://sdilej.cz/34898821/letiste-77-1977-cz.mp4",
+        "source_filename": "Letiště 77 (1977) CZ.mp4",
         "size_bytes": 2163742827,
-        "prepared_at": "2026-11-29T08:52:33.803205+00:00",
-        "relay_source_id": "34898821"
+        "width": 1694,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9690450429916382,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/airport-77-720p-cz-dabing-mp4/def46ef3a71ac52a",
+        "uploaded_at": "2026-12-09T08:28:16.479882+00:00"
       }
     },
     "20542": {
@@ -447397,5 +447409,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:28:10.305478+00:00"
+  "updated_at": "2026-12-09T08:28:16.479898+00:00"
 }
