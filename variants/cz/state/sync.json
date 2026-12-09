@@ -454706,6 +454706,14 @@
           "target_video_id": "31706161",
           "permanent": false,
           "attempted_at": "2026-12-04T04:20:38.693345+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "28099346",
+          "target_video_id": "31706161",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T21:16:26.353998+00:00"
         }
       ],
       "last_plan": {
@@ -454713,19 +454721,7 @@
         "display_name": "Ghost Shark SD CZ Dabing",
         "planned_at": "2026-12-09T21:15:55.676658+00:00"
       },
-      "previous_target_id": "31706161",
-      "prepared": {
-        "target_video_id": "31706161",
-        "size_bytes": 782977578,
-        "prepared_at": "2026-12-04T04:20:00.213159+00:00",
-        "relay_source_id": "28099346"
-      },
-      "claim": {
-        "worker_id": "60b5e7b336a34c7c80fcab9fa6bf5f36-shard-0",
-        "claimed_at": "2026-12-09T21:16:06.775134+00:00",
-        "lease_expires_at": "2026-12-10T03:16:06.775134+00:00",
-        "run_id": "48375825114"
-      }
+      "previous_target_id": "31706161"
     },
     "9735": {
       "attempts": [
@@ -462448,5 +462444,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:16:16.449414+00:00"
+  "updated_at": "2026-12-09T21:16:26.354016+00:00"
 }
