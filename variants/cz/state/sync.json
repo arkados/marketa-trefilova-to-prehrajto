@@ -318620,6 +318620,14 @@
           "target_video_id": "31421756",
           "permanent": false,
           "attempted_at": "2026-11-26T17:28:15.925759+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "30237606",
+          "target_video_id": "31421756",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T03:51:30.988395+00:00"
         }
       ],
       "last_plan": {
@@ -318627,19 +318635,7 @@
         "display_name": "The Silent Hour 1080p CZ Dabing",
         "planned_at": "2026-12-09T03:51:20.992962+00:00"
       },
-      "previous_target_id": "31421756",
-      "prepared": {
-        "target_video_id": "31421756",
-        "size_bytes": 1953250488,
-        "prepared_at": "2026-11-26T17:26:10.820132+00:00",
-        "relay_source_id": "30237606"
-      },
-      "claim": {
-        "worker_id": "51a8948d4c984568b08614bfc7f359d9-shard-0",
-        "claimed_at": "2026-12-09T03:51:24.714103+00:00",
-        "lease_expires_at": "2026-12-09T09:51:24.714103+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31421756"
     },
     "5577": {
       "attempts": [
@@ -438862,5 +438858,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T03:51:27.546754+00:00"
+  "updated_at": "2026-12-09T03:51:30.988415+00:00"
 }
