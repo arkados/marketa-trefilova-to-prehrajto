@@ -462837,6 +462837,14 @@
           "target_video_id": "31710285",
           "permanent": false,
           "attempted_at": "2026-12-04T10:02:08.705456+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33767650",
+          "target_video_id": "31710285",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T23:23:07.413208+00:00"
         }
       ],
       "last_plan": {
@@ -462844,13 +462852,7 @@
         "display_name": "Catwoman 1080p CZ Dabing",
         "planned_at": "2026-12-09T23:22:57.045261+00:00"
       },
-      "previous_target_id": "31710285",
-      "prepared": {
-        "target_video_id": "31710285",
-        "size_bytes": 2446465464,
-        "prepared_at": "2026-12-04T09:59:01.886683+00:00",
-        "relay_source_id": "33767650"
-      }
+      "previous_target_id": "31710285"
     },
     "27424": {
       "attempts": []
@@ -462935,7 +462937,7 @@
       "last_plan": {
         "source_id": "31885184",
         "display_name": "Hard Kill SD CZ Dabing",
-        "planned_at": "2026-12-04T10:00:55.019126+00:00"
+        "planned_at": "2026-12-09T23:23:01.548222+00:00"
       },
       "previous_target_id": "31710318",
       "prepared": {
@@ -462943,6 +462945,12 @@
         "size_bytes": 1136117446,
         "prepared_at": "2026-12-04T10:01:01.042188+00:00",
         "relay_source_id": "31885184"
+      },
+      "claim": {
+        "worker_id": "7531ee7058a24aed85657f291ea7a875-shard-0",
+        "claimed_at": "2026-12-09T23:23:02.093551+00:00",
+        "lease_expires_at": "2026-12-10T05:23:02.093551+00:00",
+        "run_id": "48422807913"
       }
     },
     "34234": {
@@ -463954,5 +463962,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:22:57.045275+00:00"
+  "updated_at": "2026-12-09T23:23:07.413223+00:00"
 }
