@@ -384391,7 +384391,7 @@
       "last_plan": {
         "source_id": "34869743",
         "display_name": "Girls to Buy (Dziewczyny z Dubaju) 1080p CZ Dabing",
-        "planned_at": "2026-11-30T05:12:29.801976+00:00"
+        "planned_at": "2026-12-09T09:38:10.708373+00:00"
       },
       "previous_target_id": "31563707",
       "prepared": {
@@ -384399,6 +384399,12 @@
         "size_bytes": 5892318938,
         "prepared_at": "2026-11-30T05:12:35.526065+00:00",
         "relay_source_id": "34869743"
+      },
+      "claim": {
+        "worker_id": "462d7bf4b76347d6875b87ba56683d33-shard-0",
+        "claimed_at": "2026-12-09T09:38:11.347614+00:00",
+        "lease_expires_at": "2026-12-09T15:38:11.347614+00:00",
+        "run_id": "48243087132"
       }
     },
     "17002": {
@@ -384409,6 +384415,14 @@
           "target_video_id": "31563734",
           "permanent": false,
           "attempted_at": "2026-11-30T05:20:09.190714+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33083437",
+          "target_video_id": "31563734",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T09:38:17.280701+00:00"
         }
       ],
       "last_plan": {
@@ -384416,13 +384430,7 @@
         "display_name": "The Unholy Trinity 1080p CZ Dabing",
         "planned_at": "2026-12-09T09:38:06.226280+00:00"
       },
-      "previous_target_id": "31563734",
-      "prepared": {
-        "target_video_id": "31563734",
-        "size_bytes": 2727699458,
-        "prepared_at": "2026-11-30T05:13:35.972291+00:00",
-        "relay_source_id": "33083437"
-      }
+      "previous_target_id": "31563734"
     },
     "29812": {
       "attempts": []
@@ -450256,5 +450264,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:38:06.226295+00:00"
+  "updated_at": "2026-12-09T09:38:17.280719+00:00"
 }
