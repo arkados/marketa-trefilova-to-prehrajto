@@ -334231,6 +334231,14 @@
           "target_video_id": "31473806",
           "permanent": false,
           "attempted_at": "2026-11-27T18:14:29.076752+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34713625",
+          "target_video_id": "31473806",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T05:21:46.691077+00:00"
         }
       ],
       "last_plan": {
@@ -334238,19 +334246,7 @@
         "display_name": "Animal Crackers 1080p CZ Dabing",
         "planned_at": "2026-12-09T05:21:31.693719+00:00"
       },
-      "previous_target_id": "31473806",
-      "prepared": {
-        "target_video_id": "31473806",
-        "size_bytes": 2743533244,
-        "prepared_at": "2026-11-27T17:54:43.901298+00:00",
-        "relay_source_id": "34713625"
-      },
-      "claim": {
-        "worker_id": "fd4da03915f24e65a067f304b8ffad1b-shard-0",
-        "claimed_at": "2026-12-09T05:21:37.700930+00:00",
-        "lease_expires_at": "2026-12-09T11:21:37.700930+00:00",
-        "run_id": "48193526281"
-      }
+      "previous_target_id": "31473806"
     },
     "22137": {
       "attempts": []
@@ -441544,5 +441540,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:21:37.700950+00:00"
+  "updated_at": "2026-12-09T05:21:46.691094+00:00"
 }
