@@ -234866,6 +234866,12 @@
       "source_repair_requested": {
         "source_id": "30135052",
         "requested_at": "2026-12-08T20:56:23.991150+00:00"
+      },
+      "claim": {
+        "worker_id": "b183ea618b4b4fa793c3e336ee2c3f17-shard-0",
+        "claimed_at": "2026-12-09T22:15:50.626937+00:00",
+        "lease_expires_at": "2026-12-10T04:15:50.626937+00:00",
+        "run_id": "48375825114"
       }
     },
     "27093": {
@@ -456427,17 +456433,23 @@
           "attempted_at": "2026-12-04T05:48:27.782225+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "30140646",
-        "display_name": "Setup 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:15:44.138109+00:00"
-      },
       "previous_target_id": "31707151",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707151",
+        "display_name": "Setup 1080p CZ Dabing",
+        "source_id": "30140646",
+        "source_url": "https://sdilej.cz/30140646/podraz-2011-1080p-cz.mkv",
+        "source_filename": "Podraz 2011 1080p CZ.mkv",
         "size_bytes": 7609741138,
-        "prepared_at": "2026-12-04T05:39:22.138713+00:00",
-        "relay_source_id": "30140646"
+        "width": 1920,
+        "height": 800,
+        "audio_language": "cs",
+        "language_probability": 0.8288652896881104,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/setup-1080p-cz-dabing-mkv/1689e7bb5c91a215",
+        "uploaded_at": "2026-12-09T22:15:51.678586+00:00"
       }
     },
     "15484": {
@@ -456592,7 +456604,7 @@
       "last_plan": {
         "source_id": "34044471",
         "display_name": "The Butterfly Effect 2 1080p CZ Dabing",
-        "planned_at": "2026-12-04T05:48:33.027965+00:00"
+        "planned_at": "2026-12-09T22:15:51.177164+00:00"
       },
       "previous_target_id": "31707221",
       "prepared": {
@@ -462788,5 +462800,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:15:45.062030+00:00"
+  "updated_at": "2026-12-09T22:15:51.678606+00:00"
 }
