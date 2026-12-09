@@ -412125,6 +412125,14 @@
           "target_video_id": "31599080",
           "permanent": false,
           "attempted_at": "2026-12-01T12:38:23.328181+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "27567445",
+          "target_video_id": "31599080",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T13:01:05.425033+00:00"
         }
       ],
       "last_plan": {
@@ -412132,19 +412140,7 @@
         "display_name": "57 Seconds 1080p CZ Dabing",
         "planned_at": "2026-12-09T13:00:53.853303+00:00"
       },
-      "previous_target_id": "31599080",
-      "prepared": {
-        "target_video_id": "31599080",
-        "size_bytes": 1875942690,
-        "prepared_at": "2026-12-01T12:33:08.769718+00:00",
-        "relay_source_id": "27567445"
-      },
-      "claim": {
-        "worker_id": "34d31e08e1db4a70a2be7add6faeafe3-shard-0",
-        "claimed_at": "2026-12-09T13:00:58.803013+00:00",
-        "lease_expires_at": "2026-12-09T19:00:58.803013+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31599080"
     },
     "17805": {
       "attempts": [
@@ -455074,5 +455070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:01:01.223685+00:00"
+  "updated_at": "2026-12-09T13:01:05.425055+00:00"
 }
