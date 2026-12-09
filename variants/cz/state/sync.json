@@ -257422,6 +257422,12 @@
       "source_repair_requested": {
         "source_id": "33926639",
         "requested_at": "2026-12-08T21:07:29.405412+00:00"
+      },
+      "claim": {
+        "worker_id": "d2c03195f37143ce960c9632f2bc1555-shard-0",
+        "claimed_at": "2026-12-09T22:23:15.529747+00:00",
+        "lease_expires_at": "2026-12-10T04:23:15.529747+00:00",
+        "run_id": "48375825114"
       }
     },
     "4389": {
@@ -258118,7 +258124,7 @@
       "last_plan": {
         "source_id": "31913624",
         "display_name": "Ocean's Twelve 4K CZ Dabing",
-        "planned_at": "2026-12-09T22:23:08.974667+00:00"
+        "planned_at": "2026-12-09T22:23:17.020440+00:00"
       },
       "source_repair_requested": {
         "source_id": "31913624",
@@ -457320,17 +457326,23 @@
           "attempted_at": "2026-12-04T06:15:55.349311+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "19616022",
-        "display_name": "Brazen 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:23:02.722973+00:00"
-      },
       "previous_target_id": "31707461",
-      "prepared": {
+      "upload": {
         "target_video_id": "31707461",
+        "display_name": "Brazen 1080p CZ Dabing",
+        "source_id": "19616022",
+        "source_url": "https://sdilej.cz/19616022/stud-stranou-brazen.2022.1080p.webrip.cz.dabing.5.1.mkv",
+        "source_filename": "Stud stranou - Brazen.2022.1080p.WEBRip.CZ.dabing.5.1.mkv",
         "size_bytes": 2056587244,
-        "prepared_at": "2026-12-04T06:13:30.156879+00:00",
-        "relay_source_id": "19616022"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.8137620091438293,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/brazen-1080p-cz-dabing-mkv/1ea7b89440cf6e85",
+        "uploaded_at": "2026-12-09T22:23:17.562423+00:00"
       }
     },
     "9822": {
@@ -457352,7 +457364,7 @@
       "last_plan": {
         "source_id": "34908065",
         "display_name": "Look Who's Talking Now (Look Who's Talking Now!) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T06:14:53.342250+00:00"
+        "planned_at": "2026-12-09T22:23:16.545237+00:00"
       },
       "previous_target_id": "31707474",
       "prepared": {
@@ -462925,5 +462937,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:23:08.974688+00:00"
+  "updated_at": "2026-12-09T22:23:17.562442+00:00"
 }
