@@ -346490,6 +346490,14 @@
           "target_video_id": "31487448",
           "permanent": false,
           "attempted_at": "2026-11-28T05:20:00.977349+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "29381502",
+          "target_video_id": "31487448",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T06:59:49.604822+00:00"
         }
       ],
       "last_plan": {
@@ -346497,19 +346505,7 @@
         "display_name": "Max 2: White House Hero 720p CZ Dabing",
         "planned_at": "2026-12-09T06:59:35.283101+00:00"
       },
-      "previous_target_id": "31487448",
-      "prepared": {
-        "target_video_id": "31487448",
-        "size_bytes": 2013844758,
-        "prepared_at": "2026-11-28T05:13:46.312891+00:00",
-        "relay_source_id": "29381502"
-      },
-      "claim": {
-        "worker_id": "a46c07f6daa2422eba3623ea798b21e9-shard-0",
-        "claimed_at": "2026-12-09T06:59:40.252584+00:00",
-        "lease_expires_at": "2026-12-09T12:59:40.252584+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31487448"
     },
     "12670": {
       "attempts": []
@@ -443577,5 +443573,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:59:46.004406+00:00"
+  "updated_at": "2026-12-09T06:59:49.604843+00:00"
 }
