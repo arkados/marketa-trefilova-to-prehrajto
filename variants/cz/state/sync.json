@@ -342468,6 +342468,14 @@
           "target_video_id": "31480698",
           "permanent": false,
           "attempted_at": "2026-11-27T23:08:49.552331+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34975301",
+          "target_video_id": "31480698",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T06:43:00.991206+00:00"
         }
       ],
       "last_plan": {
@@ -342475,19 +342483,7 @@
         "display_name": "Rambo: Last Blood 4K CZ Dabing",
         "planned_at": "2026-12-09T06:42:53.959497+00:00"
       },
-      "previous_target_id": "31480698",
-      "prepared": {
-        "target_video_id": "31480698",
-        "size_bytes": 4778065137,
-        "prepared_at": "2026-11-27T23:02:20.381318+00:00",
-        "relay_source_id": "34975301"
-      },
-      "claim": {
-        "worker_id": "e5357d4b104e4d399914f5240cac249f-shard-0",
-        "claimed_at": "2026-12-09T06:42:54.473783+00:00",
-        "lease_expires_at": "2026-12-09T12:42:54.473783+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31480698"
     },
     "5806": {
       "attempts": [
@@ -442928,5 +442924,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:42:57.605087+00:00"
+  "updated_at": "2026-12-09T06:43:00.991224+00:00"
 }
