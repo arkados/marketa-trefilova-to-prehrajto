@@ -418433,6 +418433,14 @@
           "target_video_id": "31610282",
           "permanent": false,
           "attempted_at": "2026-12-01T19:39:43.513891+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32614187",
+          "target_video_id": "31610282",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T13:41:46.505763+00:00"
         }
       ],
       "last_plan": {
@@ -418440,19 +418448,7 @@
         "display_name": "Kraven the Hunter 1080p CZ Dabing",
         "planned_at": "2026-12-09T13:41:32.137246+00:00"
       },
-      "previous_target_id": "31610282",
-      "prepared": {
-        "target_video_id": "31610282",
-        "size_bytes": 3304646215,
-        "prepared_at": "2026-12-01T19:28:35.245142+00:00",
-        "relay_source_id": "32614187"
-      },
-      "claim": {
-        "worker_id": "c44d39dce7014431a22809998bc7274b-shard-0",
-        "claimed_at": "2026-12-09T13:41:36.973188+00:00",
-        "lease_expires_at": "2026-12-09T19:41:36.973188+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31610282"
     },
     "15727": {
       "attempts": [
@@ -456047,5 +456043,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:41:40.044795+00:00"
+  "updated_at": "2026-12-09T13:41:46.505783+00:00"
 }
