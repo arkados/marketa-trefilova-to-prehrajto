@@ -94887,6 +94887,12 @@
       "source_repair_requested": {
         "source_id": "28375423",
         "requested_at": "2026-12-08T20:11:15.870161+00:00"
+      },
+      "claim": {
+        "worker_id": "1f51315219d341f896e08f56de4f6c72-shard-0",
+        "claimed_at": "2026-12-09T21:20:51.062154+00:00",
+        "lease_expires_at": "2026-12-10T03:20:51.062154+00:00",
+        "run_id": "48375825114"
       }
     },
     "22349": {
@@ -455161,17 +455167,23 @@
           "attempted_at": "2026-12-04T04:44:33.187385+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "32874666",
-        "display_name": "Rhinestone 1080p CZ Dabing",
-        "planned_at": "2026-12-09T21:20:43.252023+00:00"
-      },
       "previous_target_id": "31706515",
-      "prepared": {
+      "upload": {
         "target_video_id": "31706515",
+        "display_name": "Rhinestone 1080p CZ Dabing",
+        "source_id": "32874666",
+        "source_url": "https://sdilej.cz/32874666/rhinestone.kocici-zlato.1984.-sylvester-stallone-dolly-parton-.en-cs.fullhd.hevc.mkv",
+        "source_filename": "Rhinestone.Kočičí zlato.1984.(Sylvester_Stallone,Dolly_Parton).EN+CS.FullHD.HEVC.mkv",
         "size_bytes": 2483528385,
-        "prepared_at": "2026-12-04T04:42:24.894398+00:00",
-        "relay_source_id": "32874666"
+        "width": 1920,
+        "height": 816,
+        "audio_language": "cs",
+        "language_probability": 0.9740481376647949,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/rhinestone-1080p-cz-dabing-mkv/78dcbee1747d0d39",
+        "uploaded_at": "2026-12-09T21:20:52.109421+00:00"
       }
     },
     "32776": {
@@ -462520,5 +462532,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:20:44.770089+00:00"
+  "updated_at": "2026-12-09T21:20:52.109443+00:00"
 }
