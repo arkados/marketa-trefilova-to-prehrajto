@@ -298144,13 +298144,6 @@
           "source_id": "33812573",
           "reason": "Source detail has no authenticated download link; source_id=33812573",
           "permanent": false,
-          "attempted_at": "2026-12-06T08:31:50.519098+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33812573",
-          "reason": "Source detail has no authenticated download link; source_id=33812573",
-          "permanent": false,
           "attempted_at": "2026-12-06T10:11:45.822930+00:00"
         },
         {
@@ -298159,16 +298152,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33812573",
           "permanent": false,
           "attempted_at": "2026-12-08T10:05:06.397150+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33812573",
+          "reason": "Source detail has no authenticated download link; source_id=33812573",
+          "permanent": false,
+          "attempted_at": "2026-12-09T10:05:21.621111+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33812573",
         "display_name": "Diary of a Wimpy Kid: Dog Days 720p CZ Dabing",
-        "planned_at": "2026-12-08T10:05:03.746746+00:00"
+        "planned_at": "2026-12-09T10:05:19.984185+00:00"
       },
       "source_repair_requested": {
         "source_id": "33812573",
-        "requested_at": "2026-12-08T10:05:06.397137+00:00"
+        "requested_at": "2026-12-09T10:05:21.621095+00:00"
       }
     },
     "33901": {
@@ -389663,7 +389663,7 @@
       "last_plan": {
         "source_id": "34419353",
         "display_name": "2:22 1080p CZ Dabing",
-        "planned_at": "2026-11-30T09:24:46.182745+00:00"
+        "planned_at": "2026-12-09T10:05:19.583272+00:00"
       },
       "previous_target_id": "31568723",
       "prepared": {
@@ -389671,6 +389671,12 @@
         "size_bytes": 3944776416,
         "prepared_at": "2026-11-30T09:24:52.655116+00:00",
         "relay_source_id": "34419353"
+      },
+      "claim": {
+        "worker_id": "810edf774eff404e86417f53b2b7e143-shard-0",
+        "claimed_at": "2026-12-09T10:05:20.901542+00:00",
+        "lease_expires_at": "2026-12-09T16:05:20.901542+00:00",
+        "run_id": "48243087132"
       }
     },
     "9553": {
@@ -451184,5 +451190,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T10:05:13.671933+00:00"
+  "updated_at": "2026-12-09T10:05:21.621117+00:00"
 }
