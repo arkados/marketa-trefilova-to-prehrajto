@@ -251,6 +251,12 @@
         "size_bytes": 4400000000,
         "prepared_at": "2026-10-28T09:35:24.990917+00:00",
         "relay_source_id": "26227362"
+      },
+      "claim": {
+        "worker_id": "2179db0c30234787ba42e6d1d7ca12c7-shard-0",
+        "claimed_at": "2026-12-09T16:03:40.010036+00:00",
+        "lease_expires_at": "2026-12-09T22:03:40.010036+00:00",
+        "run_id": "48291740698"
       }
     },
     "24": {
@@ -11590,7 +11596,7 @@
       "last_plan": {
         "source_id": "33537783",
         "display_name": "Juno 1080p CZ titulky",
-        "planned_at": "2026-12-09T15:48:40.183858+00:00"
+        "planned_at": "2026-12-09T16:03:40.705224+00:00"
       },
       "previous_target_id": "30747251",
       "prepared": {
@@ -11598,6 +11604,12 @@
         "size_bytes": 7300000000,
         "prepared_at": "2026-11-03T01:38:25.775623+00:00",
         "relay_source_id": "33537783"
+      },
+      "claim": {
+        "worker_id": "09df3f45a45f4b26836a0e27de085982-shard-0",
+        "claimed_at": "2026-12-09T16:03:40.800070+00:00",
+        "lease_expires_at": "2026-12-09T22:03:40.800070+00:00",
+        "run_id": "48291740698"
       }
     },
     "1171": {
@@ -22600,13 +22612,6 @@
           "source_id": "22321220",
           "target_video_id": "30987709",
           "permanent": false,
-          "attempted_at": "2026-12-09T14:42:17.054346+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22321220",
-          "target_video_id": "30987709",
-          "permanent": false,
           "attempted_at": "2026-12-09T15:12:25.736206+00:00"
         },
         {
@@ -22616,6 +22621,14 @@
           "target_video_id": "30987709",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-09T15:48:04.564442+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "22321220",
+          "target_video_id": "30987709",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-09T16:03:44.041594+00:00"
         }
       ],
       "last_plan": {
@@ -22629,12 +22642,6 @@
         "size_bytes": 6000000000,
         "prepared_at": "2026-11-11T05:46:05.370254+00:00",
         "relay_source_id": "22321220"
-      },
-      "claim": {
-        "worker_id": "b2491c3368974ba2a4437127e97bec7c-shard-0",
-        "claimed_at": "2026-12-09T16:01:50.609567+00:00",
-        "lease_expires_at": "2026-12-09T22:01:50.609567+00:00",
-        "run_id": "48291740698"
       }
     },
     "21186": {
@@ -101286,5 +101293,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T16:03:34.973576+00:00"
+  "updated_at": "2026-12-09T16:03:44.041613+00:00"
 }
