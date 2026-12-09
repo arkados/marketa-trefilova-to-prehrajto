@@ -429270,6 +429270,14 @@
           "target_video_id": "31632758",
           "permanent": false,
           "attempted_at": "2026-12-02T06:54:37.448707+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "9319744",
+          "target_video_id": "31632758",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T15:13:01.258140+00:00"
         }
       ],
       "last_plan": {
@@ -429277,19 +429285,7 @@
         "display_name": "The 15:17 to Paris 1080p CZ Dabing",
         "planned_at": "2026-12-09T15:12:45.916799+00:00"
       },
-      "previous_target_id": "31632758",
-      "prepared": {
-        "target_video_id": "31632758",
-        "size_bytes": 2072121634,
-        "prepared_at": "2026-12-02T06:52:29.975335+00:00",
-        "relay_source_id": "9319744"
-      },
-      "claim": {
-        "worker_id": "afd72b314c28488c8527535876a5faa9-shard-0",
-        "claimed_at": "2026-12-09T15:12:51.073283+00:00",
-        "lease_expires_at": "2026-12-09T21:12:51.073283+00:00",
-        "run_id": "48291740698"
-      }
+      "previous_target_id": "31632758"
     },
     "8718": {
       "attempts": [
@@ -457891,5 +457887,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:12:54.910066+00:00"
+  "updated_at": "2026-12-09T15:13:01.258162+00:00"
 }
