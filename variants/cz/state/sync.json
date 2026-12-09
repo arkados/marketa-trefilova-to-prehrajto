@@ -354176,6 +354176,14 @@
           "target_video_id": "31514479",
           "permanent": false,
           "attempted_at": "2026-11-28T22:29:37.994347+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "14146064",
+          "target_video_id": "31514479",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T07:29:25.246657+00:00"
         }
       ],
       "last_plan": {
@@ -354183,19 +354191,7 @@
         "display_name": "CHiPs 1080p CZ Dabing",
         "planned_at": "2026-12-09T07:29:12.075449+00:00"
       },
-      "previous_target_id": "31514479",
-      "prepared": {
-        "target_video_id": "31514479",
-        "size_bytes": 2060543518,
-        "prepared_at": "2026-11-28T22:27:02.168863+00:00",
-        "relay_source_id": "14146064"
-      },
-      "claim": {
-        "worker_id": "8a626f5241e944e7ac47047f8fdd09a4-shard-0",
-        "claimed_at": "2026-12-09T07:29:15.746578+00:00",
-        "lease_expires_at": "2026-12-09T13:29:15.746578+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31514479"
     },
     "6537": {
       "attempts": [
@@ -444944,5 +444940,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:29:21.827835+00:00"
+  "updated_at": "2026-12-09T07:29:25.246678+00:00"
 }
