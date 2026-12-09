@@ -382799,6 +382799,14 @@
           "target_video_id": "31561278",
           "permanent": false,
           "attempted_at": "2026-11-30T03:44:45.028894+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "28801769",
+          "target_video_id": "31561278",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T09:31:20.508620+00:00"
         }
       ],
       "last_plan": {
@@ -382806,19 +382814,7 @@
         "display_name": "The Banger Sisters SD CZ Dabing",
         "planned_at": "2026-12-09T09:31:09.314443+00:00"
       },
-      "previous_target_id": "31561278",
-      "prepared": {
-        "target_video_id": "31561278",
-        "size_bytes": 1858395094,
-        "prepared_at": "2026-11-30T03:40:09.799905+00:00",
-        "relay_source_id": "28801769"
-      },
-      "claim": {
-        "worker_id": "f4fc67dfeb5341698d53763b875dce98-shard-0",
-        "claimed_at": "2026-12-09T09:31:13.719293+00:00",
-        "lease_expires_at": "2026-12-09T15:31:13.719293+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31561278"
     },
     "16289": {
       "attempts": []
@@ -449997,5 +449993,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:31:15.818479+00:00"
+  "updated_at": "2026-12-09T09:31:20.508643+00:00"
 }
