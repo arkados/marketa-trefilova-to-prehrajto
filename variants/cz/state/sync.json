@@ -356046,6 +356046,14 @@
           "target_video_id": "31516725",
           "permanent": false,
           "attempted_at": "2026-11-29T00:04:43.158740+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32457780",
+          "target_video_id": "31516725",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T07:37:13.568091+00:00"
         }
       ],
       "last_plan": {
@@ -356053,19 +356061,7 @@
         "display_name": "Medieval 4K CZ Dabing",
         "planned_at": "2026-12-09T07:37:04.400759+00:00"
       },
-      "previous_target_id": "31516725",
-      "prepared": {
-        "target_video_id": "31516725",
-        "size_bytes": 5848608847,
-        "prepared_at": "2026-11-28T23:55:57.384176+00:00",
-        "relay_source_id": "32457780"
-      },
-      "claim": {
-        "worker_id": "b1f48fef5560451cbda12b82af29c4ba-shard-0",
-        "claimed_at": "2026-12-09T07:37:04.829228+00:00",
-        "lease_expires_at": "2026-12-09T13:37:04.829228+00:00",
-        "run_id": "48243087132"
-      }
+      "previous_target_id": "31516725"
     },
     "17864": {
       "attempts": []
@@ -445290,5 +445286,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:37:10.108755+00:00"
+  "updated_at": "2026-12-09T07:37:13.568111+00:00"
 }
