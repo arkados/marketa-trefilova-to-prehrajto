@@ -413017,6 +413017,14 @@
           "target_video_id": "31601155",
           "permanent": false,
           "attempted_at": "2026-12-01T13:53:29.192438+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34882707",
+          "target_video_id": "31601155",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T13:07:10.558106+00:00"
         }
       ],
       "last_plan": {
@@ -413024,19 +413032,7 @@
         "display_name": "Line of Duty 1080p CZ Dabing",
         "planned_at": "2026-12-09T13:06:57.480578+00:00"
       },
-      "previous_target_id": "31601155",
-      "prepared": {
-        "target_video_id": "31601155",
-        "size_bytes": 4263381975,
-        "prepared_at": "2026-12-01T13:48:01.523025+00:00",
-        "relay_source_id": "34882707"
-      },
-      "claim": {
-        "worker_id": "0067534ab82e433185b4a22fb9c682f7-shard-0",
-        "claimed_at": "2026-12-09T13:06:58.250534+00:00",
-        "lease_expires_at": "2026-12-09T19:06:58.250534+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31601155"
     },
     "28773": {
       "attempts": []
@@ -455230,5 +455226,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:06:58.250565+00:00"
+  "updated_at": "2026-12-09T13:07:10.558128+00:00"
 }
