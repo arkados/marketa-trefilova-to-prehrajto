@@ -12287,13 +12287,6 @@
     "10956": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "7674339",
-          "target_video_id": "30763383",
-          "permanent": false,
-          "attempted_at": "2026-12-09T13:20:18.246534+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "7674339",
@@ -12307,6 +12300,13 @@
           "target_video_id": "30763383",
           "permanent": false,
           "attempted_at": "2026-12-09T14:03:59.149086+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "7674339",
+          "target_video_id": "30763383",
+          "permanent": false,
+          "attempted_at": "2026-12-09T14:34:50.112440+00:00"
         }
       ],
       "last_plan": {
@@ -12320,12 +12320,6 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-03T14:13:54.051993+00:00",
         "relay_source_id": "7674339"
-      },
-      "claim": {
-        "worker_id": "77602588c608460897b1dfa2d1ee35c2-shard-0",
-        "claimed_at": "2026-12-09T14:34:36.574307+00:00",
-        "lease_expires_at": "2026-12-09T20:34:36.574307+00:00",
-        "run_id": "48291740698"
       }
     },
     "11203": {
@@ -22150,6 +22144,12 @@
         "size_bytes": 6100000000,
         "prepared_at": "2026-11-10T15:46:16.176627+00:00",
         "relay_source_id": "28930526"
+      },
+      "claim": {
+        "worker_id": "2209f2c91a5b489a93c97e45f892e1b1-shard-0",
+        "claimed_at": "2026-12-09T14:34:50.189222+00:00",
+        "lease_expires_at": "2026-12-09T20:34:50.189222+00:00",
+        "run_id": "48291740698"
       }
     },
     "19061": {
@@ -22291,7 +22291,7 @@
       "last_plan": {
         "source_id": "11947495",
         "display_name": "The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky",
-        "planned_at": "2026-12-09T14:04:19.194119+00:00"
+        "planned_at": "2026-12-09T14:34:51.390906+00:00"
       },
       "previous_target_id": "30984719",
       "prepared": {
@@ -101275,5 +101275,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:34:39.343876+00:00"
+  "updated_at": "2026-12-09T14:34:51.390920+00:00"
 }
