@@ -445348,6 +445348,12 @@
         "size_bytes": 2880956890,
         "prepared_at": "2026-12-03T12:59:35.451430+00:00",
         "relay_source_id": "35003260"
+      },
+      "claim": {
+        "worker_id": "6e1ef97d7aba480bb1afbab69cb43074-shard-0",
+        "claimed_at": "2026-12-09T17:38:24.603234+00:00",
+        "lease_expires_at": "2026-12-09T23:38:24.603234+00:00",
+        "run_id": "48291740698"
       }
     },
     "27896": {
@@ -445366,17 +445372,23 @@
           "attempted_at": "2026-12-03T13:17:01.126558+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33253953",
-        "display_name": "Swamp Shark 1080p CZ Dabing",
-        "planned_at": "2026-12-03T13:05:24.084565+00:00"
-      },
       "previous_target_id": "31683101",
-      "prepared": {
+      "upload": {
         "target_video_id": "31683101",
+        "display_name": "Swamp Shark 1080p CZ Dabing",
+        "source_id": "33253953",
+        "source_url": "https://sdilej.cz/33253953/nebezpecny-zralok-2011-tuci.mp4",
+        "source_filename": "Nebezpečný žralok 2011 Tuci.mp4",
         "size_bytes": 2021598222,
-        "prepared_at": "2026-12-03T13:05:30.244973+00:00",
-        "relay_source_id": "33253953"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.987976610660553,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/swamp-shark-1080p-cz-dabing-mp4/1ee81b0cbdb78598",
+        "uploaded_at": "2026-12-09T17:38:27.474792+00:00"
       }
     },
     "28574": {
@@ -460832,5 +460844,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T17:38:18.798312+00:00"
+  "updated_at": "2026-12-09T17:38:27.474809+00:00"
 }
