@@ -407441,6 +407441,14 @@
           "target_video_id": "31586615",
           "permanent": false,
           "attempted_at": "2026-12-01T02:55:23.225984+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "13460528",
+          "target_video_id": "31586615",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-09T12:40:03.361312+00:00"
         }
       ],
       "last_plan": {
@@ -407448,19 +407456,7 @@
         "display_name": "Magic Mike XXL 1080p CZ Dabing",
         "planned_at": "2026-12-09T12:39:44.939377+00:00"
       },
-      "previous_target_id": "31586615",
-      "prepared": {
-        "target_video_id": "31586615",
-        "size_bytes": 5857948392,
-        "prepared_at": "2026-12-01T02:47:58.953545+00:00",
-        "relay_source_id": "13460528"
-      },
-      "claim": {
-        "worker_id": "d30dfc20451d45b3af31279f4b0d9726-shard-0",
-        "claimed_at": "2026-12-09T12:39:50.813482+00:00",
-        "lease_expires_at": "2026-12-09T18:39:50.813482+00:00",
-        "run_id": "48281681027"
-      }
+      "previous_target_id": "31586615"
     },
     "26257": {
       "attempts": []
@@ -454257,5 +454253,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:39:59.717247+00:00"
+  "updated_at": "2026-12-09T12:40:03.361336+00:00"
 }
