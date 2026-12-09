@@ -307753,6 +307753,12 @@
       "source_repair_requested": {
         "source_id": "34847694",
         "requested_at": "2026-12-08T10:07:39.273032+00:00"
+      },
+      "claim": {
+        "worker_id": "47cec66252694213ac3ed99c7fc05eaa-shard-0",
+        "claimed_at": "2026-12-09T10:07:53.667789+00:00",
+        "lease_expires_at": "2026-12-09T16:07:53.667789+00:00",
+        "run_id": "48243087132"
       }
     },
     "17452": {
@@ -308695,7 +308701,7 @@
       "last_plan": {
         "source_id": "30067409",
         "display_name": "How to Be a Good Wife (La Bonne Épouse) 1080p CZ Dabing",
-        "planned_at": "2026-12-08T10:07:50.672700+00:00"
+        "planned_at": "2026-12-09T10:07:55.466567+00:00"
       },
       "source_repair_requested": {
         "source_id": "30067409",
@@ -389997,17 +390003,23 @@
           "attempted_at": "2026-11-30T09:45:47.964038+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34669257",
-        "display_name": "Belleville Cop (Le Flic de Belleville) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T10:07:49.455745+00:00"
-      },
       "previous_target_id": "31569067",
-      "prepared": {
+      "upload": {
         "target_video_id": "31569067",
+        "display_name": "Belleville Cop (Le Flic de Belleville) 1080p CZ Dabing",
+        "source_id": "34669257",
+        "source_url": "https://sdilej.cz/34669257/policajt-z-parize-2018-cz-dabing.mp4",
+        "source_filename": "Policajt z Paříže (2018) CZ Dabing.mp4",
         "size_bytes": 2690081111,
-        "prepared_at": "2026-11-30T09:42:29.246116+00:00",
-        "relay_source_id": "34669257"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.8606910109519958,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/belleville-cop-le-flic-de-belleville-1080p-cz-dabing-mp4/64c89446852a2dff",
+        "uploaded_at": "2026-12-09T10:07:55.884251+00:00"
       }
     },
     "9220": {
@@ -390029,7 +390041,7 @@
       "last_plan": {
         "source_id": "20888494",
         "display_name": "Black Crab (Svart krabba) 1080p CZ Dabing",
-        "planned_at": "2026-11-30T09:42:47.008161+00:00"
+        "planned_at": "2026-12-09T10:07:54.903969+00:00"
       },
       "previous_target_id": "31569072",
       "prepared": {
@@ -451236,5 +451248,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T10:07:49.887145+00:00"
+  "updated_at": "2026-12-09T10:07:55.884273+00:00"
 }
