@@ -113157,11 +113157,29 @@
         "target_video_id": "31904565",
         "size_bytes": 361592228,
         "prepared_at": "2026-12-09T06:08:34.957224+00:00",
-        "relay_source_id": "34713572"
+        "relay_source_id": "34713572",
+        "transfer_receipt": {
+          "target_video_id": "31904565",
+          "size_bytes": 361592228,
+          "source_bytes_read": 361592228,
+          "http_status": 201
+        }
       }
     },
     "30583": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34736979",
+        "display_name": "Kdo pohlídá Olivera (2018) CZ Titulky.mp4",
+        "planned_at": "2026-12-09T06:09:02.572982+00:00",
+        "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "9cf6aa68dfb44a1d938ceeaeb618c1a0-shard-0",
+        "claimed_at": "2026-12-09T06:09:02.734130+00:00",
+        "lease_expires_at": "2026-12-09T12:09:02.734130+00:00",
+        "run_id": "48193526281"
+      }
     },
     "25075": {
       "attempts": []
@@ -135104,5 +135122,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:08:34.957242+00:00"
+  "updated_at": "2026-12-09T06:09:04.749563+00:00"
 }
