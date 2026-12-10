@@ -230175,13 +230175,6 @@
     "3968": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "33170664",
-          "target_video_id": "31281328",
-          "permanent": false,
-          "attempted_at": "2026-11-23T10:01:08.214115+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33170664",
@@ -230194,6 +230187,13 @@
           "target_video_id": "31281328",
           "permanent": false,
           "attempted_at": "2026-12-10T06:25:48.037542+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33170664",
+          "target_video_id": "31281328",
+          "permanent": false,
+          "attempted_at": "2026-12-10T13:52:55.105271+00:00"
         }
       ],
       "last_plan": {
@@ -230207,12 +230207,6 @@
         "size_bytes": 2231058058,
         "prepared_at": "2026-11-23T09:59:06.629978+00:00",
         "relay_source_id": "33170664"
-      },
-      "claim": {
-        "worker_id": "2cc02ab78a0949b28e3947ac71227525-shard-0",
-        "claimed_at": "2026-12-10T13:52:47.170895+00:00",
-        "lease_expires_at": "2026-12-10T19:52:47.170895+00:00",
-        "run_id": "48530583161"
       }
     },
     "27213": {
@@ -230703,7 +230697,7 @@
       "last_plan": {
         "source_id": "28176085",
         "display_name": "Playgirls II (Playgirls 2) SD CZ Dabing",
-        "planned_at": "2026-12-10T06:27:35.890646+00:00"
+        "planned_at": "2026-12-10T13:52:51.493641+00:00"
       },
       "previous_target_id": "31282448",
       "prepared": {
@@ -230711,6 +230705,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-23T10:47:58.936058+00:00",
         "relay_source_id": "28176085"
+      },
+      "claim": {
+        "worker_id": "41ca10d52b9a4129a4a547c839372447-shard-0",
+        "claimed_at": "2026-12-10T13:52:52.012238+00:00",
+        "lease_expires_at": "2026-12-10T19:52:52.012238+00:00",
+        "run_id": "48530583161"
       }
     },
     "4277": {
@@ -470995,5 +470995,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T13:52:47.170928+00:00"
+  "updated_at": "2026-12-10T13:52:55.105286+00:00"
 }
