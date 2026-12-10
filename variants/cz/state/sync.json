@@ -17121,13 +17121,6 @@
           "source_id": "34040803",
           "reason": "Source detail has no authenticated download link; source_id=34040803",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:58:39.371531+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040803",
-          "reason": "Source detail has no authenticated download link; source_id=34040803",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:34:57.153904+00:00"
         },
         {
@@ -17136,16 +17129,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34040803",
           "permanent": false,
           "attempted_at": "2026-12-09T20:50:47.385502+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040803",
+          "reason": "Source detail has no authenticated download link; source_id=34040803",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:47:53.666400+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34040803",
         "display_name": "Gaslight 720p CZ Dabing",
-        "planned_at": "2026-12-09T20:50:45.388602+00:00"
+        "planned_at": "2026-12-10T23:47:51.443191+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040803",
-        "requested_at": "2026-12-09T20:50:47.385487+00:00"
+        "requested_at": "2026-12-10T23:47:53.666381+00:00"
       }
     },
     "32655": {
@@ -17210,11 +17210,17 @@
       "last_plan": {
         "source_id": "34061066",
         "display_name": "The Lion in Winter 720p CZ Dabing",
-        "planned_at": "2026-12-09T20:51:00.010317+00:00"
+        "planned_at": "2026-12-10T23:47:51.882024+00:00"
       },
       "source_repair_requested": {
         "source_id": "34061066",
         "requested_at": "2026-12-09T20:51:02.768073+00:00"
+      },
+      "claim": {
+        "worker_id": "d50dc27cea4c4baeb58e358bc624d9c5-shard-0",
+        "claimed_at": "2026-12-10T23:47:53.213520+00:00",
+        "lease_expires_at": "2026-12-11T05:47:53.213520+00:00",
+        "run_id": "48670319413"
       }
     },
     "35484": {
@@ -107966,7 +107972,7 @@
       "last_plan": {
         "source_id": "25775847",
         "display_name": "Sněženky a machři 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:47:40.807298+00:00"
+        "planned_at": "2026-12-10T23:47:50.543560+00:00"
       },
       "previous_target_id": "30957288",
       "prepared": {
@@ -107974,6 +107980,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-10T00:19:22.789310+00:00",
         "relay_source_id": "25775847"
+      },
+      "claim": {
+        "worker_id": "2bc868cc3f0a45db975ba8201d40c4dd-shard-0",
+        "claimed_at": "2026-12-10T23:47:52.778629+00:00",
+        "lease_expires_at": "2026-12-11T05:47:52.778629+00:00",
+        "run_id": "48670319413"
       }
     },
     "23314": {
@@ -464783,7 +464795,7 @@
       "last_plan": {
         "source_id": "34063786",
         "display_name": "Basic Instinct 2 4K CZ Dabing",
-        "planned_at": "2026-12-10T23:47:41.295562+00:00"
+        "planned_at": "2026-12-10T23:47:51.008865+00:00"
       },
       "source_repair_requested": {
         "source_id": "34063786",
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:47:43.967152+00:00"
+  "updated_at": "2026-12-10T23:47:53.666425+00:00"
 }
