@@ -126561,6 +126561,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-10T15:21:11.415854+00:00",
         "relay_source_id": "33199372"
+      },
+      "claim": {
+        "worker_id": "e2e7eec4096b497eb62a171dcd8a413f-shard-0",
+        "claimed_at": "2026-12-10T10:21:32.198660+00:00",
+        "lease_expires_at": "2026-12-10T16:21:32.198660+00:00",
+        "run_id": "48461818444"
       }
     },
     "3067": {
@@ -204494,7 +204500,7 @@
       "last_plan": {
         "source_id": "14360307",
         "display_name": "Bourák 1080p CZ Dabing",
-        "planned_at": "2026-12-10T04:20:57.207178+00:00"
+        "planned_at": "2026-12-10T10:21:33.276378+00:00"
       },
       "previous_target_id": "31220478",
       "prepared": {
@@ -204502,6 +204508,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-21T04:58:40.613169+00:00",
         "relay_source_id": "14360307"
+      },
+      "claim": {
+        "worker_id": "0c2286995f444e6ba0b57fdd79946814-shard-0",
+        "claimed_at": "2026-12-10T10:21:35.865128+00:00",
+        "lease_expires_at": "2026-12-10T16:21:35.865128+00:00",
+        "run_id": "48461818444"
       }
     },
     "18946": {
@@ -341716,13 +341728,6 @@
           "source_id": "34942263",
           "reason": "Source detail has no authenticated download link; source_id=34942263",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:24:08.929556+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34942263",
-          "reason": "Source detail has no authenticated download link; source_id=34942263",
-          "permanent": false,
           "attempted_at": "2026-12-08T10:16:09.017597+00:00"
         },
         {
@@ -341731,16 +341736,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34942263",
           "permanent": false,
           "attempted_at": "2026-12-09T10:19:49.973659+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34942263",
+          "reason": "Source detail has no authenticated download link; source_id=34942263",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:21:38.408201+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34942263",
         "display_name": "Chasing Liberty 720p CZ Dabing",
-        "planned_at": "2026-12-10T10:21:26.542459+00:00"
+        "planned_at": "2026-12-10T10:21:34.087808+00:00"
       },
       "source_repair_requested": {
         "source_id": "34942263",
-        "requested_at": "2026-12-09T10:19:49.973641+00:00"
+        "requested_at": "2026-12-10T10:21:38.408186+00:00"
       }
     },
     "17314": {
@@ -342395,7 +342407,7 @@
       "last_plan": {
         "source_id": "31654231",
         "display_name": "Fuzz SD CZ Dabing",
-        "planned_at": "2026-12-09T10:19:43.022131+00:00"
+        "planned_at": "2026-12-10T10:21:34.810405+00:00"
       },
       "source_repair_requested": {
         "source_id": "31654231",
@@ -470978,5 +470990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:21:26.542473+00:00"
+  "updated_at": "2026-12-10T10:21:38.408206+00:00"
 }
