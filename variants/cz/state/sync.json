@@ -14349,13 +14349,6 @@
           "source_id": "34796933",
           "reason": "Source detail has no authenticated download link; source_id=34796933",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:58:01.498217+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34796933",
-          "reason": "Source detail has no authenticated download link; source_id=34796933",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:32:51.838068+00:00"
         },
         {
@@ -14364,16 +14357,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34796933",
           "permanent": false,
           "attempted_at": "2026-12-09T20:47:26.198028+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34796933",
+          "reason": "Source detail has no authenticated download link; source_id=34796933",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:47:13.526701+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34796933",
         "display_name": "The Gentlemen 4K CZ Dabing",
-        "planned_at": "2026-12-09T20:47:23.558105+00:00"
+        "planned_at": "2026-12-10T23:47:10.678816+00:00"
       },
       "source_repair_requested": {
         "source_id": "34796933",
-        "requested_at": "2026-12-09T20:47:26.198009+00:00"
+        "requested_at": "2026-12-10T23:47:13.526683+00:00"
       }
     },
     "517": {
@@ -143369,7 +143369,7 @@
       "last_plan": {
         "source_id": "30726013",
         "display_name": "Solitude (Einvera) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:54:26.207063+00:00"
+        "planned_at": "2026-12-10T23:47:09.617922+00:00"
       },
       "previous_target_id": "30986834",
       "prepared": {
@@ -143377,6 +143377,12 @@
         "size_bytes": 3300000000,
         "prepared_at": "2026-11-11T02:17:39.609117+00:00",
         "relay_source_id": "30726013"
+      },
+      "claim": {
+        "worker_id": "e5f00344f66f4d128043f9e55dfb4a0c-shard-0",
+        "claimed_at": "2026-12-10T23:47:11.993482+00:00",
+        "lease_expires_at": "2026-12-11T05:47:11.993482+00:00",
+        "run_id": "48670319413"
       }
     },
     "18985": {
@@ -464789,7 +464795,7 @@
       "last_plan": {
         "source_id": "34063786",
         "display_name": "Basic Instinct 2 4K CZ Dabing",
-        "planned_at": "2026-12-10T23:46:59.563061+00:00"
+        "planned_at": "2026-12-10T23:47:10.244277+00:00"
       },
       "source_repair_requested": {
         "source_id": "34063786",
@@ -470994,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:47:05.282689+00:00"
+  "updated_at": "2026-12-10T23:47:13.526706+00:00"
 }
