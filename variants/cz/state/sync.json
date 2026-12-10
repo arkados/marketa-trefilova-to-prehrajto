@@ -117192,6 +117192,14 @@
           "target_video_id": "31731587",
           "permanent": false,
           "attempted_at": "2026-12-04T23:35:56.353892+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34860800",
+          "target_video_id": "31731587",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T02:55:09.740716+00:00"
         }
       ],
       "last_plan": {
@@ -117199,19 +117207,7 @@
         "display_name": "One Second Forever (13 minut) 1080p CZ Dabing",
         "planned_at": "2026-12-10T02:54:59.653357+00:00"
       },
-      "previous_target_id": "31731587",
-      "prepared": {
-        "target_video_id": "31731587",
-        "size_bytes": 3745803153,
-        "prepared_at": "2026-12-04T23:30:25.345541+00:00",
-        "relay_source_id": "34860800"
-      },
-      "claim": {
-        "worker_id": "cbc5611b999149dbbd89613c543c83c3-shard-0",
-        "claimed_at": "2026-12-10T02:55:00.375675+00:00",
-        "lease_expires_at": "2026-12-10T08:55:00.375675+00:00",
-        "run_id": "48459055695"
-      }
+      "previous_target_id": "31731587"
     },
     "13039": {
       "attempts": [
@@ -466494,5 +466490,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T02:55:00.375697+00:00"
+  "updated_at": "2026-12-10T02:55:09.740739+00:00"
 }
