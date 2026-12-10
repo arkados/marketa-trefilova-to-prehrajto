@@ -7891,13 +7891,6 @@
           "source_id": "31074308",
           "target_video_id": "30626698",
           "permanent": false,
-          "attempted_at": "2026-11-22T22:12:57.753848+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "31074308",
-          "target_video_id": "30626698",
-          "permanent": false,
           "attempted_at": "2026-11-22T23:54:59.408955+00:00"
         },
         {
@@ -7906,6 +7899,13 @@
           "target_video_id": "30626698",
           "permanent": false,
           "attempted_at": "2026-12-05T17:05:45.691011+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "31074308",
+          "target_video_id": "30626698",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:03:03.424166+00:00"
         }
       ],
       "last_plan": {
@@ -7919,12 +7919,6 @@
         "size_bytes": 10000000000,
         "prepared_at": "2026-10-30T05:04:22.312252+00:00",
         "relay_source_id": "31074308"
-      },
-      "claim": {
-        "worker_id": "1785c08c23154ec09d43b86eeaee0127-shard-0",
-        "claimed_at": "2026-12-10T06:02:50.666815+00:00",
-        "lease_expires_at": "2026-12-10T12:02:50.666815+00:00",
-        "run_id": "48459055695"
       }
     },
     "321": {
@@ -33171,7 +33165,12 @@
       "last_plan": {
         "source_id": "27194374",
         "display_name": "Hunger (2008) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T16:28:28.125156+00:00"
+        "planned_at": "2026-12-10T06:03:04.035577+00:00",
+        "selected": {
+          "source_id": "27194374",
+          "url": "https://sdilej.cz/27194374/hlad-2008-cz.mkv",
+          "title": "Hlad (2008) CZ.mkv"
+        }
       },
       "source_repair": {
         "checksum": "bf4a6c0664aed8a6a87ac4435dccefd7baa8cca712abae8119a124bdc6f6eae3",
@@ -467828,5 +467827,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:02:59.580485+00:00"
+  "updated_at": "2026-12-10T06:03:04.035592+00:00"
 }
