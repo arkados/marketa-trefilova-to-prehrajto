@@ -132146,6 +132146,12 @@
         "size_bytes": 6200000000,
         "prepared_at": "2026-11-10T17:59:53.843118+00:00",
         "relay_source_id": "14091913"
+      },
+      "claim": {
+        "worker_id": "0679e71c363e4e919219e5753e2aee24-shard-0",
+        "claimed_at": "2026-12-10T10:17:30.231189+00:00",
+        "lease_expires_at": "2026-12-10T16:17:30.231189+00:00",
+        "run_id": "48461818444"
       }
     },
     "22616": {
@@ -133745,7 +133751,7 @@
       "last_plan": {
         "source_id": "25263125",
         "display_name": "Bleed for This 1080p CZ Dabing",
-        "planned_at": "2026-12-10T04:18:06.615485+00:00"
+        "planned_at": "2026-12-10T10:17:30.842217+00:00"
       },
       "previous_target_id": "30985003",
       "prepared": {
@@ -133753,6 +133759,12 @@
         "size_bytes": 3800000000,
         "prepared_at": "2026-11-10T18:31:12.199895+00:00",
         "relay_source_id": "25263125"
+      },
+      "claim": {
+        "worker_id": "49f4d9735e6740ad8bb2818f98759232-shard-0",
+        "claimed_at": "2026-12-10T10:17:33.235756+00:00",
+        "lease_expires_at": "2026-12-10T16:17:33.235756+00:00",
+        "run_id": "48461818444"
       }
     },
     "23119": {
@@ -332102,13 +332114,6 @@
           "source_id": "33808048",
           "reason": "Source detail has no authenticated download link; source_id=33808048",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:21:10.538575+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33808048",
-          "reason": "Source detail has no authenticated download link; source_id=33808048",
-          "permanent": false,
           "attempted_at": "2026-12-08T10:14:34.559472+00:00"
         },
         {
@@ -332117,16 +332122,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33808048",
           "permanent": false,
           "attempted_at": "2026-12-09T10:16:38.983969+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33808048",
+          "reason": "Source detail has no authenticated download link; source_id=33808048",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:17:34.411845+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33808048",
         "display_name": "Men in Black II 4K CZ Dabing",
-        "planned_at": "2026-12-10T10:17:24.055787+00:00"
+        "planned_at": "2026-12-10T10:17:31.328780+00:00"
       },
       "source_repair_requested": {
         "source_id": "33808048",
-        "requested_at": "2026-12-09T10:16:38.983952+00:00"
+        "requested_at": "2026-12-10T10:17:34.411830+00:00"
       }
     },
     "11465": {
@@ -333476,7 +333488,7 @@
       "last_plan": {
         "source_id": "31349186",
         "display_name": "Vampire in Vegas SD CZ Dabing",
-        "planned_at": "2026-12-09T10:16:48.425883+00:00"
+        "planned_at": "2026-12-10T10:17:31.898685+00:00"
       },
       "source_repair_requested": {
         "source_id": "31349186",
@@ -470978,5 +470990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:17:24.723350+00:00"
+  "updated_at": "2026-12-10T10:17:34.411851+00:00"
 }
