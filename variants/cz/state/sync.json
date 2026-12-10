@@ -138030,6 +138030,12 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-10T21:37:13.352070+00:00",
         "relay_source_id": "30800295"
+      },
+      "claim": {
+        "worker_id": "c15f904ff1114132b292575ec0f19014-shard-0",
+        "claimed_at": "2026-12-10T23:40:36.448303+00:00",
+        "lease_expires_at": "2026-12-11T05:40:36.448303+00:00",
+        "run_id": "48670319413"
       }
     },
     "2833": {
@@ -156818,13 +156824,6 @@
           "source_id": "35286089",
           "target_video_id": "30988597",
           "permanent": false,
-          "attempted_at": "2026-12-04T17:49:35.779807+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35286089",
-          "target_video_id": "30988597",
-          "permanent": false,
           "attempted_at": "2026-12-10T00:42:33.348678+00:00"
         },
         {
@@ -156833,6 +156832,13 @@
           "target_video_id": "30988597",
           "permanent": false,
           "attempted_at": "2026-12-10T08:46:50.624879+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35286089",
+          "target_video_id": "30988597",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:40:35.966461+00:00"
         }
       ],
       "last_plan": {
@@ -156846,12 +156852,6 @@
         "size_bytes": 5100000000,
         "prepared_at": "2026-11-11T08:53:06.797535+00:00",
         "relay_source_id": "35286089"
-      },
-      "claim": {
-        "worker_id": "aec397fb0fe54225b4f1faac81edbaaa-shard-0",
-        "claimed_at": "2026-12-10T23:40:27.486304+00:00",
-        "lease_expires_at": "2026-12-11T05:40:27.486304+00:00",
-        "run_id": "48670319413"
       }
     },
     "25024": {
@@ -205089,7 +205089,7 @@
       "last_plan": {
         "source_id": "28257165",
         "display_name": "Crazy Kingdom (Řachanda) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:47:13.996484+00:00"
+        "planned_at": "2026-12-10T23:40:37.006170+00:00"
       },
       "previous_target_id": "31221483",
       "prepared": {
@@ -444913,7 +444913,7 @@
       "last_plan": {
         "source_id": "34948398",
         "display_name": "A Nightmare on Elm Street (2010) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:40:32.091254+00:00"
+        "planned_at": "2026-12-10T23:40:37.509521+00:00"
       },
       "source_repair_requested": {
         "source_id": "34948398",
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:40:32.091267+00:00"
+  "updated_at": "2026-12-10T23:40:37.509536+00:00"
 }
