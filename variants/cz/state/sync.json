@@ -230243,20 +230243,22 @@
           "source_id": "25340331",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:56:22.800966+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "25340331",
+          "target_video_id": "31281516",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:26:05.388754+00:00"
         }
       ],
       "last_plan": {
         "source_id": "25340331",
         "display_name": "Overlord 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:55:49.231994+00:00"
+        "planned_at": "2026-12-10T06:25:59.590649+00:00"
       },
-      "previous_target_id": "31281516",
-      "prepared": {
-        "target_video_id": "31281516",
-        "size_bytes": 2427480834,
-        "prepared_at": "2026-11-23T10:07:32.342243+00:00",
-        "relay_source_id": "25340331"
-      }
+      "previous_target_id": "31281516"
     },
     "12045": {
       "attempts": [
@@ -468291,5 +468293,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:25:53.946745+00:00"
+  "updated_at": "2026-12-10T06:26:05.388771+00:00"
 }
