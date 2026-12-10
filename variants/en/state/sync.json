@@ -22307,14 +22307,6 @@
     "18960": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "7004752",
-          "target_video_id": "30984744",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T19:56:16.121456+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "7004752",
           "target_video_id": "30984744",
@@ -22328,12 +22320,19 @@
           "target_video_id": "30984744",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T21:45:04.970890+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "7004752",
+          "target_video_id": "30984744",
+          "permanent": false,
+          "attempted_at": "2026-12-10T22:33:43.019369+00:00"
         }
       ],
       "last_plan": {
         "source_id": "7004752",
         "display_name": "I Am Bolt SD CZ titulky",
-        "planned_at": "2026-12-10T22:33:08.098314+00:00"
+        "planned_at": "2026-12-10T22:33:37.776882+00:00"
       },
       "previous_target_id": "30984744",
       "prepared": {
@@ -101296,5 +101295,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:33:08.098326+00:00"
+  "updated_at": "2026-12-10T22:33:43.019386+00:00"
 }
