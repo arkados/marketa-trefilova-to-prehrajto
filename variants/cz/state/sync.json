@@ -229720,20 +229720,22 @@
           "source_id": "14671292",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:51:52.374382+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "14671292",
+          "target_video_id": "31280473",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:25:16.714618+00:00"
         }
       ],
       "last_plan": {
         "source_id": "14671292",
         "display_name": "12 Strong 4K CZ Dabing",
-        "planned_at": "2026-12-05T19:51:28.022973+00:00"
+        "planned_at": "2026-12-10T06:25:11.082452+00:00"
       },
-      "previous_target_id": "31280473",
-      "prepared": {
-        "target_video_id": "31280473",
-        "size_bytes": 17008568194,
-        "prepared_at": "2026-11-23T09:27:49.629368+00:00",
-        "relay_source_id": "14671292"
-      }
+      "previous_target_id": "31280473"
     },
     "3852": {
       "attempts": [
@@ -468258,5 +468260,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:25:06.729822+00:00"
+  "updated_at": "2026-12-10T06:25:16.714637+00:00"
 }
