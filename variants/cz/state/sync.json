@@ -147728,13 +147728,6 @@
           "source_id": "35067677",
           "target_video_id": "30987376",
           "permanent": false,
-          "attempted_at": "2026-11-22T23:43:31.066624+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35067677",
-          "target_video_id": "30987376",
-          "permanent": false,
           "attempted_at": "2026-12-05T15:55:18.076386+00:00"
         },
         {
@@ -147743,6 +147736,14 @@
           "target_video_id": "30987376",
           "permanent": false,
           "attempted_at": "2026-12-10T05:40:48.740691+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "35067677",
+          "target_video_id": "30987376",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T13:01:01.195828+00:00"
         }
       ],
       "last_plan": {
@@ -147756,12 +147757,6 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-11T04:26:56.169901+00:00",
         "relay_source_id": "35067677"
-      },
-      "claim": {
-        "worker_id": "352bb286c75847d4a8bdbf8ad58066bf-shard-0",
-        "claimed_at": "2026-12-10T12:59:06.240698+00:00",
-        "lease_expires_at": "2026-12-10T18:59:06.240698+00:00",
-        "run_id": "48530583161"
       }
     },
     "24204": {
@@ -176011,7 +176006,7 @@
       "last_plan": {
         "source_id": "34850366",
         "display_name": "English Strawberries (Anglické jahody) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T05:40:54.823507+00:00"
+        "planned_at": "2026-12-10T13:00:09.946952+00:00"
       },
       "previous_target_id": "31089725",
       "prepared": {
@@ -176019,6 +176014,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-16T10:58:40.800493+00:00",
         "relay_source_id": "34850366"
+      },
+      "claim": {
+        "worker_id": "990cdca74938410b9697238807d3d6f2-shard-0",
+        "claimed_at": "2026-12-10T13:00:10.425950+00:00",
+        "lease_expires_at": "2026-12-10T19:00:10.425950+00:00",
+        "run_id": "48530583161"
       }
     },
     "33386": {
@@ -470997,5 +470998,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T12:59:57.688806+00:00"
+  "updated_at": "2026-12-10T13:01:01.195844+00:00"
 }
