@@ -8420,7 +8420,7 @@
       "last_plan": {
         "source_id": "34716123",
         "display_name": "Začalo to v Los Alamos (1995) CZ.mp4",
-        "planned_at": "2026-12-10T22:39:37.019872+00:00",
+        "planned_at": "2026-12-10T22:39:58.782366+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31952551",
@@ -8429,6 +8429,12 @@
         "size_bytes": 1289961064,
         "prepared_at": "2026-12-10T20:28:19.652249+00:00",
         "relay_source_id": "34716123"
+      },
+      "claim": {
+        "worker_id": "5d78e71ab58e4faf9a91be1e9dd02a2e-shard-0",
+        "claimed_at": "2026-12-10T22:39:59.155073+00:00",
+        "lease_expires_at": "2026-12-11T04:39:59.155073+00:00",
+        "run_id": "48614448919"
       }
     },
     "34614": {
@@ -13524,14 +13530,26 @@
         "target_video_id": "31956168",
         "size_bytes": 477524755,
         "prepared_at": "2026-12-10T22:39:53.339437+00:00",
-        "relay_source_id": "34700287"
+        "relay_source_id": "34700287",
+        "transfer_receipt": {
+          "target_video_id": "31956168",
+          "size_bytes": 477524755,
+          "source_bytes_read": 477524755,
+          "http_status": 201
+        }
       }
     },
     "11316": {
       "attempts": []
     },
     "30114": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34756175",
+        "display_name": "Ve městě (1949) CZ Titulky.mp4",
+        "planned_at": "2026-12-10T22:39:58.984379+00:00",
+        "preserve_source_name": true
+      }
     },
     "1273": {
       "attempts": []
@@ -157472,5 +157490,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:39:53.339458+00:00"
+  "updated_at": "2026-12-10T22:40:51.291540+00:00"
 }
