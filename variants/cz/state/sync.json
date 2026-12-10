@@ -68597,13 +68597,6 @@
           "source_id": "33709979",
           "reason": "Request failed for https://sdilej.cz/33709979/elf-vanocni.skritek-2003-czdab.mkv (HTTP None)",
           "permanent": false,
-          "attempted_at": "2026-11-05T07:52:58.453517+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33709979",
-          "reason": "Request failed for https://sdilej.cz/33709979/elf-vanocni.skritek-2003-czdab.mkv (HTTP None)",
-          "permanent": false,
           "attempted_at": "2026-12-04T18:12:17.721082+00:00"
         },
         {
@@ -68612,6 +68605,13 @@
           "target_video_id": "31740677",
           "permanent": false,
           "attempted_at": "2026-12-05T06:02:16.791786+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33709979",
+          "target_video_id": "31740677",
+          "permanent": false,
+          "attempted_at": "2026-12-10T04:08:39.147211+00:00"
         }
       ],
       "last_plan": {
@@ -68629,12 +68629,6 @@
         "size_bytes": 2364473344,
         "prepared_at": "2026-12-05T05:58:06.939754+00:00",
         "relay_source_id": "33709979"
-      },
-      "claim": {
-        "worker_id": "c8fbd7c516294f9a9eee264bd9f7ab72-shard-0",
-        "claimed_at": "2026-12-10T04:08:31.092584+00:00",
-        "lease_expires_at": "2026-12-10T10:08:31.092584+00:00",
-        "run_id": "48459055695"
       }
     },
     "2144": {
@@ -467539,5 +467533,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:08:34.515688+00:00"
+  "updated_at": "2026-12-10T04:08:39.147229+00:00"
 }
