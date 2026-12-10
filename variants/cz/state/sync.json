@@ -131921,6 +131921,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T17:57:42.011415+00:00",
         "relay_source_id": "29278547"
+      },
+      "claim": {
+        "worker_id": "faa5c00c7743421988dd2dea15f79ce9-shard-0",
+        "claimed_at": "2026-12-10T11:45:11.674443+00:00",
+        "lease_expires_at": "2026-12-10T17:45:11.674443+00:00",
+        "run_id": "48530583161"
       }
     },
     "12374": {
@@ -135248,13 +135254,6 @@
           "source_id": "29857790",
           "target_video_id": "30985401",
           "permanent": false,
-          "attempted_at": "2026-11-22T23:16:10.087158+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29857790",
-          "target_video_id": "30985401",
-          "permanent": false,
           "attempted_at": "2026-12-05T13:15:52.850337+00:00"
         },
         {
@@ -135263,12 +135262,19 @@
           "target_video_id": "30985401",
           "permanent": false,
           "attempted_at": "2026-12-10T04:48:06.683232+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "29857790",
+          "target_video_id": "30985401",
+          "permanent": false,
+          "attempted_at": "2026-12-10T11:45:18.514910+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29857790",
         "display_name": "Miss You Already SD CZ Dabing",
-        "planned_at": "2026-12-10T04:47:51.879246+00:00"
+        "planned_at": "2026-12-10T11:45:12.215849+00:00"
       },
       "previous_target_id": "30985401",
       "prepared": {
@@ -470978,5 +470984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:45:06.807920+00:00"
+  "updated_at": "2026-12-10T11:45:18.514927+00:00"
 }
