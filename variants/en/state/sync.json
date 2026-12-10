@@ -8313,14 +8313,6 @@
           "source_id": "26167173",
           "target_video_id": "30682158",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T12:47:52.773089+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "26167173",
-          "target_video_id": "30682158",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T12:56:15.056659+00:00"
         },
         {
@@ -8329,6 +8321,13 @@
           "target_video_id": "30682158",
           "permanent": false,
           "attempted_at": "2026-12-10T13:03:32.797628+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "26167173",
+          "target_video_id": "30682158",
+          "permanent": false,
+          "attempted_at": "2026-12-10T13:34:02.452785+00:00"
         }
       ],
       "last_plan": {
@@ -8342,12 +8341,6 @@
         "size_bytes": 31800000000,
         "prepared_at": "2026-11-01T01:19:47.061678+00:00",
         "relay_source_id": "26167173"
-      },
-      "claim": {
-        "worker_id": "b01e9cf987004bb5a97dc531a658d5e9-shard-0",
-        "claimed_at": "2026-12-10T13:33:56.960233+00:00",
-        "lease_expires_at": "2026-12-10T19:33:56.960233+00:00",
-        "run_id": "48530583161"
       }
     },
     "13416": {
@@ -11595,7 +11588,7 @@
       "last_plan": {
         "source_id": "33537783",
         "display_name": "Juno 1080p CZ titulky",
-        "planned_at": "2026-12-10T13:03:25.966011+00:00"
+        "planned_at": "2026-12-10T13:33:59.396701+00:00"
       },
       "previous_target_id": "30747251",
       "prepared": {
@@ -11603,6 +11596,12 @@
         "size_bytes": 7300000000,
         "prepared_at": "2026-11-03T01:38:25.775623+00:00",
         "relay_source_id": "33537783"
+      },
+      "claim": {
+        "worker_id": "8d92401b8219449e846c2750d945df28-shard-0",
+        "claimed_at": "2026-12-10T13:33:59.492652+00:00",
+        "lease_expires_at": "2026-12-10T19:33:59.492652+00:00",
+        "run_id": "48530583161"
       }
     },
     "1171": {
@@ -101272,5 +101271,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T13:33:56.960261+00:00"
+  "updated_at": "2026-12-10T13:34:02.452801+00:00"
 }
