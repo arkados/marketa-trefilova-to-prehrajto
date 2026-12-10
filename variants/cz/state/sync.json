@@ -139097,13 +139097,6 @@
           "source_id": "34651052",
           "target_video_id": "30985868",
           "permanent": false,
-          "attempted_at": "2026-11-22T22:58:27.397006+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34651052",
-          "target_video_id": "30985868",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:13:00.356305+00:00"
         },
         {
@@ -139112,6 +139105,13 @@
           "target_video_id": "30985868",
           "permanent": false,
           "attempted_at": "2026-12-10T04:20:17.203696+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34651052",
+          "target_video_id": "30985868",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:19:59.065342+00:00"
         }
       ],
       "last_plan": {
@@ -139125,12 +139125,6 @@
         "size_bytes": 3300000000,
         "prepared_at": "2026-11-10T22:16:53.211077+00:00",
         "relay_source_id": "34651052"
-      },
-      "claim": {
-        "worker_id": "73e6f4e80a55460a8baa7321e06957bc-shard-0",
-        "claimed_at": "2026-12-10T10:19:51.375823+00:00",
-        "lease_expires_at": "2026-12-10T16:19:51.375823+00:00",
-        "run_id": "48461818444"
       }
     },
     "21822": {
@@ -339895,13 +339889,6 @@
           "source_id": "34285191",
           "reason": "Source detail has no authenticated download link; source_id=34285191",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:23:04.311610+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34285191",
-          "reason": "Source detail has no authenticated download link; source_id=34285191",
-          "permanent": false,
           "attempted_at": "2026-12-08T10:15:26.493648+00:00"
         },
         {
@@ -339910,6 +339897,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34285191",
           "permanent": false,
           "attempted_at": "2026-12-09T10:18:35.634416+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34285191",
+          "reason": "Source detail has no authenticated download link; source_id=34285191",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:20:00.001318+00:00"
         }
       ],
       "last_plan": {
@@ -339919,7 +339913,7 @@
       },
       "source_repair_requested": {
         "source_id": "34285191",
-        "requested_at": "2026-12-09T10:18:35.634398+00:00"
+        "requested_at": "2026-12-10T10:20:00.001301+00:00"
       }
     },
     "16154": {
@@ -470984,5 +470978,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:19:52.438056+00:00"
+  "updated_at": "2026-12-10T10:20:00.001324+00:00"
 }
