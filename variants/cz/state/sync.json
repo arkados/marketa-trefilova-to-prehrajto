@@ -13384,13 +13384,6 @@
         {
           "status": "source_refresh_failed",
           "source_id": "32457374",
-          "reason": "Request failed for https://sdilej.cz/32457374/socialni-sit-2010-cz-dabing.mkv (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-10-30T21:19:15.890038+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32457374",
           "reason": "Source detail has no authenticated download link; source_id=32457374",
           "permanent": false,
           "attempted_at": "2026-12-04T13:03:34.521637+00:00"
@@ -13401,6 +13394,14 @@
           "target_video_id": "31740233",
           "permanent": false,
           "attempted_at": "2026-12-05T05:43:07.316837+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33138077",
+          "target_video_id": "31740233",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T04:03:55.011798+00:00"
         }
       ],
       "last_plan": {
@@ -13418,19 +13419,7 @@
         "base_source_id": "32457374",
         "replacement_source_id": "33138077"
       },
-      "previous_target_id": "31740233",
-      "prepared": {
-        "target_video_id": "31740233",
-        "size_bytes": 5723569166,
-        "prepared_at": "2026-12-05T05:36:15.302791+00:00",
-        "relay_source_id": "33138077"
-      },
-      "claim": {
-        "worker_id": "a76e7710d0274d2f90e181bd85d6f34a-shard-0",
-        "claimed_at": "2026-12-10T04:03:43.417088+00:00",
-        "lease_expires_at": "2026-12-10T10:03:43.417088+00:00",
-        "run_id": "48459055695"
-      }
+      "previous_target_id": "31740233"
     },
     "19010": {
       "attempts": [
@@ -467502,5 +467491,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:03:43.417110+00:00"
+  "updated_at": "2026-12-10T04:03:55.011823+00:00"
 }
