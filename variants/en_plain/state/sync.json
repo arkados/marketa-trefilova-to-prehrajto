@@ -14874,7 +14874,13 @@
         "target_video_id": "31957516",
         "size_bytes": 544653368,
         "prepared_at": "2026-12-10T23:26:42.110629+00:00",
-        "relay_source_id": "35140977"
+        "relay_source_id": "35140977",
+        "transfer_receipt": {
+          "target_video_id": "31957516",
+          "size_bytes": 544653368,
+          "source_bytes_read": 544653368,
+          "http_status": 201
+        }
       }
     },
     "15505": {
@@ -14882,8 +14888,14 @@
       "last_plan": {
         "source_id": "34637880",
         "display_name": "Dům pro Irene (2012) CZ Dabing.mp4",
-        "planned_at": "2026-12-10T23:26:56.176724+00:00",
+        "planned_at": "2026-12-10T23:27:10.124935+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "1435d59280c04c589214f12b66fb09bc-shard-0",
+        "claimed_at": "2026-12-10T23:27:10.294066+00:00",
+        "lease_expires_at": "2026-12-11T05:27:10.294066+00:00",
+        "run_id": "48670319413"
       }
     },
     "11849": {
@@ -158414,5 +158426,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:26:56.176740+00:00"
+  "updated_at": "2026-12-10T23:27:11.916727+00:00"
 }
