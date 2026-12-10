@@ -130265,6 +130265,12 @@
         "size_bytes": 5600000000,
         "prepared_at": "2026-11-10T17:30:44.935597+00:00",
         "relay_source_id": "34150039"
+      },
+      "claim": {
+        "worker_id": "8552cc9102144b5ab7d444013305cf68-shard-0",
+        "claimed_at": "2026-12-10T10:20:40.781116+00:00",
+        "lease_expires_at": "2026-12-10T16:20:40.781116+00:00",
+        "run_id": "48461818444"
       }
     },
     "2471": {
@@ -153510,7 +153516,7 @@
       "last_plan": {
         "source_id": "34787002",
         "display_name": "Don’t Look Round, a Horse Follows Us! (Don't Look Back, There Is a Horse Behind Us) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T04:20:36.419112+00:00"
+        "planned_at": "2026-12-10T10:20:41.592150+00:00"
       },
       "previous_target_id": "30987995",
       "prepared": {
@@ -341088,13 +341094,6 @@
           "source_id": "24510125",
           "reason": "Source detail has no authenticated download link; source_id=24510125",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:23:38.868574+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "24510125",
-          "reason": "Source detail has no authenticated download link; source_id=24510125",
-          "permanent": false,
           "attempted_at": "2026-12-08T10:15:44.272884+00:00"
         },
         {
@@ -341103,16 +341102,23 @@
           "reason": "Source detail has no authenticated download link; source_id=24510125",
           "permanent": false,
           "attempted_at": "2026-12-09T10:19:26.235267+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24510125",
+          "reason": "Source detail has no authenticated download link; source_id=24510125",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:20:46.245869+00:00"
         }
       ],
       "last_plan": {
         "source_id": "24510125",
         "display_name": "The Base SD CZ Dabing",
-        "planned_at": "2026-12-10T10:20:33.659211+00:00"
+        "planned_at": "2026-12-10T10:20:42.381770+00:00"
       },
       "source_repair_requested": {
         "source_id": "24510125",
-        "requested_at": "2026-12-09T10:19:26.235250+00:00"
+        "requested_at": "2026-12-10T10:20:46.245854+00:00"
       }
     },
     "22807": {
@@ -341523,7 +341529,7 @@
       "last_plan": {
         "source_id": "33077519",
         "display_name": "Nanny McPhee and the Big Bang 1080p CZ Dabing",
-        "planned_at": "2026-12-09T10:19:23.484113+00:00"
+        "planned_at": "2026-12-10T10:20:43.040595+00:00"
       },
       "source_repair_requested": {
         "source_id": "33077519",
@@ -470978,5 +470984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:20:33.659226+00:00"
+  "updated_at": "2026-12-10T10:20:46.245874+00:00"
 }
