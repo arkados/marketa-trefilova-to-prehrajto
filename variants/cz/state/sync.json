@@ -318368,6 +318368,12 @@
         "size_bytes": 2040025634,
         "prepared_at": "2026-11-26T13:46:09.519897+00:00",
         "relay_source_id": "13167845"
+      },
+      "claim": {
+        "worker_id": "eda8fd11d55146eba5fb6b77de9ae912-shard-0",
+        "claimed_at": "2026-12-10T07:02:57.430857+00:00",
+        "lease_expires_at": "2026-12-10T13:02:57.430857+00:00",
+        "run_id": "48461818444"
       }
     },
     "31257": {
@@ -319156,17 +319162,23 @@
           "attempted_at": "2026-12-08T20:32:12.455011+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33477841",
-        "display_name": "City Hall 1080p CZ Dabing",
-        "planned_at": "2026-12-08T20:30:08.963665+00:00"
-      },
       "previous_target_id": "31417435",
-      "prepared": {
+      "upload": {
         "target_video_id": "31417435",
+        "display_name": "City Hall 1080p CZ Dabing",
+        "source_id": "33477841",
+        "source_url": "https://sdilej.cz/33477841/vyssi.zajem.city.hall.1996.hd1080.eridanus.dab.cz.eng.mkv",
+        "source_filename": "Vyssi.zajem.City.Hall.1996.HD1080.Eridanus.dab.CZ.ENG.mkv",
         "size_bytes": 4868469112,
-        "prepared_at": "2026-11-26T14:12:52.355403+00:00",
-        "relay_source_id": "33477841"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9835501909255981,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/city-hall-1080p-cz-dabing-mkv/59657cd612c65bc9",
+        "uploaded_at": "2026-12-10T07:03:00.306136+00:00"
       }
     },
     "9087": {
@@ -469323,5 +469335,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T07:02:53.721578+00:00"
+  "updated_at": "2026-12-10T07:03:00.306152+00:00"
 }
