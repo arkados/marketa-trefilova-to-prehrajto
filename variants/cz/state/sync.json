@@ -133651,13 +133651,6 @@
           "source_id": "12287408",
           "target_video_id": "30985001",
           "permanent": false,
-          "attempted_at": "2026-11-22T22:57:08.973769+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "12287408",
-          "target_video_id": "30985001",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:06:42.632335+00:00"
         },
         {
@@ -133666,6 +133659,13 @@
           "target_video_id": "30985001",
           "permanent": false,
           "attempted_at": "2026-12-10T04:16:45.404990+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "12287408",
+          "target_video_id": "30985001",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:16:15.323387+00:00"
         }
       ],
       "last_plan": {
@@ -133679,12 +133679,6 @@
         "size_bytes": 17100000000,
         "prepared_at": "2026-11-10T18:30:16.026460+00:00",
         "relay_source_id": "12287408"
-      },
-      "claim": {
-        "worker_id": "cb9947f718334d089fcebe5e0bbed3f8-shard-0",
-        "claimed_at": "2026-12-10T10:16:07.036188+00:00",
-        "lease_expires_at": "2026-12-10T16:16:07.036188+00:00",
-        "run_id": "48461818444"
       }
     },
     "2997": {
@@ -155441,7 +155435,7 @@
       "last_plan": {
         "source_id": "29213944",
         "display_name": "Robinson Girl (Robinsonka) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T04:16:49.320213+00:00"
+        "planned_at": "2026-12-10T10:16:12.922722+00:00"
       },
       "previous_target_id": "30988322",
       "prepared": {
@@ -155449,6 +155443,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T08:09:47.750378+00:00",
         "relay_source_id": "29213944"
+      },
+      "claim": {
+        "worker_id": "5a40a7e161524e0cb4047af273447d3a-shard-0",
+        "claimed_at": "2026-12-10T10:16:15.785869+00:00",
+        "lease_expires_at": "2026-12-10T16:16:15.785869+00:00",
+        "run_id": "48461818444"
       }
     },
     "13080": {
@@ -330895,11 +330895,17 @@
       "last_plan": {
         "source_id": "32907703",
         "display_name": "The Conjuring: The Devil Made Me Do It 4K CZ Dabing",
-        "planned_at": "2026-12-10T10:15:55.652477+00:00"
+        "planned_at": "2026-12-10T10:16:13.462247+00:00"
       },
       "source_repair_requested": {
         "source_id": "32907703",
         "requested_at": "2026-12-09T10:14:53.637939+00:00"
+      },
+      "claim": {
+        "worker_id": "a2d65060cfe442c4b6b108ab3103f116-shard-0",
+        "claimed_at": "2026-12-10T10:16:14.809854+00:00",
+        "lease_expires_at": "2026-12-10T16:16:14.809854+00:00",
+        "run_id": "48461818444"
       }
     },
     "5703": {
@@ -331204,7 +331210,7 @@
       "last_plan": {
         "source_id": "32925489",
         "display_name": "Dune (1984) 4K CZ Dabing",
-        "planned_at": "2026-12-09T10:15:06.723584+00:00"
+        "planned_at": "2026-12-10T10:16:13.944471+00:00"
       },
       "source_repair_requested": {
         "source_id": "32925489",
@@ -470984,5 +470990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:16:07.036221+00:00"
+  "updated_at": "2026-12-10T10:16:15.785902+00:00"
 }
