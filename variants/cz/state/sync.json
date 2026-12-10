@@ -152930,13 +152930,6 @@
           "source_id": "34856824",
           "target_video_id": "30987939",
           "permanent": false,
-          "attempted_at": "2026-12-02T18:35:49.018891+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34856824",
-          "target_video_id": "30987939",
-          "permanent": false,
           "attempted_at": "2026-12-09T15:36:39.550846+00:00"
         },
         {
@@ -152945,6 +152938,13 @@
           "target_video_id": "30987939",
           "permanent": false,
           "attempted_at": "2026-12-10T08:10:52.848199+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34856824",
+          "target_video_id": "30987939",
+          "permanent": false,
+          "attempted_at": "2026-12-10T17:22:11.680770+00:00"
         }
       ],
       "last_plan": {
@@ -440902,7 +440902,7 @@
       "last_plan": {
         "source_id": "30673515",
         "display_name": "Zero Contact 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:10:49.750015+00:00"
+        "planned_at": "2026-12-10T17:22:08.145596+00:00"
       },
       "previous_target_id": "31655044",
       "prepared": {
@@ -440910,6 +440910,12 @@
         "size_bytes": 3978380743,
         "prepared_at": "2026-12-02T18:36:15.872210+00:00",
         "relay_source_id": "30673515"
+      },
+      "claim": {
+        "worker_id": "4037c832d67e47fa8064285d3988b766-shard-0",
+        "claimed_at": "2026-12-10T17:22:08.778672+00:00",
+        "lease_expires_at": "2026-12-10T23:22:08.778672+00:00",
+        "run_id": "48575558049"
       }
     },
     "16628": {
@@ -470989,5 +470995,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T17:22:01.972529+00:00"
+  "updated_at": "2026-12-10T17:22:11.680784+00:00"
 }
