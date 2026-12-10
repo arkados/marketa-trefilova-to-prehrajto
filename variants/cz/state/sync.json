@@ -73428,13 +73428,6 @@
     "11135": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "30001858",
-          "reason": "Request failed for https://sdilej.cz/30001858/cerne-vanoce-1974-cz.mkv (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-11-05T20:17:54.211605+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "30001858",
           "target_video_id": "31725500",
@@ -73447,12 +73440,19 @@
           "target_video_id": "31725500",
           "permanent": false,
           "attempted_at": "2026-12-10T00:49:26.587985+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30001858",
+          "target_video_id": "31725500",
+          "permanent": false,
+          "attempted_at": "2026-12-10T08:48:15.787100+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30001858",
         "display_name": "Black Christmas (1974) SD CZ Dabing",
-        "planned_at": "2026-12-10T00:49:20.520656+00:00"
+        "planned_at": "2026-12-10T08:48:09.934351+00:00"
       },
       "previous_target_id": "31725500",
       "prepared": {
@@ -470978,5 +470978,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T08:48:03.341395+00:00"
+  "updated_at": "2026-12-10T08:48:15.787116+00:00"
 }
