@@ -154916,13 +154916,6 @@
     "11450": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32354388",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-03T19:55:29.504551+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32354388",
           "target_video_id": "30988211",
@@ -154935,12 +154928,19 @@
           "target_video_id": "30988211",
           "permanent": false,
           "attempted_at": "2026-12-10T08:29:33.644563+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32354388",
+          "target_video_id": "30988211",
+          "permanent": false,
+          "attempted_at": "2026-12-10T17:31:29.827390+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32354388",
         "display_name": "Vítr v kapse 1080p CZ Dabing",
-        "planned_at": "2026-12-10T17:28:51.479593+00:00"
+        "planned_at": "2026-12-10T17:31:23.090543+00:00"
       },
       "previous_target_id": "30988211",
       "prepared": {
@@ -470988,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T17:28:51.479606+00:00"
+  "updated_at": "2026-12-10T17:31:29.827403+00:00"
 }
