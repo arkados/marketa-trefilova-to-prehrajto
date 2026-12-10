@@ -41513,13 +41513,6 @@
           "source_id": "33911744",
           "reason": "Source detail has no authenticated download link; source_id=33911744",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:00:48.278740+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33911744",
-          "reason": "Source detail has no authenticated download link; source_id=33911744",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:40:44.103548+00:00"
         },
         {
@@ -41528,16 +41521,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33911744",
           "permanent": false,
           "attempted_at": "2026-12-09T21:06:26.761209+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33911744",
+          "reason": "Source detail has no authenticated download link; source_id=33911744",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:49:43.544557+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33911744",
         "display_name": "Gallipoli 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:49:29.439495+00:00"
+        "planned_at": "2026-12-10T23:49:40.869390+00:00"
       },
       "source_repair_requested": {
         "source_id": "33911744",
-        "requested_at": "2026-12-09T21:06:26.761189+00:00"
+        "requested_at": "2026-12-10T23:49:43.544524+00:00"
       }
     },
     "32302": {
@@ -43892,11 +43892,17 @@
       "last_plan": {
         "source_id": "35159661",
         "display_name": "The Elementary School (Obecná škola) 720p CZ Dabing",
-        "planned_at": "2026-12-09T21:06:37.636272+00:00"
+        "planned_at": "2026-12-10T23:49:41.321217+00:00"
       },
       "source_repair_requested": {
         "source_id": "35159661",
         "requested_at": "2026-12-09T21:06:44.277546+00:00"
+      },
+      "claim": {
+        "worker_id": "c428d075fa724b95a481115b8116620b-shard-0",
+        "claimed_at": "2026-12-10T23:49:43.095397+00:00",
+        "lease_expires_at": "2026-12-11T05:49:43.095397+00:00",
+        "run_id": "48670319413"
       }
     },
     "33735": {
@@ -44946,7 +44952,7 @@
       "last_plan": {
         "source_id": "33652634",
         "display_name": "Avengers: Age of Ultron 4K CZ Dabing",
-        "planned_at": "2026-12-09T21:06:56.584079+00:00"
+        "planned_at": "2026-12-10T23:49:41.763637+00:00"
       },
       "source_repair_requested": {
         "source_id": "33652634",
@@ -116045,7 +116051,7 @@
       "last_plan": {
         "source_id": "12024103",
         "display_name": "The Ambassador to Bern (A berni követ) 720p CZ Dabing",
-        "planned_at": "2026-12-10T08:56:37.470098+00:00"
+        "planned_at": "2026-12-10T23:49:40.402224+00:00"
       },
       "previous_target_id": "31730756",
       "prepared": {
@@ -116053,6 +116059,12 @@
         "size_bytes": 1740533113,
         "prepared_at": "2026-12-04T22:43:54.226241+00:00",
         "relay_source_id": "12024103"
+      },
+      "claim": {
+        "worker_id": "49f197cc9e5e4176a36cf6f5ad94a654-shard-0",
+        "claimed_at": "2026-12-10T23:49:42.666316+00:00",
+        "lease_expires_at": "2026-12-11T05:49:42.666316+00:00",
+        "run_id": "48670319413"
       }
     },
     "37443": {
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:49:36.221143+00:00"
+  "updated_at": "2026-12-10T23:49:43.544562+00:00"
 }
