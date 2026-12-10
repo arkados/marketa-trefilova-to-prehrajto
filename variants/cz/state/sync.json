@@ -115443,6 +115443,14 @@
           "target_video_id": "31730535",
           "permanent": false,
           "attempted_at": "2026-12-04T22:35:57.216988+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34908842",
+          "target_video_id": "31730535",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T02:49:05.456160+00:00"
         }
       ],
       "last_plan": {
@@ -115450,19 +115458,7 @@
         "display_name": "Karel 1080p CZ Dabing",
         "planned_at": "2026-12-10T02:48:41.161114+00:00"
       },
-      "previous_target_id": "31730535",
-      "prepared": {
-        "target_video_id": "31730535",
-        "size_bytes": 2782226844,
-        "prepared_at": "2026-12-04T22:33:26.427181+00:00",
-        "relay_source_id": "34908842"
-      },
-      "claim": {
-        "worker_id": "266e7088eb8d4c068914529cccfad33c-shard-0",
-        "claimed_at": "2026-12-10T02:48:41.685605+00:00",
-        "lease_expires_at": "2026-12-10T08:48:41.685605+00:00",
-        "run_id": "48459055695"
-      }
+      "previous_target_id": "31730535"
     },
     "11596": {
       "attempts": [
@@ -466222,5 +466218,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T02:48:41.685630+00:00"
+  "updated_at": "2026-12-10T02:49:05.456183+00:00"
 }
