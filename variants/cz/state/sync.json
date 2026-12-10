@@ -14711,13 +14711,6 @@
           "source_id": "34846817",
           "target_video_id": "30649962",
           "permanent": false,
-          "attempted_at": "2026-11-22T23:52:54.296247+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34846817",
-          "target_video_id": "30649962",
-          "permanent": false,
           "attempted_at": "2026-12-05T16:57:10.253179+00:00"
         },
         {
@@ -14726,6 +14719,13 @@
           "target_video_id": "30649962",
           "permanent": false,
           "attempted_at": "2026-12-10T05:59:25.980816+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34846817",
+          "target_video_id": "30649962",
+          "permanent": false,
+          "attempted_at": "2026-12-10T13:29:42.148491+00:00"
         }
       ],
       "last_plan": {
@@ -157807,7 +157807,7 @@
       "last_plan": {
         "source_id": "7239474",
         "display_name": "Bílá spona SD CZ Dabing",
-        "planned_at": "2026-12-10T05:59:21.604994+00:00"
+        "planned_at": "2026-12-10T13:29:37.682159+00:00"
       },
       "previous_target_id": "30988750",
       "prepared": {
@@ -157815,6 +157815,12 @@
         "size_bytes": 756000000,
         "prepared_at": "2026-11-11T09:48:19.543124+00:00",
         "relay_source_id": "7239474"
+      },
+      "claim": {
+        "worker_id": "3d6b96e87cad4be285743704ff510566-shard-0",
+        "claimed_at": "2026-12-10T13:29:38.163303+00:00",
+        "lease_expires_at": "2026-12-10T19:29:38.163303+00:00",
+        "run_id": "48530583161"
       }
     },
     "17569": {
@@ -470988,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T13:29:32.965554+00:00"
+  "updated_at": "2026-12-10T13:29:42.148507+00:00"
 }
