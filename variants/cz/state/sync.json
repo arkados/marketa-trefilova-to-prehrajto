@@ -11238,13 +11238,6 @@
           "source_id": "31099025",
           "reason": "Source detail has no authenticated download link; source_id=31099025",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:56:59.589985+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31099025",
-          "reason": "Source detail has no authenticated download link; source_id=31099025",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:30:11.726533+00:00"
         },
         {
@@ -11253,16 +11246,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31099025",
           "permanent": false,
           "attempted_at": "2026-12-09T20:37:07.080581+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31099025",
+          "reason": "Source detail has no authenticated download link; source_id=31099025",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:46:42.992521+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31099025",
         "display_name": "Wonder 4K CZ Dabing",
-        "planned_at": "2026-12-09T20:37:04.447737+00:00"
+        "planned_at": "2026-12-10T23:46:39.978447+00:00"
       },
       "source_repair_requested": {
         "source_id": "31099025",
-        "requested_at": "2026-12-09T20:37:07.080564+00:00"
+        "requested_at": "2026-12-10T23:46:42.992504+00:00"
       }
     },
     "29914": {
@@ -13567,11 +13567,17 @@
       "last_plan": {
         "source_id": "33589416",
         "display_name": "Rogue One: A Star Wars Story 4K CZ Dabing",
-        "planned_at": "2026-12-09T20:37:30.259749+00:00"
+        "planned_at": "2026-12-10T23:46:40.479940+00:00"
       },
       "source_repair_requested": {
         "source_id": "33589416",
         "requested_at": "2026-12-09T20:37:32.762611+00:00"
+      },
+      "claim": {
+        "worker_id": "7ea276c01ca742c8ab44a125e9a2e820-shard-0",
+        "claimed_at": "2026-12-10T23:46:41.889235+00:00",
+        "lease_expires_at": "2026-12-11T05:46:41.889235+00:00",
+        "run_id": "48670319413"
       }
     },
     "423": {
@@ -103855,7 +103861,7 @@
       "last_plan": {
         "source_id": "27708681",
         "display_name": "See No Evil, Hear No Evil 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:54:05.694784+00:00"
+        "planned_at": "2026-12-10T23:46:39.001860+00:00"
       },
       "previous_target_id": "30948792",
       "prepared": {
@@ -103863,6 +103869,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-09T16:20:55.463432+00:00",
         "relay_source_id": "27708681"
+      },
+      "claim": {
+        "worker_id": "54069d3daf5b4733b944628dd048dd4e-shard-0",
+        "claimed_at": "2026-12-10T23:46:41.449156+00:00",
+        "lease_expires_at": "2026-12-11T05:46:41.449156+00:00",
+        "run_id": "48670319413"
       }
     },
     "2577": {
@@ -461010,7 +461022,7 @@
       "last_plan": {
         "source_id": "34060200",
         "display_name": "Paranormal Activity 4 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:46:22.579133+00:00"
+        "planned_at": "2026-12-10T23:46:39.533468+00:00"
       },
       "source_repair_requested": {
         "source_id": "34060200",
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:46:33.298799+00:00"
+  "updated_at": "2026-12-10T23:46:42.992525+00:00"
 }
