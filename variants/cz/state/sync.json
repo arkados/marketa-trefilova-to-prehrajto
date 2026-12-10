@@ -77104,13 +77104,6 @@
           "source_id": "34856730",
           "reason": "Source detail has no authenticated download link; source_id=34856730",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:08:26.683203+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34856730",
-          "reason": "Source detail has no authenticated download link; source_id=34856730",
-          "permanent": false,
           "attempted_at": "2026-12-08T20:07:45.543251+00:00"
         },
         {
@@ -77119,16 +77112,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34856730",
           "permanent": false,
           "attempted_at": "2026-12-09T21:15:12.974913+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34856730",
+          "reason": "Source detail has no authenticated download link; source_id=34856730",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:56:14.587384+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34856730",
         "display_name": "Jak dostat tatínka do polepšovny 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:56:00.731957+00:00"
+        "planned_at": "2026-12-10T23:56:11.762945+00:00"
       },
       "source_repair_requested": {
         "source_id": "34856730",
-        "requested_at": "2026-12-09T21:15:12.974896+00:00"
+        "requested_at": "2026-12-10T23:56:14.587366+00:00"
       }
     },
     "10759": {
@@ -77610,7 +77610,7 @@
       "last_plan": {
         "source_id": "32114505",
         "display_name": "The Good Boss (El buen patrón) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T21:15:28.351279+00:00"
+        "planned_at": "2026-12-10T23:56:12.667239+00:00"
       },
       "source_repair_requested": {
         "source_id": "32114505",
@@ -111261,7 +111261,7 @@
       "last_plan": {
         "source_id": "13450050",
         "display_name": "Garage Sale Mystery: Guilty Until Proven Innocent 1080p CZ Dabing",
-        "planned_at": "2026-12-10T09:05:19.830056+00:00"
+        "planned_at": "2026-12-10T23:56:11.048526+00:00"
       },
       "previous_target_id": "30969076",
       "prepared": {
@@ -111269,6 +111269,12 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-10T07:24:54.477551+00:00",
         "relay_source_id": "13450050"
+      },
+      "claim": {
+        "worker_id": "cb0ff184a0e24ba89a24240ddd098f3e-shard-0",
+        "claimed_at": "2026-12-10T23:56:13.743881+00:00",
+        "lease_expires_at": "2026-12-11T05:56:13.743881+00:00",
+        "run_id": "48670319413"
       }
     },
     "16869": {
@@ -470994,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:56:04.844424+00:00"
+  "updated_at": "2026-12-10T23:56:14.587389+00:00"
 }
