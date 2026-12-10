@@ -36411,13 +36411,6 @@
           "source_id": "34837134",
           "reason": "Source detail has no authenticated download link; source_id=34837134",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:00:18.543239+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34837134",
-          "reason": "Source detail has no authenticated download link; source_id=34837134",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:39:37.570912+00:00"
         },
         {
@@ -36426,16 +36419,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34837134",
           "permanent": false,
           "attempted_at": "2026-12-09T21:06:11.472332+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34837134",
+          "reason": "Source detail has no authenticated download link; source_id=34837134",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:49:32.225493+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34837134",
         "display_name": "Spider-Man: Homecoming 4K CZ Dabing",
-        "planned_at": "2026-12-10T23:49:19.009555+00:00"
+        "planned_at": "2026-12-10T23:49:28.998679+00:00"
       },
       "source_repair_requested": {
         "source_id": "34837134",
-        "requested_at": "2026-12-09T21:06:11.472314+00:00"
+        "requested_at": "2026-12-10T23:49:32.225471+00:00"
       }
     },
     "32143": {
@@ -41533,7 +41533,7 @@
       "last_plan": {
         "source_id": "33911744",
         "display_name": "Gallipoli 1080p CZ Dabing",
-        "planned_at": "2026-12-09T21:06:19.846154+00:00"
+        "planned_at": "2026-12-10T23:49:29.439495+00:00"
       },
       "source_repair_requested": {
         "source_id": "33911744",
@@ -114535,13 +114535,6 @@
           "source_id": "30884676",
           "target_video_id": "31729749",
           "permanent": false,
-          "attempted_at": "2026-12-04T21:55:02.716414+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30884676",
-          "target_video_id": "31729749",
-          "permanent": false,
           "attempted_at": "2026-12-10T02:40:35.448296+00:00"
         },
         {
@@ -114550,6 +114543,13 @@
           "target_video_id": "31729749",
           "permanent": false,
           "attempted_at": "2026-12-10T08:56:28.514024+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30884676",
+          "target_video_id": "31729749",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:49:31.460193+00:00"
         }
       ],
       "last_plan": {
@@ -114563,12 +114563,6 @@
         "size_bytes": 1048691258,
         "prepared_at": "2026-12-04T21:53:55.323431+00:00",
         "relay_source_id": "30884676"
-      },
-      "claim": {
-        "worker_id": "43a66bec973449da864e3ab1cd6e8f29-shard-0",
-        "claimed_at": "2026-12-10T23:49:23.394979+00:00",
-        "lease_expires_at": "2026-12-11T05:49:23.394979+00:00",
-        "run_id": "48670319413"
       }
     },
     "22551": {
@@ -115283,7 +115277,7 @@
       "last_plan": {
         "source_id": "26060381",
         "display_name": "Before This Night Is Over (Kým sa skončí táto noc) 720p CZ Dabing",
-        "planned_at": "2026-12-10T08:56:24.266155+00:00"
+        "planned_at": "2026-12-10T23:49:28.471172+00:00"
       },
       "previous_target_id": "31730243",
       "prepared": {
@@ -115291,6 +115285,12 @@
         "size_bytes": 2159122857,
         "prepared_at": "2026-12-04T22:20:30.312270+00:00",
         "relay_source_id": "26060381"
+      },
+      "claim": {
+        "worker_id": "646e1fc088c84b4299f8181244564985-shard-0",
+        "claimed_at": "2026-12-10T23:49:30.397248+00:00",
+        "lease_expires_at": "2026-12-11T05:49:30.397248+00:00",
+        "run_id": "48670319413"
       }
     },
     "22085": {
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:49:23.395023+00:00"
+  "updated_at": "2026-12-10T23:49:32.225498+00:00"
 }
