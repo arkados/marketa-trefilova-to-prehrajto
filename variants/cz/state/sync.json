@@ -318355,6 +318355,13 @@
           "target_video_id": "31416793",
           "permanent": false,
           "attempted_at": "2026-12-08T20:23:14.669645+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "13167845",
+          "target_video_id": "31416793",
+          "permanent": false,
+          "attempted_at": "2026-12-10T07:03:06.496024+00:00"
         }
       ],
       "last_plan": {
@@ -318368,12 +318375,6 @@
         "size_bytes": 2040025634,
         "prepared_at": "2026-11-26T13:46:09.519897+00:00",
         "relay_source_id": "13167845"
-      },
-      "claim": {
-        "worker_id": "eda8fd11d55146eba5fb6b77de9ae912-shard-0",
-        "claimed_at": "2026-12-10T07:02:57.430857+00:00",
-        "lease_expires_at": "2026-12-10T13:02:57.430857+00:00",
-        "run_id": "48461818444"
       }
     },
     "31257": {
@@ -319237,17 +319238,23 @@
           "attempted_at": "2026-12-08T20:32:22.438040+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29381152",
-        "display_name": "Small Apartments 720p CZ Dabing",
-        "planned_at": "2026-12-08T20:30:24.653720+00:00"
-      },
       "previous_target_id": "31417505",
-      "prepared": {
+      "upload": {
         "target_video_id": "31417505",
+        "display_name": "Small Apartments 720p CZ Dabing",
+        "source_id": "29381152",
+        "source_url": "https://sdilej.cz/29381152/male.byty-small.apartments-2012-webrip.720p.czdab.mkv",
+        "source_filename": "Malé.byty-Small.Apartments-2012-WEBRip.720p.Czdab.mkv",
         "size_bytes": 3417990780,
-        "prepared_at": "2026-11-26T14:15:49.384405+00:00",
-        "relay_source_id": "29381152"
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9633444547653198,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/small-apartments-720p-cz-dabing-mkv/850a2a4c64a56865",
+        "uploaded_at": "2026-12-10T07:03:07.096889+00:00"
       }
     },
     "5541": {
@@ -469335,5 +469342,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T07:03:00.306152+00:00"
+  "updated_at": "2026-12-10T07:03:07.096910+00:00"
 }
