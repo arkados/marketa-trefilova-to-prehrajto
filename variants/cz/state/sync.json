@@ -3703,7 +3703,7 @@
       "last_plan": {
         "source_id": "31102322",
         "display_name": "A Beautiful Mind 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:43:11.256897+00:00"
+        "planned_at": "2026-12-10T23:43:21.697242+00:00"
       },
       "source_repair_requested": {
         "source_id": "31102322",
@@ -89283,7 +89283,7 @@
       "last_plan": {
         "source_id": "29912133",
         "display_name": "If Only SD CZ Dabing",
-        "planned_at": "2026-12-10T08:50:59.716893+00:00"
+        "planned_at": "2026-12-10T23:43:20.729822+00:00"
       },
       "previous_target_id": "30902570",
       "prepared": {
@@ -149248,13 +149248,6 @@
     "25342": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "11994914",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:41:17.434475+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "11994914",
           "target_video_id": "30987591",
@@ -149267,6 +149260,13 @@
           "target_video_id": "30987591",
           "permanent": false,
           "attempted_at": "2026-12-10T08:50:48.486341+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11994914",
+          "target_video_id": "30987591",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:43:21.226948+00:00"
         }
       ],
       "last_plan": {
@@ -149280,12 +149280,6 @@
         "size_bytes": 975100000,
         "prepared_at": "2026-11-11T05:20:01.782170+00:00",
         "relay_source_id": "11994914"
-      },
-      "claim": {
-        "worker_id": "87da335264fa4c9ea457f29020765293-shard-0",
-        "claimed_at": "2026-12-10T23:43:12.207693+00:00",
-        "lease_expires_at": "2026-12-11T05:43:12.207693+00:00",
-        "run_id": "48670319413"
       }
     },
     "24145": {
@@ -470994,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:43:16.953935+00:00"
+  "updated_at": "2026-12-10T23:43:21.697255+00:00"
 }
