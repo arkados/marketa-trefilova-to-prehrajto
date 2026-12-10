@@ -218,14 +218,6 @@
     "17": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "26227362",
-          "target_video_id": "30582771",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T16:39:18.784325+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "26227362",
           "target_video_id": "30582771",
@@ -239,12 +231,19 @@
           "target_video_id": "30582771",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T18:28:13.392708+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "26227362",
+          "target_video_id": "30582771",
+          "permanent": false,
+          "attempted_at": "2026-12-10T19:27:04.415837+00:00"
         }
       ],
       "last_plan": {
         "source_id": "26227362",
         "display_name": "The Lord of the Rings: The Fellowship of the Ring 1080p CZ titulky",
-        "planned_at": "2026-12-10T19:26:40.900437+00:00"
+        "planned_at": "2026-12-10T19:26:59.192464+00:00"
       },
       "previous_target_id": "30582771",
       "prepared": {
@@ -101298,5 +101297,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:26:52.386762+00:00"
+  "updated_at": "2026-12-10T19:27:04.415852+00:00"
 }
