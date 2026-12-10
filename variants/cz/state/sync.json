@@ -6042,13 +6042,6 @@
     "247": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "32317767",
-          "reason": "Request failed for https://sdilej.cz/32317767/hotel-rwanda-2004-cz-dab.mkv (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-10-29T23:11:30.794836+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32317767",
           "target_video_id": "31712176",
@@ -6061,6 +6054,13 @@
           "target_video_id": "31712176",
           "permanent": false,
           "attempted_at": "2026-12-09T23:29:29.016758+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32317767",
+          "target_video_id": "31712176",
+          "permanent": false,
+          "attempted_at": "2026-12-10T08:45:40.574617+00:00"
         }
       ],
       "last_plan": {
@@ -6074,12 +6074,6 @@
         "size_bytes": 2701430825,
         "prepared_at": "2026-12-04T11:57:58.626954+00:00",
         "relay_source_id": "32317767"
-      },
-      "claim": {
-        "worker_id": "cb4548c43dd64e0899f146c145b9d5c9-shard-0",
-        "claimed_at": "2026-12-10T08:45:30.980961+00:00",
-        "lease_expires_at": "2026-12-10T14:45:30.980961+00:00",
-        "run_id": "48461818444"
       }
     },
     "22398": {
@@ -470984,5 +470978,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T08:45:30.980989+00:00"
+  "updated_at": "2026-12-10T08:45:40.574636+00:00"
 }
