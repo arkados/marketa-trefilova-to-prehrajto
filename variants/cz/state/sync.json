@@ -7473,13 +7473,6 @@
           "source_id": "34840905",
           "reason": "Source detail has no authenticated download link; source_id=34840905",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:55:25.193568+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34840905",
-          "reason": "Source detail has no authenticated download link; source_id=34840905",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:23:10.052538+00:00"
         },
         {
@@ -7488,6 +7481,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34840905",
           "permanent": false,
           "attempted_at": "2026-12-09T20:19:03.214463+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34840905",
+          "reason": "Source detail has no authenticated download link; source_id=34840905",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:44:21.753995+00:00"
         }
       ],
       "last_plan": {
@@ -7497,7 +7497,7 @@
       },
       "source_repair_requested": {
         "source_id": "34840905",
-        "requested_at": "2026-12-09T20:19:03.214443+00:00"
+        "requested_at": "2026-12-10T23:44:21.753978+00:00"
       }
     },
     "206": {
@@ -91509,13 +91509,6 @@
     "2171": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "30859189",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:44:52.130934+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "30859189",
           "target_video_id": "30915737",
@@ -91528,6 +91521,13 @@
           "target_video_id": "30915737",
           "permanent": false,
           "attempted_at": "2026-12-10T08:52:19.292080+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30859189",
+          "target_video_id": "30915737",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:44:21.298485+00:00"
         }
       ],
       "last_plan": {
@@ -91541,12 +91541,6 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-08T11:13:22.427450+00:00",
         "relay_source_id": "30859189"
-      },
-      "claim": {
-        "worker_id": "12554a4cbdd7408992ff6a79d55de771-shard-0",
-        "claimed_at": "2026-12-10T23:44:15.017125+00:00",
-        "lease_expires_at": "2026-12-11T05:44:15.017125+00:00",
-        "run_id": "48670319413"
       }
     },
     "2309": {
@@ -91680,7 +91674,7 @@
       "last_plan": {
         "source_id": "20559777",
         "display_name": "Mystery 101 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:44:15.554545+00:00"
+        "planned_at": "2026-12-10T23:44:20.616324+00:00"
       },
       "previous_target_id": "30916027",
       "prepared": {
@@ -470994,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:44:16.015806+00:00"
+  "updated_at": "2026-12-10T23:44:21.754001+00:00"
 }
