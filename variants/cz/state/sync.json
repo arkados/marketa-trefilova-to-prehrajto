@@ -136929,13 +136929,6 @@
     "21811": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "24836709",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-03T19:53:31.709176+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "24836709",
           "target_video_id": "30985572",
@@ -136948,12 +136941,19 @@
           "target_video_id": "30985572",
           "permanent": false,
           "attempted_at": "2026-12-10T08:29:06.927897+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "24836709",
+          "target_video_id": "30985572",
+          "permanent": false,
+          "attempted_at": "2026-12-10T17:28:16.909618+00:00"
         }
       ],
       "last_plan": {
         "source_id": "24836709",
         "display_name": "Harper SD CZ Dabing",
-        "planned_at": "2026-12-10T08:28:54.990393+00:00"
+        "planned_at": "2026-12-10T17:28:09.859757+00:00"
       },
       "previous_target_id": "30985572",
       "prepared": {
@@ -470988,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T17:28:01.828499+00:00"
+  "updated_at": "2026-12-10T17:28:16.909633+00:00"
 }
