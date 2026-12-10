@@ -45630,6 +45630,12 @@
       "source_repair_requested": {
         "source_id": "34143566",
         "requested_at": "2026-12-09T21:08:01.914121+00:00"
+      },
+      "claim": {
+        "worker_id": "60f3e9dfc5864906be8f39ce168a2570-shard-0",
+        "claimed_at": "2026-12-10T23:50:18.885107+00:00",
+        "lease_expires_at": "2026-12-11T05:50:18.885107+00:00",
+        "run_id": "48670319413"
       }
     },
     "1528": {
@@ -46071,7 +46077,7 @@
       "last_plan": {
         "source_id": "34853020",
         "display_name": "Kung Fu Panda 2 4K CZ Dabing",
-        "planned_at": "2026-12-09T21:08:07.772428+00:00"
+        "planned_at": "2026-12-10T23:50:19.910294+00:00"
       },
       "source_repair_requested": {
         "source_id": "34853020",
@@ -116459,13 +116465,6 @@
           "source_id": "34903952",
           "target_video_id": "31731019",
           "permanent": false,
-          "attempted_at": "2026-12-04T23:08:34.844321+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34903952",
-          "target_video_id": "31731019",
-          "permanent": false,
           "attempted_at": "2026-12-10T02:51:45.809776+00:00"
         },
         {
@@ -116474,6 +116473,13 @@
           "target_video_id": "31731019",
           "permanent": false,
           "attempted_at": "2026-12-10T08:57:08.506895+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34903952",
+          "target_video_id": "31731019",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:50:18.396563+00:00"
         }
       ],
       "last_plan": {
@@ -116487,12 +116493,6 @@
         "size_bytes": 4589545091,
         "prepared_at": "2026-12-04T23:03:25.438720+00:00",
         "relay_source_id": "34903952"
-      },
-      "claim": {
-        "worker_id": "0853e296513e44d2a5276589aed2eda5-shard-0",
-        "claimed_at": "2026-12-10T23:50:12.028667+00:00",
-        "lease_expires_at": "2026-12-11T05:50:12.028667+00:00",
-        "run_id": "48670319413"
       }
     },
     "12050": {
@@ -117357,7 +117357,7 @@
       "last_plan": {
         "source_id": "26222229",
         "display_name": "Aurora Teagarden Mysteries: Heist and Seek 720p CZ Dabing",
-        "planned_at": "2026-12-10T23:50:14.305550+00:00"
+        "planned_at": "2026-12-10T23:50:19.433080+00:00"
       },
       "previous_target_id": "31731455",
       "prepared": {
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:50:14.848975+00:00"
+  "updated_at": "2026-12-10T23:50:19.910309+00:00"
 }
