@@ -8361,14 +8361,6 @@
           "source_id": "13105559",
           "target_video_id": "31952536",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T20:49:56.699873+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "13105559",
-          "target_video_id": "31952536",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T20:57:29.483891+00:00"
         },
         {
@@ -8377,12 +8369,19 @@
           "target_video_id": "31952536",
           "permanent": false,
           "attempted_at": "2026-12-10T21:04:06.684901+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "13105559",
+          "target_video_id": "31952536",
+          "permanent": false,
+          "attempted_at": "2026-12-10T21:35:30.695414+00:00"
         }
       ],
       "last_plan": {
         "source_id": "13105559",
         "display_name": "Tanhaji The Unsung Warrior 2020 sk sub 1080p WEB-DL x264.mkv",
-        "planned_at": "2026-12-10T21:35:11.626695+00:00",
+        "planned_at": "2026-12-10T21:35:25.597132+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31952536",
@@ -11181,7 +11180,13 @@
       "attempts": []
     },
     "33735": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34716677",
+        "display_name": "Malí kovbojové (1972) CZ.mp4",
+        "planned_at": "2026-12-10T21:35:26.004182+00:00",
+        "preserve_source_name": true
+      }
     },
     "32741": {
       "attempts": []
@@ -156298,5 +156303,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T21:35:20.589915+00:00"
+  "updated_at": "2026-12-10T21:35:30.695429+00:00"
 }
