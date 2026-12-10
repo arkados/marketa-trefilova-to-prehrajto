@@ -7919,6 +7919,12 @@
         "size_bytes": 10000000000,
         "prepared_at": "2026-10-30T05:04:22.312252+00:00",
         "relay_source_id": "31074308"
+      },
+      "claim": {
+        "worker_id": "1785c08c23154ec09d43b86eeaee0127-shard-0",
+        "claimed_at": "2026-12-10T06:02:50.666815+00:00",
+        "lease_expires_at": "2026-12-10T12:02:50.666815+00:00",
+        "run_id": "48459055695"
       }
     },
     "321": {
@@ -208214,13 +208220,6 @@
           "source_id": "11858941",
           "target_video_id": "31229280",
           "permanent": false,
-          "attempted_at": "2026-11-22T22:13:02.086022+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "11858941",
-          "target_video_id": "31229280",
-          "permanent": false,
           "attempted_at": "2026-11-22T23:55:04.647404+00:00"
         },
         {
@@ -208229,12 +208228,19 @@
           "target_video_id": "31229280",
           "permanent": false,
           "attempted_at": "2026-12-05T17:06:07.755105+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11858941",
+          "target_video_id": "31229280",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:02:59.580466+00:00"
         }
       ],
       "last_plan": {
         "source_id": "11858941",
         "display_name": "Nanga Parbat 1080p CZ Dabing",
-        "planned_at": "2026-12-05T17:06:02.232902+00:00"
+        "planned_at": "2026-12-10T06:02:53.218125+00:00"
       },
       "previous_target_id": "31229280",
       "prepared": {
@@ -467822,5 +467828,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:02:47.050350+00:00"
+  "updated_at": "2026-12-10T06:02:59.580485+00:00"
 }
