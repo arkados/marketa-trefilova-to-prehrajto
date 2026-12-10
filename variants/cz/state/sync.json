@@ -232991,6 +232991,14 @@
           "source_id": "34375345",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T20:58:38.333802+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34375345",
+          "target_video_id": "31287769",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:29:34.539667+00:00"
         }
       ],
       "last_plan": {
@@ -232998,19 +233006,7 @@
         "display_name": "Párty Hárd 1080p CZ Dabing",
         "planned_at": "2026-12-10T06:29:17.480116+00:00"
       },
-      "previous_target_id": "31287769",
-      "prepared": {
-        "target_video_id": "31287769",
-        "size_bytes": 1451188725,
-        "prepared_at": "2026-11-23T13:51:46.291547+00:00",
-        "relay_source_id": "34375345"
-      },
-      "claim": {
-        "worker_id": "e82e3b0c4788422e95c7207057cba508-shard-0",
-        "claimed_at": "2026-12-10T06:29:25.018930+00:00",
-        "lease_expires_at": "2026-12-10T12:29:25.018930+00:00",
-        "run_id": "48459055695"
-      }
+      "previous_target_id": "31287769"
     },
     "3921": {
       "attempts": [
@@ -468406,5 +468402,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:29:27.962853+00:00"
+  "updated_at": "2026-12-10T06:29:34.539687+00:00"
 }
