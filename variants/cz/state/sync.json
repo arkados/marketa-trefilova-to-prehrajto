@@ -230320,6 +230320,14 @@
           "source_id": "34346658",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:57:24.989954+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34346658",
+          "target_video_id": "31281842",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:26:29.100294+00:00"
         }
       ],
       "last_plan": {
@@ -230327,19 +230335,7 @@
         "display_name": "Run All Night 1080p CZ Dabing",
         "planned_at": "2026-12-10T06:26:18.711873+00:00"
       },
-      "previous_target_id": "31281842",
-      "prepared": {
-        "target_video_id": "31281842",
-        "size_bytes": 2663849953,
-        "prepared_at": "2026-11-23T10:17:46.840218+00:00",
-        "relay_source_id": "34346658"
-      },
-      "claim": {
-        "worker_id": "817b28f61b5f44f9ac049e8cf5351aa1-shard-0",
-        "claimed_at": "2026-12-10T06:26:22.486809+00:00",
-        "lease_expires_at": "2026-12-10T12:26:22.486809+00:00",
-        "run_id": "48459055695"
-      }
+      "previous_target_id": "31281842"
     },
     "3969": {
       "attempts": [
@@ -468311,5 +468307,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:26:24.944538+00:00"
+  "updated_at": "2026-12-10T06:26:29.100310+00:00"
 }
