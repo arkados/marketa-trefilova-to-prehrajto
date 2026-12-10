@@ -1163,13 +1163,6 @@
     "63": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "33238710",
-          "target_video_id": "30577961",
-          "permanent": false,
-          "attempted_at": "2026-11-22T23:32:12.730799+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "33238710",
@@ -1182,6 +1175,13 @@
           "target_video_id": "30577961",
           "permanent": false,
           "attempted_at": "2026-12-10T05:20:47.173878+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33238710",
+          "target_video_id": "30577961",
+          "permanent": false,
+          "attempted_at": "2026-12-10T12:23:28.187953+00:00"
         }
       ],
       "last_plan": {
@@ -1195,12 +1195,6 @@
         "size_bytes": 6100000000,
         "prepared_at": "2026-10-28T04:52:11.852635+00:00",
         "relay_source_id": "33238710"
-      },
-      "claim": {
-        "worker_id": "7a34102bd36a41339007dda53e8fa8a1-shard-0",
-        "claimed_at": "2026-12-10T12:23:20.475138+00:00",
-        "lease_expires_at": "2026-12-10T18:23:20.475138+00:00",
-        "run_id": "48530583161"
       }
     },
     "54": {
@@ -125330,7 +125324,7 @@
       "last_plan": {
         "source_id": "34705144",
         "display_name": "Private Torment (Windstorm) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T05:20:51.397555+00:00"
+        "planned_at": "2026-12-10T12:23:24.414806+00:00"
       },
       "previous_target_id": "30983853",
       "prepared": {
@@ -125338,6 +125332,12 @@
         "size_bytes": 3000000000,
         "prepared_at": "2026-11-10T14:59:53.270734+00:00",
         "relay_source_id": "34705144"
+      },
+      "claim": {
+        "worker_id": "dfc7c3518f344f66b9783586a4f7c8b4-shard-0",
+        "claimed_at": "2026-12-10T12:23:24.953663+00:00",
+        "lease_expires_at": "2026-12-10T18:23:24.953663+00:00",
+        "run_id": "48530583161"
       }
     },
     "15232": {
@@ -470984,5 +470984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T12:23:20.475179+00:00"
+  "updated_at": "2026-12-10T12:23:28.187970+00:00"
 }
