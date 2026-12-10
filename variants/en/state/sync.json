@@ -8315,13 +8315,6 @@
     "692": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "26167173",
-          "target_video_id": "30682158",
-          "permanent": false,
-          "attempted_at": "2026-12-10T17:08:09.234904+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "26167173",
@@ -8336,6 +8329,14 @@
           "target_video_id": "30682158",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T19:49:34.158130+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "26167173",
+          "target_video_id": "30682158",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T20:59:44.692305+00:00"
         }
       ],
       "last_plan": {
@@ -8349,12 +8350,6 @@
         "size_bytes": 31800000000,
         "prepared_at": "2026-11-01T01:19:47.061678+00:00",
         "relay_source_id": "26167173"
-      },
-      "claim": {
-        "worker_id": "c09a60c2a0634ce6876ccc57dab880f3-shard-0",
-        "claimed_at": "2026-12-10T20:57:52.242991+00:00",
-        "lease_expires_at": "2026-12-11T02:57:52.242991+00:00",
-        "run_id": "48614448919"
       }
     },
     "13416": {
@@ -11606,7 +11601,7 @@
       "last_plan": {
         "source_id": "33537783",
         "display_name": "Juno 1080p CZ titulky",
-        "planned_at": "2026-12-10T20:58:47.659985+00:00"
+        "planned_at": "2026-12-10T20:59:00.035711+00:00"
       },
       "previous_target_id": "30747251",
       "prepared": {
@@ -11614,6 +11609,12 @@
         "size_bytes": 7300000000,
         "prepared_at": "2026-11-03T01:38:25.775623+00:00",
         "relay_source_id": "33537783"
+      },
+      "claim": {
+        "worker_id": "dd46587b45c841aba3c003a06a9905d5-shard-0",
+        "claimed_at": "2026-12-10T20:59:00.304175+00:00",
+        "lease_expires_at": "2026-12-11T02:59:00.304175+00:00",
+        "run_id": "48614448919"
       }
     },
     "1171": {
@@ -101318,5 +101319,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:58:47.659998+00:00"
+  "updated_at": "2026-12-10T20:59:44.692322+00:00"
 }
