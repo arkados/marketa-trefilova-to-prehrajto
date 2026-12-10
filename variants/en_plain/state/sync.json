@@ -8356,14 +8356,6 @@
     "30867": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "13105559",
-          "target_video_id": "31952536",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T20:57:29.483891+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "13105559",
           "target_video_id": "31952536",
@@ -8376,12 +8368,19 @@
           "target_video_id": "31952536",
           "permanent": false,
           "attempted_at": "2026-12-10T21:35:30.695414+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "13105559",
+          "target_video_id": "31952536",
+          "permanent": false,
+          "attempted_at": "2026-12-10T22:05:36.510052+00:00"
         }
       ],
       "last_plan": {
         "source_id": "13105559",
         "display_name": "Tanhaji The Unsung Warrior 2020 sk sub 1080p WEB-DL x264.mkv",
-        "planned_at": "2026-12-10T21:35:25.597132+00:00",
+        "planned_at": "2026-12-10T22:05:31.256178+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31952536",
@@ -12183,7 +12182,13 @@
       "attempts": []
     },
     "36635": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34781603",
+        "display_name": "Awarapan (2007).mp4",
+        "planned_at": "2026-12-10T22:05:31.578932+00:00",
+        "preserve_source_name": true
+      }
     },
     "11375": {
       "attempts": []
@@ -156730,5 +156735,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:05:23.176614+00:00"
+  "updated_at": "2026-12-10T22:05:36.510071+00:00"
 }
