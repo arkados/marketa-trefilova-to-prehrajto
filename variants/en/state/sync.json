@@ -1798,13 +1798,6 @@
           "source_id": "22817696",
           "target_video_id": "30676098",
           "permanent": false,
-          "attempted_at": "2026-12-10T17:06:26.363419+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22817696",
-          "target_video_id": "30676098",
-          "permanent": false,
           "attempted_at": "2026-12-10T18:11:41.376293+00:00"
         },
         {
@@ -1813,6 +1806,14 @@
           "target_video_id": "30676098",
           "permanent": false,
           "attempted_at": "2026-12-10T19:21:05.552607+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "22817696",
+          "target_video_id": "30676098",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T20:32:49.530660+00:00"
         }
       ],
       "last_plan": {
@@ -1826,12 +1827,6 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-10-31T19:23:37.195550+00:00",
         "relay_source_id": "22817696"
-      },
-      "claim": {
-        "worker_id": "d389f9f2bf2b4dce8e4adf7a1398e4ca-shard-0",
-        "claimed_at": "2026-12-10T20:30:55.897432+00:00",
-        "lease_expires_at": "2026-12-11T02:30:55.897432+00:00",
-        "run_id": "48614448919"
       }
     },
     "107": {
@@ -22796,7 +22791,7 @@
       "last_plan": {
         "source_id": "34014919",
         "display_name": "Skyking (#SKYKING) 1080p CZ titulky",
-        "planned_at": "2026-12-10T20:31:55.116113+00:00"
+        "planned_at": "2026-12-10T20:32:14.520790+00:00"
       },
       "previous_target_id": "30987918",
       "prepared": {
@@ -22804,6 +22799,12 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-11T06:46:10.895941+00:00",
         "relay_source_id": "34014919"
+      },
+      "claim": {
+        "worker_id": "a48b248da75a4a4497327b147f87fd06-shard-0",
+        "claimed_at": "2026-12-10T20:32:14.831346+00:00",
+        "lease_expires_at": "2026-12-11T02:32:14.831346+00:00",
+        "run_id": "48614448919"
       }
     },
     "14755": {
@@ -101306,5 +101307,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:32:07.582386+00:00"
+  "updated_at": "2026-12-10T20:32:49.530678+00:00"
 }
