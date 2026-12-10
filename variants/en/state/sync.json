@@ -22660,13 +22660,6 @@
     "21186": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "27648883",
-          "target_video_id": "30987757",
-          "permanent": false,
-          "attempted_at": "2026-12-10T17:07:40.135177+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "27648883",
@@ -22680,12 +22673,20 @@
           "target_video_id": "30987757",
           "permanent": false,
           "attempted_at": "2026-12-10T19:30:41.749737+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "27648883",
+          "target_video_id": "30987757",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T20:51:58.254297+00:00"
         }
       ],
       "last_plan": {
         "source_id": "27648883",
         "display_name": "The Most Dangerous Game 1080p CZ titulky",
-        "planned_at": "2026-12-10T20:48:25.399486+00:00"
+        "planned_at": "2026-12-10T20:50:05.269065+00:00"
       },
       "previous_target_id": "30987757",
       "prepared": {
@@ -101309,5 +101310,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:48:25.399499+00:00"
+  "updated_at": "2026-12-10T20:51:58.254314+00:00"
 }
