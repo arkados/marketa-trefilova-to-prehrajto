@@ -3683,13 +3683,6 @@
           "source_id": "31102322",
           "reason": "Source detail has no authenticated download link; source_id=31102322",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:54:17.620080+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31102322",
-          "reason": "Source detail has no authenticated download link; source_id=31102322",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:22:25.382736+00:00"
         },
         {
@@ -3698,16 +3691,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31102322",
           "permanent": false,
           "attempted_at": "2026-12-09T20:17:14.109417+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31102322",
+          "reason": "Source detail has no authenticated download link; source_id=31102322",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:43:30.572413+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31102322",
         "display_name": "A Beautiful Mind 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:43:21.697242+00:00"
+        "planned_at": "2026-12-10T23:43:28.208019+00:00"
       },
       "source_repair_requested": {
         "source_id": "31102322",
-        "requested_at": "2026-12-09T20:17:14.109400+00:00"
+        "requested_at": "2026-12-10T23:43:30.572398+00:00"
       }
     },
     "135": {
@@ -4138,7 +4138,7 @@
       "last_plan": {
         "source_id": "34040749",
         "display_name": "Citizen Kane 720p CZ Dabing",
-        "planned_at": "2026-12-09T20:17:26.116028+00:00"
+        "planned_at": "2026-12-10T23:43:28.651645+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040749",
@@ -8064,7 +8064,7 @@
       "last_plan": {
         "source_id": "26239565",
         "display_name": "Blood Diamond 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:51:17.089590+00:00"
+        "planned_at": "2026-12-10T23:43:27.672972+00:00"
       },
       "previous_target_id": "30627346",
       "prepared": {
@@ -8072,6 +8072,12 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-10-30T05:46:31.101985+00:00",
         "relay_source_id": "26239565"
+      },
+      "claim": {
+        "worker_id": "f255d28abd164ec898b5d64201564aaf-shard-0",
+        "claimed_at": "2026-12-10T23:43:29.609463+00:00",
+        "lease_expires_at": "2026-12-11T05:43:29.609463+00:00",
+        "run_id": "48670319413"
       }
     },
     "327": {
@@ -89291,6 +89297,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-08T00:27:59.502231+00:00",
         "relay_source_id": "29912133"
+      },
+      "claim": {
+        "worker_id": "ba43fe82c3ae443abe93ff1c36124b7c-shard-0",
+        "claimed_at": "2026-12-10T23:43:25.805247+00:00",
+        "lease_expires_at": "2026-12-11T05:43:25.805247+00:00",
+        "run_id": "48670319413"
       }
     },
     "19982": {
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:43:21.697255+00:00"
+  "updated_at": "2026-12-10T23:43:30.572419+00:00"
 }
