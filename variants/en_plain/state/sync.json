@@ -8376,18 +8376,21 @@
       }
     },
     "33101": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34716123",
+          "target_video_id": "31952551",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T20:30:35.582238+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716123",
         "display_name": "Začalo to v Los Alamos (1995) CZ.mp4",
         "planned_at": "2026-12-10T20:28:11.978522+00:00",
         "preserve_source_name": true
-      },
-      "claim": {
-        "worker_id": "e887c9a3e4cc4f9fa0a493ad20aac517-shard-0",
-        "claimed_at": "2026-12-10T20:28:12.131264+00:00",
-        "lease_expires_at": "2026-12-11T02:28:12.131264+00:00",
-        "run_id": "48614448919"
       },
       "previous_target_id": "31952551",
       "prepared": {
@@ -8401,7 +8404,13 @@
       "attempts": []
     },
     "33476": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34716510",
+        "display_name": "En passion (1969) CZ Dabing.mp4",
+        "planned_at": "2026-12-10T20:30:06.946245+00:00",
+        "preserve_source_name": true
+      }
     },
     "29945": {
       "attempts": []
@@ -154784,5 +154793,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:28:19.652264+00:00"
+  "updated_at": "2026-12-10T20:30:35.582256+00:00"
 }
