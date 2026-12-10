@@ -11647,13 +11647,6 @@
           "source_id": "30399075",
           "reason": "Source detail has no authenticated download link; source_id=30399075",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:56:55.664647+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30399075",
-          "reason": "Source detail has no authenticated download link; source_id=30399075",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:27:04.120637+00:00"
         },
         {
@@ -11662,16 +11655,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30399075",
           "permanent": false,
           "attempted_at": "2026-12-09T20:35:32.935086+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30399075",
+          "reason": "Source detail has no authenticated download link; source_id=30399075",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:46:25.165273+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30399075",
         "display_name": "My Name Is Khan 720p CZ Dabing",
-        "planned_at": "2026-12-09T20:35:30.862033+00:00"
+        "planned_at": "2026-12-10T23:46:23.032333+00:00"
       },
       "source_repair_requested": {
         "source_id": "30399075",
-        "requested_at": "2026-12-09T20:35:32.935065+00:00"
+        "requested_at": "2026-12-10T23:46:25.165257+00:00"
       }
     },
     "24760": {
@@ -99200,7 +99200,7 @@
       "last_plan": {
         "source_id": "17098335",
         "display_name": "Greed in the Sun (Cent Mille Dollars au soleil) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:53:57.904502+00:00"
+        "planned_at": "2026-12-10T23:46:21.497583+00:00"
       },
       "previous_target_id": "30926375",
       "prepared": {
@@ -99208,6 +99208,12 @@
         "size_bytes": 4200000000,
         "prepared_at": "2026-11-08T21:43:35.668552+00:00",
         "relay_source_id": "17098335"
+      },
+      "claim": {
+        "worker_id": "34f3747b44044005b851b72140a36ef2-shard-0",
+        "claimed_at": "2026-12-10T23:46:24.069687+00:00",
+        "lease_expires_at": "2026-12-11T05:46:24.069687+00:00",
+        "run_id": "48670319413"
       }
     },
     "32920": {
@@ -460112,11 +460118,17 @@
       "last_plan": {
         "source_id": "33823865",
         "display_name": "The Twilight Saga: New Moon 4K CZ Dabing",
-        "planned_at": "2026-12-10T23:46:06.204541+00:00"
+        "planned_at": "2026-12-10T23:46:21.962999+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823865",
         "requested_at": "2026-12-09T20:29:01.640505+00:00"
+      },
+      "claim": {
+        "worker_id": "d117700bad1943d2801a6cb1fa07a981-shard-0",
+        "claimed_at": "2026-12-10T23:46:24.669074+00:00",
+        "lease_expires_at": "2026-12-11T05:46:24.669074+00:00",
+        "run_id": "48670319413"
       }
     },
     "28582": {
@@ -461010,7 +461022,7 @@
       "last_plan": {
         "source_id": "34060200",
         "display_name": "Paranormal Activity 4 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:35:19.086472+00:00"
+        "planned_at": "2026-12-10T23:46:22.579133+00:00"
       },
       "source_repair_requested": {
         "source_id": "34060200",
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:46:14.392725+00:00"
+  "updated_at": "2026-12-10T23:46:25.165280+00:00"
 }
