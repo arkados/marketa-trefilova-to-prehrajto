@@ -8420,7 +8420,7 @@
       "last_plan": {
         "source_id": "34716123",
         "display_name": "Začalo to v Los Alamos (1995) CZ.mp4",
-        "planned_at": "2026-12-10T22:57:14.449580+00:00",
+        "planned_at": "2026-12-10T22:57:37.741966+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31952551",
@@ -8429,6 +8429,12 @@
         "size_bytes": 1289961064,
         "prepared_at": "2026-12-10T20:28:19.652249+00:00",
         "relay_source_id": "34716123"
+      },
+      "claim": {
+        "worker_id": "cf50ae8754244dc8985b086426121c9d-shard-0",
+        "claimed_at": "2026-12-10T22:57:38.079715+00:00",
+        "lease_expires_at": "2026-12-11T04:57:38.079715+00:00",
+        "run_id": "48614448919"
       }
     },
     "34614": {
@@ -13862,14 +13868,26 @@
         "target_video_id": "31956595",
         "size_bytes": 325721422,
         "prepared_at": "2026-12-10T22:57:23.092395+00:00",
-        "relay_source_id": "34781831"
+        "relay_source_id": "34781831",
+        "transfer_receipt": {
+          "target_video_id": "31956595",
+          "size_bytes": 325721422,
+          "source_bytes_read": 325721422,
+          "http_status": 201
+        }
       }
     },
     "11334": {
       "attempts": []
     },
     "20023": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34698597",
+        "display_name": "Kličko (2011) CZ Dabing.mp4",
+        "planned_at": "2026-12-10T22:57:37.913356+00:00",
+        "preserve_source_name": true
+      }
     },
     "11139": {
       "attempts": []
@@ -157717,5 +157735,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:57:23.092413+00:00"
+  "updated_at": "2026-12-10T22:57:48.486183+00:00"
 }
