@@ -4118,13 +4118,6 @@
           "source_id": "34040749",
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:54:57.723278+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040749",
-          "reason": "Source detail has no authenticated download link; source_id=34040749",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:22:39.250143+00:00"
         },
         {
@@ -4133,6 +4126,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
           "attempted_at": "2026-12-09T20:17:41.736628+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040749",
+          "reason": "Source detail has no authenticated download link; source_id=34040749",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:43:51.056738+00:00"
         }
       ],
       "last_plan": {
@@ -4142,7 +4142,7 @@
       },
       "source_repair_requested": {
         "source_id": "34040749",
-        "requested_at": "2026-12-09T20:17:41.736610+00:00"
+        "requested_at": "2026-12-10T23:43:51.056720+00:00"
       }
     },
     "169": {
@@ -5229,7 +5229,7 @@
       "last_plan": {
         "source_id": "31461476",
         "display_name": "The Big Lebowski 4K CZ Dabing",
-        "planned_at": "2026-12-09T20:18:03.547033+00:00"
+        "planned_at": "2026-12-10T23:43:50.592307+00:00"
       },
       "source_repair_requested": {
         "source_id": "31461476",
@@ -153040,13 +153040,6 @@
     "15730": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34694137",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:42:21.338758+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "34694137",
           "target_video_id": "30987944",
@@ -153059,6 +153052,13 @@
           "target_video_id": "30987944",
           "permanent": false,
           "attempted_at": "2026-12-10T08:51:45.527428+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34694137",
+          "target_video_id": "30987944",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:43:49.104134+00:00"
         }
       ],
       "last_plan": {
@@ -153072,12 +153072,6 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T06:57:07.004222+00:00",
         "relay_source_id": "34694137"
-      },
-      "claim": {
-        "worker_id": "d00372eb56f844f7bf38e8d2cc4ab8b2-shard-0",
-        "claimed_at": "2026-12-10T23:43:43.056761+00:00",
-        "lease_expires_at": "2026-12-11T05:43:43.056761+00:00",
-        "run_id": "48670319413"
       }
     },
     "15387": {
@@ -156881,7 +156875,7 @@
       "last_plan": {
         "source_id": "34706688",
         "display_name": "Three Golden Hairs of Grandpa Know-All (Tři zlaté vlasy děda Vševěda) SD CZ Dabing",
-        "planned_at": "2026-12-10T23:43:44.948543+00:00"
+        "planned_at": "2026-12-10T23:43:50.125884+00:00"
       },
       "previous_target_id": "30988602",
       "prepared": {
@@ -470994,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:43:45.463396+00:00"
+  "updated_at": "2026-12-10T23:43:51.056744+00:00"
 }
