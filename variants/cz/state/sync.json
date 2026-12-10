@@ -41032,13 +41032,6 @@
     "33058": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "9731449",
-          "reason": "Request failed for https://sdilej.cz/9731449/dolores-claiborneova-1995-cz-dabing.avi (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-11-02T22:20:39.434757+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "9731449",
           "target_video_id": "31721607",
@@ -41051,6 +41044,13 @@
           "target_video_id": "31721607",
           "permanent": false,
           "attempted_at": "2026-12-09T23:50:40.226731+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "9731449",
+          "target_video_id": "31721607",
+          "permanent": false,
+          "attempted_at": "2026-12-10T08:46:14.204376+00:00"
         }
       ],
       "last_plan": {
@@ -41064,12 +41064,6 @@
         "size_bytes": 1175310850,
         "prepared_at": "2026-12-04T16:41:15.505555+00:00",
         "relay_source_id": "9731449"
-      },
-      "claim": {
-        "worker_id": "9912fda7d68744fa9c546eb874cb5ee3-shard-0",
-        "claimed_at": "2026-12-10T08:46:02.928886+00:00",
-        "lease_expires_at": "2026-12-10T14:46:02.928886+00:00",
-        "run_id": "48461818444"
       }
     },
     "22095": {
@@ -470984,5 +470978,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T08:46:02.928907+00:00"
+  "updated_at": "2026-12-10T08:46:14.204393+00:00"
 }
