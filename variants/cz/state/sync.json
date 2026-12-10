@@ -139174,13 +139174,6 @@
           "source_id": "34185758",
           "target_video_id": "30985889",
           "permanent": false,
-          "attempted_at": "2026-11-22T23:00:49.078336+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34185758",
-          "target_video_id": "30985889",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:19:53.099949+00:00"
         },
         {
@@ -139189,6 +139182,13 @@
           "target_video_id": "30985889",
           "permanent": false,
           "attempted_at": "2026-12-10T04:24:52.314173+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34185758",
+          "target_video_id": "30985889",
+          "permanent": false,
+          "attempted_at": "2026-12-10T11:16:55.293899+00:00"
         }
       ],
       "last_plan": {
@@ -139202,12 +139202,6 @@
         "size_bytes": 6400000000,
         "prepared_at": "2026-11-10T22:27:01.361256+00:00",
         "relay_source_id": "34185758"
-      },
-      "claim": {
-        "worker_id": "3fccfa7ff3104ccbac90be302e3f88c4-shard-0",
-        "claimed_at": "2026-12-10T11:16:48.083255+00:00",
-        "lease_expires_at": "2026-12-10T17:16:48.083255+00:00",
-        "run_id": "48530583161"
       }
     },
     "28226": {
@@ -144840,7 +144834,7 @@
       "last_plan": {
         "source_id": "34714070",
         "display_name": "As Good as Poison 1080p CZ Dabing",
-        "planned_at": "2026-12-10T04:24:57.775302+00:00"
+        "planned_at": "2026-12-10T11:16:52.019381+00:00"
       },
       "previous_target_id": "30986970",
       "prepared": {
@@ -144848,6 +144842,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T03:01:05.296421+00:00",
         "relay_source_id": "34714070"
+      },
+      "claim": {
+        "worker_id": "ded5ea8dda08408abf8c3401125aa10a-shard-0",
+        "claimed_at": "2026-12-10T11:16:54.155198+00:00",
+        "lease_expires_at": "2026-12-10T17:16:54.155198+00:00",
+        "run_id": "48530583161"
       }
     },
     "34095": {
@@ -391006,13 +391006,6 @@
           "source_id": "34059113",
           "reason": "Source detail has no authenticated download link; source_id=34059113",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:32:49.056573+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34059113",
-          "reason": "Source detail has no authenticated download link; source_id=34059113",
-          "permanent": false,
           "attempted_at": "2026-12-08T11:08:42.586839+00:00"
         },
         {
@@ -391021,16 +391014,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34059113",
           "permanent": false,
           "attempted_at": "2026-12-09T11:15:57.225586+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34059113",
+          "reason": "Source detail has no authenticated download link; source_id=34059113",
+          "permanent": false,
+          "attempted_at": "2026-12-10T11:16:55.815397+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34059113",
         "display_name": "Mechanic: Resurrection 4K CZ Dabing",
-        "planned_at": "2026-12-10T11:16:42.927589+00:00"
+        "planned_at": "2026-12-10T11:16:52.462593+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059113",
-        "requested_at": "2026-12-09T11:15:57.225567+00:00"
+        "requested_at": "2026-12-10T11:16:55.815379+00:00"
       }
     },
     "16338": {
@@ -391091,7 +391091,7 @@
       "last_plan": {
         "source_id": "29467018",
         "display_name": "Grave Halloween 720p CZ Dabing",
-        "planned_at": "2026-12-09T11:16:12.385516+00:00"
+        "planned_at": "2026-12-10T11:16:52.930541+00:00"
       },
       "source_repair_requested": {
         "source_id": "29467018",
@@ -470984,5 +470984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:16:48.083285+00:00"
+  "updated_at": "2026-12-10T11:16:55.815404+00:00"
 }
