@@ -8308,14 +8308,6 @@
     "692": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "26167173",
-          "target_video_id": "30682158",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T12:56:15.056659+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "26167173",
           "target_video_id": "30682158",
@@ -8328,12 +8320,19 @@
           "target_video_id": "30682158",
           "permanent": false,
           "attempted_at": "2026-12-10T13:34:02.452785+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "26167173",
+          "target_video_id": "30682158",
+          "permanent": false,
+          "attempted_at": "2026-12-10T14:11:21.825715+00:00"
         }
       ],
       "last_plan": {
         "source_id": "26167173",
         "display_name": "John Wick: Chapter 4 1440p CZ titulky",
-        "planned_at": "2026-12-10T14:10:21.001555+00:00"
+        "planned_at": "2026-12-10T14:11:16.074469+00:00"
       },
       "previous_target_id": "30682158",
       "prepared": {
@@ -101264,5 +101263,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T14:10:21.001568+00:00"
+  "updated_at": "2026-12-10T14:11:21.825731+00:00"
 }
