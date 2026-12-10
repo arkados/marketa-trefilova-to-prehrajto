@@ -218,13 +218,6 @@
     "17": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "26227362",
-          "target_video_id": "30582771",
-          "permanent": false,
-          "attempted_at": "2026-12-10T17:07:13.336663+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "26227362",
@@ -238,6 +231,14 @@
           "target_video_id": "30582771",
           "permanent": false,
           "attempted_at": "2026-12-10T19:27:04.415837+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "26227362",
+          "target_video_id": "30582771",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T20:45:59.912507+00:00"
         }
       ],
       "last_plan": {
@@ -251,12 +252,6 @@
         "size_bytes": 4400000000,
         "prepared_at": "2026-10-28T09:35:24.990917+00:00",
         "relay_source_id": "26227362"
-      },
-      "claim": {
-        "worker_id": "1a80bedf1aac4ca6b7a03bcfb1390a4b-shard-0",
-        "claimed_at": "2026-12-10T20:44:06.857149+00:00",
-        "lease_expires_at": "2026-12-11T02:44:06.857149+00:00",
-        "run_id": "48614448919"
       }
     },
     "24": {
@@ -8306,7 +8301,7 @@
       "last_plan": {
         "source_id": "32388547",
         "display_name": "One Battle After Another 4K CZ titulky",
-        "planned_at": "2026-12-10T20:44:57.903128+00:00"
+        "planned_at": "2026-12-10T20:45:12.341674+00:00"
       },
       "previous_target_id": "30681595",
       "prepared": {
@@ -8314,6 +8309,12 @@
         "size_bytes": 18100000000,
         "prepared_at": "2026-11-01T00:33:09.657864+00:00",
         "relay_source_id": "32388547"
+      },
+      "claim": {
+        "worker_id": "9f56dc834bec4bf2aa1e1ed52b2e1389-shard-0",
+        "claimed_at": "2026-12-10T20:45:12.768728+00:00",
+        "lease_expires_at": "2026-12-11T02:45:12.768728+00:00",
+        "run_id": "48614448919"
       }
     },
     "692": {
@@ -101313,5 +101314,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:45:05.283384+00:00"
+  "updated_at": "2026-12-10T20:45:59.912526+00:00"
 }
