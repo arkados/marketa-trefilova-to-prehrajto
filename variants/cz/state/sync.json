@@ -441902,13 +441902,6 @@
     "8963": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "7508203",
-          "target_video_id": "31658326",
-          "permanent": false,
-          "attempted_at": "2026-12-02T20:22:27.274235+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "7508203",
@@ -441922,6 +441915,13 @@
           "target_video_id": "31658326",
           "permanent": false,
           "attempted_at": "2026-12-10T08:11:20.891194+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "7508203",
+          "target_video_id": "31658326",
+          "permanent": false,
+          "attempted_at": "2026-12-10T17:22:25.478532+00:00"
         }
       ],
       "last_plan": {
@@ -442799,7 +442799,7 @@
       "last_plan": {
         "source_id": "25736580",
         "display_name": "13 Minutes (2021) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:16:04.121195+00:00"
+        "planned_at": "2026-12-10T17:22:20.521523+00:00"
       },
       "previous_target_id": "31660865",
       "prepared": {
@@ -442807,6 +442807,12 @@
         "size_bytes": 3958538269,
         "prepared_at": "2026-12-02T21:26:57.359024+00:00",
         "relay_source_id": "25736580"
+      },
+      "claim": {
+        "worker_id": "824fc52554254dfba72a6e4b61a0a3b9-shard-0",
+        "claimed_at": "2026-12-10T17:22:21.072370+00:00",
+        "lease_expires_at": "2026-12-10T23:22:21.072370+00:00",
+        "run_id": "48575558049"
       }
     },
     "32617": {
@@ -470989,5 +470995,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T17:22:16.104978+00:00"
+  "updated_at": "2026-12-10T17:22:25.478546+00:00"
 }
