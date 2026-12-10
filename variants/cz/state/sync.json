@@ -150850,6 +150850,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-11T06:05:03.132393+00:00",
         "relay_source_id": "34820686"
+      },
+      "claim": {
+        "worker_id": "d81349e7038e4b8f87f5e375e64dfb8f-shard-0",
+        "claimed_at": "2026-12-10T03:08:06.664375+00:00",
+        "lease_expires_at": "2026-12-10T09:08:06.664375+00:00",
+        "run_id": "48459055695"
       }
     },
     "34598": {
@@ -183360,21 +183366,27 @@
           "attempted_at": "2026-12-05T01:03:10.077565+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34453131",
-        "display_name": "Seems Like Old Times 1080p CZ Dabing",
-        "planned_at": "2026-12-05T01:00:42.441637+00:00"
-      },
       "source_repair_requested": {
         "source_id": "34453131",
         "requested_at": "2026-11-17T16:26:57.367688+00:00"
       },
       "previous_target_id": "31734043",
-      "prepared": {
+      "upload": {
         "target_video_id": "31734043",
+        "display_name": "Seems Like Old Times 1080p CZ Dabing",
+        "source_id": "34453131",
+        "source_url": "https://sdilej.cz/34453131/jako-za-starych-casu-seems-like-old-times-1980-us-cz-1080p-.mkv",
+        "source_filename": "Jako za starych casu [Seems Like Old Times 1980 Us] (cz 1080p).mkv",
         "size_bytes": 2622655946,
-        "prepared_at": "2026-12-05T01:00:48.262168+00:00",
-        "relay_source_id": "34453131"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9722868204116821,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/seems-like-old-times-1080p-cz-dabing-mkv/2f407ebe52334a1b",
+        "uploaded_at": "2026-12-10T03:08:11.822946+00:00"
       }
     },
     "29915": {
@@ -466840,5 +466852,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T03:08:00.940072+00:00"
+  "updated_at": "2026-12-10T03:08:11.822963+00:00"
 }
