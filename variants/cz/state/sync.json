@@ -229933,20 +229933,22 @@
           "source_id": "33744813",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T19:51:24.324733+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "33744813",
+          "target_video_id": "31280989",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:25:06.729804+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33744813",
         "display_name": "The Pelican Brief 1080p CZ Dabing",
-        "planned_at": "2026-12-05T19:50:59.336515+00:00"
+        "planned_at": "2026-12-10T06:25:00.537435+00:00"
       },
-      "previous_target_id": "31280989",
-      "prepared": {
-        "target_video_id": "31280989",
-        "size_bytes": 3465934071,
-        "prepared_at": "2026-11-23T09:44:58.366153+00:00",
-        "relay_source_id": "33744813"
-      }
+      "previous_target_id": "31280989"
     },
     "24041": {
       "attempts": [
@@ -468256,5 +468258,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:24:54.774557+00:00"
+  "updated_at": "2026-12-10T06:25:06.729822+00:00"
 }
