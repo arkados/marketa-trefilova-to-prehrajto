@@ -226233,6 +226233,14 @@
           "source_id": "31755360",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T18:41:28.458802+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "31755360",
+          "target_video_id": "31272278",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T06:21:08.476166+00:00"
         }
       ],
       "last_plan": {
@@ -226240,19 +226248,7 @@
         "display_name": "Elio 4K CZ Dabing",
         "planned_at": "2026-12-10T06:20:57.151517+00:00"
       },
-      "previous_target_id": "31272278",
-      "prepared": {
-        "target_video_id": "31272278",
-        "size_bytes": 5276793526,
-        "prepared_at": "2026-11-23T04:29:03.936653+00:00",
-        "relay_source_id": "31755360"
-      },
-      "claim": {
-        "worker_id": "8a50201564a44837b587a003bb0467c6-shard-0",
-        "claimed_at": "2026-12-10T06:21:01.116220+00:00",
-        "lease_expires_at": "2026-12-10T12:21:01.116220+00:00",
-        "run_id": "48459055695"
-      }
+      "previous_target_id": "31272278"
     },
     "3641": {
       "attempts": [
@@ -468096,5 +468092,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:21:03.433567+00:00"
+  "updated_at": "2026-12-10T06:21:08.476193+00:00"
 }
