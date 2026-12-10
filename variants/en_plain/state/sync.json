@@ -14939,7 +14939,13 @@
         "target_video_id": "31957556",
         "size_bytes": 729619578,
         "prepared_at": "2026-12-10T23:28:00.356384+00:00",
-        "relay_source_id": "34788724"
+        "relay_source_id": "34788724",
+        "transfer_receipt": {
+          "target_video_id": "31957556",
+          "size_bytes": 729619578,
+          "source_bytes_read": 729619578,
+          "http_status": 201
+        }
       }
     },
     "10786": {
@@ -15050,8 +15056,14 @@
       "last_plan": {
         "source_id": "34711535",
         "display_name": "Rozdílné světy (2015) CZ.mp4",
-        "planned_at": "2026-12-10T23:28:24.358914+00:00",
+        "planned_at": "2026-12-10T23:28:39.506926+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "9ac84c077437460ebd87251dc2dc193a-shard-0",
+        "claimed_at": "2026-12-10T23:28:39.667586+00:00",
+        "lease_expires_at": "2026-12-11T05:28:39.667586+00:00",
+        "run_id": "48670319413"
       }
     },
     "1687": {
@@ -158486,5 +158498,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:28:31.217230+00:00"
+  "updated_at": "2026-12-10T23:28:41.175299+00:00"
 }
