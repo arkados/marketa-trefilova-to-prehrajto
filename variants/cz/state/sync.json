@@ -130294,7 +130294,7 @@
       "last_plan": {
         "source_id": "33853425",
         "display_name": "Crime 101 4K CZ Dabing",
-        "planned_at": "2026-12-10T04:21:18.161648+00:00"
+        "planned_at": "2026-12-10T10:21:57.004856+00:00"
       },
       "previous_target_id": "30984743",
       "prepared": {
@@ -130302,6 +130302,12 @@
         "size_bytes": 6600000000,
         "prepared_at": "2026-11-10T17:30:54.981439+00:00",
         "relay_source_id": "33853425"
+      },
+      "claim": {
+        "worker_id": "eafaa0b95af845019dc62cf0085beff9-shard-0",
+        "claimed_at": "2026-12-10T10:21:59.283761+00:00",
+        "lease_expires_at": "2026-12-10T16:21:59.283761+00:00",
+        "run_id": "48461818444"
       }
     },
     "11798": {
@@ -141021,6 +141027,12 @@
         "size_bytes": 4500000000,
         "prepared_at": "2026-11-11T00:25:57.856645+00:00",
         "relay_source_id": "26168894"
+      },
+      "claim": {
+        "worker_id": "5e943fdd4855445a9312aab9328422a4-shard-0",
+        "claimed_at": "2026-12-10T10:21:56.029850+00:00",
+        "lease_expires_at": "2026-12-10T16:21:56.029850+00:00",
+        "run_id": "48461818444"
       }
     },
     "16562": {
@@ -342375,13 +342387,6 @@
           "source_id": "31654231",
           "reason": "Source detail has no authenticated download link; source_id=31654231",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:24:30.589090+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31654231",
-          "reason": "Source detail has no authenticated download link; source_id=31654231",
-          "permanent": false,
           "attempted_at": "2026-12-08T10:16:20.198625+00:00"
         },
         {
@@ -342390,16 +342395,23 @@
           "reason": "Source detail has no authenticated download link; source_id=31654231",
           "permanent": false,
           "attempted_at": "2026-12-09T10:19:53.675722+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31654231",
+          "reason": "Source detail has no authenticated download link; source_id=31654231",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:22:01.176660+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31654231",
         "display_name": "Fuzz SD CZ Dabing",
-        "planned_at": "2026-12-10T10:21:50.115244+00:00"
+        "planned_at": "2026-12-10T10:21:57.648026+00:00"
       },
       "source_repair_requested": {
         "source_id": "31654231",
-        "requested_at": "2026-12-09T10:19:53.675705+00:00"
+        "requested_at": "2026-12-10T10:22:01.176646+00:00"
       }
     },
     "14193": {
@@ -342630,7 +342642,7 @@
       "last_plan": {
         "source_id": "32633935",
         "display_name": "Ironclad 1080p CZ Dabing",
-        "planned_at": "2026-12-09T10:20:18.049175+00:00"
+        "planned_at": "2026-12-10T10:21:58.105537+00:00"
       },
       "source_repair_requested": {
         "source_id": "32633935",
@@ -470978,5 +470990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:21:50.115257+00:00"
+  "updated_at": "2026-12-10T10:22:01.176665+00:00"
 }
