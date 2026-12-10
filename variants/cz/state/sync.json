@@ -77006,13 +77006,6 @@
           "source_id": "30766872",
           "reason": "Source detail has no authenticated download link; source_id=30766872",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:08:07.615967+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30766872",
-          "reason": "Source detail has no authenticated download link; source_id=30766872",
-          "permanent": false,
           "attempted_at": "2026-12-08T20:07:21.088293+00:00"
         },
         {
@@ -77021,6 +77014,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30766872",
           "permanent": false,
           "attempted_at": "2026-12-09T21:14:06.499646+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30766872",
+          "reason": "Source detail has no authenticated download link; source_id=30766872",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:55:39.772204+00:00"
         }
       ],
       "last_plan": {
@@ -77030,7 +77030,7 @@
       },
       "source_repair_requested": {
         "source_id": "30766872",
-        "requested_at": "2026-12-09T21:14:06.499628+00:00"
+        "requested_at": "2026-12-10T23:55:39.772184+00:00"
       }
     },
     "30026": {
@@ -151190,6 +151190,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-11T06:05:03.132393+00:00",
         "relay_source_id": "34820686"
+      },
+      "claim": {
+        "worker_id": "7cac20f33b2a4224808a5da5fa597271-shard-0",
+        "claimed_at": "2026-12-10T23:55:38.402685+00:00",
+        "lease_expires_at": "2026-12-11T05:55:38.402685+00:00",
+        "run_id": "48670319413"
       }
     },
     "34598": {
@@ -156915,7 +156921,7 @@
       "last_plan": {
         "source_id": "30610125",
         "display_name": "Raging Barbora (Barbora řádí) SD CZ Dabing",
-        "planned_at": "2026-12-10T09:05:00.528625+00:00"
+        "planned_at": "2026-12-10T23:55:39.163120+00:00"
       },
       "previous_target_id": "30988610",
       "prepared": {
@@ -470988,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:55:34.012010+00:00"
+  "updated_at": "2026-12-10T23:55:39.772210+00:00"
 }
