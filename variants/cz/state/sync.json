@@ -427391,13 +427391,6 @@
           "source_id": "33251772",
           "reason": "Source detail has no authenticated download link; source_id=33251772",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:45:29.185017+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33251772",
-          "reason": "Source detail has no authenticated download link; source_id=33251772",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:13:16.333342+00:00"
         },
         {
@@ -427406,16 +427399,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33251772",
           "permanent": false,
           "attempted_at": "2026-12-09T20:05:42.484063+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33251772",
+          "reason": "Source detail has no authenticated download link; source_id=33251772",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:36:18.172239+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33251772",
         "display_name": "Infini 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:36:02.108653+00:00"
+        "planned_at": "2026-12-10T23:36:15.393434+00:00"
       },
       "source_repair_requested": {
         "source_id": "33251772",
-        "requested_at": "2026-12-09T20:05:42.484045+00:00"
+        "requested_at": "2026-12-10T23:36:18.172221+00:00"
       }
     },
     "24027": {
@@ -431752,7 +431752,7 @@
       "last_plan": {
         "source_id": "33807876",
         "display_name": "Tusk 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:05:53.448722+00:00"
+        "planned_at": "2026-12-10T23:36:15.902108+00:00"
       },
       "source_repair_requested": {
         "source_id": "33807876",
@@ -463999,13 +463999,6 @@
           "source_id": "35002916",
           "target_video_id": "31707411",
           "permanent": false,
-          "attempted_at": "2026-12-04T06:12:51.725325+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35002916",
-          "target_video_id": "31707411",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:22:35.156825+00:00"
         },
         {
@@ -464014,6 +464007,13 @@
           "target_video_id": "31707411",
           "permanent": false,
           "attempted_at": "2026-12-10T08:43:18.497610+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35002916",
+          "target_video_id": "31707411",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:36:17.102709+00:00"
         }
       ],
       "last_plan": {
@@ -464027,12 +464027,6 @@
         "size_bytes": 2860883548,
         "prepared_at": "2026-12-04T06:08:17.052766+00:00",
         "relay_source_id": "35002916"
-      },
-      "claim": {
-        "worker_id": "9e781675a0b74a7aa6af89287cbbfb08-shard-0",
-        "claimed_at": "2026-12-10T23:36:09.105848+00:00",
-        "lease_expires_at": "2026-12-11T05:36:09.105848+00:00",
-        "run_id": "48670319413"
       }
     },
     "28757": {
@@ -464456,7 +464450,7 @@
       "last_plan": {
         "source_id": "34419605",
         "display_name": "A Sound of Thunder 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:43:22.509369+00:00"
+        "planned_at": "2026-12-10T23:36:14.563965+00:00"
       },
       "previous_target_id": "31707561",
       "prepared": {
@@ -464464,6 +464458,12 @@
         "size_bytes": 4144331471,
         "prepared_at": "2026-12-04T06:24:28.781678+00:00",
         "relay_source_id": "34419605"
+      },
+      "claim": {
+        "worker_id": "bd7562a32248499eb824a5e15e8df6fb-shard-0",
+        "claimed_at": "2026-12-10T23:36:17.701557+00:00",
+        "lease_expires_at": "2026-12-11T05:36:17.701557+00:00",
+        "run_id": "48670319413"
       }
     },
     "26662": {
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:36:09.105876+00:00"
+  "updated_at": "2026-12-10T23:36:18.172245+00:00"
 }
