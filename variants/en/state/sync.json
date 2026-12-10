@@ -11571,14 +11571,6 @@
     "1252": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33537783",
-          "target_video_id": "30747251",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T16:51:40.193570+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "33537783",
           "target_video_id": "30747251",
@@ -11592,6 +11584,14 @@
           "target_video_id": "30747251",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T18:40:44.060627+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33537783",
+          "target_video_id": "30747251",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T19:51:36.993030+00:00"
         }
       ],
       "last_plan": {
@@ -11605,12 +11605,6 @@
         "size_bytes": 7300000000,
         "prepared_at": "2026-11-03T01:38:25.775623+00:00",
         "relay_source_id": "33537783"
-      },
-      "claim": {
-        "worker_id": "2d68d7dafa704675a22909c5aea2dde4-shard-0",
-        "claimed_at": "2026-12-10T19:49:43.582507+00:00",
-        "lease_expires_at": "2026-12-11T01:49:43.582507+00:00",
-        "run_id": "48614448919"
       }
     },
     "1171": {
@@ -18692,7 +18686,7 @@
       "last_plan": {
         "source_id": "25583722",
         "display_name": "Glass Onion: A Knives Out Mystery 1080p CZ titulky",
-        "planned_at": "2026-12-10T19:50:09.909155+00:00"
+        "planned_at": "2026-12-10T19:50:25.093329+00:00"
       },
       "previous_target_id": "30903877",
       "prepared": {
@@ -18700,6 +18694,12 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-08T01:33:25.661957+00:00",
         "relay_source_id": "25583722"
+      },
+      "claim": {
+        "worker_id": "3a2e92770d314070990e8957b8bb6f0a-shard-0",
+        "claimed_at": "2026-12-10T19:50:25.358603+00:00",
+        "lease_expires_at": "2026-12-11T01:50:25.358603+00:00",
+        "run_id": "48614448919"
       }
     },
     "1721": {
@@ -101301,5 +101301,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:50:09.909166+00:00"
+  "updated_at": "2026-12-10T19:51:36.993045+00:00"
 }
