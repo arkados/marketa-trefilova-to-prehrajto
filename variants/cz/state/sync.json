@@ -451803,6 +451803,14 @@
           "target_video_id": "31739771",
           "permanent": false,
           "attempted_at": "2026-12-05T05:15:49.646384+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "32200408",
+          "target_video_id": "31739771",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-10T03:55:12.578581+00:00"
         }
       ],
       "last_plan": {
@@ -451810,19 +451818,7 @@
         "display_name": "After We Fell 1080p CZ Dabing",
         "planned_at": "2026-12-10T03:55:01.890843+00:00"
       },
-      "previous_target_id": "31739771",
-      "prepared": {
-        "target_video_id": "31739771",
-        "size_bytes": 3117754909,
-        "prepared_at": "2026-12-05T05:12:05.702118+00:00",
-        "relay_source_id": "32200408"
-      },
-      "claim": {
-        "worker_id": "3e31b08a144c48a1b41d2c6ca600eb73-shard-0",
-        "claimed_at": "2026-12-10T03:55:02.630466+00:00",
-        "lease_expires_at": "2026-12-10T09:55:02.630466+00:00",
-        "run_id": "48459055695"
-      }
+      "previous_target_id": "31739771"
     },
     "9539": {
       "attempts": [
@@ -467392,5 +467388,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T03:55:02.630490+00:00"
+  "updated_at": "2026-12-10T03:55:12.578607+00:00"
 }
