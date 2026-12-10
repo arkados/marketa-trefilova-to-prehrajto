@@ -157415,13 +157415,6 @@
           "source_id": "17325368",
           "target_video_id": "30988661",
           "permanent": false,
-          "attempted_at": "2026-11-22T22:56:03.620853+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "17325368",
-          "target_video_id": "30988661",
-          "permanent": false,
           "attempted_at": "2026-12-05T12:03:45.094458+00:00"
         },
         {
@@ -157430,6 +157423,13 @@
           "target_video_id": "30988661",
           "permanent": false,
           "attempted_at": "2026-12-10T04:13:52.089957+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "17325368",
+          "target_video_id": "30988661",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:12:28.106772+00:00"
         }
       ],
       "last_plan": {
@@ -157443,12 +157443,6 @@
         "size_bytes": 3600000000,
         "prepared_at": "2026-11-11T09:09:57.760866+00:00",
         "relay_source_id": "17325368"
-      },
-      "claim": {
-        "worker_id": "c0feb02781a242e9a7a28724e0cdb6ef-shard-0",
-        "claimed_at": "2026-12-10T10:12:19.081596+00:00",
-        "lease_expires_at": "2026-12-10T16:12:19.081596+00:00",
-        "run_id": "48461818444"
       }
     },
     "33665": {
@@ -209993,7 +209987,7 @@
       "last_plan": {
         "source_id": "34527907",
         "display_name": "Sezn@mka 1080p CZ Dabing",
-        "planned_at": "2026-12-10T04:13:56.008665+00:00"
+        "planned_at": "2026-12-10T10:12:24.850799+00:00"
       },
       "previous_target_id": "31233132",
       "prepared": {
@@ -210001,6 +209995,12 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-21T17:27:30.759539+00:00",
         "relay_source_id": "34527907"
+      },
+      "claim": {
+        "worker_id": "5adea8af7cd743a0ae254175c0430005-shard-0",
+        "claimed_at": "2026-12-10T10:12:26.757015+00:00",
+        "lease_expires_at": "2026-12-10T16:12:26.757015+00:00",
+        "run_id": "48461818444"
       }
     },
     "17808": {
@@ -323061,11 +323061,17 @@
       "last_plan": {
         "source_id": "33870578",
         "display_name": "Damien: Omen II (Damien - Omen II) 4K CZ Dabing",
-        "planned_at": "2026-12-10T10:12:12.793011+00:00"
+        "planned_at": "2026-12-10T10:12:25.440782+00:00"
       },
       "source_repair_requested": {
         "source_id": "33870578",
         "requested_at": "2026-12-09T10:11:05.580483+00:00"
+      },
+      "claim": {
+        "worker_id": "2920db534f184e5090a8722423079357-shard-0",
+        "claimed_at": "2026-12-10T10:12:27.211054+00:00",
+        "lease_expires_at": "2026-12-10T16:12:27.211054+00:00",
+        "run_id": "48461818444"
       }
     },
     "23548": {
@@ -323496,7 +323502,7 @@
       "last_plan": {
         "source_id": "33807361",
         "display_name": "Dracula: A Love Tale (Dracula) 4K CZ Dabing",
-        "planned_at": "2026-12-09T10:11:23.190088+00:00"
+        "planned_at": "2026-12-10T10:12:25.903958+00:00"
       },
       "source_repair_requested": {
         "source_id": "33807361",
@@ -470984,5 +470990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:12:19.081629+00:00"
+  "updated_at": "2026-12-10T10:12:28.106789+00:00"
 }
