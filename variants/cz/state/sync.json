@@ -11204,13 +11204,6 @@
           "source_id": "29009742",
           "reason": "Source detail has no authenticated download link; source_id=29009742",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:56:42.006398+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29009742",
-          "reason": "Source detail has no authenticated download link; source_id=29009742",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:26:47.012231+00:00"
         },
         {
@@ -11219,16 +11212,23 @@
           "reason": "Source detail has no authenticated download link; source_id=29009742",
           "permanent": false,
           "attempted_at": "2026-12-09T20:30:54.528149+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29009742",
+          "reason": "Source detail has no authenticated download link; source_id=29009742",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:46:10.632190+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29009742",
         "display_name": "Puss in Boots: The Last Wish 4K CZ Dabing",
-        "planned_at": "2026-12-09T20:30:51.272815+00:00"
+        "planned_at": "2026-12-10T23:46:06.818403+00:00"
       },
       "source_repair_requested": {
         "source_id": "29009742",
-        "requested_at": "2026-12-09T20:30:54.528132+00:00"
+        "requested_at": "2026-12-10T23:46:10.632171+00:00"
       }
     },
     "362": {
@@ -131508,7 +131508,7 @@
       "last_plan": {
         "source_id": "20970259",
         "display_name": "Stonehearst Asylum 4K CZ Dabing",
-        "planned_at": "2026-12-10T08:53:51.950524+00:00"
+        "planned_at": "2026-12-10T23:46:05.265578+00:00"
       },
       "previous_target_id": "30984849",
       "prepared": {
@@ -131516,6 +131516,12 @@
         "size_bytes": 14800000000,
         "prepared_at": "2026-11-10T17:50:28.248425+00:00",
         "relay_source_id": "20970259"
+      },
+      "claim": {
+        "worker_id": "7997921d90a844a2af48c3c46bac22a0-shard-0",
+        "claimed_at": "2026-12-10T23:46:07.933284+00:00",
+        "lease_expires_at": "2026-12-11T05:46:07.933284+00:00",
+        "run_id": "48670319413"
       }
     },
     "3050": {
@@ -142374,13 +142380,6 @@
     "2847": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32306071",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:55:24.376926+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32306071",
           "target_video_id": "30986691",
@@ -142393,6 +142392,13 @@
           "target_video_id": "30986691",
           "permanent": false,
           "attempted_at": "2026-12-10T08:53:51.325224+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32306071",
+          "target_video_id": "30986691",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:46:09.661981+00:00"
         }
       ],
       "last_plan": {
@@ -142406,12 +142412,6 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-11T01:36:14.666563+00:00",
         "relay_source_id": "32306071"
-      },
-      "claim": {
-        "worker_id": "e7dccd475494428fa8b296634d2c5dfb-shard-0",
-        "claimed_at": "2026-12-10T23:46:01.147922+00:00",
-        "lease_expires_at": "2026-12-11T05:46:01.147922+00:00",
-        "run_id": "48670319413"
       }
     },
     "32712": {
@@ -460118,7 +460118,7 @@
       "last_plan": {
         "source_id": "33823865",
         "display_name": "The Twilight Saga: New Moon 4K CZ Dabing",
-        "planned_at": "2026-12-10T23:45:57.400905+00:00"
+        "planned_at": "2026-12-10T23:46:06.204541+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823865",
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:46:01.147951+00:00"
+  "updated_at": "2026-12-10T23:46:10.632198+00:00"
 }
