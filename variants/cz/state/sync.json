@@ -9025,13 +9025,6 @@
           "source_id": "34040910",
           "reason": "Source detail has no authenticated download link; source_id=34040910",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:55:52.255416+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040910",
-          "reason": "Source detail has no authenticated download link; source_id=34040910",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:23:19.373593+00:00"
         },
         {
@@ -9040,6 +9033,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34040910",
           "permanent": false,
           "attempted_at": "2026-12-09T20:19:36.561260+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040910",
+          "reason": "Source detail has no authenticated download link; source_id=34040910",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:44:55.238884+00:00"
         }
       ],
       "last_plan": {
@@ -9049,7 +9049,7 @@
       },
       "source_repair_requested": {
         "source_id": "34040910",
-        "requested_at": "2026-12-09T20:19:36.561246+00:00"
+        "requested_at": "2026-12-10T23:44:55.238863+00:00"
       }
     },
     "21374": {
@@ -134783,13 +134783,6 @@
     "2828": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "28731473",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:49:27.014449+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "28731473",
           "target_video_id": "30985064",
@@ -134802,6 +134795,13 @@
           "target_video_id": "30985064",
           "permanent": false,
           "attempted_at": "2026-12-10T08:53:17.143403+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "28731473",
+          "target_video_id": "30985064",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:44:53.940629+00:00"
         }
       ],
       "last_plan": {
@@ -134815,12 +134815,6 @@
         "size_bytes": 20800000000,
         "prepared_at": "2026-11-10T18:50:48.316510+00:00",
         "relay_source_id": "28731473"
-      },
-      "claim": {
-        "worker_id": "a51015d5ee2f45ddb47f7c7f6c768555-shard-0",
-        "claimed_at": "2026-12-10T23:44:48.657674+00:00",
-        "lease_expires_at": "2026-12-11T05:44:48.657674+00:00",
-        "run_id": "48670319413"
       }
     },
     "13240": {
@@ -470994,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:44:49.688733+00:00"
+  "updated_at": "2026-12-10T23:44:55.238892+00:00"
 }
