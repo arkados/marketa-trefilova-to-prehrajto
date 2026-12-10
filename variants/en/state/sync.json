@@ -22957,13 +22957,6 @@
           "source_id": "32361142",
           "target_video_id": "30988608",
           "permanent": false,
-          "attempted_at": "2026-12-10T20:10:08.790650+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32361142",
-          "target_video_id": "30988608",
-          "permanent": false,
           "attempted_at": "2026-12-10T21:11:53.874498+00:00"
         },
         {
@@ -22973,6 +22966,14 @@
           "target_video_id": "30988608",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T22:02:00.697450+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32361142",
+          "target_video_id": "30988608",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-10T22:57:04.457481+00:00"
         }
       ],
       "last_plan": {
@@ -22986,12 +22987,6 @@
         "size_bytes": 3500000000,
         "prepared_at": "2026-11-11T08:54:59.112446+00:00",
         "relay_source_id": "32361142"
-      },
-      "claim": {
-        "worker_id": "77aea3997cc84ff19389733d9e017104-shard-0",
-        "claimed_at": "2026-12-10T22:55:12.423700+00:00",
-        "lease_expires_at": "2026-12-11T04:55:12.423700+00:00",
-        "run_id": "48614448919"
       }
     },
     "19714": {
@@ -23021,7 +23016,7 @@
       "last_plan": {
         "source_id": "23240065",
         "display_name": "Paris, 13th District (Les Olympiades, Paris 13e) 1080p CZ titulky",
-        "planned_at": "2026-12-10T22:55:25.790621+00:00"
+        "planned_at": "2026-12-10T22:56:04.366910+00:00"
       },
       "previous_target_id": "30988745",
       "prepared": {
@@ -23029,6 +23024,12 @@
         "size_bytes": 8199999999,
         "prepared_at": "2026-11-11T09:46:13.396689+00:00",
         "relay_source_id": "23240065"
+      },
+      "claim": {
+        "worker_id": "22e4cde2541a4808b344e4226fd39c61-shard-0",
+        "claimed_at": "2026-12-10T22:56:04.662030+00:00",
+        "lease_expires_at": "2026-12-11T04:56:04.662030+00:00",
+        "run_id": "48614448919"
       }
     },
     "10731": {
@@ -101304,5 +101305,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:55:25.790633+00:00"
+  "updated_at": "2026-12-10T22:57:04.457501+00:00"
 }
