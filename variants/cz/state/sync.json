@@ -292208,13 +292208,6 @@
     "14175": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "12400386",
-          "reason": "Request failed for https://sdilej.cz/12400386/ledove-ostri-3-splneny-sen-the-cutting-edge-3-chasing-the-dream-2008-cz-dabing-.avi (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-11-25T17:02:33.317619+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "12400386",
           "target_video_id": "31736825",
@@ -292227,6 +292220,13 @@
           "target_video_id": "31736825",
           "permanent": false,
           "attempted_at": "2026-12-10T03:27:59.757363+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "12400386",
+          "target_video_id": "31736825",
+          "permanent": false,
+          "attempted_at": "2026-12-10T09:22:18.752547+00:00"
         }
       ],
       "last_plan": {
@@ -292244,12 +292244,6 @@
         "size_bytes": 802840256,
         "prepared_at": "2026-12-05T02:41:17.591580+00:00",
         "relay_source_id": "12400386"
-      },
-      "claim": {
-        "worker_id": "4582ca3869be45edb3966470cbd06a6d-shard-0",
-        "claimed_at": "2026-12-10T09:22:10.958030+00:00",
-        "lease_expires_at": "2026-12-10T15:22:10.958030+00:00",
-        "run_id": "48461818444"
       }
     },
     "33838": {
@@ -292409,7 +292403,7 @@
       "last_plan": {
         "source_id": "22206443",
         "display_name": "Lucky in Love SD CZ Dabing",
-        "planned_at": "2026-12-10T03:28:10.330230+00:00"
+        "planned_at": "2026-12-10T09:22:14.859398+00:00"
       },
       "source_repair_requested": {
         "source_id": "22206443",
@@ -292421,6 +292415,12 @@
         "size_bytes": 1444296870,
         "prepared_at": "2026-12-05T02:41:53.226367+00:00",
         "relay_source_id": "22206443"
+      },
+      "claim": {
+        "worker_id": "5abbd6f6b1b74b6ba11279513b8747a6-shard-0",
+        "claimed_at": "2026-12-10T09:22:15.450512+00:00",
+        "lease_expires_at": "2026-12-10T15:22:15.450512+00:00",
+        "run_id": "48461818444"
       }
     },
     "17369": {
@@ -470984,5 +470984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T09:22:10.958056+00:00"
+  "updated_at": "2026-12-10T09:22:18.752564+00:00"
 }
