@@ -13610,13 +13610,6 @@
           "source_id": "34059408",
           "reason": "Source detail has no authenticated download link; source_id=34059408",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:57:37.066236+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34059408",
-          "reason": "Source detail has no authenticated download link; source_id=34059408",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:30:53.930829+00:00"
         },
         {
@@ -13625,16 +13618,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34059408",
           "permanent": false,
           "attempted_at": "2026-12-09T20:37:55.546571+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34059408",
+          "reason": "Source detail has no authenticated download link; source_id=34059408",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:47:01.630833+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34059408",
         "display_name": "Home Alone 4K CZ Dabing",
-        "planned_at": "2026-12-09T20:37:53.656758+00:00"
+        "planned_at": "2026-12-10T23:46:59.118943+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059408",
-        "requested_at": "2026-12-09T20:37:55.546557+00:00"
+        "requested_at": "2026-12-10T23:47:01.630818+00:00"
       }
     },
     "512": {
@@ -133122,7 +133122,7 @@
       "last_plan": {
         "source_id": "24662573",
         "display_name": "Vengeance (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:54:10.240119+00:00"
+        "planned_at": "2026-12-10T23:46:58.214529+00:00"
       },
       "previous_target_id": "30984966",
       "prepared": {
@@ -133130,6 +133130,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T18:21:55.359609+00:00",
         "relay_source_id": "24662573"
+      },
+      "claim": {
+        "worker_id": "efc128d9d7994141bf83e6b0bd221342-shard-0",
+        "claimed_at": "2026-12-10T23:47:00.461950+00:00",
+        "lease_expires_at": "2026-12-11T05:47:00.461950+00:00",
+        "run_id": "48670319413"
       }
     },
     "24127": {
@@ -461010,11 +461016,17 @@
       "last_plan": {
         "source_id": "34060200",
         "display_name": "Paranormal Activity 4 1080p CZ Dabing",
-        "planned_at": "2026-12-10T23:46:39.533468+00:00"
+        "planned_at": "2026-12-10T23:46:58.681742+00:00"
       },
       "source_repair_requested": {
         "source_id": "34060200",
         "requested_at": "2026-12-09T20:35:25.348457+00:00"
+      },
+      "claim": {
+        "worker_id": "825e5d61e77e4b34ace35cd33d4af324-shard-0",
+        "claimed_at": "2026-12-10T23:47:00.899315+00:00",
+        "lease_expires_at": "2026-12-11T05:47:00.899315+00:00",
+        "run_id": "48670319413"
       }
     },
     "17464": {
@@ -464783,7 +464795,7 @@
       "last_plan": {
         "source_id": "34063786",
         "display_name": "Basic Instinct 2 4K CZ Dabing",
-        "planned_at": "2026-12-09T20:46:13.680811+00:00"
+        "planned_at": "2026-12-10T23:46:59.563061+00:00"
       },
       "source_repair_requested": {
         "source_id": "34063786",
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:46:52.281488+00:00"
+  "updated_at": "2026-12-10T23:47:01.630838+00:00"
 }
