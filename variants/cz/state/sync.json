@@ -118070,7 +118070,7 @@
       "last_plan": {
         "source_id": "32999221",
         "display_name": "Vražda v hotelu Excelsior 1080p CZ Dabing",
-        "planned_at": "2026-12-05T00:01:56.460706+00:00"
+        "planned_at": "2026-12-10T02:59:51.751983+00:00"
       },
       "previous_target_id": "31732482",
       "prepared": {
@@ -118078,6 +118078,12 @@
         "size_bytes": 2156550665,
         "prepared_at": "2026-12-05T00:02:07.279822+00:00",
         "relay_source_id": "32999221"
+      },
+      "claim": {
+        "worker_id": "15a94d9be7ba4349b8094a04b9cacd9c-shard-0",
+        "claimed_at": "2026-12-10T02:59:52.288097+00:00",
+        "lease_expires_at": "2026-12-10T08:59:52.288097+00:00",
+        "run_id": "48459055695"
       }
     },
     "11071": {
@@ -118097,17 +118103,23 @@
           "attempted_at": "2026-12-05T00:04:17.353985+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "29133770",
-        "display_name": "Plot (L'Attentat) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T02:59:47.146728+00:00"
-      },
       "previous_target_id": "31732356",
-      "prepared": {
+      "upload": {
         "target_video_id": "31732356",
+        "display_name": "Plot (L'Attentat) 1080p CZ Dabing",
+        "source_id": "29133770",
+        "source_url": "https://sdilej.cz/29133770/atentat-v-parizi-1972-.mp4",
+        "source_filename": "Atentát v Paříži (1972).mp4",
         "size_bytes": 5438601557,
-        "prepared_at": "2026-12-04T23:57:52.601240+00:00",
-        "relay_source_id": "29133770"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9860445261001587,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/plot-l-attentat-1080p-cz-dabing-mp4/aa36f0be3f740d87",
+        "uploaded_at": "2026-12-10T02:59:52.794558+00:00"
       }
     },
     "22294": {
@@ -466629,5 +466641,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T02:59:47.146742+00:00"
+  "updated_at": "2026-12-10T02:59:52.794575+00:00"
 }
