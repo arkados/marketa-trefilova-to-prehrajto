@@ -8559,11 +8559,17 @@
       "last_plan": {
         "source_id": "34887784",
         "display_name": "Spider-Man: Brand New Day 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:20:05.042819+00:00"
+        "planned_at": "2026-12-10T23:44:34.930862+00:00"
       },
       "source_repair_requested": {
         "source_id": "34887784",
         "requested_at": "2026-12-09T20:20:18.817156+00:00"
+      },
+      "claim": {
+        "worker_id": "7d155622b2d542c1b42eb21e49636613-shard-0",
+        "claimed_at": "2026-12-10T23:44:35.405581+00:00",
+        "lease_expires_at": "2026-12-11T05:44:35.405581+00:00",
+        "run_id": "48670319413"
       }
     },
     "21921": {
@@ -9045,7 +9051,7 @@
       "last_plan": {
         "source_id": "34040910",
         "display_name": "Rebecca (1940) 720p CZ Dabing",
-        "planned_at": "2026-12-10T23:44:25.504457+00:00"
+        "planned_at": "2026-12-10T23:44:34.484608+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040910",
@@ -91650,13 +91656,6 @@
     "17633": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "20559777",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-04T19:45:17.986908+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "20559777",
           "target_video_id": "30916027",
@@ -91669,6 +91668,13 @@
           "target_video_id": "30916027",
           "permanent": false,
           "attempted_at": "2026-12-10T08:52:26.723978+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "20559777",
+          "target_video_id": "30916027",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:44:36.583758+00:00"
         }
       ],
       "last_plan": {
@@ -91682,12 +91688,6 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-08T11:27:26.185912+00:00",
         "relay_source_id": "20559777"
-      },
-      "claim": {
-        "worker_id": "c91fbc934b234fc899fa71dd27a6d2db-shard-0",
-        "claimed_at": "2026-12-10T23:44:29.080588+00:00",
-        "lease_expires_at": "2026-12-11T05:44:29.080588+00:00",
-        "run_id": "48670319413"
       }
     },
     "1954": {
@@ -141473,7 +141473,7 @@
       "last_plan": {
         "source_id": "28178997",
         "display_name": "The Great Spy Chase SD CZ Dabing",
-        "planned_at": "2026-12-10T08:52:54.247096+00:00"
+        "planned_at": "2026-12-10T23:44:33.978069+00:00"
       },
       "previous_target_id": "30986561",
       "prepared": {
@@ -141481,6 +141481,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-11T00:52:31.985633+00:00",
         "relay_source_id": "28178997"
+      },
+      "claim": {
+        "worker_id": "d5dcd309345646d39cd88762b32ee417-shard-0",
+        "claimed_at": "2026-12-10T23:44:35.838768+00:00",
+        "lease_expires_at": "2026-12-11T05:44:35.838768+00:00",
+        "run_id": "48670319413"
       }
     },
     "33919": {
@@ -470994,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:44:29.080613+00:00"
+  "updated_at": "2026-12-10T23:44:36.583782+00:00"
 }
