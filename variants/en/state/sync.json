@@ -8274,14 +8274,6 @@
     "523": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32388547",
-          "target_video_id": "30681595",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-10T18:29:26.986746+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32388547",
           "target_video_id": "30681595",
@@ -8295,12 +8287,19 @@
           "target_video_id": "30681595",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-10T20:47:05.608314+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32388547",
+          "target_video_id": "30681595",
+          "permanent": false,
+          "attempted_at": "2026-12-10T21:25:12.327591+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32388547",
         "display_name": "One Battle After Another 4K CZ titulky",
-        "planned_at": "2026-12-10T21:24:21.054223+00:00"
+        "planned_at": "2026-12-10T21:25:06.779922+00:00"
       },
       "previous_target_id": "30681595",
       "prepared": {
@@ -101305,5 +101304,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T21:24:21.054236+00:00"
+  "updated_at": "2026-12-10T21:25:12.327642+00:00"
 }
