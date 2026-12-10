@@ -128508,13 +128508,6 @@
           "source_id": "31632069",
           "target_video_id": "30984590",
           "permanent": false,
-          "attempted_at": "2026-11-22T22:55:35.769330+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "31632069",
-          "target_video_id": "30984590",
-          "permanent": false,
           "attempted_at": "2026-12-05T05:57:43.002499+00:00"
         },
         {
@@ -128523,6 +128516,13 @@
           "target_video_id": "30984590",
           "permanent": false,
           "attempted_at": "2026-12-10T04:08:04.649409+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "31632069",
+          "target_video_id": "30984590",
+          "permanent": false,
+          "attempted_at": "2026-12-10T10:10:05.753213+00:00"
         }
       ],
       "last_plan": {
@@ -128536,12 +128536,6 @@
         "size_bytes": 5100000000,
         "prepared_at": "2026-11-10T16:55:48.102287+00:00",
         "relay_source_id": "31632069"
-      },
-      "claim": {
-        "worker_id": "0b73990b3e5e4b8da9a963b511e732cc-shard-0",
-        "claimed_at": "2026-12-10T10:09:57.391754+00:00",
-        "lease_expires_at": "2026-12-10T16:09:57.391754+00:00",
-        "run_id": "48461818444"
       }
     },
     "2778": {
@@ -209941,7 +209935,7 @@
       "last_plan": {
         "source_id": "26899561",
         "display_name": "Alvin and the Chipmunks Meet the Wolfman SD CZ Dabing",
-        "planned_at": "2026-12-10T04:08:07.534944+00:00"
+        "planned_at": "2026-12-10T10:10:01.514378+00:00"
       },
       "previous_target_id": "31233091",
       "prepared": {
@@ -209949,6 +209943,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-21T17:24:48.103223+00:00",
         "relay_source_id": "26899561"
+      },
+      "claim": {
+        "worker_id": "48cd923f5aee400fa3156bcaac5b7bc8-shard-0",
+        "claimed_at": "2026-12-10T10:10:03.804591+00:00",
+        "lease_expires_at": "2026-12-10T16:10:03.804591+00:00",
+        "run_id": "48461818444"
       }
     },
     "21619": {
@@ -314455,11 +314455,17 @@
       "last_plan": {
         "source_id": "25688543",
         "display_name": "Guernica (Gernika) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T10:09:51.823246+00:00"
+        "planned_at": "2026-12-10T10:10:01.997034+00:00"
       },
       "source_repair_requested": {
         "source_id": "25688543",
         "requested_at": "2026-12-09T10:08:52.962086+00:00"
+      },
+      "claim": {
+        "worker_id": "0bb57f1516de4fe7914846b304567a32-shard-0",
+        "claimed_at": "2026-12-10T10:10:04.519058+00:00",
+        "lease_expires_at": "2026-12-10T16:10:04.519058+00:00",
+        "run_id": "48461818444"
       }
     },
     "30718": {
@@ -315284,7 +315290,7 @@
       "last_plan": {
         "source_id": "30310937",
         "display_name": "Better Living Through Chemistry 1080p CZ Dabing",
-        "planned_at": "2026-12-09T10:09:08.721856+00:00"
+        "planned_at": "2026-12-10T10:10:02.754776+00:00"
       },
       "source_repair_requested": {
         "source_id": "30310937",
@@ -470984,5 +470990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:09:57.391784+00:00"
+  "updated_at": "2026-12-10T10:10:05.753230+00:00"
 }
