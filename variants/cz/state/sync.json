@@ -146261,13 +146261,6 @@
           "source_id": "29186186",
           "target_video_id": "30987146",
           "permanent": false,
-          "attempted_at": "2026-11-22T21:48:06.847973+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29186186",
-          "target_video_id": "30987146",
-          "permanent": false,
           "attempted_at": "2026-11-22T23:32:25.398379+00:00"
         },
         {
@@ -146276,6 +146269,13 @@
           "source_id": "29186186",
           "reason": "Existing target lookup failed; upload deferred",
           "attempted_at": "2026-12-05T14:59:14.902327+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "29186186",
+          "target_video_id": "30987146",
+          "permanent": false,
+          "attempted_at": "2026-12-10T05:21:26.539617+00:00"
         }
       ],
       "last_plan": {
@@ -147548,7 +147548,7 @@
       "last_plan": {
         "source_id": "35084675",
         "display_name": "The Secret of a Great Narrator (Tajemství velikého vypravěče) 1080p CZ Dabing",
-        "planned_at": "2026-12-05T15:13:12.388602+00:00"
+        "planned_at": "2026-12-10T05:21:21.384514+00:00"
       },
       "previous_target_id": "30987349",
       "prepared": {
@@ -147556,6 +147556,12 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-11T04:22:07.065096+00:00",
         "relay_source_id": "35084675"
+      },
+      "claim": {
+        "worker_id": "1117bb124f7541ffbc183e28af6d6474-shard-0",
+        "claimed_at": "2026-12-10T05:21:21.917939+00:00",
+        "lease_expires_at": "2026-12-10T11:21:21.917939+00:00",
+        "run_id": "48459055695"
       }
     },
     "15217": {
@@ -467816,5 +467822,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T05:21:15.660317+00:00"
+  "updated_at": "2026-12-10T05:21:26.539635+00:00"
 }
