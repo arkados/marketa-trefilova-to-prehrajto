@@ -84869,13 +84869,6 @@
     "2341": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34331235",
-          "reason": "Request failed for https://sdilej.cz/34331235/loganovi-partaci-2017-komedie-krimi-drama-1080p.-cz-sk-dabing-forced.mkv (HTTP None)",
-          "permanent": false,
-          "attempted_at": "2026-11-07T15:17:22.254189+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "34331235",
           "target_video_id": "31725805",
@@ -84888,6 +84881,13 @@
           "target_video_id": "31725805",
           "permanent": false,
           "attempted_at": "2026-12-10T00:51:03.977576+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34331235",
+          "target_video_id": "31725805",
+          "permanent": false,
+          "attempted_at": "2026-12-10T08:48:33.404321+00:00"
         }
       ],
       "last_plan": {
@@ -84901,12 +84901,6 @@
         "size_bytes": 2462782114,
         "prepared_at": "2026-12-04T19:07:12.689275+00:00",
         "relay_source_id": "34331235"
-      },
-      "claim": {
-        "worker_id": "cfa23e91f7474da8ac494436545704e7-shard-0",
-        "claimed_at": "2026-12-10T08:48:22.333356+00:00",
-        "lease_expires_at": "2026-12-10T14:48:22.333356+00:00",
-        "run_id": "48461818444"
       }
     },
     "18141": {
@@ -470984,5 +470978,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T08:48:22.333376+00:00"
+  "updated_at": "2026-12-10T08:48:33.404337+00:00"
 }
