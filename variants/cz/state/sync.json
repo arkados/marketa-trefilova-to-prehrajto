@@ -85231,6 +85231,12 @@
         "size_bytes": 1839927299,
         "prepared_at": "2026-12-04T19:10:08.988060+00:00",
         "relay_source_id": "34482669"
+      },
+      "claim": {
+        "worker_id": "008d976842b74ba29dee26435efa41bf-shard-0",
+        "claimed_at": "2026-12-10T23:42:21.126014+00:00",
+        "lease_expires_at": "2026-12-11T05:42:21.126014+00:00",
+        "run_id": "48670319413"
       }
     },
     "15624": {
@@ -155015,7 +155021,7 @@
       "last_plan": {
         "source_id": "11736941",
         "display_name": "The Russian Job (Švéd v žigulíku) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T08:49:24.189424+00:00"
+        "planned_at": "2026-12-10T23:42:21.703141+00:00"
       },
       "previous_target_id": "30988215",
       "prepared": {
@@ -155023,6 +155029,12 @@
         "size_bytes": 2900000000,
         "prepared_at": "2026-11-11T07:52:44.166649+00:00",
         "relay_source_id": "11736941"
+      },
+      "claim": {
+        "worker_id": "03873da4eab94f78875fc93dba12c6c0-shard-0",
+        "claimed_at": "2026-12-10T23:42:23.557316+00:00",
+        "lease_expires_at": "2026-12-11T05:42:23.557316+00:00",
+        "run_id": "48670319413"
       }
     },
     "11634": {
@@ -452917,13 +452929,6 @@
           "source_id": "32111633",
           "reason": "Source detail has no authenticated download link; source_id=32111633",
           "permanent": false,
-          "attempted_at": "2026-12-06T10:53:06.829733+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32111633",
-          "reason": "Source detail has no authenticated download link; source_id=32111633",
-          "permanent": false,
           "attempted_at": "2026-12-08T19:20:38.857207+00:00"
         },
         {
@@ -452932,16 +452937,23 @@
           "reason": "Source detail has no authenticated download link; source_id=32111633",
           "permanent": false,
           "attempted_at": "2026-12-09T20:15:45.819822+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32111633",
+          "reason": "Source detail has no authenticated download link; source_id=32111633",
+          "permanent": false,
+          "attempted_at": "2026-12-10T23:42:24.296304+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32111633",
         "display_name": "Halloween Ends 4K CZ Dabing",
-        "planned_at": "2026-12-10T23:42:16.473223+00:00"
+        "planned_at": "2026-12-10T23:42:22.203265+00:00"
       },
       "source_repair_requested": {
         "source_id": "32111633",
-        "requested_at": "2026-12-09T20:15:45.819808+00:00"
+        "requested_at": "2026-12-10T23:42:24.296287+00:00"
       }
     },
     "27601": {
@@ -453571,7 +453583,7 @@
       "last_plan": {
         "source_id": "34234161",
         "display_name": "Gotti (2018) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T20:16:05.572533+00:00"
+        "planned_at": "2026-12-10T23:42:22.655358+00:00"
       },
       "source_repair_requested": {
         "source_id": "34234161",
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:42:16.946708+00:00"
+  "updated_at": "2026-12-10T23:42:24.296309+00:00"
 }
