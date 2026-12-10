@@ -115749,6 +115749,12 @@
         "size_bytes": 4352177680,
         "prepared_at": "2026-12-04T22:46:04.414885+00:00",
         "relay_source_id": "33977351"
+      },
+      "claim": {
+        "worker_id": "7ad26faa4ac04df283fbb4648e48c3e1-shard-0",
+        "claimed_at": "2026-12-10T02:50:30.205394+00:00",
+        "lease_expires_at": "2026-12-10T08:50:30.205394+00:00",
+        "run_id": "48459055695"
       }
     },
     "13008": {
@@ -115816,17 +115822,23 @@
           "attempted_at": "2026-12-04T22:51:09.647972+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34485392",
-        "display_name": "Le Bossu (The Hunchback of Paris) 1080p CZ Dabing",
-        "planned_at": "2026-12-04T22:48:53.375220+00:00"
-      },
       "previous_target_id": "31730833",
-      "prepared": {
+      "upload": {
         "target_video_id": "31730833",
+        "display_name": "Le Bossu (The Hunchback of Paris) 1080p CZ Dabing",
+        "source_id": "34485392",
+        "source_url": "https://sdilej.cz/34485392/hrbac-1959-ct-2-hd-t2-270-2025-01-10-20.00.mp4",
+        "source_filename": "Hrbáč 1959 CT 2 HD T2 270 2025-01-10 20.00.mp4",
         "size_bytes": 2512893278,
-        "prepared_at": "2026-12-04T22:48:58.738085+00:00",
-        "relay_source_id": "34485392"
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9860885739326477,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "reconciled_owned_prepared",
+        "detail_url": "https://prehraj.to/le-bossu-the-hunchback-of-paris-1080p-cz-dabing-mp4/ad8bf89d4f4ee961",
+        "uploaded_at": "2026-12-10T02:50:32.988310+00:00"
       }
     },
     "10974": {
@@ -466273,5 +466285,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-10T02:50:26.358938+00:00"
+  "updated_at": "2026-12-10T02:50:32.988327+00:00"
 }
