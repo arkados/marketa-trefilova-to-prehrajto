@@ -53,3 +53,29 @@ def test_cli_accepts_the_audit_mode(monkeypatch, tmp_path):
         (path / "sync.json").write_text(json.dumps({"films": {}}))
     monkeypatch.setattr("sys.argv", ["marketa-sync", "--root", str(tmp_path), "audit-processing"])
     assert cli.main() == 0
+
+
+def test_crawl_survives_a_failing_page():
+    import requests
+    from marketa_sync.processing_audit import crawl_listing
+
+    class Resp:
+        def __init__(self, text, code=200):
+            self.text, self.code = text, code
+
+        def raise_for_status(self):
+            if self.code != 200:
+                raise requests.HTTPError("504")
+
+    pages = {None: HTML, "2": "", "3": HTML.replace("11", "21").replace("12", "22").replace("14", "24")}
+
+    class Session:
+        def get(self, url, params=None, timeout=0):
+            key = (params or {}).get("uploadedVideoListing-visualPaginator-page")
+            if key == "2":
+                return Resp("", 504)
+            return Resp(pages.get(key, ""))
+
+    skipped = []
+    videos = crawl_listing(Session(), sleep=lambda _: None, skipped=skipped)
+    assert skipped == [2] and {"11", "21"} <= set(videos)
