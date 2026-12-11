@@ -161531,14 +161531,6 @@
           "source_id": "34726723",
           "target_video_id": "31991975",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-11T20:47:44.149731+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34726723",
-          "target_video_id": "31991975",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T20:54:36.341654+00:00"
         },
         {
@@ -161548,12 +161540,19 @@
           "target_video_id": "31991975",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T21:01:30.700938+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34726723",
+          "target_video_id": "31991975",
+          "permanent": false,
+          "attempted_at": "2026-12-11T21:08:29.919559+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34726723",
         "display_name": "THE QUEST: Nepal (2022) CZ Titulky.mp4",
-        "planned_at": "2026-12-11T20:59:50.449501+00:00",
+        "planned_at": "2026-12-11T21:08:24.771951+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31991975",
@@ -162268,7 +162267,13 @@
       }
     },
     "33812": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34906122",
+        "display_name": "Bastards Road (2020).mp4",
+        "planned_at": "2026-12-11T21:08:25.159471+00:00",
+        "preserve_source_name": true
+      }
     },
     "37192": {
       "attempts": []
@@ -162476,5 +162481,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T21:08:18.216602+00:00"
+  "updated_at": "2026-12-11T21:08:29.919577+00:00"
 }
