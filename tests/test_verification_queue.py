@@ -22,7 +22,8 @@ class Published:
         self.on_checkpoint(json.loads(path.read_text()))
 
 
-def test_single_upload_published_while_verifier_is_blocked_then_resume_oldest_first(tmp_path):
+def test_single_upload_published_while_verifier_is_blocked_then_resume_oldest_first(tmp_path, monkeypatch):
+    monkeypatch.setenv("VERIFY_WORKERS", "1")
     film, _ = setup(tmp_path)
     films = [replace(film, cr_film_id=i, priority_rank=i) for i in range(1, 6)]
     names = {f.cr_film_id: f.title for f in films}

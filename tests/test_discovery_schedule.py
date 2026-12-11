@@ -122,3 +122,29 @@ def test_dispatch_duration_decodes_event_text_for_numeric_workflow_call():
     # workflow_dispatch sends e.g. "3" as text. GitHub rejects it before starting
     # a job if passed directly to a reusable workflow's numeric input.
     assert value == "${{ fromJSON(github.event.inputs.runtime_minutes || '210') }}"
+
+
+def test_verification_runs_several_films_at_once(tmp_path, monkeypatch):
+    import threading
+    from marketa_sync import producer
+    from marketa_sync.media.models import Candidate
+    film, _ = setup(tmp_path)
+    films = [replace(film, cr_film_id=i, priority_rank=i) for i in range(1, 7)]
+    names = {f.cr_film_id: f.title for f in films}
+    providers = empty_search(films, monkeypatch)
+    cand = Candidate("9", "https://sdilej.cz/9/x.mkv", "x")
+    monkeypatch.setattr(producer, "search_for_lanes",
+                        lambda *a, **k: type("R", (), {"to_verify": [cand], "selected": {}, "statuses": {}})())
+    barrier = threading.Barrier(2, timeout=10)
+    seen = []
+
+    def verify(film, wanted, providers, candidates, deadline, clock=None):
+        seen.append(film.cr_film_id)
+        barrier.wait()  # only passes when two verifications overlap
+        return {}, dict.fromkeys(wanted, "not_found")
+
+    monkeypatch.setattr(producer, "verify_for_lanes", verify)
+    monkeypatch.setenv("VERIFY_WORKERS", "2")
+    now = time.monotonic()
+    prepare_films(tmp_path, films, names, None, 0, 1, Checkpoints(tmp_path), providers, clock=lambda: now)
+    assert len(seen) >= 2

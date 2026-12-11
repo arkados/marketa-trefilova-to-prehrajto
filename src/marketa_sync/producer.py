@@ -1,12 +1,13 @@
 """Discover three independent film variants using only this project's catalog."""
 from collections import deque
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from copy import copy
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import threading
 from datetime import datetime, timedelta, timezone
 import json
+import os
 import time
 
 from .catalog import EnglishTitles
@@ -130,23 +131,23 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
     waiting = deque(sorted((f for f in eligible if pending_since(f)), key=pending_since))
     fresh = deque(sorted((f for f in eligible if not pending_since(f)), key=priority))
     attempted = 0
-    active = None
-    with TemporaryDirectory(prefix="marketa-candidates-") as directory, ThreadPoolExecutor(max_workers=1) as verifier:
+    # Language verification (ffprobe + Whisper) dominated the cycle while a single
+    # verifier ran; a few run side by side, bounded by the runner's CPU.
+    workers = max(1, int(os.environ.get("VERIFY_WORKERS", "2")))
+    active = []
+    with TemporaryDirectory(prefix="marketa-candidates-") as directory, ThreadPoolExecutor(max_workers=workers) as verifier:
         while active or waiting or fresh:
-            if active and active[1].done():
-                film, future = active
-                record_result(film, *future.result())
-                active = None
+            for item in [item for item in active if item[1].done()]:
+                active.remove(item)
+                record_result(item[0], *item[1].result())
             if clock() >= deadline or (limit and attempted >= limit):
                 break
-            if waiting and active is None:
+            if waiting and len(active) < workers:
                 film = waiting.popleft()
             elif fresh:
                 film = fresh.popleft()
             elif active:
-                film, future = active
-                record_result(film, *future.result())
-                active = None
+                wait([future for _, future in active], return_when=FIRST_COMPLETED)
                 continue
             else:
                 break
@@ -177,16 +178,15 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                     print(f"verification_queued film={key}", flush=True)
             if clock() >= deadline:
                 break
-            if active is None:
-                future = verifier.submit(verify_for_lanes, film, wanted, providers, candidates, deadline, clock=clock)
-                active = (film, future)
+            if len(active) < workers:
+                future = verifier.submit(verify_for_lanes, film, wanted, {kind: copy(item) for kind, item in providers.items()}, candidates, deadline, clock=clock)
+                active.append((film, future))
             else:
                 # The durable queue contains IDs only. Reuse this complete
                 # search within the run without keeping all matches in RAM.
                 spool.write_text(json.dumps([c.to_dict() for c in candidates]))
                 waiting.append(film)
-        if active:
-            film, future = active
+        for film, future in active:
             record_result(film, *future.result())
     if pending:
         publish_progress()
