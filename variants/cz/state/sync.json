@@ -299471,6 +299471,12 @@
         "size_bytes": 2464042297,
         "prepared_at": "2026-11-25T20:52:58.382411+00:00",
         "relay_source_id": "34722883"
+      },
+      "claim": {
+        "worker_id": "a712773f386244f89ac6dc30cf350a06-shard-0",
+        "claimed_at": "2026-12-11T11:14:50.354399+00:00",
+        "lease_expires_at": "2026-12-11T17:14:50.354399+00:00",
+        "run_id": "48735903016"
       }
     },
     "5098": {
@@ -299732,7 +299738,7 @@
       "last_plan": {
         "source_id": "26134658",
         "display_name": "The Extraordinary Adventures of Adèle Blanc-Sec (Les Aventures extraordinaires d'Adèle Blanc-Sec) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T07:07:25.741915+00:00"
+        "planned_at": "2026-12-11T11:14:50.919987+00:00"
       },
       "previous_target_id": "31382325",
       "prepared": {
@@ -299740,6 +299746,12 @@
         "size_bytes": 2500773283,
         "prepared_at": "2026-11-25T21:03:13.720460+00:00",
         "relay_source_id": "26134658"
+      },
+      "claim": {
+        "worker_id": "64c31300cb1c457eacd7bbafa4247c61-shard-0",
+        "claimed_at": "2026-12-11T11:14:51.443843+00:00",
+        "lease_expires_at": "2026-12-11T17:14:51.443843+00:00",
+        "run_id": "48735903016"
       }
     },
     "23769": {
@@ -381218,13 +381230,6 @@
           "source_id": "33823080",
           "reason": "Source detail has no authenticated download link; source_id=33823080",
           "permanent": false,
-          "attempted_at": "2026-12-08T11:06:23.017487+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33823080",
-          "reason": "Source detail has no authenticated download link; source_id=33823080",
-          "permanent": false,
           "attempted_at": "2026-12-09T11:14:10.020751+00:00"
         },
         {
@@ -381233,6 +381238,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33823080",
           "permanent": false,
           "attempted_at": "2026-12-10T11:14:38.011493+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823080",
+          "reason": "Source detail has no authenticated download link; source_id=33823080",
+          "permanent": false,
+          "attempted_at": "2026-12-11T11:14:52.008631+00:00"
         }
       ],
       "last_plan": {
@@ -381242,7 +381254,7 @@
       },
       "source_repair_requested": {
         "source_id": "33823080",
-        "requested_at": "2026-12-10T11:14:38.011472+00:00"
+        "requested_at": "2026-12-11T11:14:52.008608+00:00"
       }
     },
     "28174": {
@@ -470976,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T11:14:44.584466+00:00"
+  "updated_at": "2026-12-11T11:14:52.008638+00:00"
 }
