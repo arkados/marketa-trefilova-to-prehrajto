@@ -304775,6 +304775,12 @@
         "size_bytes": 2353936783,
         "prepared_at": "2026-11-26T01:52:52.574917+00:00",
         "relay_source_id": "34850630"
+      },
+      "claim": {
+        "worker_id": "208e2e809b9a437ba0008520caa64843-shard-0",
+        "claimed_at": "2026-12-11T11:17:26.827512+00:00",
+        "lease_expires_at": "2026-12-11T17:17:26.827512+00:00",
+        "run_id": "48735903016"
       }
     },
     "17079": {
@@ -305056,7 +305062,7 @@
       "last_plan": {
         "source_id": "34850396",
         "display_name": "Babovresky (Babovřesky) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T07:08:49.114194+00:00"
+        "planned_at": "2026-12-11T11:17:27.694926+00:00"
       },
       "previous_target_id": "31395816",
       "prepared": {
@@ -305064,6 +305070,12 @@
         "size_bytes": 3058623924,
         "prepared_at": "2026-11-26T02:07:26.283387+00:00",
         "relay_source_id": "34850396"
+      },
+      "claim": {
+        "worker_id": "b81653b9421942909bf3a99d3fe6a6ac-shard-0",
+        "claimed_at": "2026-12-11T11:17:29.497513+00:00",
+        "lease_expires_at": "2026-12-11T17:17:29.497513+00:00",
+        "run_id": "48735903016"
       }
     },
     "4885": {
@@ -391420,13 +391432,6 @@
           "source_id": "26445410",
           "reason": "Source detail has no authenticated download link; source_id=26445410",
           "permanent": false,
-          "attempted_at": "2026-12-08T11:09:26.446389+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "26445410",
-          "reason": "Source detail has no authenticated download link; source_id=26445410",
-          "permanent": false,
           "attempted_at": "2026-12-09T11:16:26.990113+00:00"
         },
         {
@@ -391435,16 +391440,23 @@
           "reason": "Source detail has no authenticated download link; source_id=26445410",
           "permanent": false,
           "attempted_at": "2026-12-10T11:17:15.103258+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26445410",
+          "reason": "Source detail has no authenticated download link; source_id=26445410",
+          "permanent": false,
+          "attempted_at": "2026-12-11T11:17:30.357789+00:00"
         }
       ],
       "last_plan": {
         "source_id": "26445410",
         "display_name": "Valhalla 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:17:21.992751+00:00"
+        "planned_at": "2026-12-11T11:17:28.319387+00:00"
       },
       "source_repair_requested": {
         "source_id": "26445410",
-        "requested_at": "2026-12-10T11:17:15.103242+00:00"
+        "requested_at": "2026-12-11T11:17:30.357770+00:00"
       }
     },
     "18411": {
@@ -470976,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T11:17:22.483087+00:00"
+  "updated_at": "2026-12-11T11:17:30.357794+00:00"
 }
