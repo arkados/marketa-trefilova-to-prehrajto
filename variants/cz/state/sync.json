@@ -9521,7 +9521,7 @@
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-11T22:05:51.032860+00:00"
+        "planned_at": "2026-12-11T22:17:24.358062+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "88c7f0726e8346a0bd25e3093ae2dabe-shard-0",
+        "claimed_at": "2026-12-11T22:17:25.652593+00:00",
+        "lease_expires_at": "2026-12-12T04:17:25.652593+00:00",
+        "run_id": "48858469073"
       }
     },
     "29922": {
@@ -474542,7 +474548,13 @@
         "target_video_id": "31994484",
         "size_bytes": 3840062494,
         "prepared_at": "2026-12-11T22:07:36.985545+00:00",
-        "relay_source_id": "33226475"
+        "relay_source_id": "33226475",
+        "transfer_receipt": {
+          "target_video_id": "31994484",
+          "size_bytes": 3840062494,
+          "source_bytes_read": 3840062494,
+          "http_status": 201
+        }
       }
     },
     "24883": {
@@ -474619,7 +474631,12 @@
       }
     },
     "32150": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35072177",
+        "display_name": "Švédská zápalka 1080p CZ Dabing",
+        "planned_at": "2026-12-11T22:17:24.939821+00:00"
+      }
     },
     "33705": {
       "attempts": []
@@ -478547,5 +478564,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:17:17.819922+00:00"
+  "updated_at": "2026-12-11T22:19:44.508173+00:00"
 }
