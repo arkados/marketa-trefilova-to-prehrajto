@@ -226484,13 +226484,6 @@
     "27192": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32455257",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:55:27.011001+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32455257",
           "target_video_id": "31272604",
@@ -226503,6 +226496,13 @@
           "target_video_id": "31272604",
           "permanent": false,
           "attempted_at": "2026-12-10T13:50:26.480694+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32455257",
+          "target_video_id": "31272604",
+          "permanent": false,
+          "attempted_at": "2026-12-11T02:43:21.120700+00:00"
         }
       ],
       "last_plan": {
@@ -226617,7 +226617,7 @@
       "last_plan": {
         "source_id": "32312058",
         "display_name": "Kdyz draka boli hlava (Když draka bolí hlava) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T13:50:35.469912+00:00"
+        "planned_at": "2026-12-11T02:43:17.428632+00:00"
       },
       "previous_target_id": "31272731",
       "prepared": {
@@ -226625,6 +226625,12 @@
         "size_bytes": 0,
         "prepared_at": "2026-11-23T04:49:29.280159+00:00",
         "relay_source_id": "32312058"
+      },
+      "claim": {
+        "worker_id": "6b3e9e4fe0464a87902919805ee09120-shard-0",
+        "claimed_at": "2026-12-11T02:43:18.018060+00:00",
+        "lease_expires_at": "2026-12-11T08:43:18.018060+00:00",
+        "run_id": "48670319413"
       }
     },
     "14923": {
@@ -470988,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:43:13.269248+00:00"
+  "updated_at": "2026-12-11T02:43:21.120719+00:00"
 }
