@@ -123529,13 +123529,6 @@
           "source_id": "34788913",
           "target_video_id": "30983748",
           "permanent": false,
-          "attempted_at": "2026-12-05T02:30:09.376360+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34788913",
-          "target_video_id": "30983748",
-          "permanent": false,
           "attempted_at": "2026-12-10T03:24:19.574336+00:00"
         },
         {
@@ -123544,6 +123537,13 @@
           "target_video_id": "30983748",
           "permanent": false,
           "attempted_at": "2026-12-10T09:20:10.425114+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34788913",
+          "target_video_id": "30983748",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:13:21.872400+00:00"
         }
       ],
       "last_plan": {
@@ -123557,12 +123557,6 @@
         "size_bytes": 3600000000,
         "prepared_at": "2026-11-10T14:42:14.240399+00:00",
         "relay_source_id": "34788913"
-      },
-      "claim": {
-        "worker_id": "3182e7b02bbe428a9ca52f944a5b3694-shard-0",
-        "claimed_at": "2026-12-11T00:13:13.799717+00:00",
-        "lease_expires_at": "2026-12-11T06:13:13.799717+00:00",
-        "run_id": "48670319413"
       }
     },
     "16657": {
@@ -149503,7 +149497,7 @@
       "last_plan": {
         "source_id": "34515639",
         "display_name": "Runaway (Útěk) (2025) 4K CZ Dabing",
-        "planned_at": "2026-12-10T09:20:16.271933+00:00"
+        "planned_at": "2026-12-11T00:13:19.466352+00:00"
       },
       "previous_target_id": "30987605",
       "prepared": {
@@ -149511,6 +149505,12 @@
         "size_bytes": 4700000000,
         "prepared_at": "2026-11-11T05:23:51.134886+00:00",
         "relay_source_id": "34515639"
+      },
+      "claim": {
+        "worker_id": "d64a2f0692b24b23b3b3a10488719596-shard-0",
+        "claimed_at": "2026-12-11T00:13:21.381755+00:00",
+        "lease_expires_at": "2026-12-11T06:13:21.381755+00:00",
+        "run_id": "48670319413"
       }
     },
     "25125": {
@@ -198143,11 +198143,17 @@
       "last_plan": {
         "source_id": "32938725",
         "display_name": "Final Destination 4K CZ Dabing",
-        "planned_at": "2026-12-11T00:13:09.732815+00:00"
+        "planned_at": "2026-12-11T00:13:19.976998+00:00"
       },
       "source_repair_requested": {
         "source_id": "32938725",
         "requested_at": "2026-12-09T21:58:22.601390+00:00"
+      },
+      "claim": {
+        "worker_id": "b2440557a78a4aea8a5d046ba1bee100-shard-0",
+        "claimed_at": "2026-12-11T00:13:20.898425+00:00",
+        "lease_expires_at": "2026-12-11T06:13:20.898425+00:00",
+        "run_id": "48670319413"
       }
     },
     "21914": {
@@ -199349,7 +199355,7 @@
       "last_plan": {
         "source_id": "35324034",
         "display_name": "I Wake Up Yesterday (Probudím se včera) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T21:59:09.738254+00:00"
+        "planned_at": "2026-12-11T00:13:20.421138+00:00"
       },
       "source_repair_requested": {
         "source_id": "35324034",
@@ -470994,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:13:13.799746+00:00"
+  "updated_at": "2026-12-11T00:13:21.872424+00:00"
 }
