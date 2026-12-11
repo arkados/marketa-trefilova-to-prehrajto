@@ -161531,14 +161531,6 @@
           "source_id": "34726723",
           "target_video_id": "31991975",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-11T22:43:09.075835+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34726723",
-          "target_video_id": "31991975",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T22:50:13.594161+00:00"
         },
         {
@@ -161548,12 +161540,19 @@
           "target_video_id": "31991975",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T22:57:37.625598+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34726723",
+          "target_video_id": "31991975",
+          "permanent": false,
+          "attempted_at": "2026-12-11T23:07:09.289026+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34726723",
         "display_name": "THE QUEST: Nepal (2022) CZ Titulky.mp4",
-        "planned_at": "2026-12-11T23:04:35.206905+00:00",
+        "planned_at": "2026-12-11T23:07:00.681045+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31991975",
@@ -163345,7 +163344,13 @@
       "attempts": []
     },
     "28467": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34710972",
+        "display_name": "Otázky pana Lásky (2013) CZ Dabing.mp4",
+        "planned_at": "2026-12-11T23:07:00.855847+00:00",
+        "preserve_source_name": true
+      }
     },
     "13539": {
       "attempts": []
@@ -163421,5 +163426,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T23:04:42.426458+00:00"
+  "updated_at": "2026-12-11T23:07:09.289044+00:00"
 }
