@@ -441902,14 +441902,6 @@
     "8963": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "7508203",
-          "target_video_id": "31658326",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-09T15:45:32.218321+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "7508203",
           "target_video_id": "31658326",
@@ -441922,6 +441914,13 @@
           "target_video_id": "31658326",
           "permanent": false,
           "attempted_at": "2026-12-10T17:22:25.478532+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "7508203",
+          "target_video_id": "31658326",
+          "permanent": false,
+          "attempted_at": "2026-12-11T03:45:16.168100+00:00"
         }
       ],
       "last_plan": {
@@ -441935,12 +441934,6 @@
         "size_bytes": 2133877596,
         "prepared_at": "2026-12-02T20:18:27.900430+00:00",
         "relay_source_id": "7508203"
-      },
-      "claim": {
-        "worker_id": "ca4a87f6fbb74b23b730c839a22223e5-shard-0",
-        "claimed_at": "2026-12-11T03:45:08.862764+00:00",
-        "lease_expires_at": "2026-12-11T09:45:08.862764+00:00",
-        "run_id": "48705284366"
       }
     },
     "13818": {
@@ -442805,7 +442798,7 @@
       "last_plan": {
         "source_id": "25736580",
         "display_name": "13 Minutes (2021) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T17:22:20.521523+00:00"
+        "planned_at": "2026-12-11T03:45:14.385498+00:00"
       },
       "previous_target_id": "31660865",
       "prepared": {
@@ -442813,6 +442806,12 @@
         "size_bytes": 3958538269,
         "prepared_at": "2026-12-02T21:26:57.359024+00:00",
         "relay_source_id": "25736580"
+      },
+      "claim": {
+        "worker_id": "950878cf9b91419c8d9e33c29782fac4-shard-0",
+        "claimed_at": "2026-12-11T03:45:14.939502+00:00",
+        "lease_expires_at": "2026-12-11T09:45:14.939502+00:00",
+        "run_id": "48705284366"
       }
     },
     "32617": {
@@ -470994,5 +470993,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T03:45:08.862788+00:00"
+  "updated_at": "2026-12-11T03:45:16.168117+00:00"
 }
