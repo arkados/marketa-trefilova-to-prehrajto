@@ -41,3 +41,15 @@ def test_stuck_films_are_classified_against_the_listing(tmp_path):
     assert counts == {"listing_says_processing": 1, "listing_complete_same_name": 1,
                       "listing_complete_other_name": 1, "id_missing_but_same_name_exists": 1,
                       "id_missing_from_listing": 1}
+
+
+def test_cli_accepts_the_audit_mode(monkeypatch, tmp_path):
+    from marketa_sync import cli, processing_audit
+    monkeypatch.setattr(cli, "target_session", lambda: object())
+    monkeypatch.setattr(processing_audit, "crawl_listing", lambda session: parse_listing(HTML))
+    for variant in ("cz", "en", "en_plain"):
+        path = tmp_path / "variants" / variant / "state"
+        path.mkdir(parents=True)
+        (path / "sync.json").write_text(json.dumps({"films": {}}))
+    monkeypatch.setattr("sys.argv", ["marketa-sync", "--root", str(tmp_path), "audit-processing"])
+    assert cli.main() == 0

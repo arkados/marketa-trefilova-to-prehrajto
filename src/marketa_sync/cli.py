@@ -398,7 +398,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["import", "catalog", "titles", "plan", "prepare", "upload", "continuous", "subtitles", "repair-sources"])
+    parser.add_argument("mode", choices=["import", "catalog", "audit-processing", "titles", "plan", "prepare", "upload", "continuous", "subtitles", "repair-sources"])
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--upstream", type=Path)
     parser.add_argument("--limit", type=int, default=2)
