@@ -80,7 +80,8 @@ def test_single_upload_published_while_verifier_is_blocked_then_resume_oldest_fi
     assert "verification_pending_at" in progress["3"]
 
 
-def test_same_run_consumes_queued_search_snapshot_without_requery(tmp_path):
+def test_same_run_consumes_queued_search_snapshot_without_requery(tmp_path, monkeypatch):
+    monkeypatch.setenv("VERIFY_WORKERS", "1")
     film, _ = setup(tmp_path)
     films = [replace(film, cr_film_id=i, priority_rank=i) for i in (1, 2, 3)]
     names = {f.cr_film_id: f.title for f in films}
@@ -108,7 +109,8 @@ def test_same_run_consumes_queued_search_snapshot_without_requery(tmp_path):
     assert checked == [(1, ["100", "101"]), (2, ["200", "201"])]
 
 
-def test_budget_ends_after_search_and_restart_recounts_before_verifying(tmp_path):
+def test_budget_ends_after_search_and_restart_recounts_before_verifying(tmp_path, monkeypatch):
+    monkeypatch.setenv("VERIFY_WORKERS", "1")
     film, _ = setup(tmp_path)
     names = {1: film.title}
     now = [0]
