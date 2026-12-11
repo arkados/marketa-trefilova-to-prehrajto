@@ -148087,7 +148087,7 @@
       "last_plan": {
         "source_id": "32097453",
         "display_name": "Veselý souboj SD CZ Dabing",
-        "planned_at": "2026-12-10T09:22:24.923667+00:00"
+        "planned_at": "2026-12-11T00:16:10.602460+00:00"
       },
       "previous_target_id": "30987443",
       "prepared": {
@@ -148095,6 +148095,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-11T04:42:03.188301+00:00",
         "relay_source_id": "32097453"
+      },
+      "claim": {
+        "worker_id": "7ee1d43c04c846c292c836885f561bc5-shard-0",
+        "claimed_at": "2026-12-11T00:16:13.167106+00:00",
+        "lease_expires_at": "2026-12-11T06:16:13.167106+00:00",
+        "run_id": "48670319413"
       }
     },
     "12579": {
@@ -210528,13 +210534,6 @@
           "source_id": "33867156",
           "reason": "Source detail has no authenticated download link; source_id=33867156",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:27:44.014464+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33867156",
-          "reason": "Source detail has no authenticated download link; source_id=33867156",
-          "permanent": false,
           "attempted_at": "2026-12-08T20:28:46.962807+00:00"
         },
         {
@@ -210543,16 +210542,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33867156",
           "permanent": false,
           "attempted_at": "2026-12-09T22:04:23.762092+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33867156",
+          "reason": "Source detail has no authenticated download link; source_id=33867156",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:16:14.625793+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33867156",
         "display_name": "Band Aid 1080p CZ Dabing",
-        "planned_at": "2026-12-11T00:15:59.065589+00:00"
+        "planned_at": "2026-12-11T00:16:11.144146+00:00"
       },
       "source_repair_requested": {
         "source_id": "33867156",
-        "requested_at": "2026-12-09T22:04:23.762078+00:00"
+        "requested_at": "2026-12-11T00:16:14.625753+00:00"
       }
     },
     "25995": {
@@ -212077,7 +212083,7 @@
       "last_plan": {
         "source_id": "32732534",
         "display_name": "Prison in the Andes (Penal Cordillera) 1080p CZ Dabing",
-        "planned_at": "2026-12-09T22:04:47.434728+00:00"
+        "planned_at": "2026-12-11T00:16:12.048361+00:00"
       },
       "source_repair_requested": {
         "source_id": "32732534",
@@ -292394,13 +292400,6 @@
           "source_id": "22206443",
           "target_video_id": "31736839",
           "permanent": false,
-          "attempted_at": "2026-12-05T02:43:53.059419+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22206443",
-          "target_video_id": "31736839",
-          "permanent": false,
           "attempted_at": "2026-12-10T03:28:20.831676+00:00"
         },
         {
@@ -292409,6 +292408,13 @@
           "target_video_id": "31736839",
           "permanent": false,
           "attempted_at": "2026-12-10T09:22:22.617934+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "22206443",
+          "target_video_id": "31736839",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:16:13.929390+00:00"
         }
       ],
       "last_plan": {
@@ -292426,12 +292432,6 @@
         "size_bytes": 1444296870,
         "prepared_at": "2026-12-05T02:41:53.226367+00:00",
         "relay_source_id": "22206443"
-      },
-      "claim": {
-        "worker_id": "f129ddfa9e094920b11e1cc1e8fd21a6-shard-0",
-        "claimed_at": "2026-12-11T00:16:04.475977+00:00",
-        "lease_expires_at": "2026-12-11T06:16:04.475977+00:00",
-        "run_id": "48670319413"
       }
     },
     "17369": {
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:16:04.476011+00:00"
+  "updated_at": "2026-12-11T00:16:14.625803+00:00"
 }
