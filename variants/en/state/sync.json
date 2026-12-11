@@ -10099,7 +10099,7 @@
       "last_plan": {
         "source_id": "19346570",
         "display_name": "Erin Brockovich 1080p CZ titulky",
-        "planned_at": "2026-12-11T14:50:51.436145+00:00"
+        "planned_at": "2026-12-11T15:04:30.957232+00:00"
       },
       "previous_target_id": "30715404",
       "prepared": {
@@ -10107,6 +10107,12 @@
         "size_bytes": 6200000000,
         "prepared_at": "2026-11-02T03:41:03.364348+00:00",
         "relay_source_id": "19346570"
+      },
+      "claim": {
+        "worker_id": "f9239689d0d4460c95b3c2cc4cd3a9b3-shard-0",
+        "claimed_at": "2026-12-11T15:04:31.114264+00:00",
+        "lease_expires_at": "2026-12-11T21:04:31.114264+00:00",
+        "run_id": "48756955804"
       }
     },
     "944": {
@@ -22260,13 +22266,6 @@
     "2294": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "11947495",
-          "target_video_id": "30984719",
-          "permanent": false,
-          "attempted_at": "2026-12-11T14:10:42.105782+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "11947495",
@@ -22281,6 +22280,13 @@
           "target_video_id": "30984719",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T14:52:20.310456+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11947495",
+          "target_video_id": "30984719",
+          "permanent": false,
+          "attempted_at": "2026-12-11T15:04:34.376405+00:00"
         }
       ],
       "last_plan": {
@@ -101281,5 +101287,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:04:26.276758+00:00"
+  "updated_at": "2026-12-11T15:04:34.376422+00:00"
 }
