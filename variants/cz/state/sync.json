@@ -199356,13 +199356,6 @@
     "10039": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "33707550",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:38:25.714577+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "33707550",
           "target_video_id": "31204550",
@@ -199375,6 +199368,13 @@
           "target_video_id": "31204550",
           "permanent": false,
           "attempted_at": "2026-12-10T13:49:36.834584+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33707550",
+          "target_video_id": "31204550",
+          "permanent": false,
+          "attempted_at": "2026-12-11T02:42:52.168057+00:00"
         }
       ],
       "last_plan": {
@@ -199388,12 +199388,6 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-20T12:45:59.029491+00:00",
         "relay_source_id": "33707550"
-      },
-      "claim": {
-        "worker_id": "8f12cb71df734dc38760798303831b49-shard-0",
-        "claimed_at": "2026-12-11T02:42:42.476296+00:00",
-        "lease_expires_at": "2026-12-11T08:42:42.476296+00:00",
-        "run_id": "48670319413"
       }
     },
     "33591": {
@@ -226231,7 +226225,7 @@
       "last_plan": {
         "source_id": "25696055",
         "display_name": "Proof 1080p CZ Dabing",
-        "planned_at": "2026-12-10T13:49:47.271488+00:00"
+        "planned_at": "2026-12-11T02:42:47.478686+00:00"
       },
       "previous_target_id": "31272261",
       "prepared": {
@@ -226239,6 +226233,12 @@
         "size_bytes": 0,
         "prepared_at": "2026-11-23T04:28:46.641354+00:00",
         "relay_source_id": "25696055"
+      },
+      "claim": {
+        "worker_id": "a27a7ebdb09a42fda94c06c21dbe2702-shard-0",
+        "claimed_at": "2026-12-11T02:42:48.004173+00:00",
+        "lease_expires_at": "2026-12-11T08:42:48.004173+00:00",
+        "run_id": "48670319413"
       }
     },
     "3579": {
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:42:42.476329+00:00"
+  "updated_at": "2026-12-11T02:42:52.168075+00:00"
 }
