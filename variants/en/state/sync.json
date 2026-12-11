@@ -22726,7 +22726,7 @@
       "last_plan": {
         "source_id": "32154189",
         "display_name": "Ferry 720p CZ titulky",
-        "planned_at": "2026-12-11T14:14:19.231132+00:00"
+        "planned_at": "2026-12-11T14:45:35.921880+00:00"
       },
       "previous_target_id": "30987911",
       "prepared": {
@@ -22734,6 +22734,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-11T06:44:20.566204+00:00",
         "relay_source_id": "32154189"
+      },
+      "claim": {
+        "worker_id": "9c9673a62ce94c8daf30a8b29cbe189e-shard-0",
+        "claimed_at": "2026-12-11T14:45:36.022554+00:00",
+        "lease_expires_at": "2026-12-11T20:45:36.022554+00:00",
+        "run_id": "48756955804"
       }
     },
     "21141": {
@@ -24833,13 +24839,6 @@
           "source_id": "33551012",
           "target_video_id": "31009004",
           "permanent": false,
-          "attempted_at": "2026-12-11T13:13:21.014992+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33551012",
-          "target_video_id": "31009004",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:43:32.489195+00:00"
         },
         {
@@ -24848,6 +24847,14 @@
           "target_video_id": "31009004",
           "permanent": false,
           "attempted_at": "2026-12-11T14:13:46.573190+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33551012",
+          "target_video_id": "31009004",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T14:45:40.595058+00:00"
         }
       ],
       "last_plan": {
@@ -24861,12 +24868,6 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-13T04:33:06.814840+00:00",
         "relay_source_id": "33551012"
-      },
-      "claim": {
-        "worker_id": "c4c0825950ac4ad6b64f14bdbea7616e-shard-0",
-        "claimed_at": "2026-12-11T14:43:48.351652+00:00",
-        "lease_expires_at": "2026-12-11T20:43:48.351652+00:00",
-        "run_id": "48756955804"
       }
     },
     "2746": {
@@ -101272,5 +101273,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:45:29.607333+00:00"
+  "updated_at": "2026-12-11T14:45:40.595077+00:00"
 }
