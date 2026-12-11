@@ -127188,13 +127188,6 @@
           "source_id": "32927099",
           "reason": "Source detail has no authenticated download link; source_id=32927099",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:18:16.389662+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32927099",
-          "reason": "Source detail has no authenticated download link; source_id=32927099",
-          "permanent": false,
           "attempted_at": "2026-12-08T20:18:04.460137+00:00"
         },
         {
@@ -127203,16 +127196,23 @@
           "reason": "Source detail has no authenticated download link; source_id=32927099",
           "permanent": false,
           "attempted_at": "2026-12-09T21:32:19.525465+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32927099",
+          "reason": "Source detail has no authenticated download link; source_id=32927099",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:04:48.034122+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32927099",
         "display_name": "Hannibal (2001) 4K CZ Dabing",
-        "planned_at": "2026-12-11T00:04:35.230739+00:00"
+        "planned_at": "2026-12-11T00:04:45.875023+00:00"
       },
       "source_repair_requested": {
         "source_id": "32927099",
-        "requested_at": "2026-12-09T21:32:19.525457+00:00"
+        "requested_at": "2026-12-11T00:04:48.034107+00:00"
       }
     },
     "3115": {
@@ -128123,7 +128123,7 @@
       "last_plan": {
         "source_id": "32857178",
         "display_name": "The Mask of Zorro 4K CZ Dabing",
-        "planned_at": "2026-12-09T21:34:15.264313+00:00"
+        "planned_at": "2026-12-11T00:04:46.316985+00:00"
       },
       "source_repair_requested": {
         "source_id": "32857178",
@@ -140098,7 +140098,7 @@
       "last_plan": {
         "source_id": "23530383",
         "display_name": "The Siege of Firebase Gloria 1080p CZ Dabing",
-        "planned_at": "2026-12-10T09:10:07.053741+00:00"
+        "planned_at": "2026-12-11T00:04:45.338243+00:00"
       },
       "previous_target_id": "30986223",
       "prepared": {
@@ -140106,6 +140106,12 @@
         "size_bytes": 9600000000,
         "prepared_at": "2026-11-10T23:39:45.447585+00:00",
         "relay_source_id": "23530383"
+      },
+      "claim": {
+        "worker_id": "6d28bbf5b386423d8d1420cd7c4c5f83-shard-0",
+        "claimed_at": "2026-12-11T00:04:47.259847+00:00",
+        "lease_expires_at": "2026-12-11T06:04:47.259847+00:00",
+        "run_id": "48670319413"
       }
     },
     "25750": {
@@ -470994,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:04:39.640531+00:00"
+  "updated_at": "2026-12-11T00:04:48.034127+00:00"
 }
