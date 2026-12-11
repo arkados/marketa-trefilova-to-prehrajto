@@ -29,6 +29,7 @@ from .subtitle_visual import VISUAL_POLICY
 from .naming import MarketaPipeline, with_resolution, reconcile_resolution_names
 from .history import VARIANTS, audit_history, owns_target, target_source_ids
 from .source_repair import FEED_PATH, SEARCH_PATH, apply_replacements, repair_sources, load
+from .site_catalog import sync_catalog
 from .producer import prepare_films, providers_for
 
 
@@ -219,9 +220,9 @@ def checkpoint_paths(root: Path, mode: str) -> tuple[Path, ...]:
     # copies of each other's files during a checkpoint rebase.
     if mode == "repair-sources":
         relative = [FEED_PATH, SEARCH_PATH]
-    elif mode in {"import", "titles", "prepare"}:
+    elif mode in {"import", "catalog", "titles", "prepare"}:
         relative = [f"variants/{lane}/manifests/selected-sources.jsonl" for lane in VARIANTS]
-        relative += ["state/english-titles.json", "state/film-discovery.json",
+        relative += ["backlog/films.jsonl.gz", "state/english-titles.json", "state/film-discovery.json",
                      "state/czech-candidate-scans.json", "variants/en/state/candidate-scans.json",
                      "variants/en/state/visual-subtitles.json"]
     else:
@@ -397,7 +398,7 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["import", "titles", "plan", "prepare", "upload", "continuous", "subtitles", "repair-sources"])
+    parser.add_argument("mode", choices=["import", "catalog", "titles", "plan", "prepare", "upload", "continuous", "subtitles", "repair-sources"])
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--upstream", type=Path)
     parser.add_argument("--limit", type=int, default=2)
@@ -418,6 +419,12 @@ def main():
         print(json.dumps(import_sources(root, args.upstream)))
         if persist:
             persist(extra[0], "flush")
+        return 0
+    if args.mode == "catalog":
+        result = sync_catalog(root, limit=args.limit * 10)
+        print(json.dumps({"catalog": result}), flush=True)
+        if persist and result["added"]:
+            persist(root / "backlog/films.jsonl.gz", "flush")
         return 0
     rows = read_rows(root / "backlog/films.jsonl.gz")
     titles = EnglishTitles(root)
