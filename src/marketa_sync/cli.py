@@ -420,6 +420,11 @@ def main():
         if persist:
             persist(extra[0], "flush")
         return 0
+    if args.mode == "audit-processing":
+        from .processing_audit import classify, crawl_listing
+        videos = crawl_listing(target_session())
+        print(json.dumps(classify(root, videos), ensure_ascii=False, indent=1), flush=True)
+        return 0
     if args.mode == "catalog":
         result = sync_catalog(root, limit=args.limit * 10)
         print(json.dumps({"catalog": result}), flush=True)
