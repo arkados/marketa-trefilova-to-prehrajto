@@ -909,3 +909,17 @@ def test_single_original_reaches_the_upload_plan_after_deduplication(tmp_path, m
     pipeline.state.record_success(1, upload)
     assert reconcile_resolution_names(reloaded, None) == 0
     assert pipeline.state.snapshot(1)["upload"]["display_name"] == original_name
+
+
+def test_unprovable_czech_subtitle_claim_does_not_defer_the_film(monkeypatch):
+    from marketa_sync.media.subtitle_media import SubtitleUnavailable
+    film=Film(1,"film","The Film","The Film",2000,120,"en")
+    provider=EnglishProvider(None,None,english_titles={1:"The Film"},discovery_timeout_seconds=900)
+    good=candidate("123",width=1920)
+    claimed=candidate("456",width=3840)
+    monkeypatch.setattr(provider,"search_by_quality",lambda _: [good,claimed])
+    def verify(_film, item):
+        if item.source_id=="456": raise SubtitleUnavailable("burned_in_or_external_subtitles_require_review")
+        return item
+    monkeypatch.setattr(provider,"verify_english",verify)
+    assert [c.source_id for c in provider.discover(film)]==["123"]
