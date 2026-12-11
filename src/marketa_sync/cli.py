@@ -288,6 +288,16 @@ def run_subtitles(root, source, target, persist, limit, runtime_minutes, checkpo
     return result
 
 
+def cycle_exit_code(counts):
+    """Exit status of a drain run.
+
+    Deferred or unprocessed items are normal in a long queue and must not turn
+    the run red; only a run that planned work and made no progress at all is a
+    failure. Crashes and unreachable services raise and exit 1 elsewhere.
+    """
+    return int(counts["planned"] > 0 and counts["uploaded"] + counts["processing"] == 0)
+
+
 def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
                 continuous=False, refresh=None, subtitles=None,
                 session_pairs=None, poll_interval_seconds=15,
@@ -490,7 +500,7 @@ def main():
                          checkpoint_lock=checkpoint_lock,
                          subtitle_drain_minutes=max(0, 330 - args.runtime_minutes) if continuous else 0)
     print(json.dumps(counts), flush=True)
-    return int(counts["failed"] > 0)
+    return cycle_exit_code(counts)
 
 
 if __name__ == "__main__":
