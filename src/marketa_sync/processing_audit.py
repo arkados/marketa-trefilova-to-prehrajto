@@ -115,3 +115,19 @@ def classify(root: Path, videos: dict[str, dict]) -> dict:
         result["variants"][variant] = dict(counts)
     result["samples"] = samples
     return result
+
+
+def block_actions(html: str, limit: int = 2) -> list[dict]:
+    """Describe the controls of the first listing rows without leaking tokens."""
+    soup = BeautifulSoup(html, "html.parser")
+    rows = []
+    for block in soup.find_all(id=re.compile(r"^snippet-uploadedVideoListing-video-\d+$"))[:limit]:
+        found = []
+        for tag in block.find_all(True):
+            for attr in ("href", "action", "data-href", "data-url", "data-confirm", "data-naja"):
+                value = tag.get(attr)
+                if value:
+                    found.append({"tag": tag.name, attr: re.sub(r"(token|signal|key)[^&\"']*", r"\1=*", str(value))[:220],
+                                  "text": tag.get_text(" ", strip=True)[:40]})
+        rows.append(found)
+    return rows

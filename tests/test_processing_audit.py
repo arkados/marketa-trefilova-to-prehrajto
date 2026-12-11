@@ -45,7 +45,11 @@ def test_stuck_films_are_classified_against_the_listing(tmp_path):
 
 def test_cli_accepts_the_audit_mode(monkeypatch, tmp_path):
     from marketa_sync import cli, processing_audit
-    monkeypatch.setattr(cli, "target_session", lambda: object())
+    class Session:
+        def get(self, url, params=None, timeout=0):
+            return type("Response", (), {"text": HTML})()
+
+    monkeypatch.setattr(cli, "target_session", lambda: Session())
     monkeypatch.setattr(processing_audit, "crawl_listing", lambda session: parse_listing(HTML))
     for variant in ("cz", "en", "en_plain"):
         path = tmp_path / "variants" / variant / "state"
@@ -79,3 +83,11 @@ def test_crawl_survives_a_failing_page():
     skipped = []
     videos = crawl_listing(Session(), sleep=lambda _: None, skipped=skipped)
     assert skipped == [2] and {"11", "21"} <= set(videos)
+
+
+def test_block_actions_redact_tokens():
+    from marketa_sync.processing_audit import block_actions
+    html = ('<div id="snippet-uploadedVideoListing-video-5"><a href="/x?do=uploadedVideoListing-delete'
+            '&uploadedVideoListing-videoId=5&_token=SECRET123">Smazat</a></div>')
+    out = block_actions(html)
+    assert "SECRET123" not in json.dumps(out) and "delete" in json.dumps(out)
