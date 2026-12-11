@@ -8356,14 +8356,6 @@
     "30867": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "13105559",
-          "target_video_id": "31952536",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-11T16:59:15.084799+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "13105559",
           "target_video_id": "31952536",
@@ -8376,12 +8368,19 @@
           "target_video_id": "31952536",
           "permanent": false,
           "attempted_at": "2026-12-11T17:35:11.102284+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "13105559",
+          "target_video_id": "31952536",
+          "permanent": false,
+          "attempted_at": "2026-12-11T18:05:34.061496+00:00"
         }
       ],
       "last_plan": {
         "source_id": "13105559",
         "display_name": "Tanhaji The Unsung Warrior 2020 sk sub 1080p WEB-DL x264.mkv",
-        "planned_at": "2026-12-11T17:35:07.070129+00:00",
+        "planned_at": "2026-12-11T18:05:29.670608+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31952536",
@@ -159924,7 +159923,13 @@
       }
     },
     "31519": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34714011",
+        "display_name": "Tanec života (2025) CZ Dabing.mp4",
+        "planned_at": "2026-12-11T18:05:29.881929+00:00",
+        "preserve_source_name": true
+      }
     },
     "31862": {
       "attempts": []
@@ -160183,5 +160188,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T18:05:23.563276+00:00"
+  "updated_at": "2026-12-11T18:05:34.061512+00:00"
 }
