@@ -18207,6 +18207,12 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-07T14:59:11.292082+00:00",
         "relay_source_id": "25662574"
+      },
+      "claim": {
+        "worker_id": "3c89818bfd8f499ca1adc3bc469f10de-shard-0",
+        "claimed_at": "2026-12-11T15:02:21.637277+00:00",
+        "lease_expires_at": "2026-12-11T21:02:21.637277+00:00",
+        "run_id": "48756955804"
       }
     },
     "27154": {
@@ -22602,13 +22608,6 @@
           "source_id": "22321220",
           "target_video_id": "30987709",
           "permanent": false,
-          "attempted_at": "2026-12-11T13:28:43.246967+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22321220",
-          "target_video_id": "30987709",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:58:52.489080+00:00"
         },
         {
@@ -22617,6 +22616,14 @@
           "target_video_id": "30987709",
           "permanent": false,
           "attempted_at": "2026-12-11T14:28:59.004866+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "22321220",
+          "target_video_id": "30987709",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T15:02:43.253876+00:00"
         }
       ],
       "last_plan": {
@@ -22630,12 +22637,6 @@
         "size_bytes": 6000000000,
         "prepared_at": "2026-11-11T05:46:05.370254+00:00",
         "relay_source_id": "22321220"
-      },
-      "claim": {
-        "worker_id": "6047dcf967dd4445a5a174d515d35801-shard-0",
-        "claimed_at": "2026-12-11T15:00:44.133252+00:00",
-        "lease_expires_at": "2026-12-11T21:00:44.133252+00:00",
-        "run_id": "48756955804"
       }
     },
     "21186": {
@@ -25449,7 +25450,7 @@
       "last_plan": {
         "source_id": "30078440",
         "display_name": "The Outrun 1080p CZ titulky",
-        "planned_at": "2026-12-11T14:29:35.553100+00:00"
+        "planned_at": "2026-12-11T15:02:22.334792+00:00"
       },
       "previous_target_id": "31013953",
       "prepared": {
@@ -25457,6 +25458,12 @@
         "size_bytes": 8400000000,
         "prepared_at": "2026-11-13T15:20:13.587314+00:00",
         "relay_source_id": "30078440"
+      },
+      "claim": {
+        "worker_id": "d7d2bbd7595d427790eeac5e15185b9d-shard-0",
+        "claimed_at": "2026-12-11T15:02:22.436433+00:00",
+        "lease_expires_at": "2026-12-11T21:02:22.436433+00:00",
+        "run_id": "48756955804"
       }
     },
     "2597": {
@@ -101286,5 +101293,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:02:18.030533+00:00"
+  "updated_at": "2026-12-11T15:02:43.253896+00:00"
 }
