@@ -226593,13 +226593,6 @@
     "10471": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "32312058",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:57:11.235747+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "32312058",
           "target_video_id": "31272731",
@@ -226612,6 +226605,13 @@
           "target_video_id": "31272731",
           "permanent": false,
           "attempted_at": "2026-12-10T13:50:42.070861+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32312058",
+          "target_video_id": "31272731",
+          "permanent": false,
+          "attempted_at": "2026-12-11T02:43:24.792984+00:00"
         }
       ],
       "last_plan": {
@@ -226625,12 +226625,6 @@
         "size_bytes": 0,
         "prepared_at": "2026-11-23T04:49:29.280159+00:00",
         "relay_source_id": "32312058"
-      },
-      "claim": {
-        "worker_id": "6b3e9e4fe0464a87902919805ee09120-shard-0",
-        "claimed_at": "2026-12-11T02:43:18.018060+00:00",
-        "lease_expires_at": "2026-12-11T08:43:18.018060+00:00",
-        "run_id": "48670319413"
       }
     },
     "14923": {
@@ -226660,7 +226654,7 @@
       "last_plan": {
         "source_id": "23455858",
         "display_name": "Christmas with a Prince: The Royal Baby 1080p CZ Dabing",
-        "planned_at": "2026-12-10T13:50:46.587065+00:00"
+        "planned_at": "2026-12-11T02:43:26.653370+00:00"
       },
       "previous_target_id": "31272743",
       "prepared": {
@@ -470994,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:43:21.120719+00:00"
+  "updated_at": "2026-12-11T02:43:26.653387+00:00"
 }
