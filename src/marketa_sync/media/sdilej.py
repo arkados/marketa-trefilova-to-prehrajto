@@ -558,7 +558,14 @@ class SdilejProvider:
                         SdilejError,
                         LanguageDetectionError,
                         requests.RequestException,
-                    ):
+                    ) as error:
+                        # Without the cause every failure surfaces as a bare
+                        # "SdilejError" and cannot be diagnosed from the run log.
+                        print(f"source_verification_failed film={film.cr_film_id} "
+                              f"source={candidate.source_id} attempt={_attempt + 1} "
+                              f"error={type(error).__name__}: "
+                              f"{'' if isinstance(error, requests.RequestException) else str(error)[:160]}",
+                              flush=True)
                         continue
                 if not verification_completed:
                     verification_failed = True
