@@ -9521,7 +9521,7 @@
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-11T22:27:06.540209+00:00"
+        "planned_at": "2026-12-11T22:39:22.628864+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "ce706e64bbfd4edf8b6c32f009182bcd-shard-0",
+        "claimed_at": "2026-12-11T22:39:24.078251+00:00",
+        "lease_expires_at": "2026-12-12T04:39:24.078251+00:00",
+        "run_id": "48858469073"
       }
     },
     "29922": {
@@ -474801,11 +474807,22 @@
         "target_video_id": "31995228",
         "size_bytes": 1214369792,
         "prepared_at": "2026-12-11T22:36:05.474309+00:00",
-        "relay_source_id": "32149011"
+        "relay_source_id": "32149011",
+        "transfer_receipt": {
+          "target_video_id": "31995228",
+          "size_bytes": 1214369792,
+          "source_bytes_read": 1214369792,
+          "http_status": 201
+        }
       }
     },
     "34998": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34720157",
+        "display_name": "Mladé letá 720p CZ Dabing",
+        "planned_at": "2026-12-11T22:39:23.205305+00:00"
+      }
     },
     "31526": {
       "attempts": []
@@ -478712,5 +478729,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:36:05.474327+00:00"
+  "updated_at": "2026-12-11T22:41:11.117249+00:00"
 }
