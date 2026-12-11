@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-11T23:34:01.303530+00:00
+Poslední aktualizace (UTC): 2026-12-11T23:34:04.752019+00:00
 
 Zkontrolováno videí: 785. Další stránka kontroly: 0.
 
@@ -139,7 +139,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 8. Důvod
 | [The Lord of the Rings: The Two Towers 4K CZ Titulky](https://prehraj.to/the-lord-of-the-rings-the-two-towers-cz-titulky-mkv/6eac0a68b244fbe3) (ID 30583875) | [Sdílej 23272546](https://sdilej.cz/23272546/the-lord-of-the-rings-the-two-towers-2002-extended-2160p-bluray-x265-10bit-hdr-tigole-.mkv) | target_unavailable | 2026-12-11T22:23:33.450543+00:00 |
 | [The Most Dangerous Game 1080p CZ titulky](https://prehraj.to/the-most-dangerous-game-1080p-cz-titulky-mkv/cea26b2b85836981) (ID 30987757) | [Sdílej 27648883](https://sdilej.cz/27648883/nejnebezpecnejsi-hra-1932-.mkv) | target_unavailable | 2026-12-11T23:24:08.687499+00:00 |
 | [The Night of the 12th (La Nuit du 12) 1080p CZ titulky](https://prehraj.to/the-night-of-the-12th-la-nuit-du-12-1080p-cz-titulky-mkv/63f9f49f4c10fbe7) (ID 30988430) | [Sdílej 26365359](https://sdilej.cz/26365359/la-nuit-du-12-the-night-of-the-12th-2022-sktit-v-obraze-bluray-1080p.mkv) | target_unavailable | 2026-12-11T23:24:43.380362+00:00 |
-| [The Outrun 1080p CZ titulky](https://prehraj.to/the-outrun-1080p-cz-titulky-mkv/8f43c6e22bfac52c) (ID 31013953) | [Sdílej 30078440](https://sdilej.cz/30078440/the.outrun-2024-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-11T22:23:21.803733+00:00 |
+| [The Outrun 1080p CZ titulky](https://prehraj.to/the-outrun-1080p-cz-titulky-mkv/8f43c6e22bfac52c) (ID 31013953) | [Sdílej 30078440](https://sdilej.cz/30078440/the.outrun-2024-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-11T23:34:04.751940+00:00 |
 | [The Place SD CZ titulky](https://prehraj.to/the-place-sd-cz-titulky-mkv/89bc7215d78c8de2) (ID 30988255) | [Sdílej 9657833](https://sdilej.cz/9657833/misto-splnenych-prani-the-place-2017-cz-titulky.mkv) | target_unavailable | 2026-12-11T23:24:39.363191+00:00 |
 | [The Roundup (BeomJoeDoSi 2) (2022) 1080p CZ titulky](https://prehraj.to/the-roundup-2-1080p-cz-titulky-mkv/b9c8c250819b6d7f) (ID 30987709) | [Sdílej 22321220](https://sdilej.cz/22321220/the.roundup.2022.cz.titulky.1080p.mkv) | target_unavailable | 2026-12-11T23:24:05.069632+00:00 |
 | [The Seven Year Itch 1080p CZ titulky](https://prehraj.to/the-seven-year-itch-1080p-cz-titulky-mkv/b29d39d2b9b4ca46) (ID 30983632) | [Sdílej 6563156](https://sdilej.cz/6563156/slameny-vdovec-the-seven-year-itch-1955-cz-1080phd-.mkv) | target_unavailable | 2026-12-11T23:14:43.151707+00:00 |
