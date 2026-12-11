@@ -122370,7 +122370,7 @@
       "last_plan": {
         "source_id": "24370736",
         "display_name": "Na druhý pohled 1080p CZ Dabing",
-        "planned_at": "2026-12-10T12:22:56.537556+00:00"
+        "planned_at": "2026-12-11T01:50:13.098738+00:00"
       },
       "previous_target_id": "30983666",
       "prepared": {
@@ -122378,6 +122378,12 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-10T14:30:29.974007+00:00",
         "relay_source_id": "24370736"
+      },
+      "claim": {
+        "worker_id": "bbe9099f9dfb4ac5bc759d69b96e6c14-shard-0",
+        "claimed_at": "2026-12-11T01:50:13.679090+00:00",
+        "lease_expires_at": "2026-12-11T07:50:13.679090+00:00",
+        "run_id": "48670319413"
       }
     },
     "24062": {
@@ -178710,13 +178716,6 @@
     "8616": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "35124112",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T14:55:04.261796+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "35124112",
           "target_video_id": "31101208",
@@ -178729,6 +178728,13 @@
           "target_video_id": "31101208",
           "permanent": false,
           "attempted_at": "2026-12-10T12:23:01.209574+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35124112",
+          "target_video_id": "31101208",
+          "permanent": false,
+          "attempted_at": "2026-12-11T01:50:16.565367+00:00"
         }
       ],
       "last_plan": {
@@ -470988,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:50:07.235006+00:00"
+  "updated_at": "2026-12-11T01:50:16.565386+00:00"
 }
