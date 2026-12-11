@@ -8338,7 +8338,7 @@
       "last_plan": {
         "source_id": "26167173",
         "display_name": "John Wick: Chapter 4 1440p CZ titulky",
-        "planned_at": "2026-12-11T19:36:13.194775+00:00"
+        "planned_at": "2026-12-11T19:37:37.806610+00:00"
       },
       "previous_target_id": "30682158",
       "prepared": {
@@ -8346,6 +8346,12 @@
         "size_bytes": 31800000000,
         "prepared_at": "2026-11-01T01:19:47.061678+00:00",
         "relay_source_id": "26167173"
+      },
+      "claim": {
+        "worker_id": "9458e1cddc0e48c8b1887e5fb486471b-shard-0",
+        "claimed_at": "2026-12-11T19:37:38.128878+00:00",
+        "lease_expires_at": "2026-12-12T01:37:38.128878+00:00",
+        "run_id": "48858469073"
       }
     },
     "13416": {
@@ -22573,13 +22579,6 @@
           "source_id": "10716193",
           "target_video_id": "30987615",
           "permanent": false,
-          "attempted_at": "2026-12-11T16:34:41.677216+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "10716193",
-          "target_video_id": "30987615",
-          "permanent": false,
           "attempted_at": "2026-12-11T17:43:42.868987+00:00"
         },
         {
@@ -22589,6 +22588,14 @@
           "target_video_id": "30987615",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T18:42:22.268737+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "10716193",
+          "target_video_id": "30987615",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T19:37:57.397788+00:00"
         }
       ],
       "last_plan": {
@@ -22602,12 +22609,6 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-11-11T05:26:18.941626+00:00",
         "relay_source_id": "10716193"
-      },
-      "claim": {
-        "worker_id": "1c6adf5be6ea423cbbc3b0d2f65974d2-shard-0",
-        "claimed_at": "2026-12-11T19:36:05.121964+00:00",
-        "lease_expires_at": "2026-12-12T01:36:05.121964+00:00",
-        "run_id": "48858469073"
       }
     },
     "2216": {
@@ -101293,5 +101294,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:36:13.194788+00:00"
+  "updated_at": "2026-12-11T19:37:57.397808+00:00"
 }
