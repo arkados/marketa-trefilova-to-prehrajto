@@ -121203,6 +121203,12 @@
         "size_bytes": 734000000,
         "prepared_at": "2026-11-10T14:14:46.316259+00:00",
         "relay_source_id": "35066259"
+      },
+      "claim": {
+        "worker_id": "51292dc05a004c5d95370cee583d8e09-shard-0",
+        "claimed_at": "2026-12-11T04:25:44.357634+00:00",
+        "lease_expires_at": "2026-12-11T10:25:44.357634+00:00",
+        "run_id": "48705284366"
       }
     },
     "21182": {
@@ -123841,13 +123847,6 @@
           "source_id": "34711871",
           "target_video_id": "30983774",
           "permanent": false,
-          "attempted_at": "2026-12-10T03:35:05.449557+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34711871",
-          "target_video_id": "30983774",
-          "permanent": false,
           "attempted_at": "2026-12-10T09:29:23.098248+00:00"
         },
         {
@@ -123856,6 +123855,13 @@
           "target_video_id": "30983774",
           "permanent": false,
           "attempted_at": "2026-12-11T00:22:48.952297+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34711871",
+          "target_video_id": "30983774",
+          "permanent": false,
+          "attempted_at": "2026-12-11T04:25:43.902807+00:00"
         }
       ],
       "last_plan": {
@@ -123869,12 +123875,6 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-10T14:45:36.797999+00:00",
         "relay_source_id": "34711871"
-      },
-      "claim": {
-        "worker_id": "e2544f42f3d74cf7b22c41d5e66dd4d8-shard-0",
-        "claimed_at": "2026-12-11T04:25:37.280094+00:00",
-        "lease_expires_at": "2026-12-11T10:25:37.280094+00:00",
-        "run_id": "48705284366"
       }
     },
     "21086": {
@@ -161314,7 +161314,7 @@
       "last_plan": {
         "source_id": "12863543",
         "display_name": "Taxi 121 SD CZ Dabing",
-        "planned_at": "2026-12-11T00:23:14.377568+00:00"
+        "planned_at": "2026-12-11T04:25:44.965890+00:00"
       },
       "previous_target_id": "30999429",
       "prepared": {
@@ -470991,5 +470991,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T04:25:40.167133+00:00"
+  "updated_at": "2026-12-11T04:25:44.965905+00:00"
 }
