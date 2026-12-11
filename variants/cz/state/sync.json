@@ -123897,7 +123897,7 @@
       "last_plan": {
         "source_id": "35067260",
         "display_name": "Ezop (Aesop) SD CZ Dabing",
-        "planned_at": "2026-12-10T09:36:30.431012+00:00"
+        "planned_at": "2026-12-11T00:26:00.533511+00:00"
       },
       "previous_target_id": "30983776",
       "prepared": {
@@ -123905,6 +123905,12 @@
         "size_bytes": 1000000000,
         "prepared_at": "2026-11-10T14:45:54.577022+00:00",
         "relay_source_id": "35067260"
+      },
+      "claim": {
+        "worker_id": "77f0007f50184b2bafa3705aac53241c-shard-0",
+        "claimed_at": "2026-12-11T00:26:03.266023+00:00",
+        "lease_expires_at": "2026-12-11T06:26:03.266023+00:00",
+        "run_id": "48670319413"
       }
     },
     "33022": {
@@ -157230,13 +157236,6 @@
           "source_id": "35265394",
           "target_video_id": "30988645",
           "permanent": false,
-          "attempted_at": "2026-12-05T03:05:02.248423+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35265394",
-          "target_video_id": "30988645",
-          "permanent": false,
           "attempted_at": "2026-12-10T03:36:51.190645+00:00"
         },
         {
@@ -157245,6 +157244,13 @@
           "target_video_id": "30988645",
           "permanent": false,
           "attempted_at": "2026-12-10T09:32:03.469393+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35265394",
+          "target_video_id": "30988645",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:26:03.964357+00:00"
         }
       ],
       "last_plan": {
@@ -157258,12 +157264,6 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-11T09:02:35.308931+00:00",
         "relay_source_id": "35265394"
-      },
-      "claim": {
-        "worker_id": "ed02e7ee9e0d4e12add7188f68483610-shard-0",
-        "claimed_at": "2026-12-11T00:25:54.095074+00:00",
-        "lease_expires_at": "2026-12-11T06:25:54.095074+00:00",
-        "run_id": "48670319413"
       }
     },
     "12766": {
@@ -246636,13 +246636,6 @@
           "source_id": "32943092",
           "reason": "Source detail has no authenticated download link; source_id=32943092",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:38:32.025464+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32943092",
-          "reason": "Source detail has no authenticated download link; source_id=32943092",
-          "permanent": false,
           "attempted_at": "2026-12-08T21:00:47.902652+00:00"
         },
         {
@@ -246651,16 +246644,23 @@
           "reason": "Source detail has no authenticated download link; source_id=32943092",
           "permanent": false,
           "attempted_at": "2026-12-09T22:18:32.146217+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32943092",
+          "reason": "Source detail has no authenticated download link; source_id=32943092",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:26:04.543622+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32943092",
         "display_name": "Retribution (2012) 4K CZ Dabing",
-        "planned_at": "2026-12-11T00:25:48.807194+00:00"
+        "planned_at": "2026-12-11T00:26:01.221908+00:00"
       },
       "source_repair_requested": {
         "source_id": "32943092",
-        "requested_at": "2026-12-09T22:18:32.146199+00:00"
+        "requested_at": "2026-12-11T00:26:04.543590+00:00"
       }
     },
     "4681": {
@@ -249493,7 +249493,7 @@
       "last_plan": {
         "source_id": "34061123",
         "display_name": "Mayerling 720p CZ Dabing",
-        "planned_at": "2026-12-09T22:18:49.296006+00:00"
+        "planned_at": "2026-12-11T00:26:01.667737+00:00"
       },
       "source_repair_requested": {
         "source_id": "34061123",
@@ -470994,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:25:54.095110+00:00"
+  "updated_at": "2026-12-11T00:26:04.543647+00:00"
 }
