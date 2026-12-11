@@ -6807,13 +6807,6 @@
           "source_id": "29667772",
           "target_video_id": "30661597",
           "permanent": false,
-          "attempted_at": "2026-12-11T13:11:33.531474+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29667772",
-          "target_video_id": "30661597",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:41:45.621088+00:00"
         },
         {
@@ -6822,6 +6815,14 @@
           "target_video_id": "30661597",
           "permanent": false,
           "attempted_at": "2026-12-11T14:11:54.106522+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29667772",
+          "target_video_id": "30661597",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T14:44:01.411746+00:00"
         }
       ],
       "last_plan": {
@@ -6835,12 +6836,6 @@
         "size_bytes": 8700000000,
         "prepared_at": "2026-10-31T08:34:47.262597+00:00",
         "relay_source_id": "29667772"
-      },
-      "claim": {
-        "worker_id": "64e0760e7a894bbea802e97d03786e9c-shard-0",
-        "claimed_at": "2026-12-11T14:42:09.569381+00:00",
-        "lease_expires_at": "2026-12-11T20:42:09.569381+00:00",
-        "run_id": "48756955804"
       }
     },
     "655": {
@@ -24863,7 +24858,7 @@
       "last_plan": {
         "source_id": "33551012",
         "display_name": "The 33 720p CZ titulky",
-        "planned_at": "2026-12-11T14:13:42.265682+00:00"
+        "planned_at": "2026-12-11T14:43:48.250413+00:00"
       },
       "previous_target_id": "31009004",
       "prepared": {
@@ -24871,6 +24866,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-13T04:33:06.814840+00:00",
         "relay_source_id": "33551012"
+      },
+      "claim": {
+        "worker_id": "c4c0825950ac4ad6b64f14bdbea7616e-shard-0",
+        "claimed_at": "2026-12-11T14:43:48.351652+00:00",
+        "lease_expires_at": "2026-12-11T20:43:48.351652+00:00",
+        "run_id": "48756955804"
       }
     },
     "2746": {
@@ -101276,5 +101277,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:43:43.839750+00:00"
+  "updated_at": "2026-12-11T14:44:01.411765+00:00"
 }
