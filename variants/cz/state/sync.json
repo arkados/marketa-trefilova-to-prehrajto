@@ -119555,13 +119555,6 @@
           "source_id": "34882942",
           "target_video_id": "30979783",
           "permanent": false,
-          "attempted_at": "2026-12-10T11:16:40.685629+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34882942",
-          "target_video_id": "30979783",
-          "permanent": false,
           "attempted_at": "2026-12-11T01:00:52.497041+00:00"
         },
         {
@@ -119570,6 +119563,14 @@
           "target_video_id": "30979783",
           "permanent": false,
           "attempted_at": "2026-12-11T04:56:26.088844+00:00"
+        },
+        {
+          "status": "target_requires_review",
+          "source_id": "34882942",
+          "target_video_id": "30979783",
+          "reason": "Prepared video is absent from uploaded listing",
+          "permanent": false,
+          "attempted_at": "2026-12-11T08:55:16.843001+00:00"
         }
       ],
       "last_plan": {
@@ -119577,19 +119578,7 @@
         "display_name": "A Marriage Story 1080p CZ Dabing",
         "planned_at": "2026-12-11T08:55:06.435459+00:00"
       },
-      "previous_target_id": "30979783",
-      "prepared": {
-        "target_video_id": "30979783",
-        "size_bytes": 4600000000,
-        "prepared_at": "2026-11-10T12:31:58.087945+00:00",
-        "relay_source_id": "34882942"
-      },
-      "claim": {
-        "worker_id": "b8e119dd1cb442baab469ba07d15b2eb-shard-0",
-        "claimed_at": "2026-12-11T08:55:07.859568+00:00",
-        "lease_expires_at": "2026-12-11T14:55:07.859568+00:00",
-        "run_id": "48735903016"
-      }
+      "previous_target_id": "30979783"
     },
     "21222": {
       "attempts": []
@@ -470991,5 +470980,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T08:55:07.859596+00:00"
+  "updated_at": "2026-12-11T08:55:16.843035+00:00"
 }
