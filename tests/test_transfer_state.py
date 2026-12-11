@@ -719,3 +719,18 @@ def test_target_review_blocks_replacement_source_and_new_policy(tmp_path) -> Non
         source_id="replacement-film",
         selection_policy="new-policy",
     )
+
+
+def test_stuck_processing_video_is_rechecked_once_a_day(tmp_path):
+    from datetime import UTC, datetime, timedelta
+    from marketa_sync.media.state import StateStore
+    state = StateStore(tmp_path / "state.json")
+    state.record_prepared(1, "777", 100)
+    state.record_target_processing(1, video_id="777", size=100, source_id="10")
+    now = datetime.now(UTC)
+    # fresh upload: normal 30 minute cooldown
+    assert not state.deferred(1, at=now + timedelta(minutes=31))
+    # prepared long ago and still processing: not checked again for a day
+    state.film(1)["prepared"]["prepared_at"] = (now - timedelta(days=3)).isoformat()
+    assert state.deferred(1, at=now + timedelta(hours=23))
+    assert not state.deferred(1, at=now + timedelta(hours=25))
