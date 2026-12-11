@@ -16,6 +16,11 @@ def now_iso() -> str:
     return datetime.now(UTC).isoformat()
 
 
+# A target video still "processing" this long after upload is considered stuck.
+STUCK_PROCESSING_AFTER = timedelta(hours=6)
+STUCK_PROCESSING_RECHECK = timedelta(hours=24)
+
+
 class StateStore:
     def __init__(
         self,
@@ -202,6 +207,10 @@ class StateStore:
                 # for a month leaves the uploader starved when a source is
                 # added later the same day.
                 cooldown = timedelta(hours=6)
+            elif status == "target_processing" and self._stuck_processing(film_id, attempted_at):
+                # The target accepted the file but never finished converting it.
+                # Looking again every cycle only burns the upload limit; check daily.
+                cooldown = STUCK_PROCESSING_RECHECK
             elif status in {
                 "source_discovery_failed",
                 "source_refresh_failed",
@@ -216,6 +225,12 @@ class StateStore:
             else:
                 cooldown = timedelta(hours=6)
             return (at or datetime.now(UTC)) < attempted_at + cooldown
+
+    def _stuck_processing(self, film_id: int, attempted_at: datetime) -> bool:
+        prepared_at = (self.film(film_id).get("prepared") or {}).get("prepared_at")
+        if not prepared_at:
+            return False
+        return attempted_at - datetime.fromisoformat(prepared_at) >= STUCK_PROCESSING_AFTER
 
     def deep_scan_ready(
         self,
