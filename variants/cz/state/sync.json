@@ -118923,13 +118923,6 @@
           "source_id": "30224289",
           "reason": "Source detail has no authenticated download link; source_id=30224289",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:15:32.158811+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30224289",
-          "reason": "Source detail has no authenticated download link; source_id=30224289",
-          "permanent": false,
           "attempted_at": "2026-12-08T20:14:29.656913+00:00"
         },
         {
@@ -118938,16 +118931,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30224289",
           "permanent": false,
           "attempted_at": "2026-12-09T21:27:59.333544+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30224289",
+          "reason": "Source detail has no authenticated download link; source_id=30224289",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:02:41.488191+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30224289",
         "display_name": "The World Is Ours (Svět patří nám) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T00:02:33.438768+00:00"
+        "planned_at": "2026-12-11T00:02:38.476802+00:00"
       },
       "source_repair_requested": {
         "source_id": "30224289",
-        "requested_at": "2026-12-09T21:27:59.333527+00:00"
+        "requested_at": "2026-12-11T00:02:41.488171+00:00"
       }
     },
     "11680": {
@@ -121160,7 +121160,7 @@
       "last_plan": {
         "source_id": "32575918",
         "display_name": "Popelka 720p CZ Dabing",
-        "planned_at": "2026-12-09T21:28:23.220405+00:00"
+        "planned_at": "2026-12-11T00:02:39.000326+00:00"
       },
       "source_repair_requested": {
         "source_id": "32575918",
@@ -144639,7 +144639,7 @@
       "last_plan": {
         "source_id": "17848418",
         "display_name": "Kousek nebe (A Little Piece of Heaven) 1080p CZ Dabing",
-        "planned_at": "2026-12-10T09:08:23.592934+00:00"
+        "planned_at": "2026-12-11T00:02:38.009675+00:00"
       },
       "previous_target_id": "30986953",
       "prepared": {
@@ -144647,6 +144647,12 @@
         "size_bytes": 3000000000,
         "prepared_at": "2026-11-11T02:53:47.837626+00:00",
         "relay_source_id": "17848418"
+      },
+      "claim": {
+        "worker_id": "3f3f1661935d47d09d179114b24e8f36-shard-0",
+        "claimed_at": "2026-12-11T00:02:39.915386+00:00",
+        "lease_expires_at": "2026-12-11T06:02:39.915386+00:00",
+        "run_id": "48670319413"
       }
     },
     "28008": {
@@ -157021,6 +157027,12 @@
         "size_bytes": 903400000,
         "prepared_at": "2026-11-11T08:57:08.928389+00:00",
         "relay_source_id": "34787775"
+      },
+      "claim": {
+        "worker_id": "80f04054eb7345e594b6a30e03800b7c-shard-0",
+        "claimed_at": "2026-12-11T00:02:37.433175+00:00",
+        "lease_expires_at": "2026-12-11T06:02:37.433175+00:00",
+        "run_id": "48670319413"
       }
     },
     "24047": {
@@ -470988,5 +471000,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:02:33.438792+00:00"
+  "updated_at": "2026-12-11T00:02:41.488195+00:00"
 }
