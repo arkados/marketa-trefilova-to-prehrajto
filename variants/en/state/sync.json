@@ -22484,13 +22484,6 @@
     "18655": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "6556256",
-          "target_video_id": "30986677",
-          "permanent": false,
-          "attempted_at": "2026-12-11T14:13:08.811234+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "6556256",
@@ -22505,6 +22498,13 @@
           "target_video_id": "30986677",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T14:54:56.984473+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "6556256",
+          "target_video_id": "30986677",
+          "permanent": false,
+          "attempted_at": "2026-12-11T15:05:33.507816+00:00"
         }
       ],
       "last_plan": {
@@ -22518,12 +22518,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T01:31:10.412995+00:00",
         "relay_source_id": "6556256"
-      },
-      "claim": {
-        "worker_id": "5a3df1577d554348bcf51a1add4a0786-shard-0",
-        "claimed_at": "2026-12-11T15:05:27.913277+00:00",
-        "lease_expires_at": "2026-12-11T21:05:27.913277+00:00",
-        "run_id": "48756955804"
       }
     },
     "2293": {
@@ -24874,7 +24868,7 @@
       "last_plan": {
         "source_id": "33551012",
         "display_name": "The 33 720p CZ titulky",
-        "planned_at": "2026-12-11T14:54:01.714687+00:00"
+        "planned_at": "2026-12-11T15:05:31.473597+00:00"
       },
       "previous_target_id": "31009004",
       "prepared": {
@@ -24882,6 +24876,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-13T04:33:06.814840+00:00",
         "relay_source_id": "33551012"
+      },
+      "claim": {
+        "worker_id": "d63721df86de459593a38b5340b50e1a-shard-0",
+        "claimed_at": "2026-12-11T15:05:31.576920+00:00",
+        "lease_expires_at": "2026-12-11T21:05:31.576920+00:00",
+        "run_id": "48756955804"
       }
     },
     "2746": {
@@ -101287,5 +101287,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:05:27.913300+00:00"
+  "updated_at": "2026-12-11T15:05:33.507832+00:00"
 }
