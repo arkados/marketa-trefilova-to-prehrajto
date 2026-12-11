@@ -234577,13 +234577,6 @@
           "source_id": "32902166",
           "target_video_id": "31292528",
           "permanent": false,
-          "attempted_at": "2026-12-11T02:45:29.365102+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32902166",
-          "target_video_id": "31292528",
-          "permanent": false,
           "attempted_at": "2026-12-11T06:47:01.412736+00:00"
         },
         {
@@ -234592,12 +234585,20 @@
           "target_video_id": "31292528",
           "permanent": false,
           "attempted_at": "2026-12-11T10:53:44.769319+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32902166",
+          "target_video_id": "31292528",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T14:41:29.525884+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32902166",
         "display_name": "Killer Stepmom 1080p CZ Dabing",
-        "planned_at": "2026-12-11T10:53:39.952450+00:00"
+        "planned_at": "2026-12-11T14:39:36.377350+00:00"
       },
       "previous_target_id": "31292528",
       "prepared": {
@@ -235172,7 +235173,7 @@
       "last_plan": {
         "source_id": "5965772",
         "display_name": "The Eichmann Show SD CZ Dabing",
-        "planned_at": "2026-12-11T10:53:48.696356+00:00"
+        "planned_at": "2026-12-11T14:39:53.392152+00:00"
       },
       "previous_target_id": "31293753",
       "prepared": {
@@ -235180,6 +235181,12 @@
         "size_bytes": 958100000,
         "prepared_at": "2026-11-23T17:10:31.282782+00:00",
         "relay_source_id": "5965772"
+      },
+      "claim": {
+        "worker_id": "3851dcf2b27e4db1af594b67fbb659ac-shard-0",
+        "claimed_at": "2026-12-11T14:39:53.888388+00:00",
+        "lease_expires_at": "2026-12-11T20:39:53.888388+00:00",
+        "run_id": "48756955804"
       }
     },
     "17017": {
@@ -235444,7 +235451,7 @@
       "last_plan": {
         "source_id": "34993928",
         "display_name": "Everybody Loves Jeanne (Tout le monde aime Jeanne) 720p CZ Dabing",
-        "planned_at": "2026-12-11T10:54:01.504215+00:00"
+        "planned_at": "2026-12-11T14:40:10.375857+00:00"
       },
       "previous_target_id": "31294442",
       "prepared": {
@@ -235452,6 +235459,12 @@
         "size_bytes": 2900000000,
         "prepared_at": "2026-11-23T17:31:44.813658+00:00",
         "relay_source_id": "34993928"
+      },
+      "claim": {
+        "worker_id": "6d2676a2b6384d65846b16bf4bef34d7-shard-0",
+        "claimed_at": "2026-12-11T14:40:10.864020+00:00",
+        "lease_expires_at": "2026-12-11T20:40:10.864020+00:00",
+        "run_id": "48756955804"
       }
     },
     "15382": {
@@ -470982,5 +470995,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:39:30.274881+00:00"
+  "updated_at": "2026-12-11T14:41:29.525902+00:00"
 }
