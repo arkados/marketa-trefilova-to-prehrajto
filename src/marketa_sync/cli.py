@@ -111,7 +111,7 @@ def prepare(root, films, names, limit, persist, runtime_minutes):
     detector = WhisperLanguageDetector()
     detector.audio_stream = "0:a:0"
     title_catalog = EnglishTitles(root)
-    search_titles = {film.cr_film_id: title_catalog.get(film.to_dict()) for film in films}
+    search_titles = {film.cr_film_id: title_catalog.name_title(film.to_dict()) for film in films}
     provider = EnglishProvider(session, detector, english_titles=search_titles,
                                cache_path=root / "variants/en/state/candidate-scans.json",
                                visual_report_path=root / "variants/en/state/visual-subtitles.json",

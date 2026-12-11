@@ -136,6 +136,26 @@ class EnglishTitles:
         cached = self.rows.get(str(film["cr_film_id"]), {})
         return cached.get("title")
 
+    def fallback_title(self, film: dict) -> str | None:
+        """Name for films without a resolved English title: the original title
+        (romanized when not Latin), otherwise the Czech database title."""
+        original = self.original(film)
+        for value in (original, film.get("title")):
+            if not isinstance(value, str):
+                continue
+            value = value.strip()
+            if any(c.isalpha() and "LATIN" not in unicodedata.name(c, "") for c in value):
+                value = (romanize_japanese(value) if value == original and self.original_language(film) == "ja"
+                         else anyascii(value))
+                value = " ".join(value.split())
+            if any(c.isalnum() for c in value):
+                return value
+        return None
+
+    def name_title(self, film: dict) -> str | None:
+        """English title when known, otherwise the original/Czech fallback."""
+        return self.get(film) or self.fallback_title(film)
+
     def original(self, film: dict) -> str | None:
         # Prefer the existing database export; only fill gaps from another
         # database record with the same movie identity.
@@ -254,20 +274,31 @@ def combined_title(english_title: str, original_title: str | None, language=None
 
 
 def named_films(rows: list[dict], titles: EnglishTitles) -> tuple[list[Film], dict[int, str]]:
-    known = [(row, title, film_name_identity(title)) for row in rows if (title := titles.get(row))]
-    counts = Counter(identity for _, _, identity in known)
-    year_counts = Counter((identity, row.get("year")) for row, _, identity in known)
+    known = []
+    for row in rows:
+        if title := titles.get(row):
+            known.append((row, title, film_name_identity(title), False))
+        elif title := titles.name_title(row):
+            known.append((row, title, film_name_identity(title), True))
+    # Names of films with an English title must never change because a
+    # fallback-named film appeared, so only fallback names see every collision.
+    counts = Counter(identity for _, _, identity, fallback in known if not fallback)
+    all_counts = Counter(identity for _, _, identity, _ in known)
+    year_counts = Counter((identity, row.get("year")) for row, _, identity, fallback in known if not fallback)
+    all_year_counts = Counter((identity, row.get("year")) for row, _, identity, _ in known)
     films, names = [], {}
-    for row, title, identity in known:
+    for row, title, identity, fallback in known:
         film = Film.from_dict({**row, "original_title": titles.original(row),
                               "original_language": titles.original_language(row)})
         # The target can strip punctuation, so disambiguate titles using the
         # same identity as the uploaded listing, including when names differ.
         name = combined_title(title, film.original_title, film.original_language)
-        if counts[identity] > 1:
+        n_same = (all_counts if fallback else counts)[identity]
+        n_year = (all_year_counts if fallback else year_counts)[identity, row.get("year")]
+        if n_same > 1:
             if film.year:
                 name = f"{name} ({film.year})"
-            if not film.year or year_counts[identity, film.year] > 1:
+            if not film.year or n_year > 1:
                 name = f"{name} [ID {film.cr_film_id}]"
         names[film.cr_film_id] = name
         films.append(film)
