@@ -22711,13 +22711,6 @@
           "source_id": "32154189",
           "target_video_id": "30987911",
           "permanent": false,
-          "attempted_at": "2026-12-11T13:44:16.366634+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32154189",
-          "target_video_id": "30987911",
-          "permanent": false,
           "attempted_at": "2026-12-11T14:14:27.571383+00:00"
         },
         {
@@ -22727,6 +22720,14 @@
           "target_video_id": "30987911",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T14:47:28.760315+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32154189",
+          "target_video_id": "30987911",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T14:56:55.265673+00:00"
         }
       ],
       "last_plan": {
@@ -22740,12 +22741,6 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-11T06:44:20.566204+00:00",
         "relay_source_id": "32154189"
-      },
-      "claim": {
-        "worker_id": "92a2a6b8a06f4680a977b742d7683253-shard-0",
-        "claimed_at": "2026-12-11T14:55:03.347700+00:00",
-        "lease_expires_at": "2026-12-11T20:55:03.347700+00:00",
-        "run_id": "48756955804"
       }
     },
     "21141": {
@@ -22821,6 +22816,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T06:52:35.333881+00:00",
         "relay_source_id": "23076909"
+      },
+      "claim": {
+        "worker_id": "fdb2966b769946028c8375ddcf87e2b1-shard-0",
+        "claimed_at": "2026-12-11T14:56:05.915879+00:00",
+        "lease_expires_at": "2026-12-11T20:56:05.915879+00:00",
+        "run_id": "48756955804"
       }
     },
     "20937": {
@@ -101281,5 +101282,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:56:02.103730+00:00"
+  "updated_at": "2026-12-11T14:56:55.265691+00:00"
 }
