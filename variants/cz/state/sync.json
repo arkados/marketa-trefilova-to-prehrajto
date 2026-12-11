@@ -311843,6 +311843,12 @@
         "size_bytes": 10523898408,
         "prepared_at": "2026-11-26T09:15:25.214042+00:00",
         "relay_source_id": "12795481"
+      },
+      "claim": {
+        "worker_id": "71f975b5c5034f53b16ee1a9899bbaad-shard-0",
+        "claimed_at": "2026-12-11T11:20:08.338522+00:00",
+        "lease_expires_at": "2026-12-11T17:20:08.338522+00:00",
+        "run_id": "48735903016"
       }
     },
     "5234": {
@@ -313272,7 +313278,7 @@
       "last_plan": {
         "source_id": "34401031",
         "display_name": "UFO (2018) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T07:10:57.464761+00:00"
+        "planned_at": "2026-12-11T11:20:08.945796+00:00"
       },
       "previous_target_id": "31405484",
       "prepared": {
@@ -313280,6 +313286,12 @@
         "size_bytes": 3537609079,
         "prepared_at": "2026-11-26T10:30:09.409158+00:00",
         "relay_source_id": "34401031"
+      },
+      "claim": {
+        "worker_id": "4125a963076d4c5788844901697f6e06-shard-0",
+        "claimed_at": "2026-12-11T11:20:10.566782+00:00",
+        "lease_expires_at": "2026-12-11T17:20:10.566782+00:00",
+        "run_id": "48735903016"
       }
     },
     "6517": {
@@ -401987,13 +401999,6 @@
           "source_id": "34915437",
           "reason": "Source detail has no authenticated download link; source_id=34915437",
           "permanent": false,
-          "attempted_at": "2026-12-08T11:14:08.697513+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34915437",
-          "reason": "Source detail has no authenticated download link; source_id=34915437",
-          "permanent": false,
           "attempted_at": "2026-12-09T11:19:04.790298+00:00"
         },
         {
@@ -402002,16 +402007,23 @@
           "reason": "Source detail has no authenticated download link; source_id=34915437",
           "permanent": false,
           "attempted_at": "2026-12-10T11:19:55.000365+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34915437",
+          "reason": "Source detail has no authenticated download link; source_id=34915437",
+          "permanent": false,
+          "attempted_at": "2026-12-11T11:20:11.323061+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34915437",
         "display_name": "A Guy Thing SD CZ Dabing",
-        "planned_at": "2026-12-11T11:20:00.050344+00:00"
+        "planned_at": "2026-12-11T11:20:09.453723+00:00"
       },
       "source_repair_requested": {
         "source_id": "34915437",
-        "requested_at": "2026-12-10T11:19:55.000348+00:00"
+        "requested_at": "2026-12-11T11:20:11.323044+00:00"
       }
     },
     "20233": {
@@ -470976,5 +470988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T11:20:00.563279+00:00"
+  "updated_at": "2026-12-11T11:20:11.323066+00:00"
 }
