@@ -161524,18 +161524,21 @@
       }
     },
     "31289": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34726723",
+          "target_video_id": "31991975",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T20:30:06.916330+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34726723",
         "display_name": "THE QUEST: Nepal (2022) CZ Titulky.mp4",
         "planned_at": "2026-12-11T20:26:42.368262+00:00",
         "preserve_source_name": true
-      },
-      "claim": {
-        "worker_id": "44029f26d05a490dbafee572e425ede3-shard-0",
-        "claimed_at": "2026-12-11T20:26:42.532989+00:00",
-        "lease_expires_at": "2026-12-12T02:26:42.532989+00:00",
-        "run_id": "48858469073"
       },
       "previous_target_id": "31991975",
       "prepared": {
@@ -161604,7 +161607,7 @@
       "last_plan": {
         "source_id": "34779931",
         "display_name": "Star Wars: The Clone Wars - Darth Maul Returns (2012).mp4",
-        "planned_at": "2026-12-11T20:27:47.378309+00:00",
+        "planned_at": "2026-12-11T20:28:22.974020+00:00",
         "preserve_source_name": true
       }
     },
@@ -161850,5 +161853,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T20:28:06.356576+00:00"
+  "updated_at": "2026-12-11T20:30:06.916351+00:00"
 }
