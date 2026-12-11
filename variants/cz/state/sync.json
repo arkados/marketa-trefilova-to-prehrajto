@@ -129307,6 +129307,12 @@
         "size_bytes": 5600000000,
         "prepared_at": "2026-11-10T17:13:25.479454+00:00",
         "relay_source_id": "32994723"
+      },
+      "claim": {
+        "worker_id": "d2fc2909c0c145d2a9e9232c2092219f-shard-0",
+        "claimed_at": "2026-12-11T10:22:45.740812+00:00",
+        "lease_expires_at": "2026-12-11T16:22:45.740812+00:00",
+        "run_id": "48735903016"
       }
     },
     "25281": {
@@ -131233,7 +131239,7 @@
       "last_plan": {
         "source_id": "33409005",
         "display_name": "Mr. Holmes SD CZ Dabing",
-        "planned_at": "2026-12-11T06:17:23.799686+00:00"
+        "planned_at": "2026-12-11T10:22:46.404500+00:00"
       },
       "previous_target_id": "30984816",
       "prepared": {
@@ -344139,13 +344145,6 @@
           "source_id": "30652528",
           "reason": "Source detail has no authenticated download link; source_id=30652528",
           "permanent": false,
-          "attempted_at": "2026-12-08T10:16:44.870286+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30652528",
-          "reason": "Source detail has no authenticated download link; source_id=30652528",
-          "permanent": false,
           "attempted_at": "2026-12-09T10:20:57.184604+00:00"
         },
         {
@@ -344154,16 +344153,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30652528",
           "permanent": false,
           "attempted_at": "2026-12-10T10:22:45.630655+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30652528",
+          "reason": "Source detail has no authenticated download link; source_id=30652528",
+          "permanent": false,
+          "attempted_at": "2026-12-11T10:22:48.817545+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30652528",
         "display_name": "La Dolce Villa 1080p CZ Dabing",
-        "planned_at": "2026-12-10T10:22:43.031631+00:00"
+        "planned_at": "2026-12-11T10:22:47.000237+00:00"
       },
       "source_repair_requested": {
         "source_id": "30652528",
-        "requested_at": "2026-12-10T10:22:45.630638+00:00"
+        "requested_at": "2026-12-11T10:22:48.817526+00:00"
       }
     },
     "34368": {
@@ -470976,5 +470982,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:22:41.818672+00:00"
+  "updated_at": "2026-12-11T10:22:48.817550+00:00"
 }
