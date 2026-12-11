@@ -226335,13 +226335,6 @@
     "17382": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "35184210",
-          "reason": "Existing target lookup failed; upload deferred",
-          "attempted_at": "2026-12-05T18:53:45.848334+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "35184210",
           "target_video_id": "31272482",
@@ -226354,6 +226347,13 @@
           "target_video_id": "31272482",
           "permanent": false,
           "attempted_at": "2026-12-10T13:50:04.649018+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35184210",
+          "target_video_id": "31272482",
+          "permanent": false,
+          "attempted_at": "2026-12-11T02:43:08.985707+00:00"
         }
       ],
       "last_plan": {
@@ -226471,7 +226471,7 @@
       "last_plan": {
         "source_id": "33793591",
         "display_name": "Roxanne 1080p CZ Dabing",
-        "planned_at": "2026-12-10T13:50:11.116582+00:00"
+        "planned_at": "2026-12-11T02:43:05.841683+00:00"
       },
       "previous_target_id": "31272600",
       "prepared": {
@@ -226479,6 +226479,12 @@
         "size_bytes": 0,
         "prepared_at": "2026-11-23T04:43:28.320333+00:00",
         "relay_source_id": "33793591"
+      },
+      "claim": {
+        "worker_id": "bf3feb00b8ca45f7956f42ad4d74109c-shard-0",
+        "claimed_at": "2026-12-11T02:43:06.365450+00:00",
+        "lease_expires_at": "2026-12-11T08:43:06.365450+00:00",
+        "run_id": "48670319413"
       }
     },
     "27192": {
@@ -470988,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:42:56.540352+00:00"
+  "updated_at": "2026-12-11T02:43:08.985726+00:00"
 }
