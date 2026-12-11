@@ -1817,7 +1817,7 @@
       "last_plan": {
         "source_id": "22817696",
         "display_name": "Requiem for a Dream 1080p CZ titulky",
-        "planned_at": "2026-12-11T14:49:31.723648+00:00"
+        "planned_at": "2026-12-11T14:57:00.986370+00:00"
       },
       "previous_target_id": "30676098",
       "prepared": {
@@ -1825,6 +1825,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-10-31T19:23:37.195550+00:00",
         "relay_source_id": "22817696"
+      },
+      "claim": {
+        "worker_id": "af9a0aaffecb42b782f14f55bcd4f466-shard-0",
+        "claimed_at": "2026-12-11T14:57:01.084209+00:00",
+        "lease_expires_at": "2026-12-11T20:57:01.084209+00:00",
+        "run_id": "48756955804"
       }
     },
     "107": {
@@ -22787,13 +22793,6 @@
           "source_id": "23076909",
           "target_video_id": "30987932",
           "permanent": false,
-          "attempted_at": "2026-12-11T13:47:33.760096+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "23076909",
-          "target_video_id": "30987932",
-          "permanent": false,
           "attempted_at": "2026-12-11T14:17:40.124511+00:00"
         },
         {
@@ -22803,6 +22802,14 @@
           "target_video_id": "30987932",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T14:50:01.080465+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "23076909",
+          "target_video_id": "30987932",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-11T14:57:57.476740+00:00"
         }
       ],
       "last_plan": {
@@ -22816,12 +22823,6 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T06:52:35.333881+00:00",
         "relay_source_id": "23076909"
-      },
-      "claim": {
-        "worker_id": "fdb2966b769946028c8375ddcf87e2b1-shard-0",
-        "claimed_at": "2026-12-11T14:56:05.915879+00:00",
-        "lease_expires_at": "2026-12-11T20:56:05.915879+00:00",
-        "run_id": "48756955804"
       }
     },
     "20937": {
@@ -101282,5 +101283,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:56:55.265691+00:00"
+  "updated_at": "2026-12-11T14:57:57.476758+00:00"
 }
