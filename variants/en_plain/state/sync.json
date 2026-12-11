@@ -8361,14 +8361,6 @@
           "source_id": "13105559",
           "target_video_id": "31952536",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-11T18:47:55.042585+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "13105559",
-          "target_video_id": "31952536",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T18:55:04.176055+00:00"
         },
         {
@@ -8378,12 +8370,19 @@
           "target_video_id": "31952536",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-11T19:03:06.118672+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "13105559",
+          "target_video_id": "31952536",
+          "permanent": false,
+          "attempted_at": "2026-12-11T19:08:51.625418+00:00"
         }
       ],
       "last_plan": {
         "source_id": "13105559",
         "display_name": "Tanhaji The Unsung Warrior 2020 sk sub 1080p WEB-DL x264.mkv",
-        "planned_at": "2026-12-11T19:01:19.515963+00:00",
+        "planned_at": "2026-12-11T19:08:45.735249+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31952536",
@@ -160367,7 +160366,13 @@
       }
     },
     "37300": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34721356",
+        "display_name": "Žaba (2017) CZ Dabing.mp4",
+        "planned_at": "2026-12-11T19:08:45.965681+00:00",
+        "preserve_source_name": true
+      }
     },
     "33202": {
       "attempts": []
@@ -160686,5 +160691,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:08:38.856818+00:00"
+  "updated_at": "2026-12-11T19:08:51.625435+00:00"
 }
