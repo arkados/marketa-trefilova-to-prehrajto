@@ -474811,29 +474811,28 @@
     },
     "34998": {
       "attempts": [],
-      "last_plan": {
-        "source_id": "34720157",
-        "display_name": "Mladé letá 720p CZ Dabing",
-        "planned_at": "2026-12-11T22:41:24.766846+00:00"
-      },
-      "claim": {
-        "worker_id": "bbfce8922e0f4459b63919a8590d1459-shard-0",
-        "claimed_at": "2026-12-11T22:41:25.681371+00:00",
-        "lease_expires_at": "2026-12-12T04:41:25.681371+00:00",
-        "run_id": "48858469073"
-      },
       "previous_target_id": "31995375",
-      "prepared": {
+      "upload": {
         "target_video_id": "31995375",
+        "display_name": "Mladé letá 720p CZ Dabing",
+        "source_id": "34720157",
+        "source_url": "https://sdilej.cz/34720157/mlade-leta-1962-cz-dabing.mp4",
+        "source_filename": "Mladé letá (1962) CZ Dabing.mp4",
         "size_bytes": 1153075308,
-        "prepared_at": "2026-12-11T22:41:32.550508+00:00",
-        "relay_source_id": "34720157",
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.8424110412597656,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
         "transfer_receipt": {
           "target_video_id": "31995375",
           "size_bytes": 1153075308,
           "source_bytes_read": 1153075308,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-11T22:44:11.773387+00:00"
       }
     },
     "31526": {
@@ -478759,5 +478758,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:44:08.025695+00:00"
+  "updated_at": "2026-12-11T22:44:11.773407+00:00"
 }
