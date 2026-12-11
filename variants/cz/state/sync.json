@@ -141742,13 +141742,6 @@
           "source_id": "33886529",
           "reason": "Source detail has no authenticated download link; source_id=33886529",
           "permanent": false,
-          "attempted_at": "2026-12-06T11:21:55.078637+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33886529",
-          "reason": "Source detail has no authenticated download link; source_id=33886529",
-          "permanent": false,
           "attempted_at": "2026-12-08T20:23:32.595584+00:00"
         },
         {
@@ -141757,16 +141750,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33886529",
           "permanent": false,
           "attempted_at": "2026-12-09T21:43:38.685827+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33886529",
+          "reason": "Source detail has no authenticated download link; source_id=33886529",
+          "permanent": false,
+          "attempted_at": "2026-12-11T00:08:20.821859+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33886529",
         "display_name": "Brother (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T00:08:12.745252+00:00"
+        "planned_at": "2026-12-11T00:08:18.494807+00:00"
       },
       "source_repair_requested": {
         "source_id": "33886529",
-        "requested_at": "2026-12-09T21:43:38.685811+00:00"
+        "requested_at": "2026-12-11T00:08:20.821839+00:00"
       }
     },
     "30446": {
@@ -142821,7 +142821,7 @@
       "last_plan": {
         "source_id": "35139939",
         "display_name": "Angel of the Lord (Anděl Páně) SD CZ Dabing",
-        "planned_at": "2026-12-09T21:43:54.995569+00:00"
+        "planned_at": "2026-12-11T00:08:18.968013+00:00"
       },
       "source_repair_requested": {
         "source_id": "35139939",
@@ -246372,7 +246372,7 @@
       "last_plan": {
         "source_id": "33711806",
         "display_name": "L'école est finie 1080p CZ Dabing",
-        "planned_at": "2026-12-11T00:08:08.166234+00:00"
+        "planned_at": "2026-12-11T00:08:17.983409+00:00"
       },
       "source_repair_requested": {
         "source_id": "33711806",
@@ -246384,6 +246384,12 @@
         "size_bytes": 2037622830,
         "prepared_at": "2026-12-05T02:02:49.061717+00:00",
         "relay_source_id": "33711806"
+      },
+      "claim": {
+        "worker_id": "863bcd52e78e45f7a1ed05f02f79de39-shard-0",
+        "claimed_at": "2026-12-11T00:08:19.981650+00:00",
+        "lease_expires_at": "2026-12-11T06:08:19.981650+00:00",
+        "run_id": "48670319413"
       }
     },
     "35704": {
@@ -470988,5 +470994,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:08:12.745267+00:00"
+  "updated_at": "2026-12-11T00:08:20.821864+00:00"
 }
