@@ -422,7 +422,12 @@ def main():
         return 0
     if args.mode == "audit-processing":
         from .processing_audit import classify, crawl_listing
-        videos = crawl_listing(target_session())
+        session = target_session()
+        from .processing_audit import block_actions
+        from .media.prehrajto import BASE_URL
+        first = session.get(BASE_URL + "/profil/nahrana-videa", timeout=60)
+        print(json.dumps({"row_controls": block_actions(first.text)}, ensure_ascii=False, indent=1), flush=True)
+        videos = crawl_listing(session)
         print(json.dumps(classify(root, videos), ensure_ascii=False, indent=1), flush=True)
         return 0
     if args.mode == "catalog":
