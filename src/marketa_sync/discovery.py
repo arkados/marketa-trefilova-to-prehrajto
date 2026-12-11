@@ -282,6 +282,9 @@ class EnglishProvider(SdilejProvider):
                     continue
                 except (SdilejError, LanguageDetectionError, SubtitleUnavailable, requests.RequestException, TimeoutError) as error:
                     incomplete = True
+                    print(f"source_verification_failed source={candidate.source_id} "
+                          f"error={type(error).__name__}: "
+                          f"{'' if isinstance(error, requests.RequestException) else str(error)[:200]}", flush=True)
                     cached[candidate.source_id] = {
                         "policy": POLICY, "original_language": film.original_language,
                         "error": type(error).__name__,
