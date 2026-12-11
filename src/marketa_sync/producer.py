@@ -22,7 +22,7 @@ def providers_for(root, films, session, *, repair=False):
     detector = WhisperLanguageDetector()
     detector.audio_stream = "0:a:0"
     titles = EnglishTitles(root)
-    names = {film.cr_film_id: titles.get(film.to_dict()) for film in films}
+    names = {film.cr_film_id: titles.name_title(film.to_dict()) for film in films}
     throttle = DiscoveryThrottle()
     providers = {
         "cz": EnglishProvider(session, detector, english_titles=names, czech_audio=True, discovery_throttle=throttle,

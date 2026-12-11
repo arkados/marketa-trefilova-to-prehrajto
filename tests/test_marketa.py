@@ -119,7 +119,33 @@ def test_original_title_is_not_assumed_to_be_english(tmp_path):
     titles=EnglishTitles(tmp_path)
     row={"cr_film_id":1,"title":"Amélie","original_title":"Le Fabuleux Destin d'Amélie Poulain"}
     assert titles.get(row) is None
-    assert named_films([row],titles)==([], {})
+
+
+def test_film_without_english_title_is_named_by_original_then_czech_title(tmp_path):
+    (tmp_path/"config").mkdir()
+    (tmp_path/"config/english-titles.json").write_text('{"4":{"title":"Known English"}}')
+    titles=EnglishTitles(tmp_path)
+    rows=[{"cr_film_id":1,"title":"Amélie z Montmartru","original_title":"Le Fabuleux Destin d'Amélie Poulain","year":2001},
+          {"cr_film_id":2,"title":"Tým na hraně","year":2010},
+          {"cr_film_id":3,"title":"Cesta","original_title":"Путь","year":2000},
+          {"cr_film_id":4,"title":"Cesta domů","original_title":"Home","year":2002},
+          {"cr_film_id":5,"title":"  ","original_title":"!!!"}]
+    films,names=named_films(rows,titles)
+    assert names[1]=="Le Fabuleux Destin d'Amélie Poulain"
+    assert names[2]=="Tým na hraně"
+    assert names[3]=="Put'" or names[3].isascii()
+    assert names[4]=="Known English (Home)"
+    assert 5 not in names and [f.cr_film_id for f in films]==[1,2,3,4]
+
+
+def test_fallback_name_collision_never_renames_english_titled_film(tmp_path):
+    (tmp_path/"config").mkdir()
+    (tmp_path/"config/english-titles.json").write_text('{"1":{"title":"Forrest Gump"}}')
+    rows=[{"cr_film_id":1,"title":"Forrest Gump","year":1994},
+          {"cr_film_id":2,"title":"Forrest Gump","original_title":"Forrest Gump","year":1994}]
+    _,names=named_films(rows,EnglishTitles(tmp_path))
+    assert names[1]=="Forrest Gump"
+    assert names[2]=="Forrest Gump (1994) [ID 2]"
 
 
 def test_processing_keeps_relay_source_binding(tmp_path):
