@@ -5,7 +5,9 @@ from collections import Counter
 import json
 from pathlib import Path
 import re
+import time
 
+import requests
 from bs4 import BeautifulSoup
 
 from marketa_sync.media.prehrajto import BASE_URL, PROCESSING_SUFFIX_RE, film_name_identity
@@ -36,14 +38,30 @@ def last_page(html: str) -> int:
     return max(pages, default=1)
 
 
-def crawl_listing(session, *, max_pages: int = 3000) -> dict[str, dict]:
+def crawl_listing(session, *, max_pages: int = 3000, sleep=time.sleep,
+                  skipped: list | None = None) -> dict[str, dict]:
     videos: dict[str, dict] = {}
+    skipped = [] if skipped is None else skipped
     page = 1
     while page <= max_pages:
         params = {PAGE_KEY: str(page)} if page > 1 else {}
-        response = session.get(BASE_URL + "/profil/nahrana-videa", params=params, timeout=30)
-        response.raise_for_status()
-        found = parse_listing(response.text)
+        html = None
+        for attempt in range(4):
+            try:
+                response = session.get(BASE_URL + "/profil/nahrana-videa", params=params, timeout=60)
+                response.raise_for_status()
+                html = response.text
+                break
+            except requests.RequestException:
+                sleep(5 * (attempt + 1))
+        if html is None:
+            # A page the target cannot serve must not abort the whole audit.
+            skipped.append(page)
+            page += 1
+            if len(skipped) > 20:
+                break
+            continue
+        found = parse_listing(html)
         if not found:
             break
         fresh = {key: value for key, value in found.items() if key not in videos}
