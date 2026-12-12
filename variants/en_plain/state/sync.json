@@ -171420,12 +171420,24 @@
       }
     },
     "17468": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758270",
+          "reason": "Request failed for https://sdilej.cz/34758270/nevinna-1966-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:01:41.116509+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758270",
         "display_name": "Nevinná (1966) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:01:38.005511+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758270",
+        "requested_at": "2026-12-12T11:01:41.116488+00:00"
       }
     },
     "10808": {
@@ -171949,5 +171961,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:01:38.005525+00:00"
+  "updated_at": "2026-12-12T11:01:41.116517+00:00"
 }
