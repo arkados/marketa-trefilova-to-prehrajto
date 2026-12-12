@@ -167346,12 +167346,24 @@
       }
     },
     "31155": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713752",
+          "reason": "Request failed for https://sdilej.cz/34713752/s-cim-kdo-zachazi-1964-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:48:07.510231+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713752",
         "display_name": "S čím kdo zachází (1964) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:48:02.447017+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34713752",
+        "requested_at": "2026-12-12T09:48:07.510212+00:00"
       }
     },
     "31968": {
@@ -168457,5 +168469,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:48:02.447030+00:00"
+  "updated_at": "2026-12-12T09:48:07.510238+00:00"
 }
