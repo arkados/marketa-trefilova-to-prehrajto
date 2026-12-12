@@ -485618,11 +485618,23 @@
       }
     },
     "24228": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "6604010",
+          "reason": "Request failed for https://sdilej.cz/6604010/kronika-zhaveho-leta-1973-cz-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:48:34.375242+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "6604010",
         "display_name": "Kronika žhavého léta SD CZ Dabing",
         "planned_at": "2026-12-12T10:48:28.614243+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "6604010",
+        "requested_at": "2026-12-12T10:48:34.375223+00:00"
       }
     },
     "4481": {
@@ -488023,5 +488035,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:48:28.614259+00:00"
+  "updated_at": "2026-12-12T10:48:34.375250+00:00"
 }
