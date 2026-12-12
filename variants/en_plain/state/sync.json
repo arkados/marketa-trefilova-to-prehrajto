@@ -169488,12 +169488,24 @@
       }
     },
     "15151": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772953",
+          "reason": "Request failed for https://sdilej.cz/34772953/ein-sommer-in-istrien-2021-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:33:30.873382+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772953",
         "display_name": "Ein Sommer in Istrien (2021).mp4",
         "planned_at": "2026-12-12T10:33:23.669316+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772953",
+        "requested_at": "2026-12-12T10:33:30.873363+00:00"
       }
     },
     "15982": {
@@ -170299,5 +170311,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:33:23.669330+00:00"
+  "updated_at": "2026-12-12T10:33:30.873388+00:00"
 }
