@@ -169195,7 +169195,13 @@
         "target_video_id": "32025448",
         "size_bytes": 1108524683,
         "prepared_at": "2026-12-12T18:09:00.880095+00:00",
-        "relay_source_id": "34719563"
+        "relay_source_id": "34719563",
+        "transfer_receipt": {
+          "target_video_id": "32025448",
+          "size_bytes": 1108524683,
+          "source_bytes_read": 1108524683,
+          "http_status": 201
+        }
       }
     },
     "14827": {
@@ -169305,12 +169311,18 @@
       "last_plan": {
         "source_id": "34713752",
         "display_name": "S čím kdo zachází (1964) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T18:10:29.671982+00:00",
+        "planned_at": "2026-12-12T18:10:41.953892+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
         "source_id": "34713752",
         "requested_at": "2026-12-12T14:04:44.445611+00:00"
+      },
+      "claim": {
+        "worker_id": "ee96270351d649228d4fbd3dd1467446-shard-0",
+        "claimed_at": "2026-12-12T18:10:42.158715+00:00",
+        "lease_expires_at": "2026-12-13T00:10:42.158715+00:00",
+        "run_id": "49002183535"
       }
     },
     "31968": {
@@ -179581,5 +179593,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T18:10:29.671997+00:00"
+  "updated_at": "2026-12-12T18:10:43.260698+00:00"
 }
