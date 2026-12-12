@@ -479820,17 +479820,23 @@
       }
     },
     "24481": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30864344",
+          "reason": "Request failed for https://sdilej.cz/30864344/objizdka-tv-rip-1968-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:42:00.140610+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30864344",
         "display_name": "Objížďka SD CZ Dabing",
         "planned_at": "2026-12-12T09:41:49.399348+00:00"
       },
-      "claim": {
-        "worker_id": "59a5469cda654b1f94e58ea708790fea-shard-0",
-        "claimed_at": "2026-12-12T09:41:55.400421+00:00",
-        "lease_expires_at": "2026-12-12T15:41:55.400421+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30864344",
+        "requested_at": "2026-12-12T09:42:00.140594+00:00"
       }
     },
     "34014": {
@@ -483116,5 +483122,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:41:55.400453+00:00"
+  "updated_at": "2026-12-12T09:42:00.140615+00:00"
 }
