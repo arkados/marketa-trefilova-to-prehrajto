@@ -164004,18 +164004,24 @@
       "attempts": []
     },
     "61539645": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34934285",
+          "reason": "Request failed for https://sdilej.cz/34934285/skt-zpivajici-stromecek-das-singende-klingende-baumchen-1957-cz-720p.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:24.933902+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34934285",
         "display_name": "SKT_Zpívající stromeček _ Das singende, klingende Bäumchen (1957)(CZ)_720p.mp4",
         "planned_at": "2026-12-12T09:23:18.695563+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "89da0c1eca294765bdc9cba5b3d43869-shard-0",
-        "claimed_at": "2026-12-12T09:23:22.984573+00:00",
-        "lease_expires_at": "2026-12-12T15:23:22.984573+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34934285",
+        "requested_at": "2026-12-12T09:23:24.933883+00:00"
       }
     },
     "49210206": {
@@ -167317,5 +167323,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:23.225624+00:00"
+  "updated_at": "2026-12-12T09:23:24.933909+00:00"
 }
