@@ -397558,6 +397558,12 @@
         "size_bytes": 1017251822,
         "prepared_at": "2026-11-30T11:07:09.993210+00:00",
         "relay_source_id": "24892457"
+      },
+      "claim": {
+        "worker_id": "80a2def050fa41329f1f6f3169c707cc-shard-0",
+        "claimed_at": "2026-12-12T11:49:42.759627+00:00",
+        "lease_expires_at": "2026-12-12T17:49:42.759627+00:00",
+        "run_id": "48947412774"
       }
     },
     "35702": {
@@ -488867,11 +488873,23 @@
       }
     },
     "7143": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30836792",
+          "reason": "Request failed for https://sdilej.cz/30836792/v-dobrem-i-zlem-2024-cz-komedie-hd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:49:43.197630+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30836792",
         "display_name": "V dobrém i zlém 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:49:36.656677+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30836792",
+        "requested_at": "2026-12-12T11:49:43.197615+00:00"
       }
     },
     "17319": {
@@ -490783,5 +490801,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:49:37.671803+00:00"
+  "updated_at": "2026-12-12T11:49:43.197636+00:00"
 }
