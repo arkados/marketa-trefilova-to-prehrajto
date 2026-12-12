@@ -478943,15 +478943,32 @@
       }
     },
     "37499": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34796504",
+          "reason": "Request failed for https://sdilej.cz/34796504/boure-v-sesame-street-2026.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:31:13.331502+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34796504",
         "display_name": "Storm on Sesame Street 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:31:06.544871+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34796504",
+        "requested_at": "2026-12-12T09:31:13.331485+00:00"
       }
     },
     "27860": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35074765",
+        "display_name": "Manon Lescaut SD CZ Dabing",
+        "planned_at": "2026-12-12T09:31:12.579730+00:00"
+      }
     },
     "34026": {
       "attempts": []
@@ -482363,5 +482380,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:31:06.544887+00:00"
+  "updated_at": "2026-12-12T09:31:13.331508+00:00"
 }
