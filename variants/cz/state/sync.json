@@ -479300,11 +479300,23 @@
       }
     },
     "32449": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715297",
+          "reason": "Request failed for https://sdilej.cz/34715297/kdo-probudi-pindruse...-1989-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:35:45.072783+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715297",
         "display_name": "Kdo probudí Pindruše...? SD CZ Dabing",
         "planned_at": "2026-12-12T09:35:39.072412+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34715297",
+        "requested_at": "2026-12-12T09:35:45.072764+00:00"
       }
     },
     "36854": {
@@ -479313,6 +479325,12 @@
         "source_id": "30664743",
         "display_name": "O princezně, která pořád vařila SD CZ Dabing",
         "planned_at": "2026-12-12T09:35:39.511032+00:00"
+      },
+      "claim": {
+        "worker_id": "ef32346171b94eff922217af4f7ca9b5-shard-0",
+        "claimed_at": "2026-12-12T09:35:44.636915+00:00",
+        "lease_expires_at": "2026-12-12T15:35:44.636915+00:00",
+        "run_id": "48947412774"
       }
     },
     "3733": {
@@ -482668,5 +482686,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:35:39.511049+00:00"
+  "updated_at": "2026-12-12T09:35:45.072788+00:00"
 }
