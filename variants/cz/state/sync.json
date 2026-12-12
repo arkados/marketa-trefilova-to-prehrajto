@@ -425415,13 +425415,6 @@
           "source_id": "34821078",
           "target_video_id": "31611520",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:40:14.815701+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34821078",
-          "target_video_id": "31611520",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:38:28.770187+00:00"
         },
         {
@@ -425430,6 +425423,13 @@
           "target_video_id": "31611520",
           "permanent": false,
           "attempted_at": "2026-12-11T11:45:32.589355+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34821078",
+          "target_video_id": "31611520",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:59:16.167603+00:00"
         }
       ],
       "last_plan": {
@@ -425443,12 +425443,6 @@
         "size_bytes": 1091073675,
         "prepared_at": "2026-12-01T20:20:39.024953+00:00",
         "relay_source_id": "34821078"
-      },
-      "claim": {
-        "worker_id": "4eff05c1b7934bd5953ef1fee501739e-shard-0",
-        "claimed_at": "2026-12-12T11:59:06.305610+00:00",
-        "lease_expires_at": "2026-12-12T17:59:06.305610+00:00",
-        "run_id": "48947412774"
       }
     },
     "19702": {
@@ -426000,7 +425994,7 @@
       "last_plan": {
         "source_id": "34525178",
         "display_name": "C.I.Ape 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:45:28.251354+00:00"
+        "planned_at": "2026-12-12T11:59:13.478057+00:00"
       },
       "previous_target_id": "31612820",
       "prepared": {
@@ -426008,6 +426002,12 @@
         "size_bytes": 1908856114,
         "prepared_at": "2026-12-01T21:11:59.221191+00:00",
         "relay_source_id": "34525178"
+      },
+      "claim": {
+        "worker_id": "c5d92679e569409cb7d4c357b2dccd6e-shard-0",
+        "claimed_at": "2026-12-12T11:59:15.249493+00:00",
+        "lease_expires_at": "2026-12-12T17:59:15.249493+00:00",
+        "run_id": "48947412774"
       }
     },
     "28676": {
@@ -489216,15 +489216,32 @@
       }
     },
     "37201": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34771296",
+          "reason": "Request failed for https://sdilej.cz/34771296/doktor-na-tripu-2025-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:59:16.664429+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34771296",
         "display_name": "Doktor na tripu 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:59:04.583133+00:00"
+        "planned_at": "2026-12-12T11:59:13.998209+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34771296",
+        "requested_at": "2026-12-12T11:59:16.664410+00:00"
       }
     },
     "16233": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34694650",
+        "display_name": "Il Nibbio 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:59:14.474440+00:00"
+      }
     },
     "37207": {
       "attempts": []
@@ -491073,5 +491090,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:59:07.171666+00:00"
+  "updated_at": "2026-12-12T11:59:16.664435+00:00"
 }
