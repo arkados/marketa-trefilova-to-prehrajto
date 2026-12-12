@@ -487267,15 +487267,32 @@
       }
     },
     "15158": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35087176",
+          "reason": "Request failed for https://sdilej.cz/35087176/starbeam-novorocni-oslavy-2021-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:09:00.022419+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35087176",
         "display_name": "StarBeam: Beaming in the New Year 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:08:51.423158+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35087176",
+        "requested_at": "2026-12-12T11:09:00.022399+00:00"
       }
     },
     "22244": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34866226",
+        "display_name": "Dva muži hlásí příchod 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:08:59.099540+00:00"
+      }
     },
     "13920": {
       "attempts": []
@@ -489418,5 +489435,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:08:51.969354+00:00"
+  "updated_at": "2026-12-12T11:09:00.022426+00:00"
 }
