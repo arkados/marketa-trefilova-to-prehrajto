@@ -440341,6 +440341,12 @@
         "size_bytes": 2078023989,
         "prepared_at": "2026-12-02T17:27:44.876808+00:00",
         "relay_source_id": "34850706"
+      },
+      "claim": {
+        "worker_id": "16fc26d4447c4fd1b790f3be31991183-shard-0",
+        "claimed_at": "2026-12-12T12:06:44.861678+00:00",
+        "lease_expires_at": "2026-12-12T18:06:44.861678+00:00",
+        "run_id": "48947412774"
       }
     },
     "30333": {
@@ -489410,17 +489416,23 @@
       }
     },
     "16077": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31835050",
+          "reason": "Request failed for https://sdilej.cz/31835050/carodej.kajtek.web.dl.cz.2023.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:06:45.339947+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31835050",
         "display_name": "Kajtek czarodziej 1080p CZ Dabing",
         "planned_at": "2026-12-12T12:06:39.012316+00:00"
       },
-      "claim": {
-        "worker_id": "a35c00a55d8e4fa586929be0ee6ab265-shard-0",
-        "claimed_at": "2026-12-12T12:06:40.722281+00:00",
-        "lease_expires_at": "2026-12-12T18:06:40.722281+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "31835050",
+        "requested_at": "2026-12-12T12:06:45.339933+00:00"
       }
     },
     "15477": {
@@ -491248,5 +491260,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:06:40.722309+00:00"
+  "updated_at": "2026-12-12T12:06:45.339953+00:00"
 }
