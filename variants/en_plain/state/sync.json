@@ -166548,12 +166548,24 @@
       }
     },
     "29514": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34785898",
+          "reason": "Request failed for https://sdilej.cz/34785898/variacie-slavy-1991-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:32:21.019454+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34785898",
         "display_name": "Variácie slávy (1991).mp4",
         "planned_at": "2026-12-12T09:32:17.418009+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34785898",
+        "requested_at": "2026-12-12T09:32:21.019435+00:00"
       }
     },
     "31530": {
@@ -167773,5 +167785,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:32:17.418024+00:00"
+  "updated_at": "2026-12-12T09:32:21.019462+00:00"
 }
