@@ -168732,12 +168732,24 @@
       }
     },
     "24083": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34705338",
+          "reason": "Request failed for https://sdilej.cz/34705338/mammamia-1998-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:16:20.517580+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34705338",
         "display_name": "Mammamia (1998) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:16:17.259347+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34705338",
+        "requested_at": "2026-12-12T10:16:20.517560+00:00"
       }
     },
     "31849": {
@@ -169645,5 +169657,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:16:17.259360+00:00"
+  "updated_at": "2026-12-12T10:16:20.517591+00:00"
 }
