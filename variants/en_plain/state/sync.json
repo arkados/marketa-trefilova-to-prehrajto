@@ -167052,18 +167052,24 @@
       }
     },
     "17070": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639298",
+          "reason": "Request failed for https://sdilej.cz/34639298/bao-feng-zhou-yu-1961-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:43:12.850099+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639298",
         "display_name": "Bao feng zhou yu (1961) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:43:06.633070+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "4de25f06d8624939b19026c23923414c-shard-0",
-        "claimed_at": "2026-12-12T09:43:11.121174+00:00",
-        "lease_expires_at": "2026-12-12T15:43:11.121174+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34639298",
+        "requested_at": "2026-12-12T09:43:12.850084+00:00"
       }
     },
     "29149": {
@@ -168217,5 +168223,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:43:11.121215+00:00"
+  "updated_at": "2026-12-12T09:43:12.850111+00:00"
 }
