@@ -172050,12 +172050,24 @@
       }
     },
     "15038": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757873",
+          "reason": "Request failed for https://sdilej.cz/34757873/slepy-geronimo-a-jeho-brat-1993-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:14:14.299600+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757873",
         "display_name": "Slepý Geronimo a jeho brat (1993) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:14:09.031016+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757873",
+        "requested_at": "2026-12-12T11:14:14.299581+00:00"
       }
     },
     "17672": {
@@ -172495,5 +172507,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:14:09.031031+00:00"
+  "updated_at": "2026-12-12T11:14:14.299608+00:00"
 }
