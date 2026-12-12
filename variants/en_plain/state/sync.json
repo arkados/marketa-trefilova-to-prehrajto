@@ -166779,18 +166779,24 @@
       }
     },
     "16185": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639291",
+          "reason": "Request failed for https://sdilej.cz/34639291/druha-laska-1977-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:37:09.676708+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639291",
         "display_name": "Druhá láska (1977) CZ.mp4",
         "planned_at": "2026-12-12T09:37:00.788017+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "646e876db5ba47b2b2cd0500ba67e3a6-shard-0",
-        "claimed_at": "2026-12-12T09:37:05.245576+00:00",
-        "lease_expires_at": "2026-12-12T15:37:05.245576+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34639291",
+        "requested_at": "2026-12-12T09:37:09.676692+00:00"
       }
     },
     "16999": {
@@ -167983,5 +167989,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:37:05.245603+00:00"
+  "updated_at": "2026-12-12T09:37:09.676714+00:00"
 }
