@@ -175053,12 +175053,24 @@
       }
     },
     "33574": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716575",
+          "reason": "Request failed for https://sdilej.cz/34716575/faust-the-necromancer-2020-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:32:42.421835+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716575",
         "display_name": "Faust the Necromancer (2020) CZ Dabing.mp4",
         "planned_at": "2026-12-12T13:32:36.130807+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716575",
+        "requested_at": "2026-12-12T13:32:42.421815+00:00"
       }
     },
     "27969": {
@@ -175081,5 +175093,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:32:36.130823+00:00"
+  "updated_at": "2026-12-12T13:32:42.421843+00:00"
 }
