@@ -163797,18 +163797,24 @@
       }
     },
     "26753075": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35655209",
+          "reason": "Request failed for https://sdilej.cz/35655209/zralok-v-hlave.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:24:01.756164+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35655209",
         "display_name": "Žralok v hlavě.avi",
         "planned_at": "2026-12-12T09:23:55.793840+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "2ca251777109479792b2956aaf2b66ad-shard-0",
-        "claimed_at": "2026-12-12T09:23:59.763494+00:00",
-        "lease_expires_at": "2026-12-12T15:23:59.763494+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "35655209",
+        "requested_at": "2026-12-12T09:24:01.756148+00:00"
       }
     },
     "31000571": {
@@ -167425,5 +167431,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:59.961838+00:00"
+  "updated_at": "2026-12-12T09:24:01.756170+00:00"
 }
