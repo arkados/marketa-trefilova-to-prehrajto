@@ -170769,12 +170769,24 @@
       }
     },
     "14645": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758069",
+          "reason": "Request failed for https://sdilej.cz/34758069/krasna-neznama-1976-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:50:22.107927+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758069",
         "display_name": "Krásna neznáma (1976) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:50:19.140297+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758069",
+        "requested_at": "2026-12-12T10:50:22.107907+00:00"
       }
     },
     "33821": {
@@ -171391,5 +171403,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:50:19.140311+00:00"
+  "updated_at": "2026-12-12T10:50:22.107936+00:00"
 }
