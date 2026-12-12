@@ -172638,12 +172638,24 @@
       }
     },
     "15979": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639154",
+          "reason": "Request failed for https://sdilej.cz/34639154/miesto-pre-dvoch-osamelych-cyklistov-1983-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:27:00.648539+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639154",
         "display_name": "Miesto pre dvoch osamelých cyklistov (1983) CZ.mp4",
-        "planned_at": "2026-12-12T11:26:53.196452+00:00",
+        "planned_at": "2026-12-12T11:26:59.724682+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34639154",
+        "requested_at": "2026-12-12T11:27:00.648524+00:00"
       }
     },
     "33979": {
@@ -172651,7 +172663,7 @@
       "last_plan": {
         "source_id": "34908661",
         "display_name": "To ta monarchia (2020) SK.mp4",
-        "planned_at": "2026-12-12T11:26:41.667253+00:00",
+        "planned_at": "2026-12-12T11:26:59.878510+00:00",
         "preserve_source_name": true
       }
     },
@@ -173017,5 +173029,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:26:53.196466+00:00"
+  "updated_at": "2026-12-12T11:27:00.648545+00:00"
 }
