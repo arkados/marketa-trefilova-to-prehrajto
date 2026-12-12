@@ -483566,11 +483566,23 @@
       }
     },
     "4886": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34659477",
+          "reason": "Request failed for https://sdilej.cz/34659477/hello-welcome-2024-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:21:55.367250+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34659477",
         "display_name": "Hello, Welcome 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:21:48.717667+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34659477",
+        "requested_at": "2026-12-12T10:21:55.367230+00:00"
       }
     },
     "12811": {
@@ -486284,5 +486296,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:21:48.717683+00:00"
+  "updated_at": "2026-12-12T10:21:55.367259+00:00"
 }
