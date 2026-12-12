@@ -479646,15 +479646,32 @@
       }
     },
     "16493": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35066482",
+          "reason": "Request failed for https://sdilej.cz/35066482/pan-pickwick.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:39:50.864561+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35066482",
         "display_name": "Pan Pickwick SD CZ Dabing",
         "planned_at": "2026-12-12T09:39:41.547064+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35066482",
+        "requested_at": "2026-12-12T09:39:50.864542+00:00"
       }
     },
     "36780": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34783776",
+        "display_name": "O zlé a dobré vodě 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:39:50.286244+00:00"
+      }
     },
     "17562": {
       "attempts": []
@@ -482958,5 +482975,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:39:41.547080+00:00"
+  "updated_at": "2026-12-12T09:39:50.864569+00:00"
 }
