@@ -33257,13 +33257,6 @@
           "source_id": "21165095",
           "target_video_id": "30722559",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:50:57.504652+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "21165095",
-          "target_video_id": "30722559",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:48:35.967143+00:00"
         },
         {
@@ -33272,12 +33265,20 @@
           "target_video_id": "30722559",
           "permanent": false,
           "attempted_at": "2026-12-11T11:55:47.834847+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "21165095",
+          "target_video_id": "30722559",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T12:42:48.536595+00:00"
         }
       ],
       "last_plan": {
         "source_id": "21165095",
         "display_name": "Rudy 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:40:52.504524+00:00"
+        "planned_at": "2026-12-12T12:41:33.209684+00:00"
       },
       "previous_target_id": "30722559",
       "prepared": {
@@ -489884,7 +489885,12 @@
       }
     },
     "7796": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32183010",
+        "display_name": "Nikdy nehovor nikdy 1080p CZ Dabing",
+        "planned_at": "2026-12-12T12:41:33.927323+00:00"
+      }
     },
     "15336": {
       "attempts": []
@@ -491646,5 +491652,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:41:25.733383+00:00"
+  "updated_at": "2026-12-12T12:42:48.536614+00:00"
 }
