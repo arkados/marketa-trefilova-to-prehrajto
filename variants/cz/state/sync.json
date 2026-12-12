@@ -8044,13 +8044,6 @@
           "source_id": "26239565",
           "target_video_id": "30627346",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:02:54.394798+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "26239565",
-          "target_video_id": "30627346",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:59:35.590629+00:00"
         },
         {
@@ -8059,6 +8052,13 @@
           "target_video_id": "30627346",
           "permanent": false,
           "attempted_at": "2026-12-11T12:05:38.228787+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "26239565",
+          "target_video_id": "30627346",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:21:42.256414+00:00"
         }
       ],
       "last_plan": {
@@ -8072,12 +8072,6 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-10-30T05:46:31.101985+00:00",
         "relay_source_id": "26239565"
-      },
-      "claim": {
-        "worker_id": "47b54aebbbf3400b990ceedbcaee9d51-shard-0",
-        "claimed_at": "2026-12-12T13:21:34.331151+00:00",
-        "lease_expires_at": "2026-12-12T19:21:34.331151+00:00",
-        "run_id": "48972545162"
       }
     },
     "327": {
@@ -153336,7 +153330,7 @@
       "last_plan": {
         "source_id": "34694137",
         "display_name": "Zitterinchen 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:05:33.310579+00:00"
+        "planned_at": "2026-12-12T13:21:40.073966+00:00"
       },
       "previous_target_id": "30987944",
       "prepared": {
@@ -490673,15 +490667,32 @@
       }
     },
     "16316": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32416388",
+          "reason": "Request failed for https://sdilej.cz/32416388/the.christmas.brew.web-dl.cz.2024.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:21:43.084044+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32416388",
         "display_name": "The Christmas Brew 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:21:29.610308+00:00"
+        "planned_at": "2026-12-12T13:21:40.536312+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32416388",
+        "requested_at": "2026-12-12T13:21:43.084024+00:00"
       }
     },
     "31644": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31637241",
+        "display_name": "Sisterhood of Secrets SD CZ Dabing",
+        "planned_at": "2026-12-12T13:21:40.970553+00:00"
+      }
     },
     "25347": {
       "attempts": []
@@ -492335,5 +492346,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:21:34.331176+00:00"
+  "updated_at": "2026-12-12T13:21:43.084051+00:00"
 }
