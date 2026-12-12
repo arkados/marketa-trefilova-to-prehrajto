@@ -123536,7 +123536,7 @@
       "last_plan": {
         "source_id": "30216352",
         "display_name": "Zmluva s diablom 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:47:48.343365+00:00"
+        "planned_at": "2026-12-12T11:47:58.797045+00:00"
       },
       "previous_target_id": "30983708",
       "prepared": {
@@ -393104,13 +393104,6 @@
           "source_id": "12001078",
           "target_video_id": "31566869",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:32:21.356337+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "12001078",
-          "target_video_id": "31566869",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:30:42.102560+00:00"
         },
         {
@@ -393119,6 +393112,13 @@
           "target_video_id": "31566869",
           "permanent": false,
           "attempted_at": "2026-12-11T11:39:10.934433+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "12001078",
+          "target_video_id": "31566869",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:47:57.795126+00:00"
         }
       ],
       "last_plan": {
@@ -393132,12 +393132,6 @@
         "size_bytes": 1573304320,
         "prepared_at": "2026-11-30T07:40:45.738199+00:00",
         "relay_source_id": "12001078"
-      },
-      "claim": {
-        "worker_id": "9f0630cdaaa74298bac655845244586d-shard-0",
-        "claimed_at": "2026-12-12T11:47:46.106942+00:00",
-        "lease_expires_at": "2026-12-12T17:47:46.106942+00:00",
-        "run_id": "48947412774"
       }
     },
     "13121": {
@@ -488813,11 +488807,23 @@
       }
     },
     "15021": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26553367",
+          "reason": "Request failed for https://sdilej.cz/26553367/corka-the-fence-2022-hd-5.1-cz-dabing.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:47:59.235769+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26553367",
         "display_name": "The Fence 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:47:48.861632+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "26553367",
+        "requested_at": "2026-12-12T11:47:59.235751+00:00"
       }
     },
     "14519": {
@@ -490738,5 +490744,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:47:48.861649+00:00"
+  "updated_at": "2026-12-12T11:47:59.235776+00:00"
 }
