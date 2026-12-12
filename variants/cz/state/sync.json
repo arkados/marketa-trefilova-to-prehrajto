@@ -481703,11 +481703,23 @@
       }
     },
     "24294": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34705637",
+          "reason": "Request failed for https://sdilej.cz/34705637/nerikej-mi-majore-1981-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:01:49.053519+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34705637",
         "display_name": "Don't Call Me Major SD CZ Dabing",
         "planned_at": "2026-12-12T10:01:42.001807+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34705637",
+        "requested_at": "2026-12-12T10:01:49.053503+00:00"
       }
     },
     "30374": {
@@ -481716,6 +481728,12 @@
         "source_id": "34713472",
         "display_name": "The Bride with the Most Beautiful Eyes 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:01:42.568413+00:00"
+      },
+      "claim": {
+        "worker_id": "0bb398fc554d42f99c55fb36d64c1d86-shard-0",
+        "claimed_at": "2026-12-12T10:01:48.631235+00:00",
+        "lease_expires_at": "2026-12-12T16:01:48.631235+00:00",
+        "run_id": "48947412774"
       }
     },
     "10937": {
@@ -484708,5 +484726,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:01:42.568430+00:00"
+  "updated_at": "2026-12-12T10:01:49.053525+00:00"
 }
