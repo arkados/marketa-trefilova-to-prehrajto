@@ -171924,18 +171924,24 @@
       }
     },
     "11430": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34673870",
+          "reason": "Request failed for https://sdilej.cz/34673870/fandy-o-fandy-1983-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:11:43.598725+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34673870",
         "display_name": "Fandy ó Fandy (1983) CZ Dabing.mp4",
         "planned_at": "2026-12-12T11:11:35.932467+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "5137a6473872488a9862406ed98c0e5e-shard-0",
-        "claimed_at": "2026-12-12T11:11:40.889665+00:00",
-        "lease_expires_at": "2026-12-12T17:11:40.889665+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34673870",
+        "requested_at": "2026-12-12T11:11:43.598707+00:00"
       }
     },
     "14640": {
@@ -172387,5 +172393,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:11:41.788701+00:00"
+  "updated_at": "2026-12-12T11:11:43.598732+00:00"
 }
