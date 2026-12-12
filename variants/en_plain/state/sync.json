@@ -170685,12 +170685,24 @@
       }
     },
     "33338": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716419",
+          "reason": "Request failed for https://sdilej.cz/34716419/barbara-wood-kletba-rodu-pembertonu-2004-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:49:07.169483+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716419",
         "display_name": "Barbara Wood: Kletba rodu Pembertonů (2004) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:49:02.661987+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716419",
+        "requested_at": "2026-12-12T10:49:07.169467+00:00"
       }
     },
     "31556": {
@@ -171325,5 +171337,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:49:02.806522+00:00"
+  "updated_at": "2026-12-12T10:49:07.169489+00:00"
 }
