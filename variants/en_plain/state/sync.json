@@ -170937,12 +170937,24 @@
       }
     },
     "15437": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772351",
+          "reason": "Request failed for https://sdilej.cz/34772351/ein-sommer-am-gardasee-2022-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:54:06.127657+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772351",
         "display_name": "Ein Sommer am Gardasee (2022).mp4",
         "planned_at": "2026-12-12T10:54:01.546268+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772351",
+        "requested_at": "2026-12-12T10:54:06.127639+00:00"
       }
     },
     "14881": {
@@ -171541,5 +171553,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:54:01.691219+00:00"
+  "updated_at": "2026-12-12T10:54:06.127663+00:00"
 }
