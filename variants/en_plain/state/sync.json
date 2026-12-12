@@ -172827,12 +172827,24 @@
       }
     },
     "13011": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757889",
+          "reason": "Request failed for https://sdilej.cz/34757889/europa-moja-laska-1992-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:35:02.826329+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757889",
         "display_name": "Európa, moja láska (1992) SK Dabing.mp4",
-        "planned_at": "2026-12-12T11:34:45.628659+00:00",
+        "planned_at": "2026-12-12T11:35:01.634765+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757889",
+        "requested_at": "2026-12-12T11:35:02.826312+00:00"
       }
     },
     "14241": {
@@ -172840,7 +172852,7 @@
       "last_plan": {
         "source_id": "34757975",
         "display_name": "Dve duše (1982) SK Dabing.mp4",
-        "planned_at": "2026-12-12T11:34:14.146706+00:00",
+        "planned_at": "2026-12-12T11:35:01.808297+00:00",
         "preserve_source_name": true
       }
     },
@@ -173167,5 +173179,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:34:45.628675+00:00"
+  "updated_at": "2026-12-12T11:35:02.826334+00:00"
 }
