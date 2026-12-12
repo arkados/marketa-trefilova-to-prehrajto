@@ -174990,16 +174990,34 @@
       }
     },
     "26355": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756653",
+          "reason": "Request failed for https://sdilej.cz/34756653/kapitanka-meho-srdce-2019-sk-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:30:03.070188+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756653",
         "display_name": "Kapitánka mého srdce (2019) SK Dabing.mp4",
-        "planned_at": "2026-12-12T13:29:50.558775+00:00",
+        "planned_at": "2026-12-12T13:30:01.347418+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34756653",
+        "requested_at": "2026-12-12T13:30:03.070170+00:00"
       }
     },
     "36745": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34774617",
+        "display_name": "Legion of Brothers (2017).mp4",
+        "planned_at": "2026-12-12T13:30:01.855208+00:00",
+        "preserve_source_name": true
+      }
     },
     "35788": {
       "attempts": []
@@ -175027,5 +175045,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:29:52.012141+00:00"
+  "updated_at": "2026-12-12T13:30:03.070194+00:00"
 }
