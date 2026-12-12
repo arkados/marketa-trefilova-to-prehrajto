@@ -170748,12 +170748,24 @@
       }
     },
     "15875": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772089",
+          "reason": "Request failed for https://sdilej.cz/34772089/la-vengeance-sans-visage-2023-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:49:47.173768+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772089",
         "display_name": "La vengeance sans visage (2023).mp4",
         "planned_at": "2026-12-12T10:49:39.795399+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772089",
+        "requested_at": "2026-12-12T10:49:47.173749+00:00"
       }
     },
     "14645": {
@@ -171373,5 +171385,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:49:39.795413+00:00"
+  "updated_at": "2026-12-12T10:49:47.173776+00:00"
 }
