@@ -485704,11 +485704,23 @@
       }
     },
     "32664": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715658",
+          "reason": "Request failed for https://sdilej.cz/34715658/o-moravske-zemi-1978-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:49:55.564009+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715658",
         "display_name": "O moravské zemi SD CZ Dabing",
         "planned_at": "2026-12-12T10:49:46.213123+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34715658",
+        "requested_at": "2026-12-12T10:49:55.563991+00:00"
       }
     },
     "9640": {
@@ -485716,7 +485728,7 @@
       "last_plan": {
         "source_id": "34174005",
         "display_name": "Smolu nosíš ty, láska 1080p CZ Dabing",
-        "planned_at": "2026-12-12T10:49:29.165570+00:00"
+        "planned_at": "2026-12-12T10:49:54.913792+00:00"
       }
     },
     "14770": {
@@ -488097,5 +488109,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:49:46.213139+00:00"
+  "updated_at": "2026-12-12T10:49:55.564014+00:00"
 }
