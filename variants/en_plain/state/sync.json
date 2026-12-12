@@ -166632,12 +166632,24 @@
       }
     },
     "13076": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758033",
+          "reason": "Request failed for https://sdilej.cz/34758033/smoliari-1978-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:33:57.373134+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758033",
         "display_name": "Smoliari (1978) SK Dabing.mp4",
         "planned_at": "2026-12-12T09:33:52.735532+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758033",
+        "requested_at": "2026-12-12T09:33:57.373118+00:00"
       }
     },
     "12986": {
@@ -167851,5 +167863,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:33:52.877757+00:00"
+  "updated_at": "2026-12-12T09:33:57.373140+00:00"
 }
