@@ -483752,11 +483752,23 @@
       }
     },
     "24196": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33077794",
+          "reason": "Request failed for https://sdilej.cz/33077794/usmevava-zem-1952-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:23:51.362562+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33077794",
         "display_name": "Usměvavá zem SD CZ Dabing",
         "planned_at": "2026-12-12T10:23:45.112338+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33077794",
+        "requested_at": "2026-12-12T10:23:51.362540+00:00"
       }
     },
     "34997": {
@@ -486443,5 +486455,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:23:45.112352+00:00"
+  "updated_at": "2026-12-12T10:23:51.362570+00:00"
 }
