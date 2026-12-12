@@ -486667,11 +486667,23 @@
       }
     },
     "15580": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23694526",
+          "reason": "Request failed for https://sdilej.cz/23694526/ruce-v-zaruce-cz-1080p-2022-malasorte.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:01:56.476526+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23694526",
         "display_name": "Ruce v záruce 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:01:50.001419+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "23694526",
+        "requested_at": "2026-12-12T11:01:56.476511+00:00"
       }
     },
     "30526": {
@@ -488908,5 +488920,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:01:50.001437+00:00"
+  "updated_at": "2026-12-12T11:01:56.476531+00:00"
 }
