@@ -171357,12 +171357,24 @@
       }
     },
     "26867": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34780836",
+          "reason": "Request failed for https://sdilej.cz/34780836/tajemstvi-sexappealu-2009-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:01:08.949562+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34780836",
         "display_name": "Tajemství sexappealu (2009).mp4",
         "planned_at": "2026-12-12T11:01:05.715829+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34780836",
+        "requested_at": "2026-12-12T11:01:08.949543+00:00"
       }
     },
     "15548": {
@@ -171895,5 +171907,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:01:05.715844+00:00"
+  "updated_at": "2026-12-12T11:01:08.949570+00:00"
 }
