@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "ac63d170dc10410b83b9aa3ed5a5edbb-shard-0",
+        "claimed_at": "2026-12-12T10:31:38.165963+00:00",
+        "lease_expires_at": "2026-12-12T16:31:38.165963+00:00",
+        "run_id": "48947412774"
       }
     },
     "29922": {
@@ -484369,11 +484375,23 @@
       }
     },
     "27678": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34710229",
+          "reason": "Request failed for https://sdilej.cz/34710229/laska-az-za-hrob-2011-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:31:39.942847+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34710229",
         "display_name": "Baryllis Baked Beans SD CZ Dabing",
         "planned_at": "2026-12-12T10:31:32.889491+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34710229",
+        "requested_at": "2026-12-12T10:31:39.942830+00:00"
       }
     },
     "24293": {
@@ -484381,7 +484399,7 @@
       "last_plan": {
         "source_id": "30245292",
         "display_name": "Maturita za školou SD CZ Dabing",
-        "planned_at": "2026-12-12T10:31:33.392850+00:00"
+        "planned_at": "2026-12-12T10:31:39.392128+00:00"
       }
     },
     "11790": {
@@ -486969,5 +486987,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:31:33.392867+00:00"
+  "updated_at": "2026-12-12T10:31:39.942853+00:00"
 }
