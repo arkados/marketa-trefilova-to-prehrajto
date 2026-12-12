@@ -168018,18 +168018,24 @@
       }
     },
     "11390": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786934",
+          "reason": "Request failed for https://sdilej.cz/34786934/kosenie-jastrabej-luky-1982-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:05:20.247307+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786934",
         "display_name": "Kosenie Jastrabej lúky (1982).mp4",
         "planned_at": "2026-12-12T10:05:14.376391+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "a5fe65eaac3549c49d5cf939186dc949-shard-0",
-        "claimed_at": "2026-12-12T10:05:15.586945+00:00",
-        "lease_expires_at": "2026-12-12T16:05:15.586945+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786934",
+        "requested_at": "2026-12-12T10:05:20.247291+00:00"
       }
     },
     "17592": {
@@ -169045,5 +169051,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:05:15.586969+00:00"
+  "updated_at": "2026-12-12T10:05:20.247313+00:00"
 }
