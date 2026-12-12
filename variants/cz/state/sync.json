@@ -480529,15 +480529,32 @@
       }
     },
     "12665": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24586851",
+          "reason": "Request failed for https://sdilej.cz/24586851/nevideli-jste-bobika-1944-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:49:44.683332+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24586851",
         "display_name": "Neviděli jste Bobíka? SD CZ Dabing",
         "planned_at": "2026-12-12T09:49:35.405589+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "24586851",
+        "requested_at": "2026-12-12T09:49:44.683316+00:00"
       }
     },
     "24130": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "26750388",
+        "display_name": "Její lékař SD CZ Dabing",
+        "planned_at": "2026-12-12T09:49:44.074818+00:00"
+      }
     },
     "33329": {
       "attempts": []
@@ -483706,5 +483723,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:49:35.405605+00:00"
+  "updated_at": "2026-12-12T09:49:44.683338+00:00"
 }
