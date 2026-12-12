@@ -174570,12 +174570,24 @@
       }
     },
     "31244": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756438",
+          "reason": "Request failed for https://sdilej.cz/34756438/oblak-v-podkrovi-2022-sk-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:13:15.447520+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756438",
         "display_name": "Oblak v podkroví (2022) SK Dabing.mp4",
         "planned_at": "2026-12-12T13:13:10.798945+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34756438",
+        "requested_at": "2026-12-12T13:13:15.447499+00:00"
       }
     },
     "14031": {
@@ -174673,5 +174685,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:13:10.798961+00:00"
+  "updated_at": "2026-12-12T13:13:15.447527+00:00"
 }
