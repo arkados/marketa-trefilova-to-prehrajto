@@ -162779,7 +162779,7 @@
       "last_plan": {
         "source_id": "25586180",
         "display_name": "Deadly Deed: A Fixer Upper Mystery 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:11:40.476637+00:00"
+        "planned_at": "2026-12-12T13:31:33.671945+00:00"
       },
       "previous_target_id": "31733548",
       "prepared": {
@@ -162787,6 +162787,12 @@
         "size_bytes": 1766378654,
         "prepared_at": "2026-12-05T00:41:00.787338+00:00",
         "relay_source_id": "25586180"
+      },
+      "claim": {
+        "worker_id": "cde0275adcb54aaba7433bb6c09e2dd2-shard-0",
+        "claimed_at": "2026-12-12T13:31:37.018872+00:00",
+        "lease_expires_at": "2026-12-12T19:31:37.018872+00:00",
+        "run_id": "48972545162"
       }
     },
     "25328": {
@@ -491085,15 +491091,32 @@
       }
     },
     "25346": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34828608",
+          "reason": "Request failed for https://sdilej.cz/34828608/maly-bobes-ve-meste-1962-cz-barevny.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:31:37.551298+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34828608",
         "display_name": "Malý Bobeš ve městě 720p CZ Dabing",
-        "planned_at": "2026-12-12T13:31:25.668087+00:00"
+        "planned_at": "2026-12-12T13:31:34.190586+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34828608",
+        "requested_at": "2026-12-12T13:31:37.551273+00:00"
       }
     },
     "31280": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33886788",
+        "display_name": "The Baby 1080p CZ Dabing",
+        "planned_at": "2026-12-12T13:31:34.867198+00:00"
+      }
     },
     "14738": {
       "attempts": []
@@ -492675,5 +492698,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:31:28.104131+00:00"
+  "updated_at": "2026-12-12T13:31:37.551304+00:00"
 }
