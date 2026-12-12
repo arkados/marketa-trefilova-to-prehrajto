@@ -167934,18 +167934,24 @@
       }
     },
     "14130": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786910",
+          "reason": "Request failed for https://sdilej.cz/34786910/samej-mi-je-smutno-1983-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:02:02.908734+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786910",
         "display_name": "Samej mi je smutno (1983).mp4",
         "planned_at": "2026-12-12T10:01:57.184520+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "9bdaf8ced6244144a74c2d174c77c713-shard-0",
-        "claimed_at": "2026-12-12T10:02:01.094038+00:00",
-        "lease_expires_at": "2026-12-12T16:02:01.094038+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786910",
+        "requested_at": "2026-12-12T10:02:02.908716+00:00"
       }
     },
     "16775": {
@@ -168973,5 +168979,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:02:01.094066+00:00"
+  "updated_at": "2026-12-12T10:02:02.908740+00:00"
 }
