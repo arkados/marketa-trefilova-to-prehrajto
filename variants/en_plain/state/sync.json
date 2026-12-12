@@ -169635,12 +169635,24 @@
       }
     },
     "16576": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757958",
+          "reason": "Request failed for https://sdilej.cz/34757958/sasa-1983-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:35:44.428796+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757958",
         "display_name": "Saša (1983) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:35:39.968503+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757958",
+        "requested_at": "2026-12-12T10:35:44.428780+00:00"
       }
     },
     "28409": {
@@ -170425,5 +170437,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:35:40.112628+00:00"
+  "updated_at": "2026-12-12T10:35:44.428802+00:00"
 }
