@@ -9521,7 +9521,7 @@
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-12T02:48:45.510625+00:00"
+        "planned_at": "2026-12-12T02:58:33.075603+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "d5d75f4cbf0842a0b7eafa4c701f17c5-shard-0",
+        "claimed_at": "2026-12-12T02:58:34.233331+00:00",
+        "lease_expires_at": "2026-12-12T08:58:34.233331+00:00",
+        "run_id": "48901394159"
       }
     },
     "29922": {
@@ -476461,7 +476467,13 @@
         "target_video_id": "32005319",
         "size_bytes": 968942140,
         "prepared_at": "2026-12-12T02:57:38.692504+00:00",
-        "relay_source_id": "28589011"
+        "relay_source_id": "28589011",
+        "transfer_receipt": {
+          "target_video_id": "32005319",
+          "size_bytes": 968942140,
+          "source_bytes_read": 968942140,
+          "http_status": 201
+        }
       }
     },
     "31130": {
@@ -476486,7 +476498,12 @@
       }
     },
     "32642": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28179772",
+        "display_name": "Podezřelé okolnosti SD CZ Dabing",
+        "planned_at": "2026-12-12T02:58:33.592591+00:00"
+      }
     },
     "36952": {
       "attempts": []
@@ -480195,5 +480212,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T02:58:10.121255+00:00"
+  "updated_at": "2026-12-12T02:58:51.682458+00:00"
 }
