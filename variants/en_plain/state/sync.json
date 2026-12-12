@@ -172575,16 +172575,34 @@
       }
     },
     "28393": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34780266",
+          "reason": "Request failed for https://sdilej.cz/34780266/rekvalifikace-2011-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:23:59.590312+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34780266",
         "display_name": "Rekvalifikace (2011).mp4",
-        "planned_at": "2026-12-12T11:23:51.901711+00:00",
+        "planned_at": "2026-12-12T11:23:58.395897+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34780266",
+        "requested_at": "2026-12-12T11:23:59.590296+00:00"
       }
     },
     "14270": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34758057",
+        "display_name": "Hlas toho tretieho (1977) SK Dabing.mp4",
+        "planned_at": "2026-12-12T11:23:58.557126+00:00",
+        "preserve_source_name": true
+      }
     },
     "31075": {
       "attempts": []
@@ -172939,5 +172957,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:23:51.901725+00:00"
+  "updated_at": "2026-12-12T11:23:59.590317+00:00"
 }
