@@ -154443,13 +154443,6 @@
           "source_id": "27926652",
           "target_video_id": "31733475",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:09:46.922453+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "27926652",
-          "target_video_id": "31733475",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:06:28.098279+00:00"
         },
         {
@@ -154458,6 +154451,13 @@
           "target_video_id": "31733475",
           "permanent": false,
           "attempted_at": "2026-12-11T12:11:24.641656+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "27926652",
+          "target_video_id": "31733475",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:31:27.659941+00:00"
         }
       ],
       "last_plan": {
@@ -154471,12 +154471,6 @@
         "size_bytes": 2113212923,
         "prepared_at": "2026-12-05T00:37:45.607169+00:00",
         "relay_source_id": "27926652"
-      },
-      "claim": {
-        "worker_id": "772a1b9d50cc4f37b43647901fd006fe-shard-0",
-        "claimed_at": "2026-12-12T13:31:18.682759+00:00",
-        "lease_expires_at": "2026-12-12T19:31:18.682759+00:00",
-        "run_id": "48972545162"
       }
     },
     "12652": {
@@ -186044,7 +186038,7 @@
       "last_plan": {
         "source_id": "35185503",
         "display_name": "Land 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:11:29.642912+00:00"
+        "planned_at": "2026-12-12T13:31:24.730303+00:00"
       },
       "previous_target_id": "31130365",
       "prepared": {
@@ -186052,6 +186046,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-17T21:59:34.850913+00:00",
         "relay_source_id": "35185503"
+      },
+      "claim": {
+        "worker_id": "719a862cea6f4459b91222f503741297-shard-0",
+        "claimed_at": "2026-12-12T13:31:26.920742+00:00",
+        "lease_expires_at": "2026-12-12T19:31:26.920742+00:00",
+        "run_id": "48972545162"
       }
     },
     "15275": {
@@ -491065,15 +491065,32 @@
       }
     },
     "31452": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34721697",
+          "reason": "Request failed for https://sdilej.cz/34721697/laska-z-nebes-anges-cie-2025-1080p-h264-ac3-cz-komedie.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:31:28.104124+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34721697",
         "display_name": "Angels & Co. 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:31:13.697847+00:00"
+        "planned_at": "2026-12-12T13:31:25.197450+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34721697",
+        "requested_at": "2026-12-12T13:31:28.104103+00:00"
       }
     },
     "25346": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34828608",
+        "display_name": "Malý Bobeš ve městě 720p CZ Dabing",
+        "planned_at": "2026-12-12T13:31:25.668087+00:00"
+      }
     },
     "31280": {
       "attempts": []
@@ -492658,5 +492675,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:31:18.682783+00:00"
+  "updated_at": "2026-12-12T13:31:28.104131+00:00"
 }
