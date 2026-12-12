@@ -171462,12 +171462,24 @@
       }
     },
     "15386": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758070",
+          "reason": "Request failed for https://sdilej.cz/34758070/styria-grobiani-1976-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:03:24.356451+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758070",
         "display_name": "Štyria grobiani (1976) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:03:19.198294+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758070",
+        "requested_at": "2026-12-12T11:03:24.356437+00:00"
       }
     },
     "22644": {
@@ -171991,5 +172003,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:03:19.348517+00:00"
+  "updated_at": "2026-12-12T11:03:24.356456+00:00"
 }
