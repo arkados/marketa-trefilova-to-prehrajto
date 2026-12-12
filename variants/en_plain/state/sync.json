@@ -171504,18 +171504,24 @@
       }
     },
     "12936": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787147",
+          "reason": "Request failed for https://sdilej.cz/34787147/diskjockey-1980-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:04:15.565942+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787147",
         "display_name": "Diskjockey (1980).mp4",
         "planned_at": "2026-12-12T11:04:09.711765+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "cc0423b35c1d426db3d1c33f2e579cbc-shard-0",
-        "claimed_at": "2026-12-12T11:04:13.688880+00:00",
-        "lease_expires_at": "2026-12-12T17:04:13.688880+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787147",
+        "requested_at": "2026-12-12T11:04:15.565924+00:00"
       }
     },
     "17607": {
@@ -172027,5 +172033,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:04:13.688904+00:00"
+  "updated_at": "2026-12-12T11:04:15.565950+00:00"
 }
