@@ -174801,12 +174801,24 @@
       }
     },
     "31036": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34732244",
+          "reason": "Request failed for https://sdilej.cz/34732244/o-cemiterio-das-almas-perdidas-2020-cz-titulky.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:23:39.439635+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34732244",
         "display_name": "O Cemitério das Almas Perdidas (2020) CZ Titulky.mp4",
         "planned_at": "2026-12-12T13:23:34.330705+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34732244",
+        "requested_at": "2026-12-12T13:23:39.439619+00:00"
       }
     },
     "17581": {
@@ -174871,5 +174883,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:23:34.480789+00:00"
+  "updated_at": "2026-12-12T13:23:39.439641+00:00"
 }
