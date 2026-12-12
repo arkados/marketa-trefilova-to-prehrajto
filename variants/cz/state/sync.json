@@ -482349,17 +482349,23 @@
       }
     },
     "33319": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716397",
+          "reason": "Request failed for https://sdilej.cz/34716397/zamek-nekonecno-1984-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:08:04.428381+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716397",
         "display_name": "Zámek „Nekonečno“ SD CZ Dabing",
         "planned_at": "2026-12-12T10:07:55.476364+00:00"
       },
-      "claim": {
-        "worker_id": "208c5cbc218a4c298926dc8f345ec881-shard-0",
-        "claimed_at": "2026-12-12T10:07:56.965103+00:00",
-        "lease_expires_at": "2026-12-12T16:07:56.965103+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34716397",
+        "requested_at": "2026-12-12T10:08:04.428363+00:00"
       }
     },
     "29439": {
@@ -485259,5 +485265,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:07:57.515054+00:00"
+  "updated_at": "2026-12-12T10:08:04.428387+00:00"
 }
