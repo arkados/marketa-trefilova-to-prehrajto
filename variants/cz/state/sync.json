@@ -485301,15 +485301,32 @@
       }
     },
     "13207": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13959338",
+          "reason": "Request failed for https://sdilej.cz/13959338/vrazdy-u-jezera-9.dil-morska-panna.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:43:44.940566+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13959338",
         "display_name": "Mořská panna 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:43:38.626839+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13959338",
+        "requested_at": "2026-12-12T10:43:44.940546+00:00"
       }
     },
     "17156": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34695655",
+        "display_name": "Der Schweinehirt 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:43:44.381157+00:00"
+      }
     },
     "34017": {
       "attempts": []
@@ -487752,5 +487769,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:43:38.626854+00:00"
+  "updated_at": "2026-12-12T10:43:44.940573+00:00"
 }
