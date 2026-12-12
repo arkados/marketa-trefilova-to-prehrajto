@@ -51055,7 +51055,7 @@
       "last_plan": {
         "source_id": "20443534",
         "display_name": "The Proposition (2005) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:47:46.867952+00:00"
+        "planned_at": "2026-12-12T12:03:46.051156+00:00"
       },
       "previous_target_id": "30871258",
       "prepared": {
@@ -51063,6 +51063,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-06T22:18:15.551292+00:00",
         "relay_source_id": "20443534"
+      },
+      "claim": {
+        "worker_id": "3adf8f47663f408293332fb7da01edf2-shard-0",
+        "claimed_at": "2026-12-12T12:03:49.261510+00:00",
+        "lease_expires_at": "2026-12-12T18:03:49.261510+00:00",
+        "run_id": "48947412774"
       }
     },
     "1104": {
@@ -433862,13 +433868,6 @@
           "source_id": "30147455",
           "target_video_id": "31630542",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:42:33.563674+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30147455",
-          "target_video_id": "31630542",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:40:45.559073+00:00"
         },
         {
@@ -433877,6 +433876,13 @@
           "target_video_id": "31630542",
           "permanent": false,
           "attempted_at": "2026-12-11T11:47:43.275681+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30147455",
+          "target_video_id": "31630542",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:03:48.830698+00:00"
         }
       ],
       "last_plan": {
@@ -489310,11 +489316,23 @@
       }
     },
     "10538": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33021931",
+          "reason": "Request failed for https://sdilej.cz/33021931/vanocni-pasmo-zivot-neni-krasny-2024-cz-komedie-hd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:03:49.688231+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33021931",
         "display_name": "Vánoční pásmo Život není krásný 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:03:38.024596+00:00"
+        "planned_at": "2026-12-12T12:03:46.685682+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33021931",
+        "requested_at": "2026-12-12T12:03:49.688214+00:00"
       }
     },
     "31866": {
@@ -489322,7 +489340,7 @@
       "last_plan": {
         "source_id": "34774223",
         "display_name": "Mimi a Líza: Záhada vianočného svetla 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:03:27.414694+00:00"
+        "planned_at": "2026-12-12T12:03:47.157183+00:00"
       }
     },
     "25740": {
@@ -491157,5 +491175,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:03:38.024613+00:00"
+  "updated_at": "2026-12-12T12:03:49.688236+00:00"
 }
