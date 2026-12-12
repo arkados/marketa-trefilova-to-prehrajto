@@ -484289,11 +484289,23 @@
       }
     },
     "16003": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32705790",
+          "reason": "Request failed for https://sdilej.cz/32705790/my.father-s.killer.webrip.cz.2025.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:30:43.474679+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32705790",
         "display_name": "My Father's Killer 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:30:36.871227+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32705790",
+        "requested_at": "2026-12-12T10:30:43.474663+00:00"
       }
     },
     "27897": {
@@ -484302,6 +484314,12 @@
         "source_id": "34710422",
         "display_name": "Emilie Richards - Entscheidung des Herzens 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:30:37.327553+00:00"
+      },
+      "claim": {
+        "worker_id": "92c01328b775419aa8a59cff393e7d58-shard-0",
+        "claimed_at": "2026-12-12T10:30:43.038098+00:00",
+        "lease_expires_at": "2026-12-12T16:30:43.038098+00:00",
+        "run_id": "48947412774"
       }
     },
     "32153": {
@@ -486901,5 +486919,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:30:37.327570+00:00"
+  "updated_at": "2026-12-12T10:30:43.474685+00:00"
 }
