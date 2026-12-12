@@ -486627,15 +486627,32 @@
       }
     },
     "31213": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32219807",
+          "reason": "Request failed for https://sdilej.cz/32219807/sharkdoguv-uzasny-halloween-2021-1080p-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:00:56.595961+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32219807",
         "display_name": "Sharkdog’s Fintastic Halloween 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:00:50.148524+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32219807",
+        "requested_at": "2026-12-12T11:00:56.595942+00:00"
       }
     },
     "32783": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34715817",
+        "display_name": "Jägerblut SD CZ Dabing",
+        "planned_at": "2026-12-12T11:00:55.665976+00:00"
+      }
     },
     "15580": {
       "attempts": []
@@ -488874,5 +488891,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:00:50.148539+00:00"
+  "updated_at": "2026-12-12T11:00:56.595968+00:00"
 }
