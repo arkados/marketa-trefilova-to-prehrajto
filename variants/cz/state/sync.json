@@ -485824,11 +485824,23 @@
       }
     },
     "12723": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34877231",
+          "reason": "Request failed for https://sdilej.cz/34877231/o-zatoulane-princezne-1987-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:50:54.678687+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34877231",
         "display_name": "O zatoulané princezně 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:50:47.431224+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34877231",
+        "requested_at": "2026-12-12T10:50:54.678675+00:00"
       }
     },
     "37435": {
@@ -488194,5 +488206,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:50:48.006727+00:00"
+  "updated_at": "2026-12-12T10:50:54.678691+00:00"
 }
