@@ -486418,11 +486418,23 @@
       }
     },
     "24290": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26474194",
+          "reason": "Request failed for https://sdilej.cz/26474194/bitva-o-hedviku-1972-ostrava-sachta.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:58:22.913475+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26474194",
         "display_name": "Bitva o Hedviku SD CZ Dabing",
         "planned_at": "2026-12-12T10:58:16.887327+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "26474194",
+        "requested_at": "2026-12-12T10:58:22.913460+00:00"
       }
     },
     "14367": {
@@ -488703,5 +488715,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:58:17.351498+00:00"
+  "updated_at": "2026-12-12T10:58:22.913479+00:00"
 }
