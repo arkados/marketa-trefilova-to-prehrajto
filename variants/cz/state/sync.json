@@ -480429,11 +480429,23 @@
       }
     },
     "25998": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29161823",
+          "reason": "Request failed for https://sdilej.cz/29161823/monika-a-hribe-s-hvezdickou-1986-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:48:43.988524+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29161823",
         "display_name": "Monika a hříbě s hvězdičkou 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:48:30.371582+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29161823",
+        "requested_at": "2026-12-12T09:48:43.988509+00:00"
       }
     },
     "33875": {
@@ -483621,5 +483633,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:48:31.199717+00:00"
+  "updated_at": "2026-12-12T09:48:43.988529+00:00"
 }
