@@ -168186,12 +168186,24 @@
       }
     },
     "31787": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714308",
+          "reason": "Request failed for https://sdilej.cz/34714308/verny-pes-jock-1995-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:06:56.175935+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714308",
         "display_name": "Věrný pes Jock (1995) CZ.mp4",
-        "planned_at": "2026-12-12T10:06:43.059388+00:00",
+        "planned_at": "2026-12-12T10:06:55.032336+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34714308",
+        "requested_at": "2026-12-12T10:06:56.175919+00:00"
       }
     },
     "35559": {
@@ -168199,8 +168211,14 @@
       "last_plan": {
         "source_id": "34737582",
         "display_name": "Yong shì (2016) CZ Titulky.mp4",
-        "planned_at": "2026-12-12T10:06:43.329481+00:00",
+        "planned_at": "2026-12-12T10:06:55.625419+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "5a356790aaba4ef383b2c47ecb87859f-shard-0",
+        "claimed_at": "2026-12-12T10:06:55.910091+00:00",
+        "lease_expires_at": "2026-12-12T16:06:55.910091+00:00",
+        "run_id": "48947412774"
       }
     },
     "33306": {
@@ -169183,5 +169201,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:06:43.329499+00:00"
+  "updated_at": "2026-12-12T10:06:56.175939+00:00"
 }
