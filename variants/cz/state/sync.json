@@ -485924,15 +485924,32 @@
       }
     },
     "12582": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34674182",
+          "reason": "Request failed for https://sdilej.cz/34674182/pod-jednou-strechou-1938-pro-pametniky-komedie-romanticky-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:52:09.603161+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34674182",
         "display_name": "Pod jednou střechou 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:51:55.954389+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34674182",
+        "requested_at": "2026-12-12T10:52:09.603144+00:00"
       }
     },
     "14562": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "25974818",
+        "display_name": "Čierne na bielom koni 720p CZ Dabing",
+        "planned_at": "2026-12-12T10:52:08.522280+00:00"
+      }
     },
     "16418": {
       "attempts": []
@@ -488279,5 +488296,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:51:55.954406+00:00"
+  "updated_at": "2026-12-12T10:52:09.603167+00:00"
 }
