@@ -481903,17 +481903,23 @@
       }
     },
     "25325": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26422258",
+          "reason": "Request failed for https://sdilej.cz/26422258/1962-cerna-dynastie.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:04:02.612917+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26422258",
         "display_name": "The Black Dynasty SD CZ Dabing",
         "planned_at": "2026-12-12T10:03:49.391122+00:00"
       },
-      "claim": {
-        "worker_id": "c5ab6d63487b412f85e10246626cc6ac-shard-0",
-        "claimed_at": "2026-12-12T10:03:59.031477+00:00",
-        "lease_expires_at": "2026-12-12T16:03:59.031477+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "26422258",
+        "requested_at": "2026-12-12T10:04:02.612900+00:00"
       }
     },
     "36924": {
@@ -484879,5 +484885,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:03:59.031502+00:00"
+  "updated_at": "2026-12-12T10:04:02.612926+00:00"
 }
