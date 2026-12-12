@@ -480728,14 +480728,32 @@
         "source_id": "23605975",
         "display_name": "Zlaté rybičky SD CZ Dabing",
         "planned_at": "2026-12-12T09:51:22.873447+00:00"
+      },
+      "claim": {
+        "worker_id": "05e589b71e334e29bc065ed32577be96-shard-0",
+        "claimed_at": "2026-12-12T09:51:33.710829+00:00",
+        "lease_expires_at": "2026-12-12T15:51:33.710829+00:00",
+        "run_id": "48947412774"
       }
     },
     "28156": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32691619",
+          "reason": "Request failed for https://sdilej.cz/32691619/chytra-princezna-1984-1440x1080-hd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:51:34.287309+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32691619",
         "display_name": "Chytrá princezna 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:51:23.307952+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32691619",
+        "requested_at": "2026-12-12T09:51:34.287293+00:00"
       }
     },
     "28824": {
@@ -483875,5 +483893,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:51:23.307970+00:00"
+  "updated_at": "2026-12-12T09:51:34.287315+00:00"
 }
