@@ -484932,11 +484932,23 @@
       "attempts": []
     },
     "15659": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34470322",
+          "reason": "Request failed for https://sdilej.cz/34470322/plavacek-1986-zpivany-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:39:20.177842+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34470322",
         "display_name": "Plaváček 720p CZ Dabing",
         "planned_at": "2026-12-12T10:39:14.157450+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34470322",
+        "requested_at": "2026-12-12T10:39:20.177822+00:00"
       }
     },
     "34404": {
@@ -487445,5 +487457,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:39:14.157466+00:00"
+  "updated_at": "2026-12-12T10:39:20.177851+00:00"
 }
