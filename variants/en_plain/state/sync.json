@@ -170475,12 +170475,24 @@
       }
     },
     "32668": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715663",
+          "reason": "Request failed for https://sdilej.cz/34715663/policejni-hodina-1961-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:46:49.285894+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715663",
         "display_name": "Policejní hodina (1961) CZ.mp4",
         "planned_at": "2026-12-12T10:46:44.601452+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34715663",
+        "requested_at": "2026-12-12T10:46:49.285878+00:00"
       }
     },
     "18328043": {
@@ -171145,5 +171157,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:46:44.749679+00:00"
+  "updated_at": "2026-12-12T10:46:49.285899+00:00"
 }
