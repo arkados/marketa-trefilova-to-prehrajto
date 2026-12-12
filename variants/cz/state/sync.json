@@ -481568,14 +481568,32 @@
         "source_id": "30225049",
         "display_name": "Bohyně krásy 720p CZ Dabing",
         "planned_at": "2026-12-12T10:00:21.325707+00:00"
+      },
+      "claim": {
+        "worker_id": "02fe7a53afde46d195a0c6f44e103303-shard-0",
+        "claimed_at": "2026-12-12T10:00:27.605230+00:00",
+        "lease_expires_at": "2026-12-12T16:00:27.605230+00:00",
+        "run_id": "48947412774"
       }
     },
     "32717": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715752",
+          "reason": "Request failed for https://sdilej.cz/34715752/kouzelne-dobrodruzstvi-1983-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:00:28.542577+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715752",
         "display_name": "Kouzelné dobrodružství SD CZ Dabing",
         "planned_at": "2026-12-12T10:00:21.755702+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34715752",
+        "requested_at": "2026-12-12T10:00:28.542562+00:00"
       }
     },
     "31983": {
@@ -484589,5 +484607,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:00:21.755719+00:00"
+  "updated_at": "2026-12-12T10:00:28.542584+00:00"
 }
