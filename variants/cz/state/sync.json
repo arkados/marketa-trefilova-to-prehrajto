@@ -479526,15 +479526,32 @@
       }
     },
     "28921": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23691551",
+          "reason": "Request failed for https://sdilej.cz/23691551/certova-nevesta-tv.pohadka.cst.1975.tvrip.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:38:23.085083+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23691551",
         "display_name": "Čertova nevěsta 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:38:13.168790+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "23691551",
+        "requested_at": "2026-12-12T09:38:23.085067+00:00"
       }
     },
     "24733": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34706261",
+        "display_name": "Paní Kačka zasahuje... SD CZ Dabing",
+        "planned_at": "2026-12-12T09:38:22.489527+00:00"
+      }
     },
     "23979": {
       "attempts": []
@@ -482856,5 +482873,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:38:13.168805+00:00"
+  "updated_at": "2026-12-12T09:38:23.085089+00:00"
 }
