@@ -162843,12 +162843,24 @@
       }
     },
     "22532667": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30816959",
+          "reason": "Request failed for https://sdilej.cz/30816959/botticelli-florencie-a-medicejsti.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:41.910241+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30816959",
         "display_name": "Botticelli – Florencie a Medicejští.avi",
         "planned_at": "2026-12-12T09:23:37.534790+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "30816959",
+        "requested_at": "2026-12-12T09:23:41.910223+00:00"
       }
     },
     "28326": {
@@ -164031,6 +164043,12 @@
         "display_name": "Corina (2025)CZtit V OBRAZE 1080p.mkv",
         "planned_at": "2026-12-12T09:23:37.677610+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "7371b4a8ad0b41d9be49fb40cd1daa2e-shard-0",
+        "claimed_at": "2026-12-12T09:23:41.687604+00:00",
+        "lease_expires_at": "2026-12-12T15:23:41.687604+00:00",
+        "run_id": "48947412774"
       }
     },
     "61539645": {
@@ -167353,5 +167371,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:37.677626+00:00"
+  "updated_at": "2026-12-12T09:23:41.910247+00:00"
 }
