@@ -439645,7 +439645,7 @@
       "last_plan": {
         "source_id": "29574357",
         "display_name": "Alpha and Omega 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:49:15.326697+00:00"
+        "planned_at": "2026-12-12T12:06:00.590560+00:00"
       },
       "previous_target_id": "31651404",
       "prepared": {
@@ -439653,6 +439653,12 @@
         "size_bytes": 3525277592,
         "prepared_at": "2026-12-02T16:28:18.044149+00:00",
         "relay_source_id": "29574357"
+      },
+      "claim": {
+        "worker_id": "a97ad2771cdf48e5880d846503e819d9-shard-0",
+        "claimed_at": "2026-12-12T12:06:02.830298+00:00",
+        "lease_expires_at": "2026-12-12T18:06:02.830298+00:00",
+        "run_id": "48947412774"
       }
     },
     "17577": {
@@ -489376,15 +489382,32 @@
       }
     },
     "31844": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28524160",
+          "reason": "Request failed for https://sdilej.cz/28524160/jedlici-aneb-sto-kilo-lasky-2013-hd-cz-dabing.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:06:03.288496+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28524160",
         "display_name": "Jedlíci aneb Sto kilo lásky 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:05:50.548091+00:00"
+        "planned_at": "2026-12-12T12:06:01.065547+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28524160",
+        "requested_at": "2026-12-12T12:06:03.288480+00:00"
       }
     },
     "3735": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "27028693",
+        "display_name": "Monster Pets: A Hotel Transylvania Short 1080p CZ Dabing",
+        "planned_at": "2026-12-12T12:06:01.540926+00:00"
+      }
     },
     "16077": {
       "attempts": []
@@ -491209,5 +491232,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:05:55.300900+00:00"
+  "updated_at": "2026-12-12T12:06:03.288502+00:00"
 }
