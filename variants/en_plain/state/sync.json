@@ -162660,18 +162660,24 @@
       }
     },
     "82372558": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30017615",
+          "reason": "Request failed for https://sdilej.cz/30017615/valoa.valoa.valoa.2023.titl.macexx.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:33.265438+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30017615",
         "display_name": "Valoa.Valoa.Valoa.2023.titl.Macexx.mp4",
         "planned_at": "2026-12-12T09:23:27.135255+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "3d1931dacffa4647828368e6e3234bf8-shard-0",
-        "claimed_at": "2026-12-12T09:23:31.407326+00:00",
-        "lease_expires_at": "2026-12-12T15:23:31.407326+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30017615",
+        "requested_at": "2026-12-12T09:23:33.265422+00:00"
       }
     },
     "29043": {
@@ -167335,5 +167341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:31.407355+00:00"
+  "updated_at": "2026-12-12T09:23:33.265445+00:00"
 }
