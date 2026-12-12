@@ -172113,12 +172113,24 @@
       }
     },
     "33548": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34737533",
+          "reason": "Request failed for https://sdilej.cz/34737533/antifascisterna-2017-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:14:45.210392+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34737533",
         "display_name": "Antifascisterna (2017) CZ Titulky.mp4",
         "planned_at": "2026-12-12T11:14:40.512722+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34737533",
+        "requested_at": "2026-12-12T11:14:45.210375+00:00"
       }
     },
     "17610": {
@@ -172128,6 +172140,12 @@
         "display_name": "Zásnuby (1987) CZ.mp4",
         "planned_at": "2026-12-12T11:14:40.656919+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "eb56d416362848918f58c85256ea8807-shard-0",
+        "claimed_at": "2026-12-12T11:14:44.983269+00:00",
+        "lease_expires_at": "2026-12-12T17:14:44.983269+00:00",
+        "run_id": "48947412774"
       }
     },
     "35445": {
@@ -172549,5 +172567,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:14:40.656936+00:00"
+  "updated_at": "2026-12-12T11:14:45.210398+00:00"
 }
