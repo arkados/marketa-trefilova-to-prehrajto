@@ -172218,12 +172218,24 @@
       }
     },
     "37200": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34723733",
+          "reason": "Request failed for https://sdilej.cz/34723733/like-friends-2025-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:15:32.287290+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34723733",
         "display_name": "Like Friends (2025) CZ Titulky.mp4",
         "planned_at": "2026-12-12T11:15:27.723718+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34723733",
+        "requested_at": "2026-12-12T11:15:32.287275+00:00"
       }
     },
     "32388": {
@@ -172233,6 +172245,12 @@
         "display_name": "Where the Dogs Divide Her (2011).mp4",
         "planned_at": "2026-12-12T11:15:27.875703+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "1220cdf412c64d119e4d8c89f3e9ba82-shard-0",
+        "claimed_at": "2026-12-12T11:15:32.058074+00:00",
+        "lease_expires_at": "2026-12-12T17:15:32.058074+00:00",
+        "run_id": "48947412774"
       }
     },
     "7601": {
@@ -172639,5 +172657,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:15:27.875718+00:00"
+  "updated_at": "2026-12-12T11:15:32.287294+00:00"
 }
