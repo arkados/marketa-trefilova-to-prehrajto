@@ -173814,12 +173814,24 @@
       }
     },
     "32674": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715680",
+          "reason": "Request failed for https://sdilej.cz/34715680/ticha-domacnost-1986-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:04:20.822097+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715680",
         "display_name": "Tichá domácnost (1986) CZ.mp4",
-        "planned_at": "2026-12-12T12:04:06.689998+00:00",
+        "planned_at": "2026-12-12T12:04:19.906925+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34715680",
+        "requested_at": "2026-12-12T12:04:20.822080+00:00"
       }
     },
     "34310": {
@@ -173844,7 +173856,13 @@
       "attempts": []
     },
     "64484079": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "27427100",
+        "display_name": "Operace Blesk (1976) CZ.mkv",
+        "planned_at": "2026-12-12T12:04:20.072421+00:00",
+        "preserve_source_name": true
+      }
     },
     "26351": {
       "attempts": []
@@ -174001,5 +174019,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:04:11.200100+00:00"
+  "updated_at": "2026-12-12T12:04:20.822101+00:00"
 }
