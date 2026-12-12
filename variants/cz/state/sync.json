@@ -479800,17 +479800,23 @@
       }
     },
     "36915": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30678791",
+          "reason": "Request failed for https://sdilej.cz/30678791/o-sevci-matejovi.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:41:43.378220+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30678791",
         "display_name": "O ševci Matějovi SD CZ Dabing",
         "planned_at": "2026-12-12T09:41:35.044114+00:00"
       },
-      "claim": {
-        "worker_id": "1f762d14b1734122a7caeab5f616247d-shard-0",
-        "claimed_at": "2026-12-12T09:41:39.409394+00:00",
-        "lease_expires_at": "2026-12-12T15:41:39.409394+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30678791",
+        "requested_at": "2026-12-12T09:41:43.378191+00:00"
       }
     },
     "24481": {
@@ -483094,5 +483100,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:41:39.409422+00:00"
+  "updated_at": "2026-12-12T09:41:43.378228+00:00"
 }
