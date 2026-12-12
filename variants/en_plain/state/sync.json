@@ -171441,12 +171441,24 @@
       }
     },
     "10808": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34672026",
+          "reason": "Request failed for https://sdilej.cz/34672026/reportaz-psana-na-opratce-1962-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:01:47.890735+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34672026",
         "display_name": "Reportáž psaná na oprátce (1962) CZ.mp4",
         "planned_at": "2026-12-12T11:01:45.236488+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34672026",
+        "requested_at": "2026-12-12T11:01:47.890722+00:00"
       }
     },
     "15386": {
@@ -171967,5 +171979,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:01:45.236502+00:00"
+  "updated_at": "2026-12-12T11:01:47.890739+00:00"
 }
