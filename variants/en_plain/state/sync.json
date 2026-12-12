@@ -166401,12 +166401,24 @@
       }
     },
     "27694": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34710242",
+          "reason": "Request failed for https://sdilej.cz/34710242/the-gambler-2015-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:29:45.649083+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34710242",
         "display_name": "The Gambler (2015) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:29:38.929368+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34710242",
+        "requested_at": "2026-12-12T09:29:45.649062+00:00"
       }
     },
     "31547": {
@@ -167665,5 +167677,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:29:38.929381+00:00"
+  "updated_at": "2026-12-12T09:29:45.649089+00:00"
 }
