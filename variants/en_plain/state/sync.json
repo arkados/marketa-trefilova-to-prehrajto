@@ -172092,18 +172092,24 @@
       }
     },
     "20745": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756964",
+          "reason": "Request failed for https://sdilej.cz/34756964/die-hebamme-2-2016-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:14:36.191377+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756964",
         "display_name": "Die Hebamme 2 (2016) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:14:30.363002+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "b21e25490fa54c96b6b4a02bad35b6ad-shard-0",
-        "claimed_at": "2026-12-12T11:14:34.355095+00:00",
-        "lease_expires_at": "2026-12-12T17:14:34.355095+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34756964",
+        "requested_at": "2026-12-12T11:14:36.191363+00:00"
       }
     },
     "33548": {
@@ -172531,5 +172537,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:14:34.355121+00:00"
+  "updated_at": "2026-12-12T11:14:36.191386+00:00"
 }
