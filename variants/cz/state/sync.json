@@ -487427,15 +487427,32 @@
       }
     },
     "14466": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32108136",
+          "reason": "Request failed for https://sdilej.cz/32108136/muzem-i-s-muzem-komedie-cesko-2023.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:10:25.490992+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32108136",
         "display_name": "Můžem i s mužem 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:10:17.408031+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32108136",
+        "requested_at": "2026-12-12T11:10:25.490974+00:00"
       }
     },
     "17509": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34696238",
+        "display_name": "Die Galoschen des Glücks 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:10:24.946822+00:00"
+      }
     },
     "17478": {
       "attempts": []
@@ -489554,5 +489571,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:10:17.950467+00:00"
+  "updated_at": "2026-12-12T11:10:25.490999+00:00"
 }
