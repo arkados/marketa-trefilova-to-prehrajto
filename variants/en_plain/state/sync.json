@@ -167640,12 +167640,24 @@
       }
     },
     "13012": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34678076",
+          "reason": "Request failed for https://sdilej.cz/34678076/pripad-krasnej-nerestnice-1974-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:56:15.854752+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34678076",
         "display_name": "Prípad krásnej nerestnice (1974) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T09:56:02.294597+00:00",
+        "planned_at": "2026-12-12T09:56:14.861056+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34678076",
+        "requested_at": "2026-12-12T09:56:15.854735+00:00"
       }
     },
     "33778": {
@@ -167653,7 +167665,7 @@
       "last_plan": {
         "source_id": "34716689",
         "display_name": "Angolský deník lékařky (1985) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T09:56:02.562833+00:00",
+        "planned_at": "2026-12-12T09:56:15.011946+00:00",
         "preserve_source_name": true
       }
     },
@@ -168715,5 +168727,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:56:02.562850+00:00"
+  "updated_at": "2026-12-12T09:56:15.854758+00:00"
 }
