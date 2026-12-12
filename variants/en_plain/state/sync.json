@@ -164334,12 +164334,24 @@
       }
     },
     "22701999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32638761",
+          "reason": "Request failed for https://sdilej.cz/32638761/hurikan.2024.1080p.cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:24:25.160268+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32638761",
         "display_name": "Hurikan.2024.1080p.CZ.mkv",
         "planned_at": "2026-12-12T09:24:14.366841+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "32638761",
+        "requested_at": "2026-12-12T09:24:25.160251+00:00"
       }
     },
     "28467": {
@@ -164592,6 +164604,12 @@
         "display_name": "Dajori 2024 novinka CZ dabing Full HD 1080p Pucci film.mp4",
         "planned_at": "2026-12-12T09:24:14.512523+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "aab0bb01d12d478b912b62f995f0cbf7-shard-0",
+        "claimed_at": "2026-12-12T09:24:24.429243+00:00",
+        "lease_expires_at": "2026-12-12T15:24:24.429243+00:00",
+        "run_id": "48947412774"
       }
     },
     "13148": {
@@ -167461,5 +167479,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:24:14.512541+00:00"
+  "updated_at": "2026-12-12T09:24:25.160273+00:00"
 }
