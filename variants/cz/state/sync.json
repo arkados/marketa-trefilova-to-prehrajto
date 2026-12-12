@@ -478803,17 +478803,23 @@
       }
     },
     "36821": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34404209",
+          "reason": "Request failed for https://sdilej.cz/34404209/certovska-poudacka-1966-aihd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:29:34.019950+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34404209",
         "display_name": "Čertouská poudačka 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:29:27.760258+00:00"
       },
-      "claim": {
-        "worker_id": "8802e83f74e8475eb908b7465365d2a3-shard-0",
-        "claimed_at": "2026-12-12T09:29:29.443679+00:00",
-        "lease_expires_at": "2026-12-12T15:29:29.443679+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34404209",
+        "requested_at": "2026-12-12T09:29:34.019935+00:00"
       }
     },
     "28396": {
@@ -482255,5 +482261,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:29:29.443701+00:00"
+  "updated_at": "2026-12-12T09:29:34.019956+00:00"
 }
