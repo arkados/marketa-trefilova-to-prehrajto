@@ -175396,15 +175396,27 @@
       }
     },
     "29413": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34773319",
+          "reason": "Request failed for https://sdilej.cz/34773319/genesis-code-2020-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:49:09.304877+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34773319",
         "display_name": "Genesis Code (2020).mp4",
         "planned_at": "2026-12-12T13:49:04.345439+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34773319",
+        "requested_at": "2026-12-12T13:49:09.304854+00:00"
       }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:49:04.345454+00:00"
+  "updated_at": "2026-12-12T13:49:09.304886+00:00"
 }
