@@ -458963,7 +458963,7 @@
       "last_plan": {
         "source_id": "35184145",
         "display_name": "Something in the Water 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:59:23.539282+00:00"
+        "planned_at": "2026-12-12T13:10:24.740052+00:00"
       },
       "previous_target_id": "31701963",
       "prepared": {
@@ -490197,11 +490197,23 @@
       }
     },
     "10552": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27446799",
+          "reason": "Request failed for https://sdilej.cz/27446799/tatove-2023-novinka-cz-dabing-full-hd-1080p-pucci-film.ts (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:10:26.646372+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27446799",
         "display_name": "The Dads 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:10:08.245967+00:00"
+        "planned_at": "2026-12-12T13:10:25.259078+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27446799",
+        "requested_at": "2026-12-12T13:10:26.646357+00:00"
       }
     },
     "14203": {
@@ -491928,5 +491940,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:10:13.305450+00:00"
+  "updated_at": "2026-12-12T13:10:26.646376+00:00"
 }
