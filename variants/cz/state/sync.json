@@ -479200,11 +479200,23 @@
       "attempts": []
     },
     "12960": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34676695",
+          "reason": "Request failed for https://sdilej.cz/34676695/pohlad-kocce-usi-1986-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:34:40.708578+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34676695",
         "display_name": "Pohlaď kočce uši SD CZ Dabing",
         "planned_at": "2026-12-12T09:34:34.845003+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34676695",
+        "requested_at": "2026-12-12T09:34:40.708558+00:00"
       }
     },
     "32534": {
@@ -482578,5 +482590,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:34:34.845018+00:00"
+  "updated_at": "2026-12-12T09:34:40.708586+00:00"
 }
