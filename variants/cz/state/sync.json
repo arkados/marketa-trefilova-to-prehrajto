@@ -480409,15 +480409,32 @@
       }
     },
     "24709": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27481125",
+          "reason": "Request failed for https://sdilej.cz/27481125/host-do-domu-1942-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:48:31.199711+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27481125",
         "display_name": "Host do domu SD CZ Dabing",
         "planned_at": "2026-12-12T09:48:22.884876+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27481125",
+        "requested_at": "2026-12-12T09:48:31.199695+00:00"
       }
     },
     "25998": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29161823",
+        "display_name": "Monika a hříbě s hvězdičkou 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:48:30.371582+00:00"
+      }
     },
     "33875": {
       "attempts": []
@@ -483604,5 +483621,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:48:23.857000+00:00"
+  "updated_at": "2026-12-12T09:48:31.199717+00:00"
 }
