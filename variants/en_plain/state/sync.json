@@ -169530,12 +169530,24 @@
       }
     },
     "14658": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34773265",
+          "reason": "Request failed for https://sdilej.cz/34773265/kam-zmizla-laska-2020-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:33:58.035278+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34773265",
         "display_name": "Kam zmizla láska? (2020).mp4",
         "planned_at": "2026-12-12T10:33:52.185069+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34773265",
+        "requested_at": "2026-12-12T10:33:58.035258+00:00"
       }
     },
     "23068": {
@@ -170329,5 +170341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:33:52.185084+00:00"
+  "updated_at": "2026-12-12T10:33:58.035286+00:00"
 }
