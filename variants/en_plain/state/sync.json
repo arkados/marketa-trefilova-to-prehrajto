@@ -171318,12 +171318,24 @@
       "attempts": []
     },
     "36366569": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34651727",
+          "reason": "Request failed for https://sdilej.cz/34651727/221-trasa.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:00:29.090068+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34651727",
         "display_name": "221 trasa.avi",
         "planned_at": "2026-12-12T11:00:26.315480+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34651727",
+        "requested_at": "2026-12-12T11:00:29.090050+00:00"
       }
     },
     "26867": {
@@ -171859,5 +171871,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:00:26.315495+00:00"
+  "updated_at": "2026-12-12T11:00:29.090074+00:00"
 }
