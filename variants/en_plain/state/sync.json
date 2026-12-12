@@ -167481,18 +167481,24 @@
       }
     },
     "68156055": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30012648",
+          "reason": "Request failed for https://sdilej.cz/30012648/medvedi-bratia.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:51:49.924369+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30012648",
         "display_name": "Medvedi bratia.avi",
         "planned_at": "2026-12-12T09:51:43.198940+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "54a4e8b3fe324a1f9e90312fbcde2cc8-shard-0",
-        "claimed_at": "2026-12-12T09:51:47.987453+00:00",
-        "lease_expires_at": "2026-12-12T15:51:47.987453+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30012648",
+        "requested_at": "2026-12-12T09:51:49.924352+00:00"
       }
     },
     "32673": {
@@ -168577,5 +168583,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:51:47.987477+00:00"
+  "updated_at": "2026-12-12T09:51:49.924377+00:00"
 }
