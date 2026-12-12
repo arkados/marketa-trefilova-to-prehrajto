@@ -385214,6 +385214,12 @@
         "size_bytes": 3145282108,
         "prepared_at": "2026-11-30T00:31:14.069322+00:00",
         "relay_source_id": "14650535"
+      },
+      "claim": {
+        "worker_id": "40f6d00540b0431cbbfc3a2471217095-shard-0",
+        "claimed_at": "2026-12-12T11:45:25.920882+00:00",
+        "lease_expires_at": "2026-12-12T17:45:25.920882+00:00",
+        "run_id": "48947412774"
       }
     },
     "23201": {
@@ -386338,7 +386344,7 @@
       "last_plan": {
         "source_id": "10304836",
         "display_name": "Skin Trade 720p CZ Dabing",
-        "planned_at": "2026-12-11T11:37:54.069595+00:00"
+        "planned_at": "2026-12-12T11:45:26.888859+00:00"
       },
       "previous_target_id": "31557089",
       "prepared": {
@@ -488747,11 +488753,23 @@
       }
     },
     "37467": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34723399",
+          "reason": "Request failed for https://sdilej.cz/34723399/svatebni-sen-romanticky-usa-2025-czdab.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:45:27.392309+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34723399",
         "display_name": "A Wedding for Belle 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:45:20.149511+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34723399",
+        "requested_at": "2026-12-12T11:45:27.392292+00:00"
       }
     },
     "16252": {
@@ -490681,5 +490699,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:45:21.284127+00:00"
+  "updated_at": "2026-12-12T11:45:27.392315+00:00"
 }
