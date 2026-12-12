@@ -479077,17 +479077,23 @@
       }
     },
     "26545": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31432079",
+          "reason": "Request failed for https://sdilej.cz/31432079/5-krasny-cas.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:33:16.292065+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31432079",
         "display_name": "Krásný čas SD CZ Dabing",
         "planned_at": "2026-12-12T09:33:08.116456+00:00"
       },
-      "claim": {
-        "worker_id": "8571e8f2cd9241fd996b701be5b2a43a-shard-0",
-        "claimed_at": "2026-12-12T09:33:12.788759+00:00",
-        "lease_expires_at": "2026-12-12T15:33:12.788759+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "31432079",
+        "requested_at": "2026-12-12T09:33:16.292049+00:00"
       }
     },
     "13177": {
@@ -482482,5 +482488,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:33:12.788788+00:00"
+  "updated_at": "2026-12-12T09:33:16.292073+00:00"
 }
