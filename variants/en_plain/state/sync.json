@@ -172890,12 +172890,24 @@
       }
     },
     "37282850": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "17834450",
+          "reason": "Request failed for https://sdilej.cz/17834450/okay-madam-2020-titulky-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:36:28.450631+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "17834450",
         "display_name": "Okay! Madam (2020) titulky CZ.mkv",
         "planned_at": "2026-12-12T11:36:23.358000+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "17834450",
+        "requested_at": "2026-12-12T11:36:28.450612+00:00"
       }
     },
     "17233": {
@@ -173215,5 +173227,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:36:23.358015+00:00"
+  "updated_at": "2026-12-12T11:36:28.450638+00:00"
 }
