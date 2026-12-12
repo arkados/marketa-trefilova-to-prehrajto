@@ -486981,17 +486981,23 @@
       }
     },
     "12967": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34676886",
+          "reason": "Request failed for https://sdilej.cz/34676886/kanka-do-pohadky-1981-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:05:36.497358+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34676886",
         "display_name": "Kaňka do pohádky 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:05:28.855667+00:00"
       },
-      "claim": {
-        "worker_id": "cc250c855df04b9d8c9174d0fa45d3a3-shard-0",
-        "claimed_at": "2026-12-12T11:05:33.100696+00:00",
-        "lease_expires_at": "2026-12-12T17:05:33.100696+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34676886",
+        "requested_at": "2026-12-12T11:05:36.497343+00:00"
       }
     },
     "14642": {
@@ -489180,5 +489186,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:05:33.100725+00:00"
+  "updated_at": "2026-12-12T11:05:36.497367+00:00"
 }
