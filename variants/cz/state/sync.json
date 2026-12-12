@@ -482149,17 +482149,23 @@
       }
     },
     "3160": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34651228",
+          "reason": "Request failed for https://sdilej.cz/34651228/vesmirny-tabor-2023-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:06:08.712598+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34651228",
         "display_name": "Ready, Jet, Go! Space Camp: The Movie 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:06:02.119237+00:00"
       },
-      "claim": {
-        "worker_id": "9dd3c5560e8b4a21bbd98a93b1b56593-shard-0",
-        "claimed_at": "2026-12-12T10:06:03.813873+00:00",
-        "lease_expires_at": "2026-12-12T16:06:03.813873+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34651228",
+        "requested_at": "2026-12-12T10:06:08.712581+00:00"
       }
     },
     "24141": {
@@ -485094,5 +485100,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:06:03.813896+00:00"
+  "updated_at": "2026-12-12T10:06:08.712605+00:00"
 }
