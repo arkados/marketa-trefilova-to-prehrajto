@@ -167787,12 +167787,24 @@
       }
     },
     "16627": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34641629",
+          "reason": "Request failed for https://sdilej.cz/34641629/budulinek-mandelinka-1984-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:58:40.797832+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34641629",
         "display_name": "Budulínek Mandelinka (1984) CZ.mp4",
         "planned_at": "2026-12-12T09:58:37.666132+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34641629",
+        "requested_at": "2026-12-12T09:58:40.797811+00:00"
       }
     },
     "33926": {
@@ -168835,5 +168847,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:58:37.666145+00:00"
+  "updated_at": "2026-12-12T09:58:40.797841+00:00"
 }
