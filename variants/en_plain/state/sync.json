@@ -171651,12 +171651,24 @@
       }
     },
     "15810": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758017",
+          "reason": "Request failed for https://sdilej.cz/34758017/tazke-dni-1979-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:08:02.397923+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758017",
         "display_name": "Ťažké dni (1979) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:07:59.229808+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758017",
+        "requested_at": "2026-12-12T11:08:02.397905+00:00"
       }
     },
     "14804": {
@@ -172147,5 +172159,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:07:59.229822+00:00"
+  "updated_at": "2026-12-12T11:08:02.397930+00:00"
 }
