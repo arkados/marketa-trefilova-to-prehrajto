@@ -483586,11 +483586,23 @@
       }
     },
     "12811": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34676370",
+          "reason": "Request failed for https://sdilej.cz/34676370/maly-velky-hokejista-1983-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:22:06.142229+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34676370",
         "display_name": "Malý velký hokejista 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:21:59.883511+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34676370",
+        "requested_at": "2026-12-12T10:22:06.142213+00:00"
       }
     },
     "34200": {
@@ -486306,5 +486318,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:22:00.428140+00:00"
+  "updated_at": "2026-12-12T10:22:06.142234+00:00"
 }
