@@ -307269,6 +307269,12 @@
         "size_bytes": 8660755276,
         "prepared_at": "2026-11-26T03:54:01.684407+00:00",
         "relay_source_id": "34531517"
+      },
+      "claim": {
+        "worker_id": "4d696734e1574751a2a55818ccba89aa-shard-0",
+        "claimed_at": "2026-12-12T11:18:49.598782+00:00",
+        "lease_expires_at": "2026-12-12T17:18:49.598782+00:00",
+        "run_id": "48947412774"
       }
     },
     "32095": {
@@ -307712,7 +307718,7 @@
       "last_plan": {
         "source_id": "18495106",
         "display_name": "Kate 4K CZ Dabing",
-        "planned_at": "2026-12-11T11:18:11.451220+00:00"
+        "planned_at": "2026-12-12T11:18:50.169060+00:00"
       },
       "previous_target_id": "31398994",
       "prepared": {
@@ -487907,11 +487913,23 @@
       }
     },
     "15972": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32730288",
+          "reason": "Request failed for https://sdilej.cz/32730288/vrazda-na-splatky-2024-thriller-usa-czdab-1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:18:52.944536+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32730288",
         "display_name": "Blackmail, Lies and Murder 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:18:44.791684+00:00"
+        "planned_at": "2026-12-12T11:18:50.780226+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32730288",
+        "requested_at": "2026-12-12T11:18:52.944520+00:00"
       }
     },
     "16654": {
@@ -489962,5 +489980,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:18:44.791701+00:00"
+  "updated_at": "2026-12-12T11:18:52.944541+00:00"
 }
