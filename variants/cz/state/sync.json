@@ -482909,11 +482909,23 @@
       }
     },
     "24232": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31255945",
+          "reason": "Request failed for https://sdilej.cz/31255945/nemocny-bily-slon-1990-.mpg (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:14:48.746165+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31255945",
         "display_name": "Nemocný bílý slon SD CZ Dabing",
         "planned_at": "2026-12-12T10:14:40.217304+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31255945",
+        "requested_at": "2026-12-12T10:14:48.746148+00:00"
       }
     },
     "30714": {
@@ -485729,5 +485741,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:14:40.764955+00:00"
+  "updated_at": "2026-12-12T10:14:48.746172+00:00"
 }
