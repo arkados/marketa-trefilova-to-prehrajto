@@ -137787,13 +137787,6 @@
           "source_id": "32240390",
           "target_video_id": "30985651",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:39:27.317383+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32240390",
-          "target_video_id": "30985651",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:37:51.863891+00:00"
         },
         {
@@ -137802,6 +137795,13 @@
           "target_video_id": "30985651",
           "permanent": false,
           "attempted_at": "2026-12-11T11:45:03.611557+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32240390",
+          "target_video_id": "30985651",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:58:37.369272+00:00"
         }
       ],
       "last_plan": {
@@ -137815,12 +137815,6 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-10T20:59:21.961436+00:00",
         "relay_source_id": "32240390"
-      },
-      "claim": {
-        "worker_id": "d6b2c21dbd3b437db83bdf4cc5ec4b18-shard-0",
-        "claimed_at": "2026-12-12T11:58:29.170232+00:00",
-        "lease_expires_at": "2026-12-12T17:58:29.170232+00:00",
-        "run_id": "48947412774"
       }
     },
     "22154": {
@@ -423252,7 +423246,7 @@
       "last_plan": {
         "source_id": "10868732",
         "display_name": "Rumor Has It (Rumor Has It...) SD CZ Dabing",
-        "planned_at": "2026-12-11T11:44:52.590890+00:00"
+        "planned_at": "2026-12-12T11:58:34.727519+00:00"
       },
       "previous_target_id": "31607758",
       "prepared": {
@@ -423260,6 +423254,12 @@
         "size_bytes": 1072591864,
         "prepared_at": "2026-12-01T17:47:06.732680+00:00",
         "relay_source_id": "10868732"
+      },
+      "claim": {
+        "worker_id": "b7069f221e3146b6a1e6282d24ebf0d0-shard-0",
+        "claimed_at": "2026-12-12T11:58:36.894799+00:00",
+        "lease_expires_at": "2026-12-12T17:58:36.894799+00:00",
+        "run_id": "48947412774"
       }
     },
     "8191": {
@@ -489156,11 +489156,23 @@
       }
     },
     "13945": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787412",
+          "reason": "Request failed for https://sdilej.cz/34787412/preclikova-valka-1977-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:58:37.803908+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787412",
         "display_name": "Preclíková válka 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:58:18.980420+00:00"
+        "planned_at": "2026-12-12T11:58:35.197307+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34787412",
+        "requested_at": "2026-12-12T11:58:37.803889+00:00"
       }
     },
     "16121": {
@@ -489168,7 +489180,7 @@
       "last_plan": {
         "source_id": "34694557",
         "display_name": "The Swan Princess: Far Longer Than Forever 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:58:02.992843+00:00"
+        "planned_at": "2026-12-12T11:58:35.666207+00:00"
       }
     },
     "20830": {
@@ -491027,5 +491039,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:58:29.170261+00:00"
+  "updated_at": "2026-12-12T11:58:37.803915+00:00"
 }
