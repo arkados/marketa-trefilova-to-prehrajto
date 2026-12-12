@@ -170118,18 +170118,24 @@
       }
     },
     "31066": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34773179",
+          "reason": "Request failed for https://sdilej.cz/34773179/rozcvicka-2020-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:42:00.466669+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34773179",
         "display_name": "Rozcvička (2020).mp4",
         "planned_at": "2026-12-12T10:41:53.831750+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "3e00c18369a44548a19a9e52eac71cc2-shard-0",
-        "claimed_at": "2026-12-12T10:41:55.520010+00:00",
-        "lease_expires_at": "2026-12-12T16:41:55.520010+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34773179",
+        "requested_at": "2026-12-12T10:42:00.466654+00:00"
       }
     },
     "23042": {
@@ -170845,5 +170851,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:41:55.520032+00:00"
+  "updated_at": "2026-12-12T10:42:00.466674+00:00"
 }
