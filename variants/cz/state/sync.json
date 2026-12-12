@@ -141682,7 +141682,7 @@
       "last_plan": {
         "source_id": "34700359",
         "display_name": "Buona Sera, Mrs. Campbell SD CZ Dabing",
-        "planned_at": "2026-12-12T12:02:01.306253+00:00"
+        "planned_at": "2026-12-12T12:02:09.073229+00:00"
       },
       "previous_target_id": "30986557",
       "prepared": {
@@ -429152,13 +429152,6 @@
           "source_id": "30119182",
           "target_video_id": "31623471",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:41:24.419718+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30119182",
-          "target_video_id": "31623471",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:39:41.762372+00:00"
         },
         {
@@ -429167,6 +429160,13 @@
           "target_video_id": "31623471",
           "permanent": false,
           "attempted_at": "2026-12-11T11:46:47.098386+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30119182",
+          "target_video_id": "31623471",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:02:06.510096+00:00"
         }
       ],
       "last_plan": {
@@ -429180,12 +429180,6 @@
         "size_bytes": 3850610154,
         "prepared_at": "2026-12-02T01:33:50.890210+00:00",
         "relay_source_id": "30119182"
-      },
-      "claim": {
-        "worker_id": "4c82bafe9280496794b8a59975c14df8-shard-0",
-        "claimed_at": "2026-12-12T12:02:00.773503+00:00",
-        "lease_expires_at": "2026-12-12T18:02:00.773503+00:00",
-        "run_id": "48947412774"
       }
     },
     "28612": {
@@ -489276,11 +489270,23 @@
       }
     },
     "16525": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32742040",
+          "reason": "Request failed for https://sdilej.cz/32742040/vanocni-stanice-lasky.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:02:09.510500+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32742040",
         "display_name": "The Spirit of Christmas Station 1080p CZ Dabing",
         "planned_at": "2026-12-12T12:02:01.765184+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32742040",
+        "requested_at": "2026-12-12T12:02:09.510481+00:00"
       }
     },
     "16147": {
@@ -491129,5 +491135,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:02:01.765214+00:00"
+  "updated_at": "2026-12-12T12:02:09.510507+00:00"
 }
