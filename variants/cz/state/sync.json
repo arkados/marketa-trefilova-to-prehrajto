@@ -89466,7 +89466,7 @@
       "last_plan": {
         "source_id": "29912133",
         "display_name": "If Only SD CZ Dabing",
-        "planned_at": "2026-12-11T12:05:19.966938+00:00"
+        "planned_at": "2026-12-12T13:21:17.795651+00:00"
       },
       "previous_target_id": "30902570",
       "prepared": {
@@ -89474,6 +89474,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-08T00:27:59.502231+00:00",
         "relay_source_id": "29912133"
+      },
+      "claim": {
+        "worker_id": "93ddf7d038f741d3b78fde0cf1f25e63-shard-0",
+        "claimed_at": "2026-12-12T13:21:19.953150+00:00",
+        "lease_expires_at": "2026-12-12T19:21:19.953150+00:00",
+        "run_id": "48972545162"
       }
     },
     "19982": {
@@ -149545,6 +149551,12 @@
         "size_bytes": 975100000,
         "prepared_at": "2026-11-11T05:20:01.782170+00:00",
         "relay_source_id": "11994914"
+      },
+      "claim": {
+        "worker_id": "a297a8a4028041c3840a778e386b7d56-shard-0",
+        "claimed_at": "2026-12-12T13:21:15.542377+00:00",
+        "lease_expires_at": "2026-12-12T19:21:15.542377+00:00",
+        "run_id": "48972545162"
       }
     },
     "24145": {
@@ -490647,15 +490659,32 @@
       }
     },
     "16250": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33079595",
+          "reason": "Request failed for https://sdilej.cz/33079595/uvidime-e-poi-si-vede-2025-1080p-h264-cz-komedie.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:21:20.422218+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33079595",
         "display_name": "E poi si vede 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:21:10.499551+00:00"
+        "planned_at": "2026-12-12T13:21:18.263838+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33079595",
+        "requested_at": "2026-12-12T13:21:20.422201+00:00"
       }
     },
     "16316": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32416388",
+        "display_name": "The Christmas Brew 1080p CZ Dabing",
+        "planned_at": "2026-12-12T13:21:18.731629+00:00"
+      }
     },
     "31644": {
       "attempts": []
@@ -492312,5 +492341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:21:10.499569+00:00"
+  "updated_at": "2026-12-12T13:21:20.422223+00:00"
 }
