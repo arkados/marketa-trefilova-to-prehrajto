@@ -482463,17 +482463,23 @@
       }
     },
     "26051": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34630406",
+          "reason": "Request failed for https://sdilej.cz/34630406/svatek-veritelu-1939-pro-pametniky-komedie-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:09:25.663615+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34630406",
         "display_name": "Svátek věřitelů 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:09:15.857641+00:00"
       },
-      "claim": {
-        "worker_id": "9db9d13fa8e14edfbd45bcd811c7b70c-shard-0",
-        "claimed_at": "2026-12-12T10:09:21.061424+00:00",
-        "lease_expires_at": "2026-12-12T16:09:21.061424+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34630406",
+        "requested_at": "2026-12-12T10:09:25.663597+00:00"
       }
     },
     "11498": {
@@ -485360,5 +485366,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:09:21.061452+00:00"
+  "updated_at": "2026-12-12T10:09:25.663622+00:00"
 }
