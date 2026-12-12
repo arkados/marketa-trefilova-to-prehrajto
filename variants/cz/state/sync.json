@@ -480369,11 +480369,23 @@
       }
     },
     "16333": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33726991",
+          "reason": "Request failed for https://sdilej.cz/33726991/bubak-2025-webrip-cesky-dabing.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:47:57.066872+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33726991",
         "display_name": "Bubák 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:47:49.498124+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33726991",
+        "requested_at": "2026-12-12T09:47:57.066850+00:00"
       }
     },
     "6797": {
@@ -483570,5 +483582,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:47:50.044912+00:00"
+  "updated_at": "2026-12-12T09:47:57.066880+00:00"
 }
