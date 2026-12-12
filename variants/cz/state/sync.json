@@ -479943,17 +479943,23 @@
       }
     },
     "24572": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27483695",
+          "reason": "Request failed for https://sdilej.cz/27483695/svatebni-cesta-1938-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:43:02.663453+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27483695",
         "display_name": "Svatební cesta SD CZ Dabing",
         "planned_at": "2026-12-12T09:42:47.320315+00:00"
       },
-      "claim": {
-        "worker_id": "4b78c28161fd4dcc82e80791b039180b-shard-0",
-        "claimed_at": "2026-12-12T09:42:53.786846+00:00",
-        "lease_expires_at": "2026-12-12T15:42:53.786846+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "27483695",
+        "requested_at": "2026-12-12T09:43:02.663434+00:00"
       }
     },
     "16466": {
@@ -483213,5 +483219,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:42:54.290979+00:00"
+  "updated_at": "2026-12-12T09:43:02.663459+00:00"
 }
