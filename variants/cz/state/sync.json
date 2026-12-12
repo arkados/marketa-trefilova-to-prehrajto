@@ -486398,17 +486398,23 @@
       }
     },
     "24224": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "6405333",
+          "reason": "Request failed for https://sdilej.cz/6405333/cesta-ke-stesti-1951-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:58:11.738766+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "6405333",
         "display_name": "Way Leading to Happiness SD CZ Dabing",
         "planned_at": "2026-12-12T10:58:03.925978+00:00"
       },
-      "claim": {
-        "worker_id": "543b82b7b25340cea4bb5b0c14dbdbf9-shard-0",
-        "claimed_at": "2026-12-12T10:58:08.360820+00:00",
-        "lease_expires_at": "2026-12-12T16:58:08.360820+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "6405333",
+        "requested_at": "2026-12-12T10:58:11.738750+00:00"
       }
     },
     "24290": {
@@ -488687,5 +488693,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:58:08.360845+00:00"
+  "updated_at": "2026-12-12T10:58:11.738774+00:00"
 }
