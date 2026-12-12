@@ -250849,13 +250849,6 @@
           "source_id": "29656886",
           "target_video_id": "31324265",
           "permanent": false,
-          "attempted_at": "2026-12-11T06:52:31.746808+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29656886",
-          "target_video_id": "31324265",
-          "permanent": false,
           "attempted_at": "2026-12-11T10:59:14.999976+00:00"
         },
         {
@@ -250864,6 +250857,14 @@
           "target_video_id": "31324265",
           "permanent": false,
           "attempted_at": "2026-12-11T15:07:45.268367+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "29656886",
+          "target_video_id": "31324265",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T22:38:18.811364+00:00"
         }
       ],
       "last_plan": {
@@ -250877,12 +250878,6 @@
         "size_bytes": 2474424554,
         "prepared_at": "2026-11-24T06:36:39.372830+00:00",
         "relay_source_id": "29656886"
-      },
-      "claim": {
-        "worker_id": "0342a34a1621482aa3f709e0102c862d-shard-0",
-        "claimed_at": "2026-12-12T22:36:22.406772+00:00",
-        "lease_expires_at": "2026-12-13T04:36:22.406772+00:00",
-        "run_id": "49027554162"
       }
     },
     "26037": {
@@ -251032,7 +251027,7 @@
       "last_plan": {
         "source_id": "32138633",
         "display_name": "The Last Showgirl 4K CZ Dabing",
-        "planned_at": "2026-12-12T22:36:59.954104+00:00"
+        "planned_at": "2026-12-12T22:37:28.215132+00:00"
       },
       "previous_target_id": "31324407",
       "prepared": {
@@ -251040,6 +251035,12 @@
         "size_bytes": 4390414697,
         "prepared_at": "2026-11-24T06:40:30.765556+00:00",
         "relay_source_id": "32138633"
+      },
+      "claim": {
+        "worker_id": "023d6614b110474e8457f15f812e688c-shard-0",
+        "claimed_at": "2026-12-12T22:37:29.517593+00:00",
+        "lease_expires_at": "2026-12-13T04:37:29.517593+00:00",
+        "run_id": "49027554162"
       }
     },
     "13705": {
@@ -491492,7 +491493,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T22:37:00.431804+00:00"
+        "planned_at": "2026-12-12T22:37:28.722879+00:00"
       }
     },
     "4049": {
@@ -493049,5 +493050,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T22:37:21.859638+00:00"
+  "updated_at": "2026-12-12T22:38:18.811380+00:00"
 }
