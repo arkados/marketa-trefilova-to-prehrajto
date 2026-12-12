@@ -167178,12 +167178,24 @@
       }
     },
     "26737": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34709532",
+          "reason": "Request failed for https://sdilej.cz/34709532/cabin-fever-2-spring-fever-behind-the-scenes-2010-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:44:52.914810+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34709532",
         "display_name": "Cabin Fever 2: Spring Fever - Behind the Scenes (2010) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:44:47.754933+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34709532",
+        "requested_at": "2026-12-12T09:44:52.914791+00:00"
       }
     },
     "21074": {
@@ -168313,5 +168325,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:44:47.754948+00:00"
+  "updated_at": "2026-12-12T09:44:52.914818+00:00"
 }
