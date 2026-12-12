@@ -486746,14 +486746,32 @@
         "source_id": "24639716",
         "display_name": "Don't Say No, Girl! SD CZ Dabing",
         "planned_at": "2026-12-12T11:02:44.378474+00:00"
+      },
+      "claim": {
+        "worker_id": "e5864bc82c69451694ceb254f7b82358-shard-0",
+        "claimed_at": "2026-12-12T11:02:56.671184+00:00",
+        "lease_expires_at": "2026-12-12T17:02:56.671184+00:00",
+        "run_id": "48947412774"
       }
     },
     "6853": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29623725",
+          "reason": "Request failed for https://sdilej.cz/29623725/prava-nevesta.webrip.cz.2020.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:02:57.247598+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29623725",
         "display_name": "Helene, die wahre Braut 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:02:44.815250+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29623725",
+        "requested_at": "2026-12-12T11:02:57.247579+00:00"
       }
     },
     "32139": {
@@ -488975,5 +488993,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:02:44.815267+00:00"
+  "updated_at": "2026-12-12T11:02:57.247604+00:00"
 }
