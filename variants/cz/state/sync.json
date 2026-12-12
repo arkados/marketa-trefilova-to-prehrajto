@@ -487207,15 +487207,32 @@
       }
     },
     "13957": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32756326",
+          "reason": "Request failed for https://sdilej.cz/32756326/historky-z-razicke-basty.-1979-cz-eh-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:07:55.521654+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32756326",
         "display_name": "Historky z Ražické bašty 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:07:49.546369+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32756326",
+        "requested_at": "2026-12-12T11:07:55.521636+00:00"
       }
     },
     "12454": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34675737",
+        "display_name": "Půl domu bez ženicha 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:07:55.005668+00:00"
+      }
     },
     "27106": {
       "attempts": []
@@ -489367,5 +489384,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:07:49.546386+00:00"
+  "updated_at": "2026-12-12T11:07:55.521662+00:00"
 }
