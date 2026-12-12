@@ -171021,12 +171021,24 @@
       }
     },
     "33804": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34721442",
+          "reason": "Request failed for https://sdilej.cz/34721442/the-roughnecks-2014-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:56:20.320837+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34721442",
         "display_name": "The Roughnecks (2014) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:56:15.512321+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34721442",
+        "requested_at": "2026-12-12T10:56:20.320820+00:00"
       }
     },
     "26040": {
@@ -171613,5 +171625,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:56:15.658238+00:00"
+  "updated_at": "2026-12-12T10:56:20.320843+00:00"
 }
