@@ -163296,18 +163296,24 @@
       }
     },
     "57459391": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25924975",
+          "reason": "Request failed for https://sdilej.cz/25924975/zkouska-umeni-2022-docu-1080p-web-dl-aac2.0-h.264-nogrp.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:51.717103+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25924975",
         "display_name": "Zkouska umeni 2022 DOCU 1080p WEB-DL AAC2.0 H.264-NOGRP.mkv",
         "planned_at": "2026-12-12T09:23:45.908939+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "6142e3cbe4cd402f8be04d31f71ba1b6-shard-0",
-        "claimed_at": "2026-12-12T09:23:49.930378+00:00",
-        "lease_expires_at": "2026-12-12T15:23:49.930378+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "25924975",
+        "requested_at": "2026-12-12T09:23:51.717084+00:00"
       }
     },
     "34806": {
@@ -167389,5 +167395,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:49.930403+00:00"
+  "updated_at": "2026-12-12T09:23:51.717112+00:00"
 }
