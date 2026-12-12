@@ -167262,18 +167262,24 @@
       }
     },
     "33240": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787472",
+          "reason": "Request failed for https://sdilej.cz/34787472/recepty-doktora-kudrny-1976-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:45:24.234628+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787472",
         "display_name": "Recepty doktora Kudrny (1976).mp4",
         "planned_at": "2026-12-12T09:45:18.070408+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "a227687f386f4da5a08130b1504ba00f-shard-0",
-        "claimed_at": "2026-12-12T09:45:22.245728+00:00",
-        "lease_expires_at": "2026-12-12T15:45:22.245728+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787472",
+        "requested_at": "2026-12-12T09:45:24.234613+00:00"
       }
     },
     "34523": {
@@ -168391,5 +168397,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:45:22.458676+00:00"
+  "updated_at": "2026-12-12T09:45:24.234634+00:00"
 }
