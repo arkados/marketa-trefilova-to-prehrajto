@@ -169005,18 +169005,24 @@
       }
     },
     "11635": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786444",
+          "reason": "Request failed for https://sdilej.cz/34786444/zatah-1986-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:22:20.257172+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786444",
         "display_name": "Zátah (1986).mp4",
         "planned_at": "2026-12-12T10:22:13.445595+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "cb16479c746c44e3a14f5e5cdfe8adbe-shard-0",
-        "claimed_at": "2026-12-12T10:22:18.114879+00:00",
-        "lease_expires_at": "2026-12-12T16:22:18.114879+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786444",
+        "requested_at": "2026-12-12T10:22:20.257156+00:00"
       }
     },
     "33029": {
@@ -169885,5 +169891,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:22:18.114902+00:00"
+  "updated_at": "2026-12-12T10:22:20.257180+00:00"
 }
