@@ -169446,12 +169446,24 @@
       }
     },
     "31057": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34904004",
+          "reason": "Request failed for https://sdilej.cz/34904004/naruto------2013-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:31:15.045080+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34904004",
         "display_name": "NARUTO-ナルト-疾風伝サニー・サイド・バトル (2013).mp4",
         "planned_at": "2026-12-12T10:31:10.224325+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34904004",
+        "requested_at": "2026-12-12T10:31:15.045064+00:00"
       }
     },
     "14699": {
@@ -169461,6 +169473,12 @@
         "display_name": "Krkavci (1983).mp4",
         "planned_at": "2026-12-12T10:31:10.385448+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "09579edde1f349eb90736b34410ddb55-shard-0",
+        "claimed_at": "2026-12-12T10:31:14.805894+00:00",
+        "lease_expires_at": "2026-12-12T16:31:14.805894+00:00",
+        "run_id": "48947412774"
       }
     },
     "15151": {
@@ -170263,5 +170281,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:31:10.385464+00:00"
+  "updated_at": "2026-12-12T10:31:15.045084+00:00"
 }
