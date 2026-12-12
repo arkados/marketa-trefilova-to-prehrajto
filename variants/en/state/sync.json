@@ -22835,14 +22835,6 @@
     "20937": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "9657833",
-          "target_video_id": "30988255",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-11T16:46:53.579928+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "9657833",
           "target_video_id": "30988255",
@@ -22855,12 +22847,19 @@
           "target_video_id": "30988255",
           "permanent": false,
           "attempted_at": "2026-12-11T19:03:44.441965+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "9657833",
+          "target_video_id": "30988255",
+          "permanent": false,
+          "attempted_at": "2026-12-12T19:03:49.007497+00:00"
         }
       ],
       "last_plan": {
         "source_id": "9657833",
         "display_name": "The Place SD CZ titulky",
-        "planned_at": "2026-12-11T19:03:15.283838+00:00"
+        "planned_at": "2026-12-12T19:03:44.756783+00:00"
       },
       "previous_target_id": "30988255",
       "prepared": {
@@ -101406,5 +101405,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T18:26:05.590986+00:00"
+  "updated_at": "2026-12-12T19:03:49.007515+00:00"
 }
