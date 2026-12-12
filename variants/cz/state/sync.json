@@ -484809,17 +484809,23 @@
       }
     },
     "14641": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29555563",
+          "reason": "Request failed for https://sdilej.cz/29555563/-o.zlatem.tolaru.webrip.cz.2020.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:36:46.797261+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29555563",
         "display_name": "Das Märchen vom goldenen Taler 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:36:37.476506+00:00"
       },
-      "claim": {
-        "worker_id": "f2be55f1d17a48c5ba258c2a2b49ab28-shard-0",
-        "claimed_at": "2026-12-12T10:36:42.786348+00:00",
-        "lease_expires_at": "2026-12-12T16:36:42.786348+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "29555563",
+        "requested_at": "2026-12-12T10:36:46.797246+00:00"
       }
     },
     "13077": {
@@ -487344,5 +487350,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:36:43.206308+00:00"
+  "updated_at": "2026-12-12T10:36:46.797267+00:00"
 }
