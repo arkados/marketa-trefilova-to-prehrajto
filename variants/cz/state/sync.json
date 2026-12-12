@@ -482423,11 +482423,23 @@
       }
     },
     "25825": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33810788",
+          "reason": "Request failed for https://sdilej.cz/33810788/bohac-a-chudak-2005-pohadka-1080p.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:08:53.930708+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33810788",
         "display_name": "Boháč a chudák 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:08:47.853445+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33810788",
+        "requested_at": "2026-12-12T10:08:53.930691+00:00"
       }
     },
     "28728": {
@@ -482436,6 +482448,12 @@
         "source_id": "34400701",
         "display_name": "Tchyně a uzený 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:08:48.282240+00:00"
+      },
+      "claim": {
+        "worker_id": "1258a3f471f34d3aaae47db515d56d45-shard-0",
+        "claimed_at": "2026-12-12T10:08:53.479973+00:00",
+        "lease_expires_at": "2026-12-12T16:08:53.479973+00:00",
+        "run_id": "48947412774"
       }
     },
     "26051": {
@@ -485320,5 +485338,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:08:48.282258+00:00"
+  "updated_at": "2026-12-12T10:08:53.930713+00:00"
 }
