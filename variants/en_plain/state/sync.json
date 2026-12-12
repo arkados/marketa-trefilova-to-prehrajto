@@ -172491,12 +172491,24 @@
       }
     },
     "31179": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34728537",
+          "reason": "Request failed for https://sdilej.cz/34728537/umlcene-svedectvi-2021-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:20:41.125064+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34728537",
         "display_name": "Umlčené svědectví (2021) CZ Titulky.mp4",
-        "planned_at": "2026-12-12T11:20:31.045690+00:00",
+        "planned_at": "2026-12-12T11:20:40.248134+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34728537",
+        "requested_at": "2026-12-12T11:20:41.125048+00:00"
       }
     },
     "17636": {
@@ -172504,7 +172516,7 @@
       "last_plan": {
         "source_id": "34755797",
         "display_name": "Byt (1979) CZ Titulky.mp4",
-        "planned_at": "2026-12-12T11:20:19.290263+00:00",
+        "planned_at": "2026-12-12T11:20:40.398762+00:00",
         "preserve_source_name": true
       }
     },
@@ -172873,5 +172885,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:20:31.045705+00:00"
+  "updated_at": "2026-12-12T11:20:41.125070+00:00"
 }
