@@ -479177,17 +479177,23 @@
       }
     },
     "35053": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24423727",
+          "reason": "Request failed for https://sdilej.cz/24423727/bila-vrana-1938-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:34:31.179293+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24423727",
         "display_name": "Bílá vrána SD CZ Dabing",
         "planned_at": "2026-12-12T09:34:21.597546+00:00"
       },
-      "claim": {
-        "worker_id": "d30ec57105664d26aa6a910b3c33e891-shard-0",
-        "claimed_at": "2026-12-12T09:34:26.996314+00:00",
-        "lease_expires_at": "2026-12-12T15:34:26.996314+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "24423727",
+        "requested_at": "2026-12-12T09:34:31.179278+00:00"
       }
     },
     "31489": {
@@ -482572,5 +482578,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:34:26.996341+00:00"
+  "updated_at": "2026-12-12T09:34:31.179299+00:00"
 }
