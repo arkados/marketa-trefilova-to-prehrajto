@@ -98355,13 +98355,6 @@
           "source_id": "34880122",
           "target_video_id": "30925382",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:16:35.179469+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34880122",
-          "target_video_id": "30925382",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:14:23.314584+00:00"
         },
         {
@@ -98370,6 +98363,13 @@
           "target_video_id": "30925382",
           "permanent": false,
           "attempted_at": "2026-12-11T12:18:45.508007+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34880122",
+          "target_video_id": "30925382",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:43:09.373002+00:00"
         }
       ],
       "last_plan": {
@@ -98383,12 +98383,6 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-08T20:27:42.991125+00:00",
         "relay_source_id": "34880122"
-      },
-      "claim": {
-        "worker_id": "9cdbcf60ba0b4db4a133a9bdea2b6d83-shard-0",
-        "claimed_at": "2026-12-12T13:42:58.844595+00:00",
-        "lease_expires_at": "2026-12-12T19:42:58.844595+00:00",
-        "run_id": "48972545162"
       }
     },
     "12187": {
@@ -155484,7 +155478,7 @@
       "last_plan": {
         "source_id": "34694069",
         "display_name": "Na dvore je kun, séfe! (Na dvoře je kůň, šéfe!) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:43:01.501025+00:00"
+        "planned_at": "2026-12-12T13:43:10.754193+00:00"
       },
       "previous_target_id": "30988245",
       "prepared": {
@@ -491285,11 +491279,23 @@
       }
     },
     "36916": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34720979",
+          "reason": "Request failed for https://sdilej.cz/34720979/zdola-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:43:11.190880+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34720979",
         "display_name": "Zdola 1080p CZ Dabing",
         "planned_at": "2026-12-12T13:43:02.379665+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34720979",
+        "requested_at": "2026-12-12T13:43:11.190860+00:00"
       }
     },
     "7917": {
@@ -492850,5 +492856,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:43:02.379684+00:00"
+  "updated_at": "2026-12-12T13:43:11.190887+00:00"
 }
