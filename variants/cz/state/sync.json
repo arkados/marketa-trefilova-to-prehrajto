@@ -479117,17 +479117,23 @@
       }
     },
     "13108": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34679815",
+          "reason": "Request failed for https://sdilej.cz/34679815/anita-v-raji-1934-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:33:46.776969+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34679815",
         "display_name": "Anita v ráji SD CZ Dabing",
         "planned_at": "2026-12-12T09:33:39.015117+00:00"
       },
-      "claim": {
-        "worker_id": "60e6576cd42a48a8af961141cca5423d-shard-0",
-        "claimed_at": "2026-12-12T09:33:43.411189+00:00",
-        "lease_expires_at": "2026-12-12T15:33:43.411189+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34679815",
+        "requested_at": "2026-12-12T09:33:46.776953+00:00"
       }
     },
     "31429": {
@@ -482516,5 +482522,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:33:43.411226+00:00"
+  "updated_at": "2026-12-12T09:33:46.776976+00:00"
 }
