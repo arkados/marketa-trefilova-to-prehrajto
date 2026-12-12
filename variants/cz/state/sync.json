@@ -483815,15 +483815,32 @@
       }
     },
     "12702": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756315",
+          "reason": "Request failed for https://sdilej.cz/34756315/divka-svetovych-parametru-1980-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:25:06.945733+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756315",
         "display_name": "Dívka světových parametrů 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:24:59.039553+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34756315",
+        "requested_at": "2026-12-12T10:25:06.945714+00:00"
       }
     },
     "24050": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28003140",
+        "display_name": "Krb bez ohně SD CZ Dabing",
+        "planned_at": "2026-12-12T10:25:06.410370+00:00"
+      }
     },
     "36741": {
       "attempts": []
@@ -486494,5 +486511,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:24:59.039569+00:00"
+  "updated_at": "2026-12-12T10:25:06.945741+00:00"
 }
