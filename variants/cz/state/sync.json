@@ -484475,11 +484475,23 @@
       }
     },
     "36820": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30660608",
+          "reason": "Request failed for https://sdilej.cz/30660608/darounicka-poudacka.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:32:31.465317+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30660608",
         "display_name": "Darounická poudačka SD CZ Dabing",
         "planned_at": "2026-12-12T10:32:23.201650+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30660608",
+        "requested_at": "2026-12-12T10:32:31.465300+00:00"
       }
     },
     "32944": {
@@ -487055,5 +487067,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:32:23.901794+00:00"
+  "updated_at": "2026-12-12T10:32:31.465323+00:00"
 }
