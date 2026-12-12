@@ -352652,6 +352652,12 @@
         "size_bytes": 5763416064,
         "prepared_at": "2026-11-28T05:59:01.143895+00:00",
         "relay_source_id": "29001957"
+      },
+      "claim": {
+        "worker_id": "2de7834586854819be9ee38bfb03ff01-shard-0",
+        "claimed_at": "2026-12-12T11:31:44.049307+00:00",
+        "lease_expires_at": "2026-12-12T17:31:44.049307+00:00",
+        "run_id": "48947412774"
       }
     },
     "6769": {
@@ -488347,11 +488353,23 @@
       }
     },
     "16642": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23803585",
+          "reason": "Request failed for https://sdilej.cz/23803585/nejlepsi-pritel.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:31:44.479302+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23803585",
         "display_name": "A Girl's Best Friend SD CZ Dabing",
         "planned_at": "2026-12-12T11:31:38.241296+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "23803585",
+        "requested_at": "2026-12-12T11:31:44.479286+00:00"
       }
     },
     "17408": {
@@ -490341,5 +490359,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:31:38.672848+00:00"
+  "updated_at": "2026-12-12T11:31:44.479308+00:00"
 }
