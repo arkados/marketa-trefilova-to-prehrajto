@@ -168753,12 +168753,24 @@
       }
     },
     "31849": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714399",
+          "reason": "Request failed for https://sdilej.cz/34714399/nic-jako-driv-2018-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:16:28.899430+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714399",
         "display_name": "Nic jako dřív (2018) CZ.mp4",
         "planned_at": "2026-12-12T10:16:24.538403+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34714399",
+        "requested_at": "2026-12-12T10:16:28.899420+00:00"
       }
     },
     "32559": {
@@ -169663,5 +169675,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:16:24.538416+00:00"
+  "updated_at": "2026-12-12T10:16:28.899434+00:00"
 }
