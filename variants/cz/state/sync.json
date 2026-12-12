@@ -480063,17 +480063,23 @@
       }
     },
     "33806": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716718",
+          "reason": "Request failed for https://sdilej.cz/34716718/klatovsti-dragouni-1938-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:44:40.133234+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716718",
         "display_name": "Klatovští dragouni 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:44:30.296547+00:00"
       },
-      "claim": {
-        "worker_id": "2d4fd37377a044bd9d97e70cd51e5cc8-shard-0",
-        "claimed_at": "2026-12-12T09:44:35.263145+00:00",
-        "lease_expires_at": "2026-12-12T15:44:35.263145+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34716718",
+        "requested_at": "2026-12-12T09:44:40.133220+00:00"
       }
     },
     "32606": {
@@ -483320,5 +483326,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:44:35.263173+00:00"
+  "updated_at": "2026-12-12T09:44:40.133240+00:00"
 }
