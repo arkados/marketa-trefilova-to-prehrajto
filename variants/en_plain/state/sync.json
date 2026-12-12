@@ -173037,16 +173037,34 @@
       }
     },
     "16592": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639111",
+          "reason": "Request failed for https://sdilej.cz/34639111/hrdina-zapadu-1989-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:42:11.546465+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639111",
         "display_name": "Hrdina západu (1989) CZ.mp4",
-        "planned_at": "2026-12-12T11:42:01.280082+00:00",
+        "planned_at": "2026-12-12T11:42:10.590977+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34639111",
+        "requested_at": "2026-12-12T11:42:11.546450+00:00"
       }
     },
     "37146": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34787171",
+        "display_name": "İntikam Kadını (1979).mp4",
+        "planned_at": "2026-12-12T11:42:10.737783+00:00",
+        "preserve_source_name": true
+      }
     },
     "14721": {
       "attempts": []
@@ -173335,5 +173353,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:42:01.280097+00:00"
+  "updated_at": "2026-12-12T11:42:11.546471+00:00"
 }
