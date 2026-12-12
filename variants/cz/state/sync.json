@@ -67592,7 +67592,7 @@
       "last_plan": {
         "source_id": "25110317",
         "display_name": "Born Free 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:03:35.914740+00:00"
+        "planned_at": "2026-12-12T13:18:33.183845+00:00"
       },
       "previous_target_id": "31724047",
       "prepared": {
@@ -205327,13 +205327,6 @@
           "source_id": "28257165",
           "target_video_id": "31221483",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:00:43.845876+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28257165",
-          "target_video_id": "31221483",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:57:19.874812+00:00"
         },
         {
@@ -205342,6 +205335,13 @@
           "target_video_id": "31221483",
           "permanent": false,
           "attempted_at": "2026-12-11T12:03:30.926560+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "28257165",
+          "target_video_id": "31221483",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:18:35.401216+00:00"
         }
       ],
       "last_plan": {
@@ -205355,12 +205355,6 @@
         "size_bytes": 2700000000,
         "prepared_at": "2026-11-21T06:02:04.957871+00:00",
         "relay_source_id": "28257165"
-      },
-      "claim": {
-        "worker_id": "f839897ee30b4664847c1cb3f926ec62-shard-0",
-        "claimed_at": "2026-12-12T13:18:27.522773+00:00",
-        "lease_expires_at": "2026-12-12T19:18:27.522773+00:00",
-        "run_id": "48972545162"
       }
     },
     "5913": {
@@ -490533,11 +490527,23 @@
       }
     },
     "17229": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29957475",
+          "reason": "Request failed for https://sdilej.cz/29957475/soudce-a-drahokam-1983-1080p-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:18:35.838274+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29957475",
         "display_name": "Soudce a drahokam 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:18:22.455555+00:00"
+        "planned_at": "2026-12-12T13:18:33.680862+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29957475",
+        "requested_at": "2026-12-12T13:18:35.838258+00:00"
       }
     },
     "16363": {
@@ -490545,7 +490551,7 @@
       "last_plan": {
         "source_id": "33254794",
         "display_name": "Aurora Teagarden Mysteries: A Lesson in Murder 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:17:53.383480+00:00"
+        "planned_at": "2026-12-12T13:18:34.117302+00:00"
       }
     },
     "14368": {
@@ -492221,5 +492227,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:18:27.522803+00:00"
+  "updated_at": "2026-12-12T13:18:35.838296+00:00"
 }
