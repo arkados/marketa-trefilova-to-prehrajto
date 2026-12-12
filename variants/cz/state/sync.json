@@ -485724,15 +485724,32 @@
       }
     },
     "9640": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34174005",
+          "reason": "Request failed for https://sdilej.cz/34174005/to-ty-nosis-smulu-lasko-cz-dabing-2023-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:50:04.517028+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34174005",
         "display_name": "Smolu nosíš ty, láska 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:49:54.913792+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34174005",
+        "requested_at": "2026-12-12T10:50:04.517009+00:00"
       }
     },
     "14770": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34687103",
+        "display_name": "Bezva zuby na zásnuby 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:50:03.967296+00:00"
+      }
     },
     "15930": {
       "attempts": []
@@ -488109,5 +488126,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:49:55.564014+00:00"
+  "updated_at": "2026-12-12T10:50:04.517035+00:00"
 }
