@@ -168249,12 +168249,24 @@
       }
     },
     "12997": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34677801",
+          "reason": "Request failed for https://sdilej.cz/34677801/skryty-pramen-1974-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:07:34.047903+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34677801",
         "display_name": "Skrytý prameň (1974) CZ.mp4",
-        "planned_at": "2026-12-12T10:07:18.822901+00:00",
+        "planned_at": "2026-12-12T10:07:32.807033+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34677801",
+        "requested_at": "2026-12-12T10:07:34.047886+00:00"
       }
     },
     "17095": {
@@ -168262,7 +168274,7 @@
       "last_plan": {
         "source_id": "34774320",
         "display_name": "Dolphin Reef (2018).mp4",
-        "planned_at": "2026-12-12T10:07:19.420043+00:00",
+        "planned_at": "2026-12-12T10:07:32.951434+00:00",
         "preserve_source_name": true
       }
     },
@@ -169237,5 +169249,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:07:19.420060+00:00"
+  "updated_at": "2026-12-12T10:07:34.047908+00:00"
 }
