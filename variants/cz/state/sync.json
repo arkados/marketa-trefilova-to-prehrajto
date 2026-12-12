@@ -484829,11 +484829,23 @@
       }
     },
     "13077": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24359405",
+          "reason": "Request failed for https://sdilej.cz/24359405/dory-tramp-bernasek.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:36:56.546440+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24359405",
         "display_name": "Dobrý tramp Bernášek SD CZ Dabing",
         "planned_at": "2026-12-12T10:36:50.367169+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "24359405",
+        "requested_at": "2026-12-12T10:36:56.546420+00:00"
       }
     },
     "36825": {
@@ -487355,5 +487367,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:36:50.367184+00:00"
+  "updated_at": "2026-12-12T10:36:56.546448+00:00"
 }
