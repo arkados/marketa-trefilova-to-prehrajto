@@ -481429,15 +481429,32 @@
       }
     },
     "10880": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30619946",
+          "reason": "Request failed for https://sdilej.cz/30619946/kazdy-mlady-muz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:58:54.314708+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30619946",
         "display_name": "Každý mladý muž SD CZ Dabing",
         "planned_at": "2026-12-12T09:58:43.586221+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30619946",
+        "requested_at": "2026-12-12T09:58:54.314687+00:00"
       }
     },
     "13315": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34673665",
+        "display_name": "Pozdní láska (1935) 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:58:53.758051+00:00"
+      }
     },
     "10885": {
       "attempts": []
@@ -484471,5 +484488,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:58:43.586236+00:00"
+  "updated_at": "2026-12-12T09:58:54.314716+00:00"
 }
