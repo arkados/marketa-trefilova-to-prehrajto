@@ -172596,12 +172596,24 @@
       }
     },
     "14270": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758057",
+          "reason": "Request failed for https://sdilej.cz/34758057/hlas-toho-tretieho-1977-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:25:03.135099+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758057",
         "display_name": "Hlas toho tretieho (1977) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:24:58.400965+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758057",
+        "requested_at": "2026-12-12T11:25:03.135077+00:00"
       }
     },
     "31075": {
@@ -172963,5 +172975,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:24:58.400979+00:00"
+  "updated_at": "2026-12-12T11:25:03.135107+00:00"
 }
