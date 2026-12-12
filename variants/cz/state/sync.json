@@ -487807,15 +487807,32 @@
       }
     },
     "14816": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34687226",
+          "reason": "Request failed for https://sdilej.cz/34687226/ententyny-1971-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:16:57.324813+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34687226",
         "display_name": "Ententýny 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:16:49.400245+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34687226",
+        "requested_at": "2026-12-12T11:16:57.324794+00:00"
       }
     },
     "30164": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34713128",
+        "display_name": "Reflections (2008) [ID 30164] 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:16:56.790012+00:00"
+      }
     },
     "12770": {
       "attempts": []
@@ -489877,5 +489894,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:16:49.848731+00:00"
+  "updated_at": "2026-12-12T11:16:57.324820+00:00"
 }
