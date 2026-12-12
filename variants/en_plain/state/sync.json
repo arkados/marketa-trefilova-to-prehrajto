@@ -169509,12 +169509,24 @@
       }
     },
     "15982": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772155",
+          "reason": "Request failed for https://sdilej.cz/34772155/v-jeho-rukach-2022-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:33:49.516529+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772155",
         "display_name": "V jeho rukách (2022).mp4",
         "planned_at": "2026-12-12T10:33:44.956731+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772155",
+        "requested_at": "2026-12-12T10:33:49.516516+00:00"
       }
     },
     "14658": {
@@ -170311,5 +170323,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:33:44.956745+00:00"
+  "updated_at": "2026-12-12T10:33:49.516533+00:00"
 }
