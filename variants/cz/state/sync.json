@@ -483186,11 +483186,23 @@
       }
     },
     "12747": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788211",
+          "reason": "Request failed for https://sdilej.cz/34788211/carmen-nejen-podle-bizeta-1968-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:18:15.950829+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788211",
         "display_name": "Carmen nejen podle Bizeta SD CZ Dabing",
         "planned_at": "2026-12-12T10:18:10.084052+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34788211",
+        "requested_at": "2026-12-12T10:18:15.950814+00:00"
       }
     },
     "33081": {
@@ -483199,6 +483211,12 @@
         "source_id": "34716098",
         "display_name": "Kdo přichází před půlnocí 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:18:10.517158+00:00"
+      },
+      "claim": {
+        "worker_id": "5423830d95c24888903c68595db6c041-shard-0",
+        "claimed_at": "2026-12-12T10:18:15.475870+00:00",
+        "lease_expires_at": "2026-12-12T16:18:15.475870+00:00",
+        "run_id": "48947412774"
       }
     },
     "32497": {
@@ -485966,5 +485984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:18:10.517174+00:00"
+  "updated_at": "2026-12-12T10:18:15.950834+00:00"
 }
