@@ -424995,13 +424995,6 @@
           "source_id": "32799144",
           "target_video_id": "31610969",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:40:04.701347+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32799144",
-          "target_video_id": "31610969",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:38:18.602111+00:00"
         },
         {
@@ -425010,6 +425003,13 @@
           "target_video_id": "31610969",
           "permanent": false,
           "attempted_at": "2026-12-11T11:45:21.023267+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32799144",
+          "target_video_id": "31610969",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:59:06.740822+00:00"
         }
       ],
       "last_plan": {
@@ -425023,12 +425023,6 @@
         "size_bytes": 2529211047,
         "prepared_at": "2026-12-01T19:59:17.635104+00:00",
         "relay_source_id": "32799144"
-      },
-      "claim": {
-        "worker_id": "042271bd9db74bf78a627ceda9e7beaa-shard-0",
-        "claimed_at": "2026-12-12T11:59:00.002602+00:00",
-        "lease_expires_at": "2026-12-12T17:59:00.002602+00:00",
-        "run_id": "48947412774"
       }
     },
     "14388": {
@@ -425441,7 +425435,7 @@
       "last_plan": {
         "source_id": "34821078",
         "display_name": "Ryde SD CZ Dabing",
-        "planned_at": "2026-12-11T11:45:23.589463+00:00"
+        "planned_at": "2026-12-12T11:59:03.625879+00:00"
       },
       "previous_target_id": "31611520",
       "prepared": {
@@ -425449,6 +425443,12 @@
         "size_bytes": 1091073675,
         "prepared_at": "2026-12-01T20:20:39.024953+00:00",
         "relay_source_id": "34821078"
+      },
+      "claim": {
+        "worker_id": "4eff05c1b7934bd5953ef1fee501739e-shard-0",
+        "claimed_at": "2026-12-12T11:59:06.305610+00:00",
+        "lease_expires_at": "2026-12-12T17:59:06.305610+00:00",
+        "run_id": "48947412774"
       }
     },
     "19702": {
@@ -489196,15 +489196,32 @@
       }
     },
     "20830": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34478748",
+          "reason": "Request failed for https://sdilej.cz/34478748/manzel-na-hodinu-2016-cz-dabing-1080p-fhd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:59:07.171659+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34478748",
         "display_name": "Manzel na hodinu 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:58:55.851820+00:00"
+        "planned_at": "2026-12-12T11:59:04.134774+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34478748",
+        "requested_at": "2026-12-12T11:59:07.171638+00:00"
       }
     },
     "37201": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34771296",
+        "display_name": "Doktor na tripu 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:59:04.583133+00:00"
+      }
     },
     "16233": {
       "attempts": []
@@ -491056,5 +491073,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:59:00.002627+00:00"
+  "updated_at": "2026-12-12T11:59:07.171666+00:00"
 }
