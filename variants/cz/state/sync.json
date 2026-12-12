@@ -483286,11 +483286,23 @@
       }
     },
     "6784": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31074225",
+          "reason": "Request failed for https://sdilej.cz/31074225/7-komedii-07-2025-fhd-kdyz-lumpa-trapi-pumpa-s-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:19:06.013957+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31074225",
         "display_name": "Když lumpa trápí pumpa 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:19:00.203436+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31074225",
+        "requested_at": "2026-12-12T10:19:06.013940+00:00"
       }
     },
     "34201": {
@@ -483299,6 +483311,12 @@
         "source_id": "34717882",
         "display_name": "Vrak 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:19:00.634792+00:00"
+      },
+      "claim": {
+        "worker_id": "fefc1f92b6484e619a9d80daa6faf18d-shard-0",
+        "claimed_at": "2026-12-12T10:19:05.571305+00:00",
+        "lease_expires_at": "2026-12-12T16:19:05.571305+00:00",
+        "run_id": "48947412774"
       }
     },
     "33770": {
@@ -486051,5 +486069,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:19:00.634809+00:00"
+  "updated_at": "2026-12-12T10:19:06.013963+00:00"
 }
