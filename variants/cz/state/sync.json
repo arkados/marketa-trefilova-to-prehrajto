@@ -479360,17 +479360,23 @@
       }
     },
     "31990": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30659376",
+          "reason": "Request failed for https://sdilej.cz/30659376/zborov.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:36:20.802173+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30659376",
         "display_name": "Zborov SD CZ Dabing",
         "planned_at": "2026-12-12T09:36:11.075819+00:00"
       },
-      "claim": {
-        "worker_id": "11973ebd5235434eaf3c08c74646a9dd-shard-0",
-        "claimed_at": "2026-12-12T09:36:16.564913+00:00",
-        "lease_expires_at": "2026-12-12T15:36:16.564913+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30659376",
+        "requested_at": "2026-12-12T09:36:20.802156+00:00"
       }
     },
     "28892": {
@@ -482725,5 +482731,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:36:16.564942+00:00"
+  "updated_at": "2026-12-12T09:36:20.802179+00:00"
 }
