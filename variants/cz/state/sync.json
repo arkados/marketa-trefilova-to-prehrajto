@@ -483072,15 +483072,32 @@
       }
     },
     "13868": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34684329",
+          "reason": "Request failed for https://sdilej.cz/34684329/evo-vdej-se-1984-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:16:53.292728+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34684329",
         "display_name": "Evo, vdej se! 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:16:45.321509+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34684329",
+        "requested_at": "2026-12-12T10:16:53.292709+00:00"
       }
     },
     "24049": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29786890",
+        "display_name": "Kariéra matky Lízalky SD CZ Dabing",
+        "planned_at": "2026-12-12T10:16:52.745320+00:00"
+      }
     },
     "29499": {
       "attempts": []
@@ -485865,5 +485882,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:16:45.321524+00:00"
+  "updated_at": "2026-12-12T10:16:53.292735+00:00"
 }
