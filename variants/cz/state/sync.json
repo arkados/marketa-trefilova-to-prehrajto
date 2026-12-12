@@ -485341,15 +485341,32 @@
       }
     },
     "34017": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28180912",
+          "reason": "Request failed for https://sdilej.cz/28180912/sedmeho-dne-vecer-tvrip-ford.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:44:19.441153+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28180912",
         "display_name": "Sedmého dne večer SD CZ Dabing",
         "planned_at": "2026-12-12T10:44:11.185387+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28180912",
+        "requested_at": "2026-12-12T10:44:19.441135+00:00"
       }
     },
     "14180": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32083022",
+        "display_name": "Die drei Königskinder 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:44:18.867397+00:00"
+      }
     },
     "11293": {
       "attempts": []
@@ -487786,5 +487803,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:44:11.185403+00:00"
+  "updated_at": "2026-12-12T10:44:19.441161+00:00"
 }
