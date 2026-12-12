@@ -170832,12 +170832,24 @@
       }
     },
     "32045": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714658",
+          "reason": "Request failed for https://sdilej.cz/34714658/zlata-slepice-1981-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:52:19.686011+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714658",
         "display_name": "Zlatá slepice (1981) CZ.mp4",
         "planned_at": "2026-12-12T10:52:13.826255+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34714658",
+        "requested_at": "2026-12-12T10:52:19.685992+00:00"
       }
     },
     "35787": {
@@ -171445,5 +171457,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:52:13.826268+00:00"
+  "updated_at": "2026-12-12T10:52:19.686019+00:00"
 }
