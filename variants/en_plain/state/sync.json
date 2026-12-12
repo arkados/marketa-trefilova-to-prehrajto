@@ -171714,12 +171714,24 @@
       }
     },
     "33825": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716728",
+          "reason": "Request failed for https://sdilej.cz/34716728/dream-hotel-2002-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:08:26.083286+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716728",
         "display_name": "Dream Hotel (2002) CZ Dabing.mp4",
         "planned_at": "2026-12-12T11:08:23.143845+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716728",
+        "requested_at": "2026-12-12T11:08:26.083266+00:00"
       }
     },
     "17614": {
@@ -172201,5 +172213,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:08:23.143860+00:00"
+  "updated_at": "2026-12-12T11:08:26.083293+00:00"
 }
