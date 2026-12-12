@@ -167115,12 +167115,24 @@
       }
     },
     "37196": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756350",
+          "reason": "Request failed for https://sdilej.cz/34756350/troll-storm-2024-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:43:50.387464+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756350",
         "display_name": "Troll Storm (2024) SK Dabing.mp4",
         "planned_at": "2026-12-12T09:43:39.644520+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34756350",
+        "requested_at": "2026-12-12T09:43:50.387452+00:00"
       }
     },
     "11261": {
@@ -167130,6 +167142,12 @@
         "display_name": "Formula 1 - Febbre della velocità (1978) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:43:39.911110+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "f587ef8429954d1a8f327a4fa6df1266-shard-0",
+        "claimed_at": "2026-12-12T09:43:50.157025+00:00",
+        "lease_expires_at": "2026-12-12T15:43:50.157025+00:00",
+        "run_id": "48947412774"
       }
     },
     "34829": {
@@ -168265,5 +168283,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:43:39.911128+00:00"
+  "updated_at": "2026-12-12T09:43:50.387468+00:00"
 }
