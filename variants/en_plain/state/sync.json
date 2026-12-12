@@ -169068,12 +169068,24 @@
       }
     },
     "30826": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34774338",
+          "reason": "Request failed for https://sdilej.cz/34774338/dokud-nas-smrt-nespoji-2018-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:24:16.014233+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34774338",
         "display_name": "Dokud nás smrt nespojí (2018).mp4",
         "planned_at": "2026-12-12T10:24:11.345082+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34774338",
+        "requested_at": "2026-12-12T10:24:16.014213+00:00"
       }
     },
     "31569": {
@@ -169933,5 +169945,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:24:11.345096+00:00"
+  "updated_at": "2026-12-12T10:24:16.014240+00:00"
 }
