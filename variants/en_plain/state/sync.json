@@ -169341,12 +169341,24 @@
       }
     },
     "12963": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30255184",
+          "reason": "Request failed for https://sdilej.cz/30255184/skon-pala-rocku-1985-sk.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:29:23.459579+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30255184",
         "display_name": "Skon Pala Rocku (1985) Sk.avi",
         "planned_at": "2026-12-12T10:29:14.225917+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "30255184",
+        "requested_at": "2026-12-12T10:29:23.459563+00:00"
       }
     },
     "15581": {
@@ -169401,6 +169413,12 @@
         "display_name": "Výměna manželů 174 Jana a Renata (2020-02-05) alkohol.mp4",
         "planned_at": "2026-12-12T10:29:14.369471+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "47d1608211dc40e2b8b00dfb01fedd76-shard-0",
+        "claimed_at": "2026-12-12T10:29:23.243736+00:00",
+        "lease_expires_at": "2026-12-12T16:29:23.243736+00:00",
+        "run_id": "48947412774"
       }
     },
     "31057": {
@@ -170209,5 +170227,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:29:14.369488+00:00"
+  "updated_at": "2026-12-12T10:29:23.459585+00:00"
 }
