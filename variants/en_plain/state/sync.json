@@ -167661,16 +167661,34 @@
       }
     },
     "33778": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716689",
+          "reason": "Request failed for https://sdilej.cz/34716689/angolsky-denik-lekarky-1985-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:56:28.893795+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716689",
         "display_name": "Angolský deník lékařky (1985) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T09:56:15.011946+00:00",
+        "planned_at": "2026-12-12T09:56:27.779376+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716689",
+        "requested_at": "2026-12-12T09:56:28.893780+00:00"
       }
     },
     "15076": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34639075",
+        "display_name": "Origins Unknown: The Alien Presence on Earth (2021) CZ titulky.mp4",
+        "planned_at": "2026-12-12T09:56:28.058585+00:00",
+        "preserve_source_name": true
+      }
     },
     "26928": {
       "attempts": []
@@ -168727,5 +168745,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:56:15.854758+00:00"
+  "updated_at": "2026-12-12T09:56:28.893800+00:00"
 }
