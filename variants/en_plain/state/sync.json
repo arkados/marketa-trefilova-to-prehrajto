@@ -171399,12 +171399,24 @@
       }
     },
     "34838": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34641592",
+          "reason": "Request failed for https://sdilej.cz/34641592/rosamunde-pilcher-hra-svetel-1996-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:01:24.458805+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34641592",
         "display_name": "Rosamunde Pilcher: Hra světel (1996) CZ.mp4",
         "planned_at": "2026-12-12T11:01:21.599673+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34641592",
+        "requested_at": "2026-12-12T11:01:24.458788+00:00"
       }
     },
     "17468": {
@@ -171931,5 +171943,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:01:21.599687+00:00"
+  "updated_at": "2026-12-12T11:01:24.458812+00:00"
 }
