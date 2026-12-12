@@ -170013,18 +170013,24 @@
       }
     },
     "32619": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787506",
+          "reason": "Request failed for https://sdilej.cz/34787506/pomerancovy-kluk-1976-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:40:26.087369+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787506",
         "display_name": "Pomerančový kluk (1976).mp4",
         "planned_at": "2026-12-12T10:40:16.405460+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "10e40e825793492a872f7a09e791745e-shard-0",
-        "claimed_at": "2026-12-12T10:40:21.444752+00:00",
-        "lease_expires_at": "2026-12-12T16:40:21.444752+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787506",
+        "requested_at": "2026-12-12T10:40:26.087353+00:00"
       }
     },
     "35420": {
@@ -170755,5 +170761,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:40:21.444777+00:00"
+  "updated_at": "2026-12-12T10:40:26.087374+00:00"
 }
