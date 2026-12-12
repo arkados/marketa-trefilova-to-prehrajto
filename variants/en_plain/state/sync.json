@@ -170727,12 +170727,24 @@
       }
     },
     "17579": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639107",
+          "reason": "Request failed for https://sdilej.cz/34639107/predohra-1988-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:49:34.476916+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639107",
         "display_name": "Predohra (1988) CZ.mp4",
         "planned_at": "2026-12-12T10:49:29.708598+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34639107",
+        "requested_at": "2026-12-12T10:49:34.476900+00:00"
       }
     },
     "15875": {
@@ -171361,5 +171373,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:49:29.858108+00:00"
+  "updated_at": "2026-12-12T10:49:34.476921+00:00"
 }
