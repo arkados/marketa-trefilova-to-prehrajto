@@ -415860,6 +415860,12 @@
         "size_bytes": 1131784454,
         "prepared_at": "2026-12-01T04:41:39.112227+00:00",
         "relay_source_id": "6625738"
+      },
+      "claim": {
+        "worker_id": "2350fa3ea900436f88bd0663a96945c1-shard-0",
+        "claimed_at": "2026-12-12T11:56:40.996136+00:00",
+        "lease_expires_at": "2026-12-12T17:56:40.996136+00:00",
+        "run_id": "48947412774"
       }
     },
     "28611": {
@@ -489090,11 +489096,23 @@
       }
     },
     "11938": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34674933",
+          "reason": "Request failed for https://sdilej.cz/34674933/v-zaru-kralovske-lasky-1991-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:56:41.426404+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34674933",
         "display_name": "V žáru královské lásky SD CZ Dabing",
         "planned_at": "2026-12-12T11:56:34.725941+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34674933",
+        "requested_at": "2026-12-12T11:56:41.426388+00:00"
       }
     },
     "8377": {
@@ -490970,5 +490988,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:56:36.153852+00:00"
+  "updated_at": "2026-12-12T11:56:41.426410+00:00"
 }
