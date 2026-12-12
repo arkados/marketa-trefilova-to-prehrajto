@@ -480569,15 +480569,32 @@
       }
     },
     "33329": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716404",
+          "reason": "Request failed for https://sdilej.cz/34716404/robinsonka-1957-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:49:58.363219+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716404",
         "display_name": "Robinsonka SD CZ Dabing",
         "planned_at": "2026-12-12T09:49:51.014819+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34716404",
+        "requested_at": "2026-12-12T09:49:58.363199+00:00"
       }
     },
     "29566": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28102358",
+        "display_name": "Kulihrášek a zakletá princezna SD CZ Dabing",
+        "planned_at": "2026-12-12T09:49:57.805962+00:00"
+      }
     },
     "24390": {
       "attempts": []
@@ -483740,5 +483757,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:49:51.554872+00:00"
+  "updated_at": "2026-12-12T09:49:58.363226+00:00"
 }
