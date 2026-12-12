@@ -145752,7 +145752,7 @@
       "last_plan": {
         "source_id": "30410983",
         "display_name": "Stedrý vecer pana rady Vacátka (Štědrý večer pana rady Vacátka) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:03:02.900901+00:00"
+        "planned_at": "2026-12-12T13:17:39.215301+00:00"
       },
       "previous_target_id": "30987029",
       "prepared": {
@@ -145760,6 +145760,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-11T03:24:47.389155+00:00",
         "relay_source_id": "30410983"
+      },
+      "claim": {
+        "worker_id": "2447e688847744578357a88448e5f9ba-shard-0",
+        "claimed_at": "2026-12-12T13:17:40.949486+00:00",
+        "lease_expires_at": "2026-12-12T19:17:40.949486+00:00",
+        "run_id": "48972545162"
       }
     },
     "13346": {
@@ -490513,11 +490519,23 @@
       }
     },
     "14534": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23214359",
+          "reason": "Request failed for https://sdilej.cz/23214359/jak-se-vari-vanoce-cooking-up-christmas-2020-hd-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:17:42.114511+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23214359",
         "display_name": "Cooking Up Christmas 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:17:30.225421+00:00"
+        "planned_at": "2026-12-12T13:17:39.673876+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "23214359",
+        "requested_at": "2026-12-12T13:17:42.114495+00:00"
       }
     },
     "17229": {
@@ -490525,7 +490543,7 @@
       "last_plan": {
         "source_id": "29957475",
         "display_name": "Soudce a drahokam 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:17:18.504549+00:00"
+        "planned_at": "2026-12-12T13:17:40.150006+00:00"
       }
     },
     "16363": {
@@ -492204,5 +492222,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:17:35.310946+00:00"
+  "updated_at": "2026-12-12T13:17:42.114515+00:00"
 }
