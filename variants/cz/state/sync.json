@@ -484455,15 +484455,32 @@
       }
     },
     "24139": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34705417",
+          "reason": "Request failed for https://sdilej.cz/34705417/kvocna-1937-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:32:23.901786+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34705417",
         "display_name": "Mother-Hen 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:32:11.714834+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34705417",
+        "requested_at": "2026-12-12T10:32:23.901770+00:00"
       }
     },
     "36820": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30660608",
+        "display_name": "Darounická poudačka SD CZ Dabing",
+        "planned_at": "2026-12-12T10:32:23.201650+00:00"
+      }
     },
     "32944": {
       "attempts": []
@@ -487038,5 +487055,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:32:12.861275+00:00"
+  "updated_at": "2026-12-12T10:32:23.901794+00:00"
 }
