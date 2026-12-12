@@ -483632,15 +483632,38 @@
       }
     },
     "31889": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714464",
+          "reason": "Request failed for https://sdilej.cz/34714464/rubikova-kostka-1985-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:22:56.167309+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714464",
         "display_name": "Rubikova kostka 1080p CZ Dabing",
-        "planned_at": "2026-12-12T10:22:40.655511+00:00"
+        "planned_at": "2026-12-12T10:22:52.024154+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34714464",
+        "requested_at": "2026-12-12T10:22:56.167293+00:00"
       }
     },
     "31572": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "11999852",
+        "display_name": "Radost až do rána SD CZ Dabing",
+        "planned_at": "2026-12-12T10:22:52.731707+00:00"
+      },
+      "claim": {
+        "worker_id": "0d5ed54776c049b1b09a63d105dc92b0-shard-0",
+        "claimed_at": "2026-12-12T10:22:54.879111+00:00",
+        "lease_expires_at": "2026-12-12T16:22:54.879111+00:00",
+        "run_id": "48947412774"
+      }
     },
     "36928": {
       "attempts": []
@@ -486341,5 +486364,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:22:45.130660+00:00"
+  "updated_at": "2026-12-12T10:22:56.167314+00:00"
 }
