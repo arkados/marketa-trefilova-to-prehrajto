@@ -9521,7 +9521,7 @@
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-12T04:57:42.541770+00:00"
+        "planned_at": "2026-12-12T05:08:02.266953+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "9f77b5783e59472eae50afeefef86fc9-shard-0",
+        "claimed_at": "2026-12-12T05:08:03.085941+00:00",
+        "lease_expires_at": "2026-12-12T11:08:03.085941+00:00",
+        "run_id": "48924948318"
       }
     },
     "29922": {
@@ -477544,7 +477550,13 @@
         "target_video_id": "32008652",
         "size_bytes": 2157744257,
         "prepared_at": "2026-12-12T05:01:20.523434+00:00",
-        "relay_source_id": "12245403"
+        "relay_source_id": "12245403",
+        "transfer_receipt": {
+          "target_video_id": "32008652",
+          "size_bytes": 2157744257,
+          "source_bytes_read": 2157744257,
+          "http_status": 201
+        }
       }
     },
     "10625": {
@@ -477613,7 +477625,12 @@
       "attempts": []
     },
     "10601": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "18203487",
+        "display_name": "Nightbooks (2021) [ID 10601] 1080p CZ Dabing",
+        "planned_at": "2026-12-12T05:08:02.641132+00:00"
+      }
     },
     "10593": {
       "attempts": []
@@ -481172,5 +481189,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T05:07:56.501931+00:00"
+  "updated_at": "2026-12-12T05:10:44.155844+00:00"
 }
