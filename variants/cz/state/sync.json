@@ -479786,11 +479786,23 @@
       }
     },
     "29442": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34940440",
+          "reason": "Request failed for https://sdilej.cz/34940440/rano-budeme-moudrejsi-1977-drama-fhd-cz-dabing-1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:41:26.336394+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34940440",
         "display_name": "Ráno budeme moudřejší 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:41:19.029516+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34940440",
+        "requested_at": "2026-12-12T09:41:26.336375+00:00"
       }
     },
     "36915": {
@@ -483077,5 +483089,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:41:19.029530+00:00"
+  "updated_at": "2026-12-12T09:41:26.336402+00:00"
 }
