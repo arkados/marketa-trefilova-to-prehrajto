@@ -484595,15 +484595,32 @@
       }
     },
     "17112": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26747553",
+          "reason": "Request failed for https://sdilej.cz/26747553/absence-blizkosti-2017-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:34:07.085321+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26747553",
         "display_name": "Absence blízkosti 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:33:57.460467+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "26747553",
+        "requested_at": "2026-12-12T10:34:07.085301+00:00"
       }
     },
     "36737": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34720891",
+        "display_name": "Ivana v útoku SD CZ Dabing",
+        "planned_at": "2026-12-12T10:34:06.525143+00:00"
+      }
     },
     "12817": {
       "attempts": []
@@ -487157,5 +487174,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:33:57.460484+00:00"
+  "updated_at": "2026-12-12T10:34:07.085328+00:00"
 }
