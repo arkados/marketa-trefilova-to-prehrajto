@@ -483386,11 +483386,23 @@
       }
     },
     "12805": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "19552184",
+          "reason": "Request failed for https://sdilej.cz/19552184/cerny-vlk.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:20:20.943993+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "19552184",
         "display_name": "Černý vlk 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:20:15.429664+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "19552184",
+        "requested_at": "2026-12-12T10:20:20.943982+00:00"
       }
     },
     "4902": {
@@ -486136,5 +486148,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:20:15.866646+00:00"
+  "updated_at": "2026-12-12T10:20:20.943998+00:00"
 }
