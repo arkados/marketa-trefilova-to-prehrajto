@@ -167367,12 +167367,24 @@
       }
     },
     "31968": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786027",
+          "reason": "Request failed for https://sdilej.cz/34786027/volna-noha-1990-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:48:14.852941+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786027",
         "display_name": "Volná noha (1990).mp4",
         "planned_at": "2026-12-12T09:48:11.621235+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34786027",
+        "requested_at": "2026-12-12T09:48:14.852919+00:00"
       }
     },
     "36782": {
@@ -168475,5 +168487,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:48:11.621247+00:00"
+  "updated_at": "2026-12-12T09:48:14.852949+00:00"
 }
