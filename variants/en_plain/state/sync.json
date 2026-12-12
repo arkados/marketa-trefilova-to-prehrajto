@@ -173352,12 +173352,24 @@
       }
     },
     "17609": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34785949",
+          "reason": "Request failed for https://sdilej.cz/34785949/mario-zapiskaj...-1991-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:50:39.946514+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34785949",
         "display_name": "Mário, zapískaj...! (1991).mp4",
         "planned_at": "2026-12-12T11:50:34.917541+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34785949",
+        "requested_at": "2026-12-12T11:50:39.946496+00:00"
       }
     },
     "8559": {
@@ -173605,5 +173617,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:50:34.917556+00:00"
+  "updated_at": "2026-12-12T11:50:39.946521+00:00"
 }
