@@ -329944,7 +329944,7 @@
       "last_plan": {
         "source_id": "18513257",
         "display_name": "Malignant 4K CZ Dabing",
-        "planned_at": "2026-12-11T11:22:18.711046+00:00"
+        "planned_at": "2026-12-12T11:24:39.334615+00:00"
       },
       "previous_target_id": "31450966",
       "prepared": {
@@ -329952,6 +329952,12 @@
         "size_bytes": 15595395476,
         "prepared_at": "2026-11-27T01:04:25.419057+00:00",
         "relay_source_id": "18513257"
+      },
+      "claim": {
+        "worker_id": "a7c2351d3eae45a1b3b5c33bc59377b2-shard-0",
+        "claimed_at": "2026-12-12T11:24:41.493740+00:00",
+        "lease_expires_at": "2026-12-12T17:24:41.493740+00:00",
+        "run_id": "48947412774"
       }
     },
     "12295": {
@@ -488067,15 +488073,32 @@
       }
     },
     "16244": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35055374",
+          "reason": "Request failed for https://sdilej.cz/35055374/princezna-na-hrasku-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:24:41.958785+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35055374",
         "display_name": "Princezna na hrášku SD CZ Dabing",
-        "planned_at": "2026-12-12T11:24:29.749843+00:00"
+        "planned_at": "2026-12-12T11:24:39.792359+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35055374",
+        "requested_at": "2026-12-12T11:24:41.958769+00:00"
       }
     },
     "16980": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "14024650",
+        "display_name": "Der Island-Krimi: Der Tote im Westfjord 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:24:40.262267+00:00"
+      }
     },
     "16708": {
       "attempts": []
@@ -490098,5 +490121,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:24:34.080151+00:00"
+  "updated_at": "2026-12-12T11:24:41.958790+00:00"
 }
