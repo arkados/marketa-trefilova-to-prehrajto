@@ -174822,18 +174822,24 @@
       }
     },
     "17581": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34899356",
+          "reason": "Request failed for https://sdilej.cz/34899356/rodinne-portrety-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:24:06.586965+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34899356",
         "display_name": "Rodinné portréty (2019) CZ Dabing.mp4",
         "planned_at": "2026-12-12T13:24:00.545821+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "53bc10a0814948f99df8f7f78602d841-shard-0",
-        "claimed_at": "2026-12-12T13:24:04.844402+00:00",
-        "lease_expires_at": "2026-12-12T19:24:04.844402+00:00",
-        "run_id": "48972545162"
+      "source_repair_requested": {
+        "source_id": "34899356",
+        "requested_at": "2026-12-12T13:24:06.586945+00:00"
       }
     },
     "92317329": {
@@ -174889,5 +174895,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:24:04.844429+00:00"
+  "updated_at": "2026-12-12T13:24:06.586974+00:00"
 }
