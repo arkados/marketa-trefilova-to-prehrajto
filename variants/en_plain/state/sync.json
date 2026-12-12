@@ -170853,12 +170853,24 @@
       }
     },
     "35787": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34720713",
+          "reason": "Request failed for https://sdilej.cz/34720713/nahota-1990-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:52:46.286311+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34720713",
         "display_name": "Nahota (1990) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:52:43.284025+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34720713",
+        "requested_at": "2026-12-12T10:52:46.286297+00:00"
       }
     },
     "33170": {
@@ -171463,5 +171475,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:52:43.284039+00:00"
+  "updated_at": "2026-12-12T10:52:46.286317+00:00"
 }
