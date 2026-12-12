@@ -173646,12 +173646,24 @@
       }
     },
     "17271": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695819",
+          "reason": "Request failed for https://sdilej.cz/34695819/leto-na-rovniach-1977-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:00:33.945772+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695819",
         "display_name": "Leto na Rovniach (1977) CZ.mp4",
-        "planned_at": "2026-12-12T12:00:27.769946+00:00",
+        "planned_at": "2026-12-12T12:00:33.343972+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34695819",
+        "requested_at": "2026-12-12T12:00:33.945756+00:00"
       }
     },
     "32754": {
@@ -173875,5 +173887,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:00:27.769962+00:00"
+  "updated_at": "2026-12-12T12:00:33.945776+00:00"
 }
