@@ -169407,18 +169407,24 @@
       }
     },
     "29264037": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34632862",
+          "reason": "Request failed for https://sdilej.cz/34632862/vymena-manzelu-174-jana-a-renata-2020-02-05-alkohol.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:29:25.409190+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34632862",
         "display_name": "Výměna manželů 174 Jana a Renata (2020-02-05) alkohol.mp4",
         "planned_at": "2026-12-12T10:29:14.369471+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "47d1608211dc40e2b8b00dfb01fedd76-shard-0",
-        "claimed_at": "2026-12-12T10:29:23.243736+00:00",
-        "lease_expires_at": "2026-12-12T16:29:23.243736+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34632862",
+        "requested_at": "2026-12-12T10:29:25.409175+00:00"
       }
     },
     "31057": {
@@ -170227,5 +170233,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:29:23.459585+00:00"
+  "updated_at": "2026-12-12T10:29:25.409205+00:00"
 }
