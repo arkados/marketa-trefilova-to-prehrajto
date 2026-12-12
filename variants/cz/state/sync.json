@@ -482969,15 +482969,32 @@
       }
     },
     "12567": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27480753",
+          "reason": "Request failed for https://sdilej.cz/27480753/dceruska-k-pohledani-cb-cz-v.ferbasova-1940-xvid.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:15:32.799238+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27480753",
         "display_name": "Dceruška k pohledání SD CZ Dabing",
         "planned_at": "2026-12-12T10:15:17.799701+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27480753",
+        "requested_at": "2026-12-12T10:15:32.799220+00:00"
       }
     },
     "24647": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "26474599",
+        "display_name": "Rychlík do Ostravy SD CZ Dabing",
+        "planned_at": "2026-12-12T10:15:32.337554+00:00"
+      }
     },
     "10539": {
       "attempts": []
@@ -485780,5 +485797,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:15:17.799716+00:00"
+  "updated_at": "2026-12-12T10:15:32.799244+00:00"
 }
