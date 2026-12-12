@@ -170790,12 +170790,24 @@
       }
     },
     "33821": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772995",
+          "reason": "Request failed for https://sdilej.cz/34772995/cool-daddy-2021-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:51:18.541828+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772995",
         "display_name": "Cool Daddy (2021).mp4",
         "planned_at": "2026-12-12T10:51:13.631116+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772995",
+        "requested_at": "2026-12-12T10:51:18.541811+00:00"
       }
     },
     "33552": {
@@ -171409,5 +171421,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:51:13.631130+00:00"
+  "updated_at": "2026-12-12T10:51:18.541836+00:00"
 }
