@@ -480643,11 +480643,23 @@
       }
     },
     "35052": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34661125",
+          "reason": "Request failed for https://sdilej.cz/34661125/hvezda-z-posledni-stace-1939-pro-pametniky-komedie-romanticky-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:50:55.681442+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34661125",
         "display_name": "Hvězda z poslední štace 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:50:49.656605+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34661125",
+        "requested_at": "2026-12-12T09:50:55.681420+00:00"
       }
     },
     "13341": {
@@ -483802,5 +483814,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:50:49.656620+00:00"
+  "updated_at": "2026-12-12T09:50:55.681451+00:00"
 }
