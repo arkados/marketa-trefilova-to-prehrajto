@@ -173562,12 +173562,24 @@
       }
     },
     "17296": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757863",
+          "reason": "Request failed for https://sdilej.cz/34757863/vykupne-za-nacelnika-1993-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:57:22.264910+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757863",
         "display_name": "Výkupné za náčelníka (1993) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:57:15.102715+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757863",
+        "requested_at": "2026-12-12T11:57:22.264894+00:00"
       }
     },
     "36901": {
@@ -173791,5 +173803,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:57:15.723723+00:00"
+  "updated_at": "2026-12-12T11:57:22.264916+00:00"
 }
