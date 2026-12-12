@@ -483032,15 +483032,32 @@
       }
     },
     "12595": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30649947",
+          "reason": "Request failed for https://sdilej.cz/30649947/slecna-matinka.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:16:02.048678+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30649947",
         "display_name": "Slečna matinka SD CZ Dabing",
         "planned_at": "2026-12-12T10:15:54.536370+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30649947",
+        "requested_at": "2026-12-12T10:16:02.048660+00:00"
       }
     },
     "16106": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30408085",
+        "display_name": "Kroky vraha 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:16:01.525455+00:00"
+      }
     },
     "13868": {
       "attempts": []
@@ -485831,5 +485848,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:15:54.964611+00:00"
+  "updated_at": "2026-12-12T10:16:02.048684+00:00"
 }
