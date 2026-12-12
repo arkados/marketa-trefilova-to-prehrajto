@@ -479626,15 +479626,32 @@
       }
     },
     "31747": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33523502",
+          "reason": "Request failed for https://sdilej.cz/33523502/2025-srnky-komedie-46-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:39:35.921886+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33523502",
         "display_name": "Srnky 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:39:29.039694+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33523502",
+        "requested_at": "2026-12-12T09:39:35.921867+00:00"
       }
     },
     "16493": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35066482",
+        "display_name": "Pan Pickwick SD CZ Dabing",
+        "planned_at": "2026-12-12T09:39:35.388472+00:00"
+      }
     },
     "36780": {
       "attempts": []
@@ -482941,5 +482958,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:39:29.581480+00:00"
+  "updated_at": "2026-12-12T09:39:35.921894+00:00"
 }
