@@ -174780,12 +174780,24 @@
       }
     },
     "32688": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715716",
+          "reason": "Request failed for https://sdilej.cz/34715716/klice-na-nedeli-1993-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:22:56.182486+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715716",
         "display_name": "Klíče na neděli (1993) CZ.mp4",
         "planned_at": "2026-12-12T13:22:49.628392+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34715716",
+        "requested_at": "2026-12-12T13:22:56.182467+00:00"
       }
     },
     "31036": {
@@ -174853,5 +174865,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:22:49.628408+00:00"
+  "updated_at": "2026-12-12T13:22:56.182494+00:00"
 }
