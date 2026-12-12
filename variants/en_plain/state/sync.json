@@ -166485,12 +166485,24 @@
       }
     },
     "12975": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34677148",
+          "reason": "Request failed for https://sdilej.cz/34677148/juzna-posta-1988-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:30:43.216109+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34677148",
         "display_name": "Južná pošta (1988) CZ.mp4",
         "planned_at": "2026-12-12T09:30:40.095290+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34677148",
+        "requested_at": "2026-12-12T09:30:43.216089+00:00"
       }
     },
     "32880": {
@@ -167719,5 +167731,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:30:40.095304+00:00"
+  "updated_at": "2026-12-12T09:30:43.216116+00:00"
 }
