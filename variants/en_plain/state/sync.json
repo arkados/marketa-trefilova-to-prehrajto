@@ -174696,12 +174696,24 @@
       }
     },
     "18979917": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35340774",
+          "reason": "Request failed for https://sdilej.cz/35340774/bad-apples-2026-eng1080p-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:18:17.989304+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35340774",
         "display_name": "Bad Apples -2026 [ENG1080p].mp4",
         "planned_at": "2026-12-12T13:18:12.280742+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "35340774",
+        "requested_at": "2026-12-12T13:18:17.989284+00:00"
       }
     },
     "25381": {
@@ -174775,5 +174787,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:18:12.280758+00:00"
+  "updated_at": "2026-12-12T13:18:17.989311+00:00"
 }
