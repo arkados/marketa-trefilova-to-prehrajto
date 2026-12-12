@@ -174633,16 +174633,34 @@
       }
     },
     "36942": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34771065",
+          "reason": "Request failed for https://sdilej.cz/34771065/oxana-2025-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:16:46.583464+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34771065",
         "display_name": "Oxana (2025).mp4",
-        "planned_at": "2026-12-12T13:16:34.638366+00:00",
+        "planned_at": "2026-12-12T13:16:45.648650+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34771065",
+        "requested_at": "2026-12-12T13:16:46.583446+00:00"
       }
     },
     "17586": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34637933",
+        "display_name": "To Have and to Hold (2019) CZ Dabing.mp4",
+        "planned_at": "2026-12-12T13:16:45.796605+00:00",
+        "preserve_source_name": true
+      }
     },
     "13925": {
       "attempts": []
@@ -174721,5 +174739,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:16:34.638381+00:00"
+  "updated_at": "2026-12-12T13:16:46.583471+00:00"
 }
