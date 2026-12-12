@@ -480083,11 +480083,23 @@
       }
     },
     "32606": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30615736",
+          "reason": "Request failed for https://sdilej.cz/30615736/kdo-hleda-najde-2007-1080p-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:45:01.288147+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30615736",
         "display_name": "Kdo hledá, najde 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:44:55.577190+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30615736",
+        "requested_at": "2026-12-12T09:45:01.288131+00:00"
       }
     },
     "32949": {
@@ -483331,5 +483343,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:44:56.015892+00:00"
+  "updated_at": "2026-12-12T09:45:01.288151+00:00"
 }
