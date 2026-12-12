@@ -167808,12 +167808,24 @@
       }
     },
     "33926": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34775901",
+          "reason": "Request failed for https://sdilej.cz/34775901/marilyn-monroe-declassified-2015-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:59:11.556899+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34775901",
         "display_name": "Marilyn Monroe Declassified (2015).mp4",
         "planned_at": "2026-12-12T09:59:06.454307+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34775901",
+        "requested_at": "2026-12-12T09:59:11.556879+00:00"
       }
     },
     "15316": {
@@ -168853,5 +168865,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:59:06.454321+00:00"
+  "updated_at": "2026-12-12T09:59:11.556906+00:00"
 }
