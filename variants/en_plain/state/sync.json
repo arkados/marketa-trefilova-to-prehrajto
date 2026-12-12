@@ -168837,18 +168837,24 @@
       }
     },
     "15391": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758248",
+          "reason": "Request failed for https://sdilej.cz/34758248/svadba-1970-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:18:56.775664+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758248",
         "display_name": "Svadba (1970) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:18:50.255688+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "efe0155b7df941f0929ac454677e199d-shard-0",
-        "claimed_at": "2026-12-12T10:18:54.610437+00:00",
-        "lease_expires_at": "2026-12-12T16:18:54.610437+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34758248",
+        "requested_at": "2026-12-12T10:18:56.775649+00:00"
       }
     },
     "25353": {
@@ -169747,5 +169753,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:18:54.610462+00:00"
+  "updated_at": "2026-12-12T10:18:56.775672+00:00"
 }
