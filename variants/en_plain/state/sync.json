@@ -173142,12 +173142,24 @@
       }
     },
     "14886": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758244",
+          "reason": "Request failed for https://sdilej.cz/34758244/carodejny-napoj-1971-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:44:42.560807+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758244",
         "display_name": "Čarodejný nápoj (1971) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:44:36.965643+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758244",
+        "requested_at": "2026-12-12T11:44:42.560789+00:00"
       }
     },
     "33729": {
@@ -173431,5 +173443,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:44:37.562842+00:00"
+  "updated_at": "2026-12-12T11:44:42.560814+00:00"
 }
