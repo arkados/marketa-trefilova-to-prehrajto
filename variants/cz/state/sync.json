@@ -481823,11 +481823,23 @@
       }
     },
     "16419": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33927026",
+          "reason": "Request failed for https://sdilej.cz/33927026/jestrabi-vez-1984-cz-dab-720p.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:03:16.321106+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33927026",
         "display_name": "Jestřábí věž 720p CZ Dabing",
         "planned_at": "2026-12-12T10:03:03.759266+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33927026",
+        "requested_at": "2026-12-12T10:03:16.321089+00:00"
       }
     },
     "15862": {
@@ -481836,6 +481848,12 @@
         "source_id": "24980558",
         "display_name": "Případ s koncem 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:03:04.203528+00:00"
+      },
+      "claim": {
+        "worker_id": "56fa5b0268614b189df590de852ef039-shard-0",
+        "claimed_at": "2026-12-12T10:03:15.900606+00:00",
+        "lease_expires_at": "2026-12-12T16:03:15.900606+00:00",
+        "run_id": "48947412774"
       }
     },
     "31614": {
@@ -484810,5 +484828,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:03:04.203546+00:00"
+  "updated_at": "2026-12-12T10:03:16.321111+00:00"
 }
