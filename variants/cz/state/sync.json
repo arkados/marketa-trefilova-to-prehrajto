@@ -372303,7 +372303,7 @@
       "last_plan": {
         "source_id": "12360431",
         "display_name": "Riddles of the Sphinx SD CZ Dabing",
-        "planned_at": "2026-12-11T11:33:34.322399+00:00"
+        "planned_at": "2026-12-12T11:39:30.983863+00:00"
       },
       "previous_target_id": "31528901",
       "prepared": {
@@ -372311,6 +372311,12 @@
         "size_bytes": 1422533234,
         "prepared_at": "2026-11-29T07:31:48.619842+00:00",
         "relay_source_id": "12360431"
+      },
+      "claim": {
+        "worker_id": "67c0c92884004401830301185537c416-shard-0",
+        "claimed_at": "2026-12-12T11:39:33.217444+00:00",
+        "lease_expires_at": "2026-12-12T17:39:33.217444+00:00",
+        "run_id": "48947412774"
       }
     },
     "29052": {
@@ -488653,15 +488659,32 @@
       }
     },
     "7086": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27469223",
+          "reason": "Request failed for https://sdilej.cz/27469223/laska-na-vlasku-2014-1080p.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:39:33.689622+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27469223",
         "display_name": "Láska na vlásku 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:39:22.879335+00:00"
+        "planned_at": "2026-12-12T11:39:31.493013+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27469223",
+        "requested_at": "2026-12-12T11:39:33.689606+00:00"
       }
     },
     "14982": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34688994",
+        "display_name": "Midnight at the Paradise 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:39:31.936069+00:00"
+      }
     },
     "37172": {
       "attempts": []
@@ -490597,5 +490620,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:39:27.425669+00:00"
+  "updated_at": "2026-12-12T11:39:33.689628+00:00"
 }
