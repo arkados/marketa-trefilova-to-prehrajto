@@ -487827,11 +487827,23 @@
       }
     },
     "30164": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713128",
+          "reason": "Request failed for https://sdilej.cz/34713128/krev-neni-voda-2008-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:17:05.590793+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713128",
         "display_name": "Reflections (2008) [ID 30164] 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:16:56.790012+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713128",
+        "requested_at": "2026-12-12T11:17:05.590773+00:00"
       }
     },
     "12770": {
@@ -489894,5 +489906,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:16:57.324820+00:00"
+  "updated_at": "2026-12-12T11:17:05.590801+00:00"
 }
