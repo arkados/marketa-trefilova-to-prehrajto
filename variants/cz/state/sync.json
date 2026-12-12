@@ -480783,17 +480783,23 @@
       }
     },
     "28549": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33996150",
+          "reason": "Request failed for https://sdilej.cz/33996150/ja-bych-se-tak-rada-vdavala-1977-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:52:04.391631+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33996150",
         "display_name": "Já bych se tak ráda vdávala 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:51:54.649323+00:00"
       },
-      "claim": {
-        "worker_id": "a3e5c1436dd34476b41f44385f626e0f-shard-0",
-        "claimed_at": "2026-12-12T09:52:00.135818+00:00",
-        "lease_expires_at": "2026-12-12T15:52:00.135818+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "33996150",
+        "requested_at": "2026-12-12T09:52:04.391612+00:00"
       }
     },
     "22421": {
@@ -483927,5 +483933,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:52:00.798521+00:00"
+  "updated_at": "2026-12-12T09:52:04.391639+00:00"
 }
