@@ -170979,18 +170979,24 @@
       }
     },
     "17597": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34696348",
+          "reason": "Request failed for https://sdilej.cz/34696348/poviem-jej-to-sam-1984-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:54:49.449515+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34696348",
         "display_name": "Poviem jej to sám (1984) CZ.mp4",
         "planned_at": "2026-12-12T10:54:43.735327+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "cb357d96b99042c497cec51c1fbf44cd-shard-0",
-        "claimed_at": "2026-12-12T10:54:47.641108+00:00",
-        "lease_expires_at": "2026-12-12T16:54:47.641108+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34696348",
+        "requested_at": "2026-12-12T10:54:49.449501+00:00"
       }
     },
     "17624": {
@@ -171577,5 +171583,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:54:47.641133+00:00"
+  "updated_at": "2026-12-12T10:54:49.449523+00:00"
 }
