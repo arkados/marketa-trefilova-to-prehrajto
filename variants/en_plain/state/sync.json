@@ -161363,12 +161363,24 @@
       }
     },
     "30777121": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29478241",
+          "reason": "Request failed for https://sdilej.cz/29478241/stribrny-blesk-1976-silver-streak-gene-wilder-jill-clayburgh-cz-dab..mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:22:38.854220+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29478241",
         "display_name": "Stříbrný blesk-1976 (Silver Streak-Gene Wilder,Jill Clayburgh) cz dab..mp4",
         "planned_at": "2026-12-12T09:22:34.130251+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "29478241",
+        "requested_at": "2026-12-12T09:22:38.854191+00:00"
       }
     },
     "15022": {
@@ -167180,5 +167192,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:22:34.130268+00:00"
+  "updated_at": "2026-12-12T09:22:38.854227+00:00"
 }
