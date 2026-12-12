@@ -485435,17 +485435,23 @@
       }
     },
     "37370": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34469113",
+          "reason": "Request failed for https://sdilej.cz/34469113/vykup-zlata-cash-for-gold-2024-1080p-ac3-cz-drama.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:45:50.738553+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34469113",
         "display_name": "Cash for Gold 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:45:37.495210+00:00"
       },
-      "claim": {
-        "worker_id": "e6d0383024f84f19bbff02d9000fbccb-shard-0",
-        "claimed_at": "2026-12-12T10:45:47.170748+00:00",
-        "lease_expires_at": "2026-12-12T16:45:47.170748+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34469113",
+        "requested_at": "2026-12-12T10:45:50.738537+00:00"
       }
     },
     "29088": {
@@ -487876,5 +487882,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:45:47.170770+00:00"
+  "updated_at": "2026-12-12T10:45:50.738564+00:00"
 }
