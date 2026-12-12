@@ -141384,7 +141384,7 @@
       "last_plan": {
         "source_id": "34651344",
         "display_name": "Gigi & Nate 1080p CZ Dabing",
-        "planned_at": "2026-12-11T13:01:03.236380+00:00"
+        "planned_at": "2026-12-12T14:42:16.151163+00:00"
       },
       "previous_target_id": "30986432",
       "prepared": {
@@ -141392,6 +141392,12 @@
         "size_bytes": 3300000000,
         "prepared_at": "2026-11-11T00:27:57.652347+00:00",
         "relay_source_id": "34651344"
+      },
+      "claim": {
+        "worker_id": "4f4e0384f819465ca07265f92b41822f-shard-0",
+        "claimed_at": "2026-12-12T14:42:17.256692+00:00",
+        "lease_expires_at": "2026-12-12T20:42:17.256692+00:00",
+        "run_id": "48972545162"
       }
     },
     "23824": {
@@ -221013,13 +221019,6 @@
           "source_id": "26569147",
           "target_video_id": "31263898",
           "permanent": false,
-          "attempted_at": "2026-12-11T05:02:46.685688+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "26569147",
-          "target_video_id": "31263898",
-          "permanent": false,
           "attempted_at": "2026-12-11T09:01:52.997151+00:00"
         },
         {
@@ -221028,6 +221027,14 @@
           "target_video_id": "31263898",
           "permanent": false,
           "attempted_at": "2026-12-11T13:01:02.254618+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "26569147",
+          "target_video_id": "31263898",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T14:43:20.903694+00:00"
         }
       ],
       "last_plan": {
@@ -221041,12 +221048,6 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-22T23:05:29.543301+00:00",
         "relay_source_id": "26569147"
-      },
-      "claim": {
-        "worker_id": "c8ffdcd557454bf89125986b8505abcd-shard-0",
-        "claimed_at": "2026-12-12T14:42:04.051610+00:00",
-        "lease_expires_at": "2026-12-12T20:42:04.051610+00:00",
-        "run_id": "48972545162"
       }
     },
     "3587": {
@@ -491355,7 +491356,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T14:42:09.602188+00:00"
+        "planned_at": "2026-12-12T14:42:16.622173+00:00"
       }
     },
     "4049": {
@@ -492907,5 +492908,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:42:11.012184+00:00"
+  "updated_at": "2026-12-12T14:43:20.903711+00:00"
 }
