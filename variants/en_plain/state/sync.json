@@ -171882,18 +171882,24 @@
       }
     },
     "17611": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758082",
+          "reason": "Request failed for https://sdilej.cz/34758082/komedia-za-gros-1975-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:11:32.862514+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758082",
         "display_name": "Komédia za groš (1975) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:11:29.244960+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "2fb6a862af2b4e1e99da0bbe0e146dea-shard-0",
-        "claimed_at": "2026-12-12T11:11:31.140136+00:00",
-        "lease_expires_at": "2026-12-12T17:11:31.140136+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34758082",
+        "requested_at": "2026-12-12T11:11:32.862498+00:00"
       }
     },
     "31254": {
@@ -172351,5 +172357,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:11:31.140160+00:00"
+  "updated_at": "2026-12-12T11:11:32.862521+00:00"
 }
