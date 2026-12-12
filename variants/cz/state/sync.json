@@ -486801,17 +486801,23 @@
       }
     },
     "15385": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33885665",
+          "reason": "Request failed for https://sdilej.cz/33885665/naposledy-detmi-2023-cz-dab-1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:03:28.346913+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33885665",
         "display_name": "L'ultima volta che siamo stati bambini 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:03:17.565857+00:00"
       },
-      "claim": {
-        "worker_id": "2b29d31885e64e70b5a686cf26b9e14c-shard-0",
-        "claimed_at": "2026-12-12T11:03:23.911917+00:00",
-        "lease_expires_at": "2026-12-12T17:03:23.911917+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "33885665",
+        "requested_at": "2026-12-12T11:03:28.346898+00:00"
       }
     },
     "16199": {
@@ -489032,5 +489038,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:03:23.911949+00:00"
+  "updated_at": "2026-12-12T11:03:28.346919+00:00"
 }
