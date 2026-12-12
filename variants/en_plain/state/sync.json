@@ -173184,18 +173184,24 @@
       }
     },
     "35781": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787967",
+          "reason": "Request failed for https://sdilej.cz/34787967/ziarlive-zeny-1971-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:46:28.501984+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787967",
         "display_name": "Žiarlivé ženy (1971).mp4",
         "planned_at": "2026-12-12T11:46:23.194702+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "f8be05b5fc0b4c57b86727087c4d3393-shard-0",
-        "claimed_at": "2026-12-12T11:46:24.489008+00:00",
-        "lease_expires_at": "2026-12-12T17:46:24.489008+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787967",
+        "requested_at": "2026-12-12T11:46:28.501968+00:00"
       }
     },
     "31463": {
@@ -173473,5 +173479,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:46:24.489033+00:00"
+  "updated_at": "2026-12-12T11:46:28.501991+00:00"
 }
