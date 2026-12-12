@@ -163818,18 +163818,24 @@
       }
     },
     "31000571": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33038905",
+          "reason": "Request failed for https://sdilej.cz/33038905/lunochod-2007-cz-tvrip-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:24:09.952216+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33038905",
         "display_name": "Lunochod (2007)(CZ)[TvRip].mkv",
         "planned_at": "2026-12-12T09:24:04.119492+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "9a8626361f80460fb48104520a1cd1aa-shard-0",
-        "claimed_at": "2026-12-12T09:24:08.143260+00:00",
-        "lease_expires_at": "2026-12-12T15:24:08.143260+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "33038905",
+        "requested_at": "2026-12-12T09:24:09.952183+00:00"
       }
     },
     "27099": {
@@ -167443,5 +167449,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:24:08.143289+00:00"
+  "updated_at": "2026-12-12T09:24:09.952225+00:00"
 }
