@@ -484575,15 +484575,32 @@
       }
     },
     "28385": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "11190693",
+          "reason": "Request failed for https://sdilej.cz/11190693/o-radkovi-a-milene-pohadka-dvb-t-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:33:38.227687+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11190693",
         "display_name": "O Radkovi a Mileně SD CZ Dabing",
         "planned_at": "2026-12-12T10:33:30.310191+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "11190693",
+        "requested_at": "2026-12-12T10:33:38.227668+00:00"
       }
     },
     "17112": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "26747553",
+        "display_name": "Absence blízkosti 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:33:37.639347+00:00"
+      }
     },
     "36737": {
       "attempts": []
@@ -487140,5 +487157,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:33:30.310216+00:00"
+  "updated_at": "2026-12-12T10:33:38.227695+00:00"
 }
