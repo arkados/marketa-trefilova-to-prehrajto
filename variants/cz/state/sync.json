@@ -484209,17 +484209,23 @@
       }
     },
     "33972": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30614919",
+          "reason": "Request failed for https://sdilej.cz/30614919/dostih.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:29:57.915041+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30614919",
         "display_name": "Dostih SD CZ Dabing",
         "planned_at": "2026-12-12T10:29:49.991009+00:00"
       },
-      "claim": {
-        "worker_id": "cc0de57fbc794dc78e3450ac392e6ad9-shard-0",
-        "claimed_at": "2026-12-12T10:29:54.359006+00:00",
-        "lease_expires_at": "2026-12-12T16:29:54.359006+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30614919",
+        "requested_at": "2026-12-12T10:29:57.915025+00:00"
       }
     },
     "31267": {
@@ -486834,5 +486840,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:29:54.359033+00:00"
+  "updated_at": "2026-12-12T10:29:57.915049+00:00"
 }
