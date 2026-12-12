@@ -167472,12 +167472,24 @@
       }
     },
     "33188": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788532",
+          "reason": "Request failed for https://sdilej.cz/34788532/tarzanova-smrt-1963-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:52:31.811356+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788532",
         "display_name": "Tarzanova smrt (1963).mp4",
         "planned_at": "2026-12-12T09:52:26.522000+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34788532",
+        "requested_at": "2026-12-12T09:52:31.811339+00:00"
       }
     },
     "68156055": {
@@ -168589,5 +168601,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:52:26.666107+00:00"
+  "updated_at": "2026-12-12T09:52:31.811362+00:00"
 }
