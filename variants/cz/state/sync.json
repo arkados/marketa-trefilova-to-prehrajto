@@ -226164,7 +226164,7 @@
       "last_plan": {
         "source_id": "34898133",
         "display_name": "Last Holiday 1080p CZ Dabing",
-        "planned_at": "2026-12-12T21:56:27.791035+00:00"
+        "planned_at": "2026-12-12T21:56:39.516157+00:00"
       },
       "previous_target_id": "31271527",
       "prepared": {
@@ -226172,17 +226172,16 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-23T04:06:32.439398+00:00",
         "relay_source_id": "34898133"
+      },
+      "claim": {
+        "worker_id": "f543715ab21347f0a7eeab8f76cac128-shard-0",
+        "claimed_at": "2026-12-12T21:56:40.634526+00:00",
+        "lease_expires_at": "2026-12-13T03:56:40.634526+00:00",
+        "run_id": "49027554162"
       }
     },
     "13217": {
       "attempts": [
-        {
-          "status": "target_processing",
-          "source_id": "33674258",
-          "target_video_id": "31271530",
-          "permanent": false,
-          "attempted_at": "2026-12-11T06:43:32.979095+00:00"
-        },
         {
           "status": "target_processing",
           "source_id": "33674258",
@@ -226196,6 +226195,14 @@
           "target_video_id": "31271530",
           "permanent": false,
           "attempted_at": "2026-12-11T14:35:53.021170+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33674258",
+          "target_video_id": "31271530",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T21:57:02.864582+00:00"
         }
       ],
       "last_plan": {
@@ -226209,12 +226216,6 @@
         "size_bytes": 869100000,
         "prepared_at": "2026-11-23T04:06:42.311319+00:00",
         "relay_source_id": "33674258"
-      },
-      "claim": {
-        "worker_id": "9a84adfbcc9945e6b617c52cb881cfee-shard-0",
-        "claimed_at": "2026-12-12T21:55:09.794293+00:00",
-        "lease_expires_at": "2026-12-13T03:55:09.794293+00:00",
-        "run_id": "49027554162"
       }
     },
     "3928": {
@@ -491484,7 +491485,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T21:56:28.277043+00:00"
+        "planned_at": "2026-12-12T21:56:39.989213+00:00"
       }
     },
     "4049": {
@@ -493041,5 +493042,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T21:56:30.097488+00:00"
+  "updated_at": "2026-12-12T21:57:02.864600+00:00"
 }
