@@ -479546,15 +479546,32 @@
       }
     },
     "24733": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34706261",
+          "reason": "Request failed for https://sdilej.cz/34706261/pani-kacka-zasahuje...-1939-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:38:34.926658+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34706261",
         "display_name": "Paní Kačka zasahuje... SD CZ Dabing",
         "planned_at": "2026-12-12T09:38:22.489527+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34706261",
+        "requested_at": "2026-12-12T09:38:34.926637+00:00"
       }
     },
     "23979": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34705179",
+        "display_name": "Dogs and People SD CZ Dabing",
+        "planned_at": "2026-12-12T09:38:34.362848+00:00"
+      }
     },
     "16837": {
       "attempts": []
@@ -482873,5 +482890,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:38:23.085089+00:00"
+  "updated_at": "2026-12-12T09:38:34.926666+00:00"
 }
