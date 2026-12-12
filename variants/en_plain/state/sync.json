@@ -161692,6 +161692,13 @@
           "reason": "Request failed for https://sdilej.cz/35377455/skt-lorne-2026-480p.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:23:14.387759+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35377455",
+          "reason": "Request failed for https://sdilej.cz/35377455/skt-lorne-2026-480p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:41:20.315590+00:00"
         }
       ],
       "last_plan": {
@@ -161702,13 +161709,7 @@
       },
       "source_repair_requested": {
         "source_id": "35377455",
-        "requested_at": "2026-12-12T09:23:14.387743+00:00"
-      },
-      "claim": {
-        "worker_id": "1cb913caea0545b78ac0ea0b215e7d67-shard-0",
-        "claimed_at": "2026-12-12T13:41:15.337781+00:00",
-        "lease_expires_at": "2026-12-12T19:41:15.337781+00:00",
-        "run_id": "48972545162"
+        "requested_at": "2026-12-12T13:41:20.315571+00:00"
       }
     },
     "14635": {
@@ -175279,5 +175280,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:41:15.337805+00:00"
+  "updated_at": "2026-12-12T13:41:20.315598+00:00"
 }
