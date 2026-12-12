@@ -172470,12 +172470,24 @@
       }
     },
     "35728": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787161",
+          "reason": "Request failed for https://sdilej.cz/34787161/-18-1979-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:20:04.844539+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787161",
         "display_name": "무림 18여걸 (1979).mp4",
         "planned_at": "2026-12-12T11:20:00.431466+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787161",
+        "requested_at": "2026-12-12T11:20:04.844520+00:00"
       }
     },
     "31179": {
@@ -172849,5 +172861,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:20:00.431482+00:00"
+  "updated_at": "2026-12-12T11:20:04.844546+00:00"
 }
