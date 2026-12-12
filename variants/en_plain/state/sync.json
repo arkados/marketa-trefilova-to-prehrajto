@@ -161470,12 +161470,24 @@
       }
     },
     "80836247": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33669765",
+          "reason": "Request failed for https://sdilej.cz/33669765/eddie-a-cruiseri-1983-1080p-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:22:48.703371+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33669765",
         "display_name": "Eddie a Cruiseři (1983) 1080p, cz.mp4",
         "planned_at": "2026-12-12T09:22:46.280116+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "33669765",
+        "requested_at": "2026-12-12T09:22:48.703349+00:00"
       }
     },
     "33163": {
@@ -167203,5 +167215,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:22:46.280129+00:00"
+  "updated_at": "2026-12-12T09:22:48.703379+00:00"
 }
