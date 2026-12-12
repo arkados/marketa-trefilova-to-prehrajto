@@ -484234,14 +484234,32 @@
         "source_id": "30168361",
         "display_name": "Tam za lesem 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:30:03.170270+00:00"
+      },
+      "claim": {
+        "worker_id": "eb61c56b0a5c40e4b66d0e6069a39e89-shard-0",
+        "claimed_at": "2026-12-12T10:30:15.003984+00:00",
+        "lease_expires_at": "2026-12-12T16:30:15.003984+00:00",
+        "run_id": "48947412774"
       }
     },
     "30318": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786438",
+          "reason": "Request failed for https://sdilej.cz/34786438/cena-medu-1987-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:30:15.445246+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786438",
         "display_name": "Cena medu 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:30:03.673980+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34786438",
+        "requested_at": "2026-12-12T10:30:15.445230+00:00"
       }
     },
     "29648": {
@@ -486850,5 +486868,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:30:03.673997+00:00"
+  "updated_at": "2026-12-12T10:30:15.445251+00:00"
 }
