@@ -171693,12 +171693,24 @@
       }
     },
     "32833": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715852",
+          "reason": "Request failed for https://sdilej.cz/34715852/pisen-o-litosti-1999-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:08:19.099341+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715852",
         "display_name": "Píseň o lítosti (1999) CZ.mp4",
         "planned_at": "2026-12-12T11:08:13.707136+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34715852",
+        "requested_at": "2026-12-12T11:08:19.099322+00:00"
       }
     },
     "33825": {
@@ -172183,5 +172195,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:08:13.707152+00:00"
+  "updated_at": "2026-12-12T11:08:19.099349+00:00"
 }
