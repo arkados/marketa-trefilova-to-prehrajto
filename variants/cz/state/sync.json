@@ -485984,11 +485984,23 @@
       }
     },
     "31470": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713992",
+          "reason": "Request failed for https://sdilej.cz/34713992/zralok-vazici-2700-kg-2024-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:52:55.166218+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713992",
         "display_name": "6000-LB. Shark 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:52:45.547385+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713992",
+        "requested_at": "2026-12-12T10:52:55.166186+00:00"
       }
     },
     "24296": {
@@ -488330,5 +488342,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:52:45.547400+00:00"
+  "updated_at": "2026-12-12T10:52:55.166226+00:00"
 }
