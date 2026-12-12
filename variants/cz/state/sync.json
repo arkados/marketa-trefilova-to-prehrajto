@@ -483672,10 +483672,38 @@
       }
     },
     "36928": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14468301",
+          "reason": "Request failed for https://sdilej.cz/14468301/postaveni-mimo-hru-1979-tv.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:23:09.697093+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "14468301",
+        "display_name": "Postavení mimo hru SD CZ Dabing",
+        "planned_at": "2026-12-12T10:23:06.511556+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "14468301",
+        "requested_at": "2026-12-12T10:23:09.697076+00:00"
+      }
     },
     "29500": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "26690891",
+        "display_name": "Katie Fforde: Geschenkte Jahre SD CZ Dabing",
+        "planned_at": "2026-12-12T10:23:07.449945+00:00"
+      },
+      "claim": {
+        "worker_id": "48189e771df84a14981376458e0d4032-shard-0",
+        "claimed_at": "2026-12-12T10:23:09.149101+00:00",
+        "lease_expires_at": "2026-12-12T16:23:09.149101+00:00",
+        "run_id": "48947412774"
+      }
     },
     "25605": {
       "attempts": []
@@ -486370,5 +486398,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:23:01.026647+00:00"
+  "updated_at": "2026-12-12T10:23:09.697100+00:00"
 }
