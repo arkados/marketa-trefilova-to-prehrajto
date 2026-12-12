@@ -88235,13 +88235,6 @@
           "source_id": "28771706",
           "target_video_id": "30899097",
           "permanent": false,
-          "attempted_at": "2026-12-11T06:27:03.914094+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28771706",
-          "target_video_id": "30899097",
-          "permanent": false,
           "attempted_at": "2026-12-11T10:33:16.621763+00:00"
         },
         {
@@ -88250,6 +88243,14 @@
           "target_video_id": "30899097",
           "permanent": false,
           "attempted_at": "2026-12-11T14:19:18.094850+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28771706",
+          "target_video_id": "30899097",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T19:43:06.692265+00:00"
         }
       ],
       "last_plan": {
@@ -88263,12 +88264,6 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-07T21:32:39.846982+00:00",
         "relay_source_id": "28771706"
-      },
-      "claim": {
-        "worker_id": "2dbbdba6a980441bad0f54450fe851c1-shard-0",
-        "claimed_at": "2026-12-12T19:41:10.342462+00:00",
-        "lease_expires_at": "2026-12-13T01:41:10.342462+00:00",
-        "run_id": "49002183535"
       }
     },
     "2305": {
@@ -153038,7 +153033,7 @@
       "last_plan": {
         "source_id": "34776105",
         "display_name": "Fallow (BRAK) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T19:41:47.776038+00:00"
+        "planned_at": "2026-12-12T19:41:58.437250+00:00"
       },
       "previous_target_id": "30987920",
       "prepared": {
@@ -491419,7 +491414,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T19:41:48.288389+00:00"
+        "planned_at": "2026-12-12T19:41:58.954871+00:00"
       }
     },
     "4049": {
@@ -492976,5 +492971,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:41:49.611853+00:00"
+  "updated_at": "2026-12-12T19:43:06.692286+00:00"
 }
