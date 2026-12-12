@@ -480329,15 +480329,32 @@
       }
     },
     "31338": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713880",
+          "reason": "Request failed for https://sdilej.cz/34713880/o-terezce-a-pani-madam-1976-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:47:39.381886+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713880",
         "display_name": "O Terezce a paní Madam SD CZ Dabing",
         "planned_at": "2026-12-12T09:47:28.997006+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713880",
+        "requested_at": "2026-12-12T09:47:39.381868+00:00"
       }
     },
     "24229": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33211476",
+        "display_name": "Kruh SD CZ Dabing",
+        "planned_at": "2026-12-12T09:47:38.856675+00:00"
+      }
     },
     "16333": {
       "attempts": []
@@ -483536,5 +483553,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:47:28.997020+00:00"
+  "updated_at": "2026-12-12T09:47:39.381893+00:00"
 }
