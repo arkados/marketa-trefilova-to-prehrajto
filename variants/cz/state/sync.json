@@ -482029,15 +482029,38 @@
       }
     },
     "14996": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35096031",
+          "reason": "Request failed for https://sdilej.cz/35096031/lide-na-kre.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:05:04.312455+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35096031",
         "display_name": "Lidi krve 1080p CZ Dabing",
-        "planned_at": "2026-12-12T10:04:50.840619+00:00"
+        "planned_at": "2026-12-12T10:05:01.263870+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35096031",
+        "requested_at": "2026-12-12T10:05:04.312438+00:00"
       }
     },
     "13160": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34789256",
+        "display_name": "Cácorka SD CZ Dabing",
+        "planned_at": "2026-12-12T10:05:01.802153+00:00"
+      },
+      "claim": {
+        "worker_id": "dc019dbfbf754e59a35215978c3ef626-shard-0",
+        "claimed_at": "2026-12-12T10:05:03.763488+00:00",
+        "lease_expires_at": "2026-12-12T16:05:03.763488+00:00",
+        "run_id": "48947412774"
+      }
     },
     "24305": {
       "attempts": []
@@ -484981,5 +485004,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:04:55.769209+00:00"
+  "updated_at": "2026-12-12T10:05:04.312461+00:00"
 }
