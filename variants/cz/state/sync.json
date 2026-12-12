@@ -464727,7 +464727,7 @@
       "last_plan": {
         "source_id": "34419605",
         "display_name": "A Sound of Thunder 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:00:58.079531+00:00"
+        "planned_at": "2026-12-12T13:13:32.637801+00:00"
       },
       "previous_target_id": "31707561",
       "prepared": {
@@ -464735,6 +464735,12 @@
         "size_bytes": 4144331471,
         "prepared_at": "2026-12-04T06:24:28.781678+00:00",
         "relay_source_id": "34419605"
+      },
+      "claim": {
+        "worker_id": "f68182b91d864c808fda9b8d6fd30669-shard-0",
+        "claimed_at": "2026-12-12T13:13:34.801172+00:00",
+        "lease_expires_at": "2026-12-12T19:13:34.801172+00:00",
+        "run_id": "48972545162"
       }
     },
     "26662": {
@@ -490373,15 +490379,32 @@
       }
     },
     "31153": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713758",
+          "reason": "Request failed for https://sdilej.cz/34713758/vymitani-rolanda-doea-2021-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:13:35.271232+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713758",
         "display_name": "The Exorcism of Roland Doe 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:13:20.623749+00:00"
+        "planned_at": "2026-12-12T13:13:33.148564+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713758",
+        "requested_at": "2026-12-12T13:13:35.271216+00:00"
       }
     },
     "14867": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32630651",
+        "display_name": "The Way to the Heart 1080p CZ Dabing",
+        "planned_at": "2026-12-12T13:13:33.581509+00:00"
+      }
     },
     "26783": {
       "attempts": []
@@ -492080,5 +492103,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:13:25.602952+00:00"
+  "updated_at": "2026-12-12T13:13:35.271238+00:00"
 }
