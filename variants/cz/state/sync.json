@@ -480823,17 +480823,23 @@
       }
     },
     "24573": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30188065",
+          "reason": "Request failed for https://sdilej.cz/30188065/zlata-katerina-full-hd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:52:35.723464+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30188065",
         "display_name": "Zlatá Kateřina 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:52:25.362373+00:00"
       },
-      "claim": {
-        "worker_id": "e66297e1f00945ed98e4081fa4c67865-shard-0",
-        "claimed_at": "2026-12-12T09:52:31.365706+00:00",
-        "lease_expires_at": "2026-12-12T15:52:31.365706+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30188065",
+        "requested_at": "2026-12-12T09:52:35.723447+00:00"
       }
     },
     "31980": {
@@ -483966,5 +483972,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:52:31.365734+00:00"
+  "updated_at": "2026-12-12T09:52:35.723471+00:00"
 }
