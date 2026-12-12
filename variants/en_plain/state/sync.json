@@ -172365,12 +172365,24 @@
       }
     },
     "17267": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639245",
+          "reason": "Request failed for https://sdilej.cz/34639245/drevena-figurka-1979-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:17:35.829502+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639245",
         "display_name": "Drevená figúrka (1979) CZ.mp4",
         "planned_at": "2026-12-12T11:17:30.697005+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34639245",
+        "requested_at": "2026-12-12T11:17:35.829486+00:00"
       }
     },
     "36844": {
@@ -172759,5 +172771,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:17:30.697020+00:00"
+  "updated_at": "2026-12-12T11:17:35.829509+00:00"
 }
