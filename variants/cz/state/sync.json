@@ -487521,17 +487521,23 @@
       }
     },
     "12253": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26398476",
+          "reason": "Request failed for https://sdilej.cz/26398476/posledni.presun.webrip.cz.1995.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:12:32.730039+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26398476",
         "display_name": "Poslední přesun 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:12:22.879626+00:00"
       },
-      "claim": {
-        "worker_id": "4e9972e66dfd4783a37707b1aeae9c2b-shard-0",
-        "claimed_at": "2026-12-12T11:12:28.144708+00:00",
-        "lease_expires_at": "2026-12-12T17:12:28.144708+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "26398476",
+        "requested_at": "2026-12-12T11:12:32.730025+00:00"
       }
     },
     "24927": {
@@ -489644,5 +489650,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:12:28.144734+00:00"
+  "updated_at": "2026-12-12T11:12:32.730046+00:00"
 }
