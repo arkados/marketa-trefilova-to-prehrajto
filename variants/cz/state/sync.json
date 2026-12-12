@@ -485784,15 +485784,32 @@
       }
     },
     "12449": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34675729",
+          "reason": "Request failed for https://sdilej.cz/34675729/jestrabi-moudrost-1990-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:50:39.090335+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34675729",
         "display_name": "Jestřábí moudrost 720p CZ Dabing",
         "planned_at": "2026-12-12T10:50:30.888968+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34675729",
+        "requested_at": "2026-12-12T10:50:39.090315+00:00"
       }
     },
     "17185": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34774792",
+        "display_name": "KunTa:FanZhuanXingQiu 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:50:38.577181+00:00"
+      }
     },
     "12723": {
       "attempts": []
@@ -488160,5 +488177,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:50:31.448706+00:00"
+  "updated_at": "2026-12-12T10:50:39.090342+00:00"
 }
