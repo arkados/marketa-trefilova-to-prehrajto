@@ -166800,18 +166800,24 @@
       }
     },
     "16999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787781",
+          "reason": "Request failed for https://sdilej.cz/34787781/kdo-je-kdo-1974-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:37:18.203314+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787781",
         "display_name": "Kdo je kdo (1974).mp4",
         "planned_at": "2026-12-12T09:37:11.976483+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "a5397a94e24e4696865735b2adda3985-shard-0",
-        "claimed_at": "2026-12-12T09:37:16.186181+00:00",
-        "lease_expires_at": "2026-12-12T15:37:16.186181+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787781",
+        "requested_at": "2026-12-12T09:37:18.203298+00:00"
       }
     },
     "14556": {
@@ -167995,5 +168001,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:37:16.186220+00:00"
+  "updated_at": "2026-12-12T09:37:18.203321+00:00"
 }
