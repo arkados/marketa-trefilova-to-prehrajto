@@ -169236,18 +169236,24 @@
       }
     },
     "31327": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713853",
+          "reason": "Request failed for https://sdilej.cz/34713853/v-kazdem-pokoji-zena-1974-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:27:22.178678+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713853",
         "display_name": "V každém pokoji žena (1974) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:27:11.832925+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "15ab7d2f63004669bd37a293f934ee73-shard-0",
-        "claimed_at": "2026-12-12T10:27:16.582796+00:00",
-        "lease_expires_at": "2026-12-12T16:27:16.582796+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34713853",
+        "requested_at": "2026-12-12T10:27:22.178662+00:00"
       }
     },
     "33852": {
@@ -170107,5 +170113,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:27:16.582823+00:00"
+  "updated_at": "2026-12-12T10:27:22.178684+00:00"
 }
