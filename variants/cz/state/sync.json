@@ -481923,11 +481923,23 @@
       }
     },
     "36924": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28174524",
+          "reason": "Request failed for https://sdilej.cz/28174524/pripad-medvedi-jeskyne.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:04:13.988147+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28174524",
         "display_name": "Případ medvědí jeskyně SD CZ Dabing",
         "planned_at": "2026-12-12T10:04:07.938780+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28174524",
+        "requested_at": "2026-12-12T10:04:13.988130+00:00"
       }
     },
     "29561": {
@@ -481936,6 +481948,12 @@
         "source_id": "34712193",
         "display_name": "O bojácném Floriánkovi 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:04:08.388549+00:00"
+      },
+      "claim": {
+        "worker_id": "d0b7eea0e6d44ac198b603659af3f30a-shard-0",
+        "claimed_at": "2026-12-12T10:04:13.574034+00:00",
+        "lease_expires_at": "2026-12-12T16:04:13.574034+00:00",
+        "run_id": "48947412774"
       }
     },
     "28184": {
@@ -484895,5 +484913,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:04:08.388567+00:00"
+  "updated_at": "2026-12-12T10:04:13.988153+00:00"
 }
