@@ -173436,12 +173436,24 @@
       }
     },
     "31194": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758019",
+          "reason": "Request failed for https://sdilej.cz/34758019/tuctove-dievca-1979-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:55:37.416712+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758019",
         "display_name": "Tuctové dievča (1979) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:55:29.656364+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758019",
+        "requested_at": "2026-12-12T11:55:37.416694+00:00"
       }
     },
     "89272639": {
@@ -173713,5 +173725,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:55:29.656378+00:00"
+  "updated_at": "2026-12-12T11:55:37.416718+00:00"
 }
