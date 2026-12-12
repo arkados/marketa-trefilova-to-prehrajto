@@ -482049,17 +482049,23 @@
       }
     },
     "13160": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34789256",
+          "reason": "Request failed for https://sdilej.cz/34789256/cacorka-1935-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:05:08.696978+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34789256",
         "display_name": "Cácorka SD CZ Dabing",
         "planned_at": "2026-12-12T10:05:01.802153+00:00"
       },
-      "claim": {
-        "worker_id": "dc019dbfbf754e59a35215978c3ef626-shard-0",
-        "claimed_at": "2026-12-12T10:05:03.763488+00:00",
-        "lease_expires_at": "2026-12-12T16:05:03.763488+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34789256",
+        "requested_at": "2026-12-12T10:05:08.696961+00:00"
       }
     },
     "24305": {
@@ -485004,5 +485010,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:05:04.312461+00:00"
+  "updated_at": "2026-12-12T10:05:08.696984+00:00"
 }
