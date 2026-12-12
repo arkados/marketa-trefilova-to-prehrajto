@@ -486921,17 +486921,23 @@
       }
     },
     "24297": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29919310",
+          "reason": "Request failed for https://sdilej.cz/29919310/mateji.proc.te.holky.nechteji.1981.webrip.1080p.x264.cz-yri.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:04:59.026049+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29919310",
         "display_name": "Mateji, proc te holky nechtejí? 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:04:45.845612+00:00"
       },
-      "claim": {
-        "worker_id": "4600c28abb654b86b24289bb4d9cf66b-shard-0",
-        "claimed_at": "2026-12-12T11:04:55.170913+00:00",
-        "lease_expires_at": "2026-12-12T17:04:55.170913+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "29919310",
+        "requested_at": "2026-12-12T11:04:59.026035+00:00"
       }
     },
     "24207": {
@@ -489129,5 +489135,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:04:55.599787+00:00"
+  "updated_at": "2026-12-12T11:04:59.026055+00:00"
 }
