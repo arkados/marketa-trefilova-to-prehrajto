@@ -173436,15 +173436,33 @@
       }
     },
     "31194": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34758019",
+        "display_name": "Tuctové dievča (1979) SK Dabing.mp4",
+        "planned_at": "2026-12-12T11:55:12.729361+00:00",
+        "preserve_source_name": true
+      }
     },
     "89272639": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21155431",
+          "reason": "Request failed for https://sdilej.cz/21155431/soldatik-soldier-boy-720p-2019-vlozene-cz-titulky-malasorte.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:55:13.498153+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21155431",
         "display_name": "Soldatik - Soldier Boy 720p 2019 - vlozene cz titulky - malasorte.mkv",
-        "planned_at": "2026-12-12T11:55:03.301961+00:00",
+        "planned_at": "2026-12-12T11:55:12.578635+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "21155431",
+        "requested_at": "2026-12-12T11:55:13.498135+00:00"
       }
     },
     "80751547": {
@@ -173695,5 +173713,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:55:03.301976+00:00"
+  "updated_at": "2026-12-12T11:55:13.498159+00:00"
 }
