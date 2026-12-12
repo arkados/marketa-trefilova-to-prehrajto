@@ -160410,7 +160410,25 @@
       }
     },
     "10645173": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35433265",
+          "reason": "Request failed for https://sdilej.cz/35433265/carovne-kralovstvo-2014-cz-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:21:48.569963+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "35433265",
+        "display_name": "Kouzelné království (2014)(CZ).mp4",
+        "planned_at": "2026-12-12T09:21:47.852776+00:00",
+        "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "35433265",
+        "requested_at": "2026-12-12T09:21:48.569948+00:00"
+      }
     },
     "28053": {
       "attempts": [],
@@ -167097,5 +167115,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:21:39.767035+00:00"
+  "updated_at": "2026-12-12T09:21:48.569968+00:00"
 }
