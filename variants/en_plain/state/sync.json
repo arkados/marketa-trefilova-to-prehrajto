@@ -167388,12 +167388,24 @@
       }
     },
     "36782": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34781409",
+          "reason": "Request failed for https://sdilej.cz/34781409/vohnice-a-kilijan-2007-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:48:53.854695+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34781409",
         "display_name": "Vohnice a Kiliján (2007).mp4",
         "planned_at": "2026-12-12T09:48:48.291413+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34781409",
+        "requested_at": "2026-12-12T09:48:53.854669+00:00"
       }
     },
     "16193": {
@@ -168493,5 +168505,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:48:48.291429+00:00"
+  "updated_at": "2026-12-12T09:48:53.854701+00:00"
 }
