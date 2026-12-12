@@ -483712,17 +483712,23 @@
       }
     },
     "25605": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34707990",
+          "reason": "Request failed for https://sdilej.cz/34707990/duhova-panna-2000-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:23:31.920372+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34707990",
         "display_name": "Dúhenka 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:23:25.712474+00:00"
       },
-      "claim": {
-        "worker_id": "ee43fd3a3e64418f8c3722be82c100f6-shard-0",
-        "claimed_at": "2026-12-12T10:23:27.342920+00:00",
-        "lease_expires_at": "2026-12-12T16:23:27.342920+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34707990",
+        "requested_at": "2026-12-12T10:23:31.920364+00:00"
       }
     },
     "34038": {
@@ -486420,5 +486426,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:23:27.342946+00:00"
+  "updated_at": "2026-12-12T10:23:31.920377+00:00"
 }
