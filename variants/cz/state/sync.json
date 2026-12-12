@@ -480043,11 +480043,23 @@
       }
     },
     "29522": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30662914",
+          "reason": "Request failed for https://sdilej.cz/30662914/kresadlo.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:44:26.082763+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30662914",
         "display_name": "Křesadlo SD CZ Dabing",
         "planned_at": "2026-12-12T09:44:20.245401+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30662914",
+        "requested_at": "2026-12-12T09:44:26.082743+00:00"
       }
     },
     "33806": {
@@ -483292,5 +483304,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:44:20.245418+00:00"
+  "updated_at": "2026-12-12T09:44:26.082772+00:00"
 }
