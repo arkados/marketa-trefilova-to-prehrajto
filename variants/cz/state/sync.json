@@ -481369,15 +481369,32 @@
       }
     },
     "13128": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33399960",
+          "reason": "Request failed for https://sdilej.cz/33399960/cervena-jesterka.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:57:48.592024+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33399960",
         "display_name": "Červená ještěrka SD CZ Dabing",
         "planned_at": "2026-12-12T09:57:40.663302+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33399960",
+        "requested_at": "2026-12-12T09:57:48.592007+00:00"
       }
     },
     "33429": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30248461",
+        "display_name": "Paleta lásky SD CZ Dabing",
+        "planned_at": "2026-12-12T09:57:47.678606+00:00"
+      }
     },
     "13015": {
       "attempts": []
@@ -484420,5 +484437,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:57:41.140013+00:00"
+  "updated_at": "2026-12-12T09:57:48.592031+00:00"
 }
