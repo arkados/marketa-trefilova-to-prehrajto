@@ -167850,12 +167850,24 @@
       }
     },
     "27719": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34710274",
+          "reason": "Request failed for https://sdilej.cz/34710274/moje-mama-je-squatter-2012-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:00:12.163403+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34710274",
         "display_name": "Moje máma je squatter (2012) CZ.mp4",
         "planned_at": "2026-12-12T10:00:01.360875+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34710274",
+        "requested_at": "2026-12-12T10:00:12.163383+00:00"
       }
     },
     "25115": {
@@ -168895,5 +168907,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:00:01.502366+00:00"
+  "updated_at": "2026-12-12T10:00:12.163411+00:00"
 }
