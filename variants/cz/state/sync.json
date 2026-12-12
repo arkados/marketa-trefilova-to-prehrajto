@@ -485158,15 +485158,32 @@
       }
     },
     "32521": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715404",
+          "reason": "Request failed for https://sdilej.cz/34715404/na-startu-je-delfin-1975-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:41:55.771608+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715404",
         "display_name": "Na startu je delfín SD CZ Dabing",
-        "planned_at": "2026-12-12T10:41:41.631697+00:00"
+        "planned_at": "2026-12-12T10:41:52.084677+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34715404",
+        "requested_at": "2026-12-12T10:41:55.771592+00:00"
       }
     },
     "25099": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32999040",
+        "display_name": "Hrozba SD CZ Dabing",
+        "planned_at": "2026-12-12T10:41:53.129057+00:00"
+      }
     },
     "34369": {
       "attempts": []
@@ -487633,5 +487650,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:41:47.883638+00:00"
+  "updated_at": "2026-12-12T10:41:55.771612+00:00"
 }
