@@ -126330,13 +126330,6 @@
           "source_id": "28004597",
           "target_video_id": "30983992",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:17:18.393194+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28004597",
-          "target_video_id": "30983992",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:15:11.140307+00:00"
         },
         {
@@ -126345,6 +126338,13 @@
           "target_video_id": "30983992",
           "permanent": false,
           "attempted_at": "2026-12-11T12:19:15.953665+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "28004597",
+          "target_video_id": "30983992",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:44:17.619100+00:00"
         }
       ],
       "last_plan": {
@@ -126358,12 +126358,6 @@
         "size_bytes": 876400000,
         "prepared_at": "2026-11-10T15:12:52.906381+00:00",
         "relay_source_id": "28004597"
-      },
-      "claim": {
-        "worker_id": "2ce774128c044dcb990be71d04b35b0f-shard-0",
-        "claimed_at": "2026-12-12T13:44:10.490458+00:00",
-        "lease_expires_at": "2026-12-12T19:44:10.490458+00:00",
-        "run_id": "48972545162"
       }
     },
     "15588": {
@@ -126402,7 +126396,7 @@
       "last_plan": {
         "source_id": "31822900",
         "display_name": "Star Wars: Episode VIII – The Last Jedi (Star Wars: The Last Jedi) 4K CZ Dabing",
-        "planned_at": "2026-12-12T13:44:11.607441+00:00"
+        "planned_at": "2026-12-12T13:44:18.627454+00:00"
       },
       "previous_target_id": "30983993",
       "prepared": {
@@ -491305,11 +491299,23 @@
       }
     },
     "7917": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21618148",
+          "reason": "Request failed for https://sdilej.cz/21618148/spinave-metody-model-citizen-cz-1080p-2020-malasorte.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:44:19.065167+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21618148",
         "display_name": "Model Citizen 1080p CZ Dabing",
         "planned_at": "2026-12-12T13:44:12.077680+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "21618148",
+        "requested_at": "2026-12-12T13:44:19.065147+00:00"
       }
     },
     "15793": {
@@ -492867,5 +492873,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:44:12.077700+00:00"
+  "updated_at": "2026-12-12T13:44:19.065174+00:00"
 }
