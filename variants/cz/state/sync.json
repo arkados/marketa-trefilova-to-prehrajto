@@ -9499,14 +9499,6 @@
           "source_id": "28293597",
           "target_video_id": "30631236",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-12T06:21:47.675453+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "28293597",
-          "target_video_id": "30631236",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T06:30:42.376093+00:00"
         },
         {
@@ -9516,12 +9508,20 @@
           "target_video_id": "30631236",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T06:40:39.874191+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28293597",
+          "target_video_id": "30631236",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T06:58:42.788042+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-12T06:36:31.227216+00:00"
+        "planned_at": "2026-12-12T06:55:05.161104+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -86045,7 +86045,12 @@
       }
     },
     "25322": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35674840",
+        "display_name": "A Scanner Darkly 1080p CZ Dabing",
+        "planned_at": "2026-12-12T06:55:05.505056+00:00"
+      }
     },
     "2451": {
       "attempts": [
@@ -481884,5 +481889,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T06:40:55.740948+00:00"
+  "updated_at": "2026-12-12T06:58:42.788059+00:00"
 }
