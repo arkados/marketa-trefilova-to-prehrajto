@@ -171630,12 +171630,24 @@
       }
     },
     "32072": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714751",
+          "reason": "Request failed for https://sdilej.cz/34714751/tichy-american-v-praze-1978-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:07:46.180340+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714751",
         "display_name": "Tichý Američan v Praze (1978) CZ.mp4",
         "planned_at": "2026-12-12T11:07:40.981655+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34714751",
+        "requested_at": "2026-12-12T11:07:46.180318+00:00"
       }
     },
     "15810": {
@@ -172135,5 +172147,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:07:40.981670+00:00"
+  "updated_at": "2026-12-12T11:07:46.180348+00:00"
 }
