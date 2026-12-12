@@ -172512,12 +172512,24 @@
       }
     },
     "17636": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34755797",
+          "reason": "Request failed for https://sdilej.cz/34755797/byt-1979-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:22:12.840658+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34755797",
         "display_name": "Byt (1979) CZ Titulky.mp4",
         "planned_at": "2026-12-12T11:22:06.842991+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34755797",
+        "requested_at": "2026-12-12T11:22:12.840640+00:00"
       }
     },
     "31258": {
@@ -172891,5 +172903,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:22:06.843005+00:00"
+  "updated_at": "2026-12-12T11:22:12.840665+00:00"
 }
