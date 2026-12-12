@@ -168417,12 +168417,24 @@
       }
     },
     "22580": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786927",
+          "reason": "Request failed for https://sdilej.cz/34786927/jako-zajici-1982-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:09:44.851697+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786927",
         "display_name": "Jako zajíci (1982).mp4",
         "planned_at": "2026-12-12T10:09:40.070269+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34786927",
+        "requested_at": "2026-12-12T10:09:44.851680+00:00"
       }
     },
     "24544": {
@@ -169381,5 +169393,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:09:40.212297+00:00"
+  "updated_at": "2026-12-12T10:09:44.851702+00:00"
 }
