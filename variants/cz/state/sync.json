@@ -484615,15 +484615,32 @@
       }
     },
     "36737": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34720891",
+          "reason": "Request failed for https://sdilej.cz/34720891/ivana-v-utoku-1964-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:34:13.890073+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34720891",
         "display_name": "Ivana v útoku SD CZ Dabing",
         "planned_at": "2026-12-12T10:34:06.525143+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34720891",
+        "requested_at": "2026-12-12T10:34:13.890055+00:00"
       }
     },
     "12817": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "25460746",
+        "display_name": "Tchán 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:34:13.274628+00:00"
+      }
     },
     "28984": {
       "attempts": []
@@ -487174,5 +487191,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:34:07.085328+00:00"
+  "updated_at": "2026-12-12T10:34:13.890081+00:00"
 }
