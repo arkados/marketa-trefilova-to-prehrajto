@@ -483226,17 +483226,23 @@
       }
     },
     "32497": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35067441",
+          "reason": "Request failed for https://sdilej.cz/35067441/polocas-stesti.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:18:30.664228+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35067441",
         "display_name": "Poločas štěstí SD CZ Dabing",
         "planned_at": "2026-12-12T10:18:23.162039+00:00"
       },
-      "claim": {
-        "worker_id": "dca8dfa97c2e4c549d328f3ee292ebbf-shard-0",
-        "claimed_at": "2026-12-12T10:18:27.452031+00:00",
-        "lease_expires_at": "2026-12-12T16:18:27.452031+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "35067441",
+        "requested_at": "2026-12-12T10:18:30.664212+00:00"
       }
     },
     "13101": {
@@ -486001,5 +486007,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:18:27.452054+00:00"
+  "updated_at": "2026-12-12T10:18:30.664237+00:00"
 }
