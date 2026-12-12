@@ -483052,15 +483052,32 @@
       }
     },
     "16106": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30408085",
+          "reason": "Request failed for https://sdilej.cz/30408085/kroky-vraha-2025-1080p-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:16:37.240123+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30408085",
         "display_name": "Kroky vraha 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:16:30.805837+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30408085",
+        "requested_at": "2026-12-12T10:16:37.240105+00:00"
       }
     },
     "13868": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34684329",
+        "display_name": "Evo, vdej se! 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:16:36.327711+00:00"
+      }
     },
     "24049": {
       "attempts": []
@@ -485848,5 +485865,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:16:30.805852+00:00"
+  "updated_at": "2026-12-12T10:16:37.240131+00:00"
 }
