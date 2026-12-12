@@ -364336,13 +364336,6 @@
           "source_id": "25792293",
           "target_video_id": "31522042",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:24:35.789022+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "25792293",
-          "target_video_id": "31522042",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:21:09.798244+00:00"
         },
         {
@@ -364351,6 +364344,13 @@
           "target_video_id": "31522042",
           "permanent": false,
           "attempted_at": "2026-12-11T11:32:08.744207+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25792293",
+          "target_video_id": "31522042",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:36:46.841013+00:00"
         }
       ],
       "last_plan": {
@@ -364572,7 +364572,7 @@
       "last_plan": {
         "source_id": "32138633",
         "display_name": "Venom: The Last Dance 4K CZ Dabing",
-        "planned_at": "2026-12-11T11:32:09.288251+00:00"
+        "planned_at": "2026-12-12T11:36:44.184072+00:00"
       },
       "previous_target_id": "31522184",
       "prepared": {
@@ -364580,6 +364580,12 @@
         "size_bytes": 4390414697,
         "prepared_at": "2026-11-29T02:38:45.436181+00:00",
         "relay_source_id": "32138633"
+      },
+      "claim": {
+        "worker_id": "c08740b34c894367a4470964bc5219b7-shard-0",
+        "claimed_at": "2026-12-12T11:36:46.412603+00:00",
+        "lease_expires_at": "2026-12-12T17:36:46.412603+00:00",
+        "run_id": "48947412774"
       }
     },
     "23386": {
@@ -488527,15 +488533,32 @@
       }
     },
     "27144": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29245291",
+          "reason": "Request failed for https://sdilej.cz/29245291/ustlano-na-cekankach-1985-cs.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:36:47.266430+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29245291",
         "display_name": "Ustláno na čekankách 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:36:37.345794+00:00"
+        "planned_at": "2026-12-12T11:36:44.687934+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29245291",
+        "requested_at": "2026-12-12T11:36:47.266410+00:00"
       }
     },
     "11899": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "26655508",
+        "display_name": "JinPaiShiJie 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:36:45.158416+00:00"
+      }
     },
     "16116": {
       "attempts": []
@@ -490489,5 +490512,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:36:37.345808+00:00"
+  "updated_at": "2026-12-12T11:36:47.266436+00:00"
 }
