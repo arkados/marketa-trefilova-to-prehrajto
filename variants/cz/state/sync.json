@@ -481043,11 +481043,23 @@
       }
     },
     "32378": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "9300949",
+          "reason": "Request failed for https://sdilej.cz/9300949/predeme-predeme-zlatou-nitku.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:54:53.647167+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "9300949",
         "display_name": "Předeme, předeme zlatou nitku SD CZ Dabing",
         "planned_at": "2026-12-12T09:54:43.727260+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "9300949",
+        "requested_at": "2026-12-12T09:54:53.647154+00:00"
       }
     },
     "13155": {
@@ -484147,5 +484159,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:54:44.166184+00:00"
+  "updated_at": "2026-12-12T09:54:53.647172+00:00"
 }
