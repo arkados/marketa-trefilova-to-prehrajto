@@ -483875,15 +483875,32 @@
       }
     },
     "21223": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34448212",
+          "reason": "Request failed for https://sdilej.cz/34448212/zlaty-clovek-1939-pro-pametniky-drama-romanticky-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:25:44.680556+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34448212",
         "display_name": "Zlatý člověk 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:25:35.300717+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34448212",
+        "requested_at": "2026-12-12T10:25:44.680538+00:00"
       }
     },
     "25670": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29867297",
+        "display_name": "Kotva u přívozu 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:25:44.134605+00:00"
+      }
     },
     "16584": {
       "attempts": []
@@ -486545,5 +486562,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:25:35.726738+00:00"
+  "updated_at": "2026-12-12T10:25:44.680563+00:00"
 }
