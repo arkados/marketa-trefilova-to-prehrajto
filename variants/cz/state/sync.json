@@ -9521,7 +9521,7 @@
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-12T01:48:03.814674+00:00"
+        "planned_at": "2026-12-12T01:58:55.584908+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "52e7df4470f84ea9b78c9c4ceb613a13-shard-0",
+        "claimed_at": "2026-12-12T01:58:56.743093+00:00",
+        "lease_expires_at": "2026-12-12T07:58:56.743093+00:00",
+        "run_id": "48901394159"
       }
     },
     "29922": {
@@ -475921,7 +475927,13 @@
         "target_video_id": "32002633",
         "size_bytes": 2189711146,
         "prepared_at": "2026-12-12T01:52:01.145039+00:00",
-        "relay_source_id": "30531041"
+        "relay_source_id": "30531041",
+        "transfer_receipt": {
+          "target_video_id": "32002633",
+          "size_bytes": 2189711146,
+          "source_bytes_read": 2189711146,
+          "http_status": 201
+        }
       }
     },
     "32088": {
@@ -475972,7 +475984,12 @@
       }
     },
     "27035": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29858155",
+        "display_name": "Dívka a kouzelník 1080p CZ Dabing",
+        "planned_at": "2026-12-12T01:58:56.113955+00:00"
+      }
     },
     "27118": {
       "attempts": []
@@ -479741,5 +479758,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T01:58:49.153747+00:00"
+  "updated_at": "2026-12-12T02:00:46.368948+00:00"
 }
