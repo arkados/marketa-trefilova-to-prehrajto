@@ -121178,7 +121178,7 @@
       "last_plan": {
         "source_id": "30853807",
         "display_name": "U nás v Kocourkově 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:27:37.981649+00:00"
+        "planned_at": "2026-12-12T11:30:02.864680+00:00"
       },
       "previous_target_id": "30983476",
       "prepared": {
@@ -121186,6 +121186,12 @@
         "size_bytes": 3900000000,
         "prepared_at": "2026-11-10T14:07:30.171414+00:00",
         "relay_source_id": "30853807"
+      },
+      "claim": {
+        "worker_id": "e6e43c9386114c22939a6f00e95cdea4-shard-0",
+        "claimed_at": "2026-12-12T11:30:05.453440+00:00",
+        "lease_expires_at": "2026-12-12T17:30:05.453440+00:00",
+        "run_id": "48947412774"
       }
     },
     "21377": {
@@ -349174,6 +349180,12 @@
         "size_bytes": 1667918982,
         "prepared_at": "2026-11-28T00:27:27.146295+00:00",
         "relay_source_id": "12903538"
+      },
+      "claim": {
+        "worker_id": "d394812d436d4012852bd58cb8f2ce5c-shard-0",
+        "claimed_at": "2026-12-12T11:30:00.623208+00:00",
+        "lease_expires_at": "2026-12-12T17:30:00.623208+00:00",
+        "run_id": "48947412774"
       }
     },
     "7620": {
@@ -488287,15 +488299,32 @@
       }
     },
     "17520": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34696247",
+          "reason": "Request failed for https://sdilej.cz/34696247/vanocni-setkani-s-laskou-2018-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:30:05.946320+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34696247",
         "display_name": "Time for Me to Come Home for Christmas 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:29:56.007767+00:00"
+        "planned_at": "2026-12-12T11:30:03.386507+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34696247",
+        "requested_at": "2026-12-12T11:30:05.946304+00:00"
       }
     },
     "8659": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29150451",
+        "display_name": "Tajemství a smysl života 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:30:03.852657+00:00"
+      }
     },
     "15678": {
       "attempts": []
@@ -490285,5 +490314,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:29:56.007783+00:00"
+  "updated_at": "2026-12-12T11:30:05.946326+00:00"
 }
