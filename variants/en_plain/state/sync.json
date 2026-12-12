@@ -171840,12 +171840,24 @@
       }
     },
     "15381": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757988",
+          "reason": "Request failed for https://sdilej.cz/34757988/nikto-mi-to-nevyhovori-1981-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:11:02.491866+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757988",
         "display_name": "Nikto mi to nevyhovorí (1981) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:10:57.058242+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757988",
+        "requested_at": "2026-12-12T11:11:02.491847+00:00"
       }
     },
     "27190": {
@@ -172309,5 +172321,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:10:57.058258+00:00"
+  "updated_at": "2026-12-12T11:11:02.491873+00:00"
 }
