@@ -175032,12 +175032,24 @@
       }
     },
     "35788": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34785342",
+          "reason": "Request failed for https://sdilej.cz/34785342/o-jankovi-kluciarovi-1994-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:32:20.346229+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34785342",
         "display_name": "O Jankovi kľúčiarovi (1994).mp4",
         "planned_at": "2026-12-12T13:32:14.010014+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34785342",
+        "requested_at": "2026-12-12T13:32:20.346212+00:00"
       }
     },
     "33574": {
@@ -175069,5 +175081,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:32:14.170022+00:00"
+  "updated_at": "2026-12-12T13:32:20.346236+00:00"
 }
