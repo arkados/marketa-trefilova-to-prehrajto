@@ -165249,18 +165249,24 @@
       }
     },
     "39455810": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35034014",
+          "reason": "Request failed for https://sdilej.cz/35034014/maysoon-2026-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:24:53.608536+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35034014",
         "display_name": "Maysoon 2026 Cz.mp4",
         "planned_at": "2026-12-12T09:24:47.524767+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "2ca8f59301b0429ba1fcb03f2fb469a6-shard-0",
-        "claimed_at": "2026-12-12T09:24:51.616289+00:00",
-        "lease_expires_at": "2026-12-12T15:24:51.616289+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "35034014",
+        "requested_at": "2026-12-12T09:24:53.608518+00:00"
       }
     },
     "31798282": {
@@ -167551,5 +167557,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:24:51.616313+00:00"
+  "updated_at": "2026-12-12T09:24:53.608544+00:00"
 }
