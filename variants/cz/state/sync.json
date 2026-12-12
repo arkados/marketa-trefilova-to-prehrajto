@@ -430390,13 +430390,6 @@
           "source_id": "27394690",
           "target_video_id": "31625596",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:41:42.633608+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "27394690",
-          "target_video_id": "31625596",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:39:55.925476+00:00"
         },
         {
@@ -430405,6 +430398,13 @@
           "target_video_id": "31625596",
           "permanent": false,
           "attempted_at": "2026-12-11T11:47:06.431747+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "27394690",
+          "target_video_id": "31625596",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:02:45.535866+00:00"
         }
       ],
       "last_plan": {
@@ -430418,12 +430418,6 @@
         "size_bytes": 915605724,
         "prepared_at": "2026-12-02T02:49:02.409243+00:00",
         "relay_source_id": "27394690"
-      },
-      "claim": {
-        "worker_id": "78e67aee8b2b492daf985600b32a9b5f-shard-0",
-        "claimed_at": "2026-12-12T12:02:39.359008+00:00",
-        "lease_expires_at": "2026-12-12T18:02:39.359008+00:00",
-        "run_id": "48947412774"
       }
     },
     "16640": {
@@ -430694,7 +430688,7 @@
       "last_plan": {
         "source_id": "35127012",
         "display_name": "Chick Fight 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:02:39.888849+00:00"
+        "planned_at": "2026-12-12T12:02:46.806350+00:00"
       },
       "previous_target_id": "31626076",
       "prepared": {
@@ -489296,11 +489290,23 @@
       }
     },
     "16147": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34219212",
+          "reason": "Request failed for https://sdilej.cz/34219212/neni-cesty-zpet-2025-1080p-h264-ac3-cz-drama.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:02:47.381470+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34219212",
         "display_name": "Aux jours qui viennent 1080p CZ Dabing",
         "planned_at": "2026-12-12T12:02:40.653588+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34219212",
+        "requested_at": "2026-12-12T12:02:47.381451+00:00"
       }
     },
     "10538": {
@@ -491146,5 +491152,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:02:40.653604+00:00"
+  "updated_at": "2026-12-12T12:02:47.381476+00:00"
 }
