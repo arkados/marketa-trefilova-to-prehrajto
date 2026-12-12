@@ -114824,7 +114824,7 @@
       "last_plan": {
         "source_id": "30884676",
         "display_name": "Baron Prášil SD CZ Dabing",
-        "planned_at": "2026-12-12T13:27:00.827650+00:00"
+        "planned_at": "2026-12-12T13:27:06.994719+00:00"
       },
       "previous_target_id": "31729749",
       "prepared": {
@@ -149554,13 +149554,6 @@
           "source_id": "31513493",
           "target_video_id": "30987592",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:06:08.977366+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "31513493",
-          "target_video_id": "30987592",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:02:31.959679+00:00"
         },
         {
@@ -149569,6 +149562,13 @@
           "target_video_id": "30987592",
           "permanent": false,
           "attempted_at": "2026-12-11T12:08:50.951617+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "31513493",
+          "target_video_id": "30987592",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:27:05.941057+00:00"
         }
       ],
       "last_plan": {
@@ -149582,12 +149582,6 @@
         "size_bytes": 4600000000,
         "prepared_at": "2026-11-11T05:20:57.958996+00:00",
         "relay_source_id": "31513493"
-      },
-      "claim": {
-        "worker_id": "1728b331bbc14845bb312c5c23ea0fca-shard-0",
-        "claimed_at": "2026-12-12T13:26:59.767075+00:00",
-        "lease_expires_at": "2026-12-12T19:26:59.767075+00:00",
-        "run_id": "48972545162"
       }
     },
     "12690": {
@@ -490882,11 +490876,23 @@
       }
     },
     "14679": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29784868",
+          "reason": "Request failed for https://sdilej.cz/29784868/pan-na-inzerat-1978-576p-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:27:07.426258+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29784868",
         "display_name": "Pán na inzerát SD CZ Dabing",
         "planned_at": "2026-12-12T13:27:01.285330+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29784868",
+        "requested_at": "2026-12-12T13:27:07.426238+00:00"
       }
     },
     "15973": {
@@ -492505,5 +492511,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:27:01.285349+00:00"
+  "updated_at": "2026-12-12T13:27:07.426265+00:00"
 }
