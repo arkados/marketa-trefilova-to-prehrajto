@@ -481763,11 +481763,23 @@
       }
     },
     "6271": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21973127",
+          "reason": "Request failed for https://sdilej.cz/21973127/jako-letni-snih-historicky-2021-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:02:31.652089+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21973127",
         "display_name": "Jako letní sníh 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:02:25.344652+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "21973127",
+        "requested_at": "2026-12-12T10:02:31.652068+00:00"
       }
     },
     "32054": {
@@ -484754,5 +484766,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:02:25.344670+00:00"
+  "updated_at": "2026-12-12T10:02:31.652097+00:00"
 }
