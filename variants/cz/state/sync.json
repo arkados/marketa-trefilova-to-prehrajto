@@ -479766,11 +479766,23 @@
       }
     },
     "26302": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756832",
+          "reason": "Request failed for https://sdilej.cz/34756832/tien-jaguara-2018-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:41:15.092656+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756832",
         "display_name": "Spirit of Jaguar 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:41:09.029612+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34756832",
+        "requested_at": "2026-12-12T09:41:15.092640+00:00"
       }
     },
     "29442": {
@@ -483060,5 +483072,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:41:09.029627+00:00"
+  "updated_at": "2026-12-12T09:41:15.092662+00:00"
 }
