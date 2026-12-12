@@ -167997,12 +167997,24 @@
       }
     },
     "32739": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787789",
+          "reason": "Request failed for https://sdilej.cz/34787789/horka-zima-1974-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:03:41.768565+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787789",
         "display_name": "Horká zima (1974).mp4",
         "planned_at": "2026-12-12T10:03:37.127469+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787789",
+        "requested_at": "2026-12-12T10:03:41.768548+00:00"
       }
     },
     "11390": {
@@ -169021,5 +169033,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:03:37.272917+00:00"
+  "updated_at": "2026-12-12T10:03:41.768570+00:00"
 }
