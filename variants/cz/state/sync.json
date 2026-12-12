@@ -113681,6 +113681,12 @@
         "size_bytes": 2571517457,
         "prepared_at": "2026-12-04T21:06:49.081133+00:00",
         "relay_source_id": "34910979"
+      },
+      "claim": {
+        "worker_id": "a4bb1b4f492a4d53b9be501e0fb02d89-shard-0",
+        "claimed_at": "2026-12-12T13:26:48.383322+00:00",
+        "lease_expires_at": "2026-12-12T19:26:48.383322+00:00",
+        "run_id": "48972545162"
       }
     },
     "10971": {
@@ -490856,17 +490862,23 @@
       "attempts": []
     },
     "15289": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34892137",
+          "reason": "Request failed for https://sdilej.cz/34892137/ustav-strachu-thriller.us.2022.tvrip.cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:26:48.889733+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34892137",
         "display_name": "Cruel Instruction SD CZ Dabing",
         "planned_at": "2026-12-12T13:26:41.908704+00:00"
       },
-      "claim": {
-        "worker_id": "962ecf55dcc74cec9d21c24fc40fb0cf-shard-0",
-        "claimed_at": "2026-12-12T13:26:43.614353+00:00",
-        "lease_expires_at": "2026-12-12T19:26:43.614353+00:00",
-        "run_id": "48972545162"
+      "source_repair_requested": {
+        "source_id": "34892137",
+        "requested_at": "2026-12-12T13:26:48.889717+00:00"
       }
     },
     "14679": {
@@ -492493,5 +492505,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:26:43.614376+00:00"
+  "updated_at": "2026-12-12T13:26:48.889740+00:00"
 }
