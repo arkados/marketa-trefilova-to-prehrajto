@@ -179451,7 +179451,13 @@
         "target_video_id": "32029816",
         "size_bytes": 2455179470,
         "prepared_at": "2026-12-12T21:22:45.078580+00:00",
-        "relay_source_id": "35026586"
+        "relay_source_id": "35026586",
+        "transfer_receipt": {
+          "target_video_id": "32029816",
+          "size_bytes": 2455179470,
+          "source_bytes_read": 2455179470,
+          "http_status": 201
+        }
       }
     },
     "32902": {
@@ -179561,12 +179567,18 @@
       "last_plan": {
         "source_id": "34788401",
         "display_name": "Žltý dostavník (1965).mp4",
-        "planned_at": "2026-12-12T21:26:05.910258+00:00",
+        "planned_at": "2026-12-12T21:26:17.183966+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
         "source_id": "34788401",
         "requested_at": "2026-12-12T15:31:56.609552+00:00"
+      },
+      "claim": {
+        "worker_id": "811dbd1910074813bd74254f574a45df-shard-0",
+        "claimed_at": "2026-12-12T21:26:17.383010+00:00",
+        "lease_expires_at": "2026-12-13T03:26:17.383010+00:00",
+        "run_id": "49027554162"
       }
     },
     "15038": {
@@ -183593,5 +183605,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T21:26:05.910272+00:00"
+  "updated_at": "2026-12-12T21:26:18.156100+00:00"
 }
