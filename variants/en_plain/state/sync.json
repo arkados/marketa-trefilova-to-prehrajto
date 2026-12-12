@@ -172617,12 +172617,24 @@
       }
     },
     "31075": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34733098",
+          "reason": "Request failed for https://sdilej.cz/34733098/jack-whitehall-jen-zertuju-2020-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:25:20.106266+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34733098",
         "display_name": "Jack Whitehall: Jen žertuju (2020) CZ Titulky.mp4",
-        "planned_at": "2026-12-12T11:25:08.391790+00:00",
+        "planned_at": "2026-12-12T11:25:19.100654+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34733098",
+        "requested_at": "2026-12-12T11:25:20.106246+00:00"
       }
     },
     "15979": {
@@ -172635,7 +172647,13 @@
       "attempts": []
     },
     "11423920": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35615853",
+        "display_name": "Bez tíže – 2026 cz.mp4",
+        "planned_at": "2026-12-12T11:25:19.281876+00:00",
+        "preserve_source_name": true
+      }
     },
     "15425": {
       "attempts": []
@@ -172975,5 +172993,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:25:08.391806+00:00"
+  "updated_at": "2026-12-12T11:25:20.106273+00:00"
 }
