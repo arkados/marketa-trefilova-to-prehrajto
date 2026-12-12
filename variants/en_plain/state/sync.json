@@ -169152,12 +169152,24 @@
       }
     },
     "34400": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34719399",
+          "reason": "Request failed for https://sdilej.cz/34719399/muz-na-uteku-1969-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:25:28.894656+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34719399",
         "display_name": "Muž na útěku (1969) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:25:26.024470+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34719399",
+        "requested_at": "2026-12-12T10:25:28.894639+00:00"
       }
     },
     "32755": {
@@ -170023,5 +170035,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:25:26.024484+00:00"
+  "updated_at": "2026-12-12T10:25:28.894664+00:00"
 }
