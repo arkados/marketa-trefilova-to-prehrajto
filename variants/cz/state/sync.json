@@ -148211,13 +148211,6 @@
           "source_id": "23221863",
           "target_video_id": "30987417",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:14:30.982112+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "23221863",
-          "target_video_id": "30987417",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:19:30.775366+00:00"
         },
         {
@@ -148226,6 +148219,13 @@
           "target_video_id": "30987417",
           "permanent": false,
           "attempted_at": "2026-12-11T11:30:53.526356+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "23221863",
+          "target_video_id": "30987417",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:34:39.968357+00:00"
         }
       ],
       "last_plan": {
@@ -148239,12 +148239,6 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-11T04:35:39.966856+00:00",
         "relay_source_id": "23221863"
-      },
-      "claim": {
-        "worker_id": "9db221f4894a44a9b4a5aa0628bb5eaf-shard-0",
-        "claimed_at": "2026-12-12T11:34:32.973750+00:00",
-        "lease_expires_at": "2026-12-12T17:34:32.973750+00:00",
-        "run_id": "48947412774"
       }
     },
     "4343": {
@@ -359462,7 +359456,7 @@
       "last_plan": {
         "source_id": "32839276",
         "display_name": "One True Loves 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:34:34.978877+00:00"
+        "planned_at": "2026-12-12T11:34:40.973956+00:00"
       },
       "previous_target_id": "31514360",
       "prepared": {
@@ -488493,11 +488487,23 @@
       }
     },
     "29113": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28909500",
+          "reason": "Request failed for https://sdilej.cz/28909500/spravnej-dres-komedie-cz-panak.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:34:41.412434+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28909500",
         "display_name": "Správnej dres 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:34:35.477833+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28909500",
+        "requested_at": "2026-12-12T11:34:41.412416+00:00"
       }
     },
     "15855": {
@@ -490461,5 +490467,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:34:35.477851+00:00"
+  "updated_at": "2026-12-12T11:34:41.412442+00:00"
 }
