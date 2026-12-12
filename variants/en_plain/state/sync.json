@@ -167157,12 +167157,24 @@
       }
     },
     "34829": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34641613",
+          "reason": "Request failed for https://sdilej.cz/34641613/duo-1990-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:44:35.696146+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34641613",
         "display_name": "Duo (1990) CZ.mp4",
         "planned_at": "2026-12-12T09:44:31.187347+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34641613",
+        "requested_at": "2026-12-12T09:44:35.696128+00:00"
       }
     },
     "26737": {
@@ -168301,5 +168313,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:44:31.327037+00:00"
+  "updated_at": "2026-12-12T09:44:35.696152+00:00"
 }
