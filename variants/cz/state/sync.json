@@ -481543,11 +481543,23 @@
       }
     },
     "11241": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32363639",
+          "reason": "Request failed for https://sdilej.cz/32363639/setkani-v-cervenci.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:00:07.463934+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32363639",
         "display_name": "Setkání v červenci 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:59:56.447932+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32363639",
+        "requested_at": "2026-12-12T10:00:07.463915+00:00"
       }
     },
     "16417": {
@@ -484572,5 +484584,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:00:00.910056+00:00"
+  "updated_at": "2026-12-12T10:00:07.463942+00:00"
 }
