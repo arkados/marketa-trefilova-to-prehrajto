@@ -172344,12 +172344,24 @@
       }
     },
     "35432": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34720492",
+          "reason": "Request failed for https://sdilej.cz/34720492/im-namen-des-herrn-2003-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:17:24.605660+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34720492",
         "display_name": "Im Namen des Herrn (2003) CZ Dabing.mp4",
         "planned_at": "2026-12-12T11:17:20.544158+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34720492",
+        "requested_at": "2026-12-12T11:17:24.605641+00:00"
       }
     },
     "17267": {
@@ -172741,5 +172753,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:17:20.544171+00:00"
+  "updated_at": "2026-12-12T11:17:24.605668+00:00"
 }
