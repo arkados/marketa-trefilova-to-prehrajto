@@ -346859,13 +346859,6 @@
           "source_id": "33299281",
           "target_video_id": "31479545",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:11:10.828959+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33299281",
-          "target_video_id": "31479545",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:16:08.357802+00:00"
         },
         {
@@ -346874,6 +346867,13 @@
           "target_video_id": "31479545",
           "permanent": false,
           "attempted_at": "2026-12-11T11:27:05.358706+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33299281",
+          "target_video_id": "31479545",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:29:26.391831+00:00"
         }
       ],
       "last_plan": {
@@ -346887,12 +346887,6 @@
         "size_bytes": 2357427522,
         "prepared_at": "2026-11-27T22:17:03.322625+00:00",
         "relay_source_id": "33299281"
-      },
-      "claim": {
-        "worker_id": "e009aba9325242cead4dba3bae84463d-shard-0",
-        "claimed_at": "2026-12-12T11:29:18.979846+00:00",
-        "lease_expires_at": "2026-12-12T17:29:18.979846+00:00",
-        "run_id": "48947412774"
       }
     },
     "5823": {
@@ -347757,7 +347751,7 @@
       "last_plan": {
         "source_id": "25445321",
         "display_name": "Bedazzled 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:27:10.324073+00:00"
+        "planned_at": "2026-12-12T11:29:24.188709+00:00"
       },
       "previous_target_id": "31480649",
       "prepared": {
@@ -347765,6 +347759,12 @@
         "size_bytes": 1769563816,
         "prepared_at": "2026-11-27T22:58:42.202585+00:00",
         "relay_source_id": "25445321"
+      },
+      "claim": {
+        "worker_id": "06eab4b3cf57410c9aa1b3ca9567e36c-shard-0",
+        "claimed_at": "2026-12-12T11:29:26.967455+00:00",
+        "lease_expires_at": "2026-12-12T17:29:26.967455+00:00",
+        "run_id": "48947412774"
       }
     },
     "5908": {
@@ -488257,11 +488257,22 @@
       "last_plan": {
         "source_id": "32646846",
         "display_name": "The Recipe Files 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:29:14.665153+00:00"
+        "planned_at": "2026-12-12T11:29:24.692093+00:00"
+      },
+      "claim": {
+        "worker_id": "c39a92e640a949c2a86c1d3b28f509a0-shard-0",
+        "claimed_at": "2026-12-12T11:29:25.923647+00:00",
+        "lease_expires_at": "2026-12-12T17:29:25.923647+00:00",
+        "run_id": "48947412774"
       }
     },
     "16653": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29570141",
+        "display_name": "Siebenschön 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:29:25.136079+00:00"
+      }
     },
     "17520": {
       "attempts": []
@@ -490257,5 +490268,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:29:18.979869+00:00"
+  "updated_at": "2026-12-12T11:29:26.967482+00:00"
 }
