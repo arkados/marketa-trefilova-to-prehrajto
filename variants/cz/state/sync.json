@@ -484535,11 +484535,23 @@
       }
     },
     "23937": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30253420",
+          "reason": "Request failed for https://sdilej.cz/30253420/tak-laska-zacina...-v.mensik-1975-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:33:06.077800+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30253420",
         "display_name": "This Is How Love Begins... SD CZ Dabing",
         "planned_at": "2026-12-12T10:32:56.346554+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30253420",
+        "requested_at": "2026-12-12T10:33:06.077783+00:00"
       }
     },
     "15848": {
@@ -487106,5 +487118,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:32:56.952981+00:00"
+  "updated_at": "2026-12-12T10:33:06.077804+00:00"
 }
