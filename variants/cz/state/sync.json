@@ -480489,15 +480489,32 @@
       }
     },
     "32954": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30647722",
+          "reason": "Request failed for https://sdilej.cz/30647722/pohled-do-oci.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:49:16.322905+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30647722",
         "display_name": "Pohled do očí SD CZ Dabing",
         "planned_at": "2026-12-12T09:49:08.900005+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30647722",
+        "requested_at": "2026-12-12T09:49:16.322886+00:00"
       }
     },
     "37540": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28307613",
+        "display_name": "Yellowstone Supervolcano: American Doomsday 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:49:15.788603+00:00"
+      }
     },
     "12665": {
       "attempts": []
@@ -483672,5 +483689,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:49:09.383893+00:00"
+  "updated_at": "2026-12-12T09:49:16.322912+00:00"
 }
