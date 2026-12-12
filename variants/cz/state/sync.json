@@ -481329,15 +481329,32 @@
       }
     },
     "29591": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30611241",
+          "reason": "Request failed for https://sdilej.cz/30611241/mesic-s-dymkou-1967-1080p-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:57:26.301428+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30611241",
         "display_name": "Měsíc s dýmkou 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:57:20.414335+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30611241",
+        "requested_at": "2026-12-12T09:57:26.301409+00:00"
       }
     },
     "12742": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34876224",
+        "display_name": "Páni Edisoni 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:57:25.763951+00:00"
+      }
     },
     "13128": {
       "attempts": []
@@ -484386,5 +484403,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:57:20.414349+00:00"
+  "updated_at": "2026-12-12T09:57:26.301436+00:00"
 }
