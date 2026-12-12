@@ -9521,7 +9521,7 @@
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-12T05:56:39.293008+00:00"
+        "planned_at": "2026-12-12T06:08:01.311968+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "78bbb56cf27042c09668ec5fb51bd707-shard-0",
+        "claimed_at": "2026-12-12T06:08:02.060224+00:00",
+        "lease_expires_at": "2026-12-12T12:08:02.060224+00:00",
+        "run_id": "48924948318"
       }
     },
     "29922": {
@@ -478082,7 +478088,13 @@
         "target_video_id": "32010082",
         "size_bytes": 2587289407,
         "prepared_at": "2026-12-12T05:59:14.415143+00:00",
-        "relay_source_id": "34716057"
+        "relay_source_id": "34716057",
+        "transfer_receipt": {
+          "target_video_id": "32010082",
+          "size_bytes": 2587289407,
+          "source_bytes_read": 2587289407,
+          "http_status": 201
+        }
       }
     },
     "32184": {
@@ -478107,7 +478119,12 @@
       }
     },
     "36772": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30965000",
+        "display_name": "Zákon Helena 1080p CZ Dabing",
+        "planned_at": "2026-12-12T06:08:01.632241+00:00"
+      }
     },
     "3305": {
       "attempts": []
@@ -481609,5 +481626,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T06:07:55.669870+00:00"
+  "updated_at": "2026-12-12T06:10:54.404544+00:00"
 }
