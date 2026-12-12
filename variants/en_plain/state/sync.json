@@ -167976,12 +167976,24 @@
       }
     },
     "31282": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756532",
+          "reason": "Request failed for https://sdilej.cz/34756532/molly-z-denali-a-velka-hora-2020-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:02:42.459140+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756532",
         "display_name": "Molly z Denali a Velká hora (2020) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:02:37.213536+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34756532",
+        "requested_at": "2026-12-12T10:02:42.459123+00:00"
       }
     },
     "32739": {
@@ -169003,5 +169015,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:02:37.386319+00:00"
+  "updated_at": "2026-12-12T10:02:42.459146+00:00"
 }
