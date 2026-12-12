@@ -484992,11 +484992,23 @@
       }
     },
     "32994": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30615368",
+          "reason": "Request failed for https://sdilej.cz/30615368/hodinarova-svatebni-cesta-koralovym-morem.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:39:59.011099+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30615368",
         "display_name": "Hodinářova svatební cesta korálovým mořem SD CZ Dabing",
         "planned_at": "2026-12-12T10:39:47.972282+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30615368",
+        "requested_at": "2026-12-12T10:39:59.011084+00:00"
       }
     },
     "27747": {
@@ -487496,5 +487508,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:39:48.536125+00:00"
+  "updated_at": "2026-12-12T10:39:59.011103+00:00"
 }
