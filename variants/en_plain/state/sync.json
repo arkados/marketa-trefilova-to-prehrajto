@@ -169950,18 +169950,24 @@
       }
     },
     "34078": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34717277",
+          "reason": "Request failed for https://sdilej.cz/34717277/souhvezdi-panny-1966-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:39:44.427999+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34717277",
         "display_name": "Souhvězdí Panny (1966) CZ.mp4",
         "planned_at": "2026-12-12T10:39:38.351417+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "b2766b992648496aa2093b1d161a7c86-shard-0",
-        "claimed_at": "2026-12-12T10:39:42.514773+00:00",
-        "lease_expires_at": "2026-12-12T16:39:42.514773+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34717277",
+        "requested_at": "2026-12-12T10:39:44.427984+00:00"
       }
     },
     "24040": {
@@ -170701,5 +170707,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:39:42.514801+00:00"
+  "updated_at": "2026-12-12T10:39:44.428006+00:00"
 }
