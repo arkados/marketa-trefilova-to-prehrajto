@@ -487867,11 +487867,23 @@
       }
     },
     "10780": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27021160",
+          "reason": "Request failed for https://sdilej.cz/27021160/co-rekne-zena-zadzwo-cie-do-mojej-ony-1958-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:17:45.690540+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27021160",
         "display_name": "Co řekne žena... SD CZ Dabing",
         "planned_at": "2026-12-12T11:17:35.257417+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27021160",
+        "requested_at": "2026-12-12T11:17:45.690517+00:00"
       }
     },
     "4079": {
@@ -489928,5 +489940,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:17:35.257434+00:00"
+  "updated_at": "2026-12-12T11:17:45.690549+00:00"
 }
