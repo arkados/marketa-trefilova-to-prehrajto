@@ -479023,15 +479023,32 @@
       }
     },
     "31271": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713822",
+          "reason": "Request failed for https://sdilej.cz/34713822/hledam-dum-holubi-1986-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:32:13.603661+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713822",
         "display_name": "Hledám dům holubí SD CZ Dabing",
         "planned_at": "2026-12-12T09:32:06.047924+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713822",
+        "requested_at": "2026-12-12T09:32:13.603645+00:00"
       }
     },
     "17656": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34788201",
+        "display_name": "Pomsta starej dámy alebo Na každého raz dôjde 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:32:12.529672+00:00"
+      }
     },
     "31068": {
       "attempts": []
@@ -482431,5 +482448,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:32:06.047940+00:00"
+  "updated_at": "2026-12-12T09:32:13.603668+00:00"
 }
