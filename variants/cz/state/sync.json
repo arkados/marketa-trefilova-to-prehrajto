@@ -486647,15 +486647,32 @@
       }
     },
     "32783": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715817",
+          "reason": "Request failed for https://sdilej.cz/34715817/pozdni-maj-1935-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:01:34.070828+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715817",
         "display_name": "Jägerblut SD CZ Dabing",
         "planned_at": "2026-12-12T11:01:23.885254+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34715817",
+        "requested_at": "2026-12-12T11:01:34.070808+00:00"
       }
     },
     "15580": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "23694526",
+        "display_name": "Ruce v záruce 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:01:33.502253+00:00"
+      }
     },
     "30526": {
       "attempts": []
@@ -488891,5 +488908,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:01:23.885272+00:00"
+  "updated_at": "2026-12-12T11:01:34.070836+00:00"
 }
