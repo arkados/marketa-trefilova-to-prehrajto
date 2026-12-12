@@ -173835,12 +173835,24 @@
       }
     },
     "34310": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34718486",
+          "reason": "Request failed for https://sdilej.cz/34718486/totalni-provar-tragedie-na-festivalu-astroworld-2025-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:05:46.385519+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34718486",
         "display_name": "Totální provar: Tragédie na festivalu Astroworld (2025) CZ Dabing.mp4",
         "planned_at": "2026-12-12T12:05:41.098777+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34718486",
+        "requested_at": "2026-12-12T12:05:46.385500+00:00"
       }
     },
     "28856": {
@@ -174043,5 +174055,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:05:41.098794+00:00"
+  "updated_at": "2026-12-12T12:05:46.385525+00:00"
 }
