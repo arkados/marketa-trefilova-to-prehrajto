@@ -486941,17 +486941,23 @@
       }
     },
     "24207": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34705528",
+          "reason": "Request failed for https://sdilej.cz/34705528/pripad-mrtvych-spoluzaku-1977-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:05:10.235585+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34705528",
         "display_name": "The Case of Dead Schoolmates 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:05:02.499863+00:00"
       },
-      "claim": {
-        "worker_id": "f6c592ee16e54bf69d1cb5219ddd44dd-shard-0",
-        "claimed_at": "2026-12-12T11:05:06.784536+00:00",
-        "lease_expires_at": "2026-12-12T17:05:06.784536+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34705528",
+        "requested_at": "2026-12-12T11:05:10.235569+00:00"
       }
     },
     "35697": {
@@ -489146,5 +489152,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:05:06.784559+00:00"
+  "updated_at": "2026-12-12T11:05:10.235595+00:00"
 }
