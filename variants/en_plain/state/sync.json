@@ -168816,18 +168816,24 @@
       }
     },
     "13081": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34679642",
+          "reason": "Request failed for https://sdilej.cz/34679642/reknem-si-to-pristi-leto-1978-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:17:35.919530+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34679642",
         "display_name": "Řeknem si to příští léto (1978) CZ.mp4",
         "planned_at": "2026-12-12T10:17:32.375810+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "0eeac5c3b28e401ea152a015c782236b-shard-0",
-        "claimed_at": "2026-12-12T10:17:34.133430+00:00",
-        "lease_expires_at": "2026-12-12T16:17:34.133430+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34679642",
+        "requested_at": "2026-12-12T10:17:35.919515+00:00"
       }
     },
     "15391": {
@@ -169723,5 +169729,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:17:34.133459+00:00"
+  "updated_at": "2026-12-12T10:17:35.919537+00:00"
 }
