@@ -168648,12 +168648,24 @@
       }
     },
     "32059": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34904838",
+          "reason": "Request failed for https://sdilej.cz/34904838/operace-me-dcery-1987-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:14:27.771274+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34904838",
         "display_name": "Operace mé dcery (1987).mp4",
         "planned_at": "2026-12-12T10:14:24.383308+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34904838",
+        "requested_at": "2026-12-12T10:14:27.771252+00:00"
       }
     },
     "12764": {
@@ -169573,5 +169585,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:14:24.383323+00:00"
+  "updated_at": "2026-12-12T10:14:27.771281+00:00"
 }
