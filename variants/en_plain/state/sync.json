@@ -167409,12 +167409,24 @@
       }
     },
     "16193": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34637328",
+          "reason": "Request failed for https://sdilej.cz/34637328/ein-sommer-im-schwarzwald-2024-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:49:35.947317+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34637328",
         "display_name": "Ein Sommer im Schwarzwald (2024) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:49:33.207289+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34637328",
+        "requested_at": "2026-12-12T09:49:35.947299+00:00"
       }
     },
     "16039": {
@@ -168511,5 +168523,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:49:33.207304+00:00"
+  "updated_at": "2026-12-12T09:49:35.947324+00:00"
 }
