@@ -767,3 +767,4 @@ Attach subtitles only after target processing has finished.
 | Sector 36 1080p CZ titulky | 32009559 | https://sdilej.cz/29664307/sector.36.2024.1080p.nf.web-dl.ddp5.1.atmos.h.264-.mkv | Extract Czech track from exact source after processing |
 | The Last Viking (Den sidste viking) 1080p CZ titulky | 32009794 | https://sdilej.cz/35402874/the-last-viking-2025-comedy-aac-5.1-h265-1080p.cz.sub.mkv | Extract Czech track from exact source after processing |
 | The Connection (La French) 1080p CZ titulky | 31830454 | https://sdilej.cz/35495274/la-french-2014-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
+| Late Night with the Devil 1080p CZ titulky | 32010721 | https://sdilej.cz/28842320/late.night.with.the.devil-2023-cztit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
