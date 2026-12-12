@@ -120473,13 +120473,6 @@
           "source_id": "34711370",
           "target_video_id": "30983083",
           "permanent": false,
-          "attempted_at": "2026-12-11T05:06:48.444907+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34711370",
-          "target_video_id": "30983083",
-          "permanent": false,
           "attempted_at": "2026-12-11T09:06:00.024280+00:00"
         },
         {
@@ -120488,6 +120481,14 @@
           "target_video_id": "30983083",
           "permanent": false,
           "attempted_at": "2026-12-11T13:04:08.437124+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34711370",
+          "target_video_id": "30983083",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T15:03:01.563212+00:00"
         }
       ],
       "last_plan": {
@@ -120501,12 +120502,6 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-10T13:50:54.791025+00:00",
         "relay_source_id": "34711370"
-      },
-      "claim": {
-        "worker_id": "e4546f124af844ad81221cea7b3435e2-shard-0",
-        "claimed_at": "2026-12-12T15:01:08.738740+00:00",
-        "lease_expires_at": "2026-12-12T21:01:08.738740+00:00",
-        "run_id": "48972545162"
       }
     },
     "20394": {
@@ -122245,7 +122240,7 @@
       "last_plan": {
         "source_id": "35095666",
         "display_name": "Swingtime 720p CZ Dabing",
-        "planned_at": "2026-12-12T15:02:06.740364+00:00"
+        "planned_at": "2026-12-12T15:02:12.852746+00:00"
       },
       "previous_target_id": "30983616",
       "prepared": {
@@ -122253,6 +122248,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-10T14:22:23.531059+00:00",
         "relay_source_id": "35095666"
+      },
+      "claim": {
+        "worker_id": "df927eda641d470c9ddc6e7829aa6de3-shard-0",
+        "claimed_at": "2026-12-12T15:02:13.946522+00:00",
+        "lease_expires_at": "2026-12-12T21:02:13.946522+00:00",
+        "run_id": "48972545162"
       }
     },
     "13036": {
@@ -491380,7 +491381,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T15:02:07.206125+00:00"
+        "planned_at": "2026-12-12T15:02:13.328842+00:00"
       }
     },
     "4049": {
@@ -492932,5 +492933,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T15:02:07.206143+00:00"
+  "updated_at": "2026-12-12T15:03:01.563231+00:00"
 }
