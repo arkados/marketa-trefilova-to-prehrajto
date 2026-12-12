@@ -480003,11 +480003,23 @@
       }
     },
     "12513": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30615000",
+          "reason": "Request failed for https://sdilej.cz/30615000/evzen-mezi-nami.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:44:13.264846+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30615000",
         "display_name": "Evžen mezi námi SD CZ Dabing",
         "planned_at": "2026-12-12T09:44:07.449777+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30615000",
+        "requested_at": "2026-12-12T09:44:13.264830+00:00"
       }
     },
     "29900": {
@@ -480016,6 +480028,12 @@
         "source_id": "32826679",
         "display_name": "Lustr 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:44:07.883784+00:00"
+      },
+      "claim": {
+        "worker_id": "ad8065643f1740058db5359f81a93e37-shard-0",
+        "claimed_at": "2026-12-12T09:44:12.828154+00:00",
+        "lease_expires_at": "2026-12-12T15:44:12.828154+00:00",
+        "run_id": "48947412774"
       }
     },
     "29522": {
@@ -483263,5 +483281,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:44:07.883802+00:00"
+  "updated_at": "2026-12-12T09:44:13.264852+00:00"
 }
