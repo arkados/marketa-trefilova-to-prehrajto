@@ -171315,12 +171315,24 @@
       }
     },
     "17270": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787249",
+          "reason": "Request failed for https://sdilej.cz/34787249/kraj-sveta-istanbul-1979-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:00:36.911426+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787249",
         "display_name": "Kraj sveta Istanbul (1979).mp4",
         "planned_at": "2026-12-12T11:00:33.810866+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787249",
+        "requested_at": "2026-12-12T11:00:36.911407+00:00"
       }
     },
     "36366569": {
@@ -171877,5 +171889,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:00:33.810882+00:00"
+  "updated_at": "2026-12-12T11:00:36.911433+00:00"
 }
