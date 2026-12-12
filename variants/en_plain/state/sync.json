@@ -170496,12 +170496,24 @@
       }
     },
     "18328043": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34623449",
+          "reason": "Request failed for https://sdilej.cz/34623449/055-houpacka-drama.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:47:15.465833+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34623449",
         "display_name": "055 houpacka drama.avi",
         "planned_at": "2026-12-12T10:47:10.750949+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34623449",
+        "requested_at": "2026-12-12T10:47:15.465818+00:00"
       }
     },
     "10703": {
@@ -171163,5 +171175,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:47:10.895906+00:00"
+  "updated_at": "2026-12-12T10:47:15.465838+00:00"
 }
