@@ -485844,11 +485844,23 @@
       }
     },
     "37435": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34701234",
+          "reason": "Request failed for https://sdilej.cz/34701234/prani-k-narozeninam-krtiny-2026-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:51:05.984657+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34701234",
         "display_name": "Birthday Wishes: Christenings 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:50:58.371887+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34701234",
+        "requested_at": "2026-12-12T10:51:05.984640+00:00"
       }
     },
     "27574": {
@@ -488211,5 +488223,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:50:58.371902+00:00"
+  "updated_at": "2026-12-12T10:51:05.984661+00:00"
 }
