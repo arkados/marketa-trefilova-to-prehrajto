@@ -170433,12 +170433,24 @@
       }
     },
     "32547": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787010",
+          "reason": "Request failed for https://sdilej.cz/34787010/hra-o-kralovnu-1981-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:46:21.163346+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787010",
         "display_name": "Hra o královnu (1981).mp4",
         "planned_at": "2026-12-12T10:46:15.053206+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787010",
+        "requested_at": "2026-12-12T10:46:21.163331+00:00"
       }
     },
     "63454396": {
@@ -171127,5 +171139,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:46:15.206429+00:00"
+  "updated_at": "2026-12-12T10:46:21.163352+00:00"
 }
