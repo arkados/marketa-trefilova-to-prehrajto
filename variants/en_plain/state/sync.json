@@ -171861,12 +171861,24 @@
       }
     },
     "27190": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34773456",
+          "reason": "Request failed for https://sdilej.cz/34773456/amy-winehouse-the-price-of-fame-2020-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:11:20.805283+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34773456",
         "display_name": "Amy Winehouse: The Price of Fame (2020).mp4",
         "planned_at": "2026-12-12T11:11:13.526648+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34773456",
+        "requested_at": "2026-12-12T11:11:20.805264+00:00"
       }
     },
     "17611": {
@@ -172327,5 +172339,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:11:13.526663+00:00"
+  "updated_at": "2026-12-12T11:11:20.805290+00:00"
 }
