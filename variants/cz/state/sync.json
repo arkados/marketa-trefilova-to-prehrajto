@@ -482623,17 +482623,23 @@
       }
     },
     "33914": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29734595",
+          "reason": "Request failed for https://sdilej.cz/29734595/typicky-zenska-reakce-cely-film-cz-komedie-hd-1976.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:11:25.130033+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29734595",
         "display_name": "Typicky ženská reakce 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:11:11.055771+00:00"
       },
-      "claim": {
-        "worker_id": "0db5c8f77f554a16b9ba113850da89d1-shard-0",
-        "claimed_at": "2026-12-12T10:11:21.459837+00:00",
-        "lease_expires_at": "2026-12-12T16:11:21.459837+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "29734595",
+        "requested_at": "2026-12-12T10:11:25.130015+00:00"
       }
     },
     "26299": {
@@ -485491,5 +485497,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:11:21.459861+00:00"
+  "updated_at": "2026-12-12T10:11:25.130041+00:00"
 }
