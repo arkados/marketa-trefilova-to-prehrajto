@@ -487646,14 +487646,32 @@
         "source_id": "34877291",
         "display_name": "Das Wasser des Lebens 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:13:51.076321+00:00"
+      },
+      "claim": {
+        "worker_id": "8b9533d32851451492a84410c61d0b93-shard-0",
+        "claimed_at": "2026-12-12T11:13:56.626209+00:00",
+        "lease_expires_at": "2026-12-12T17:13:56.626209+00:00",
+        "run_id": "48947412774"
       }
     },
     "37469": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34727374",
+          "reason": "Request failed for https://sdilej.cz/34727374/v-naruci-smrti-thriller-usa-2024-czdab.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:13:57.047884+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34727374",
         "display_name": "A Nurse's Revenge 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:13:51.512619+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34727374",
+        "requested_at": "2026-12-12T11:13:57.047867+00:00"
       }
     },
     "16534": {
@@ -489740,5 +489758,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:13:51.512636+00:00"
+  "updated_at": "2026-12-12T11:13:57.047889+00:00"
 }
