@@ -166590,18 +166590,24 @@
       }
     },
     "31420": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34770712",
+          "reason": "Request failed for https://sdilej.cz/34770712/bum-2025-en.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:32:59.169717+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34770712",
         "display_name": "BUM (2025) EN.mp4",
         "planned_at": "2026-12-12T09:32:52.887617+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "2c6824761bc64951a8151657946bd791-shard-0",
-        "claimed_at": "2026-12-12T09:32:56.925318+00:00",
-        "lease_expires_at": "2026-12-12T15:32:56.925318+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34770712",
+        "requested_at": "2026-12-12T09:32:59.169700+00:00"
       }
     },
     "34967": {
@@ -167821,5 +167827,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:32:56.925344+00:00"
+  "updated_at": "2026-12-12T09:32:59.169722+00:00"
 }
