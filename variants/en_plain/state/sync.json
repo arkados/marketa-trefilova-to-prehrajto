@@ -172071,12 +172071,24 @@
       }
     },
     "17672": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757976",
+          "reason": "Request failed for https://sdilej.cz/34757976/hori-1982-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:14:22.760785+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757976",
         "display_name": "Horí (1982) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:14:17.881721+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757976",
+        "requested_at": "2026-12-12T11:14:22.760769+00:00"
       }
     },
     "20745": {
@@ -172513,5 +172525,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:14:18.032808+00:00"
+  "updated_at": "2026-12-12T11:14:22.760790+00:00"
 }
