@@ -486218,11 +486218,23 @@
       }
     },
     "15115": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34949680",
+          "reason": "Request failed for https://sdilej.cz/34949680/stiny-smrti-vrazda-na-jatkach-krimui.fr.2021.tvrip.cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:55:58.081924+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34949680",
         "display_name": "La Mort est dans le pré SD CZ Dabing",
         "planned_at": "2026-12-12T10:55:52.053424+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34949680",
+        "requested_at": "2026-12-12T10:55:58.081908+00:00"
       }
     },
     "32640": {
@@ -486231,6 +486243,12 @@
         "source_id": "34787149",
         "display_name": "Hordubal SD CZ Dabing",
         "planned_at": "2026-12-12T10:55:52.492993+00:00"
+      },
+      "claim": {
+        "worker_id": "9abc108fb80942c98cb3e3df18034ef4-shard-0",
+        "claimed_at": "2026-12-12T10:55:57.648422+00:00",
+        "lease_expires_at": "2026-12-12T16:55:57.648422+00:00",
+        "run_id": "48947412774"
       }
     },
     "12733": {
@@ -488533,5 +488551,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:55:52.493010+00:00"
+  "updated_at": "2026-12-12T10:55:58.081930+00:00"
 }
