@@ -168291,12 +168291,24 @@
       }
     },
     "13407": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639900",
+          "reason": "Request failed for https://sdilej.cz/34639900/dhamaka-1980-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:08:11.675928+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639900",
         "display_name": "Dhamaka (1980) CZ titulky.mp4",
-        "planned_at": "2026-12-12T10:07:56.001059+00:00",
+        "planned_at": "2026-12-12T10:08:10.521157+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34639900",
+        "requested_at": "2026-12-12T10:08:11.675911+00:00"
       }
     },
     "15779": {
@@ -168304,7 +168316,7 @@
       "last_plan": {
         "source_id": "34694196",
         "display_name": "Záhadné zmizení (2012) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T10:07:56.271836+00:00",
+        "planned_at": "2026-12-12T10:08:10.794391+00:00",
         "preserve_source_name": true
       }
     },
@@ -169273,5 +169285,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:07:56.271853+00:00"
+  "updated_at": "2026-12-12T10:08:11.675933+00:00"
 }
