@@ -170286,12 +170286,24 @@
       }
     },
     "16336": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34638503",
+          "reason": "Request failed for https://sdilej.cz/34638503/den-me-smrti-2024-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:44:11.738844+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34638503",
         "display_name": "Den mé smrti (2024) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:44:06.631910+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34638503",
+        "requested_at": "2026-12-12T10:44:11.738825+00:00"
       }
     },
     "35802": {
@@ -170977,5 +170989,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:44:06.631927+00:00"
+  "updated_at": "2026-12-12T10:44:11.738852+00:00"
 }
