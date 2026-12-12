@@ -133395,6 +133395,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T18:21:55.359609+00:00",
         "relay_source_id": "24662573"
+      },
+      "claim": {
+        "worker_id": "cea25c56b256481ebc71dd548cb5f11b-shard-0",
+        "claimed_at": "2026-12-12T13:25:27.584639+00:00",
+        "lease_expires_at": "2026-12-12T19:25:27.584639+00:00",
+        "run_id": "48972545162"
       }
     },
     "24127": {
@@ -490813,11 +490819,23 @@
       }
     },
     "15350": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32277865",
+          "reason": "Request failed for https://sdilej.cz/32277865/princezna-zakleta-v-case-2-2022-fhd-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:25:28.007248+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32277865",
         "display_name": "Princezna zakletá v čase 2 1080p CZ Dabing",
         "planned_at": "2026-12-12T13:25:21.877073+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32277865",
+        "requested_at": "2026-12-12T13:25:28.007231+00:00"
       }
     },
     "14204": {
@@ -492453,5 +492471,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:25:22.313569+00:00"
+  "updated_at": "2026-12-12T13:25:28.007255+00:00"
 }
