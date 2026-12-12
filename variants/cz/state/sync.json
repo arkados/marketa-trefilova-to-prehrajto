@@ -485884,15 +485884,32 @@
       }
     },
     "14527": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35428451",
+          "reason": "Request failed for https://sdilej.cz/35428451/stiny-smrti-boure-minulosti-2020-cz-dabing-1080p-fhd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:51:35.588009+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35428451",
         "display_name": "Avis de tempête 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:51:28.442182+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35428451",
+        "requested_at": "2026-12-12T10:51:35.587990+00:00"
       }
     },
     "16554": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33873165",
+        "display_name": "Y Syrcas SD CZ Dabing",
+        "planned_at": "2026-12-12T10:51:35.054914+00:00"
+      }
     },
     "12582": {
       "attempts": []
@@ -488245,5 +488262,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:51:28.971030+00:00"
+  "updated_at": "2026-12-12T10:51:35.588016+00:00"
 }
