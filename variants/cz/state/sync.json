@@ -483915,11 +483915,23 @@
       }
     },
     "16584": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33390819",
+          "reason": "Request failed for https://sdilej.cz/33390819/websterovi-pribehy-na-pavoucim-vlakne-2025.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:26:06.096316+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33390819",
         "display_name": "Websterovci : Príbehy na pavúčom vlákne 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:25:59.172429+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33390819",
+        "requested_at": "2026-12-12T10:26:06.096296+00:00"
       }
     },
     "25486": {
@@ -486579,5 +486591,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:25:59.172444+00:00"
+  "updated_at": "2026-12-12T10:26:06.096325+00:00"
 }
