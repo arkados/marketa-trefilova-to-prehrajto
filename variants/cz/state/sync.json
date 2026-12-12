@@ -312107,6 +312107,12 @@
         "size_bytes": 10523898408,
         "prepared_at": "2026-11-26T09:15:25.214042+00:00",
         "relay_source_id": "12795481"
+      },
+      "claim": {
+        "worker_id": "c14dd9a99a1a44719af950ae939da9c2-shard-0",
+        "claimed_at": "2026-12-12T11:21:21.086449+00:00",
+        "lease_expires_at": "2026-12-12T17:21:21.086449+00:00",
+        "run_id": "48947412774"
       }
     },
     "5234": {
@@ -313536,7 +313542,7 @@
       "last_plan": {
         "source_id": "34401031",
         "display_name": "UFO (2018) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:20:08.945796+00:00"
+        "planned_at": "2026-12-12T11:21:21.662349+00:00"
       },
       "previous_target_id": "31405484",
       "prepared": {
@@ -313544,6 +313550,12 @@
         "size_bytes": 3537609079,
         "prepared_at": "2026-11-26T10:30:09.409158+00:00",
         "relay_source_id": "34401031"
+      },
+      "claim": {
+        "worker_id": "f3772505c2b94c0bbdca47681bf5232d-shard-0",
+        "claimed_at": "2026-12-12T11:21:24.225115+00:00",
+        "lease_expires_at": "2026-12-12T17:21:24.225115+00:00",
+        "run_id": "48947412774"
       }
     },
     "6517": {
@@ -487961,15 +487973,32 @@
       }
     },
     "31334": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713872",
+          "reason": "Request failed for https://sdilej.cz/34713872/vsechno-dobre-dopadne-2022-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:21:24.700014+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713872",
         "display_name": "All Ends Well 720p CZ Dabing",
-        "planned_at": "2026-12-12T11:21:16.204472+00:00"
+        "planned_at": "2026-12-12T11:21:22.126595+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713872",
+        "requested_at": "2026-12-12T11:21:24.699997+00:00"
       }
     },
     "12945": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34676671",
+        "display_name": "Kačenka a strašidla 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:21:22.935688+00:00"
+      }
     },
     "31850": {
       "attempts": []
@@ -490007,5 +490036,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:21:16.204488+00:00"
+  "updated_at": "2026-12-12T11:21:24.700019+00:00"
 }
