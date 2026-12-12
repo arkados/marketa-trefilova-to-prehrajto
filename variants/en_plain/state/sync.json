@@ -169299,12 +169299,24 @@
       }
     },
     "33243": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716285",
+          "reason": "Request failed for https://sdilej.cz/34716285/proof-of-love-2009-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:28:57.816766+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716285",
         "display_name": "Proof of love (2009) CZ.mp4",
         "planned_at": "2026-12-12T10:28:53.077385+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716285",
+        "requested_at": "2026-12-12T10:28:57.816751+00:00"
       }
     },
     "33839": {
@@ -170173,5 +170185,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:28:53.221489+00:00"
+  "updated_at": "2026-12-12T10:28:57.816771+00:00"
 }
