@@ -135020,7 +135020,7 @@
       "last_plan": {
         "source_id": "34176833",
         "display_name": "Midway (1976) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:19:50.823585+00:00"
+        "planned_at": "2026-12-12T11:21:03.089832+00:00"
       },
       "previous_target_id": "30985061",
       "prepared": {
@@ -135028,6 +135028,12 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-11-10T18:46:56.543848+00:00",
         "relay_source_id": "34176833"
+      },
+      "claim": {
+        "worker_id": "6f5157e0b5ed4155918f2f6c2c01137e-shard-0",
+        "claimed_at": "2026-12-12T11:21:05.249678+00:00",
+        "lease_expires_at": "2026-12-12T17:21:05.249678+00:00",
+        "run_id": "48947412774"
       }
     },
     "19133": {
@@ -487947,11 +487953,23 @@
       }
     },
     "23018": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33701351",
+          "reason": "Request failed for https://sdilej.cz/33701351/kojak-ariana-1989-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:21:05.763346+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33701351",
         "display_name": "Kojak: Ariana SD CZ Dabing",
-        "planned_at": "2026-12-12T11:20:54.786206+00:00"
+        "planned_at": "2026-12-12T11:21:03.547980+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33701351",
+        "requested_at": "2026-12-12T11:21:05.763328+00:00"
       }
     },
     "31334": {
@@ -487959,7 +487977,7 @@
       "last_plan": {
         "source_id": "34713872",
         "display_name": "All Ends Well 720p CZ Dabing",
-        "planned_at": "2026-12-12T11:20:39.785272+00:00"
+        "planned_at": "2026-12-12T11:21:04.000287+00:00"
       }
     },
     "12945": {
@@ -490001,5 +490019,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:20:59.318870+00:00"
+  "updated_at": "2026-12-12T11:21:05.763351+00:00"
 }
