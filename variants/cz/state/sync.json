@@ -482763,17 +482763,23 @@
       }
     },
     "24213": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34861630",
+          "reason": "Request failed for https://sdilej.cz/34861630/antonyho-sance-1986-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:12:45.232421+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34861630",
         "display_name": "Antonyho šance 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:12:37.227586+00:00"
       },
-      "claim": {
-        "worker_id": "0068c97de6c44bb7adb0fda6fec8960c-shard-0",
-        "claimed_at": "2026-12-12T10:12:41.666753+00:00",
-        "lease_expires_at": "2026-12-12T16:12:41.666753+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34861630",
+        "requested_at": "2026-12-12T10:12:45.232404+00:00"
       }
     },
     "28185": {
@@ -485610,5 +485616,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:12:41.666780+00:00"
+  "updated_at": "2026-12-12T10:12:45.232428+00:00"
 }
