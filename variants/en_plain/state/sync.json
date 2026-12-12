@@ -166926,12 +166926,24 @@
       }
     },
     "33719": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34722206",
+          "reason": "Request failed for https://sdilej.cz/34722206/expert-witness-1996-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:39:42.103570+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34722206",
         "display_name": "Expert Witness (1996) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:39:39.346904+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34722206",
+        "requested_at": "2026-12-12T09:39:42.103549+00:00"
       }
     },
     "32013": {
@@ -168097,5 +168109,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:39:39.346918+00:00"
+  "updated_at": "2026-12-12T09:39:42.103578+00:00"
 }
