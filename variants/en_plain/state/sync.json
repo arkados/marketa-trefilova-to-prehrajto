@@ -170076,18 +170076,24 @@
       }
     },
     "13372": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639105",
+          "reason": "Request failed for https://sdilej.cz/34639105/khooni-dracula-1992-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:41:16.076814+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639105",
         "display_name": "Khooni Dracula (1992) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:41:10.764048+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "7e2e7451a13d477e9540320f096d2102-shard-0",
-        "claimed_at": "2026-12-12T10:41:11.077920+00:00",
-        "lease_expires_at": "2026-12-12T16:41:11.077920+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34639105",
+        "requested_at": "2026-12-12T10:41:16.076796+00:00"
       }
     },
     "35489": {
@@ -170803,5 +170809,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:41:11.444485+00:00"
+  "updated_at": "2026-12-12T10:41:16.076819+00:00"
 }
