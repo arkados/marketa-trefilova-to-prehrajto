@@ -484555,11 +484555,23 @@
       }
     },
     "15848": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24970790",
+          "reason": "Request failed for https://sdilej.cz/24970790/pripad-se-stenici-2023-czdab.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:33:15.972253+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24970790",
         "display_name": "Případ se štěnicí 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:33:09.896631+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "24970790",
+        "requested_at": "2026-12-12T10:33:15.972236+00:00"
       }
     },
     "28385": {
@@ -487123,5 +487135,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:33:09.896648+00:00"
+  "updated_at": "2026-12-12T10:33:15.972259+00:00"
 }
