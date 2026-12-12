@@ -168480,18 +168480,24 @@
       }
     },
     "24188": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787940",
+          "reason": "Request failed for https://sdilej.cz/34787940/my-ztraceny-holky-1972-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:11:37.206864+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787940",
         "display_name": "My ztracený holky (1972).mp4",
         "planned_at": "2026-12-12T10:11:30.931865+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "440329714d8d439ea5a7613641beb032-shard-0",
-        "claimed_at": "2026-12-12T10:11:34.988215+00:00",
-        "lease_expires_at": "2026-12-12T16:11:34.988215+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787940",
+        "requested_at": "2026-12-12T10:11:37.206845+00:00"
       }
     },
     "32697": {
@@ -169471,5 +169477,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:11:35.225235+00:00"
+  "updated_at": "2026-12-12T10:11:37.206871+00:00"
 }
