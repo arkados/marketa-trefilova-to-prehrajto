@@ -132682,7 +132682,7 @@
       "last_plan": {
         "source_id": "12049029",
         "display_name": "Tolkien 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:49:35.697459+00:00"
+        "planned_at": "2026-12-12T14:49:41.839818+00:00"
       },
       "previous_target_id": "30984886",
       "prepared": {
@@ -132690,6 +132690,12 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-10T18:03:27.140287+00:00",
         "relay_source_id": "12049029"
+      },
+      "claim": {
+        "worker_id": "554af59c324a4503a10089db3f316cbd-shard-0",
+        "claimed_at": "2026-12-12T14:49:42.975142+00:00",
+        "lease_expires_at": "2026-12-12T20:49:42.975142+00:00",
+        "run_id": "48972545162"
       }
     },
     "11922": {
@@ -146187,13 +146193,6 @@
           "source_id": "34720992",
           "target_video_id": "30987116",
           "permanent": false,
-          "attempted_at": "2026-12-11T05:04:02.169404+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34720992",
-          "target_video_id": "30987116",
-          "permanent": false,
           "attempted_at": "2026-12-11T09:03:17.958728+00:00"
         },
         {
@@ -146202,6 +146201,14 @@
           "target_video_id": "30987116",
           "permanent": false,
           "attempted_at": "2026-12-11T13:02:05.503445+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34720992",
+          "target_video_id": "30987116",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T14:51:09.260555+00:00"
         }
       ],
       "last_plan": {
@@ -146215,12 +146222,6 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-11T03:38:59.210885+00:00",
         "relay_source_id": "34720992"
-      },
-      "claim": {
-        "worker_id": "100d9b657e5c48c59434143e2977ca64-shard-0",
-        "claimed_at": "2026-12-12T14:49:16.417149+00:00",
-        "lease_expires_at": "2026-12-12T20:49:16.417149+00:00",
-        "run_id": "48972545162"
       }
     },
     "24172": {
@@ -491364,7 +491365,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T14:49:36.168460+00:00"
+        "planned_at": "2026-12-12T14:49:42.306429+00:00"
       }
     },
     "4049": {
@@ -492916,5 +492917,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:49:36.168478+00:00"
+  "updated_at": "2026-12-12T14:51:09.260573+00:00"
 }
