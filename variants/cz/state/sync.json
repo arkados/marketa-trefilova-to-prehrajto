@@ -479746,15 +479746,32 @@
       }
     },
     "12938": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34752824",
+          "reason": "Request failed for https://sdilej.cz/34752824/modry-zavoj-1941-pro-pametniky-romanticky-drama-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:40:47.431869+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34752824",
         "display_name": "Modrý závoj 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:40:39.747124+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34752824",
+        "requested_at": "2026-12-12T09:40:47.431850+00:00"
       }
     },
     "26302": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34756832",
+        "display_name": "Spirit of Jaguar 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:40:46.880919+00:00"
+      }
     },
     "29442": {
       "attempts": []
@@ -483043,5 +483060,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:40:40.366644+00:00"
+  "updated_at": "2026-12-12T09:40:47.431876+00:00"
 }
