@@ -480309,15 +480309,32 @@
       }
     },
     "13309": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34681012",
+          "reason": "Request failed for https://sdilej.cz/34681012/my-tri-a-pes-z-petipes-1972-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:47:15.621581+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34681012",
         "display_name": "My tři a pes z Pětipes 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:47:07.620352+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34681012",
+        "requested_at": "2026-12-12T09:47:15.621562+00:00"
       }
     },
     "31338": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34713880",
+        "display_name": "O Terezce a paní Madam SD CZ Dabing",
+        "planned_at": "2026-12-12T09:47:15.094311+00:00"
+      }
     },
     "24229": {
       "attempts": []
@@ -483519,5 +483536,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:47:07.620368+00:00"
+  "updated_at": "2026-12-12T09:47:15.621588+00:00"
 }
