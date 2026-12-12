@@ -185138,7 +185138,13 @@
         "target_video_id": "32031840",
         "size_bytes": 2067427651,
         "prepared_at": "2026-12-12T23:27:25.336472+00:00",
-        "relay_source_id": "34772429"
+        "relay_source_id": "34772429",
+        "transfer_receipt": {
+          "target_video_id": "32031840",
+          "size_bytes": 2067427651,
+          "source_bytes_read": 2067427651,
+          "http_status": 201
+        }
       }
     },
     "15348": {
@@ -185161,12 +185167,18 @@
       "last_plan": {
         "source_id": "34757987",
         "display_name": "Sokoliarova dcéra (1981) SK Dabing.mp4",
-        "planned_at": "2026-12-12T23:28:01.823199+00:00",
+        "planned_at": "2026-12-12T23:29:51.728564+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
         "source_id": "34757987",
         "requested_at": "2026-12-12T16:06:56.331136+00:00"
+      },
+      "claim": {
+        "worker_id": "18f3074f349d49018e94a22d443ddbb7-shard-0",
+        "claimed_at": "2026-12-12T23:29:51.925598+00:00",
+        "lease_expires_at": "2026-12-13T05:29:51.925598+00:00",
+        "run_id": "49027554162"
       }
     },
     "27166": {
@@ -185546,5 +185558,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T23:28:01.823214+00:00"
+  "updated_at": "2026-12-12T23:29:52.531850+00:00"
 }
