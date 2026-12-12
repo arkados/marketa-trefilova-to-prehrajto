@@ -149418,6 +149418,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-11T05:17:15.001799+00:00",
         "relay_source_id": "27907977"
+      },
+      "claim": {
+        "worker_id": "cf2429f699c74fd0bbd5bf1312634a1f-shard-0",
+        "claimed_at": "2026-12-12T11:28:46.966191+00:00",
+        "lease_expires_at": "2026-12-12T17:28:46.966191+00:00",
+        "run_id": "48947412774"
       }
     },
     "24079": {
@@ -345780,7 +345786,7 @@
       "last_plan": {
         "source_id": "11872096",
         "display_name": "To Gillian on Her 37th Birthday 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:26:52.228412+00:00"
+        "planned_at": "2026-12-12T11:28:48.071905+00:00"
       },
       "previous_target_id": "31478417",
       "prepared": {
@@ -488207,11 +488213,23 @@
       }
     },
     "34019": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716939",
+          "reason": "Request failed for https://sdilej.cz/34716939/prvni-laska-1969-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:28:48.574501+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716939",
         "display_name": "První láska 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:28:41.738751+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34716939",
+        "requested_at": "2026-12-12T11:28:48.574480+00:00"
       }
     },
     "10811": {
@@ -490222,5 +490240,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:28:42.183047+00:00"
+  "updated_at": "2026-12-12T11:28:48.574509+00:00"
 }
