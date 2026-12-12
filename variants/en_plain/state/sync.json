@@ -169047,12 +169047,24 @@
       }
     },
     "14243": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757911",
+          "reason": "Request failed for https://sdilej.cz/34757911/sestkrat-zena-1988-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:24:07.547293+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757911",
         "display_name": "Šesťkrát žena (1988) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:23:56.825115+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757911",
+        "requested_at": "2026-12-12T10:24:07.547273+00:00"
       }
     },
     "30826": {
@@ -169921,5 +169933,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:23:56.825129+00:00"
+  "updated_at": "2026-12-12T10:24:07.547299+00:00"
 }
