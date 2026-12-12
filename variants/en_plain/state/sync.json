@@ -172533,12 +172533,24 @@
       }
     },
     "31258": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787767",
+          "reason": "Request failed for https://sdilej.cz/34787767/oslava-1974-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:23:22.354655+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787767",
         "display_name": "Oslava (1974).mp4",
         "planned_at": "2026-12-12T11:23:14.245977+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787767",
+        "requested_at": "2026-12-12T11:23:22.354636+00:00"
       }
     },
     "32722": {
@@ -172909,5 +172921,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:23:14.245992+00:00"
+  "updated_at": "2026-12-12T11:23:22.354665+00:00"
 }
