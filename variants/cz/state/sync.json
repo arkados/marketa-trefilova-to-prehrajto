@@ -485038,15 +485038,38 @@
       }
     },
     "17309": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695849",
+          "reason": "Request failed for https://sdilej.cz/34695849/na-kratko-2018-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:40:41.597403+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695849",
         "display_name": "Na krátko 1080p CZ Dabing",
-        "planned_at": "2026-12-12T10:40:28.418525+00:00"
+        "planned_at": "2026-12-12T10:40:39.051609+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34695849",
+        "requested_at": "2026-12-12T10:40:41.597388+00:00"
       }
     },
     "34069": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34786926",
+        "display_name": "Mezi námi kluky 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:40:39.493676+00:00"
+      },
+      "claim": {
+        "worker_id": "9d0604637ba3400c8890cf252120b870-shard-0",
+        "claimed_at": "2026-12-12T10:40:41.045293+00:00",
+        "lease_expires_at": "2026-12-12T16:40:41.045293+00:00",
+        "run_id": "48947412774"
+      }
     },
     "13294": {
       "attempts": []
@@ -487531,5 +487554,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:40:33.107464+00:00"
+  "updated_at": "2026-12-12T10:40:41.597409+00:00"
 }
