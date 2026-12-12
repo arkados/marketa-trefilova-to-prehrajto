@@ -486058,11 +486058,23 @@
       }
     },
     "24106": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28642353",
+          "reason": "Request failed for https://sdilej.cz/28642353/setina.sekundy.webrip.cz.1981.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:54:19.630741+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28642353",
         "display_name": "Un centesimo di secondo 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:54:13.343179+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28642353",
+        "requested_at": "2026-12-12T10:54:19.630722+00:00"
       }
     },
     "23992": {
@@ -488392,5 +488404,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:54:13.343210+00:00"
+  "updated_at": "2026-12-12T10:54:19.630750+00:00"
 }
