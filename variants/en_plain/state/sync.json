@@ -171588,18 +171588,24 @@
       }
     },
     "15365": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787216",
+          "reason": "Request failed for https://sdilej.cz/34787216/sonatina-pre-pava-1979-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:05:53.061389+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787216",
         "display_name": "Sonatína pre páva (1979).mp4",
         "planned_at": "2026-12-12T11:05:46.760335+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "a5ef2e540bd14096a65dd62533e89e59-shard-0",
-        "claimed_at": "2026-12-12T11:05:51.009358+00:00",
-        "lease_expires_at": "2026-12-12T17:05:51.009358+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787216",
+        "requested_at": "2026-12-12T11:05:53.061373+00:00"
       }
     },
     "23997": {
@@ -172099,5 +172105,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:05:51.260225+00:00"
+  "updated_at": "2026-12-12T11:05:53.061394+00:00"
 }
