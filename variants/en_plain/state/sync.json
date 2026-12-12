@@ -160749,7 +160749,25 @@
       }
     },
     "92505614": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21152534",
+          "reason": "Request failed for https://sdilej.cz/21152534/import-export.2007-klayd-x.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:22:09.584350+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "21152534",
+        "display_name": "Import Export - Import/Export 2007 RU dabing drama Rakousko.avi",
+        "planned_at": "2026-12-12T09:22:08.974602+00:00",
+        "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "21152534",
+        "requested_at": "2026-12-12T09:22:09.584334+00:00"
+      }
     },
     "30424": {
       "attempts": [],
@@ -167133,5 +167151,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:22:01.701645+00:00"
+  "updated_at": "2026-12-12T09:22:09.584355+00:00"
 }
