@@ -114804,13 +114804,6 @@
           "source_id": "30884676",
           "target_video_id": "31729749",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:06:18.935317+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30884676",
-          "target_video_id": "31729749",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:02:47.928165+00:00"
         },
         {
@@ -114819,6 +114812,13 @@
           "target_video_id": "31729749",
           "permanent": false,
           "attempted_at": "2026-12-11T12:09:00.882017+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30884676",
+          "target_video_id": "31729749",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:27:23.995905+00:00"
         }
       ],
       "last_plan": {
@@ -114832,12 +114832,6 @@
         "size_bytes": 1048691258,
         "prepared_at": "2026-12-04T21:53:55.323431+00:00",
         "relay_source_id": "30884676"
-      },
-      "claim": {
-        "worker_id": "5c0ebfbfb37746a4947866d96eafede1-shard-0",
-        "claimed_at": "2026-12-12T13:27:16.094061+00:00",
-        "lease_expires_at": "2026-12-12T19:27:16.094061+00:00",
-        "run_id": "48972545162"
       }
     },
     "22551": {
@@ -115552,7 +115546,7 @@
       "last_plan": {
         "source_id": "26060381",
         "display_name": "Before This Night Is Over (Kým sa skončí táto noc) 720p CZ Dabing",
-        "planned_at": "2026-12-11T12:08:56.723359+00:00"
+        "planned_at": "2026-12-12T13:27:21.194853+00:00"
       },
       "previous_target_id": "31730243",
       "prepared": {
@@ -115560,6 +115554,12 @@
         "size_bytes": 2159122857,
         "prepared_at": "2026-12-04T22:20:30.312270+00:00",
         "relay_source_id": "26060381"
+      },
+      "claim": {
+        "worker_id": "2172e5f133e24f6faba9549a1bcc4646-shard-0",
+        "claimed_at": "2026-12-12T13:27:23.053488+00:00",
+        "lease_expires_at": "2026-12-12T19:27:23.053488+00:00",
+        "run_id": "48972545162"
       }
     },
     "22085": {
@@ -490902,15 +490902,32 @@
       }
     },
     "15973": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33650650",
+          "reason": "Request failed for https://sdilej.cz/33650650/mleko-milk-2023-1080p-cz-drama.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:27:24.445372+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33650650",
         "display_name": "Melk 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:27:10.947643+00:00"
+        "planned_at": "2026-12-12T13:27:21.799496+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33650650",
+        "requested_at": "2026-12-12T13:27:24.445356+00:00"
       }
     },
     "16251": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31644223",
+        "display_name": "The Bad Guardian 1080p CZ Dabing",
+        "planned_at": "2026-12-12T13:27:22.266208+00:00"
+      }
     },
     "8447": {
       "attempts": []
@@ -492522,5 +492539,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:27:16.094090+00:00"
+  "updated_at": "2026-12-12T13:27:24.445376+00:00"
 }
