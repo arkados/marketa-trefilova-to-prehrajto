@@ -480243,17 +480243,23 @@
       }
     },
     "8663": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34189818",
+          "reason": "Request failed for https://sdilej.cz/34189818/oddechovy-cas-2023-cz-dab-1080p.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:46:39.796734+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34189818",
         "display_name": "Temps Mort 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:46:30.882636+00:00"
       },
-      "claim": {
-        "worker_id": "45d088e7f28344718ed8994d4faacbd5-shard-0",
-        "claimed_at": "2026-12-12T09:46:36.020639+00:00",
-        "lease_expires_at": "2026-12-12T15:46:36.020639+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34189818",
+        "requested_at": "2026-12-12T09:46:39.796716+00:00"
       }
     },
     "27820": {
@@ -483468,5 +483474,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:46:36.447399+00:00"
+  "updated_at": "2026-12-12T09:46:39.796740+00:00"
 }
