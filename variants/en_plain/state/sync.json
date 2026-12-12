@@ -171966,12 +171966,24 @@
       }
     },
     "69614587": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35026586",
+          "reason": "Request failed for https://sdilej.cz/35026586/ataturkuv-sen-zrozeni-moderniho-turecka-2023-cz-tvrip-1080p-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:12:20.133835+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35026586",
         "display_name": "Ataturkuv sen - Zrozeni moderniho Turecka (2023)(CZ)[TvRip][1080p].mkv",
         "planned_at": "2026-12-12T11:12:08.337880+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "35026586",
+        "requested_at": "2026-12-12T11:12:20.133816+00:00"
       }
     },
     "32902": {
@@ -172417,5 +172429,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:12:08.337895+00:00"
+  "updated_at": "2026-12-12T11:12:20.133842+00:00"
 }
