@@ -483406,11 +483406,23 @@
       }
     },
     "4902": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32108116",
+          "reason": "Request failed for https://sdilej.cz/32108116/svetylka-hraji-mia-banko-2024-cz-1-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:20:33.053812+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32108116",
         "display_name": "Světýlka 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:20:27.190372+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32108116",
+        "requested_at": "2026-12-12T10:20:33.053791+00:00"
       }
     },
     "29375": {
@@ -486148,5 +486160,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:20:27.190387+00:00"
+  "updated_at": "2026-12-12T10:20:33.053821+00:00"
 }
