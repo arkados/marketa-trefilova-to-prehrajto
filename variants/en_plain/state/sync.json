@@ -169173,12 +169173,24 @@
       }
     },
     "32755": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715797",
+          "reason": "Request failed for https://sdilej.cz/34715797/prselo-jim-stesti-1964-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:26:16.622692+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715797",
         "display_name": "Pršelo jim štěstí (1964) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:26:11.194547+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34715797",
+        "requested_at": "2026-12-12T10:26:16.622676+00:00"
       }
     },
     "17272": {
@@ -170041,5 +170053,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:26:11.194562+00:00"
+  "updated_at": "2026-12-12T10:26:16.622698+00:00"
 }
