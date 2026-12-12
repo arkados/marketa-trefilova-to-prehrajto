@@ -166842,12 +166842,24 @@
       }
     },
     "33873": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786253",
+          "reason": "Request failed for https://sdilej.cz/34786253/za-svedka-pujde-pocitac-1988-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:38:13.713685+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786253",
         "display_name": "Za svědka půjde počítač (1988).mp4",
         "planned_at": "2026-12-12T09:38:08.562360+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34786253",
+        "requested_at": "2026-12-12T09:38:13.713665+00:00"
       }
     },
     "32933": {
@@ -168031,5 +168043,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:38:08.562375+00:00"
+  "updated_at": "2026-12-12T09:38:13.713693+00:00"
 }
