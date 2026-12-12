@@ -171567,12 +171567,24 @@
       }
     },
     "15931": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772011",
+          "reason": "Request failed for https://sdilej.cz/34772011/laska-na-krete-2023-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:05:51.260221+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772011",
         "display_name": "Láska na Krétě (2023).mp4",
         "planned_at": "2026-12-12T11:05:46.617238+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772011",
+        "requested_at": "2026-12-12T11:05:51.260206+00:00"
       }
     },
     "15365": {
@@ -171582,6 +171594,12 @@
         "display_name": "Sonatína pre páva (1979).mp4",
         "planned_at": "2026-12-12T11:05:46.760335+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "a5ef2e540bd14096a65dd62533e89e59-shard-0",
+        "claimed_at": "2026-12-12T11:05:51.009358+00:00",
+        "lease_expires_at": "2026-12-12T17:05:51.009358+00:00",
+        "run_id": "48947412774"
       }
     },
     "23997": {
@@ -172081,5 +172099,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:05:46.760352+00:00"
+  "updated_at": "2026-12-12T11:05:51.260225+00:00"
 }
