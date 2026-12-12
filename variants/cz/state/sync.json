@@ -487467,15 +487467,32 @@
       }
     },
     "17478": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14813458",
+          "reason": "Request failed for https://sdilej.cz/14813458/liefhebberovi-de-liefhebbers.2019.720p.hdtv.cz.dabing.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:11:09.832660+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14813458",
         "display_name": "De Liefhebbers 720p CZ Dabing",
         "planned_at": "2026-12-12T11:11:01.945529+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "14813458",
+        "requested_at": "2026-12-12T11:11:09.832640+00:00"
       }
     },
     "37024": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34867854",
+        "display_name": "The Plastic Detox 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:11:09.277717+00:00"
+      }
     },
     "14722": {
       "attempts": []
@@ -489588,5 +489605,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:11:01.945547+00:00"
+  "updated_at": "2026-12-12T11:11:09.832668+00:00"
 }
