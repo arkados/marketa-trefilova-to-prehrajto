@@ -166464,12 +166464,24 @@
       }
     },
     "24614": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34706056",
+          "reason": "Request failed for https://sdilej.cz/34706056/horka-laska-1958-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:30:20.236674+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34706056",
         "display_name": "Hořká láska (1958) CZ.mp4",
         "planned_at": "2026-12-12T09:30:17.369804+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34706056",
+        "requested_at": "2026-12-12T09:30:20.236654+00:00"
       }
     },
     "12975": {
@@ -167701,5 +167713,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:30:17.369816+00:00"
+  "updated_at": "2026-12-12T09:30:20.236681+00:00"
 }
