@@ -161526,14 +161526,6 @@
     "31289": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "34726723",
-          "target_video_id": "31991975",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-11T22:57:37.625598+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "34726723",
           "target_video_id": "31991975",
@@ -161546,12 +161538,19 @@
           "target_video_id": "31991975",
           "permanent": false,
           "attempted_at": "2026-12-11T23:53:43.326031+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34726723",
+          "target_video_id": "31991975",
+          "permanent": false,
+          "attempted_at": "2026-12-12T00:24:48.730928+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34726723",
         "display_name": "THE QUEST: Nepal (2022) CZ Titulky.mp4",
-        "planned_at": "2026-12-11T23:53:27.930087+00:00",
+        "planned_at": "2026-12-12T00:24:43.382229+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "31991975",
@@ -163751,7 +163750,13 @@
       }
     },
     "32787": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34785900",
+        "display_name": "Uzavřený pavilon (1991).mp4",
+        "planned_at": "2026-12-12T00:24:43.612569+00:00",
+        "preserve_source_name": true
+      }
     },
     "32630": {
       "attempts": []
@@ -163980,5 +163985,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:21:31.842465+00:00"
+  "updated_at": "2026-12-12T00:24:48.730944+00:00"
 }
