@@ -406811,13 +406811,6 @@
           "source_id": "34898193",
           "target_video_id": "31579138",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:35:13.241717+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34898193",
-          "target_video_id": "31579138",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:33:13.948495+00:00"
         },
         {
@@ -406826,6 +406819,13 @@
           "target_video_id": "31579138",
           "permanent": false,
           "attempted_at": "2026-12-11T11:41:30.949658+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34898193",
+          "target_video_id": "31579138",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:51:57.550865+00:00"
         }
       ],
       "last_plan": {
@@ -406839,12 +406839,6 @@
         "size_bytes": 2106818860,
         "prepared_at": "2026-11-30T19:20:35.913403+00:00",
         "relay_source_id": "34898193"
-      },
-      "claim": {
-        "worker_id": "cb02c92350404644bab6ee48ddb25264-shard-0",
-        "claimed_at": "2026-12-12T11:51:49.911783+00:00",
-        "lease_expires_at": "2026-12-12T17:51:49.911783+00:00",
-        "run_id": "48947412774"
       }
     },
     "18816": {
@@ -407500,7 +407494,7 @@
       "last_plan": {
         "source_id": "23858468",
         "display_name": "Mothers and Daughters 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:41:27.768324+00:00"
+        "planned_at": "2026-12-12T11:51:55.353974+00:00"
       },
       "previous_target_id": "31579697",
       "prepared": {
@@ -488953,11 +488947,23 @@
       }
     },
     "16256": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694679",
+          "reason": "Request failed for https://sdilej.cz/34694679/neberte-nam-hriste-2024-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:51:57.980190+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694679",
         "display_name": "Igrišča ne damo 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:51:45.108808+00:00"
+        "planned_at": "2026-12-12T11:51:55.820445+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34694679",
+        "requested_at": "2026-12-12T11:51:57.980170+00:00"
       }
     },
     "8121": {
@@ -488965,7 +488971,7 @@
       "last_plan": {
         "source_id": "32103372",
         "display_name": "Čarovné jablko 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:51:34.817446+00:00"
+        "planned_at": "2026-12-12T11:51:56.276976+00:00"
       }
     },
     "25694": {
@@ -490857,5 +490863,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:51:49.911805+00:00"
+  "updated_at": "2026-12-12T11:51:57.980211+00:00"
 }
