@@ -161539,12 +161539,24 @@
       }
     },
     "12077096": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29856163",
+          "reason": "Request failed for https://sdilej.cz/29856163/kral-padelatelu-1961-fr-cs-subtitles-1080i-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:04.896818+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29856163",
         "display_name": "Král padělatelů (1961) FR CS subtitles (1080i).mp4",
         "planned_at": "2026-12-12T09:23:00.410723+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "29856163",
+        "requested_at": "2026-12-12T09:23:04.896796+00:00"
       }
     },
     "30710": {
@@ -161581,6 +161593,12 @@
         "display_name": "Treasure.Island.1950.1080p.BluRay.AC3.x264-MAJO.mkv",
         "planned_at": "2026-12-12T09:23:00.553572+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "8cc38609b33f42c4874606bcfca6a2ed-shard-0",
+        "claimed_at": "2026-12-12T09:23:04.662583+00:00",
+        "lease_expires_at": "2026-12-12T15:23:04.662583+00:00",
+        "run_id": "48947412774"
       }
     },
     "52622532": {
@@ -167245,5 +167263,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:00.553590+00:00"
+  "updated_at": "2026-12-12T09:23:04.896824+00:00"
 }
