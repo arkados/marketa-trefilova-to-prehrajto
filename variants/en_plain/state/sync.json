@@ -173541,12 +173541,24 @@
       }
     },
     "18318": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34726472",
+          "reason": "Request failed for https://sdilej.cz/34726472/zimni-sen-2022-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:56:59.691928+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34726472",
         "display_name": "Zimní sen (2022) CZ Titulky.mp4",
         "planned_at": "2026-12-12T11:56:54.452340+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34726472",
+        "requested_at": "2026-12-12T11:56:59.691909+00:00"
       }
     },
     "17296": {
@@ -173773,5 +173785,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:56:54.452356+00:00"
+  "updated_at": "2026-12-12T11:56:59.691937+00:00"
 }
