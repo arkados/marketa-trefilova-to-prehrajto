@@ -478903,15 +478903,32 @@
       }
     },
     "13031": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "18047756",
+          "reason": "Request failed for https://sdilej.cz/18047756/matka-kracmerka-antonie-nedosinska-theodor-pistek-1934.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:30:50.293636+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "18047756",
         "display_name": "Matka Kráčmerka SD CZ Dabing",
         "planned_at": "2026-12-12T09:30:42.667567+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "18047756",
+        "requested_at": "2026-12-12T09:30:50.293619+00:00"
       }
     },
     "33785": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34716694",
+        "display_name": "Srdce v celofánu SD CZ Dabing",
+        "planned_at": "2026-12-12T09:30:49.728871+00:00"
+      }
     },
     "37499": {
       "attempts": []
@@ -482329,5 +482346,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:30:42.667582+00:00"
+  "updated_at": "2026-12-12T09:30:50.293644+00:00"
 }
