@@ -170643,18 +170643,24 @@
       }
     },
     "15407": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34693017",
+          "reason": "Request failed for https://sdilej.cz/34693017/cerny-plamen-1931-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:48:26.606613+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34693017",
         "display_name": "Černý plamen (1931) CZ.mp4",
         "planned_at": "2026-12-12T10:48:18.761568+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "67c7ea58a5f64bce8f426ce455e19246-shard-0",
-        "claimed_at": "2026-12-12T10:48:24.580426+00:00",
-        "lease_expires_at": "2026-12-12T16:48:24.580426+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34693017",
+        "requested_at": "2026-12-12T10:48:26.606598+00:00"
       }
     },
     "33973": {
@@ -171289,5 +171295,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:48:24.825665+00:00"
+  "updated_at": "2026-12-12T10:48:26.606618+00:00"
 }
