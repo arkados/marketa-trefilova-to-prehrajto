@@ -487367,15 +487367,32 @@
       }
     },
     "33255": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716308",
+          "reason": "Request failed for https://sdilej.cz/34716308/stav-ztroskotani-1984-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:10:00.671739+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716308",
         "display_name": "Stav ztroskotání SD CZ Dabing",
         "planned_at": "2026-12-12T11:09:54.767772+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34716308",
+        "requested_at": "2026-12-12T11:10:00.671721+00:00"
       }
     },
     "35670": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "12219083",
+        "display_name": "Neznámy SD CZ Dabing",
+        "planned_at": "2026-12-12T11:10:00.233863+00:00"
+      }
     },
     "17205": {
       "attempts": []
@@ -489503,5 +489520,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:09:54.767787+00:00"
+  "updated_at": "2026-12-12T11:10:00.671745+00:00"
 }
