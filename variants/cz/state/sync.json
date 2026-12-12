@@ -9521,7 +9521,7 @@
       "last_plan": {
         "source_id": "28293597",
         "display_name": "G.O.R.A. SD CZ Dabing",
-        "planned_at": "2026-12-12T04:48:16.044550+00:00"
+        "planned_at": "2026-12-12T04:57:42.541770+00:00"
       },
       "previous_target_id": "30631236",
       "prepared": {
@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "afc10506890a419ebb06d97eb986dfc1-shard-0",
+        "claimed_at": "2026-12-12T04:57:43.283720+00:00",
+        "lease_expires_at": "2026-12-12T10:57:43.283720+00:00",
+        "run_id": "48924948318"
       }
     },
     "29922": {
@@ -477451,7 +477457,13 @@
         "target_video_id": "32008189",
         "size_bytes": 4714278939,
         "prepared_at": "2026-12-12T04:49:50.703842+00:00",
-        "relay_source_id": "32272407"
+        "relay_source_id": "32272407",
+        "transfer_receipt": {
+          "target_video_id": "32008189",
+          "size_bytes": 4714278939,
+          "source_bytes_read": 4714278939,
+          "http_status": 201
+        }
       }
     },
     "10582": {
@@ -477517,7 +477529,12 @@
       "attempts": []
     },
     "10622": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "12245403",
+        "display_name": "Missing Link (2019) [ID 10622] 1080p CZ Dabing",
+        "planned_at": "2026-12-12T04:57:42.877147+00:00"
+      }
     },
     "10625": {
       "attempts": []
@@ -481103,5 +481120,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T04:57:37.032747+00:00"
+  "updated_at": "2026-12-12T05:00:57.444393+00:00"
 }
