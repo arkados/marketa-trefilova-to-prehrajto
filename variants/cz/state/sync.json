@@ -484009,17 +484009,23 @@
       }
     },
     "35797": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34712280",
+          "reason": "Request failed for https://sdilej.cz/34712280/dobre-placena-prochazka-komedie-muzikal-j.suchy-j.slitr-1966-cr.dvd.rip.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:27:32.453611+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34712280",
         "display_name": "A Well Paid Walk SD CZ Dabing",
         "planned_at": "2026-12-12T10:27:24.220497+00:00"
       },
-      "claim": {
-        "worker_id": "29b16f05759548bfa24605014b0f582b-shard-0",
-        "claimed_at": "2026-12-12T10:27:28.628614+00:00",
-        "lease_expires_at": "2026-12-12T16:27:28.628614+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34712280",
+        "requested_at": "2026-12-12T10:27:32.453593+00:00"
       }
     },
     "33483": {
@@ -486664,5 +486670,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:27:28.628642+00:00"
+  "updated_at": "2026-12-12T10:27:32.453619+00:00"
 }
