@@ -173667,12 +173667,24 @@
       }
     },
     "32754": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787913",
+          "reason": "Request failed for https://sdilej.cz/34787913/clovek-na-moste-1972-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:01:51.219298+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787913",
         "display_name": "Človek na moste (1972).mp4",
         "planned_at": "2026-12-12T12:01:45.091606+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787913",
+        "requested_at": "2026-12-12T12:01:51.219281+00:00"
       }
     },
     "92432243": {
@@ -173899,5 +173911,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:01:45.238886+00:00"
+  "updated_at": "2026-12-12T12:01:51.219305+00:00"
 }
