@@ -168165,18 +168165,24 @@
       }
     },
     "25625": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34721919",
+          "reason": "Request failed for https://sdilej.cz/34721919/playboy-video-centerfold-colleen-shannon-50th-anniversary-playmate-2004-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:06:36.618792+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34721919",
         "display_name": "Playboy Video Centerfold: Colleen Shannon - 50th Anniversary Playmate (2004) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:06:31.677579+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "6cee757c950b4cc2acdfd6c46f6f4c2a-shard-0",
-        "claimed_at": "2026-12-12T10:06:31.965873+00:00",
-        "lease_expires_at": "2026-12-12T16:06:31.965873+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34721919",
+        "requested_at": "2026-12-12T10:06:36.618776+00:00"
       }
     },
     "31787": {
@@ -169165,5 +169171,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:06:32.231638+00:00"
+  "updated_at": "2026-12-12T10:06:36.618799+00:00"
 }
