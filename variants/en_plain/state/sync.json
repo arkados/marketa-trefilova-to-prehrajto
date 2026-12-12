@@ -167913,12 +167913,24 @@
       }
     },
     "16236": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34784592",
+          "reason": "Request failed for https://sdilej.cz/34784592/ty-ty-ty-moneti-1996-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:01:24.291782+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34784592",
         "display_name": "Ty, ty, ty, Moneti! (1996).mp4",
         "planned_at": "2026-12-12T10:01:15.718388+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34784592",
+        "requested_at": "2026-12-12T10:01:24.291766+00:00"
       }
     },
     "14130": {
@@ -168949,5 +168961,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:01:15.877524+00:00"
+  "updated_at": "2026-12-12T10:01:24.291788+00:00"
 }
