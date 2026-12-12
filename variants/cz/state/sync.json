@@ -484635,15 +484635,32 @@
       }
     },
     "12817": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25460746",
+          "reason": "Request failed for https://sdilej.cz/25460746/tchan-1980-czdab.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:34:21.200501+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25460746",
         "display_name": "Tchán 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:34:13.274628+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "25460746",
+        "requested_at": "2026-12-12T10:34:21.200484+00:00"
       }
     },
     "28984": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28176822",
+        "display_name": "Vzpurní svědkové 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:34:20.739388+00:00"
+      }
     },
     "24181": {
       "attempts": []
@@ -487191,5 +487208,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:34:13.890081+00:00"
+  "updated_at": "2026-12-12T10:34:21.200506+00:00"
 }
