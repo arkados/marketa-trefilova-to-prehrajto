@@ -82,3 +82,11 @@ def test_truncated_listing_is_refused(tmp_path):
     except RuntimeError:
         return
     raise AssertionError("incomplete crawl must not be accepted")
+
+
+def test_films_added_later_are_planned_by_rank_not_after_the_backlog():
+    from marketa_sync.catalog import by_priority
+    rows = [{"cr_film_id": 1, "priority_rank": 1}, {"cr_film_id": 2, "priority_rank": 5},
+            {"cr_film_id": 3, "priority_rank": 5}, {"cr_film_id": 10_000_001, "priority_rank": 3},
+            {"cr_film_id": 4}]
+    assert [r["cr_film_id"] for r in by_priority(rows)] == [1, 10_000_001, 2, 3, 4]

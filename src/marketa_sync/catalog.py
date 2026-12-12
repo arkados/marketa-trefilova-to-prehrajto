@@ -31,6 +31,13 @@ def read_rows(path: Path) -> list[dict]:
         return [json.loads(line) for line in handle if line.strip()]
 
 
+def by_priority(rows: list[dict]) -> list[dict]:
+    """Catalog rows best-ranked first. Films the site added later are appended to the
+    file, and the planners scan in file order, so without this they wait behind the
+    whole existing backlog. Stable: rows of equal rank keep their file order."""
+    return sorted(rows, key=lambda row: row.get("priority_rank") or 10**9)
+
+
 def stable_source(row: dict) -> bool:
     parsed = urlsplit(row.get("source_url", ""))
     source_id = str(row.get("source_id", ""))

@@ -23,7 +23,7 @@ from marketa_sync.media.subtitle_target import SubtitleTarget, trusted_detail
 from marketa_sync.media.subtitle_media import SubtitleUnavailable
 from marketa_sync.media.subtitles import SubtitleQueue
 
-from .catalog import EnglishTitles, VariantSourceStore, import_sources, named_films, read_rows
+from .catalog import EnglishTitles, VariantSourceStore, import_sources, named_films, read_rows, by_priority
 from .discovery import EnglishProvider, display_name, has_subtitles, bitmap_subtitles
 from .subtitle_visual import VISUAL_POLICY
 from .naming import MarketaPipeline, with_resolution, reconcile_resolution_names
@@ -436,7 +436,7 @@ def main():
         if persist and result["added"]:
             persist(root / "backlog/films.jsonl.gz", "flush")
         return 0
-    rows = read_rows(root / "backlog/films.jsonl.gz")
+    rows = by_priority(read_rows(root / "backlog/films.jsonl.gz"))
     titles = EnglishTitles(root)
     if args.mode == "titles":
         print(f"resolved_titles={titles.resolve(rows, args.limit)}")
