@@ -171756,12 +171756,24 @@
       }
     },
     "33125": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716151",
+          "reason": "Request failed for https://sdilej.cz/34716151/barbara-wood-bourliva-leta-2007-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:09:15.977588+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716151",
         "display_name": "Barbara Wood: Bouřlivá léta (2007) CZ.mp4",
         "planned_at": "2026-12-12T11:09:11.024781+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716151",
+        "requested_at": "2026-12-12T11:09:15.977569+00:00"
       }
     },
     "17671": {
@@ -172237,5 +172249,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:09:11.024793+00:00"
+  "updated_at": "2026-12-12T11:09:15.977596+00:00"
 }
