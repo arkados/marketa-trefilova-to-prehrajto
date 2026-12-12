@@ -41707,13 +41707,6 @@
           "source_id": "35376993",
           "target_video_id": "30744174",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:11:58.349447+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35376993",
-          "target_video_id": "30744174",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:16:42.715753+00:00"
         },
         {
@@ -41722,6 +41715,13 @@
           "target_video_id": "30744174",
           "permanent": false,
           "attempted_at": "2026-12-11T11:27:51.185360+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35376993",
+          "target_video_id": "30744174",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:30:28.335789+00:00"
         }
       ],
       "last_plan": {
@@ -41735,12 +41735,6 @@
         "size_bytes": 3500000000,
         "prepared_at": "2026-11-02T22:56:31.304569+00:00",
         "relay_source_id": "35376993"
-      },
-      "claim": {
-        "worker_id": "3bc8a1c92a0041bea56c19fa335bff9b-shard-0",
-        "claimed_at": "2026-12-12T11:30:20.383008+00:00",
-        "lease_expires_at": "2026-12-12T17:30:20.383008+00:00",
-        "run_id": "48947412774"
       }
     },
     "21768": {
@@ -349400,7 +349394,7 @@
       "last_plan": {
         "source_id": "30645634",
         "display_name": "Rampage (2018) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:27:57.697533+00:00"
+        "planned_at": "2026-12-12T11:30:25.504082+00:00"
       },
       "previous_target_id": "31482556",
       "prepared": {
@@ -349408,6 +349402,12 @@
         "size_bytes": 2338479842,
         "prepared_at": "2026-11-28T00:47:51.883586+00:00",
         "relay_source_id": "30645634"
+      },
+      "claim": {
+        "worker_id": "f430fbd1117d42d19a07e2fd5e8f7777-shard-0",
+        "claimed_at": "2026-12-12T11:30:27.794149+00:00",
+        "lease_expires_at": "2026-12-12T17:30:27.794149+00:00",
+        "run_id": "48947412774"
       }
     },
     "5892": {
@@ -488313,15 +488313,32 @@
       }
     },
     "8659": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29150451",
+          "reason": "Request failed for https://sdilej.cz/29150451/tajemstvi-a-smysl-zivota-2023-cz-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:30:28.769565+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29150451",
         "display_name": "Tajemství a smysl života 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:30:15.410433+00:00"
+        "planned_at": "2026-12-12T11:30:25.976829+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29150451",
+        "requested_at": "2026-12-12T11:30:28.769546+00:00"
       }
     },
     "15678": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32838092",
+        "display_name": "ShengJiYiShiDeAiQing 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:30:26.472383+00:00"
+      }
     },
     "16642": {
       "attempts": []
@@ -490308,5 +490325,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:30:20.383030+00:00"
+  "updated_at": "2026-12-12T11:30:28.769572+00:00"
 }
