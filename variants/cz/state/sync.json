@@ -148240,7 +148240,7 @@
       "last_plan": {
         "source_id": "34694077",
         "display_name": "V tomhle zámku strasí, séfe! (V tomhle zámku straší, šéfe!) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T20:52:19.930493+00:00"
+        "planned_at": "2026-12-12T20:52:40.032670+00:00"
       },
       "previous_target_id": "30987405",
       "prepared": {
@@ -148248,6 +148248,12 @@
         "size_bytes": 1600000000,
         "prepared_at": "2026-11-11T04:33:04.944396+00:00",
         "relay_source_id": "34694077"
+      },
+      "claim": {
+        "worker_id": "c26aa93a639c408ea49c44670a0d97ff-shard-0",
+        "claimed_at": "2026-12-12T20:52:41.566415+00:00",
+        "lease_expires_at": "2026-12-13T02:52:41.566415+00:00",
+        "run_id": "49002183535"
       }
     },
     "32945": {
@@ -156874,13 +156880,6 @@
           "source_id": "34920710",
           "target_video_id": "30988565",
           "permanent": false,
-          "attempted_at": "2026-12-11T06:35:39.171086+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34920710",
-          "target_video_id": "30988565",
-          "permanent": false,
           "attempted_at": "2026-12-11T10:42:06.351821+00:00"
         },
         {
@@ -156889,6 +156888,14 @@
           "target_video_id": "30988565",
           "permanent": false,
           "attempted_at": "2026-12-11T14:28:11.738955+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34920710",
+          "target_video_id": "30988565",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T20:54:04.195778+00:00"
         }
       ],
       "last_plan": {
@@ -156902,12 +156909,6 @@
         "size_bytes": 1000000000,
         "prepared_at": "2026-11-11T08:45:11.281145+00:00",
         "relay_source_id": "34920710"
-      },
-      "claim": {
-        "worker_id": "421026ee5f8f4f558b46c2bd15e8da66-shard-0",
-        "claimed_at": "2026-12-12T20:52:11.531977+00:00",
-        "lease_expires_at": "2026-12-13T02:52:11.531977+00:00",
-        "run_id": "49002183535"
       }
     },
     "22966": {
@@ -491458,7 +491459,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T20:52:20.439112+00:00"
+        "planned_at": "2026-12-12T20:52:40.701055+00:00"
       }
     },
     "4049": {
@@ -493015,5 +493016,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:52:33.901590+00:00"
+  "updated_at": "2026-12-12T20:54:04.195796+00:00"
 }
