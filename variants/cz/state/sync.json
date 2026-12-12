@@ -487141,17 +487141,23 @@
       }
     },
     "31708": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30693356",
+          "reason": "Request failed for https://sdilej.cz/30693356/aneta-2024-1080p-h264-5.1-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:07:13.988476+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30693356",
         "display_name": "Aneta 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:07:04.930734+00:00"
       },
-      "claim": {
-        "worker_id": "1e1cb309c83949fc9a0bcfd69c6fa8bf-shard-0",
-        "claimed_at": "2026-12-12T11:07:10.126516+00:00",
-        "lease_expires_at": "2026-12-12T17:07:10.126516+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30693356",
+        "requested_at": "2026-12-12T11:07:13.988461+00:00"
       }
     },
     "9777": {
@@ -489316,5 +489322,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:07:10.547970+00:00"
+  "updated_at": "2026-12-12T11:07:13.988482+00:00"
 }
