@@ -484415,15 +484415,32 @@
       }
     },
     "11790": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34674725",
+          "reason": "Request failed for https://sdilej.cz/34674725/veverka-a-kouzelna-musle-1989-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:32:04.388826+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34674725",
         "display_name": "Veverka a kouzelná mušle SD CZ Dabing",
         "planned_at": "2026-12-12T10:31:48.400153+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34674725",
+        "requested_at": "2026-12-12T10:32:04.388806+00:00"
       }
     },
     "13019": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34678415",
+        "display_name": "Muž na drátě 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:32:03.672521+00:00"
+      }
     },
     "24139": {
       "attempts": []
@@ -487004,5 +487021,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:31:49.098768+00:00"
+  "updated_at": "2026-12-12T10:32:04.388834+00:00"
 }
