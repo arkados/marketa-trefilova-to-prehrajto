@@ -173016,16 +173016,34 @@
       }
     },
     "14900": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758258",
+          "reason": "Request failed for https://sdilej.cz/34758258/zena-uspesneho-muza-1978-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:41:50.698312+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758258",
         "display_name": "Žena úspešného muža (1978) SK Dabing.mp4",
-        "planned_at": "2026-12-12T11:41:40.343272+00:00",
+        "planned_at": "2026-12-12T11:41:49.771014+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758258",
+        "requested_at": "2026-12-12T11:41:50.698295+00:00"
       }
     },
     "16592": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34639111",
+        "display_name": "Hrdina západu (1989) CZ.mp4",
+        "planned_at": "2026-12-12T11:41:49.937700+00:00",
+        "preserve_source_name": true
+      }
     },
     "37146": {
       "attempts": []
@@ -173317,5 +173335,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:41:40.343288+00:00"
+  "updated_at": "2026-12-12T11:41:50.698318+00:00"
 }
