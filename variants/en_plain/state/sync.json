@@ -168060,12 +168060,24 @@
       }
     },
     "37318": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34909882",
+          "reason": "Request failed for https://sdilej.cz/34909882/nebojte-se-na-cesnecce-1981-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:05:55.737218+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34909882",
         "display_name": "Nebojte se na Česnečce (1981) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T10:05:40.747406+00:00",
+        "planned_at": "2026-12-12T10:05:54.931066+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34909882",
+        "requested_at": "2026-12-12T10:05:55.737182+00:00"
       }
     },
     "32652": {
@@ -168073,8 +168085,14 @@
       "last_plan": {
         "source_id": "34786476",
         "display_name": "Slané cukríky (1986).mp4",
-        "planned_at": "2026-12-12T10:05:41.015622+00:00",
+        "planned_at": "2026-12-12T10:05:55.207832+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "b29a896a45bd4ff29ea05f8a2d8befb2-shard-0",
+        "claimed_at": "2026-12-12T10:05:55.491955+00:00",
+        "lease_expires_at": "2026-12-12T16:05:55.491955+00:00",
+        "run_id": "48947412774"
       }
     },
     "36774": {
@@ -169075,5 +169093,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:05:41.015641+00:00"
+  "updated_at": "2026-12-12T10:05:55.737222+00:00"
 }
