@@ -166653,12 +166653,24 @@
       }
     },
     "12986": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757849",
+          "reason": "Request failed for https://sdilej.cz/34757849/prasky-na-spanie-1996-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:34:27.411707+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757849",
         "display_name": "Prášky na spanie (1996) SK Dabing.mp4",
         "planned_at": "2026-12-12T09:34:22.486022+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757849",
+        "requested_at": "2026-12-12T09:34:27.411688+00:00"
       }
     },
     "12759": {
@@ -167869,5 +167881,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:34:22.626100+00:00"
+  "updated_at": "2026-12-12T09:34:27.411713+00:00"
 }
