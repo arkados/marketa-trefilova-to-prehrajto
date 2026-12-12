@@ -167766,12 +167766,24 @@
       }
     },
     "32612": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715543",
+          "reason": "Request failed for https://sdilej.cz/34715543/male-letni-blues-1968-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:58:33.717245+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715543",
         "display_name": "Malé letní blues (1968) CZ.mp4",
         "planned_at": "2026-12-12T09:58:30.709966+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34715543",
+        "requested_at": "2026-12-12T09:58:33.717228+00:00"
       }
     },
     "16627": {
@@ -168817,5 +168829,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:58:30.709981+00:00"
+  "updated_at": "2026-12-12T09:58:33.717251+00:00"
 }
