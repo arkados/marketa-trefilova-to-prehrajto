@@ -479860,17 +479860,23 @@
       }
     },
     "24212": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "3044853",
+          "reason": "Request failed for https://sdilej.cz/3044853/z-meho-zivota.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:42:32.251967+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "3044853",
         "display_name": "From My Life SD CZ Dabing",
         "planned_at": "2026-12-12T09:42:22.495932+00:00"
       },
-      "claim": {
-        "worker_id": "4e7c75eff4e44cfda6aa111c84c80608-shard-0",
-        "claimed_at": "2026-12-12T09:42:28.547600+00:00",
-        "lease_expires_at": "2026-12-12T15:42:28.547600+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "3044853",
+        "requested_at": "2026-12-12T09:42:32.251952+00:00"
       }
     },
     "28814": {
@@ -483162,5 +483168,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:42:28.993692+00:00"
+  "updated_at": "2026-12-12T09:42:32.251972+00:00"
 }
