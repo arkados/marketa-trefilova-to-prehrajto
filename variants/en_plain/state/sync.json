@@ -172828,7 +172828,13 @@
         "target_video_id": "32026364",
         "size_bytes": 474950077,
         "prepared_at": "2026-12-12T19:08:01.369021+00:00",
-        "relay_source_id": "34758247"
+        "relay_source_id": "34758247",
+        "transfer_receipt": {
+          "target_video_id": "32026364",
+          "size_bytes": 474950077,
+          "source_bytes_read": 474950077,
+          "http_status": 201
+        }
       }
     },
     "31396218": {
@@ -172897,12 +172903,18 @@
       "last_plan": {
         "source_id": "34757800",
         "display_name": "Chuť léta (2009) SK Dabing.mp4",
-        "planned_at": "2026-12-12T19:08:05.822778+00:00",
+        "planned_at": "2026-12-12T19:08:24.580923+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
         "source_id": "34757800",
         "requested_at": "2026-12-12T14:30:39.224836+00:00"
+      },
+      "claim": {
+        "worker_id": "76955c6076a8420ca67e89ae7e754a2d-shard-0",
+        "claimed_at": "2026-12-12T19:08:25.037023+00:00",
+        "lease_expires_at": "2026-12-13T01:08:25.037023+00:00",
+        "run_id": "49002183535"
       }
     },
     "11635": {
@@ -172925,7 +172937,7 @@
       "last_plan": {
         "source_id": "34786444",
         "display_name": "Zátah (1986).mp4",
-        "planned_at": "2026-12-12T14:31:03.994064+00:00",
+        "planned_at": "2026-12-12T19:08:24.813931+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
@@ -180989,5 +181001,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:08:14.469403+00:00"
+  "updated_at": "2026-12-12T19:08:26.440267+00:00"
 }
