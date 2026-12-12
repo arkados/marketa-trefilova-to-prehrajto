@@ -485321,15 +485321,32 @@
       }
     },
     "17156": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695655",
+          "reason": "Request failed for https://sdilej.cz/34695655/pasacek-vepru-2017-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:43:52.416949+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695655",
         "display_name": "Der Schweinehirt 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:43:44.381157+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34695655",
+        "requested_at": "2026-12-12T10:43:52.416933+00:00"
       }
     },
     "34017": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28180912",
+        "display_name": "Sedmého dne večer SD CZ Dabing",
+        "planned_at": "2026-12-12T10:43:51.869559+00:00"
+      }
     },
     "14180": {
       "attempts": []
@@ -487769,5 +487786,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:43:44.940573+00:00"
+  "updated_at": "2026-12-12T10:43:52.416956+00:00"
 }
