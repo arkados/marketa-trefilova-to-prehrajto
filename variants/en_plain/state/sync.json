@@ -160362,7 +160362,25 @@
       }
     },
     "57104984": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30124936",
+          "reason": "Request failed for https://sdilej.cz/30124936/hairspray.1988.480p.bluray.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:21:39.767031+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "30124936",
+        "display_name": "Hairspray.1988.480p.bluray.mkv",
+        "planned_at": "2026-12-12T09:21:39.058120+00:00",
+        "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "30124936",
+        "requested_at": "2026-12-12T09:21:39.767017+00:00"
+      }
     },
     "32687": {
       "attempts": [],
@@ -167079,5 +167097,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:21:34.227409+00:00"
+  "updated_at": "2026-12-12T09:21:39.767035+00:00"
 }
