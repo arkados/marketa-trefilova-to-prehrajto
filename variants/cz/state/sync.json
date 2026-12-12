@@ -479726,15 +479726,32 @@
       }
     },
     "29403": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "6861545",
+          "reason": "Request failed for https://sdilej.cz/6861545/zvlastni-pripad-cz-a--1971-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:40:40.366636+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "6861545",
         "display_name": "Zvláštní případ SD CZ Dabing",
         "planned_at": "2026-12-12T09:40:31.011004+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "6861545",
+        "requested_at": "2026-12-12T09:40:40.366617+00:00"
       }
     },
     "12938": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34752824",
+        "display_name": "Modrý závoj 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:40:39.747124+00:00"
+      }
     },
     "26302": {
       "attempts": []
@@ -483026,5 +483043,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:40:31.565693+00:00"
+  "updated_at": "2026-12-12T09:40:40.366644+00:00"
 }
