@@ -479566,11 +479566,23 @@
       }
     },
     "23979": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34705179",
+          "reason": "Request failed for https://sdilej.cz/34705179/psi-a-lide-1971-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:39:05.089121+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34705179",
         "display_name": "Dogs and People SD CZ Dabing",
         "planned_at": "2026-12-12T09:38:56.769292+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34705179",
+        "requested_at": "2026-12-12T09:39:05.089100+00:00"
       }
     },
     "16837": {
@@ -482890,5 +482902,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:38:56.769307+00:00"
+  "updated_at": "2026-12-12T09:39:05.089130+00:00"
 }
