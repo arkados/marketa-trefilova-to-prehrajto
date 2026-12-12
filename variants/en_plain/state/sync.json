@@ -169215,18 +169215,24 @@
       }
     },
     "15014": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772948",
+          "reason": "Request failed for https://sdilej.cz/34772948/ein-sommer-in-sudtirol-2021-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:27:09.086033+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772948",
         "display_name": "Ein Sommer in Südtirol (2021).mp4",
         "planned_at": "2026-12-12T10:27:03.608016+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "ea37a150cb4a4ed2a38ec09d27de97ea-shard-0",
-        "claimed_at": "2026-12-12T10:27:07.347452+00:00",
-        "lease_expires_at": "2026-12-12T16:27:07.347452+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34772948",
+        "requested_at": "2026-12-12T10:27:09.086017+00:00"
       }
     },
     "31327": {
@@ -170083,5 +170089,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:27:07.347478+00:00"
+  "updated_at": "2026-12-12T10:27:09.086039+00:00"
 }
