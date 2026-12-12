@@ -480843,17 +480843,23 @@
       }
     },
     "31980": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787829",
+          "reason": "Request failed for https://sdilej.cz/34787829/adam-a-otka-1974-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:52:47.743521+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787829",
         "display_name": "Adam a Otka SD CZ Dabing",
         "planned_at": "2026-12-12T09:52:39.867915+00:00"
       },
-      "claim": {
-        "worker_id": "83551559f850427b89598fea33df0042-shard-0",
-        "claimed_at": "2026-12-12T09:52:44.174435+00:00",
-        "lease_expires_at": "2026-12-12T15:52:44.174435+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34787829",
+        "requested_at": "2026-12-12T09:52:47.743504+00:00"
       }
     },
     "22949": {
@@ -483978,5 +483984,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:52:44.174460+00:00"
+  "updated_at": "2026-12-12T09:52:47.743528+00:00"
 }
