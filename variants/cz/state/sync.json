@@ -370796,13 +370796,6 @@
           "source_id": "11032374",
           "target_video_id": "31527981",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:26:02.533498+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "11032374",
-          "target_video_id": "31527981",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:22:53.199606+00:00"
         },
         {
@@ -370811,6 +370804,13 @@
           "target_video_id": "31527981",
           "permanent": false,
           "attempted_at": "2026-12-11T11:33:15.963165+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11032374",
+          "target_video_id": "31527981",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:39:03.274271+00:00"
         }
       ],
       "last_plan": {
@@ -370824,12 +370824,6 @@
         "size_bytes": 2606398225,
         "prepared_at": "2026-11-29T06:33:24.762983+00:00",
         "relay_source_id": "11032374"
-      },
-      "claim": {
-        "worker_id": "61b103b412c7461f98d7c0c5d1e2bf1c-shard-0",
-        "claimed_at": "2026-12-12T11:38:50.987072+00:00",
-        "lease_expires_at": "2026-12-12T17:38:50.987072+00:00",
-        "run_id": "48947412774"
       }
     },
     "11213": {
@@ -371539,7 +371533,7 @@
       "last_plan": {
         "source_id": "32793725",
         "display_name": "Arctic Armageddon 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:33:16.508120+00:00"
+        "planned_at": "2026-12-12T11:39:01.490175+00:00"
       },
       "previous_target_id": "31528445",
       "prepared": {
@@ -371547,6 +371541,12 @@
         "size_bytes": 2160539322,
         "prepared_at": "2026-11-29T07:00:19.600711+00:00",
         "relay_source_id": "32793725"
+      },
+      "claim": {
+        "worker_id": "353b6d00b92f4e15886e92d00553cfa4-shard-0",
+        "claimed_at": "2026-12-12T11:39:04.143690+00:00",
+        "lease_expires_at": "2026-12-12T17:39:04.143690+00:00",
+        "run_id": "48947412774"
       }
     },
     "34182": {
@@ -488613,15 +488613,32 @@
       }
     },
     "15478": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34693829",
+          "reason": "Request failed for https://sdilej.cz/34693829/staci-trocha-vanoc-2022-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:39:04.578543+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34693829",
         "display_name": "We Need a Little Christmas 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:38:46.433982+00:00"
+        "planned_at": "2026-12-12T11:39:01.976886+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34693829",
+        "requested_at": "2026-12-12T11:39:04.578526+00:00"
       }
     },
     "34170": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34717811",
+        "display_name": "Zbojník Ondráš 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:39:02.437344+00:00"
+      }
     },
     "7086": {
       "attempts": []
@@ -490563,5 +490580,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:38:50.987099+00:00"
+  "updated_at": "2026-12-12T11:39:04.578548+00:00"
 }
