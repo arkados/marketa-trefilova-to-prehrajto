@@ -485241,11 +485241,23 @@
       "attempts": []
     },
     "22473": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34869278",
+          "reason": "Request failed for https://sdilej.cz/34869278/kam-nikdo-nesmi-1979-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:43:06.816961+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34869278",
         "display_name": "Kam nikdo nesmí 1080p CZ Dabing",
-        "planned_at": "2026-12-12T10:42:50.539563+00:00"
+        "planned_at": "2026-12-12T10:43:04.254072+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34869278",
+        "requested_at": "2026-12-12T10:43:06.816942+00:00"
       }
     },
     "25280": {
@@ -485253,7 +485265,7 @@
       "last_plan": {
         "source_id": "30255046",
         "display_name": "Tereza SD CZ Dabing",
-        "planned_at": "2026-12-12T10:42:50.991148+00:00"
+        "planned_at": "2026-12-12T10:43:04.984520+00:00"
       }
     },
     "33967": {
@@ -487706,5 +487718,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:42:50.991165+00:00"
+  "updated_at": "2026-12-12T10:43:06.816966+00:00"
 }
