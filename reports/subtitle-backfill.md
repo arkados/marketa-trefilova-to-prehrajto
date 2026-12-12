@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-12T06:32:46.752763+00:00
+Poslední aktualizace (UTC): 2026-12-12T06:32:48.413347+00:00
 
 Zkontrolováno videí: 788. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 629, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `pending`: 1, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 76, `upload_unconfirmed`: 9
+Stavy: `already_has_czech`: 629, `attached_verified`: 24, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 9
 
 ## Poslední dávka
 
@@ -101,6 +101,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [King Richard SD](https://prehraj.to/king-richard-sd-mp4/99fdf9d28d271972) (ID 30720567) | [Sdílej 18887803](https://sdilej.cz/18887803/king-richard-2021-hdcam.mp4) | target_unavailable | 2026-12-11T22:46:44.308061+00:00 |
 | [Kingdom: Ashin of the North (킹덤: 아신전) 1080p CZ Titulky](https://prehraj.to/kingdom-ashin-of-the-north-1080p-cz-titulky-mkv/0bbed16b5497b18a) (ID 31014339) | [Sdílej 17566638](https://sdilej.cz/17566638/kingdom.ashin.of.the.north.2021.korean.1080p.nf.webrip.ddp5.1.atmos.x264.cz.tit.mkv) | source_unavailable | 2026-12-11T22:44:08.025619+00:00 |
 | [Kolya (Kolja) 4K CZ Titulky](https://prehraj.to/kolya-kolja-4k-cz-titulky-mkv/47407a1efcebc0f7) (ID 30693817) | [Sdílej 25989515](https://sdilej.cz/25989515/kolja-directors-cut-1996-2160p-uhd-cz-dabing.mkv) | target_unavailable | 2026-12-11T22:55:00.159332+00:00 |
+| [Late Night with the Devil 1080p CZ titulky](https://prehraj.to/late-night-with-the-devil-1080p-cz-titulky-mkv/e3d2426903a7e147) (ID 32010721) | [Sdílej 28842320](https://sdilej.cz/28842320/late.night.with.the.devil-2023-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-12T06:32:48.413302+00:00 |
 | [Legacy, notre héritage (Legacy) 1080p CZ Titulky](https://prehraj.to/legacy-notre-heritage-legacy-1080p-cz-titulky-mkv/69691dd82efd42a0) (ID 30988551) | [Sdílej 17633756](https://sdilej.cz/17633756/space-jam-a-new-legacy-space-jam-novy-zacatek-2021-1080p-aac5.1-titulky-cz.mkv) | target_unavailable | 2026-12-11T23:24:50.385125+00:00 |
 | [Little Fish (2020) 1080p CZ Titulky](https://prehraj.to/little-fish-2020-1080p-cz-titulky-mkv/3f9cbbdd9272bed4) (ID 30989893) | [Sdílej 35401846](https://sdilej.cz/35401846/little.fish.2020.1080p.webrip.x264-rarbg-.mkv) | target_unavailable | 2026-12-11T23:25:12.104641+00:00 |
 | [Live Free or Die Hard 1080p CZ Titulky](https://prehraj.to/live-free-or-die-hard-1080p-cz-titulky-mkv/6a67b448e96b3947) (ID 30904979) | [Sdílej 23260210](https://sdilej.cz/23260210/die-hard-4-live-free-or-die-hard-smrtonosna-past-4-0-2007-hd-1080p-ang-cz.mkv) | target_unavailable | 2026-12-11T22:46:50.483898+00:00 |
