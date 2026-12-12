@@ -168492,12 +168492,24 @@
       "attempts": []
     },
     "35898826": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33581289",
+          "reason": "Request failed for https://sdilej.cz/33581289/vzestup-robotu-2016-dokument.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:11:03.685834+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33581289",
         "display_name": "Vzestup robotu 2016 DOKUMENT.mp4",
         "planned_at": "2026-12-12T10:10:59.010924+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "33581289",
+        "requested_at": "2026-12-12T10:11:03.685817+00:00"
       }
     },
     "32598": {
@@ -169435,5 +169447,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:10:59.156943+00:00"
+  "updated_at": "2026-12-12T10:11:03.685840+00:00"
 }
