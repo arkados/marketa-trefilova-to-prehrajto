@@ -487161,17 +487161,23 @@
       }
     },
     "9777": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "22435044",
+          "reason": "Request failed for https://sdilej.cz/22435044/dum-na-samote-2022-ceske-filmy-a-serialy-1080p.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:07:24.870997+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22435044",
         "display_name": "Dům na samotě 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:07:17.351157+00:00"
       },
-      "claim": {
-        "worker_id": "43ce764ec63d4d4396b7fa11ce22e6da-shard-0",
-        "claimed_at": "2026-12-12T11:07:21.599831+00:00",
-        "lease_expires_at": "2026-12-12T17:07:21.599831+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "22435044",
+        "requested_at": "2026-12-12T11:07:24.870981+00:00"
       }
     },
     "15729": {
@@ -489333,5 +489339,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:07:21.599858+00:00"
+  "updated_at": "2026-12-12T11:07:24.871005+00:00"
 }
