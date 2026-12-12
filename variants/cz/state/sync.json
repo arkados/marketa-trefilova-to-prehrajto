@@ -478983,15 +478983,32 @@
       }
     },
     "34026": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716915",
+          "reason": "Request failed for https://sdilej.cz/34716915/cesta-kolem-me-hlavy-1985-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:31:53.486475+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716915",
         "display_name": "Cesta kolem mé hlavy 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:31:39.921662+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34716915",
+        "requested_at": "2026-12-12T09:31:53.486456+00:00"
       }
     },
     "16597": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34695075",
+        "display_name": "Valiente: Príbeh Trackera 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:31:52.806034+00:00"
+      }
     },
     "31271": {
       "attempts": []
@@ -482397,5 +482414,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:31:39.921678+00:00"
+  "updated_at": "2026-12-12T09:31:53.486482+00:00"
 }
