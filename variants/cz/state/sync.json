@@ -407566,7 +407566,7 @@
       "last_plan": {
         "source_id": "22223649",
         "display_name": "Save the Last Dance 2 SD CZ Dabing",
-        "planned_at": "2026-12-11T11:41:35.165705+00:00"
+        "planned_at": "2026-12-12T11:52:08.819159+00:00"
       },
       "previous_target_id": "31579739",
       "prepared": {
@@ -407574,6 +407574,12 @@
         "size_bytes": 1049026560,
         "prepared_at": "2026-11-30T19:54:21.658526+00:00",
         "relay_source_id": "22223649"
+      },
+      "claim": {
+        "worker_id": "07d57ce8ad294aeb9f994c5aff371230-shard-0",
+        "claimed_at": "2026-12-12T11:52:11.000800+00:00",
+        "lease_expires_at": "2026-12-12T17:52:11.000800+00:00",
+        "run_id": "48947412774"
       }
     },
     "24662": {
@@ -488973,15 +488979,32 @@
       }
     },
     "8121": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32103372",
+          "reason": "Request failed for https://sdilej.cz/32103372/carovne-jablko-2024-cz-sk-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:52:11.457345+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32103372",
         "display_name": "Čarovné jablko 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:51:56.276976+00:00"
+        "planned_at": "2026-12-12T11:52:09.287690+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32103372",
+        "requested_at": "2026-12-12T11:52:11.457329+00:00"
       }
     },
     "25694": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34781692",
+        "display_name": "Pirate Vacation 720p CZ Dabing",
+        "planned_at": "2026-12-12T11:52:09.755270+00:00"
+      }
     },
     "11848": {
       "attempts": []
@@ -490869,5 +490892,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:52:04.900624+00:00"
+  "updated_at": "2026-12-12T11:52:11.457350+00:00"
 }
