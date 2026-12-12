@@ -138172,6 +138172,12 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-10T21:33:37.516001+00:00",
         "relay_source_id": "33977403"
+      },
+      "claim": {
+        "worker_id": "cd1301e9859f4222ab3723f0d39dc491-shard-0",
+        "claimed_at": "2026-12-12T11:22:22.354167+00:00",
+        "lease_expires_at": "2026-12-12T17:22:22.354167+00:00",
+        "run_id": "48947412774"
       }
     },
     "22100": {
@@ -317847,7 +317853,7 @@
       "last_plan": {
         "source_id": "28485289",
         "display_name": "Extreme Measures 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:20:53.117700+00:00"
+        "planned_at": "2026-12-12T11:22:24.826545+00:00"
       },
       "previous_target_id": "31416151",
       "prepared": {
@@ -317855,6 +317861,12 @@
         "size_bytes": 2470383900,
         "prepared_at": "2026-11-26T13:17:18.135639+00:00",
         "relay_source_id": "28485289"
+      },
+      "claim": {
+        "worker_id": "a30c887344794673b0114186f74e86f6-shard-0",
+        "claimed_at": "2026-12-12T11:22:27.752283+00:00",
+        "lease_expires_at": "2026-12-12T17:22:27.752283+00:00",
+        "run_id": "48947412774"
       }
     },
     "23090": {
@@ -488001,15 +488013,32 @@
       }
     },
     "31850": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714414",
+          "reason": "Request failed for https://sdilej.cz/34714414/zkroceni-zleho-muze-1987-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:22:28.281270+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714414",
         "display_name": "Zkrocení zlého muže 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:22:16.923233+00:00"
+        "planned_at": "2026-12-12T11:22:25.419614+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34714414",
+        "requested_at": "2026-12-12T11:22:28.281254+00:00"
       }
     },
     "15780": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34832451",
+        "display_name": "Láska na zakázku 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:22:25.902308+00:00"
+      }
     },
     "12804": {
       "attempts": []
@@ -490041,5 +490070,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:22:16.923249+00:00"
+  "updated_at": "2026-12-12T11:22:28.281277+00:00"
 }
