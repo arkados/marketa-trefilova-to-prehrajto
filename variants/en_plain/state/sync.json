@@ -167745,12 +167745,24 @@
       }
     },
     "32195": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34780858",
+          "reason": "Request failed for https://sdilej.cz/34780858/selendang-rocker-2009-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:58:11.482270+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34780858",
         "display_name": "Selendang Rocker (2009).mp4",
         "planned_at": "2026-12-12T09:58:08.677331+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34780858",
+        "requested_at": "2026-12-12T09:58:11.482250+00:00"
       }
     },
     "32612": {
@@ -168799,5 +168811,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:58:08.677345+00:00"
+  "updated_at": "2026-12-12T09:58:11.482277+00:00"
 }
