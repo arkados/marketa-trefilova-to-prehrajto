@@ -485744,15 +485744,32 @@
       }
     },
     "14770": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34687103",
+          "reason": "Request failed for https://sdilej.cz/34687103/bezva-zuby-na-zasnuby-2022-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:50:15.279723+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34687103",
         "display_name": "Bezva zuby na zásnuby 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:50:03.967296+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34687103",
+        "requested_at": "2026-12-12T10:50:15.279707+00:00"
       }
     },
     "15930": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28813877",
+        "display_name": "O malých věcech 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:50:14.736628+00:00"
+      }
     },
     "12449": {
       "attempts": []
@@ -488126,5 +488143,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:50:04.517035+00:00"
+  "updated_at": "2026-12-12T10:50:15.279729+00:00"
 }
