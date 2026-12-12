@@ -173163,12 +173163,24 @@
       }
     },
     "33729": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716670",
+          "reason": "Request failed for https://sdilej.cz/34716670/beware-of-the-midwife-2021-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:45:06.410127+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716670",
         "display_name": "Beware of the Midwife (2021) CZ.mp4",
         "planned_at": "2026-12-12T11:44:55.146314+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716670",
+        "requested_at": "2026-12-12T11:45:06.410108+00:00"
       }
     },
     "35781": {
@@ -173443,5 +173455,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:44:55.146329+00:00"
+  "updated_at": "2026-12-12T11:45:06.410134+00:00"
 }
