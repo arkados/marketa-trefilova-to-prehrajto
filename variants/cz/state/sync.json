@@ -126376,13 +126376,6 @@
           "source_id": "31822900",
           "target_video_id": "30983993",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:17:22.062720+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "31822900",
-          "target_video_id": "30983993",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:15:19.673606+00:00"
         },
         {
@@ -126391,6 +126384,13 @@
           "target_video_id": "30983993",
           "permanent": false,
           "attempted_at": "2026-12-11T12:19:26.493216+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "31822900",
+          "target_video_id": "30983993",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:44:34.972772+00:00"
         }
       ],
       "last_plan": {
@@ -126404,12 +126404,6 @@
         "size_bytes": 7200000000,
         "prepared_at": "2026-11-10T15:13:03.005518+00:00",
         "relay_source_id": "31822900"
-      },
-      "claim": {
-        "worker_id": "af4b78da240e41abaada1b0e176a325b-shard-0",
-        "claimed_at": "2026-12-12T13:44:27.753801+00:00",
-        "lease_expires_at": "2026-12-12T19:44:27.753801+00:00",
-        "run_id": "48972545162"
       }
     },
     "2846": {
@@ -155521,7 +155515,7 @@
       "last_plan": {
         "source_id": "26750612",
         "display_name": "The Goat Cure (Kozy léčí) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:19:21.904597+00:00"
+        "planned_at": "2026-12-12T13:44:32.996927+00:00"
       },
       "previous_target_id": "30988249",
       "prepared": {
@@ -155529,6 +155523,12 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-11T07:58:12.530508+00:00",
         "relay_source_id": "26750612"
+      },
+      "claim": {
+        "worker_id": "ee712514defc457987e4bae945d2120f-shard-0",
+        "claimed_at": "2026-12-12T13:44:35.415805+00:00",
+        "lease_expires_at": "2026-12-12T19:44:35.415805+00:00",
+        "run_id": "48972545162"
       }
     },
     "25206": {
@@ -491329,11 +491329,16 @@
       "last_plan": {
         "source_id": "30453124",
         "display_name": "Tre uomini e un fantasma 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:44:22.718453+00:00"
+        "planned_at": "2026-12-12T13:44:33.487139+00:00"
       }
     },
     "10263": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "27899131",
+        "display_name": "Večírek 4K CZ Dabing",
+        "planned_at": "2026-12-12T13:44:33.945594+00:00"
+      }
     },
     "4049": {
       "attempts": []
@@ -492879,5 +492884,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:44:27.753825+00:00"
+  "updated_at": "2026-12-12T13:44:35.415834+00:00"
 }
