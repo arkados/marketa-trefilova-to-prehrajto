@@ -172449,12 +172449,24 @@
       }
     },
     "35800": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34908857",
+          "reason": "Request failed for https://sdilej.cz/34908857/vynalez-1986-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:19:34.165187+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34908857",
         "display_name": "Vynález (1986) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T11:19:26.779051+00:00",
+        "planned_at": "2026-12-12T11:19:33.112781+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34908857",
+        "requested_at": "2026-12-12T11:19:34.165173+00:00"
       }
     },
     "35728": {
@@ -172831,5 +172843,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:19:26.779065+00:00"
+  "updated_at": "2026-12-12T11:19:34.165214+00:00"
 }
