@@ -167199,18 +167199,24 @@
       }
     },
     "21074": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34782221",
+          "reason": "Request failed for https://sdilej.cz/34782221/zabak-2003-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:45:13.686679+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34782221",
         "display_name": "Žabák (2003).mp4",
         "planned_at": "2026-12-12T09:45:07.735962+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "5373e424d80f4ffeb3173ebf04be5306-shard-0",
-        "claimed_at": "2026-12-12T09:45:11.516850+00:00",
-        "lease_expires_at": "2026-12-12T15:45:11.516850+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34782221",
+        "requested_at": "2026-12-12T09:45:13.686663+00:00"
       }
     },
     "78099549": {
@@ -168355,5 +168361,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:45:11.516878+00:00"
+  "updated_at": "2026-12-12T09:45:13.686691+00:00"
 }
