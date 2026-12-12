@@ -169338,12 +169338,24 @@
       }
     },
     "18297241": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34588924",
+          "reason": "Request failed for https://sdilej.cz/34588924/zaby-a-ine-ryby-slovensky-film-1986-xgrhddg9moq-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:28:23.815175+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34588924",
         "display_name": "Žaby a iné ryby - Slovenský film 1986 [XgRhddg9MOQ].mp4",
         "planned_at": "2026-12-12T10:28:18.530239+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34588924",
+        "requested_at": "2026-12-12T10:28:23.815156+00:00"
       }
     },
     "29264037": {
@@ -170155,5 +170167,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:28:18.530253+00:00"
+  "updated_at": "2026-12-12T10:28:23.815183+00:00"
 }
