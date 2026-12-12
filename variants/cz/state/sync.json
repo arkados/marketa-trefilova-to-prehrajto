@@ -487227,15 +487227,32 @@
       }
     },
     "12454": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34675737",
+          "reason": "Request failed for https://sdilej.cz/34675737/pul-domu-bez-zenicha-1981-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:08:35.638321+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34675737",
         "display_name": "Půl domu bez ženicha 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:08:25.535407+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34675737",
+        "requested_at": "2026-12-12T11:08:35.638302+00:00"
       }
     },
     "27106": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34709768",
+        "display_name": "Emilie Richards - Das Paradies am Ende der Welt 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:08:35.112109+00:00"
+      }
     },
     "15158": {
       "attempts": []
@@ -489384,5 +489401,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:08:25.535423+00:00"
+  "updated_at": "2026-12-12T11:08:35.638329+00:00"
 }
