@@ -168270,18 +168270,24 @@
       }
     },
     "17095": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34774320",
+          "reason": "Request failed for https://sdilej.cz/34774320/dolphin-reef-2018-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:07:49.545423+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34774320",
         "display_name": "Dolphin Reef (2018).mp4",
         "planned_at": "2026-12-12T10:07:43.731204+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "a588afe6765c4ed6bba41f5a16a5b388-shard-0",
-        "claimed_at": "2026-12-12T10:07:44.767080+00:00",
-        "lease_expires_at": "2026-12-12T16:07:44.767080+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34774320",
+        "requested_at": "2026-12-12T10:07:49.545406+00:00"
       }
     },
     "13407": {
@@ -169261,5 +169267,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:07:44.767103+00:00"
+  "updated_at": "2026-12-12T10:07:49.545430+00:00"
 }
