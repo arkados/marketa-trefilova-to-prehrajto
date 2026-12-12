@@ -487501,11 +487501,23 @@
       }
     },
     "14722": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34686910",
+          "reason": "Request failed for https://sdilej.cz/34686910/fourniret-zuctovani-2021-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:12:01.704326+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34686910",
         "display_name": "La Traque 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:11:51.196235+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34686910",
+        "requested_at": "2026-12-12T11:12:01.704313+00:00"
       }
     },
     "12253": {
@@ -489621,5 +489633,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:11:55.132481+00:00"
+  "updated_at": "2026-12-12T11:12:01.704331+00:00"
 }
