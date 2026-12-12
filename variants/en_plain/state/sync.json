@@ -173772,18 +173772,24 @@
       }
     },
     "26181": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34781170",
+          "reason": "Request failed for https://sdilej.cz/34781170/strojvudce-2008-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:04:11.200095+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34781170",
         "display_name": "Strojvůdce (2008).mp4",
         "planned_at": "2026-12-12T12:04:06.540280+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "d93a6b28f79746f6b60520898876f1d6-shard-0",
-        "claimed_at": "2026-12-12T12:04:06.838617+00:00",
-        "lease_expires_at": "2026-12-12T18:04:06.838617+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34781170",
+        "requested_at": "2026-12-12T12:04:11.200089+00:00"
       }
     },
     "54151852": {
@@ -173995,5 +174001,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:04:06.838645+00:00"
+  "updated_at": "2026-12-12T12:04:11.200100+00:00"
 }
