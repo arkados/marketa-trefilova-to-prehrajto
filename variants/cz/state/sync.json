@@ -407947,13 +407947,6 @@
           "source_id": "29717528",
           "target_video_id": "31581412",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:36:01.053502+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29717528",
-          "target_video_id": "31581412",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:34:11.791323+00:00"
         },
         {
@@ -407962,6 +407955,13 @@
           "target_video_id": "31581412",
           "permanent": false,
           "attempted_at": "2026-12-11T11:42:11.774083+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "29717528",
+          "target_video_id": "31581412",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:53:11.504960+00:00"
         }
       ],
       "last_plan": {
@@ -407975,12 +407975,6 @@
         "size_bytes": 7282657902,
         "prepared_at": "2026-11-30T21:17:06.584387+00:00",
         "relay_source_id": "29717528"
-      },
-      "claim": {
-        "worker_id": "f57378742f1b49ebb3f10108b1ede833-shard-0",
-        "claimed_at": "2026-12-12T11:53:02.211724+00:00",
-        "lease_expires_at": "2026-12-12T17:53:02.211724+00:00",
-        "run_id": "48947412774"
       }
     },
     "7801": {
@@ -489016,11 +489010,23 @@
       "attempts": []
     },
     "31350": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34857381",
+          "reason": "Request failed for https://sdilej.cz/34857381/o-princezne-amelii-2015-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:53:12.088033+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34857381",
         "display_name": "Die Salzprinzessin 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:53:05.853654+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34857381",
+        "requested_at": "2026-12-12T11:53:12.088017+00:00"
       }
     },
     "35449": {
@@ -490908,5 +490914,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:53:05.853670+00:00"
+  "updated_at": "2026-12-12T11:53:12.088041+00:00"
 }
