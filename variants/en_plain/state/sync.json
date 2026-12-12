@@ -184995,6 +184995,14 @@
           "reason": "Request failed for https://sdilej.cz/34899356/rodinne-portrety-2019-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-12T16:05:41.697958+00:00"
+        },
+        {
+          "status": "upload_failed",
+          "source_id": "34899356",
+          "reason": "HTTPError",
+          "permanent": false,
+          "target_video_id": null,
+          "attempted_at": "2026-12-12T23:24:28.852518+00:00"
         }
       ],
       "last_plan": {
@@ -185006,12 +185014,6 @@
       "source_repair_requested": {
         "source_id": "34899356",
         "requested_at": "2026-12-12T16:05:41.697938+00:00"
-      },
-      "claim": {
-        "worker_id": "28bfbecba76148b698f2593153eabe3f-shard-0",
-        "claimed_at": "2026-12-12T23:24:00.555745+00:00",
-        "lease_expires_at": "2026-12-13T05:24:00.555745+00:00",
-        "run_id": "49027554162"
       },
       "allocation_intent": "2026-12-12T23:24:06.697655+00:00"
     },
@@ -185035,7 +185037,7 @@
       "last_plan": {
         "source_id": "32238225",
         "display_name": "fatima-lurdy-dvdrip-sk-1997 pres MultiLoad.cz.mkv",
-        "planned_at": "2026-12-12T16:05:58.404535+00:00",
+        "planned_at": "2026-12-12T23:24:13.640484+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
@@ -185504,5 +185506,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T23:24:06.697681+00:00"
+  "updated_at": "2026-12-12T23:24:28.852536+00:00"
 }
