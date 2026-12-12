@@ -764,8 +764,8 @@ Attach subtitles only after target processing has finished.
 | The Front Page 1080p CZ titulky | 31760016 | https://sdilej.cz/29062353/na-titulni-strane-the-front-page-1974-hd-cz-en-dabing.mkv | Complete: Czech subtitles verified |
 | The Hour-Glass Sanatorium (The Hourglass Sanatorium) 720p CZ titulky | 31760833 | https://sdilej.cz/35489595/sanatorium-pod-klepsydr-1973-720p-cz.tit.mkv | Complete: Czech subtitles verified |
 | Loft (2008) 1080p CZ titulky | 31787710 | https://sdilej.cz/34973571/loft.2008.1080p.bluray.dutch.dts.x264-majo.mkv | Complete: Czech subtitles verified |
-| Sector 36 1080p CZ titulky | 32009559 | https://sdilej.cz/29664307/sector.36.2024.1080p.nf.web-dl.ddp5.1.atmos.h.264-.mkv | Extract Czech track from exact source after processing |
-| The Last Viking (Den sidste viking) 1080p CZ titulky | 32009794 | https://sdilej.cz/35402874/the-last-viking-2025-comedy-aac-5.1-h265-1080p.cz.sub.mkv | Extract Czech track from exact source after processing |
+| Sector 36 1080p CZ titulky | 32009559 | https://sdilej.cz/29664307/sector.36.2024.1080p.nf.web-dl.ddp5.1.atmos.h.264-.mkv | Complete: Czech subtitles verified |
+| The Last Viking (Den sidste viking) 1080p CZ titulky | 32009794 | https://sdilej.cz/35402874/the-last-viking-2025-comedy-aac-5.1-h265-1080p.cz.sub.mkv | Complete: Czech subtitles verified |
 | The Connection (La French) 1080p CZ titulky | 31830454 | https://sdilej.cz/35495274/la-french-2014-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
 | Late Night with the Devil 1080p CZ titulky | 32010721 | https://sdilej.cz/28842320/late.night.with.the.devil-2023-cztit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
 | Greyhound 4K CZ titulky | 32010964 | https://sdilej.cz/34643125/greyhound-bitva-o-atlantik-2020-valecny-ceske.titulky.mp4 | Extract Czech track from exact source after processing |
