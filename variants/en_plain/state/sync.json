@@ -168984,18 +168984,24 @@
       }
     },
     "16501": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757800",
+          "reason": "Request failed for https://sdilej.cz/34757800/chut-leta-2009-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:22:11.013955+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757800",
         "display_name": "Chuť léta (2009) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:22:01.024812+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "02f49c2b5d00466cb2b512bf74967389-shard-0",
-        "claimed_at": "2026-12-12T10:22:05.921664+00:00",
-        "lease_expires_at": "2026-12-12T16:22:05.921664+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34757800",
+        "requested_at": "2026-12-12T10:22:11.013940+00:00"
       }
     },
     "11635": {
@@ -169873,5 +169879,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:22:05.921694+00:00"
+  "updated_at": "2026-12-12T10:22:11.013961+00:00"
 }
