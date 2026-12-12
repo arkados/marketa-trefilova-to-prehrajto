@@ -486158,11 +486158,23 @@
       }
     },
     "16547": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694965",
+          "reason": "Request failed for https://sdilej.cz/34694965/na-druhe-strane-leta-2025-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:55:25.873371+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694965",
         "display_name": "Na druhé straně léta 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:55:19.694070+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34694965",
+        "requested_at": "2026-12-12T10:55:25.873355+00:00"
       }
     },
     "15579": {
@@ -486171,6 +486183,12 @@
         "source_id": "31010362",
         "display_name": "Ledviny bez viny 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:55:20.129791+00:00"
+      },
+      "claim": {
+        "worker_id": "e14557449fb94c1e8badce3b8a5bd0a7-shard-0",
+        "claimed_at": "2026-12-12T10:55:25.421582+00:00",
+        "lease_expires_at": "2026-12-12T16:55:25.421582+00:00",
+        "run_id": "48947412774"
       }
     },
     "32199": {
@@ -488482,5 +488500,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:55:20.129808+00:00"
+  "updated_at": "2026-12-12T10:55:25.873376+00:00"
 }
