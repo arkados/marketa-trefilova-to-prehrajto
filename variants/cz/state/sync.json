@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "0b46342e9157428e90fa6ea3ca10af66-shard-0",
+        "claimed_at": "2026-12-12T11:07:36.147934+00:00",
+        "lease_expires_at": "2026-12-12T17:07:36.147934+00:00",
+        "run_id": "48947412774"
       }
     },
     "29922": {
@@ -487181,11 +487187,23 @@
       }
     },
     "15729": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32962899",
+          "reason": "Request failed for https://sdilej.cz/32962899/vypecene-zlociny-grilovaci-sezona-2023-krimi-usa-czdab-1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:07:36.574706+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32962899",
         "display_name": "Curious Caterer: Grilling Season 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:07:30.287975+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32962899",
+        "requested_at": "2026-12-12T11:07:36.574690+00:00"
       }
     },
     "13957": {
@@ -489349,5 +489367,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:07:30.735628+00:00"
+  "updated_at": "2026-12-12T11:07:36.574711+00:00"
 }
