@@ -419905,13 +419905,6 @@
           "source_id": "31289529",
           "target_video_id": "31602108",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:38:54.912922+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "31289529",
-          "target_video_id": "31602108",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:37:23.361160+00:00"
         },
         {
@@ -419920,6 +419913,13 @@
           "target_video_id": "31602108",
           "permanent": false,
           "attempted_at": "2026-12-11T11:44:33.653308+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "31289529",
+          "target_video_id": "31602108",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:57:56.407491+00:00"
         }
       ],
       "last_plan": {
@@ -419933,12 +419933,6 @@
         "size_bytes": 3415645524,
         "prepared_at": "2026-12-01T14:20:19.734782+00:00",
         "relay_source_id": "31289529"
-      },
-      "claim": {
-        "worker_id": "80be18f59181447daf69f95b834ee722-shard-0",
-        "claimed_at": "2026-12-12T11:57:48.343033+00:00",
-        "lease_expires_at": "2026-12-12T17:57:48.343033+00:00",
-        "run_id": "48947412774"
       }
     },
     "34599": {
@@ -422711,7 +422705,7 @@
       "last_plan": {
         "source_id": "34813182",
         "display_name": "Never Let Go (2024) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:44:34.189499+00:00"
+        "planned_at": "2026-12-12T11:57:53.385230+00:00"
       },
       "previous_target_id": "31606576",
       "prepared": {
@@ -422719,6 +422713,12 @@
         "size_bytes": 2368405038,
         "prepared_at": "2026-12-01T17:10:33.657881+00:00",
         "relay_source_id": "34813182"
+      },
+      "claim": {
+        "worker_id": "87740aa997094d71876d3bea3f4ee5e7-shard-0",
+        "claimed_at": "2026-12-12T11:57:55.864274+00:00",
+        "lease_expires_at": "2026-12-12T17:57:55.864274+00:00",
+        "run_id": "48947412774"
       }
     },
     "23015": {
@@ -489136,15 +489136,32 @@
       }
     },
     "15590": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32946316",
+          "reason": "Request failed for https://sdilej.cz/32946316/ctvrta-stena-le-quatri-me-mur-1080p-web.dl-x264-ac3-5.1-fr-cz-2024.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:57:56.864707+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32946316",
         "display_name": "Le Quatrième Mur 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:57:43.791717+00:00"
+        "planned_at": "2026-12-12T11:57:53.907759+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32946316",
+        "requested_at": "2026-12-12T11:57:56.864689+00:00"
       }
     },
     "13945": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34787412",
+        "display_name": "Preclíková válka 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:57:54.375446+00:00"
+      }
     },
     "16121": {
       "attempts": []
@@ -491005,5 +491022,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:57:48.343057+00:00"
+  "updated_at": "2026-12-12T11:57:56.864714+00:00"
 }
