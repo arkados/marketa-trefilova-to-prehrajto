@@ -108235,7 +108235,7 @@
       "last_plan": {
         "source_id": "25775847",
         "display_name": "Sněženky a machři 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:25:41.976889+00:00"
+        "planned_at": "2026-12-12T13:25:48.405533+00:00"
       },
       "previous_target_id": "30957288",
       "prepared": {
@@ -153384,13 +153384,6 @@
           "source_id": "29004135",
           "target_video_id": "30987946",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:05:27.856730+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29004135",
-          "target_video_id": "30987946",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:01:49.346026+00:00"
         },
         {
@@ -153399,6 +153392,13 @@
           "target_video_id": "30987946",
           "permanent": false,
           "attempted_at": "2026-12-11T12:08:11.412080+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "29004135",
+          "target_video_id": "30987946",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:25:47.360235+00:00"
         }
       ],
       "last_plan": {
@@ -153412,12 +153412,6 @@
         "size_bytes": 1000000000,
         "prepared_at": "2026-11-11T06:58:10.871717+00:00",
         "relay_source_id": "29004135"
-      },
-      "claim": {
-        "worker_id": "cb5549da125d4cacafe35d92d63eea72-shard-0",
-        "claimed_at": "2026-12-12T13:25:41.376733+00:00",
-        "lease_expires_at": "2026-12-12T19:25:41.376733+00:00",
-        "run_id": "48972545162"
       }
     },
     "14069": {
@@ -490839,11 +490833,23 @@
       }
     },
     "14204": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33076995",
+          "reason": "Request failed for https://sdilej.cz/33076995/o-vanocni-hvezde-czdab.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:25:48.837054+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33076995",
         "display_name": "Christmas Stars 1080p CZ Dabing",
         "planned_at": "2026-12-12T13:25:42.434203+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33076995",
+        "requested_at": "2026-12-12T13:25:48.837036+00:00"
       }
     },
     "11931": {
@@ -492471,5 +492477,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:25:42.434221+00:00"
+  "updated_at": "2026-12-12T13:25:48.837062+00:00"
 }
