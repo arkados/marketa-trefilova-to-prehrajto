@@ -487387,15 +487387,32 @@
       }
     },
     "35670": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12219083",
+          "reason": "Request failed for https://sdilej.cz/12219083/dobrodruzstvi-kriminalistiky-26-neznamy-1992-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:10:08.216733+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12219083",
         "display_name": "Neznámy SD CZ Dabing",
         "planned_at": "2026-12-12T11:10:00.233863+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "12219083",
+        "requested_at": "2026-12-12T11:10:08.216715+00:00"
       }
     },
     "17205": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "16146986",
+        "display_name": "Sněží! 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:10:07.667215+00:00"
+      }
     },
     "14466": {
       "attempts": []
@@ -489520,5 +489537,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:10:00.671745+00:00"
+  "updated_at": "2026-12-12T11:10:08.216739+00:00"
 }
