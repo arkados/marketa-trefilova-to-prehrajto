@@ -171483,18 +171483,24 @@
       }
     },
     "22644": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32491927",
+          "reason": "Request failed for https://sdilej.cz/32491927/nejvetsi-pecival-na-svete-1982-cz-cz-1080p-webrip-.ts (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:04:05.617629+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32491927",
         "display_name": "Nejvetsi pecival na svete [1982 Cz] (cz 1080p WEBRip).ts",
         "planned_at": "2026-12-12T11:03:48.580128+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "89e7023dffb642a68eea5a1d787384bb-shard-0",
-        "claimed_at": "2026-12-12T11:03:53.438596+00:00",
-        "lease_expires_at": "2026-12-12T17:03:53.438596+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "32491927",
+        "requested_at": "2026-12-12T11:04:05.617612+00:00"
       }
     },
     "12936": {
@@ -172015,5 +172021,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:03:53.438618+00:00"
+  "updated_at": "2026-12-12T11:04:05.617635+00:00"
 }
