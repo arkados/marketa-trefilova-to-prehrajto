@@ -480903,17 +480903,23 @@
       }
     },
     "31060": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786184",
+          "reason": "Request failed for https://sdilej.cz/34786184/o-princi-beckovi-1989-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:53:20.690139+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786184",
         "display_name": "O princi Bečkovi 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:53:12.954299+00:00"
       },
-      "claim": {
-        "worker_id": "0ce47beac2a94fd8a4416ebb03a1e76e-shard-0",
-        "claimed_at": "2026-12-12T09:53:17.515789+00:00",
-        "lease_expires_at": "2026-12-12T15:53:17.515789+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786184",
+        "requested_at": "2026-12-12T09:53:20.690123+00:00"
       }
     },
     "32048": {
@@ -484029,5 +484035,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:53:17.515818+00:00"
+  "updated_at": "2026-12-12T09:53:20.690146+00:00"
 }
