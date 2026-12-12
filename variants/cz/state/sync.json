@@ -485904,11 +485904,23 @@
       }
     },
     "16554": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33873165",
+          "reason": "Request failed for https://sdilej.cz/33873165/avengers-sjednoceni-s01e-24-cirkus-zlocinu-2013-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:51:43.059915+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33873165",
         "display_name": "Y Syrcas SD CZ Dabing",
         "planned_at": "2026-12-12T10:51:35.054914+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33873165",
+        "requested_at": "2026-12-12T10:51:43.059900+00:00"
       }
     },
     "12582": {
@@ -488262,5 +488274,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:51:35.588016+00:00"
+  "updated_at": "2026-12-12T10:51:43.059920+00:00"
 }
