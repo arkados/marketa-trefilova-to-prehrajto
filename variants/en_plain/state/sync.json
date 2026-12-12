@@ -168627,12 +168627,24 @@
       }
     },
     "27034": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34709788",
+          "reason": "Request failed for https://sdilej.cz/34709788/western-legenden-made-in-hollywood-2009-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:14:19.920058+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34709788",
         "display_name": "Western Legenden - Made in Hollywood (2009) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:14:17.214760+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34709788",
+        "requested_at": "2026-12-12T10:14:19.920039+00:00"
       }
     },
     "32059": {
@@ -169555,5 +169567,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:14:17.214773+00:00"
+  "updated_at": "2026-12-12T10:14:19.920065+00:00"
 }
