@@ -483531,14 +483531,32 @@
         "source_id": "32900140",
         "display_name": "Rozpustilá noc SD CZ Dabing",
         "planned_at": "2026-12-12T10:21:30.694558+00:00"
+      },
+      "claim": {
+        "worker_id": "e8731fa277a74123b193ce0be2fb5010-shard-0",
+        "claimed_at": "2026-12-12T10:21:41.514241+00:00",
+        "lease_expires_at": "2026-12-12T16:21:41.514241+00:00",
+        "run_id": "48947412774"
       }
     },
     "30462": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35072553",
+          "reason": "Request failed for https://sdilej.cz/35072553/indiani-z-vetrova.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:21:41.989015+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35072553",
         "display_name": "Indians from Vetrov 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:21:31.136813+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35072553",
+        "requested_at": "2026-12-12T10:21:41.989001+00:00"
       }
     },
     "4886": {
@@ -486255,5 +486273,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:21:31.136830+00:00"
+  "updated_at": "2026-12-12T10:21:41.989021+00:00"
 }
