@@ -483106,15 +483106,32 @@
       }
     },
     "29499": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34712026",
+          "reason": "Request failed for https://sdilej.cz/34712026/propast-1982-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:17:28.438983+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34712026",
         "display_name": "Propast 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:17:18.745221+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34712026",
+        "requested_at": "2026-12-12T10:17:28.438966+00:00"
       }
     },
     "31108": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "20954315",
+        "display_name": "A Go! Go! Cory Carson Halloween 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:17:28.011936+00:00"
+      }
     },
     "28758": {
       "attempts": []
@@ -485893,5 +485910,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:17:23.906101+00:00"
+  "updated_at": "2026-12-12T10:17:28.438990+00:00"
 }
