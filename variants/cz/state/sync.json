@@ -251121,13 +251121,6 @@
           "source_id": "32945637",
           "target_video_id": "31324684",
           "permanent": false,
-          "attempted_at": "2026-12-11T06:52:54.371008+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32945637",
-          "target_video_id": "31324684",
-          "permanent": false,
           "attempted_at": "2026-12-11T10:59:28.683241+00:00"
         },
         {
@@ -251136,6 +251129,14 @@
           "target_video_id": "31324684",
           "permanent": false,
           "attempted_at": "2026-12-11T15:08:14.897271+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "32945637",
+          "target_video_id": "31324684",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T22:41:22.113592+00:00"
         }
       ],
       "last_plan": {
@@ -251149,12 +251150,6 @@
         "size_bytes": 1805768757,
         "prepared_at": "2026-11-24T06:47:26.311561+00:00",
         "relay_source_id": "32945637"
-      },
-      "claim": {
-        "worker_id": "858c3b7424cb4b8391578fc7283fd733-shard-0",
-        "claimed_at": "2026-12-12T22:39:29.656338+00:00",
-        "lease_expires_at": "2026-12-13T04:39:29.656338+00:00",
-        "run_id": "49027554162"
       }
     },
     "27513": {
@@ -251927,7 +251922,7 @@
       "last_plan": {
         "source_id": "30955755",
         "display_name": "Late Bloomers 1080p CZ Dabing",
-        "planned_at": "2026-12-12T22:39:57.124322+00:00"
+        "planned_at": "2026-12-12T22:41:01.575627+00:00"
       },
       "previous_target_id": "31325492",
       "prepared": {
@@ -251935,6 +251930,12 @@
         "size_bytes": 2232044820,
         "prepared_at": "2026-11-24T07:14:53.934926+00:00",
         "relay_source_id": "30955755"
+      },
+      "claim": {
+        "worker_id": "d4d8008bb7e547fd80af506e71128da9-shard-0",
+        "claimed_at": "2026-12-12T22:41:02.809431+00:00",
+        "lease_expires_at": "2026-12-13T04:41:02.809431+00:00",
+        "run_id": "49027554162"
       }
     },
     "37216": {
@@ -491494,7 +491495,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T22:39:57.620108+00:00"
+        "planned_at": "2026-12-12T22:41:02.112539+00:00"
       }
     },
     "4049": {
@@ -493051,5 +493052,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T22:39:57.620127+00:00"
+  "updated_at": "2026-12-12T22:41:22.113644+00:00"
 }
