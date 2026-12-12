@@ -175095,12 +175095,24 @@
       }
     },
     "14689": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772898",
+          "reason": "Request failed for https://sdilej.cz/34772898/hot-chocolate-holiday-2021-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:33:51.286837+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772898",
         "display_name": "Hot Chocolate Holiday (2021).mp4",
         "planned_at": "2026-12-12T13:33:45.553231+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772898",
+        "requested_at": "2026-12-12T13:33:51.286817+00:00"
       }
     },
     "31264": {
@@ -175123,5 +175135,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:33:45.553247+00:00"
+  "updated_at": "2026-12-12T13:33:51.286845+00:00"
 }
