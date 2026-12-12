@@ -488253,17 +488253,23 @@
       }
     },
     "16056": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32646846",
+          "reason": "Request failed for https://sdilej.cz/32646846/the.recipe.files.web-dl.cz.2023.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:29:31.419178+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32646846",
         "display_name": "The Recipe Files 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:29:24.692093+00:00"
       },
-      "claim": {
-        "worker_id": "c39a92e640a949c2a86c1d3b28f509a0-shard-0",
-        "claimed_at": "2026-12-12T11:29:25.923647+00:00",
-        "lease_expires_at": "2026-12-12T17:29:25.923647+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "32646846",
+        "requested_at": "2026-12-12T11:29:31.419162+00:00"
       }
     },
     "16653": {
@@ -490268,5 +490274,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:29:26.967482+00:00"
+  "updated_at": "2026-12-12T11:29:31.419185+00:00"
 }
