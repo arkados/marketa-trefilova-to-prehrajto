@@ -480349,15 +480349,32 @@
       }
     },
     "24229": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33211476",
+          "reason": "Request failed for https://sdilej.cz/33211476/kruh-1959-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:47:50.044905+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33211476",
         "display_name": "Kruh SD CZ Dabing",
         "planned_at": "2026-12-12T09:47:38.856675+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33211476",
+        "requested_at": "2026-12-12T09:47:50.044885+00:00"
       }
     },
     "16333": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33726991",
+        "display_name": "Bubák 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:47:49.498124+00:00"
+      }
     },
     "6797": {
       "attempts": []
@@ -483553,5 +483570,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:47:39.381893+00:00"
+  "updated_at": "2026-12-12T09:47:50.044912+00:00"
 }
