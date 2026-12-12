@@ -485864,15 +485864,32 @@
       }
     },
     "27574": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14503285",
+          "reason": "Request failed for https://sdilej.cz/14503285/skola-ve-mlejne-2007-cz-pohadka.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:51:28.971023+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14503285",
         "display_name": "Škola ve mlejně SD CZ Dabing",
         "planned_at": "2026-12-12T10:51:18.087495+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "14503285",
+        "requested_at": "2026-12-12T10:51:28.971005+00:00"
       }
     },
     "14527": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35428451",
+        "display_name": "Avis de tempête 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:51:28.442182+00:00"
+      }
     },
     "16554": {
       "attempts": []
@@ -488228,5 +488245,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:51:18.087511+00:00"
+  "updated_at": "2026-12-12T10:51:28.971030+00:00"
 }
