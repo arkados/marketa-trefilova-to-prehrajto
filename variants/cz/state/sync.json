@@ -30623,7 +30623,7 @@
       "last_plan": {
         "source_id": "32448687",
         "display_name": "Erin Brockovich 4K CZ Dabing",
-        "planned_at": "2026-12-11T11:34:10.272157+00:00"
+        "planned_at": "2026-12-12T11:40:18.516413+00:00"
       },
       "previous_target_id": "30714914",
       "prepared": {
@@ -30631,6 +30631,12 @@
         "size_bytes": 5600000000,
         "prepared_at": "2026-11-02T03:14:11.037750+00:00",
         "relay_source_id": "32448687"
+      },
+      "claim": {
+        "worker_id": "106b8cbb74a347ac8d47391070f4f60e-shard-0",
+        "claimed_at": "2026-12-12T11:40:20.954660+00:00",
+        "lease_expires_at": "2026-12-12T17:40:20.954660+00:00",
+        "run_id": "48947412774"
       }
     },
     "880": {
@@ -488693,15 +488699,32 @@
       }
     },
     "37172": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30629024",
+          "reason": "Request failed for https://sdilej.cz/30629024/magnolia.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:40:21.410605+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30629024",
         "display_name": "Magnolia (1972) SD CZ Dabing",
-        "planned_at": "2026-12-12T11:40:10.500531+00:00"
+        "planned_at": "2026-12-12T11:40:19.257760+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30629024",
+        "requested_at": "2026-12-12T11:40:21.410588+00:00"
       }
     },
     "31351": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34713901",
+        "display_name": "Das singende, klingende Bäumchen 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:40:19.701228+00:00"
+      }
     },
     "7228": {
       "attempts": []
@@ -490631,5 +490654,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:40:14.838237+00:00"
+  "updated_at": "2026-12-12T11:40:21.410611+00:00"
 }
