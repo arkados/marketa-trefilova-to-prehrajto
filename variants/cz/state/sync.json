@@ -482089,17 +482089,23 @@
       }
     },
     "31945": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786457",
+          "reason": "Request failed for https://sdilej.cz/34786457/vyhravat-potichu-1986-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:05:31.067056+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786457",
         "display_name": "Vyhrávat potichu SD CZ Dabing",
         "planned_at": "2026-12-12T10:05:24.825086+00:00"
       },
-      "claim": {
-        "worker_id": "cb573071ff7743cf9a8126dc421cb18e-shard-0",
-        "claimed_at": "2026-12-12T10:05:26.334347+00:00",
-        "lease_expires_at": "2026-12-12T16:05:26.334347+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786457",
+        "requested_at": "2026-12-12T10:05:31.067038+00:00"
       }
     },
     "13089": {
@@ -485043,5 +485049,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:05:26.334370+00:00"
+  "updated_at": "2026-12-12T10:05:31.067061+00:00"
 }
