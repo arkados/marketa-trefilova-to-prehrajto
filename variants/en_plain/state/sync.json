@@ -166737,18 +166737,24 @@
       }
     },
     "31348": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34728038",
+          "reason": "Request failed for https://sdilej.cz/34728038/when-love-comes-knocking-2021-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:36:31.009809+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34728038",
         "display_name": "When Love Comes Knocking (2021) CZ Titulky.mp4",
         "planned_at": "2026-12-12T09:36:25.262491+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "1a8c781a74444dc187836666c0621783-shard-0",
-        "claimed_at": "2026-12-12T09:36:29.166738+00:00",
-        "lease_expires_at": "2026-12-12T15:36:29.166738+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34728038",
+        "requested_at": "2026-12-12T09:36:31.009790+00:00"
       }
     },
     "14799": {
@@ -167941,5 +167947,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:36:29.166767+00:00"
+  "updated_at": "2026-12-12T09:36:31.009818+00:00"
 }
