@@ -171798,12 +171798,24 @@
       }
     },
     "33717": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757948",
+          "reason": "Request failed for https://sdilej.cz/34757948/magma-1984-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:10:45.511505+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757948",
         "display_name": "Magma (1984) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:10:42.387448+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757948",
+        "requested_at": "2026-12-12T11:10:45.511485+00:00"
       }
     },
     "27307": {
@@ -172273,5 +172285,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:10:42.387462+00:00"
+  "updated_at": "2026-12-12T11:10:45.511513+00:00"
 }
