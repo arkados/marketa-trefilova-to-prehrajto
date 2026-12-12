@@ -479280,17 +479280,23 @@
       }
     },
     "12765": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30256948",
+          "reason": "Request failed for https://sdilej.cz/30256948/tvar-v-okne-1963-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:35:26.000095+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30256948",
         "display_name": "Tvár v okne SD CZ Dabing",
         "planned_at": "2026-12-12T09:35:16.188050+00:00"
       },
-      "claim": {
-        "worker_id": "824a2a90d95d4f51b55ea934ea1ed52d-shard-0",
-        "claimed_at": "2026-12-12T09:35:22.180537+00:00",
-        "lease_expires_at": "2026-12-12T15:35:22.180537+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30256948",
+        "requested_at": "2026-12-12T09:35:26.000081+00:00"
       }
     },
     "32449": {
@@ -482652,5 +482658,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:35:22.607787+00:00"
+  "updated_at": "2026-12-12T09:35:26.000101+00:00"
 }
