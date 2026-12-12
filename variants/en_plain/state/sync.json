@@ -168690,12 +168690,24 @@
       }
     },
     "16474": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758012",
+          "reason": "Request failed for https://sdilej.cz/34758012/siva-hmla-1980-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:15:39.395901+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758012",
         "display_name": "Sivá hmla (1980) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:15:36.564180+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758012",
+        "requested_at": "2026-12-12T10:15:39.395884+00:00"
       }
     },
     "13899": {
@@ -169609,5 +169621,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:15:36.564202+00:00"
+  "updated_at": "2026-12-12T10:15:39.395908+00:00"
 }
