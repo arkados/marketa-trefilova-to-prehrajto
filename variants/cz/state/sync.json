@@ -482869,15 +482869,32 @@
       }
     },
     "36729": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32294019",
+          "reason": "Request failed for https://sdilej.cz/32294019/poklad-hrabete-chamare-h.265-hevc.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:14:13.074020+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32294019",
         "display_name": "Poklad hraběte Chamaré 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:14:04.706456+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32294019",
+        "requested_at": "2026-12-12T10:14:13.074000+00:00"
       }
     },
     "28817": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29906687",
+        "display_name": "Zastřený hlas 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:14:12.529828+00:00"
+      }
     },
     "24232": {
       "attempts": []
@@ -485695,5 +485712,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:14:04.706473+00:00"
+  "updated_at": "2026-12-12T10:14:13.074027+00:00"
 }
