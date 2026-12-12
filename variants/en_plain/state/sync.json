@@ -169131,12 +169131,24 @@
       }
     },
     "32585": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715501",
+          "reason": "Request failed for https://sdilej.cz/34715501/smrt-na-cerno-1977-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:25:21.883176+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715501",
         "display_name": "Smrt na černo (1977) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:25:17.252868+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34715501",
+        "requested_at": "2026-12-12T10:25:21.883158+00:00"
       }
     },
     "34400": {
@@ -170005,5 +170017,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:25:17.252881+00:00"
+  "updated_at": "2026-12-12T10:25:21.883182+00:00"
 }
