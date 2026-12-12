@@ -487081,17 +487081,23 @@
       }
     },
     "14875": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32476562",
+          "reason": "Request failed for https://sdilej.cz/32476562/cernobyl-hodinu-po-hodine-chernobyl-hour-by-hour-2020-cz-540p-tvrip-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:06:47.578470+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32476562",
         "display_name": "Chernobyl: Hour by Hour SD CZ Dabing",
         "planned_at": "2026-12-12T11:06:38.893214+00:00"
       },
-      "claim": {
-        "worker_id": "13a86d5df48b468cab98111648e1db73-shard-0",
-        "claimed_at": "2026-12-12T11:06:43.788534+00:00",
-        "lease_expires_at": "2026-12-12T17:06:43.788534+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "32476562",
+        "requested_at": "2026-12-12T11:06:47.578453+00:00"
       }
     },
     "37517": {
@@ -489265,5 +489271,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:06:44.221728+00:00"
+  "updated_at": "2026-12-12T11:06:47.578476+00:00"
 }
