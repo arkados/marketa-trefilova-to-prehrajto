@@ -485455,11 +485455,23 @@
       }
     },
     "29088": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34354072",
+          "reason": "Request failed for https://sdilej.cz/34354072/o-popelakovi-r.-1986-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:46:11.133065+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34354072",
         "display_name": "O Popelákovi SD CZ Dabing",
         "planned_at": "2026-12-12T10:46:05.139830+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34354072",
+        "requested_at": "2026-12-12T10:46:11.133047+00:00"
       }
     },
     "15634": {
@@ -485467,7 +485479,7 @@
       "last_plan": {
         "source_id": "34949937",
         "display_name": "Vitaj doma, brate! SD CZ Dabing",
-        "planned_at": "2026-12-12T10:45:56.335228+00:00"
+        "planned_at": "2026-12-12T10:46:10.703304+00:00"
       }
     },
     "9513": {
@@ -487887,5 +487899,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:46:05.139848+00:00"
+  "updated_at": "2026-12-12T10:46:11.133072+00:00"
 }
