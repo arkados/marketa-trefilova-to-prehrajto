@@ -166905,12 +166905,24 @@
       }
     },
     "13398": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34638991",
+          "reason": "Request failed for https://sdilej.cz/34638991/anatomy-of-a-shark-bite-2005-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:38:57.323095+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34638991",
         "display_name": "Anatomy of a Shark Bite (2005) CZ titulky.mp4",
         "planned_at": "2026-12-12T09:38:54.572991+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34638991",
+        "requested_at": "2026-12-12T09:38:57.323076+00:00"
       }
     },
     "33719": {
@@ -168079,5 +168091,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:38:54.573004+00:00"
+  "updated_at": "2026-12-12T09:38:57.323103+00:00"
 }
