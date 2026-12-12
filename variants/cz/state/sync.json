@@ -481349,15 +481349,32 @@
       }
     },
     "12742": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34876224",
+          "reason": "Request failed for https://sdilej.cz/34876224/pani-edisoni-1987-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:57:41.140005+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34876224",
         "display_name": "Páni Edisoni 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:57:33.664954+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34876224",
+        "requested_at": "2026-12-12T09:57:41.139985+00:00"
       }
     },
     "13128": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33399960",
+        "display_name": "Červená ještěrka SD CZ Dabing",
+        "planned_at": "2026-12-12T09:57:40.663302+00:00"
+      }
     },
     "33429": {
       "attempts": []
@@ -484403,5 +484420,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:57:33.664976+00:00"
+  "updated_at": "2026-12-12T09:57:41.140013+00:00"
 }
