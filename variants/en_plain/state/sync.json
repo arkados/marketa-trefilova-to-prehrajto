@@ -166569,18 +166569,24 @@
       }
     },
     "31530": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34771030",
+          "reason": "Request failed for https://sdilej.cz/34771030/pronasledovana-manzelem-neznamy-pribeh-washingtonskeho-odstrelovace-2025-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:32:48.839796+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34771030",
         "display_name": "Pronásledována manželem: Neznámý příběh washingtonského odstřelovače (2025).mp4",
         "planned_at": "2026-12-12T09:32:42.510278+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "263af61c442d4b969c42cc1521d00ae2-shard-0",
-        "claimed_at": "2026-12-12T09:32:46.368358+00:00",
-        "lease_expires_at": "2026-12-12T15:32:46.368358+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34771030",
+        "requested_at": "2026-12-12T09:32:48.839777+00:00"
       }
     },
     "31420": {
@@ -167797,5 +167803,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:32:46.368381+00:00"
+  "updated_at": "2026-12-12T09:32:48.839802+00:00"
 }
