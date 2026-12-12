@@ -172932,12 +172932,24 @@
       }
     },
     "17204": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34641280",
+          "reason": "Request failed for https://sdilej.cz/34641280/archie-2-2018-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:37:59.196341+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34641280",
         "display_name": "Archie 2 (2018) CZ Dabing.mp4",
         "planned_at": "2026-12-12T11:37:54.017086+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34641280",
+        "requested_at": "2026-12-12T11:37:59.196326+00:00"
       }
     },
     "35076": {
@@ -173251,5 +173263,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:37:54.622824+00:00"
+  "updated_at": "2026-12-12T11:37:59.196347+00:00"
 }
