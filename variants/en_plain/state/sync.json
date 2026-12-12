@@ -170811,12 +170811,24 @@
       }
     },
     "33552": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34737723",
+          "reason": "Request failed for https://sdilej.cz/34737723/mohykan-se-vraci-domu-2016-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:51:52.812460+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34737723",
         "display_name": "Mohykán se vrací domů (2016) CZ Titulky.mp4",
         "planned_at": "2026-12-12T10:51:47.219430+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34737723",
+        "requested_at": "2026-12-12T10:51:52.812444+00:00"
       }
     },
     "32045": {
@@ -171427,5 +171439,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:51:47.219445+00:00"
+  "updated_at": "2026-12-12T10:51:52.812465+00:00"
 }
