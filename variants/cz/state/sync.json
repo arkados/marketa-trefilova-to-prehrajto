@@ -155364,7 +155364,7 @@
       "last_plan": {
         "source_id": "29201504",
         "display_name": "Průlom SD CZ Dabing",
-        "planned_at": "2026-12-11T12:10:20.153076+00:00"
+        "planned_at": "2026-12-12T13:29:27.143725+00:00"
       },
       "previous_target_id": "30988227",
       "prepared": {
@@ -155372,6 +155372,12 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-11T07:54:44.217051+00:00",
         "relay_source_id": "29201504"
+      },
+      "claim": {
+        "worker_id": "2528aa76b39448c1af45cc29a89c0094-shard-0",
+        "claimed_at": "2026-12-12T13:29:29.321242+00:00",
+        "lease_expires_at": "2026-12-12T19:29:29.321242+00:00",
+        "run_id": "48972545162"
       }
     },
     "15578": {
@@ -491005,15 +491011,32 @@
       }
     },
     "31651": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35312091",
+          "reason": "Request failed for https://sdilej.cz/35312091/ticha-hrozba-the-replacement-daughter-2024-cz-dabing-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:29:29.784219+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35312091",
         "display_name": "The Replacement Daughter 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:29:16.080699+00:00"
+        "planned_at": "2026-12-12T13:29:27.614998+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35312091",
+        "requested_at": "2026-12-12T13:29:29.784203+00:00"
       }
     },
     "17588": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35169318",
+        "display_name": "Angličtina 1080p CZ Dabing",
+        "planned_at": "2026-12-12T13:29:28.087451+00:00"
+      }
     },
     "12056": {
       "attempts": []
@@ -492607,5 +492630,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:29:22.724882+00:00"
+  "updated_at": "2026-12-12T13:29:29.784225+00:00"
 }
