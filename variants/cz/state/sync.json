@@ -479440,17 +479440,23 @@
       }
     },
     "32405": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26079952",
+          "reason": "Request failed for https://sdilej.cz/26079952/hrobnik-krimi-cesko-2009.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:37:30.758385+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26079952",
         "display_name": "Hrobník 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:37:21.457068+00:00"
       },
-      "claim": {
-        "worker_id": "776f6dc331a54d88a65a4922bc7fcdac-shard-0",
-        "claimed_at": "2026-12-12T09:37:26.545673+00:00",
-        "lease_expires_at": "2026-12-12T15:37:26.545673+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "26079952",
+        "requested_at": "2026-12-12T09:37:30.758370+00:00"
       }
     },
     "32751": {
@@ -482793,5 +482799,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:37:26.545699+00:00"
+  "updated_at": "2026-12-12T09:37:30.758391+00:00"
 }
