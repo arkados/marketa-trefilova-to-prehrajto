@@ -168564,18 +168564,24 @@
       }
     },
     "37153": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758004",
+          "reason": "Request failed for https://sdilej.cz/34758004/the-misanthrope-1980-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:13:33.016376+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758004",
         "display_name": "The Misanthrope (1980) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:13:26.779418+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "bace7febfca84fffbec3ca48ba09aa1c-shard-0",
-        "claimed_at": "2026-12-12T10:13:31.070046+00:00",
-        "lease_expires_at": "2026-12-12T16:13:31.070046+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34758004",
+        "requested_at": "2026-12-12T10:13:33.016360+00:00"
       }
     },
     "25265125": {
@@ -169507,5 +169513,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:13:31.305615+00:00"
+  "updated_at": "2026-12-12T10:13:33.016382+00:00"
 }
