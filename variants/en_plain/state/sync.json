@@ -170370,12 +170370,24 @@
       }
     },
     "33426": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716465",
+          "reason": "Request failed for https://sdilej.cz/34716465/od-vrazdy-jenom-krok-ke-lzi-1983-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:45:33.892285+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716465",
         "display_name": "Od vraždy jenom krok ke lži (1983) CZ.mp4",
         "planned_at": "2026-12-12T10:45:29.584515+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716465",
+        "requested_at": "2026-12-12T10:45:33.892271+00:00"
       }
     },
     "9433": {
@@ -170394,6 +170406,12 @@
         "display_name": "Když v ráji pršelo.AVI",
         "planned_at": "2026-12-12T10:45:29.735949+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "c865a2ec666b48be98e0a772e57d2b90-shard-0",
+        "claimed_at": "2026-12-12T10:45:33.653393+00:00",
+        "lease_expires_at": "2026-12-12T16:45:33.653393+00:00",
+        "run_id": "48947412774"
       }
     },
     "32668": {
@@ -171055,5 +171073,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:45:29.735965+00:00"
+  "updated_at": "2026-12-12T10:45:33.892289+00:00"
 }
