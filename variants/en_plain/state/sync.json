@@ -171294,12 +171294,24 @@
       }
     },
     "29868": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34762053",
+          "reason": "Request failed for https://sdilej.cz/34762053/the-cornered-mouse-dreams-of-cheese-2020-sk-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:00:08.060234+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34762053",
         "display_name": "The Cornered Mouse Dreams of Cheese (2020) SK Titulky.mp4",
         "planned_at": "2026-12-12T11:00:05.293093+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34762053",
+        "requested_at": "2026-12-12T11:00:08.060214+00:00"
       }
     },
     "17270": {
@@ -171841,5 +171853,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:00:05.293110+00:00"
+  "updated_at": "2026-12-12T11:00:08.060242+00:00"
 }
