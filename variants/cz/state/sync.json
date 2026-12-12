@@ -481449,11 +481449,23 @@
       }
     },
     "13315": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34673665",
+          "reason": "Request failed for https://sdilej.cz/34673665/pozdni-laska-1935-pro-pametniky-drama-romanticky-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:59:01.194566+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34673665",
         "display_name": "Pozdní láska (1935) 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:58:53.758051+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34673665",
+        "requested_at": "2026-12-12T09:59:01.194547+00:00"
       }
     },
     "10885": {
@@ -484488,5 +484500,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:58:54.314716+00:00"
+  "updated_at": "2026-12-12T09:59:01.194574+00:00"
 }
