@@ -487787,15 +487787,32 @@
       }
     },
     "9535": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "19985570",
+          "reason": "Request failed for https://sdilej.cz/19985570/poslouchej-2019-cz-thriller-1920x1080p-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:16:49.848724+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "19985570",
         "display_name": "Poslouchej 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:16:43.996042+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "19985570",
+        "requested_at": "2026-12-12T11:16:49.848705+00:00"
       }
     },
     "14816": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34687226",
+        "display_name": "Ententýny 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:16:49.400245+00:00"
+      }
     },
     "30164": {
       "attempts": []
@@ -489860,5 +489877,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:16:43.996058+00:00"
+  "updated_at": "2026-12-12T11:16:49.848731+00:00"
 }
