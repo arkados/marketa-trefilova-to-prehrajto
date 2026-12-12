@@ -479666,15 +479666,32 @@
       }
     },
     "36780": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34783776",
+          "reason": "Request failed for https://sdilej.cz/34783776/o-zle-a-dobre-vode-1998-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:40:17.440115+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34783776",
         "display_name": "O zlé a dobré vodě 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:40:03.625415+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34783776",
+        "requested_at": "2026-12-12T09:40:17.440096+00:00"
       }
     },
     "17562": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32084713",
+        "display_name": "Tri gaštanové kone SD CZ Dabing",
+        "planned_at": "2026-12-12T09:40:16.887970+00:00"
+      }
     },
     "12769": {
       "attempts": []
@@ -482975,5 +482992,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:40:03.625431+00:00"
+  "updated_at": "2026-12-12T09:40:17.440120+00:00"
 }
