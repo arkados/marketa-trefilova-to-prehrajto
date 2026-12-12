@@ -487407,15 +487407,32 @@
       }
     },
     "17205": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "16146986",
+          "reason": "Request failed for https://sdilej.cz/16146986/snezi-2019-cz-dabing-webrip-1080p..mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:10:17.950460+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "16146986",
         "display_name": "Sněží! 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:10:07.667215+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "16146986",
+        "requested_at": "2026-12-12T11:10:17.950443+00:00"
       }
     },
     "14466": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32108136",
+        "display_name": "Můžem i s mužem 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:10:17.408031+00:00"
+      }
     },
     "17509": {
       "attempts": []
@@ -489537,5 +489554,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:10:08.216739+00:00"
+  "updated_at": "2026-12-12T11:10:17.950467+00:00"
 }
