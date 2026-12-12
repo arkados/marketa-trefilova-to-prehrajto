@@ -163587,12 +163587,24 @@
       }
     },
     "40855931": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35066992",
+          "reason": "Request failed for https://sdilej.cz/35066992/vzorny-kinematograf-haska-jaroslava.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:59.961833+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35066992",
         "display_name": "Vzorný kinematograf Haška Jaroslava.mp4",
         "planned_at": "2026-12-12T09:23:55.650674+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "35066992",
+        "requested_at": "2026-12-12T09:23:59.961816+00:00"
       }
     },
     "36979": {
@@ -163791,6 +163803,12 @@
         "display_name": "Žralok v hlavě.avi",
         "planned_at": "2026-12-12T09:23:55.793840+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "2ca251777109479792b2956aaf2b66ad-shard-0",
+        "claimed_at": "2026-12-12T09:23:59.763494+00:00",
+        "lease_expires_at": "2026-12-12T15:23:59.763494+00:00",
+        "run_id": "48947412774"
       }
     },
     "31000571": {
@@ -167407,5 +167425,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:55.793858+00:00"
+  "updated_at": "2026-12-12T09:23:59.961838+00:00"
 }
