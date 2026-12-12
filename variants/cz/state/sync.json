@@ -483146,17 +483146,23 @@
       }
     },
     "28758": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34903769",
+          "reason": "Request failed for https://sdilej.cz/34903769/roznese-te-na-kopytech-2013-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:17:48.519874+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34903769",
         "display_name": "Roznese tě na kopytech 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:17:39.809106+00:00"
       },
-      "claim": {
-        "worker_id": "65987e3ffc974c7bab6913b71b34e9eb-shard-0",
-        "claimed_at": "2026-12-12T10:17:44.601778+00:00",
-        "lease_expires_at": "2026-12-12T16:17:44.601778+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34903769",
+        "requested_at": "2026-12-12T10:17:48.519860+00:00"
       }
     },
     "30568": {
@@ -485933,5 +485939,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:17:45.057850+00:00"
+  "updated_at": "2026-12-12T10:17:48.519880+00:00"
 }
