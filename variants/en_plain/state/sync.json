@@ -173289,16 +173289,34 @@
       }
     },
     "17634": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758049",
+          "reason": "Request failed for https://sdilej.cz/34758049/klebetnice-1978-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:48:55.180413+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758049",
         "display_name": "Klebetnice (1978) SK Dabing.mp4",
-        "planned_at": "2026-12-12T11:48:39.154891+00:00",
+        "planned_at": "2026-12-12T11:48:54.256420+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758049",
+        "requested_at": "2026-12-12T11:48:55.180397+00:00"
       }
     },
     "20720": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34699093",
+        "display_name": "Lásce v patách (2016) CZ Dabing.mp4",
+        "planned_at": "2026-12-12T11:48:54.426322+00:00",
+        "preserve_source_name": true
+      }
     },
     "11854": {
       "attempts": []
@@ -173551,5 +173569,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:48:39.154906+00:00"
+  "updated_at": "2026-12-12T11:48:55.180418+00:00"
 }
