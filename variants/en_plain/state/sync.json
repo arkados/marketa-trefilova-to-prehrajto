@@ -173268,18 +173268,24 @@
       }
     },
     "27867": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34710403",
+          "reason": "Request failed for https://sdilej.cz/34710403/tajemna-nahravka-2011-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:48:18.519187+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34710403",
         "display_name": "Tajemná nahrávka (2011) CZ.mp4",
         "planned_at": "2026-12-12T11:48:13.963257+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "8ebb26cc6bd84e1a8d508a60bba1349f-shard-0",
-        "claimed_at": "2026-12-12T11:48:14.767222+00:00",
-        "lease_expires_at": "2026-12-12T17:48:14.767222+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34710403",
+        "requested_at": "2026-12-12T11:48:18.519168+00:00"
       }
     },
     "17634": {
@@ -173545,5 +173551,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:48:14.767244+00:00"
+  "updated_at": "2026-12-12T11:48:18.519206+00:00"
 }
