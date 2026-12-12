@@ -485678,17 +485678,23 @@
       }
     },
     "37235": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786842",
+          "reason": "Request failed for https://sdilej.cz/34786842/policajt-umi-karate-1983-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:49:10.948073+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786842",
         "display_name": "Karate Cop 2 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:49:01.695519+00:00"
       },
-      "claim": {
-        "worker_id": "a79943626a5647d1990ffbf2e670ca02-shard-0",
-        "claimed_at": "2026-12-12T10:49:06.742806+00:00",
-        "lease_expires_at": "2026-12-12T16:49:06.742806+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786842",
+        "requested_at": "2026-12-12T10:49:10.948058+00:00"
       }
     },
     "32664": {
@@ -488080,5 +488086,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:49:06.742831+00:00"
+  "updated_at": "2026-12-12T10:49:10.948079+00:00"
 }
