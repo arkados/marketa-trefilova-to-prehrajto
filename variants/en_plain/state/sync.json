@@ -167094,18 +167094,24 @@
       }
     },
     "25338": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786051",
+          "reason": "Request failed for https://sdilej.cz/34786051/radostny-zivot-posmrtny-1990-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:43:23.413500+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786051",
         "display_name": "Radostný život posmrtný (1990).mp4",
         "planned_at": "2026-12-12T09:43:17.395928+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "a632ad2c159e41dfb39d237934480f05-shard-0",
-        "claimed_at": "2026-12-12T09:43:21.420537+00:00",
-        "lease_expires_at": "2026-12-12T15:43:21.420537+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786051",
+        "requested_at": "2026-12-12T09:43:23.413483+00:00"
       }
     },
     "37196": {
@@ -168247,5 +168253,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:43:21.658161+00:00"
+  "updated_at": "2026-12-12T09:43:23.413506+00:00"
 }
