@@ -173751,12 +173751,24 @@
       }
     },
     "31757": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787823",
+          "reason": "Request failed for https://sdilej.cz/34787823/z-pohadky-do-pohadky-1973-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:03:58.179630+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787823",
         "display_name": "Z pohádky do pohádky (1973).mp4",
-        "planned_at": "2026-12-12T12:03:48.000967+00:00",
+        "planned_at": "2026-12-12T12:03:56.622597+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787823",
+        "requested_at": "2026-12-12T12:03:58.179611+00:00"
       }
     },
     "26181": {
@@ -173764,7 +173776,7 @@
       "last_plan": {
         "source_id": "34781170",
         "display_name": "Strojvůdce (2008).mp4",
-        "planned_at": "2026-12-12T12:03:48.186102+00:00",
+        "planned_at": "2026-12-12T12:03:56.798862+00:00",
         "preserve_source_name": true
       }
     },
@@ -173971,5 +173983,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:03:48.186119+00:00"
+  "updated_at": "2026-12-12T12:03:58.179637+00:00"
 }
