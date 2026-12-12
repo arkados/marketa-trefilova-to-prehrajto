@@ -481169,17 +481169,23 @@
       }
     },
     "13238": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27871297",
+          "reason": "Request failed for https://sdilej.cz/27871297/muz-ktery-vychazel-z-hrobu.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:56:08.591057+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27871297",
         "display_name": "Muž, který vycházel z hrobu 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:56:01.412798+00:00"
       },
-      "claim": {
-        "worker_id": "ac31896a14524e219233a288d8c3d506-shard-0",
-        "claimed_at": "2026-12-12T09:56:03.285861+00:00",
-        "lease_expires_at": "2026-12-12T15:56:03.285861+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "27871297",
+        "requested_at": "2026-12-12T09:56:08.591041+00:00"
       }
     },
     "28993": {
@@ -484256,5 +484262,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:56:03.826741+00:00"
+  "updated_at": "2026-12-12T09:56:08.591063+00:00"
 }
