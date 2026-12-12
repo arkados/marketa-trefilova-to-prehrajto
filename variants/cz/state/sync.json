@@ -481409,15 +481409,32 @@
       }
     },
     "13015": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29473258",
+          "reason": "Request failed for https://sdilej.cz/29473258/smrt-chodi-po-horach-1979-novinka-cz-dabing-full-hd-1080p-pucci-film.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:58:27.320764+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29473258",
         "display_name": "Smrť chodí po horách 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:58:20.134009+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29473258",
+        "requested_at": "2026-12-12T09:58:27.320744+00:00"
       }
     },
     "10880": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30619946",
+        "display_name": "Každý mladý muž SD CZ Dabing",
+        "planned_at": "2026-12-12T09:58:26.861014+00:00"
+      }
     },
     "13315": {
       "attempts": []
@@ -484454,5 +484471,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:58:20.628874+00:00"
+  "updated_at": "2026-12-12T09:58:27.320771+00:00"
 }
