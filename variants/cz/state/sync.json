@@ -484229,17 +484229,23 @@
       }
     },
     "31267": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30168361",
+          "reason": "Request failed for https://sdilej.cz/30168361/tam-za-lesem-r.1962-1440x1080-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:30:19.241942+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30168361",
         "display_name": "Tam za lesem 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:30:03.170270+00:00"
       },
-      "claim": {
-        "worker_id": "eb61c56b0a5c40e4b66d0e6069a39e89-shard-0",
-        "claimed_at": "2026-12-12T10:30:15.003984+00:00",
-        "lease_expires_at": "2026-12-12T16:30:15.003984+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30168361",
+        "requested_at": "2026-12-12T10:30:19.241917+00:00"
       }
     },
     "30318": {
@@ -486868,5 +486874,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:30:15.445251+00:00"
+  "updated_at": "2026-12-12T10:30:19.241949+00:00"
 }
