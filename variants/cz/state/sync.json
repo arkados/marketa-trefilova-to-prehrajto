@@ -123430,7 +123430,7 @@
       "last_plan": {
         "source_id": "29985485",
         "display_name": "Spravedlnost pro Selvina 1080p CZ Dabing",
-        "planned_at": "2026-12-12T20:58:15.862407+00:00"
+        "planned_at": "2026-12-12T20:58:48.935692+00:00"
       },
       "previous_target_id": "30983701",
       "prepared": {
@@ -123438,6 +123438,12 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-11-10T14:37:01.008970+00:00",
         "relay_source_id": "29985485"
+      },
+      "claim": {
+        "worker_id": "2a9482572d3245b9a34ad991385b5a91-shard-0",
+        "claimed_at": "2026-12-12T20:58:50.298632+00:00",
+        "lease_expires_at": "2026-12-13T02:58:50.298632+00:00",
+        "run_id": "49002183535"
       }
     },
     "27191": {
@@ -142634,13 +142640,6 @@
           "source_id": "34557524",
           "target_video_id": "30986665",
           "permanent": false,
-          "attempted_at": "2026-12-11T06:36:28.551645+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34557524",
-          "target_video_id": "30986665",
-          "permanent": false,
           "attempted_at": "2026-12-11T10:42:58.961452+00:00"
         },
         {
@@ -142649,6 +142648,14 @@
           "target_video_id": "30986665",
           "permanent": false,
           "attempted_at": "2026-12-11T14:28:50.761188+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34557524",
+          "target_video_id": "30986665",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T21:00:04.749435+00:00"
         }
       ],
       "last_plan": {
@@ -142662,12 +142669,6 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-11-11T01:26:18.648340+00:00",
         "relay_source_id": "34557524"
-      },
-      "claim": {
-        "worker_id": "efcc81923e514f4ba134c61499bc76cf-shard-0",
-        "claimed_at": "2026-12-12T20:58:12.062700+00:00",
-        "lease_expires_at": "2026-12-13T02:58:12.062700+00:00",
-        "run_id": "49002183535"
       }
     },
     "2905": {
@@ -491463,7 +491464,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T20:58:16.367431+00:00"
+        "planned_at": "2026-12-12T20:58:49.513417+00:00"
       }
     },
     "4049": {
@@ -493020,5 +493021,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:58:42.623039+00:00"
+  "updated_at": "2026-12-12T21:00:04.749453+00:00"
 }
