@@ -167955,12 +167955,24 @@
       }
     },
     "16775": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695240",
+          "reason": "Request failed for https://sdilej.cz/34695240/leto-na-lanzarote-2016-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:02:17.934377+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695240",
         "display_name": "Léto na Lanzarote (2016) CZ.mp4",
         "planned_at": "2026-12-12T10:02:08.014798+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34695240",
+        "requested_at": "2026-12-12T10:02:17.934359+00:00"
       }
     },
     "31282": {
@@ -168985,5 +168997,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:02:08.160263+00:00"
+  "updated_at": "2026-12-12T10:02:17.934382+00:00"
 }
