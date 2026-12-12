@@ -167031,12 +167031,24 @@
       }
     },
     "31532": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34733047",
+          "reason": "Request failed for https://sdilej.cz/34733047/lego-jurassic-world-double-trouble-2020-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:41:55.827351+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34733047",
         "display_name": "Lego Jurassic World: Double Trouble (2020) CZ Titulky.mp4",
         "planned_at": "2026-12-12T09:41:50.797641+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34733047",
+        "requested_at": "2026-12-12T09:41:55.827334+00:00"
       }
     },
     "17070": {
@@ -168193,5 +168205,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:41:50.938266+00:00"
+  "updated_at": "2026-12-12T09:41:55.827357+00:00"
 }
