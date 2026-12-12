@@ -172638,7 +172638,13 @@
       }
     },
     "15979": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34639154",
+        "display_name": "Miesto pre dvoch osamelých cyklistov (1983) CZ.mp4",
+        "planned_at": "2026-12-12T11:25:29.930080+00:00",
+        "preserve_source_name": true
+      }
     },
     "33979": {
       "attempts": []
@@ -172647,12 +172653,24 @@
       "attempts": []
     },
     "11423920": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35615853",
+          "reason": "Request failed for https://sdilej.cz/35615853/bez-tize-2026-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:25:30.900318+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35615853",
         "display_name": "Bez tíže – 2026 cz.mp4",
-        "planned_at": "2026-12-12T11:25:19.281876+00:00",
+        "planned_at": "2026-12-12T11:25:29.776063+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "35615853",
+        "requested_at": "2026-12-12T11:25:30.900303+00:00"
       }
     },
     "15425": {
@@ -172993,5 +173011,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:25:20.106273+00:00"
+  "updated_at": "2026-12-12T11:25:30.900323+00:00"
 }
