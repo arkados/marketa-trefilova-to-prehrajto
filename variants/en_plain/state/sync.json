@@ -172645,7 +172645,13 @@
         "target_video_id": "32026331",
         "size_bytes": 416260237,
         "prepared_at": "2026-12-12T19:05:42.430854+00:00",
-        "relay_source_id": "34782598"
+        "relay_source_id": "34782598",
+        "transfer_receipt": {
+          "target_video_id": "32026331",
+          "size_bytes": 416260237,
+          "source_bytes_read": 416260237,
+          "http_status": 201
+        }
       }
     },
     "12913": {
@@ -172668,12 +172674,18 @@
       "last_plan": {
         "source_id": "34789294",
         "display_name": "Loupežník (1931).mp4",
-        "planned_at": "2026-12-12T19:05:56.204011+00:00",
+        "planned_at": "2026-12-12T19:06:04.008031+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
         "source_id": "34789294",
         "requested_at": "2026-12-12T14:29:05.330006+00:00"
+      },
+      "claim": {
+        "worker_id": "49c627ba34b64a3db60f97d3e3e76ee3-shard-0",
+        "claimed_at": "2026-12-12T19:06:04.221980+00:00",
+        "lease_expires_at": "2026-12-13T01:06:04.221980+00:00",
+        "run_id": "49002183535"
       }
     },
     "33159": {
@@ -180900,5 +180912,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:05:56.204027+00:00"
+  "updated_at": "2026-12-12T19:06:04.537691+00:00"
 }
