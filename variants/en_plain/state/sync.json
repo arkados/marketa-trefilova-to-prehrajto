@@ -173751,18 +173751,36 @@
       }
     },
     "31757": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34787823",
+        "display_name": "Z pohádky do pohádky (1973).mp4",
+        "planned_at": "2026-12-12T12:03:28.188285+00:00",
+        "preserve_source_name": true
+      }
     },
     "26181": {
       "attempts": []
     },
     "54151852": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29236931",
+          "reason": "Request failed for https://sdilej.cz/29236931/slepicka-rjaba-kurocka-rjaba-1994-dab.cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:03:29.086305+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29236931",
         "display_name": "Slepička Rjaba, Kuročka Rjaba_1994_dab.CZ.mp4",
-        "planned_at": "2026-12-12T12:03:15.471178+00:00",
+        "planned_at": "2026-12-12T12:03:28.021730+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "29236931",
+        "requested_at": "2026-12-12T12:03:29.086288+00:00"
       }
     },
     "32674": {
@@ -173947,5 +173965,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:03:15.471203+00:00"
+  "updated_at": "2026-12-12T12:03:29.086311+00:00"
 }
