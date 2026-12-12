@@ -479340,17 +479340,23 @@
       }
     },
     "3733": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31837367",
+          "reason": "Request failed for https://sdilej.cz/31837367/vybuch-bude-v-pet-1984-4k-h265-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:36:06.147508+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31837367",
         "display_name": "Výbuch bude v pět 4K CZ Dabing",
         "planned_at": "2026-12-12T09:35:52.474308+00:00"
       },
-      "claim": {
-        "worker_id": "2275a5c11d6547f291a6c6bfec1401c4-shard-0",
-        "claimed_at": "2026-12-12T09:36:02.671464+00:00",
-        "lease_expires_at": "2026-12-12T15:36:02.671464+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "31837367",
+        "requested_at": "2026-12-12T09:36:06.147492+00:00"
       }
     },
     "31990": {
@@ -482703,5 +482709,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:36:02.671489+00:00"
+  "updated_at": "2026-12-12T09:36:06.147519+00:00"
 }
