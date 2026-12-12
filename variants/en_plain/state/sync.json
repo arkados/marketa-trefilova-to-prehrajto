@@ -173499,12 +173499,24 @@
       }
     },
     "13568": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34641368",
+          "reason": "Request failed for https://sdilej.cz/34641368/the-way-back-home-2006-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:55:58.212793+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34641368",
         "display_name": "The Way Back Home (2006) CZ Dabing.mp4",
         "planned_at": "2026-12-12T11:55:53.022585+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34641368",
+        "requested_at": "2026-12-12T11:55:58.212776+00:00"
       }
     },
     "30912": {
@@ -173737,5 +173749,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:55:53.630184+00:00"
+  "updated_at": "2026-12-12T11:55:58.212798+00:00"
 }
