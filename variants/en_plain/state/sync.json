@@ -167535,18 +167535,24 @@
       }
     },
     "32667": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788638",
+          "reason": "Request failed for https://sdilej.cz/34788638/pochodne-1961-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:54:16.151117+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788638",
         "display_name": "Pochodně (1961).mp4",
         "planned_at": "2026-12-12T09:54:09.760971+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "aea881ad3f9540a19b28f19fd8809288-shard-0",
-        "claimed_at": "2026-12-12T09:54:13.601997+00:00",
-        "lease_expires_at": "2026-12-12T15:54:13.601997+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34788638",
+        "requested_at": "2026-12-12T09:54:16.151097+00:00"
       }
     },
     "32588": {
@@ -168625,5 +168631,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:54:13.602024+00:00"
+  "updated_at": "2026-12-12T09:54:16.151125+00:00"
 }
