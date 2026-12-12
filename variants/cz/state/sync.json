@@ -479686,15 +479686,32 @@
       }
     },
     "17562": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32084713",
+          "reason": "Request failed for https://sdilej.cz/32084713/tri-gastanove-kone-film.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:40:24.572751+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32084713",
         "display_name": "Tri gaštanové kone SD CZ Dabing",
         "planned_at": "2026-12-12T09:40:16.887970+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32084713",
+        "requested_at": "2026-12-12T09:40:24.572733+00:00"
       }
     },
     "12769": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34676308",
+        "display_name": "Ďábel ví hodně 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:40:24.007693+00:00"
+      }
     },
     "29403": {
       "attempts": []
@@ -482992,5 +483009,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:40:17.440120+00:00"
+  "updated_at": "2026-12-12T09:40:24.572758+00:00"
 }
