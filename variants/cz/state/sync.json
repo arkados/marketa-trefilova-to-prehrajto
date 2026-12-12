@@ -480803,17 +480803,23 @@
       }
     },
     "22421": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30246671",
+          "reason": "Request failed for https://sdilej.cz/30246671/nechci-nic-slyset-1978-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:52:15.813002+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30246671",
         "display_name": "Nechci nic slyšet SD CZ Dabing",
         "planned_at": "2026-12-12T09:52:08.028483+00:00"
       },
-      "claim": {
-        "worker_id": "3d8e522b6d1d499c96fd89d53a77b930-shard-0",
-        "claimed_at": "2026-12-12T09:52:12.399302+00:00",
-        "lease_expires_at": "2026-12-12T15:52:12.399302+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30246671",
+        "requested_at": "2026-12-12T09:52:15.812987+00:00"
       }
     },
     "24573": {
@@ -483944,5 +483950,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:52:12.399326+00:00"
+  "updated_at": "2026-12-12T09:52:15.813009+00:00"
 }
