@@ -486607,11 +486607,23 @@
       }
     },
     "16982": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "11716762",
+          "reason": "Request failed for https://sdilej.cz/11716762/vrazdy-podle-solveig-02-nema-svedkyne-2016-dvb-t-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:00:45.596425+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11716762",
         "display_name": "Der Island-Krimi: Tod der Elfenfrau SD CZ Dabing",
         "planned_at": "2026-12-12T11:00:36.356863+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "11716762",
+        "requested_at": "2026-12-12T11:00:45.596407+00:00"
       }
     },
     "31213": {
@@ -488857,5 +488869,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:00:36.356879+00:00"
+  "updated_at": "2026-12-12T11:00:45.596432+00:00"
 }
