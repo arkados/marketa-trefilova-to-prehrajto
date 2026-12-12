@@ -480509,15 +480509,32 @@
       }
     },
     "37540": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28307613",
+          "reason": "Request failed for https://sdilej.cz/28307613/yellowstonsky-supervulkan.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:49:24.828755+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28307613",
         "display_name": "Yellowstone Supervolcano: American Doomsday 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:49:15.788603+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28307613",
+        "requested_at": "2026-12-12T09:49:24.828736+00:00"
       }
     },
     "12665": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "24586851",
+        "display_name": "Neviděli jste Bobíka? SD CZ Dabing",
+        "planned_at": "2026-12-12T09:49:24.392714+00:00"
+      }
     },
     "24130": {
       "attempts": []
@@ -483689,5 +483706,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:49:16.322912+00:00"
+  "updated_at": "2026-12-12T09:49:24.828763+00:00"
 }
