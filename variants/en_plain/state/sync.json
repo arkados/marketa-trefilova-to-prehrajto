@@ -173625,12 +173625,24 @@
       }
     },
     "7923": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34667664",
+          "reason": "Request failed for https://sdilej.cz/34667664/pozehnana-2022-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:00:23.154702+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34667664",
         "display_name": "Požehnaná (2022) CZ Dabing.mp4",
         "planned_at": "2026-12-12T12:00:18.595516+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34667664",
+        "requested_at": "2026-12-12T12:00:23.154682+00:00"
       }
     },
     "17271": {
@@ -173857,5 +173869,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:00:18.595532+00:00"
+  "updated_at": "2026-12-12T12:00:23.154709+00:00"
 }
