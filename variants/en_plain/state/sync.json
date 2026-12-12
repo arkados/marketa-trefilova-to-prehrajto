@@ -175158,18 +175158,24 @@
       }
     },
     "31059": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34904005",
+          "reason": "Request failed for https://sdilej.cz/34904005/naruto--the-cross-roads-2009-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:35:38.480500+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34904005",
         "display_name": "NARUTO -ナルト- THE CROSS ROADS (2009).mp4",
         "planned_at": "2026-12-12T13:35:27.202021+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "1c98171663a84f8f81e30cb6faafdcb5-shard-0",
-        "claimed_at": "2026-12-12T13:35:27.504133+00:00",
-        "lease_expires_at": "2026-12-12T19:35:27.504133+00:00",
-        "run_id": "48972545162"
+      "source_repair_requested": {
+        "source_id": "34904005",
+        "requested_at": "2026-12-12T13:35:38.480479+00:00"
       }
     },
     "29413": {
@@ -175183,5 +175189,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:35:27.504156+00:00"
+  "updated_at": "2026-12-12T13:35:38.480509+00:00"
 }
