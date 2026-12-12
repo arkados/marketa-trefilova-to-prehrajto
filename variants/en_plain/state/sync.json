@@ -167556,18 +167556,24 @@
       }
     },
     "32588": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34634118",
+          "reason": "Request failed for https://sdilej.cz/34634118/272-hele-on-leti.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:54:28.920637+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34634118",
         "display_name": "272 Hele on leti.avi",
         "planned_at": "2026-12-12T09:54:19.639571+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "e9f83808a791427cab34015aef754bab-shard-0",
-        "claimed_at": "2026-12-12T09:54:24.388700+00:00",
-        "lease_expires_at": "2026-12-12T15:54:24.388700+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34634118",
+        "requested_at": "2026-12-12T09:54:28.920619+00:00"
       }
     },
     "32835": {
@@ -168649,5 +168655,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:54:24.388727+00:00"
+  "updated_at": "2026-12-12T09:54:28.920644+00:00"
 }
