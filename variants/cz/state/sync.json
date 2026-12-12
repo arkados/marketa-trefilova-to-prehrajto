@@ -487721,11 +487721,23 @@
       }
     },
     "16158": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694585",
+          "reason": "Request failed for https://sdilej.cz/34694585/prodana-princezna-2023-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:15:57.801913+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694585",
         "display_name": "Die verkaufte Prinzessin 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:15:51.508403+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34694585",
+        "requested_at": "2026-12-12T11:15:57.801896+00:00"
       }
     },
     "16153": {
@@ -487734,6 +487746,12 @@
         "source_id": "34694582",
         "display_name": "Posel 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:15:51.935766+00:00"
+      },
+      "claim": {
+        "worker_id": "00e29bf258f047a5a5d25a14db40e0ed-shard-0",
+        "claimed_at": "2026-12-12T11:15:57.328530+00:00",
+        "lease_expires_at": "2026-12-12T17:15:57.328530+00:00",
+        "run_id": "48947412774"
       }
     },
     "4195": {
@@ -489808,5 +489826,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:15:51.935783+00:00"
+  "updated_at": "2026-12-12T11:15:57.801919+00:00"
 }
