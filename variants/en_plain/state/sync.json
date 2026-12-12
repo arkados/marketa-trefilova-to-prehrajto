@@ -168396,18 +168396,24 @@
       }
     },
     "32282": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715085",
+          "reason": "Request failed for https://sdilej.cz/34715085/prazsky-flamendr-1942-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:09:35.801667+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715085",
         "display_name": "Pražský flamendr (1942) CZ.mp4",
         "planned_at": "2026-12-12T10:09:29.775047+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "7bf01d94c7884d69bba2d074de6169c6-shard-0",
-        "claimed_at": "2026-12-12T10:09:33.991821+00:00",
-        "lease_expires_at": "2026-12-12T16:09:33.991821+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34715085",
+        "requested_at": "2026-12-12T10:09:35.801648+00:00"
       }
     },
     "22580": {
@@ -169363,5 +169369,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:09:33.991846+00:00"
+  "updated_at": "2026-12-12T10:09:35.801675+00:00"
 }
