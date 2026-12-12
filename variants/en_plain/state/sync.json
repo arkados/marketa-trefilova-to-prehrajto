@@ -166359,16 +166359,34 @@
       }
     },
     "31172": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713774",
+          "reason": "Request failed for https://sdilej.cz/34713774/minuta-ticha-1968-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:29:12.624479+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713774",
         "display_name": "Minuta ticha (1968) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T09:29:01.794560+00:00",
+        "planned_at": "2026-12-12T09:29:11.530492+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34713774",
+        "requested_at": "2026-12-12T09:29:12.624462+00:00"
       }
     },
     "16568": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34638804",
+        "display_name": "Die Toten vom Bodensee – Schicksalsrad (2026) CZ Dabing.mp4",
+        "planned_at": "2026-12-12T09:29:11.798459+00:00",
+        "preserve_source_name": true
+      }
     },
     "27694": {
       "attempts": []
@@ -167629,5 +167647,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:29:07.575503+00:00"
+  "updated_at": "2026-12-12T09:29:12.624485+00:00"
 }
