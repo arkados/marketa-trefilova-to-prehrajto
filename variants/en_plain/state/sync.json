@@ -172176,12 +172176,24 @@
       }
     },
     "15419": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757858",
+          "reason": "Request failed for https://sdilej.cz/34757858/doloroso-1994-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:15:09.647828+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757858",
         "display_name": "Doloroso (1994) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:15:05.204177+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757858",
+        "requested_at": "2026-12-12T11:15:09.647810+00:00"
       }
     },
     "31303": {
@@ -172191,6 +172203,12 @@
         "display_name": "Vražda Grace Millane: Speciál o falešnosti (2022) CZ Dabing.mp4",
         "planned_at": "2026-12-12T11:15:05.350826+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "1cfbe631656f4391b71ce0ab50f71acc-shard-0",
+        "claimed_at": "2026-12-12T11:15:09.410782+00:00",
+        "lease_expires_at": "2026-12-12T17:15:09.410782+00:00",
+        "run_id": "48947412774"
       }
     },
     "37200": {
@@ -172603,5 +172621,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:15:05.350843+00:00"
+  "updated_at": "2026-12-12T11:15:09.647833+00:00"
 }
