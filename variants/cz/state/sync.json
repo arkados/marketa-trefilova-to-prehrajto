@@ -479506,11 +479506,23 @@
       }
     },
     "30715": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30252650",
+          "reason": "Request failed for https://sdilej.cz/30252650/sofie-a-ukradeny-poklad-2008-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:38:03.493109+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30252650",
         "display_name": "Sofie a ukradený poklad SD CZ Dabing",
         "planned_at": "2026-12-12T09:37:57.139064+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30252650",
+        "requested_at": "2026-12-12T09:38:03.493090+00:00"
       }
     },
     "28921": {
@@ -482839,5 +482851,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:37:57.139081+00:00"
+  "updated_at": "2026-12-12T09:38:03.493116+00:00"
 }
