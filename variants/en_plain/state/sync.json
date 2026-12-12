@@ -161764,12 +161764,24 @@
       }
     },
     "89104437": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30016051",
+          "reason": "Request failed for https://sdilej.cz/30016051/gandahar.1987.bluray.remux.1080p.bluray.x264.aac5.1-yts.mx-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:23.225619+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30016051",
         "display_name": "Gandahar.1987.BLURAY.REMUX.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
         "planned_at": "2026-12-12T09:23:18.556637+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "30016051",
+        "requested_at": "2026-12-12T09:23:23.225603+00:00"
       }
     },
     "31283": {
@@ -163998,6 +164010,12 @@
         "display_name": "SKT_Zpívající stromeček _ Das singende, klingende Bäumchen (1957)(CZ)_720p.mp4",
         "planned_at": "2026-12-12T09:23:18.695563+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "89da0c1eca294765bdc9cba5b3d43869-shard-0",
+        "claimed_at": "2026-12-12T09:23:22.984573+00:00",
+        "lease_expires_at": "2026-12-12T15:23:22.984573+00:00",
+        "run_id": "48947412774"
       }
     },
     "49210206": {
@@ -167299,5 +167317,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:18.695580+00:00"
+  "updated_at": "2026-12-12T09:23:23.225624+00:00"
 }
