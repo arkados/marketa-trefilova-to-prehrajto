@@ -485269,11 +485269,23 @@
       }
     },
     "33967": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30140476",
+          "reason": "Request failed for https://sdilej.cz/30140476/osud-jmenem-kamila-drama-krimi-1974-cz-film.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:43:25.355612+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30140476",
         "display_name": "Osud jménem Kamila 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:43:18.485826+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30140476",
+        "requested_at": "2026-12-12T10:43:25.355596+00:00"
       }
     },
     "13207": {
@@ -487723,5 +487735,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:43:18.485841+00:00"
+  "updated_at": "2026-12-12T10:43:25.355617+00:00"
 }
