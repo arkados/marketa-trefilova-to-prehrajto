@@ -161518,18 +161518,24 @@
       }
     },
     "62794581": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32394382",
+          "reason": "Request failed for https://sdilej.cz/32394382/la-chinoise-1967-720p-by-dietch-mkv-corp-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:22:56.398970+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32394382",
         "display_name": "La Chinoise (1967) 720p by DietcH [MKV Corp].mp4",
         "planned_at": "2026-12-12T09:22:52.645157+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "bc6ede366e66471187a8273735d7d6f0-shard-0",
-        "claimed_at": "2026-12-12T09:22:54.445466+00:00",
-        "lease_expires_at": "2026-12-12T15:22:54.445466+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "32394382",
+        "requested_at": "2026-12-12T09:22:56.398953+00:00"
       }
     },
     "12077096": {
@@ -167227,5 +167233,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:22:54.445495+00:00"
+  "updated_at": "2026-12-12T09:22:56.398977+00:00"
 }
