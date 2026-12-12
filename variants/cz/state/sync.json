@@ -485415,11 +485415,23 @@
       }
     },
     "12531": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33200893",
+          "reason": "Request failed for https://sdilej.cz/33200893/zatykac-na-kralovnu.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:45:12.893066+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33200893",
         "display_name": "Zatykač na královnu 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:45:07.118653+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33200893",
+        "requested_at": "2026-12-12T10:45:12.893052+00:00"
       }
     },
     "37370": {
@@ -487853,5 +487865,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:45:07.639038+00:00"
+  "updated_at": "2026-12-12T10:45:12.893070+00:00"
 }
