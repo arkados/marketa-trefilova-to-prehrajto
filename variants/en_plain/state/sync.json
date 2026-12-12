@@ -169467,18 +169467,24 @@
       }
     },
     "14699": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786859",
+          "reason": "Request failed for https://sdilej.cz/34786859/krkavci-1983-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:31:16.802167+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786859",
         "display_name": "Krkavci (1983).mp4",
         "planned_at": "2026-12-12T10:31:10.385448+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "09579edde1f349eb90736b34410ddb55-shard-0",
-        "claimed_at": "2026-12-12T10:31:14.805894+00:00",
-        "lease_expires_at": "2026-12-12T16:31:14.805894+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34786859",
+        "requested_at": "2026-12-12T10:31:16.802152+00:00"
       }
     },
     "15151": {
@@ -170281,5 +170287,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:31:15.045084+00:00"
+  "updated_at": "2026-12-12T10:31:16.802173+00:00"
 }
