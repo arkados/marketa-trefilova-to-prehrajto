@@ -171735,12 +171735,24 @@
       }
     },
     "17614": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34696385",
+          "reason": "Request failed for https://sdilej.cz/34696385/patnast-zivotov-1974-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:08:42.115956+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34696385",
         "display_name": "Pätnásť životov (1974) CZ.mp4",
         "planned_at": "2026-12-12T11:08:39.238615+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34696385",
+        "requested_at": "2026-12-12T11:08:42.115938+00:00"
       }
     },
     "33125": {
@@ -172219,5 +172231,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:08:39.238630+00:00"
+  "updated_at": "2026-12-12T11:08:42.115962+00:00"
 }
