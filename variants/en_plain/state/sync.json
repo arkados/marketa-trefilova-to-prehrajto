@@ -167619,18 +167619,24 @@
       }
     },
     "32829": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715848",
+          "reason": "Request failed for https://sdilej.cz/34715848/kto-si-bez-viny...-1964-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:55:18.781230+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715848",
         "display_name": "Kto si bez viny... (1964) CZ.mp4",
         "planned_at": "2026-12-12T09:55:09.882871+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "22fe819ff8704d3d94df082a249be168-shard-0",
-        "claimed_at": "2026-12-12T09:55:14.573047+00:00",
-        "lease_expires_at": "2026-12-12T15:55:14.573047+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34715848",
+        "requested_at": "2026-12-12T09:55:18.781215+00:00"
       }
     },
     "13012": {
@@ -168703,5 +168709,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:55:14.573074+00:00"
+  "updated_at": "2026-12-12T09:55:18.781236+00:00"
 }
