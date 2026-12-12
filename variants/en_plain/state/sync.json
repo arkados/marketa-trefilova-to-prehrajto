@@ -169471,7 +169471,13 @@
         "target_video_id": "32025592",
         "size_bytes": 729697367,
         "prepared_at": "2026-12-12T18:12:50.190210+00:00",
-        "relay_source_id": "34637328"
+        "relay_source_id": "34637328",
+        "transfer_receipt": {
+          "target_video_id": "32025592",
+          "size_bytes": 729697367,
+          "source_bytes_read": 729697367,
+          "http_status": 201
+        }
       }
     },
     "16039": {
@@ -169535,12 +169541,18 @@
       "last_plan": {
         "source_id": "34716826",
         "display_name": "Nikola Šuhaj loupežník (1978) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T18:13:14.755489+00:00",
+        "planned_at": "2026-12-12T18:13:30.589289+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
         "source_id": "34716826",
         "requested_at": "2026-12-12T14:06:20.541287+00:00"
+      },
+      "claim": {
+        "worker_id": "af3c7be7da71469181f0c4df80da1383-shard-0",
+        "claimed_at": "2026-12-12T18:13:31.078373+00:00",
+        "lease_expires_at": "2026-12-13T00:13:31.078373+00:00",
+        "run_id": "49002183535"
       }
     },
     "33188": {
@@ -179671,5 +179683,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T18:13:14.755507+00:00"
+  "updated_at": "2026-12-12T18:13:31.514527+00:00"
 }
