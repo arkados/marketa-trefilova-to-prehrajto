@@ -481269,17 +481269,23 @@
       }
     },
     "16899": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28132532",
+          "reason": "Request failed for https://sdilej.cz/28132532/sach-mat-1964-cz.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:57:02.285167+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28132532",
         "display_name": "Šach mat 720p CZ Dabing",
         "planned_at": "2026-12-12T09:56:55.234636+00:00"
       },
-      "claim": {
-        "worker_id": "68f1bedb256547cbb14396fc453cad53-shard-0",
-        "claimed_at": "2026-12-12T09:56:57.184495+00:00",
-        "lease_expires_at": "2026-12-12T15:56:57.184495+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "28132532",
+        "requested_at": "2026-12-12T09:57:02.285151+00:00"
       }
     },
     "34775": {
@@ -484358,5 +484364,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:56:58.063769+00:00"
+  "updated_at": "2026-12-12T09:57:02.285174+00:00"
 }
