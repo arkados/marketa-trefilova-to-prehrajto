@@ -164037,18 +164037,24 @@
       }
     },
     "54856980": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35417555",
+          "reason": "Request failed for https://sdilej.cz/35417555/corina-2025-cztit-v-obraze-1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:23:43.647316+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35417555",
         "display_name": "Corina (2025)CZtit V OBRAZE 1080p.mkv",
         "planned_at": "2026-12-12T09:23:37.677610+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "7371b4a8ad0b41d9be49fb40cd1daa2e-shard-0",
-        "claimed_at": "2026-12-12T09:23:41.687604+00:00",
-        "lease_expires_at": "2026-12-12T15:23:41.687604+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "35417555",
+        "requested_at": "2026-12-12T09:23:43.647298+00:00"
       }
     },
     "61539645": {
@@ -167371,5 +167377,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:23:41.910247+00:00"
+  "updated_at": "2026-12-12T09:23:43.647322+00:00"
 }
