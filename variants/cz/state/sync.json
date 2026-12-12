@@ -118692,7 +118692,7 @@
       "last_plan": {
         "source_id": "32999221",
         "display_name": "Vražda v hotelu Excelsior 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:09:34.710384+00:00"
+        "planned_at": "2026-12-12T13:28:33.958959+00:00"
       },
       "previous_target_id": "31732482",
       "prepared": {
@@ -118700,6 +118700,12 @@
         "size_bytes": 2156550665,
         "prepared_at": "2026-12-05T00:02:07.279822+00:00",
         "relay_source_id": "32999221"
+      },
+      "claim": {
+        "worker_id": "ae7234509c51400da05564f5920b5d29-shard-0",
+        "claimed_at": "2026-12-12T13:28:36.198765+00:00",
+        "lease_expires_at": "2026-12-12T19:28:36.198765+00:00",
+        "run_id": "48972545162"
       }
     },
     "11071": {
@@ -490965,11 +490971,23 @@
       "attempts": []
     },
     "35793": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35167338",
+          "reason": "Request failed for https://sdilej.cz/35167338/snehurka-2009-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:28:36.656813+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35167338",
         "display_name": "Schneewittchen 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:28:24.318655+00:00"
+        "planned_at": "2026-12-12T13:28:34.507835+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35167338",
+        "requested_at": "2026-12-12T13:28:36.656797+00:00"
       }
     },
     "37444": {
@@ -490977,7 +490995,7 @@
       "last_plan": {
         "source_id": "34662213",
         "display_name": "The Man Who Saw the Bear 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:28:14.191300+00:00"
+        "planned_at": "2026-12-12T13:28:34.942632+00:00"
       }
     },
     "31651": {
@@ -492578,5 +492596,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:28:28.721575+00:00"
+  "updated_at": "2026-12-12T13:28:36.656819+00:00"
 }
