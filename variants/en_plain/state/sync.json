@@ -169320,12 +169320,24 @@
       }
     },
     "33839": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716731",
+          "reason": "Request failed for https://sdilej.cz/34716731/robin-pilcher-na-druhe-strane-oceanu-2006-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:29:10.980584+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716731",
         "display_name": "Robin Pilcher: Na druhé straně oceánu (2006) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:29:05.585601+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716731",
+        "requested_at": "2026-12-12T10:29:10.980565+00:00"
       }
     },
     "12963": {
@@ -170185,5 +170197,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:29:05.585616+00:00"
+  "updated_at": "2026-12-12T10:29:10.980593+00:00"
 }
