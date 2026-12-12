@@ -486707,11 +486707,23 @@
       }
     },
     "14579": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34686634",
+          "reason": "Request failed for https://sdilej.cz/34686634/vytouzene-dite-2021-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:02:21.020657+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34686634",
         "display_name": "All for Her 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:02:11.568288+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34686634",
+        "requested_at": "2026-12-12T11:02:21.020639+00:00"
       }
     },
     "16374": {
@@ -488942,5 +488954,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:02:12.272753+00:00"
+  "updated_at": "2026-12-12T11:02:21.020662+00:00"
 }
