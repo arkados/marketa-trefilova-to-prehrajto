@@ -487847,15 +487847,32 @@
       }
     },
     "12770": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35067651",
+          "reason": "Request failed for https://sdilej.cz/35067651/ja-nejsem-ja.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:17:16.301262+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35067651",
         "display_name": "Já nejsem já SD CZ Dabing",
         "planned_at": "2026-12-12T11:17:10.248997+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35067651",
+        "requested_at": "2026-12-12T11:17:16.301244+00:00"
       }
     },
     "10780": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "27021160",
+        "display_name": "Co řekne žena... SD CZ Dabing",
+        "planned_at": "2026-12-12T11:17:15.748965+00:00"
+      }
     },
     "4079": {
       "attempts": []
@@ -489911,5 +489928,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:17:10.249012+00:00"
+  "updated_at": "2026-12-12T11:17:16.301269+00:00"
 }
