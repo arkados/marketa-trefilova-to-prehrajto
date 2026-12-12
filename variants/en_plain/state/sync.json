@@ -167283,18 +167283,24 @@
       }
     },
     "34523": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34719563",
+          "reason": "Request failed for https://sdilej.cz/34719563/disney-animation-collection-volume-3-the-prince-and-the-pauper-2009-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:46:01.610684+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34719563",
         "display_name": "Disney Animation Collection Volume 3: The Prince And The Pauper (2009) CZ.mp4",
         "planned_at": "2026-12-12T09:45:55.842679+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "9d01907a24a9451fa029acbc9ddc60fd-shard-0",
-        "claimed_at": "2026-12-12T09:45:59.795922+00:00",
-        "lease_expires_at": "2026-12-12T15:45:59.795922+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34719563",
+        "requested_at": "2026-12-12T09:46:01.610664+00:00"
       }
     },
     "14827": {
@@ -168415,5 +168421,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:45:59.795951+00:00"
+  "updated_at": "2026-12-12T09:46:01.610692+00:00"
 }
