@@ -254151,7 +254151,7 @@
       "last_plan": {
         "source_id": "17309774",
         "display_name": "Nowhere (Nowhere to Be Found) (2019) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T22:48:17.575644+00:00"
+        "planned_at": "2026-12-12T22:48:47.072424+00:00"
       },
       "previous_target_id": "31328591",
       "prepared": {
@@ -254159,6 +254159,12 @@
         "size_bytes": 1966776665,
         "prepared_at": "2026-11-24T08:51:35.412770+00:00",
         "relay_source_id": "17309774"
+      },
+      "claim": {
+        "worker_id": "2ee829821433445eaf0632dc7138d9d6-shard-0",
+        "claimed_at": "2026-12-12T22:48:48.396494+00:00",
+        "lease_expires_at": "2026-12-13T04:48:48.396494+00:00",
+        "run_id": "49027554162"
       }
     },
     "12503": {
@@ -254605,13 +254611,6 @@
           "source_id": "34526291",
           "target_video_id": "31329025",
           "permanent": false,
-          "attempted_at": "2026-12-11T06:54:09.044751+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34526291",
-          "target_video_id": "31329025",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:00:43.990817+00:00"
         },
         {
@@ -254620,6 +254619,14 @@
           "target_video_id": "31329025",
           "permanent": false,
           "attempted_at": "2026-12-11T15:09:32.691258+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34526291",
+          "target_video_id": "31329025",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T22:50:09.595163+00:00"
         }
       ],
       "last_plan": {
@@ -254633,12 +254640,6 @@
         "size_bytes": 1846452476,
         "prepared_at": "2026-11-24T09:09:27.936721+00:00",
         "relay_source_id": "34526291"
-      },
-      "claim": {
-        "worker_id": "41e402d3d80b413a9c404a3d183459e4-shard-0",
-        "claimed_at": "2026-12-12T22:48:17.013223+00:00",
-        "lease_expires_at": "2026-12-13T04:48:17.013223+00:00",
-        "run_id": "49027554162"
       }
     },
     "11225": {
@@ -491500,7 +491501,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T22:48:18.050847+00:00"
+        "planned_at": "2026-12-12T22:48:47.678234+00:00"
       }
     },
     "4049": {
@@ -493057,5 +493058,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T22:48:41.004191+00:00"
+  "updated_at": "2026-12-12T22:50:09.595183+00:00"
 }
