@@ -169761,12 +169761,24 @@
       }
     },
     "35794": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34908849",
+          "reason": "Request failed for https://sdilej.cz/34908849/vezeni-dejin-2024-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:37:55.868807+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34908849",
         "display_name": "Vězení dějin (2024).mp4",
         "planned_at": "2026-12-12T10:37:51.087027+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34908849",
+        "requested_at": "2026-12-12T10:37:55.868792+00:00"
       }
     },
     "37360": {
@@ -169776,6 +169788,12 @@
         "display_name": "Padlý astronaut (2020).mp4",
         "planned_at": "2026-12-12T10:37:51.246764+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "fe318cd73dae4dbe99abd96b3bf13986-shard-0",
+        "claimed_at": "2026-12-12T10:37:55.655748+00:00",
+        "lease_expires_at": "2026-12-12T16:37:55.655748+00:00",
+        "run_id": "48947412774"
       }
     },
     "14149": {
@@ -170533,5 +170551,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:37:51.246781+00:00"
+  "updated_at": "2026-12-12T10:37:55.868811+00:00"
 }
