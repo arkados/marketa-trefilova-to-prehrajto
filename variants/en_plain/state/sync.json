@@ -172806,16 +172806,34 @@
       }
     },
     "17488": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34899335",
+          "reason": "Request failed for https://sdilej.cz/34899335/a-godwink-christmas-2018-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:33:32.741390+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34899335",
         "display_name": "A Godwink Christmas (2018) CZ Dabing.mp4",
-        "planned_at": "2026-12-12T11:33:19.635561+00:00",
+        "planned_at": "2026-12-12T11:33:31.239891+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34899335",
+        "requested_at": "2026-12-12T11:33:32.741374+00:00"
       }
     },
     "13011": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34757889",
+        "display_name": "Európa, moja láska (1992) SK Dabing.mp4",
+        "planned_at": "2026-12-12T11:33:31.876638+00:00",
+        "preserve_source_name": true
+      }
     },
     "14241": {
       "attempts": []
@@ -173137,5 +173155,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:33:19.635578+00:00"
+  "updated_at": "2026-12-12T11:33:32.741395+00:00"
 }
