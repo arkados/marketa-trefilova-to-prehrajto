@@ -170601,12 +170601,24 @@
       }
     },
     "26923": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34772671",
+          "reason": "Request failed for https://sdilej.cz/34772671/speak-no-evil-live-2021-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:48:15.113690+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34772671",
         "display_name": "Speak No Evil: Live (2021).mp4",
         "planned_at": "2026-12-12T10:48:09.918351+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34772671",
+        "requested_at": "2026-12-12T10:48:15.113671+00:00"
       }
     },
     "32969": {
@@ -171253,5 +171265,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:48:09.918365+00:00"
+  "updated_at": "2026-12-12T10:48:15.113698+00:00"
 }
