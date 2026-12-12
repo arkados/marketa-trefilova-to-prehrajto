@@ -486721,17 +486721,23 @@
       }
     },
     "16374": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34908291",
+          "reason": "Request failed for https://sdilej.cz/34908291/1994-vasnive-znamosti-pornograficky-povidkovy-31-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:02:38.526662+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34908291",
         "display_name": "Lusty Liaisons 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:02:30.184321+00:00"
       },
-      "claim": {
-        "worker_id": "0649a19e1295439b823b3ea48863fdf1-shard-0",
-        "claimed_at": "2026-12-12T11:02:35.059736+00:00",
-        "lease_expires_at": "2026-12-12T17:02:35.059736+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34908291",
+        "requested_at": "2026-12-12T11:02:38.526648+00:00"
       }
     },
     "35054": {
@@ -488959,5 +488965,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:02:35.059761+00:00"
+  "updated_at": "2026-12-12T11:02:38.526668+00:00"
 }
