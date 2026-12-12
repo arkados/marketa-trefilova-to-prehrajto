@@ -480609,15 +480609,32 @@
       }
     },
     "24390": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33495323",
+          "reason": "Request failed for https://sdilej.cz/33495323/ziznive-mladi-1943-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:50:15.584835+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33495323",
         "display_name": "Žíznivé mládí 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:50:10.105474+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33495323",
+        "requested_at": "2026-12-12T09:50:15.584816+00:00"
       }
     },
     "16309": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34771893",
+        "display_name": "Des blessures invisibles 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:50:15.164389+00:00"
+      }
     },
     "35052": {
       "attempts": []
@@ -483774,5 +483791,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:50:10.105491+00:00"
+  "updated_at": "2026-12-12T09:50:15.584842+00:00"
 }
