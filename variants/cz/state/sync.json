@@ -483949,17 +483949,23 @@
       }
     },
     "16202": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "8903387",
+          "reason": "Request failed for https://sdilej.cz/8903387/piknik-cz-film.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:26:39.649663+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "8903387",
         "display_name": "Piknik SD CZ Dabing",
         "planned_at": "2026-12-12T10:26:26.274688+00:00"
       },
-      "claim": {
-        "worker_id": "f16040ea631646c19426bf895f50cf13-shard-0",
-        "claimed_at": "2026-12-12T10:26:36.226510+00:00",
-        "lease_expires_at": "2026-12-12T16:26:36.226510+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "8903387",
+        "requested_at": "2026-12-12T10:26:39.649647+00:00"
       }
     },
     "31813": {
@@ -486613,5 +486619,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:26:36.226533+00:00"
+  "updated_at": "2026-12-12T10:26:39.649671+00:00"
 }
