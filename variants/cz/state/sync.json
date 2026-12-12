@@ -484849,17 +484849,23 @@
       }
     },
     "36825": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30659780",
+          "reason": "Request failed for https://sdilej.cz/30659780/ztratila-se-bila-pani.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:37:13.829626+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30659780",
         "display_name": "Ztratila se Bílá paní SD CZ Dabing",
         "planned_at": "2026-12-12T10:37:00.876269+00:00"
       },
-      "claim": {
-        "worker_id": "af1d5f00a6074a3e9228c2b3d1220fe5-shard-0",
-        "claimed_at": "2026-12-12T10:37:05.833720+00:00",
-        "lease_expires_at": "2026-12-12T16:37:05.833720+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30659780",
+        "requested_at": "2026-12-12T10:37:13.829611+00:00"
       }
     },
     "24869": {
@@ -487383,5 +487389,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:37:05.833747+00:00"
+  "updated_at": "2026-12-12T10:37:13.829633+00:00"
 }
