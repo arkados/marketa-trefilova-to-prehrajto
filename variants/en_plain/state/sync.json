@@ -173730,12 +173730,24 @@
       }
     },
     "33911": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34773084",
+          "reason": "Request failed for https://sdilej.cz/34773084/adopted-2021-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:03:05.399883+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34773084",
         "display_name": "Adopted (2021).mp4",
-        "planned_at": "2026-12-12T12:02:51.941227+00:00",
+        "planned_at": "2026-12-12T12:03:04.257805+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34773084",
+        "requested_at": "2026-12-12T12:03:05.399867+00:00"
       }
     },
     "31757": {
@@ -173745,7 +173757,13 @@
       "attempts": []
     },
     "54151852": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29236931",
+        "display_name": "Slepička Rjaba, Kuročka Rjaba_1994_dab.CZ.mp4",
+        "planned_at": "2026-12-12T12:03:04.535714+00:00",
+        "preserve_source_name": true
+      }
     },
     "32674": {
       "attempts": []
@@ -173929,5 +173947,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:02:51.941244+00:00"
+  "updated_at": "2026-12-12T12:03:05.399888+00:00"
 }
