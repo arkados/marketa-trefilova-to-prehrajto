@@ -170706,18 +170706,24 @@
       }
     },
     "31556": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34641624",
+          "reason": "Request failed for https://sdilej.cz/34641624/hulk-hogan-real-american-1989-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:49:24.617869+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34641624",
         "display_name": "Hulk Hogan: Real American (1989) CZ.mp4",
         "planned_at": "2026-12-12T10:49:14.969794+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "2384e0605da9438cbef36fbaf8073723-shard-0",
-        "claimed_at": "2026-12-12T10:49:22.859560+00:00",
-        "lease_expires_at": "2026-12-12T16:49:22.859560+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34641624",
+        "requested_at": "2026-12-12T10:49:24.617853+00:00"
       }
     },
     "17579": {
@@ -171343,5 +171349,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:49:22.859588+00:00"
+  "updated_at": "2026-12-12T10:49:24.617876+00:00"
 }
