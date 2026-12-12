@@ -484109,17 +484109,23 @@
       }
     },
     "31704": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "4358420",
+          "reason": "Request failed for https://sdilej.cz/4358420/muj-otec-a-ostatni-muzi-2003-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:28:36.089776+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "4358420",
         "display_name": "Můj otec a ostatní muži SD CZ Dabing",
         "planned_at": "2026-12-12T10:28:26.904502+00:00"
       },
-      "claim": {
-        "worker_id": "66c4c1544ce54b95906ba482998713a6-shard-0",
-        "claimed_at": "2026-12-12T10:28:32.236943+00:00",
-        "lease_expires_at": "2026-12-12T16:28:32.236943+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "4358420",
+        "requested_at": "2026-12-12T10:28:36.089761+00:00"
       }
     },
     "4966": {
@@ -486749,5 +486755,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:28:32.660542+00:00"
+  "updated_at": "2026-12-12T10:28:36.089783+00:00"
 }
