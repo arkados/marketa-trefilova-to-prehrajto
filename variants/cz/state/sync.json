@@ -478823,15 +478823,32 @@
       }
     },
     "28396": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "9297756",
+          "reason": "Request failed for https://sdilej.cz/9297756/carovne-prstynky.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:30:00.086040+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "9297756",
         "display_name": "Čarovné prstýnky SD CZ Dabing",
         "planned_at": "2026-12-12T09:29:52.041868+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "9297756",
+        "requested_at": "2026-12-12T09:30:00.086020+00:00"
       }
     },
     "24528": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30246084",
+        "display_name": "Naši pred bránami SD CZ Dabing",
+        "planned_at": "2026-12-12T09:29:59.533348+00:00"
+      }
     },
     "16851": {
       "attempts": []
@@ -482261,5 +482278,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:29:52.041884+00:00"
+  "updated_at": "2026-12-12T09:30:00.086046+00:00"
 }
