@@ -9499,14 +9499,6 @@
           "source_id": "28293597",
           "target_video_id": "30631236",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-12T00:03:39.886880+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "28293597",
-          "target_video_id": "30631236",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T00:13:57.031972+00:00"
         },
         {
@@ -9516,6 +9508,14 @@
           "target_video_id": "30631236",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T00:24:36.593442+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28293597",
+          "target_video_id": "30631236",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T00:34:51.039513+00:00"
         }
       ],
       "last_plan": {
@@ -9529,12 +9529,6 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
-      },
-      "claim": {
-        "worker_id": "7078ae4107764d0fab2b9a853b5ed2e6-shard-0",
-        "claimed_at": "2026-12-12T00:30:16.377864+00:00",
-        "lease_expires_at": "2026-12-12T06:30:16.377864+00:00",
-        "run_id": "48901394159"
       }
     },
     "29922": {
@@ -475551,6 +475545,12 @@
         "source_id": "28077945",
         "display_name": "Pozdní léto 1080p CZ Dabing",
         "planned_at": "2026-12-12T00:34:45.845656+00:00"
+      },
+      "claim": {
+        "worker_id": "db0cf4741d484f0fa0fa21cab517b4e6-shard-0",
+        "claimed_at": "2026-12-12T00:34:50.455035+00:00",
+        "lease_expires_at": "2026-12-12T06:34:50.455035+00:00",
+        "run_id": "48901394159"
       }
     },
     "28207": {
@@ -479371,5 +479371,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:34:45.845673+00:00"
+  "updated_at": "2026-12-12T00:34:51.039532+00:00"
 }
