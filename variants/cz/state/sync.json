@@ -480269,17 +480269,23 @@
       }
     },
     "27820": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24035419",
+          "reason": "Request failed for https://sdilej.cz/24035419/certuv-svagr-1984-1080p.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:47:03.428323+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24035419",
         "display_name": "Čertův švagr 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:46:55.883935+00:00"
       },
-      "claim": {
-        "worker_id": "e373b56e577a4a198733571945402fc9-shard-0",
-        "claimed_at": "2026-12-12T09:46:58.312493+00:00",
-        "lease_expires_at": "2026-12-12T15:46:58.312493+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "24035419",
+        "requested_at": "2026-12-12T09:47:03.428309+00:00"
       }
     },
     "24184": {
@@ -483508,5 +483514,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:46:58.853108+00:00"
+  "updated_at": "2026-12-12T09:47:03.428328+00:00"
 }
