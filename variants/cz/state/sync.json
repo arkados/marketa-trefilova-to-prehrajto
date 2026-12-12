@@ -147098,13 +147098,6 @@
           "source_id": "34470896",
           "target_video_id": "30987236",
           "permanent": false,
-          "attempted_at": "2026-12-11T04:08:09.892812+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34470896",
-          "target_video_id": "30987236",
-          "permanent": false,
           "attempted_at": "2026-12-11T08:05:21.514043+00:00"
         },
         {
@@ -147113,6 +147106,13 @@
           "target_video_id": "30987236",
           "permanent": false,
           "attempted_at": "2026-12-11T12:10:37.660328+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34470896",
+          "target_video_id": "30987236",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:29:51.549623+00:00"
         }
       ],
       "last_plan": {
@@ -147126,12 +147126,6 @@
         "size_bytes": 3900000000,
         "prepared_at": "2026-11-11T04:01:54.532152+00:00",
         "relay_source_id": "34470896"
-      },
-      "claim": {
-        "worker_id": "2e1d6203dd1c40828786a54a43c6c294-shard-0",
-        "claimed_at": "2026-12-12T13:29:45.115019+00:00",
-        "lease_expires_at": "2026-12-12T19:29:45.115019+00:00",
-        "run_id": "48972545162"
       }
     },
     "31867": {
@@ -207180,7 +207174,7 @@
       "last_plan": {
         "source_id": "13165617",
         "display_name": "The Devil's Bride (Čertova nevěsta) 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:10:32.989625+00:00"
+        "planned_at": "2026-12-12T13:29:48.903937+00:00"
       },
       "previous_target_id": "31226023",
       "prepared": {
@@ -207188,6 +207182,12 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-21T10:26:32.618625+00:00",
         "relay_source_id": "13165617"
+      },
+      "claim": {
+        "worker_id": "4c19c5d9282846c98523eaee5ea3a872-shard-0",
+        "claimed_at": "2026-12-12T13:29:51.119133+00:00",
+        "lease_expires_at": "2026-12-12T19:29:51.119133+00:00",
+        "run_id": "48972545162"
       }
     },
     "17113": {
@@ -491029,11 +491029,16 @@
       "last_plan": {
         "source_id": "35169318",
         "display_name": "Angličtina 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:29:40.431677+00:00"
+        "planned_at": "2026-12-12T13:29:49.433347+00:00"
       }
     },
     "12056": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "24723510",
+        "display_name": "With a Vengeance 720p CZ Dabing",
+        "planned_at": "2026-12-12T13:29:49.891389+00:00"
+      }
     },
     "31452": {
       "attempts": []
@@ -492624,5 +492629,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:29:45.115045+00:00"
+  "updated_at": "2026-12-12T13:29:51.549641+00:00"
 }
