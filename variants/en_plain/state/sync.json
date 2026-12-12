@@ -166422,12 +166422,24 @@
       }
     },
     "31547": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34727361",
+          "reason": "Request failed for https://sdilej.cz/34727361/friday-the-13th-origin-of-evil-2022-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:29:52.594420+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34727361",
         "display_name": "Friday the 13th: Origin of Evil (2022) CZ Titulky.mp4",
         "planned_at": "2026-12-12T09:29:49.668649+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34727361",
+        "requested_at": "2026-12-12T09:29:52.594401+00:00"
       }
     },
     "69345244": {
@@ -167683,5 +167695,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:29:49.668663+00:00"
+  "updated_at": "2026-12-12T09:29:52.594428+00:00"
 }
