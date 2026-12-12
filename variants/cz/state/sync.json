@@ -483855,15 +483855,32 @@
       }
     },
     "36741": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34523114",
+          "reason": "Request failed for https://sdilej.cz/34523114/o-princezne-na-klicek-1987-cz-cz-1080p-webrip-.ts (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:25:35.726731+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34523114",
         "display_name": "O princezně na klíček 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:25:28.347874+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34523114",
+        "requested_at": "2026-12-12T10:25:35.726711+00:00"
       }
     },
     "21223": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34448212",
+        "display_name": "Zlatý člověk 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:25:35.300717+00:00"
+      }
     },
     "25670": {
       "attempts": []
@@ -486528,5 +486545,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:25:28.347889+00:00"
+  "updated_at": "2026-12-12T10:25:35.726738+00:00"
 }
