@@ -366013,13 +366013,6 @@
           "source_id": "13394981",
           "target_video_id": "31522778",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:25:12.359746+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "13394981",
-          "target_video_id": "31522778",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:21:52.102864+00:00"
         },
         {
@@ -366028,6 +366021,13 @@
           "target_video_id": "31522778",
           "permanent": false,
           "attempted_at": "2026-12-11T11:32:43.863117+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "13394981",
+          "target_video_id": "31522778",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:37:37.435952+00:00"
         }
       ],
       "last_plan": {
@@ -366041,12 +366041,6 @@
         "size_bytes": 2766134961,
         "prepared_at": "2026-11-29T03:22:15.525834+00:00",
         "relay_source_id": "13394981"
-      },
-      "claim": {
-        "worker_id": "4e6483b26d9e4c05b31ce1834c14952b-shard-0",
-        "claimed_at": "2026-12-12T11:37:31.185931+00:00",
-        "lease_expires_at": "2026-12-12T17:37:31.185931+00:00",
-        "run_id": "48947412774"
       }
     },
     "26213": {
@@ -367335,7 +367329,7 @@
       "last_plan": {
         "source_id": "31770074",
         "display_name": "Extinct 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:37:32.292279+00:00"
+        "planned_at": "2026-12-12T11:37:38.490617+00:00"
       },
       "previous_target_id": "31523797",
       "prepared": {
@@ -488573,11 +488567,23 @@
       }
     },
     "16116": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34863528",
+          "reason": "Request failed for https://sdilej.cz/34863528/holiday-hold-up-2024-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:37:38.927830+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34863528",
         "display_name": "Holiday Hold-Up 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:37:32.801646+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34863528",
+        "requested_at": "2026-12-12T11:37:38.927811+00:00"
       }
     },
     "17199": {
@@ -490529,5 +490535,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:37:32.801666+00:00"
+  "updated_at": "2026-12-12T11:37:38.927838+00:00"
 }
