@@ -480629,11 +480629,23 @@
       }
     },
     "16309": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34771893",
+          "reason": "Request failed for https://sdilej.cz/34771893/des-blessures-invisibles-2024-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:50:29.280089+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34771893",
         "display_name": "Des blessures invisibles 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:50:21.436828+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34771893",
+        "requested_at": "2026-12-12T09:50:29.280070+00:00"
       }
     },
     "35052": {
@@ -483791,5 +483803,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:50:21.436844+00:00"
+  "updated_at": "2026-12-12T09:50:29.280099+00:00"
 }
