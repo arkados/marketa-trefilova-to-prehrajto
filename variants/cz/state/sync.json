@@ -483969,11 +483969,23 @@
       }
     },
     "31813": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30614856",
+          "reason": "Request failed for https://sdilej.cz/30614856/dva-na-koni-jeden-na-oslu.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:26:56.415765+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30614856",
         "display_name": "Dva na koni, jeden na oslu SD CZ Dabing",
         "planned_at": "2026-12-12T10:26:43.452650+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30614856",
+        "requested_at": "2026-12-12T10:26:56.415752+00:00"
       }
     },
     "15835": {
@@ -486629,5 +486641,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:26:43.908061+00:00"
+  "updated_at": "2026-12-12T10:26:56.415770+00:00"
 }
