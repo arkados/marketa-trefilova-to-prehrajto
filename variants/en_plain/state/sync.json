@@ -160539,12 +160539,24 @@
       }
     },
     "17269648": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26426057",
+          "reason": "Request failed for https://sdilej.cz/26426057/moment.of.contact.2022.1080p.web.dl.dd5.1.hevc.x265.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:22:01.701640+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26426057",
         "display_name": "moment.of.contact.2022.1080p.web.dl.dd5.1.hevc.x265.mkv",
-        "planned_at": "2026-12-12T09:21:53.712610+00:00",
+        "planned_at": "2026-12-12T09:22:00.704533+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "26426057",
+        "requested_at": "2026-12-12T09:22:01.701624+00:00"
       }
     },
     "21401": {
@@ -167121,5 +167133,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:21:53.712625+00:00"
+  "updated_at": "2026-12-12T09:22:01.701645+00:00"
 }
