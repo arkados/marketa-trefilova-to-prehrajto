@@ -480389,15 +480389,32 @@
       }
     },
     "6797": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34884653",
+          "reason": "Request failed for https://sdilej.cz/34884653/spravna-trefa-1987-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:48:23.856993+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34884653",
         "display_name": "Správná trefa 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:48:17.327298+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34884653",
+        "requested_at": "2026-12-12T09:48:23.856974+00:00"
       }
     },
     "24709": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "27481125",
+        "display_name": "Host do domu SD CZ Dabing",
+        "planned_at": "2026-12-12T09:48:22.884876+00:00"
+      }
     },
     "25998": {
       "attempts": []
@@ -483587,5 +483604,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:48:17.327314+00:00"
+  "updated_at": "2026-12-12T09:48:23.857000+00:00"
 }
