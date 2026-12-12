@@ -146936,7 +146936,7 @@
       "last_plan": {
         "source_id": "34694070",
         "display_name": "Séfe, jdeme na to! (Šéfe, jdeme na to!) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:33:03.035517+00:00"
+        "planned_at": "2026-12-12T11:33:14.629796+00:00"
       },
       "previous_target_id": "30987219",
       "prepared": {
@@ -355165,13 +355165,6 @@
           "source_id": "11985151",
           "target_video_id": "31498845",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:13:46.303939+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "11985151",
-          "target_video_id": "31498845",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:18:31.024805+00:00"
         },
         {
@@ -355180,6 +355173,13 @@
           "target_video_id": "31498845",
           "permanent": false,
           "attempted_at": "2026-12-11T11:29:52.256146+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11985151",
+          "target_video_id": "31498845",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:33:13.395790+00:00"
         }
       ],
       "last_plan": {
@@ -355193,12 +355193,6 @@
         "size_bytes": 2557872170,
         "prepared_at": "2026-11-28T11:48:37.624046+00:00",
         "relay_source_id": "11985151"
-      },
-      "claim": {
-        "worker_id": "7448411235c9496e9367465039cc2ab1-shard-0",
-        "claimed_at": "2026-12-12T11:33:00.311673+00:00",
-        "lease_expires_at": "2026-12-12T17:33:00.311673+00:00",
-        "run_id": "48947412774"
       }
     },
     "30973": {
@@ -488413,11 +488407,23 @@
       }
     },
     "3689": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34651848",
+          "reason": "Request failed for https://sdilej.cz/34651848/vanoce-na-cestach-2020-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:33:15.545757+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34651848",
         "display_name": "Cross Country Christmas 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:33:03.661155+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34651848",
+        "requested_at": "2026-12-12T11:33:15.545738+00:00"
       }
     },
     "36857": {
@@ -490398,5 +490404,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:33:03.661173+00:00"
+  "updated_at": "2026-12-12T11:33:15.545764+00:00"
 }
