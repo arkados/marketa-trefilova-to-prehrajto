@@ -169719,12 +169719,24 @@
       }
     },
     "32734": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34722840",
+          "reason": "Request failed for https://sdilej.cz/34722840/the-silent-gun-1969-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:37:33.201544+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34722840",
         "display_name": "The Silent Gun (1969) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:37:28.034088+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34722840",
+        "requested_at": "2026-12-12T10:37:33.201527+00:00"
       }
     },
     "17616": {
@@ -170497,5 +170509,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:37:28.193216+00:00"
+  "updated_at": "2026-12-12T10:37:33.201549+00:00"
 }
