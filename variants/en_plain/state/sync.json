@@ -169257,12 +169257,24 @@
       }
     },
     "33852": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716743",
+          "reason": "Request failed for https://sdilej.cz/34716743/nad-nami-svita-1953-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:27:42.310215+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716743",
         "display_name": "Nad námi svítá (1953) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:27:37.011795+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716743",
+        "requested_at": "2026-12-12T10:27:42.310178+00:00"
       }
     },
     "33155": {
@@ -169272,6 +169284,12 @@
         "display_name": "Motiv pro vraždu (1975) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:27:37.182404+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "b09abf8eba1647bf8ba43435393e03f1-shard-0",
+        "claimed_at": "2026-12-12T10:27:41.137002+00:00",
+        "lease_expires_at": "2026-12-12T16:27:41.137002+00:00",
+        "run_id": "48947412774"
       }
     },
     "33243": {
@@ -170119,5 +170137,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:27:37.182421+00:00"
+  "updated_at": "2026-12-12T10:27:42.310224+00:00"
 }
