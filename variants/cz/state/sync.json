@@ -483989,11 +483989,23 @@
       }
     },
     "15835": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25340656",
+          "reason": "Request failed for https://sdilej.cz/25340656/at-prileti-cap-kralovno-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:27:17.762162+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25340656",
         "display_name": "Ať přiletí čáp, královno! 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:27:10.908407+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "25340656",
+        "requested_at": "2026-12-12T10:27:17.762141+00:00"
       }
     },
     "35797": {
@@ -486646,5 +486658,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:27:11.352062+00:00"
+  "updated_at": "2026-12-12T10:27:17.762169+00:00"
 }
