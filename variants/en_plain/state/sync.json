@@ -171987,12 +171987,24 @@
       }
     },
     "32902": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34784973",
+          "reason": "Request failed for https://sdilej.cz/34784973/the-many-faces-of-death-part-2-1995-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:12:28.643998+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34784973",
         "display_name": "The Many Faces of Death, Part 2 (1995).mp4",
         "planned_at": "2026-12-12T11:12:23.959015+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34784973",
+        "requested_at": "2026-12-12T11:12:28.643984+00:00"
       }
     },
     "15914": {
@@ -172441,5 +172453,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:12:24.150831+00:00"
+  "updated_at": "2026-12-12T11:12:28.644003+00:00"
 }
