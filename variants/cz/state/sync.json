@@ -479606,15 +479606,32 @@
       }
     },
     "21952": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "11145803",
+          "reason": "Request failed for https://sdilej.cz/11145803/flirt-se-slecnou-stribrnou-upraveno.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:39:29.581472+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11145803",
         "display_name": "Flirt se slečnou Stříbrnou SD CZ Dabing",
         "planned_at": "2026-12-12T09:39:20.257621+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "11145803",
+        "requested_at": "2026-12-12T09:39:29.581454+00:00"
       }
     },
     "31747": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33523502",
+        "display_name": "Srnky 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:39:29.039694+00:00"
+      }
     },
     "16493": {
       "attempts": []
@@ -482924,5 +482941,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:39:20.936970+00:00"
+  "updated_at": "2026-12-12T09:39:29.581480+00:00"
 }
