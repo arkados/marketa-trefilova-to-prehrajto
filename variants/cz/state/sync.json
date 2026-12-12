@@ -487287,15 +487287,32 @@
       }
     },
     "22244": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34866226",
+          "reason": "Request failed for https://sdilej.cz/34866226/dva-muzi-hlasi-prichod-1975-cz-dabing-1080p-fhd.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:09:07.402411+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34866226",
         "display_name": "Dva muži hlásí příchod 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:08:59.099540+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34866226",
+        "requested_at": "2026-12-12T11:09:07.402394+00:00"
       }
     },
     "13920": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34684505",
+        "display_name": "Mr. Johnson 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:09:06.822881+00:00"
+      }
     },
     "13362": {
       "attempts": []
@@ -489435,5 +489452,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:09:00.022426+00:00"
+  "updated_at": "2026-12-12T11:09:07.402416+00:00"
 }
