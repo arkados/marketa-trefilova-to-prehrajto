@@ -480863,11 +480863,23 @@
       }
     },
     "22949": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34517747",
+          "reason": "Request failed for https://sdilej.cz/34517747/blazni-a-devcatka-up1024.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:53:00.864255+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34517747",
         "display_name": "Fools and a Girl SD CZ Dabing",
         "planned_at": "2026-12-12T09:52:53.737744+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34517747",
+        "requested_at": "2026-12-12T09:53:00.864240+00:00"
       }
     },
     "16429": {
@@ -480876,6 +480888,12 @@
         "source_id": "13804247",
         "display_name": "Muž a stín 720p CZ Dabing",
         "planned_at": "2026-12-12T09:52:54.217998+00:00"
+      },
+      "claim": {
+        "worker_id": "37b62d5fdb594aa6895cff897343e8e2-shard-0",
+        "claimed_at": "2026-12-12T09:53:00.411088+00:00",
+        "lease_expires_at": "2026-12-12T15:53:00.411088+00:00",
+        "run_id": "48947412774"
       }
     },
     "31060": {
@@ -483994,5 +484012,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:52:54.218015+00:00"
+  "updated_at": "2026-12-12T09:53:00.864261+00:00"
 }
