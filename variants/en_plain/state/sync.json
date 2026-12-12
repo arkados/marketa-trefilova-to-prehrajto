@@ -172659,12 +172659,24 @@
       }
     },
     "33979": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34908661",
+          "reason": "Request failed for https://sdilej.cz/34908661/to-ta-monarchia-2020-sk.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:27:28.758580+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34908661",
         "display_name": "To ta monarchia (2020) SK.mp4",
         "planned_at": "2026-12-12T11:27:17.724330+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34908661",
+        "requested_at": "2026-12-12T11:27:28.758561+00:00"
       }
     },
     "31291": {
@@ -173029,5 +173041,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:27:17.724346+00:00"
+  "updated_at": "2026-12-12T11:27:28.758589+00:00"
 }
