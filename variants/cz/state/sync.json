@@ -459560,13 +459560,6 @@
           "source_id": "29401933",
           "target_video_id": "31703992",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:55:54.671752+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29401933",
-          "target_video_id": "31703992",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:52:55.728250+00:00"
         },
         {
@@ -459575,6 +459568,13 @@
           "target_video_id": "31703992",
           "permanent": false,
           "attempted_at": "2026-12-11T11:59:56.890992+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "29401933",
+          "target_video_id": "31703992",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:11:49.579005+00:00"
         }
       ],
       "last_plan": {
@@ -459588,12 +459588,6 @@
         "size_bytes": 1997059534,
         "prepared_at": "2026-12-04T02:45:21.148199+00:00",
         "relay_source_id": "29401933"
-      },
-      "claim": {
-        "worker_id": "fa3bb91d2818456f9d72d78a7f047dd7-shard-0",
-        "claimed_at": "2026-12-12T13:11:32.374848+00:00",
-        "lease_expires_at": "2026-12-12T19:11:32.374848+00:00",
-        "run_id": "48972545162"
       }
     },
     "25575": {
@@ -460152,7 +460146,7 @@
       "last_plan": {
         "source_id": "33768760",
         "display_name": "Hellraiser: Judgment 1080p CZ Dabing",
-        "planned_at": "2026-12-11T12:00:02.083032+00:00"
+        "planned_at": "2026-12-12T13:11:46.858169+00:00"
       },
       "previous_target_id": "31704791",
       "prepared": {
@@ -490288,11 +490282,23 @@
       }
     },
     "14639": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33622607",
+          "reason": "Request failed for https://sdilej.cz/33622607/malicious.motives.webrip.cz.2021.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:11:50.169080+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33622607",
         "display_name": "Malicious Motives 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:11:31.616326+00:00"
+        "planned_at": "2026-12-12T13:11:47.877856+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33622607",
+        "requested_at": "2026-12-12T13:11:50.169060+00:00"
       }
     },
     "5758": {
@@ -492007,5 +492013,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:11:38.476436+00:00"
+  "updated_at": "2026-12-12T13:11:50.169088+00:00"
 }
