@@ -484495,15 +484495,32 @@
       }
     },
     "32944": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715961",
+          "reason": "Request failed for https://sdilej.cz/34715961/hlavni-vyhra-1959-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:32:45.083597+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715961",
         "display_name": "Hlavní výhra SD CZ Dabing",
         "planned_at": "2026-12-12T10:32:35.650691+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34715961",
+        "requested_at": "2026-12-12T10:32:45.083579+00:00"
       }
     },
     "14625": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "20954325",
+        "display_name": "A Go! Go! Cory Carson Christmas 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:32:44.038915+00:00"
+      }
     },
     "23937": {
       "attempts": []
@@ -487072,5 +487089,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:32:35.650706+00:00"
+  "updated_at": "2026-12-12T10:32:45.083605+00:00"
 }
