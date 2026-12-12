@@ -168900,12 +168900,24 @@
       }
     },
     "33159": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786167",
+          "reason": "Request failed for https://sdilej.cz/34786167/poutnici-1989-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:19:55.013151+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786167",
         "display_name": "Poutníci (1989).mp4",
         "planned_at": "2026-12-12T10:19:50.338751+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34786167",
+        "requested_at": "2026-12-12T10:19:55.013137+00:00"
       }
     },
     "15337": {
@@ -169795,5 +169807,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:19:50.488179+00:00"
+  "updated_at": "2026-12-12T10:19:55.013156+00:00"
 }
