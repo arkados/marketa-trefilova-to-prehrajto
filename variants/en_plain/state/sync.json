@@ -168375,12 +168375,24 @@
       }
     },
     "32681": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786774",
+          "reason": "Request failed for https://sdilej.cz/34786774/horky-podzim-s-vuni-manga-1984-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:09:21.510379+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786774",
         "display_name": "Horký podzim s vůní manga (1984).mp4",
         "planned_at": "2026-12-12T10:09:16.753037+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34786774",
+        "requested_at": "2026-12-12T10:09:21.510362+00:00"
       }
     },
     "32282": {
@@ -169345,5 +169357,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:09:16.895951+00:00"
+  "updated_at": "2026-12-12T10:09:21.510385+00:00"
 }
