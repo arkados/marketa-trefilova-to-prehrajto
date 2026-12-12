@@ -436543,7 +436543,7 @@
       "last_plan": {
         "source_id": "25460571",
         "display_name": "One for the Money 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:48:26.784389+00:00"
+        "planned_at": "2026-12-12T12:04:39.200983+00:00"
       },
       "previous_target_id": "31635213",
       "prepared": {
@@ -436551,6 +436551,12 @@
         "size_bytes": 2364570028,
         "prepared_at": "2026-12-02T08:12:42.716293+00:00",
         "relay_source_id": "25460571"
+      },
+      "claim": {
+        "worker_id": "60ee827cb2334c84a5075efdb238730a-shard-0",
+        "claimed_at": "2026-12-12T12:04:41.358473+00:00",
+        "lease_expires_at": "2026-12-12T18:04:41.358473+00:00",
+        "run_id": "48947412774"
       }
     },
     "29058": {
@@ -489336,11 +489342,23 @@
       }
     },
     "31866": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34774223",
+          "reason": "Request failed for https://sdilej.cz/34774223/mimi-liza-zahada-vanocniho-svetla-2018-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:04:41.796103+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34774223",
         "display_name": "Mimi a Líza: Záhada vianočného svetla 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:04:31.177168+00:00"
+        "planned_at": "2026-12-12T12:04:39.659482+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34774223",
+        "requested_at": "2026-12-12T12:04:41.796086+00:00"
       }
     },
     "25740": {
@@ -489348,7 +489366,7 @@
       "last_plan": {
         "source_id": "13266017",
         "display_name": "Vollgas - Gebremst wird später SD CZ Dabing",
-        "planned_at": "2026-12-12T12:04:19.434669+00:00"
+        "planned_at": "2026-12-12T12:04:40.109037+00:00"
       }
     },
     "31844": {
@@ -491180,5 +491198,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:04:35.573330+00:00"
+  "updated_at": "2026-12-12T12:04:41.796108+00:00"
 }
