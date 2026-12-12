@@ -168711,12 +168711,24 @@
       }
     },
     "13899": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639296",
+          "reason": "Request failed for https://sdilej.cz/34639296/prelietavka-1972-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:16:08.540861+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639296",
         "display_name": "Prelietavka (1972) CZ.mp4",
         "planned_at": "2026-12-12T10:16:05.667128+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34639296",
+        "requested_at": "2026-12-12T10:16:08.540843+00:00"
       }
     },
     "24083": {
@@ -169627,5 +169639,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:16:05.667141+00:00"
+  "updated_at": "2026-12-12T10:16:08.540868+00:00"
 }
