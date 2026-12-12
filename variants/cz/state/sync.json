@@ -478923,11 +478923,23 @@
       }
     },
     "33785": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716694",
+          "reason": "Request failed for https://sdilej.cz/34716694/srdce-v-celofanu-1940-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:31:02.366927+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716694",
         "display_name": "Srdce v celofánu SD CZ Dabing",
         "planned_at": "2026-12-12T09:30:49.728871+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34716694",
+        "requested_at": "2026-12-12T09:31:02.366909+00:00"
       }
     },
     "37499": {
@@ -482346,5 +482358,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:30:50.293644+00:00"
+  "updated_at": "2026-12-12T09:31:02.366934+00:00"
 }
