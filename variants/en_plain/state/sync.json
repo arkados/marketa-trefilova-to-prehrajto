@@ -169677,12 +169677,24 @@
       }
     },
     "16545": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34641080",
+          "reason": "Request failed for https://sdilej.cz/34641080/the-scary-house-2025-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:37:06.262296+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34641080",
         "display_name": "The Scary House (2025) CZ titulky.mp4",
         "planned_at": "2026-12-12T10:37:01.772405+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34641080",
+        "requested_at": "2026-12-12T10:37:06.262280+00:00"
       }
     },
     "32952": {
@@ -170461,5 +170473,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:37:01.927094+00:00"
+  "updated_at": "2026-12-12T10:37:06.262301+00:00"
 }
