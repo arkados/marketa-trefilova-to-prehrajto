@@ -479260,11 +479260,23 @@
       }
     },
     "16847": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786579",
+          "reason": "Request failed for https://sdilej.cz/34786579/sahrazad-1985-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:35:22.607782+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786579",
         "display_name": "Šahrazád 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:35:15.655550+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34786579",
+        "requested_at": "2026-12-12T09:35:22.607766+00:00"
       }
     },
     "12765": {
@@ -479273,6 +479285,12 @@
         "source_id": "30256948",
         "display_name": "Tvár v okne SD CZ Dabing",
         "planned_at": "2026-12-12T09:35:16.188050+00:00"
+      },
+      "claim": {
+        "worker_id": "824a2a90d95d4f51b55ea934ea1ed52d-shard-0",
+        "claimed_at": "2026-12-12T09:35:22.180537+00:00",
+        "lease_expires_at": "2026-12-12T15:35:22.180537+00:00",
+        "run_id": "48947412774"
       }
     },
     "32449": {
@@ -482634,5 +482652,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:35:16.188067+00:00"
+  "updated_at": "2026-12-12T09:35:22.607787+00:00"
 }
