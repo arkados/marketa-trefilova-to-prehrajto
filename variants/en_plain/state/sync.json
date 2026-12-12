@@ -172008,12 +172008,24 @@
       }
     },
     "15914": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34758071",
+          "reason": "Request failed for https://sdilej.cz/34758071/dravy-prud-1977-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:12:58.275351+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34758071",
         "display_name": "Dravý prúd (1977) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:12:52.186661+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34758071",
+        "requested_at": "2026-12-12T11:12:58.275336+00:00"
       }
     },
     "33632": {
@@ -172459,5 +172471,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:12:52.334223+00:00"
+  "updated_at": "2026-12-12T11:12:58.275356+00:00"
 }
