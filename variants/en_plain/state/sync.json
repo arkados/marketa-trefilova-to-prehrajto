@@ -172785,12 +172785,24 @@
       }
     },
     "35416": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756422",
+          "reason": "Request failed for https://sdilej.cz/34756422/pygmalion-2022-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:32:49.331743+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756422",
         "display_name": "Pygmalión (2022) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:32:43.960971+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34756422",
+        "requested_at": "2026-12-12T11:32:49.331727+00:00"
       }
     },
     "17488": {
@@ -173125,5 +173137,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:32:44.553363+00:00"
+  "updated_at": "2026-12-12T11:32:49.331748+00:00"
 }
