@@ -170034,12 +170034,24 @@
       }
     },
     "35420": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34720482",
+          "reason": "Request failed for https://sdilej.cz/34720482/vikend-bez-rodicu-1982-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:41:00.375267+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34720482",
         "display_name": "Víkend bez rodičů (1982) CZ.mp4",
-        "planned_at": "2026-12-12T10:40:40.071611+00:00",
+        "planned_at": "2026-12-12T10:40:59.232037+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34720482",
+        "requested_at": "2026-12-12T10:41:00.375249+00:00"
       }
     },
     "32849": {
@@ -170047,7 +170059,7 @@
       "last_plan": {
         "source_id": "34715874",
         "display_name": "Někde je možná hezky (1991) CZ.mp4",
-        "planned_at": "2026-12-12T10:40:40.352989+00:00",
+        "planned_at": "2026-12-12T10:40:59.503106+00:00",
         "preserve_source_name": true
       }
     },
@@ -170767,5 +170779,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:40:40.353006+00:00"
+  "updated_at": "2026-12-12T10:41:00.375272+00:00"
 }
