@@ -480763,11 +480763,23 @@
       }
     },
     "28824": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29096946",
+          "reason": "Request failed for https://sdilej.cz/29096946/vanoce-s-hvezdou-2012-cz-dabing.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:52:00.798517+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29096946",
         "display_name": "Vánoční hvězda SD CZ Dabing",
         "planned_at": "2026-12-12T09:51:54.132776+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29096946",
+        "requested_at": "2026-12-12T09:52:00.798500+00:00"
       }
     },
     "28549": {
@@ -480776,6 +480788,12 @@
         "source_id": "33996150",
         "display_name": "Já bych se tak ráda vdávala 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:51:54.649323+00:00"
+      },
+      "claim": {
+        "worker_id": "a3e5c1436dd34476b41f44385f626e0f-shard-0",
+        "claimed_at": "2026-12-12T09:52:00.135818+00:00",
+        "lease_expires_at": "2026-12-12T15:52:00.135818+00:00",
+        "run_id": "48947412774"
       }
     },
     "22421": {
@@ -483909,5 +483927,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:51:54.649344+00:00"
+  "updated_at": "2026-12-12T09:52:00.798521+00:00"
 }
