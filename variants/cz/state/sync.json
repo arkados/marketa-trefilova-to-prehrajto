@@ -479003,11 +479003,23 @@
       }
     },
     "16597": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695075",
+          "reason": "Request failed for https://sdilej.cz/34695075/valiante-trackeruv-pribeh-2025-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:32:01.243837+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695075",
         "display_name": "Valiente: Príbeh Trackera 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:31:52.806034+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34695075",
+        "requested_at": "2026-12-12T09:32:01.243819+00:00"
       }
     },
     "31271": {
@@ -482414,5 +482426,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:31:53.486482+00:00"
+  "updated_at": "2026-12-12T09:32:01.243845+00:00"
 }
