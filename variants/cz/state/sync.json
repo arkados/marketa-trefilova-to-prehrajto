@@ -486587,15 +486587,32 @@
       }
     },
     "14893": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "18639792",
+          "reason": "Request failed for https://sdilej.cz/18639792/posledna-prekazka-skdabing-1972-drama-1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:00:22.931179+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "18639792",
         "display_name": "Posledná prekážka 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:00:07.492431+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "18639792",
+        "requested_at": "2026-12-12T11:00:22.931156+00:00"
       }
     },
     "16982": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "11716762",
+        "display_name": "Der Island-Krimi: Tod der Elfenfrau SD CZ Dabing",
+        "planned_at": "2026-12-12T11:00:22.491215+00:00"
+      }
     },
     "31213": {
       "attempts": []
@@ -488840,5 +488857,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:00:07.492448+00:00"
+  "updated_at": "2026-12-12T11:00:22.931186+00:00"
 }
