@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-12T18:57:05.929215+00:00
+Poslední aktualizace (UTC): 2026-12-12T18:57:09.370469+00:00
 
 Zkontrolováno videí: 790. Další stránka kontroly: 0.
 
@@ -76,7 +76,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 49. Důvo
 | [Beavis and Butt-Head Do the Universe 1080p CZ titulky](https://prehraj.to/beavis-and-butt-head-do-the-universe-1080p-cz-titulky-mkv/c2aab892b0bc65e3) (ID 30987932) | [Sdílej 23076909](https://sdilej.cz/23076909/beavis-and-butt-head-do-the-universe-2022-1080p.mkv) | target_unavailable | 2026-12-12T15:15:32.913311+00:00 |
 | [Blue Jasmine 1080p CZ Titulky](https://prehraj.to/blue-jasmine-1080p-cz-titulky-mp4/128065231f04a621) (ID 30790802) | [Sdílej 22631501](https://sdilej.cz/22631501/jasmininy-slzy-1080p-hd-.mp4) | upload_unconfirmed | 2026-12-12T18:39:03.117024+00:00 |
 | [Bones and All 1080p CZ titulky](https://prehraj.to/bones-and-all-1080p-cz-titulky-mkv/17296e4677218474) (ID 31093982) | [Sdílej 24332922](https://sdilej.cz/24332922/bones-and-all-1080p-2022-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-12T18:38:37.996559+00:00 |
-| [Border (Gräns) 1080p CZ titulky](https://prehraj.to/border-graens-1080p-cz-titulky-mkv/d88637eb60db39ce) (ID 30984466) | [Sdílej 11267704](https://sdilej.cz/11267704/apvral-border.1080p-1-.mkv) | target_unavailable | 2026-12-12T15:05:24.233299+00:00 |
+| [Border (Gräns) 1080p CZ titulky](https://prehraj.to/border-graens-1080p-cz-titulky-mkv/d88637eb60db39ce) (ID 30984466) | [Sdílej 11267704](https://sdilej.cz/11267704/apvral-border.1080p-1-.mkv) | target_unavailable | 2026-12-12T18:57:09.370391+00:00 |
 | [Braveheart 4K CZ titulky](https://prehraj.to/braveheart-cz-titulky-mkv/10f7acffe0116d49) (ID 30597835) | [Sdílej 33013175](https://sdilej.cz/33013175/braveheart-1995-2160p-en-truehd-radecek.mkv) | target_unavailable | 2026-12-12T18:46:25.623754+00:00 |
 | [Buko 1080p CZ Titulky](https://prehraj.to/buko-1080p-cz-titulky-mkv/51db92178e47233d) (ID 31070846) | [Sdílej 29318297](https://sdilej.cz/29318297/buko-2022.mkv) | target_unavailable | 2026-12-12T18:38:10.333808+00:00 |
 | [Bullitt 720p CZ titulky](https://prehraj.to/bullitt-720p-cz-titulky-mkv/9f2c24fd0bd707e1) (ID 30763383) | [Sdílej 7674339](https://sdilej.cz/7674339/bullittuv-pripad-bullitt-1968-cz-eng-pl-dab-cz-eng-pl-tit.-ok-kvalitka-.mkv) | target_unavailable | 2026-12-12T18:47:55.619858+00:00 |
