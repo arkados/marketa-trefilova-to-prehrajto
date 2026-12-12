@@ -169656,12 +169656,24 @@
       }
     },
     "28409": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788343",
+          "reason": "Request failed for https://sdilej.cz/34788343/dobrodruzstvi-toma-sawyera-1967-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:36:16.272349+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788343",
         "display_name": "Dobrodružství Toma Sawyera (1967).mp4",
         "planned_at": "2026-12-12T10:36:06.015037+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34788343",
+        "requested_at": "2026-12-12T10:36:16.272333+00:00"
       }
     },
     "16545": {
@@ -170443,5 +170455,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:36:06.170939+00:00"
+  "updated_at": "2026-12-12T10:36:16.272355+00:00"
 }
