@@ -484655,15 +484655,32 @@
       }
     },
     "28984": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28176822",
+          "reason": "Request failed for https://sdilej.cz/28176822/1983-vzpurni-svedkove-zlociny-pro-pametniky.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:34:31.172366+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28176822",
         "display_name": "Vzpurní svědkové 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:34:20.739388+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28176822",
+        "requested_at": "2026-12-12T10:34:31.172351+00:00"
       }
     },
     "24181": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30252753",
+        "display_name": "Shadow of a Flying Bird SD CZ Dabing",
+        "planned_at": "2026-12-12T10:34:30.633377+00:00"
+      }
     },
     "27055": {
       "attempts": []
@@ -487208,5 +487225,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:34:21.200506+00:00"
+  "updated_at": "2026-12-12T10:34:31.172371+00:00"
 }
