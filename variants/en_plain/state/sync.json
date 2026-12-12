@@ -165207,12 +165207,24 @@
       }
     },
     "31245228": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30570649",
+          "reason": "Request failed for https://sdilej.cz/30570649/vincenz-priessnitz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:24:43.178936+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30570649",
         "display_name": "Vincenz Priessnitz.avi",
         "planned_at": "2026-12-12T09:24:38.732961+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "30570649",
+        "requested_at": "2026-12-12T09:24:43.178921+00:00"
       }
     },
     "68471085": {
@@ -165222,6 +165234,12 @@
         "display_name": "Obžalovaná (1969).mkv",
         "planned_at": "2026-12-12T09:24:38.875356+00:00",
         "preserve_source_name": true
+      },
+      "claim": {
+        "worker_id": "f7070ca90a4246eb9d43cef9cc4ca837-shard-0",
+        "claimed_at": "2026-12-12T09:24:42.932850+00:00",
+        "lease_expires_at": "2026-12-12T15:24:42.932850+00:00",
+        "run_id": "48947412774"
       }
     },
     "39455810": {
@@ -167515,5 +167533,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:24:38.875373+00:00"
+  "updated_at": "2026-12-12T09:24:43.178940+00:00"
 }
