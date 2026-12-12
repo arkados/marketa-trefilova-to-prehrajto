@@ -171210,18 +171210,24 @@
       }
     },
     "12216": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639024",
+          "reason": "Request failed for https://sdilej.cz/34639024/el-censor-1995-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:58:50.845534+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639024",
         "display_name": "El censor (1995) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:58:45.735996+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "21b9c61638614ae1aed532191f9ab17c-shard-0",
-        "claimed_at": "2026-12-12T10:58:46.161008+00:00",
-        "lease_expires_at": "2026-12-12T16:58:46.161008+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34639024",
+        "requested_at": "2026-12-12T10:58:50.845521+00:00"
       }
     },
     "15372": {
@@ -171775,5 +171781,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:58:46.395060+00:00"
+  "updated_at": "2026-12-12T10:58:50.845540+00:00"
 }
