@@ -167325,12 +167325,24 @@
       }
     },
     "24794": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34706352",
+          "reason": "Request failed for https://sdilej.cz/34706352/nase-deti-2001-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:47:29.632336+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34706352",
         "display_name": "Naše děti (2001) CZ.mp4",
         "planned_at": "2026-12-12T09:47:26.705748+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34706352",
+        "requested_at": "2026-12-12T09:47:29.632318+00:00"
       }
     },
     "31155": {
@@ -168439,5 +168451,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:47:26.705762+00:00"
+  "updated_at": "2026-12-12T09:47:29.632342+00:00"
 }
