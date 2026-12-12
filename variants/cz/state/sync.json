@@ -487307,15 +487307,32 @@
       }
     },
     "13920": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34684505",
+          "reason": "Request failed for https://sdilej.cz/34684505/mr.-johnson-2009-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:09:23.561133+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34684505",
         "display_name": "Mr. Johnson 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:09:15.412874+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34684505",
+        "requested_at": "2026-12-12T11:09:23.561114+00:00"
       }
     },
     "13362": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33767227",
+        "display_name": "Attila (2001) 1080p CZ Dabing",
+        "planned_at": "2026-12-12T11:09:23.011701+00:00"
+      }
     },
     "9225": {
       "attempts": []
@@ -489452,5 +489469,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:09:15.412891+00:00"
+  "updated_at": "2026-12-12T11:09:23.561141+00:00"
 }
