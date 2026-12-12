@@ -166716,12 +166716,24 @@
       }
     },
     "13097": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34679741",
+          "reason": "Request failed for https://sdilej.cz/34679741/hostinec-u-letaveho-draka-1972-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:36:16.987871+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34679741",
         "display_name": "Hostinec U létavého draka (1972) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:36:11.946492+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34679741",
+        "requested_at": "2026-12-12T09:36:16.987856+00:00"
       }
     },
     "31348": {
@@ -167923,5 +167935,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:36:12.229983+00:00"
+  "updated_at": "2026-12-12T09:36:16.987876+00:00"
 }
