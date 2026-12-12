@@ -173058,12 +173058,24 @@
       }
     },
     "37146": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787171",
+          "reason": "Request failed for https://sdilej.cz/34787171/intikam-kad-n-1979-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:42:39.995404+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787171",
         "display_name": "İntikam Kadını (1979).mp4",
         "planned_at": "2026-12-12T11:42:33.977827+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34787171",
+        "requested_at": "2026-12-12T11:42:39.995385+00:00"
       }
     },
     "14721": {
@@ -173353,5 +173365,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:42:33.977842+00:00"
+  "updated_at": "2026-12-12T11:42:39.995412+00:00"
 }
