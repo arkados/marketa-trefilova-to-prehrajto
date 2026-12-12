@@ -167703,12 +167703,24 @@
       }
     },
     "26928": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34709653",
+          "reason": "Request failed for https://sdilej.cz/34709653/bekyne-mniska-2008-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:57:57.105406+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34709653",
         "display_name": "Bekyně mniška (2008) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:57:52.204498+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34709653",
+        "requested_at": "2026-12-12T09:57:57.105391+00:00"
       }
     },
     "14922": {
@@ -168763,5 +168775,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:57:52.204512+00:00"
+  "updated_at": "2026-12-12T09:57:57.105411+00:00"
 }
