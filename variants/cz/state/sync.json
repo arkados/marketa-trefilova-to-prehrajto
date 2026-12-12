@@ -122140,13 +122140,6 @@
           "source_id": "22546836",
           "target_video_id": "30983603",
           "permanent": false,
-          "attempted_at": "2026-12-11T05:04:02.879402+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22546836",
-          "target_video_id": "30983603",
-          "permanent": false,
           "attempted_at": "2026-12-11T09:03:22.582383+00:00"
         },
         {
@@ -122155,6 +122148,14 @@
           "target_video_id": "30983603",
           "permanent": false,
           "attempted_at": "2026-12-11T13:02:10.073420+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "22546836",
+          "target_video_id": "30983603",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T14:51:25.534844+00:00"
         }
       ],
       "last_plan": {
@@ -122168,12 +122169,6 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-11-10T14:21:36.081757+00:00",
         "relay_source_id": "22546836"
-      },
-      "claim": {
-        "worker_id": "d7fb626988874feca31a28deb83a36f7-shard-0",
-        "claimed_at": "2026-12-12T14:49:33.502306+00:00",
-        "lease_expires_at": "2026-12-12T20:49:33.502306+00:00",
-        "run_id": "48972545162"
       }
     },
     "12671": {
@@ -153885,7 +153880,7 @@
       "last_plan": {
         "source_id": "30220774",
         "display_name": "Jak chutnà láska (Jak chutná láska) 720p CZ Dabing",
-        "planned_at": "2026-12-12T14:51:18.931598+00:00"
+        "planned_at": "2026-12-12T14:51:25.031319+00:00"
       },
       "previous_target_id": "30988015",
       "prepared": {
@@ -492917,5 +492912,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:51:19.405464+00:00"
+  "updated_at": "2026-12-12T14:51:25.534865+00:00"
 }
