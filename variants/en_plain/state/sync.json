@@ -166884,12 +166884,24 @@
       }
     },
     "15698": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34640962",
+          "reason": "Request failed for https://sdilej.cz/34640962/stiny-smrti-vrazda-v-pont-aven-2023-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:38:50.496055+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34640962",
         "display_name": "Stíny smrti: Vražda v Pont-Aven (2023) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:38:46.832313+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34640962",
+        "requested_at": "2026-12-12T09:38:50.496036+00:00"
       }
     },
     "13398": {
@@ -168061,5 +168073,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:38:46.832326+00:00"
+  "updated_at": "2026-12-12T09:38:50.496063+00:00"
 }
