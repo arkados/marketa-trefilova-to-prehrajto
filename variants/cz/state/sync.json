@@ -487001,17 +487001,23 @@
       }
     },
     "14642": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29545628",
+          "reason": "Request failed for https://sdilej.cz/29545628/silak.honza.webrip.cz.2020.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:06:03.197985+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29545628",
         "display_name": "Der starke Hans 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:05:54.821540+00:00"
       },
-      "claim": {
-        "worker_id": "097eacd1045c446f8f2d81b89b646299-shard-0",
-        "claimed_at": "2026-12-12T11:05:59.537532+00:00",
-        "lease_expires_at": "2026-12-12T17:05:59.537532+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "29545628",
+        "requested_at": "2026-12-12T11:06:03.197969+00:00"
       }
     },
     "33331": {
@@ -489202,5 +489208,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:05:59.537555+00:00"
+  "updated_at": "2026-12-12T11:06:03.197993+00:00"
 }
