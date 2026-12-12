@@ -94952,11 +94952,23 @@
       }
     },
     "19624": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35074131",
+          "reason": "Request failed for https://sdilej.cz/35074131/andel-exit.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:21:55.156752+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35074131",
         "display_name": "Exit (Eksiteu) SD CZ Dabing",
-        "planned_at": "2026-12-12T09:21:47.179771+00:00"
+        "planned_at": "2026-12-12T09:21:53.143911+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35074131",
+        "requested_at": "2026-12-12T09:21:55.156735+00:00"
       }
     },
     "29584": {
@@ -482180,5 +482192,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:21:47.179787+00:00"
+  "updated_at": "2026-12-12T09:21:55.156756+00:00"
 }
