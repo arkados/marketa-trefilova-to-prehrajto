@@ -486004,11 +486004,23 @@
       }
     },
     "24296": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24696577",
+          "reason": "Request failed for https://sdilej.cz/24696577/svata-hrisnice-1970-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:53:14.318293+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24696577",
         "display_name": "Svatá hříšnice SD CZ Dabing",
         "planned_at": "2026-12-12T10:53:06.444021+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "24696577",
+        "requested_at": "2026-12-12T10:53:14.318272+00:00"
       }
     },
     "37529": {
@@ -488347,5 +488359,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:53:06.444038+00:00"
+  "updated_at": "2026-12-12T10:53:14.318302+00:00"
 }
