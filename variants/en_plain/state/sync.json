@@ -166968,12 +166968,24 @@
       }
     },
     "21581": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788720",
+          "reason": "Request failed for https://sdilej.cz/34788720/dum-na-orechovce-1959-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:40:04.118447+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788720",
         "display_name": "Dům na Ořechovce (1959).mp4",
         "planned_at": "2026-12-12T09:40:01.433721+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34788720",
+        "requested_at": "2026-12-12T09:40:04.118428+00:00"
       }
     },
     "33445": {
@@ -168133,5 +168145,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:40:01.433736+00:00"
+  "updated_at": "2026-12-12T09:40:04.118454+00:00"
 }
