@@ -348974,13 +348974,6 @@
           "source_id": "34445518",
           "target_video_id": "31482087",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:11:33.708045+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34445518",
-          "target_video_id": "31482087",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:16:25.894766+00:00"
         },
         {
@@ -348989,6 +348982,13 @@
           "target_video_id": "31482087",
           "permanent": false,
           "attempted_at": "2026-12-11T11:27:24.666859+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34445518",
+          "target_video_id": "31482087",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:29:50.997238+00:00"
         }
       ],
       "last_plan": {
@@ -349002,12 +349002,6 @@
         "size_bytes": 1138618990,
         "prepared_at": "2026-11-28T00:18:13.196029+00:00",
         "relay_source_id": "34445518"
-      },
-      "claim": {
-        "worker_id": "014d54863e824126bab4db4b097567e0-shard-0",
-        "claimed_at": "2026-12-12T11:29:40.463409+00:00",
-        "lease_expires_at": "2026-12-12T17:29:40.463409+00:00",
-        "run_id": "48947412774"
       }
     },
     "35074": {
@@ -349172,7 +349166,7 @@
       "last_plan": {
         "source_id": "12903538",
         "display_name": "The Promise (2016) SD CZ Dabing",
-        "planned_at": "2026-12-12T11:29:42.696323+00:00"
+        "planned_at": "2026-12-12T11:29:52.006548+00:00"
       },
       "previous_target_id": "31482270",
       "prepared": {
@@ -488273,11 +488267,23 @@
       }
     },
     "16653": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29570141",
+          "reason": "Request failed for https://sdilej.cz/29570141/sedmikraska-2014-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:29:52.454663+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29570141",
         "display_name": "Siebenschön 1080p CZ Dabing",
         "planned_at": "2026-12-12T11:29:43.223548+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29570141",
+        "requested_at": "2026-12-12T11:29:52.454645+00:00"
       }
     },
     "17520": {
@@ -490274,5 +490280,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:29:43.223564+00:00"
+  "updated_at": "2026-12-12T11:29:52.454671+00:00"
 }
