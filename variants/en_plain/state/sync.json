@@ -170958,12 +170958,24 @@
       }
     },
     "14881": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34687341",
+          "reason": "Request failed for https://sdilej.cz/34687341/zizen-1950-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:54:29.976762+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34687341",
         "display_name": "Žízeň (1950) CZ.mp4",
         "planned_at": "2026-12-12T10:54:25.114393+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34687341",
+        "requested_at": "2026-12-12T10:54:29.976746+00:00"
       }
     },
     "17597": {
@@ -171559,5 +171571,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:54:25.261386+00:00"
+  "updated_at": "2026-12-12T10:54:29.976768+00:00"
 }
