@@ -309346,7 +309346,7 @@
       "last_plan": {
         "source_id": "34520962",
         "display_name": "Ploey: You Never Fly Alone 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:19:02.054384+00:00"
+        "planned_at": "2026-12-12T11:20:17.713183+00:00"
       },
       "previous_target_id": "31400865",
       "prepared": {
@@ -309354,6 +309354,12 @@
         "size_bytes": 1906174505,
         "prepared_at": "2026-11-26T06:08:16.959402+00:00",
         "relay_source_id": "34520962"
+      },
+      "claim": {
+        "worker_id": "9cc8e76b071f4cb4ad7fd1db143bbe9e-shard-0",
+        "claimed_at": "2026-12-12T11:20:19.933403+00:00",
+        "lease_expires_at": "2026-12-12T17:20:19.933403+00:00",
+        "run_id": "48947412774"
       }
     },
     "16135": {
@@ -487927,15 +487933,32 @@
       }
     },
     "16654": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29564929",
+          "reason": "Request failed for https://sdilej.cz/29564929/sestka.tahne.svetem.webrip.cz.2014.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:20:20.394682+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29564929",
         "display_name": "Sechse kommen durch die ganze Welt 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:20:09.210616+00:00"
+        "planned_at": "2026-12-12T11:20:18.169139+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29564929",
+        "requested_at": "2026-12-12T11:20:20.394666+00:00"
       }
     },
     "23018": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33701351",
+        "display_name": "Kojak: Ariana SD CZ Dabing",
+        "planned_at": "2026-12-12T11:20:18.647777+00:00"
+      }
     },
     "31334": {
       "attempts": []
@@ -489979,5 +490002,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:20:14.080046+00:00"
+  "updated_at": "2026-12-12T11:20:20.394688+00:00"
 }
