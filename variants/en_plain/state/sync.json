@@ -170307,12 +170307,24 @@
       }
     },
     "35802": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788180",
+          "reason": "Request failed for https://sdilej.cz/34788180/vysiny-1968-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:44:41.835408+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788180",
         "display_name": "Výšiny (1968).mp4",
         "planned_at": "2026-12-12T10:44:37.363668+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34788180",
+        "requested_at": "2026-12-12T10:44:41.835392+00:00"
       }
     },
     "33769": {
@@ -171001,5 +171013,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:44:37.512812+00:00"
+  "updated_at": "2026-12-12T10:44:41.835413+00:00"
 }
