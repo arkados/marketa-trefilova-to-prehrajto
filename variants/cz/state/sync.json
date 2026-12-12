@@ -483835,15 +483835,32 @@
       }
     },
     "24050": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28003140",
+          "reason": "Request failed for https://sdilej.cz/28003140/krb-bez-ohne-1937.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:25:13.798257+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28003140",
         "display_name": "Krb bez ohně SD CZ Dabing",
         "planned_at": "2026-12-12T10:25:06.410370+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28003140",
+        "requested_at": "2026-12-12T10:25:13.798238+00:00"
       }
     },
     "36741": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34523114",
+        "display_name": "O princezně na klíček 1080p CZ Dabing",
+        "planned_at": "2026-12-12T10:25:12.968577+00:00"
+      }
     },
     "21223": {
       "attempts": []
@@ -486511,5 +486528,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:25:06.945741+00:00"
+  "updated_at": "2026-12-12T10:25:13.798264+00:00"
 }
