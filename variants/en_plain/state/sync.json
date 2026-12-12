@@ -171777,12 +171777,24 @@
       }
     },
     "17671": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757977",
+          "reason": "Request failed for https://sdilej.cz/34757977/delenie-majetku-1982-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:09:52.277673+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757977",
         "display_name": "Delenie majetku (1982) SK Dabing.mp4",
         "planned_at": "2026-12-12T11:09:48.298257+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757977",
+        "requested_at": "2026-12-12T11:09:52.277655+00:00"
       }
     },
     "33717": {
@@ -172255,5 +172267,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:09:48.298271+00:00"
+  "updated_at": "2026-12-12T11:09:52.277681+00:00"
 }
