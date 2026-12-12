@@ -136231,6 +136231,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-10T19:25:14.046721+00:00",
         "relay_source_id": "26395720"
+      },
+      "claim": {
+        "worker_id": "1702db11449848a6a59d7bab248e42d8-shard-0",
+        "claimed_at": "2026-12-12T13:34:12.303223+00:00",
+        "lease_expires_at": "2026-12-12T19:34:12.303223+00:00",
+        "run_id": "48972545162"
       }
     },
     "31788": {
@@ -491139,11 +491145,23 @@
       }
     },
     "37330": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34422936",
+          "reason": "Request failed for https://sdilej.cz/34422936/megalomani-the-megalomaniacs-2025--tt30210139--cs-.webdl-1080p.h265-eac3-5.1.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:34:12.733828+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34422936",
         "display_name": "The Megalomaniacs 1080p CZ Dabing",
         "planned_at": "2026-12-12T13:34:06.208045+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34422936",
+        "requested_at": "2026-12-12T13:34:12.733810+00:00"
       }
     },
     "33244": {
@@ -492725,5 +492743,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:34:07.145268+00:00"
+  "updated_at": "2026-12-12T13:34:12.733835+00:00"
 }
