@@ -166695,18 +166695,24 @@
       }
     },
     "12569": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34675927",
+          "reason": "Request failed for https://sdilej.cz/34675927/devce-z-predmesti-anebo-vsecko-prijde-na-jevo-1939-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:35:35.636209+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34675927",
         "display_name": "Děvče z předměstí anebo Všecko příjde na jevo (1939) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:35:29.937424+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "04eca3b33a6c4b768b3bac323dfd267f-shard-0",
-        "claimed_at": "2026-12-12T09:35:33.872483+00:00",
-        "lease_expires_at": "2026-12-12T15:35:33.872483+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34675927",
+        "requested_at": "2026-12-12T09:35:35.636179+00:00"
       }
     },
     "13097": {
@@ -167911,5 +167917,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:35:33.872511+00:00"
+  "updated_at": "2026-12-12T09:35:35.636218+00:00"
 }
