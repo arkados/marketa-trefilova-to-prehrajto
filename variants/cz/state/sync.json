@@ -443639,13 +443639,6 @@
           "source_id": "15626087",
           "target_video_id": "31662277",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:45:47.147439+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "15626087",
-          "target_video_id": "31662277",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:43:50.656032+00:00"
         },
         {
@@ -443654,6 +443647,13 @@
           "target_video_id": "31662277",
           "permanent": false,
           "attempted_at": "2026-12-11T11:50:52.428287+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "15626087",
+          "target_video_id": "31662277",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:08:34.440361+00:00"
         }
       ],
       "last_plan": {
@@ -443667,12 +443667,6 @@
         "size_bytes": 946592402,
         "prepared_at": "2026-12-02T22:10:55.937545+00:00",
         "relay_source_id": "15626087"
-      },
-      "claim": {
-        "worker_id": "5dde45f6cf5a47a2a8bb81d726259c65-shard-0",
-        "claimed_at": "2026-12-12T12:08:27.054487+00:00",
-        "lease_expires_at": "2026-12-12T18:08:27.054487+00:00",
-        "run_id": "48947412774"
       }
     },
     "9750": {
@@ -443893,7 +443887,7 @@
       "last_plan": {
         "source_id": "23505502",
         "display_name": "Zookeeper 1080p CZ Dabing",
-        "planned_at": "2026-12-11T11:50:57.310933+00:00"
+        "planned_at": "2026-12-12T12:08:31.989431+00:00"
       },
       "previous_target_id": "31662380",
       "prepared": {
@@ -443901,6 +443895,12 @@
         "size_bytes": 3041060937,
         "prepared_at": "2026-12-02T22:16:28.490482+00:00",
         "relay_source_id": "23505502"
+      },
+      "claim": {
+        "worker_id": "0ee6056358ff47f38ae35e9c35a3fc70-shard-0",
+        "claimed_at": "2026-12-12T12:08:33.968529+00:00",
+        "lease_expires_at": "2026-12-12T18:08:33.968529+00:00",
+        "run_id": "48947412774"
       }
     },
     "14293": {
@@ -489520,11 +489520,16 @@
       "last_plan": {
         "source_id": "31413666",
         "display_name": "Ženská pomsta 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:08:22.501106+00:00"
+        "planned_at": "2026-12-12T12:08:32.512389+00:00"
       }
     },
     "14735": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34772672",
+        "display_name": "Right in Front of Me 1080p CZ Dabing",
+        "planned_at": "2026-12-12T12:08:32.973025+00:00"
+      }
     },
     "15900": {
       "attempts": []
@@ -491328,5 +491333,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:08:27.054518+00:00"
+  "updated_at": "2026-12-12T12:08:34.440378+00:00"
 }

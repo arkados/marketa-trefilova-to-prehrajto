@@ -173877,12 +173877,24 @@
       }
     },
     "31173": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34751306",
+          "reason": "Request failed for https://sdilej.cz/34751306/tri-musketyri-2005-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:08:34.874244+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34751306",
         "display_name": "Tři mušketýři (2005) CZ Titulky.mp4",
-        "planned_at": "2026-12-12T12:08:22.970341+00:00",
+        "planned_at": "2026-12-12T12:08:33.445962+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34751306",
+        "requested_at": "2026-12-12T12:08:34.874224+00:00"
       }
     },
     "32865": {
@@ -173890,7 +173902,7 @@
       "last_plan": {
         "source_id": "34715892",
         "display_name": "Tvář za oknem (1986) CZ.mp4",
-        "planned_at": "2026-12-12T12:07:55.972322+00:00",
+        "planned_at": "2026-12-12T12:08:33.615133+00:00",
         "preserve_source_name": true
       }
     },
@@ -174079,5 +174091,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:08:22.970356+00:00"
+  "updated_at": "2026-12-12T12:08:34.874250+00:00"
 }
