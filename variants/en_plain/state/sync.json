@@ -169026,12 +169026,24 @@
       }
     },
     "33029": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716043",
+          "reason": "Request failed for https://sdilej.cz/34716043/uz-se-nebojim-1985-cz.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:22:32.649682+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716043",
         "display_name": "Už se nebojím (1985) CZ.mp4",
         "planned_at": "2026-12-12T10:22:25.387567+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34716043",
+        "requested_at": "2026-12-12T10:22:32.649667+00:00"
       }
     },
     "14243": {
@@ -169903,5 +169915,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:22:25.532863+00:00"
+  "updated_at": "2026-12-12T10:22:32.649688+00:00"
 }
