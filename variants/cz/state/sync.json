@@ -479420,11 +479420,23 @@
       }
     },
     "34756": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30930228",
+          "reason": "Request failed for https://sdilej.cz/30930228/krvava-nevesta.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:37:05.466987+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30930228",
         "display_name": "Nevěsta 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:36:59.879937+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30930228",
+        "requested_at": "2026-12-12T09:37:05.466972+00:00"
       }
     },
     "32405": {
@@ -482770,5 +482782,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:37:00.331619+00:00"
+  "updated_at": "2026-12-12T09:37:05.466991+00:00"
 }
