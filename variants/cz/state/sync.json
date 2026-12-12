@@ -480983,11 +480983,23 @@
       }
     },
     "25562": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35099960",
+          "reason": "Request failed for https://sdilej.cz/35099960/vsichni-musi-zemrit-2005-cz-dabing-1080p-fhd.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:54:02.949790+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35099960",
         "display_name": "Všichni musí zemřít 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:53:52.564975+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35099960",
+        "requested_at": "2026-12-12T09:54:02.949773+00:00"
       }
     },
     "23993": {
@@ -484096,5 +484108,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:53:53.686351+00:00"
+  "updated_at": "2026-12-12T09:54:02.949796+00:00"
 }
