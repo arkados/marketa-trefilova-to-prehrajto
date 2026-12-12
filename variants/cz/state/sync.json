@@ -486018,11 +486018,23 @@
       }
     },
     "37529": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34864232",
+          "reason": "Request failed for https://sdilej.cz/34864232/zraloci-batolata-2022-cz-tvrip-1080p-.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:53:56.485953+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34864232",
         "display_name": "Baby Sharks 1080p CZ Dabing",
         "planned_at": "2026-12-12T10:53:45.574663+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34864232",
+        "requested_at": "2026-12-12T10:53:56.485934+00:00"
       }
     },
     "8890": {
@@ -488363,5 +488375,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:53:45.574678+00:00"
+  "updated_at": "2026-12-12T10:53:56.485961+00:00"
 }
