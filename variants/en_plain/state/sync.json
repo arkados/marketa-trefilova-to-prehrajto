@@ -168039,16 +168039,34 @@
       }
     },
     "17592": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757981",
+          "reason": "Request failed for https://sdilej.cz/34757981/crainquebille-1982-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:05:26.874917+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757981",
         "display_name": "Crainquebille (1982) SK Dabing.mp4",
-        "planned_at": "2026-12-12T10:05:14.520845+00:00",
+        "planned_at": "2026-12-12T10:05:25.880297+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757981",
+        "requested_at": "2026-12-12T10:05:26.874899+00:00"
       }
     },
     "37318": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34909882",
+        "display_name": "Nebojte se na Česnečce (1981) CZ Dabing.mp4",
+        "planned_at": "2026-12-12T10:05:26.039675+00:00",
+        "preserve_source_name": true
+      }
     },
     "32652": {
       "attempts": []
@@ -169051,5 +169069,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:05:20.247313+00:00"
+  "updated_at": "2026-12-12T10:05:26.874922+00:00"
 }
