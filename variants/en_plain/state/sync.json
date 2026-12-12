@@ -173247,12 +173247,24 @@
       }
     },
     "7902": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23813657",
+          "reason": "Request failed for https://sdilej.cz/23813657/rivalky-killer-rivalry-cz-720p-2022-malasorte.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:47:36.421914+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23813657",
         "display_name": "Rivalky - Killer Rivalry CZ 720p 2022 - malasorte.mkv",
         "planned_at": "2026-12-12T11:47:31.683213+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "23813657",
+        "requested_at": "2026-12-12T11:47:36.421897+00:00"
       }
     },
     "27867": {
@@ -173521,5 +173533,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:47:31.872024+00:00"
+  "updated_at": "2026-12-12T11:47:36.421920+00:00"
 }
