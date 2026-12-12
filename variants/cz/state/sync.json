@@ -479037,11 +479037,23 @@
       }
     },
     "17656": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788201",
+          "reason": "Request failed for https://sdilej.cz/34788201/pomsta-starej-damy-alebo-na-kazdeho-raz-dojde-1968-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:32:37.958142+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788201",
         "display_name": "Pomsta starej dámy alebo Na každého raz dôjde 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:32:24.141873+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34788201",
+        "requested_at": "2026-12-12T09:32:37.958127+00:00"
       }
     },
     "31068": {
@@ -482442,5 +482454,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:32:34.069672+00:00"
+  "updated_at": "2026-12-12T09:32:37.958147+00:00"
 }
