@@ -481523,15 +481523,32 @@
       }
     },
     "21876": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27793949",
+          "reason": "Request failed for https://sdilej.cz/27793949/tana-a-dva-pistolnici-1967-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:59:50.508241+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27793949",
         "display_name": "Lost in Pajamas SD CZ Dabing",
         "planned_at": "2026-12-12T09:59:33.727536+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27793949",
+        "requested_at": "2026-12-12T09:59:50.508220+00:00"
       }
     },
     "11241": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32363639",
+        "display_name": "Setkání v červenci 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:59:50.091549+00:00"
+      }
     },
     "16417": {
       "attempts": []
@@ -484550,5 +484567,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:59:45.010665+00:00"
+  "updated_at": "2026-12-12T09:59:50.508249+00:00"
 }
