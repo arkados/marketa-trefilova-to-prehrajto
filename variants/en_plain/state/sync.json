@@ -174717,12 +174717,24 @@
       }
     },
     "25381": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34707223",
+          "reason": "Request failed for https://sdilej.cz/34707223/laska-v-horach-2005-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T13:19:24.188726+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34707223",
         "display_name": "Láska v horách (2005) CZ.mp4",
-        "planned_at": "2026-12-12T13:19:14.675774+00:00",
+        "planned_at": "2026-12-12T13:19:23.160931+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34707223",
+        "requested_at": "2026-12-12T13:19:24.188708+00:00"
       }
     },
     "91754109": {
@@ -174730,7 +174742,7 @@
       "last_plan": {
         "source_id": "18260160",
         "display_name": "Ojetá auta - Used Cars.1980.CZ titulky vložené do obrazu.Komedie..mkv",
-        "planned_at": "2026-12-12T13:18:46.480108+00:00",
+        "planned_at": "2026-12-12T13:19:23.310204+00:00",
         "preserve_source_name": true
       }
     },
@@ -174799,5 +174811,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:19:14.675789+00:00"
+  "updated_at": "2026-12-12T13:19:24.188731+00:00"
 }
