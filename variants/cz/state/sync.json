@@ -480723,17 +480723,23 @@
       }
     },
     "28866": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23605975",
+          "reason": "Request failed for https://sdilej.cz/23605975/zlate-rybky.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:51:38.453587+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23605975",
         "display_name": "Zlaté rybičky SD CZ Dabing",
         "planned_at": "2026-12-12T09:51:22.873447+00:00"
       },
-      "claim": {
-        "worker_id": "05e589b71e334e29bc065ed32577be96-shard-0",
-        "claimed_at": "2026-12-12T09:51:33.710829+00:00",
-        "lease_expires_at": "2026-12-12T15:51:33.710829+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "23605975",
+        "requested_at": "2026-12-12T09:51:38.453575+00:00"
       }
     },
     "28156": {
@@ -483893,5 +483899,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:51:34.287315+00:00"
+  "updated_at": "2026-12-12T09:51:38.453591+00:00"
 }
