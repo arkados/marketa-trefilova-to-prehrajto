@@ -178347,7 +178347,13 @@
         "target_video_id": "32028900",
         "size_bytes": 2157695798,
         "prepared_at": "2026-12-12T20:52:27.083556+00:00",
-        "relay_source_id": "34758070"
+        "relay_source_id": "34758070",
+        "transfer_receipt": {
+          "target_video_id": "32028900",
+          "size_bytes": 2157695798,
+          "source_bytes_read": 2157695798,
+          "http_status": 201
+        }
       }
     },
     "22644": {
@@ -178416,12 +178422,18 @@
       "last_plan": {
         "source_id": "34787147",
         "display_name": "Diskjockey (1980).mp4",
-        "planned_at": "2026-12-12T20:54:41.530243+00:00",
+        "planned_at": "2026-12-12T20:55:42.521268+00:00",
         "preserve_source_name": true
       },
       "source_repair_requested": {
         "source_id": "34787147",
         "requested_at": "2026-12-12T15:23:51.315943+00:00"
+      },
+      "claim": {
+        "worker_id": "7dd4d4ff8ff84c1a8ac7bd7e6ff8a97b-shard-0",
+        "claimed_at": "2026-12-12T20:55:42.713434+00:00",
+        "lease_expires_at": "2026-12-13T02:55:42.713434+00:00",
+        "run_id": "49002183535"
       }
     },
     "17607": {
@@ -183148,5 +183160,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:55:26.213278+00:00"
+  "updated_at": "2026-12-12T20:55:42.905235+00:00"
 }
