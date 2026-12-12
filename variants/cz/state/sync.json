@@ -480703,11 +480703,23 @@
       }
     },
     "30304": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787620",
+          "reason": "Request failed for https://sdilej.cz/34787620/bohousuv-syn-1976-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:51:18.697007+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34787620",
         "display_name": "Bohoušův syn 1080p CZ Dabing",
         "planned_at": "2026-12-12T09:51:12.655253+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34787620",
+        "requested_at": "2026-12-12T09:51:18.696989+00:00"
       }
     },
     "28866": {
@@ -483853,5 +483865,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:51:12.655269+00:00"
+  "updated_at": "2026-12-12T09:51:18.697014+00:00"
 }
