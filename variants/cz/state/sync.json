@@ -153205,7 +153205,7 @@
       "last_plan": {
         "source_id": "34856824",
         "display_name": "Long Live the Family! (Rodina je základ státu) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:06:56.640621+00:00"
+        "planned_at": "2026-12-12T12:07:02.802591+00:00"
       },
       "previous_target_id": "30987939",
       "prepared": {
@@ -440276,13 +440276,6 @@
           "source_id": "28552208",
           "target_video_id": "31653024",
           "permanent": false,
-          "attempted_at": "2026-12-11T03:45:00.372709+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28552208",
-          "target_video_id": "31653024",
-          "permanent": false,
           "attempted_at": "2026-12-11T07:42:53.693666+00:00"
         },
         {
@@ -440291,6 +440284,13 @@
           "target_video_id": "31653024",
           "permanent": false,
           "attempted_at": "2026-12-11T11:49:46.498791+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "28552208",
+          "target_video_id": "31653024",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:07:01.693057+00:00"
         }
       ],
       "last_plan": {
@@ -440304,12 +440304,6 @@
         "size_bytes": 3892367060,
         "prepared_at": "2026-12-02T17:21:48.527437+00:00",
         "relay_source_id": "28552208"
-      },
-      "claim": {
-        "worker_id": "281174a8e36a475e82aa3e59d30a31a7-shard-0",
-        "claimed_at": "2026-12-12T12:06:55.589414+00:00",
-        "lease_expires_at": "2026-12-12T18:06:55.589414+00:00",
-        "run_id": "48947412774"
       }
     },
     "9806": {
@@ -489436,11 +489430,23 @@
       }
     },
     "15477": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33643279",
+          "reason": "Request failed for https://sdilej.cz/33643279/baked.with.a.kiss.webrip.cz.2022.1080p.mkv (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T12:07:03.323524+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33643279",
         "display_name": "Baked with a Kiss 1080p CZ Dabing",
         "planned_at": "2026-12-12T12:06:57.105764+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33643279",
+        "requested_at": "2026-12-12T12:07:03.323505+00:00"
       }
     },
     "16520": {
@@ -491260,5 +491266,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:06:57.105781+00:00"
+  "updated_at": "2026-12-12T12:07:03.323532+00:00"
 }
