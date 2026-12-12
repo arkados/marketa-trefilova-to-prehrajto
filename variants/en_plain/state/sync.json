@@ -167208,18 +167208,24 @@
       }
     },
     "78099549": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29291355",
+          "reason": "Request failed for https://sdilej.cz/29291355/cervnove-dny-1961-cs-film.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:45:05.556017+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29291355",
         "display_name": "Červnové dny-1961 CS film.mp4",
         "planned_at": "2026-12-12T09:44:56.450482+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "d38571915ce8497aaac49eb423515bb1-shard-0",
-        "claimed_at": "2026-12-12T09:45:01.076999+00:00",
-        "lease_expires_at": "2026-12-12T15:45:01.076999+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "29291355",
+        "requested_at": "2026-12-12T09:45:05.555999+00:00"
       }
     },
     "29423": {
@@ -168343,5 +168349,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:45:01.077033+00:00"
+  "updated_at": "2026-12-12T09:45:05.556024+00:00"
 }
