@@ -484395,15 +484395,32 @@
       }
     },
     "24293": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30245292",
+          "reason": "Request failed for https://sdilej.cz/30245292/maturita-za-skolou-1973-cz.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:31:49.098762+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30245292",
         "display_name": "Maturita za školou SD CZ Dabing",
         "planned_at": "2026-12-12T10:31:39.392128+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30245292",
+        "requested_at": "2026-12-12T10:31:49.098742+00:00"
       }
     },
     "11790": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34674725",
+        "display_name": "Veverka a kouzelná mušle SD CZ Dabing",
+        "planned_at": "2026-12-12T10:31:48.400153+00:00"
+      }
     },
     "13019": {
       "attempts": []
@@ -486987,5 +487004,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:31:39.942853+00:00"
+  "updated_at": "2026-12-12T10:31:49.098768+00:00"
 }
