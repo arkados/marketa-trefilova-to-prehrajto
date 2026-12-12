@@ -9529,6 +9529,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "d6eda55881e4481095caaa7516d37951-shard-0",
+        "claimed_at": "2026-12-12T09:37:43.306715+00:00",
+        "lease_expires_at": "2026-12-12T15:37:43.306715+00:00",
+        "run_id": "48947412774"
       }
     },
     "29922": {
@@ -479464,11 +479470,34 @@
       "last_plan": {
         "source_id": "34785939",
         "display_name": "Parta za milión SD CZ Dabing",
-        "planned_at": "2026-12-12T09:37:38.789033+00:00"
+        "planned_at": "2026-12-12T09:37:45.535035+00:00"
+      },
+      "claim": {
+        "worker_id": "f45d2bc9608b4b8990457becac4e362b-shard-0",
+        "claimed_at": "2026-12-12T09:37:47.939023+00:00",
+        "lease_expires_at": "2026-12-12T15:37:47.939023+00:00",
+        "run_id": "48947412774"
       }
     },
     "25239": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31419035",
+          "reason": "Request failed for https://sdilej.cz/31419035/vanice-1962-drama-full-hd-60fps.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:37:48.481771+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "31419035",
+        "display_name": "Vánice 1080p CZ Dabing",
+        "planned_at": "2026-12-12T09:37:46.111567+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31419035",
+        "requested_at": "2026-12-12T09:37:48.481748+00:00"
+      }
     },
     "30715": {
       "attempts": []
@@ -482799,5 +482828,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:37:38.789051+00:00"
+  "updated_at": "2026-12-12T09:37:48.481776+00:00"
 }
