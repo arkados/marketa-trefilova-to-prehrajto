@@ -137855,7 +137855,7 @@
       "last_plan": {
         "source_id": "33873702",
         "display_name": "Cutter's Way 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:43:27.428132+00:00"
+        "planned_at": "2026-12-12T14:43:33.416667+00:00"
       },
       "previous_target_id": "30985656",
       "prepared": {
@@ -137863,6 +137863,12 @@
         "size_bytes": 2700000000,
         "prepared_at": "2026-11-10T21:02:36.663487+00:00",
         "relay_source_id": "33873702"
+      },
+      "claim": {
+        "worker_id": "34e1201b10aa45a5b34a98300550fd81-shard-0",
+        "claimed_at": "2026-12-12T14:43:34.500504+00:00",
+        "lease_expires_at": "2026-12-12T20:43:34.500504+00:00",
+        "run_id": "48972545162"
       }
     },
     "31026": {
@@ -137870,13 +137876,6 @@
     },
     "3036": {
       "attempts": [
-        {
-          "status": "target_processing",
-          "source_id": "30548877",
-          "target_video_id": "30985657",
-          "permanent": false,
-          "attempted_at": "2026-12-11T05:02:50.516004+00:00"
-        },
         {
           "status": "target_processing",
           "source_id": "30548877",
@@ -137890,6 +137889,14 @@
           "target_video_id": "30985657",
           "permanent": false,
           "attempted_at": "2026-12-11T13:01:02.680612+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "30548877",
+          "target_video_id": "30985657",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T14:44:03.358120+00:00"
         }
       ],
       "last_plan": {
@@ -137903,12 +137910,6 @@
         "size_bytes": 4600000000,
         "prepared_at": "2026-11-10T21:02:55.982384+00:00",
         "relay_source_id": "30548877"
-      },
-      "claim": {
-        "worker_id": "56453be2e53a449ba507f8459371365e-shard-0",
-        "claimed_at": "2026-12-12T14:42:11.012162+00:00",
-        "lease_expires_at": "2026-12-12T20:42:11.012162+00:00",
-        "run_id": "48972545162"
       }
     },
     "23611": {
@@ -491356,7 +491357,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T14:43:27.891889+00:00"
+        "planned_at": "2026-12-12T14:43:33.880528+00:00"
       }
     },
     "4049": {
@@ -492908,5 +492909,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:43:27.891906+00:00"
+  "updated_at": "2026-12-12T14:44:03.358138+00:00"
 }
