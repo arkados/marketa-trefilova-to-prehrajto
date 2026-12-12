@@ -166821,12 +166821,24 @@
       }
     },
     "14556": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34640051",
+          "reason": "Request failed for https://sdilej.cz/34640051/antigona-jak-se-opovazujeme-2020-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:37:26.968729+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34640051",
         "display_name": "Antigona – Jak se opovažujeme? (2020) CZ Dabing.mp4",
         "planned_at": "2026-12-12T09:37:22.364633+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34640051",
+        "requested_at": "2026-12-12T09:37:26.968711+00:00"
       }
     },
     "33873": {
@@ -168013,5 +168025,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:37:22.510435+00:00"
+  "updated_at": "2026-12-12T09:37:26.968736+00:00"
 }
