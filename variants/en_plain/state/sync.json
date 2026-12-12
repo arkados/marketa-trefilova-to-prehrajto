@@ -168123,18 +168123,24 @@
       }
     },
     "16840": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695299",
+          "reason": "Request failed for https://sdilej.cz/34695299/o-princi-ktery-mel-smulu-1990-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:06:27.032953+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695299",
         "display_name": "O princi, který měl smůlu (1990) CZ Dabing.mp4",
         "planned_at": "2026-12-12T10:06:16.886950+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "9ebcd4334e504436a2a1e72d2ee6b663-shard-0",
-        "claimed_at": "2026-12-12T10:06:17.764268+00:00",
-        "lease_expires_at": "2026-12-12T16:06:17.764268+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34695299",
+        "requested_at": "2026-12-12T10:06:27.032935+00:00"
       }
     },
     "13214": {
@@ -169135,5 +169141,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:06:17.764292+00:00"
+  "updated_at": "2026-12-12T10:06:27.032958+00:00"
 }
