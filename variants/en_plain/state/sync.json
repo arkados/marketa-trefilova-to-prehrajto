@@ -168669,12 +168669,24 @@
       }
     },
     "12764": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757974",
+          "reason": "Request failed for https://sdilej.cz/34757974/tusenie-1982-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:15:18.351099+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757974",
         "display_name": "Tušenie (1982) SK Dabing.mp4",
         "planned_at": "2026-12-12T10:15:12.767699+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757974",
+        "requested_at": "2026-12-12T10:15:18.351080+00:00"
       }
     },
     "16474": {
@@ -169591,5 +169603,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:15:12.767714+00:00"
+  "updated_at": "2026-12-12T10:15:18.351106+00:00"
 }
