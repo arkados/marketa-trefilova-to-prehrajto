@@ -167682,12 +167682,24 @@
       }
     },
     "15076": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34639075",
+          "reason": "Request failed for https://sdilej.cz/34639075/origins-unknown-the-alien-presence-on-earth-2021-cz-titulky.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:57:34.206303+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34639075",
         "display_name": "Origins Unknown: The Alien Presence on Earth (2021) CZ titulky.mp4",
         "planned_at": "2026-12-12T09:57:29.715747+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34639075",
+        "requested_at": "2026-12-12T09:57:34.206283+00:00"
       }
     },
     "26928": {
@@ -168751,5 +168763,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:57:29.715762+00:00"
+  "updated_at": "2026-12-12T09:57:34.206310+00:00"
 }
