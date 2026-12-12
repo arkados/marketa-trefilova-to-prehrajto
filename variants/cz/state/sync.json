@@ -483506,17 +483506,23 @@
       }
     },
     "36856": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30864154",
+          "reason": "Request failed for https://sdilej.cz/30864154/dnes-o-pul-jedenacte-krimi-1949-.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:21:25.889658+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30864154",
         "display_name": "Dnes o půl jedenácté SD CZ Dabing",
         "planned_at": "2026-12-12T10:21:17.904599+00:00"
       },
-      "claim": {
-        "worker_id": "dcf2597d702a4bd1bd26120a3e3cbb2b-shard-0",
-        "claimed_at": "2026-12-12T10:21:22.121699+00:00",
-        "lease_expires_at": "2026-12-12T16:21:22.121699+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "30864154",
+        "requested_at": "2026-12-12T10:21:25.889640+00:00"
       }
     },
     "24151": {
@@ -486239,5 +486245,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:21:22.121723+00:00"
+  "updated_at": "2026-12-12T10:21:25.889665+00:00"
 }
