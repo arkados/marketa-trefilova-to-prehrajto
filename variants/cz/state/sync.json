@@ -476185,17 +476185,23 @@
       }
     },
     "32575": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30186873",
+          "reason": "Source detail has no authenticated download link; source_id=30186873",
+          "permanent": false,
+          "attempted_at": "2026-12-12T02:28:23.864084+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30186873",
         "display_name": "Dvě z Paříže 1080p CZ Dabing",
         "planned_at": "2026-12-12T02:28:17.007451+00:00"
       },
-      "claim": {
-        "worker_id": "143c30edeac245869c7a2b164c5156a6-shard-0",
-        "claimed_at": "2026-12-12T02:28:18.308513+00:00",
-        "lease_expires_at": "2026-12-12T08:28:18.308513+00:00",
-        "run_id": "48901394159"
+      "source_repair_requested": {
+        "source_id": "30186873",
+        "requested_at": "2026-12-12T02:28:23.864070+00:00"
       }
     },
     "34053": {
@@ -479946,5 +479952,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T02:28:18.308533+00:00"
+  "updated_at": "2026-12-12T02:28:23.864091+00:00"
 }
