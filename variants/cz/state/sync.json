@@ -479400,17 +479400,23 @@
       }
     },
     "26168": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788470",
+          "reason": "Request failed for https://sdilej.cz/34788470/7-zabitych-1965-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:36:48.001813+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788470",
         "display_name": "Seven Days in a Week SD CZ Dabing",
         "planned_at": "2026-12-12T09:36:34.721296+00:00"
       },
-      "claim": {
-        "worker_id": "8ab0fa0a7ab443c38eac2e24bbe271c0-shard-0",
-        "claimed_at": "2026-12-12T09:36:39.684567+00:00",
-        "lease_expires_at": "2026-12-12T15:36:39.684567+00:00",
-        "run_id": "48947412774"
+      "source_repair_requested": {
+        "source_id": "34788470",
+        "requested_at": "2026-12-12T09:36:48.001799+00:00"
       }
     },
     "34756": {
@@ -482754,5 +482760,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:36:40.100168+00:00"
+  "updated_at": "2026-12-12T09:36:48.001818+00:00"
 }
