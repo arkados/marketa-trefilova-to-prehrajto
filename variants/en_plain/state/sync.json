@@ -173583,12 +173583,24 @@
       }
     },
     "36901": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756424",
+          "reason": "Request failed for https://sdilej.cz/34756424/sneh-2022-sk-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:58:04.372538+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756424",
         "display_name": "Sneh (2022) SK Dabing.mp4",
-        "planned_at": "2026-12-12T11:57:54.856592+00:00",
+        "planned_at": "2026-12-12T11:58:03.461870+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34756424",
+        "requested_at": "2026-12-12T11:58:04.372520+00:00"
       }
     },
     "31073": {
@@ -173596,7 +173608,7 @@
       "last_plan": {
         "source_id": "34731882",
         "display_name": "Urzila Carlson: Překvalifikovaná zoufalka (2020) CZ Titulky.mp4",
-        "planned_at": "2026-12-12T11:57:55.148227+00:00",
+        "planned_at": "2026-12-12T11:58:03.643922+00:00",
         "preserve_source_name": true
       }
     },
@@ -173809,5 +173821,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:57:55.148243+00:00"
+  "updated_at": "2026-12-12T11:58:04.372544+00:00"
 }
