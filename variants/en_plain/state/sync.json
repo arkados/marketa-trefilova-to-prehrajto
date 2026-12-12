@@ -171819,12 +171819,24 @@
       }
     },
     "27307": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34721607",
+          "reason": "Request failed for https://sdilej.cz/34721607/babylon-central-2010-cz-dabing.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T11:10:54.476489+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34721607",
         "display_name": "Babylon Central (2010) CZ Dabing.mp4",
         "planned_at": "2026-12-12T11:10:49.900643+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34721607",
+        "requested_at": "2026-12-12T11:10:54.476476+00:00"
       }
     },
     "15381": {
@@ -172291,5 +172303,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:10:49.900656+00:00"
+  "updated_at": "2026-12-12T11:10:54.476493+00:00"
 }
