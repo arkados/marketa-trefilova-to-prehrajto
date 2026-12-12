@@ -281699,13 +281699,6 @@
           "source_id": "24659069",
           "target_video_id": "31365701",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:00:08.742790+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "24659069",
-          "target_video_id": "31365701",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:08:29.910408+00:00"
         },
         {
@@ -281714,6 +281707,14 @@
           "target_video_id": "31365701",
           "permanent": false,
           "attempted_at": "2026-12-11T15:16:17.854231+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "24659069",
+          "target_video_id": "31365701",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-12T23:26:57.851740+00:00"
         }
       ],
       "last_plan": {
@@ -281727,12 +281728,6 @@
         "size_bytes": 1104382814,
         "prepared_at": "2026-11-25T09:38:10.465551+00:00",
         "relay_source_id": "24659069"
-      },
-      "claim": {
-        "worker_id": "f73917fe850340a78d4fac398a50ff75-shard-0",
-        "claimed_at": "2026-12-12T23:25:23.290457+00:00",
-        "lease_expires_at": "2026-12-13T05:25:23.290457+00:00",
-        "run_id": "49027554162"
       }
     },
     "32178": {
@@ -283073,7 +283068,7 @@
       "last_plan": {
         "source_id": "35185142",
         "display_name": "Hart's War 1080p CZ Dabing",
-        "planned_at": "2026-12-12T23:26:04.893440+00:00"
+        "planned_at": "2026-12-12T23:26:36.758353+00:00"
       },
       "previous_target_id": "31366722",
       "prepared": {
@@ -283081,6 +283076,12 @@
         "size_bytes": 2927419638,
         "prepared_at": "2026-11-25T10:31:50.154990+00:00",
         "relay_source_id": "35185142"
+      },
+      "claim": {
+        "worker_id": "06fb6c15cbaf4f21a06b9ad2296643b9-shard-0",
+        "claimed_at": "2026-12-12T23:26:37.920047+00:00",
+        "lease_expires_at": "2026-12-13T05:26:37.920047+00:00",
+        "run_id": "49027554162"
       }
     },
     "31611": {
@@ -491509,7 +491510,7 @@
       "last_plan": {
         "source_id": "27899131",
         "display_name": "Večírek 4K CZ Dabing",
-        "planned_at": "2026-12-12T23:26:05.375540+00:00"
+        "planned_at": "2026-12-12T23:26:37.251016+00:00"
       }
     },
     "4049": {
@@ -493066,5 +493067,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T23:26:05.375557+00:00"
+  "updated_at": "2026-12-12T23:26:57.851757+00:00"
 }
