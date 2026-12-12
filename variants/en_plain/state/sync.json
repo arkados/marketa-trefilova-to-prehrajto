@@ -169089,12 +169089,24 @@
       }
     },
     "31569": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786083",
+          "reason": "Request failed for https://sdilej.cz/34786083/muka-obraznosti-1990-.mp4 (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T10:24:36.373392+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786083",
         "display_name": "Muka obraznosti (1990).mp4",
         "planned_at": "2026-12-12T10:24:33.432732+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34786083",
+        "requested_at": "2026-12-12T10:24:36.373375+00:00"
       }
     },
     "13078": {
@@ -169969,5 +169981,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:24:33.432744+00:00"
+  "updated_at": "2026-12-12T10:24:36.373398+00:00"
 }
