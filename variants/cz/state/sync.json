@@ -481003,11 +481003,23 @@
       }
     },
     "23993": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23691041",
+          "reason": "Request failed for https://sdilej.cz/23691041/navraty-1972-lenka-korinkova-zdeno791.avi (HTTP 403)",
+          "permanent": false,
+          "attempted_at": "2026-12-12T09:54:24.679059+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23691041",
         "display_name": "Návraty SD CZ Dabing",
         "planned_at": "2026-12-12T09:54:18.704180+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "23691041",
+        "requested_at": "2026-12-12T09:54:24.679041+00:00"
       }
     },
     "13022": {
@@ -484113,5 +484125,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:54:19.149584+00:00"
+  "updated_at": "2026-12-12T09:54:24.679065+00:00"
 }
