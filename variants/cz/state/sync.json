@@ -496896,11 +496896,23 @@
       }
     },
     "33190": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26779747",
+          "reason": "Request failed for https://sdilej.cz/26779747/hodina-zivota-1981-bara-stepanova-zdeno791.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:48:39.394234+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26779747",
         "display_name": "Hodina života SD CZ Dabing",
         "planned_at": "2026-12-13T02:48:29.502391+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "26779747",
+        "requested_at": "2026-12-13T02:48:39.394209+00:00"
       }
     },
     "14979": {
@@ -496909,10 +496921,21 @@
         "source_id": "19270014",
         "display_name": "The Enchanted Christmas Cake 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:48:29.828466+00:00"
+      },
+      "claim": {
+        "worker_id": "496b8d361c3a4dd0b6de71aa719ec741-shard-0",
+        "claimed_at": "2026-12-13T02:48:38.528525+00:00",
+        "lease_expires_at": "2026-12-13T08:48:38.528525+00:00",
+        "run_id": "49050983794"
       }
     },
     "37388": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34910200",
+        "display_name": "Z pekla do pekla 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:48:39.064908+00:00"
+      }
     },
     "10095": {
       "attempts": []
@@ -497696,5 +497719,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:48:29.828485+00:00"
+  "updated_at": "2026-12-13T02:48:39.394241+00:00"
 }
