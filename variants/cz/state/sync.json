@@ -394267,13 +394267,6 @@
           "source_id": "16635837",
           "target_video_id": "31567651",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:31:08.126085+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "16635837",
-          "target_video_id": "31567651",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:39:34.718377+00:00"
         },
         {
@@ -394282,6 +394275,13 @@
           "target_video_id": "31567651",
           "permanent": false,
           "attempted_at": "2026-12-12T11:48:32.085310+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "16635837",
+          "target_video_id": "31567651",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:18:32.604051+00:00"
         }
       ],
       "last_plan": {
@@ -394295,12 +394295,6 @@
         "size_bytes": 921448070,
         "prepared_at": "2026-11-30T08:26:52.684535+00:00",
         "relay_source_id": "16635837"
-      },
-      "claim": {
-        "worker_id": "9acb6c79a1a644bbbcaefe5b0d54de85-shard-0",
-        "claimed_at": "2026-12-13T14:18:27.609567+00:00",
-        "lease_expires_at": "2026-12-13T20:18:27.609567+00:00",
-        "run_id": "49099241424"
       }
     },
     "25538": {
@@ -394861,7 +394855,7 @@
       "last_plan": {
         "source_id": "14277574",
         "display_name": "2 Lava 2 Lantula (2 Lava 2 Lantula!) SD CZ Dabing",
-        "planned_at": "2026-12-13T14:18:28.190266+00:00"
+        "planned_at": "2026-12-13T14:18:33.709281+00:00"
       },
       "previous_target_id": "31568115",
       "prepared": {
@@ -500897,6 +500891,13 @@
           "reason": "Request failed for https://sdilej.cz/34695254/mestecko-international-falls-2019-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:37:11.498988+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695254",
+          "reason": "Request failed for https://sdilej.cz/34695254/mestecko-international-falls-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:18:34.193797+00:00"
         }
       ],
       "last_plan": {
@@ -500906,7 +500907,7 @@
       },
       "source_repair_requested": {
         "source_id": "34695254",
-        "requested_at": "2026-12-13T02:37:11.498965+00:00"
+        "requested_at": "2026-12-13T14:18:34.193773+00:00"
       }
     },
     "13924": {
@@ -507765,5 +507766,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:18:28.752696+00:00"
+  "updated_at": "2026-12-13T14:18:34.193805+00:00"
 }
