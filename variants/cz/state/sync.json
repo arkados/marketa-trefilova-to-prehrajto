@@ -196555,7 +196555,7 @@
       "last_plan": {
         "source_id": "11919025",
         "display_name": "Ransom (1996) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T19:45:33.206778+00:00"
+        "planned_at": "2026-12-13T02:12:58.803941+00:00"
       },
       "previous_target_id": "31191067",
       "prepared": {
@@ -196563,6 +196563,12 @@
         "size_bytes": 2700000000,
         "prepared_at": "2026-11-19T21:49:16.920631+00:00",
         "relay_source_id": "11919025"
+      },
+      "claim": {
+        "worker_id": "c65492483d7347f6822887a09124a6c8-shard-0",
+        "claimed_at": "2026-12-13T02:13:00.464151+00:00",
+        "lease_expires_at": "2026-12-13T08:13:00.464151+00:00",
+        "run_id": "49050983794"
       }
     },
     "19515": {
@@ -493547,15 +493553,32 @@
       }
     },
     "15805": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694223",
+          "reason": "Request failed for https://sdilej.cz/34694223/laska-pod-psa-2023-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:13:00.851078+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694223",
         "display_name": "The Dog Lover's Guide to Dating 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:12:44.709616+00:00"
+        "planned_at": "2026-12-13T02:12:59.168012+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34694223",
+        "requested_at": "2026-12-13T02:13:00.851060+00:00"
       }
     },
     "14124": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31095789",
+        "display_name": "Deadly Daughter Switch SD CZ Dabing",
+        "planned_at": "2026-12-13T02:12:59.510333+00:00"
+      }
     },
     "28896": {
       "attempts": []
@@ -494864,5 +494887,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:12:52.596992+00:00"
+  "updated_at": "2026-12-13T02:13:00.851081+00:00"
 }
