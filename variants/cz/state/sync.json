@@ -436257,13 +436257,6 @@
           "source_id": "34064054",
           "reason": "Source detail has no authenticated download link; source_id=34064054",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:15:23.872682+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34064054",
-          "reason": "Source detail has no authenticated download link; source_id=34064054",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:07:39.827837+00:00"
         },
         {
@@ -436272,6 +436265,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34064054",
           "permanent": false,
           "attempted_at": "2026-12-10T23:38:16.149977+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34064054",
+          "reason": "Request failed for https://sdilej.cz/34064054/hodina-nejistoty-2021-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:25:28.785124+00:00"
         }
       ],
       "last_plan": {
@@ -436281,7 +436281,7 @@
       },
       "source_repair_requested": {
         "source_id": "34064054",
-        "requested_at": "2026-12-10T23:38:16.149953+00:00"
+        "requested_at": "2026-12-13T03:25:28.785110+00:00"
       }
     },
     "18918": {
@@ -437122,6 +437122,12 @@
       "source_repair_requested": {
         "source_id": "34942605",
         "requested_at": "2026-12-10T23:38:19.978630+00:00"
+      },
+      "claim": {
+        "worker_id": "b0f89e1523bf4f44aa9b9405aa020254-shard-0",
+        "claimed_at": "2026-12-13T03:25:28.381454+00:00",
+        "lease_expires_at": "2026-12-13T09:25:28.381454+00:00",
+        "run_id": "49050983794"
       }
     },
     "8570": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:25:24.694633+00:00"
+  "updated_at": "2026-12-13T03:25:28.785128+00:00"
 }
