@@ -499548,17 +499548,23 @@
       }
     },
     "6184": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34059236",
+          "reason": "Request failed for https://sdilej.cz/34059236/noc-v-muzeu-2-2009-uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:06:54.109734+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34059236",
         "display_name": "Night at the Museum: Battle of the Smithsonian 4K CZ Dabing",
         "planned_at": "2026-12-13T03:06:44.920746+00:00"
       },
-      "claim": {
-        "worker_id": "2b7b92856c3c46ccbd3066eeda09c4ae-shard-0",
-        "claimed_at": "2026-12-13T03:06:50.134489+00:00",
-        "lease_expires_at": "2026-12-13T09:06:50.134489+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34059236",
+        "requested_at": "2026-12-13T03:06:54.109716+00:00"
       }
     },
     "6390": {
@@ -499941,5 +499947,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:06:50.515920+00:00"
+  "updated_at": "2026-12-13T03:06:54.109739+00:00"
 }
