@@ -498908,15 +498908,32 @@
       }
     },
     "17066": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "17222495",
+          "reason": "Request failed for https://sdilej.cz/17222495/jak-na-zaletniky-porady.na.zdrady.2017.1080p.webrip.cz.dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:02:49.173451+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "17222495",
         "display_name": "Porady na zdrady 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:02:41.710811+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "17222495",
+        "requested_at": "2026-12-13T03:02:49.173424+00:00"
       }
     },
     "30315": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31645556",
+        "display_name": "Bikini Summer II SD CZ Dabing",
+        "planned_at": "2026-12-13T03:02:48.723486+00:00"
+      }
     },
     "35254": {
       "attempts": []
@@ -499397,5 +499414,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:02:42.044943+00:00"
+  "updated_at": "2026-12-13T03:02:49.173459+00:00"
 }
