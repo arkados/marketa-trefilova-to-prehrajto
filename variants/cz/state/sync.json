@@ -494721,15 +494721,32 @@
       }
     },
     "30395": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713493",
+          "reason": "Request failed for https://sdilej.cz/34713493/fotbalova-chuva-2011-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:35:08.255006+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713493",
         "display_name": "The Soccer Nanny 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:35:03.151834+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713493",
+        "requested_at": "2026-12-13T02:35:08.254978+00:00"
       }
     },
     "14964": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34688968",
+        "display_name": "A Sister's Grudge 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:35:07.913837+00:00"
+      }
     },
     "31182": {
       "attempts": []
@@ -495861,5 +495878,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:35:03.528694+00:00"
+  "updated_at": "2026-12-13T02:35:08.255013+00:00"
 }
