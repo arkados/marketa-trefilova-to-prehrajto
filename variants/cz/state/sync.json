@@ -498828,17 +498828,23 @@
       }
     },
     "10167": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21105641",
+          "reason": "Request failed for https://sdilej.cz/21105641/noc-v-eagle-inn-night.at.the.eagle.inn.2021.1080p.webrip.cz.dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:02:17.934546+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21105641",
         "display_name": "Night at the Eagle Inn 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:02:10.352205+00:00"
       },
-      "claim": {
-        "worker_id": "85c76a0e0bbf41d1a883392754749385-shard-0",
-        "claimed_at": "2026-12-13T03:02:14.405593+00:00",
-        "lease_expires_at": "2026-12-13T09:02:14.405593+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "21105641",
+        "requested_at": "2026-12-13T03:02:17.934520+00:00"
       }
     },
     "31034": {
@@ -499335,5 +499341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:02:14.405618+00:00"
+  "updated_at": "2026-12-13T03:02:17.934566+00:00"
 }
