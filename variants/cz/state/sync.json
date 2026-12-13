@@ -479167,6 +479167,13 @@
           "reason": "Request failed for https://sdilej.cz/34404209/certovska-poudacka-1966-aihd.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:29:34.019950+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34404209",
+          "reason": "Request failed for https://sdilej.cz/34404209/certovska-poudacka-1966-aihd.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:11:02.030298+00:00"
         }
       ],
       "last_plan": {
@@ -479176,7 +479183,7 @@
       },
       "source_repair_requested": {
         "source_id": "34404209",
-        "requested_at": "2026-12-12T09:29:34.019935+00:00"
+        "requested_at": "2026-12-13T04:11:02.030280+00:00"
       }
     },
     "28396": {
@@ -479197,6 +479204,12 @@
       "source_repair_requested": {
         "source_id": "9297756",
         "requested_at": "2026-12-12T09:30:00.086020+00:00"
+      },
+      "claim": {
+        "worker_id": "db00241bada642c68f1017582cfddb73-shard-0",
+        "claimed_at": "2026-12-13T04:11:01.683926+00:00",
+        "lease_expires_at": "2026-12-13T10:11:01.683926+00:00",
+        "run_id": "49050983794"
       }
     },
     "24528": {
@@ -502082,5 +502095,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:10:57.638215+00:00"
+  "updated_at": "2026-12-13T04:11:02.030302+00:00"
 }
