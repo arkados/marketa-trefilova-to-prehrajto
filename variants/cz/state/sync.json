@@ -98903,7 +98903,13 @@
         "target_video_id": "32033847",
         "size_bytes": 3506865531,
         "prepared_at": "2026-12-13T02:07:43.246068+00:00",
-        "relay_source_id": "35374022"
+        "relay_source_id": "35374022",
+        "transfer_receipt": {
+          "target_video_id": "32033847",
+          "size_bytes": 3506865531,
+          "source_bytes_read": 3506865531,
+          "http_status": 201
+        }
       }
     },
     "27698": {
@@ -129891,7 +129897,7 @@
       "last_plan": {
         "source_id": "33594906",
         "display_name": "Dan in Real Life 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:12:10.439573+00:00"
+        "planned_at": "2026-12-13T02:12:18.368431+00:00"
       },
       "previous_target_id": "30984670",
       "prepared": {
@@ -129899,6 +129905,12 @@
         "size_bytes": 9700000000,
         "prepared_at": "2026-11-10T17:15:51.439401+00:00",
         "relay_source_id": "33594906"
+      },
+      "claim": {
+        "worker_id": "355f7c2269c441baabf614a3fece4b5d-shard-0",
+        "claimed_at": "2026-12-13T02:12:19.304805+00:00",
+        "lease_expires_at": "2026-12-13T08:12:19.304805+00:00",
+        "run_id": "49050983794"
       }
     },
     "12003": {
@@ -493522,7 +493534,12 @@
       }
     },
     "14288": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33755042",
+        "display_name": "Killer Competition 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:12:18.768222+00:00"
+      }
     },
     "15805": {
       "attempts": []
@@ -494837,5 +494854,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:12:12.034659+00:00"
+  "updated_at": "2026-12-13T02:12:23.230293+00:00"
 }
