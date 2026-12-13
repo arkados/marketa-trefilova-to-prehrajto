@@ -188399,15 +188399,27 @@
       }
     },
     "35307": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34720402",
+          "reason": "Request failed for https://sdilej.cz/34720402/murder-unresolved-2016-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:13:27.273641+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34720402",
         "display_name": "Murder Unresolved (2016) CZ Dabing.mp4",
-        "planned_at": "2026-12-13T14:13:14.507685+00:00",
+        "planned_at": "2026-12-13T14:13:26.146112+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34720402",
+        "requested_at": "2026-12-13T14:13:27.273622+00:00"
       }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:13:14.507704+00:00"
+  "updated_at": "2026-12-13T14:13:27.273649+00:00"
 }
