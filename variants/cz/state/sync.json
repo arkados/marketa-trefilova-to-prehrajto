@@ -203047,13 +203047,6 @@
           "source_id": "33852925",
           "reason": "Source detail has no authenticated download link; source_id=33852925",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:27:46.665177+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33852925",
-          "reason": "Source detail has no authenticated download link; source_id=33852925",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:01:09.049676+00:00"
         },
         {
@@ -203062,6 +203055,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33852925",
           "permanent": false,
           "attempted_at": "2026-12-11T00:14:37.214545+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33852925",
+          "reason": "Request failed for https://sdilej.cz/33852925/rob-peace-2024-cz-dab-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:43:35.334379+00:00"
         }
       ],
       "last_plan": {
@@ -203071,13 +203071,7 @@
       },
       "source_repair_requested": {
         "source_id": "33852925",
-        "requested_at": "2026-12-11T00:14:37.214526+00:00"
-      },
-      "claim": {
-        "worker_id": "24392e288d8c431a83749aff1b6faace-shard-0",
-        "claimed_at": "2026-12-13T03:43:31.488709+00:00",
-        "lease_expires_at": "2026-12-13T09:43:31.488709+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:43:35.334360+00:00"
       }
     },
     "16831": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:43:31.859831+00:00"
+  "updated_at": "2026-12-13T03:43:35.334385+00:00"
 }
