@@ -225185,7 +225185,7 @@
       "last_plan": {
         "source_id": "32282210",
         "display_name": "Outland 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:25:37.116926+00:00"
+        "planned_at": "2026-12-13T02:25:45.736549+00:00"
       },
       "previous_target_id": "31270416",
       "prepared": {
@@ -494075,11 +494075,23 @@
       }
     },
     "37503": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34825554",
+          "reason": "Request failed for https://sdilej.cz/34825554/jestli-se-ztratim-if-i-go-missing-2024-cz-web-dl-1080p-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:25:46.067625+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34825554",
         "display_name": "If I Go Missing 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:25:37.452319+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34825554",
+        "requested_at": "2026-12-13T02:25:46.067599+00:00"
       }
     },
     "16541": {
@@ -495311,5 +495323,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:25:41.856208+00:00"
+  "updated_at": "2026-12-13T02:25:46.067632+00:00"
 }
