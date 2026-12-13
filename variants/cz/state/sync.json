@@ -347122,13 +347122,6 @@
           "source_id": "33299281",
           "target_video_id": "31479545",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:16:08.357802+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33299281",
-          "target_video_id": "31479545",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:27:05.358706+00:00"
         },
         {
@@ -347137,6 +347130,14 @@
           "target_video_id": "31479545",
           "permanent": false,
           "attempted_at": "2026-12-12T11:29:26.391831+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33299281",
+          "target_video_id": "31479545",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T13:00:15.246846+00:00"
         }
       ],
       "last_plan": {
@@ -347150,12 +347151,6 @@
         "size_bytes": 2357427522,
         "prepared_at": "2026-11-27T22:17:03.322625+00:00",
         "relay_source_id": "33299281"
-      },
-      "claim": {
-        "worker_id": "aca92a6d6450449994049783d446ed3f-shard-0",
-        "claimed_at": "2026-12-13T12:58:22.198892+00:00",
-        "lease_expires_at": "2026-12-13T18:58:22.198892+00:00",
-        "run_id": "49099241424"
       }
     },
     "5823": {
@@ -348020,7 +348015,7 @@
       "last_plan": {
         "source_id": "25445321",
         "display_name": "Bedazzled 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:29:24.188709+00:00"
+        "planned_at": "2026-12-13T13:00:13.421298+00:00"
       },
       "previous_target_id": "31480649",
       "prepared": {
@@ -499329,11 +499324,17 @@
       "last_plan": {
         "source_id": "35001076",
         "display_name": "Shattered Memories SD CZ Dabing",
-        "planned_at": "2026-12-13T12:58:21.455541+00:00"
+        "planned_at": "2026-12-13T13:00:13.986031+00:00"
       },
       "source_repair_requested": {
         "source_id": "35001076",
         "requested_at": "2026-12-13T02:27:36.728505+00:00"
+      },
+      "claim": {
+        "worker_id": "665f88d14092409298dad4c397a620a6-shard-0",
+        "claimed_at": "2026-12-13T13:00:14.724960+00:00",
+        "lease_expires_at": "2026-12-13T19:00:14.724960+00:00",
+        "run_id": "49099241424"
       }
     },
     "36812": {
@@ -507132,5 +507133,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T12:59:56.810273+00:00"
+  "updated_at": "2026-12-13T13:00:15.246866+00:00"
 }
