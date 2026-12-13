@@ -93187,13 +93187,6 @@
           "source_id": "33623099",
           "reason": "Source detail has no authenticated download link; source_id=33623099",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:09:56.185921+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33623099",
-          "reason": "Source detail has no authenticated download link; source_id=33623099",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:18:00.592698+00:00"
         },
         {
@@ -93202,6 +93195,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33623099",
           "permanent": false,
           "attempted_at": "2026-12-10T23:58:25.249240+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33623099",
+          "reason": "Request failed for https://sdilej.cz/33623099/kvet-meho-tajemstvi-1995-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:36:30.061779+00:00"
         }
       ],
       "last_plan": {
@@ -93211,13 +93211,7 @@
       },
       "source_repair_requested": {
         "source_id": "33623099",
-        "requested_at": "2026-12-10T23:58:25.249223+00:00"
-      },
-      "claim": {
-        "worker_id": "cb32bc3b3c2b43749a522af12bbbb8b1-shard-0",
-        "claimed_at": "2026-12-13T03:36:26.445720+00:00",
-        "lease_expires_at": "2026-12-13T09:36:26.445720+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:36:30.061753+00:00"
       }
     },
     "20937": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:36:26.775794+00:00"
+  "updated_at": "2026-12-13T03:36:30.061786+00:00"
 }
