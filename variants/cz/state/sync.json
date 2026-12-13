@@ -377948,13 +377948,6 @@
           "source_id": "21479456",
           "target_video_id": "31534670",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:27:05.976703+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "21479456",
-          "target_video_id": "31534670",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:35:48.894509+00:00"
         },
         {
@@ -377963,6 +377956,13 @@
           "target_video_id": "31534670",
           "permanent": false,
           "attempted_at": "2026-12-12T11:42:20.181298+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "21479456",
+          "target_video_id": "31534670",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:11:58.008802+00:00"
         }
       ],
       "last_plan": {
@@ -378741,7 +378741,7 @@
       "last_plan": {
         "source_id": "33171560",
         "display_name": "The Monkey 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:42:09.074710+00:00"
+        "planned_at": "2026-12-13T14:11:53.747075+00:00"
       },
       "previous_target_id": "31535328",
       "prepared": {
@@ -378749,6 +378749,12 @@
         "size_bytes": 2308450961,
         "prepared_at": "2026-11-29T12:56:25.019513+00:00",
         "relay_source_id": "33171560"
+      },
+      "claim": {
+        "worker_id": "6cf7a1e9996b40afa3dddb8019f4e0b1-shard-0",
+        "claimed_at": "2026-12-13T14:11:57.096390+00:00",
+        "lease_expires_at": "2026-12-13T20:11:57.096390+00:00",
+        "run_id": "49099241424"
       }
     },
     "33910": {
@@ -500432,16 +500438,23 @@
           "reason": "Request failed for https://sdilej.cz/34904039/svatba-me-sefove-2021-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:35:21.048174+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34904039",
+          "reason": "Request failed for https://sdilej.cz/34904039/svatba-me-sefove-2021-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:11:58.676855+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34904039",
         "display_name": "My Boss' Wedding 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:11:45.749413+00:00"
+        "planned_at": "2026-12-13T14:11:54.678075+00:00"
       },
       "source_repair_requested": {
         "source_id": "34904039",
-        "requested_at": "2026-12-13T02:35:21.048147+00:00"
+        "requested_at": "2026-12-13T14:11:58.676836+00:00"
       }
     },
     "25713": {
@@ -500457,7 +500470,7 @@
       "last_plan": {
         "source_id": "24689143",
         "display_name": "Crazy for Christmas SD CZ Dabing",
-        "planned_at": "2026-12-13T02:35:20.603637+00:00"
+        "planned_at": "2026-12-13T14:11:55.369242+00:00"
       },
       "source_repair_requested": {
         "source_id": "24689143",
@@ -507640,5 +507653,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:11:45.749426+00:00"
+  "updated_at": "2026-12-13T14:11:58.676860+00:00"
 }
