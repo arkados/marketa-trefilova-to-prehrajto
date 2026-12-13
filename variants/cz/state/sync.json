@@ -157217,7 +157217,7 @@
       "last_plan": {
         "source_id": "32617701",
         "display_name": "A Loud House Christmas Movie: Naughty or Nice 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:40:10.031261+00:00"
+        "planned_at": "2026-12-13T14:09:43.764463+00:00"
       },
       "previous_target_id": "30988591",
       "prepared": {
@@ -157225,6 +157225,12 @@
         "size_bytes": 3800000000,
         "prepared_at": "2026-11-11T08:49:57.460496+00:00",
         "relay_source_id": "32617701"
+      },
+      "claim": {
+        "worker_id": "638b233eb6a341d79539abf24aa5d99f-shard-0",
+        "claimed_at": "2026-12-13T14:09:46.202946+00:00",
+        "lease_expires_at": "2026-12-13T20:09:46.202946+00:00",
+        "run_id": "49099241424"
       }
     },
     "15074": {
@@ -500330,16 +500336,23 @@
           "reason": "Request failed for https://sdilej.cz/34695461/v-dzungli-lasky-2016-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:34:56.823964+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695461",
+          "reason": "Request failed for https://sdilej.cz/34695461/v-dzungli-lasky-2016-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:09:46.723221+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34695461",
         "display_name": "A Midsummer's Hawaiian Dream 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:09:35.216225+00:00"
+        "planned_at": "2026-12-13T14:09:44.340466+00:00"
       },
       "source_repair_requested": {
         "source_id": "34695461",
-        "requested_at": "2026-12-13T02:34:56.823940+00:00"
+        "requested_at": "2026-12-13T14:09:46.723202+00:00"
       }
     },
     "16188": {
@@ -500355,7 +500368,7 @@
       "last_plan": {
         "source_id": "34694605",
         "display_name": "Neuilly-Poissy 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:34:56.453114+00:00"
+        "planned_at": "2026-12-13T14:09:44.833253+00:00"
       },
       "source_repair_requested": {
         "source_id": "34694605",
@@ -507618,5 +507631,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:09:39.935800+00:00"
+  "updated_at": "2026-12-13T14:09:46.723228+00:00"
 }
