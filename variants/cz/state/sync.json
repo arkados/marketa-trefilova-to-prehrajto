@@ -303247,13 +303247,6 @@
           "source_id": "33812573",
           "reason": "Source detail has no authenticated download link; source_id=33812573",
           "permanent": false,
-          "attempted_at": "2026-12-09T10:05:21.621111+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33812573",
-          "reason": "Source detail has no authenticated download link; source_id=33812573",
-          "permanent": false,
           "attempted_at": "2026-12-10T10:06:36.708655+00:00"
         },
         {
@@ -303262,6 +303255,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33812573",
           "permanent": false,
           "attempted_at": "2026-12-11T10:06:54.567680+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33812573",
+          "reason": "Request failed for https://sdilej.cz/33812573/denik-maleho-poseroutky-3-2012-czdab-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:56:58.855435+00:00"
         }
       ],
       "last_plan": {
@@ -303271,13 +303271,7 @@
       },
       "source_repair_requested": {
         "source_id": "33812573",
-        "requested_at": "2026-12-11T10:06:54.567664+00:00"
-      },
-      "claim": {
-        "worker_id": "b5329268d3864d94bc32c3c8739d8c0c-shard-0",
-        "claimed_at": "2026-12-13T03:56:55.282178+00:00",
-        "lease_expires_at": "2026-12-13T09:56:55.282178+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:56:58.855418+00:00"
       }
     },
     "33901": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:56:55.643774+00:00"
+  "updated_at": "2026-12-13T03:56:58.855441+00:00"
 }
