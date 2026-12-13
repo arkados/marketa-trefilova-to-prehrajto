@@ -500237,17 +500237,23 @@
       }
     },
     "9063": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30852708",
+          "reason": "Request failed for https://sdilej.cz/30852708/noc-v-muzeu-kahmunrah-znovu-povstava-2022.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:11:16.731918+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30852708",
         "display_name": "Night at the Museum: Kahmunrah Rises Again 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:11:11.934805+00:00"
       },
-      "claim": {
-        "worker_id": "db806712d8ac4acaa16da95744988d82-shard-0",
-        "claimed_at": "2026-12-13T03:11:12.687932+00:00",
-        "lease_expires_at": "2026-12-13T09:11:12.687932+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "30852708",
+        "requested_at": "2026-12-13T03:11:16.731904+00:00"
       }
     },
     "29521": {
@@ -500525,5 +500531,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:11:13.103358+00:00"
+  "updated_at": "2026-12-13T03:11:16.731922+00:00"
 }
