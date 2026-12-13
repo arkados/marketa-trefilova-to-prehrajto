@@ -501474,11 +501474,23 @@
       }
     },
     "35219": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25129029",
+          "reason": "Request failed for https://sdilej.cz/25129029/house-of-the-dead-2-5-1-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:18:16.744244+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25129029",
         "display_name": "House of the Dead 2 SD CZ Dabing",
         "planned_at": "2026-12-13T03:18:10.653789+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "25129029",
+        "requested_at": "2026-12-13T03:18:16.744219+00:00"
       }
     },
     "12049": {
@@ -501567,5 +501579,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:18:10.653805+00:00"
+  "updated_at": "2026-12-13T03:18:16.744251+00:00"
 }
