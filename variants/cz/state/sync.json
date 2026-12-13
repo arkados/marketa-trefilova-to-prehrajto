@@ -485747,6 +485747,12 @@
       "source_repair_requested": {
         "source_id": "14468301",
         "requested_at": "2026-12-12T10:23:09.697076+00:00"
+      },
+      "claim": {
+        "worker_id": "21658594981e480e98e22b42d39e4a4d-shard-0",
+        "claimed_at": "2026-12-13T04:42:35.105170+00:00",
+        "lease_expires_at": "2026-12-13T10:42:35.105170+00:00",
+        "run_id": "49050983794"
       }
     },
     "29500": {
@@ -485757,6 +485763,13 @@
           "reason": "Request failed for https://sdilej.cz/26690891/katie-fforde-druha-sance-romant.srn.2014.tvrip.cz.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:23:18.918541+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26690891",
+          "reason": "Request failed for https://sdilej.cz/26690891/katie-fforde-druha-sance-romant.srn.2014.tvrip.cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:42:35.455539+00:00"
         }
       ],
       "last_plan": {
@@ -485766,7 +485779,7 @@
       },
       "source_repair_requested": {
         "source_id": "26690891",
-        "requested_at": "2026-12-12T10:23:18.918527+00:00"
+        "requested_at": "2026-12-13T04:42:35.455520+00:00"
       }
     },
     "25605": {
@@ -503783,5 +503796,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:42:30.364285+00:00"
+  "updated_at": "2026-12-13T04:42:35.455543+00:00"
 }
