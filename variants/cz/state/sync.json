@@ -496653,11 +496653,23 @@
       }
     },
     "17135": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "15296490",
+          "reason": "Request failed for https://sdilej.cz/15296490/ten-pravy-ta-prava-destination-wedding-romanticka-komedie-2017.720p.iprima.x264.cz.50-.sten.ok.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:46:54.743460+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "15296490",
         "display_name": "Destination Wedding (2017) SD CZ Dabing",
         "planned_at": "2026-12-13T02:46:48.876159+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "15296490",
+        "requested_at": "2026-12-13T02:46:54.743442+00:00"
       }
     },
     "9368": {
@@ -497493,5 +497505,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:46:48.876177+00:00"
+  "updated_at": "2026-12-13T02:46:54.743464+00:00"
 }
