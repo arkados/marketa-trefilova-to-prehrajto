@@ -31,7 +31,7 @@ from .naming import MarketaPipeline, with_resolution, reconcile_resolution_names
 from .history import VARIANTS, audit_history, owns_target, target_source_ids
 from .source_repair import FEED_PATH, SEARCH_PATH, apply_replacements, repair_sources, load
 from .site_catalog import sync_catalog
-from .source_access import session_or_defer
+from .source_access import login_with_session_cache, session_or_defer
 from .producer import prepare_films, providers_for
 
 
@@ -43,7 +43,9 @@ def required_env(name):
 
 
 def source_session():
-    return source_login(required_env("SDILEJ_EMAIL"), required_env("SDILEJ_PASSWORD"))
+    return login_with_session_cache(
+        source_login, required_env("SDILEJ_EMAIL"), required_env("SDILEJ_PASSWORD")
+    )
 
 
 def target_session():

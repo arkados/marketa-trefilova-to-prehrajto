@@ -1,4 +1,5 @@
 """Preserve Sdílej's login cooldown across hosted workflows."""
+from pathlib import Path
 from datetime import datetime, timezone
 from math import ceil
 import os
@@ -7,8 +8,29 @@ import time
 from .media.git_state import SOURCE_LOGIN_COOLDOWN, GitStatePersister
 from .media.sdilej import SourceLoginRateLimited
 from .media.subtitle_backfill import atomic_write
+from .source_session import SourceSessionCache
 
 MINIMUM_DELAY = 30 * 60
+
+
+def login_with_session_cache(login, email, password):
+    directory = os.environ.get("SDILEJ_SESSION_CACHE_DIR")
+    key = os.environ.get("SDILEJ_SESSION_CACHE_KEY")
+    if not directory or not key:
+        return login(email, password)
+
+    cache = SourceSessionCache(directory, key, email, password)
+    session = cache.restore()
+    restored = session is not None
+    if not restored:
+        session = login(email, password)
+    try:
+        cache.save(session)
+    except Exception:
+        session.close()
+        raise
+    print(f"source_session={'restored' if restored else 'fresh_login'}", flush=True)
+    return session
 
 
 def session_or_defer(root, login, *, durable):
@@ -36,3 +58,19 @@ def session_or_defer(root, login, *, durable):
         with open(output, "a", encoding="utf-8") as handle:
             print("source_login_deferred=true", file=handle)
     return None
+
+
+def bootstrap():
+    from .cli import source_session
+
+    if not os.environ.get("SDILEJ_SESSION_CACHE_DIR") or not os.environ.get("SDILEJ_SESSION_CACHE_KEY"):
+        raise ValueError("Sdilej session cache configuration is required")
+    session = session_or_defer(Path.cwd(), source_session, durable=True)
+    if session is not None:
+        session.close()
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as handle:
+            print("available=true", file=handle)
+
+
+if __name__ == "__main__":
+    bootstrap()

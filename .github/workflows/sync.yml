@@ -48,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       continue_preparation: ${{ steps.prepare.outputs.continue_preparation }}
-      source_login_deferred: ${{ steps.continuous.outputs.source_login_deferred }}
+      source_login_deferred: ${{ steps.source-session.outputs.source_login_deferred || steps.continuous.outputs.source_login_deferred }}
     timeout-minutes: 350
     env:
       MODE: ${{ inputs.mode }}
@@ -66,13 +66,30 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - name: Install application
+        run: pip install .
+      - name: Validate upload histories
+        run: python -c 'from pathlib import Path; from marketa_sync.history import audit_history; print(audit_history(Path.cwd()))'
+      - name: Configure durable checkpoints
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Restore and verify the source session
+        id: source-session
+        if: env.MODE != 'plan'
+        uses: ./.github/actions/source-session
+        with:
+          cache-key: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          email: ${{ secrets.SDILEJ_EMAIL }}
+          password: ${{ secrets.SDILEJ_PASSWORD }}
       - uses: actions/cache@v4
+        if: steps.source-session.outputs.available == 'true'
         with:
           path: ${{ env.HF_HOME }}
           key: whisper-small-${{ runner.os }}-v1
-      - name: Install runtime
+      - name: Install media tools
+        if: steps.source-session.outputs.available == 'true'
         run: |
-          pip install .
           if [[ "$MODE" == prepare || "$MODE" == continuous || "$MODE" == subtitles ]]; then
             sudo python3 scripts/configure_ubuntu_mirrors.py
             sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 update
@@ -83,12 +100,6 @@ jobs:
             pip install --timeout 90 --retries 5 '.[whisper,visual]'
             python scripts/check_whisper_runtime.py
           fi
-      - name: Validate upload histories
-        run: python -c 'from pathlib import Path; from marketa_sync.history import audit_history; print(audit_history(Path.cwd()))'
-      - name: Configure durable checkpoints
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
       - name: Add films new on the website to the catalog
         if: env.MODE == 'prepare'
         continue-on-error: true
@@ -104,14 +115,18 @@ jobs:
         run: marketa-sync plan --limit "$BATCH_LIMIT"
       - name: Prepare Czech and both original-language variants
         id: prepare
-        if: env.MODE == 'prepare'
+        if: env.MODE == 'prepare' && steps.source-session.outputs.available == 'true'
         env:
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
         run: marketa-sync prepare --limit "$BATCH_LIMIT" --runtime-minutes "$PREPARE_MINUTES" --persist-git-state
       - name: Transfer variants with parallel workers
-        if: env.MODE == 'upload'
+        if: env.MODE == 'upload' && steps.source-session.outputs.available == 'true'
         env:
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
           PREHRAJTO_EMAIL: ${{ secrets.PREHRAJTO_EMAIL }}
@@ -119,18 +134,22 @@ jobs:
         run: marketa-sync upload --limit "$BATCH_LIMIT" --workers "$UPLOAD_WORKERS" --runtime-minutes 240 --persist-git-state
       - name: Continuously drain prepared films and follow up subtitles
         id: continuous
-        if: env.MODE == 'continuous'
+        if: env.MODE == 'continuous' && steps.source-session.outputs.available == 'true'
         # Stop starting transfers before the runner deadline so a large file
         # can finish before the queued successor takes over.
         env:
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
           PREHRAJTO_EMAIL: ${{ secrets.PREHRAJTO_EMAIL }}
           PREHRAJTO_PASSWORD: ${{ secrets.PREHRAJTO_PASSWORD }}
         run: marketa-sync continuous --limit "$BATCH_LIMIT" --workers "$UPLOAD_WORKERS" --runtime-minutes 240 --persist-git-state
       - name: Attach subtitles after processing
-        if: env.MODE == 'subtitles'
+        if: env.MODE == 'subtitles' && steps.source-session.outputs.available == 'true'
         env:
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
           PREHRAJTO_EMAIL: ${{ secrets.PREHRAJTO_EMAIL }}
