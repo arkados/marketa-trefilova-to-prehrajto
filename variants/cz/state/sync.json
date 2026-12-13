@@ -500177,15 +500177,38 @@
       }
     },
     "7010": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31181931",
+          "reason": "Request failed for https://sdilej.cz/31181931/liga-vyjimecnych-the-league-of-extraordinary-gentlemen-2003-en-cz-dabing-uhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:11:03.777597+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31181931",
         "display_name": "The League of Extraordinary Gentlemen 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:10:53.821879+00:00"
+        "planned_at": "2026-12-13T03:11:02.223795+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31181931",
+        "requested_at": "2026-12-13T03:11:03.777584+00:00"
       }
     },
     "6768": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32056099",
+        "display_name": "Jurassic World Rebirth 4K CZ Dabing",
+        "planned_at": "2026-12-13T03:11:02.641483+00:00"
+      },
+      "claim": {
+        "worker_id": "4247b668fa2348a48929b97d29732545-shard-0",
+        "claimed_at": "2026-12-13T03:11:03.424430+00:00",
+        "lease_expires_at": "2026-12-13T09:11:03.424430+00:00",
+        "run_id": "49050983794"
+      }
     },
     "9159": {
       "attempts": []
@@ -500468,5 +500491,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:10:57.121129+00:00"
+  "updated_at": "2026-12-13T03:11:03.777600+00:00"
 }
