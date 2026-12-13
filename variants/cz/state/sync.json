@@ -497842,15 +497842,32 @@
       }
     },
     "15027": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34689076",
+          "reason": "Request failed for https://sdilej.cz/34689076/zabijeni-krabu-2023-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:55:24.074034+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34689076",
         "display_name": "Matar cangrejos 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:55:17.252289+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34689076",
+        "requested_at": "2026-12-13T02:55:24.074007+00:00"
       }
     },
     "32968": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34963734",
+        "display_name": "Anglický biftek s českou oblohou 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:55:23.637038+00:00"
+      }
     },
     "31749": {
       "attempts": []
@@ -498496,5 +498513,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:55:17.252309+00:00"
+  "updated_at": "2026-12-13T02:55:24.074042+00:00"
 }
