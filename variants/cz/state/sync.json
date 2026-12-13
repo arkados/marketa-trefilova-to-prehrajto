@@ -62981,7 +62981,7 @@
       "last_plan": {
         "source_id": "33383467",
         "display_name": "Vanishing Point 1080p CZ Dabing",
-        "planned_at": "2026-12-12T20:47:17.108201+00:00"
+        "planned_at": "2026-12-13T02:20:24.115409+00:00"
       },
       "previous_target_id": "30785708",
       "prepared": {
@@ -62989,6 +62989,12 @@
         "size_bytes": 8400000000,
         "prepared_at": "2026-11-04T12:47:15.136003+00:00",
         "relay_source_id": "33383467"
+      },
+      "claim": {
+        "worker_id": "e3e1bcbcc03a4d17a525553ecbde328c-shard-0",
+        "claimed_at": "2026-12-13T02:20:25.756398+00:00",
+        "lease_expires_at": "2026-12-13T08:20:25.756398+00:00",
+        "run_id": "49050983794"
       }
     },
     "31733": {
@@ -493881,15 +493887,32 @@
       }
     },
     "14682": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33651260",
+          "reason": "Request failed for https://sdilej.cz/33651260/vzorny-student-honor-student-2023-1080p-cz-en-thriller.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:20:26.107222+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33651260",
         "display_name": "Honor Student 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:20:16.041238+00:00"
+        "planned_at": "2026-12-13T02:20:24.449477+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33651260",
+        "requested_at": "2026-12-13T02:20:26.107201+00:00"
       }
     },
     "15637": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34694049",
+        "display_name": "A Christmas Spark 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:20:24.842692+00:00"
+      }
     },
     "16128": {
       "attempts": []
@@ -495147,5 +495170,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:20:20.547503+00:00"
+  "updated_at": "2026-12-13T02:20:26.107226+00:00"
 }
