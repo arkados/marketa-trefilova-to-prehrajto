@@ -9530,6 +9530,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "1016fb8d313f44d0925404037c3fa965-shard-0",
+        "claimed_at": "2026-12-13T03:29:20.898635+00:00",
+        "lease_expires_at": "2026-12-13T09:29:20.898635+00:00",
+        "run_id": "49050983794"
       }
     },
     "29922": {
@@ -11208,13 +11214,6 @@
           "source_id": "29009742",
           "reason": "Source detail has no authenticated download link; source_id=29009742",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:26:47.012231+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29009742",
-          "reason": "Source detail has no authenticated download link; source_id=29009742",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:30:54.528149+00:00"
         },
         {
@@ -11223,6 +11222,13 @@
           "reason": "Source detail has no authenticated download link; source_id=29009742",
           "permanent": false,
           "attempted_at": "2026-12-10T23:46:10.632190+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29009742",
+          "reason": "Request failed for https://sdilej.cz/29009742/kocour-v-botach-posledni-prani-puss-in-boots-the-last-wish-2022-4k-2160p-en-cz-sk-dabing-r.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:29:21.230578+00:00"
         }
       ],
       "last_plan": {
@@ -11232,7 +11238,7 @@
       },
       "source_repair_requested": {
         "source_id": "29009742",
-        "requested_at": "2026-12-10T23:46:10.632171+00:00"
+        "requested_at": "2026-12-13T03:29:21.230565+00:00"
       }
     },
     "362": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:29:16.486301+00:00"
+  "updated_at": "2026-12-13T03:29:21.230581+00:00"
 }
