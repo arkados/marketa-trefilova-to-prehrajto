@@ -493288,6 +493288,13 @@
           "reason": "Request failed for https://sdilej.cz/32742040/vanocni-stanice-lasky.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T12:02:09.510500+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32742040",
+          "reason": "Request failed for https://sdilej.cz/32742040/vanocni-stanice-lasky.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:20:31.815824+00:00"
         }
       ],
       "last_plan": {
@@ -493297,13 +493304,7 @@
       },
       "source_repair_requested": {
         "source_id": "32742040",
-        "requested_at": "2026-12-12T12:02:09.510481+00:00"
-      },
-      "claim": {
-        "worker_id": "a00f2cf79298427e802cf7285f3d6e19-shard-0",
-        "claimed_at": "2026-12-13T05:20:28.390661+00:00",
-        "lease_expires_at": "2026-12-13T11:20:28.390661+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T05:20:31.815804+00:00"
       }
     },
     "16147": {
@@ -505742,5 +505743,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:20:28.390687+00:00"
+  "updated_at": "2026-12-13T05:20:31.815829+00:00"
 }
