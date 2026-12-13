@@ -138271,7 +138271,7 @@
       "last_plan": {
         "source_id": "10827431",
         "display_name": "Finding Your Feet 1080p CZ Dabing",
-        "planned_at": "2026-12-12T20:36:12.187856+00:00"
+        "planned_at": "2026-12-13T02:19:03.087849+00:00"
       },
       "previous_target_id": "30985726",
       "prepared": {
@@ -138279,6 +138279,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T21:31:25.000011+00:00",
         "relay_source_id": "10827431"
+      },
+      "claim": {
+        "worker_id": "603868dc16eb4d38b37d75e7a146947b-shard-0",
+        "claimed_at": "2026-12-13T02:19:04.714399+00:00",
+        "lease_expires_at": "2026-12-13T08:19:04.714399+00:00",
+        "run_id": "49050983794"
       }
     },
     "21072": {
@@ -493801,15 +493807,32 @@
       }
     },
     "14806": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34687205",
+          "reason": "Request failed for https://sdilej.cz/34687205/najemnik-2021-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:19:05.067980+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34687205",
         "display_name": "The Killer in My Backyard 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:18:53.467247+00:00"
+        "planned_at": "2026-12-13T02:19:03.428935+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34687205",
+        "requested_at": "2026-12-13T02:19:05.067962+00:00"
       }
     },
     "25063": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33204706",
+        "display_name": "Wonderful Days SD CZ Dabing",
+        "planned_at": "2026-12-13T02:19:03.793369+00:00"
+      }
     },
     "15469": {
       "attempts": []
@@ -495079,5 +495102,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:18:57.953712+00:00"
+  "updated_at": "2026-12-13T02:19:05.067983+00:00"
 }
