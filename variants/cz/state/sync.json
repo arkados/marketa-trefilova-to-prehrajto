@@ -501597,11 +501597,23 @@
       }
     },
     "37392": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34501586",
+          "reason": "Request failed for https://sdilej.cz/34501586/zvlceni-wilding-2024-cz-dab.-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:19:06.221402+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34501586",
         "display_name": "Zvlčeni 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:19:00.603657+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34501586",
+        "requested_at": "2026-12-13T03:19:06.221391+00:00"
       }
     },
     "31384": {
@@ -501669,5 +501681,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:19:00.603671+00:00"
+  "updated_at": "2026-12-13T03:19:06.221406+00:00"
 }
