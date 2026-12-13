@@ -491503,6 +491503,13 @@
           "reason": "Request failed for https://sdilej.cz/33701351/kojak-ariana-1989-.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:21:05.763346+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33701351",
+          "reason": "Request failed for https://sdilej.cz/33701351/kojak-ariana-1989-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:11:38.325840+00:00"
         }
       ],
       "last_plan": {
@@ -491512,7 +491519,7 @@
       },
       "source_repair_requested": {
         "source_id": "33701351",
-        "requested_at": "2026-12-12T11:21:05.763328+00:00"
+        "requested_at": "2026-12-13T05:11:38.325825+00:00"
       }
     },
     "31334": {
@@ -491533,6 +491540,12 @@
       "source_repair_requested": {
         "source_id": "34713872",
         "requested_at": "2026-12-12T11:21:24.699997+00:00"
+      },
+      "claim": {
+        "worker_id": "887d1ca3072947e98f6071031eeaa2f6-shard-0",
+        "claimed_at": "2026-12-13T05:11:37.934136+00:00",
+        "lease_expires_at": "2026-12-13T11:11:37.934136+00:00",
+        "run_id": "49050983794"
       }
     },
     "12945": {
@@ -505274,5 +505287,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:11:33.094796+00:00"
+  "updated_at": "2026-12-13T05:11:38.325844+00:00"
 }
