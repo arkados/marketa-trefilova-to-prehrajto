@@ -497642,11 +497642,23 @@
       }
     },
     "31785": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35474310",
+          "reason": "Request failed for https://sdilej.cz/35474310/ochrankyne-the-protector-2025-cz-dabing-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:53:43.864109+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35474310",
         "display_name": "The Protector (2025) 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:53:38.096365+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35474310",
+        "requested_at": "2026-12-13T02:53:43.864085+00:00"
       }
     },
     "14027": {
@@ -498326,5 +498338,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:53:38.554119+00:00"
+  "updated_at": "2026-12-13T02:53:43.864116+00:00"
 }
