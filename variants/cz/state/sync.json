@@ -121194,7 +121194,7 @@
       "last_plan": {
         "source_id": "31561997",
         "display_name": "Vracenky SD CZ Dabing",
-        "planned_at": "2026-12-12T20:50:10.169235+00:00"
+        "planned_at": "2026-12-13T02:20:47.726981+00:00"
       },
       "previous_target_id": "30983461",
       "prepared": {
@@ -121202,6 +121202,12 @@
         "size_bytes": 920700000,
         "prepared_at": "2026-11-10T14:05:41.851499+00:00",
         "relay_source_id": "31561997"
+      },
+      "claim": {
+        "worker_id": "4e939aff6a0743d9ab77e9d73dead09f-shard-0",
+        "claimed_at": "2026-12-13T02:20:49.377316+00:00",
+        "lease_expires_at": "2026-12-13T08:20:49.377316+00:00",
+        "run_id": "49050983794"
       }
     },
     "2623": {
@@ -493901,15 +493907,32 @@
       }
     },
     "15637": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694049",
+          "reason": "Request failed for https://sdilej.cz/34694049/jiskra-vanoc-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:20:49.739309+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694049",
         "display_name": "A Christmas Spark 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:20:39.438695+00:00"
+        "planned_at": "2026-12-13T02:20:48.061596+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34694049",
+        "requested_at": "2026-12-13T02:20:49.739291+00:00"
       }
     },
     "16128": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34694560",
+        "display_name": "Gli addestratori 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:20:48.435984+00:00"
+      }
     },
     "15710": {
       "attempts": []
@@ -495164,5 +495187,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:20:43.966893+00:00"
+  "updated_at": "2026-12-13T02:20:49.739313+00:00"
 }
