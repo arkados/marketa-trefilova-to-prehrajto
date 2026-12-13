@@ -101449,13 +101449,6 @@
           "source_id": "33205518",
           "reason": "Source detail has no authenticated download link; source_id=33205518",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:12:13.754186+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33205518",
-          "reason": "Source detail has no authenticated download link; source_id=33205518",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:22:49.103768+00:00"
         },
         {
@@ -101464,6 +101457,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33205518",
           "permanent": false,
           "attempted_at": "2026-12-11T00:00:54.022036+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33205518",
+          "reason": "Request failed for https://sdilej.cz/33205518/krvava-nevesta-2019-horor.komedie-usa-czdab-uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:37:30.530474+00:00"
         }
       ],
       "last_plan": {
@@ -101473,7 +101473,7 @@
       },
       "source_repair_requested": {
         "source_id": "33205518",
-        "requested_at": "2026-12-11T00:00:54.022018+00:00"
+        "requested_at": "2026-12-13T03:37:30.530456+00:00"
       }
     },
     "18107": {
@@ -108495,6 +108495,12 @@
       "source_repair_requested": {
         "source_id": "33847432",
         "requested_at": "2026-12-11T00:01:08.104367+00:00"
+      },
+      "claim": {
+        "worker_id": "bc9af391cb2c42b58f7406c055bcf2fc-shard-0",
+        "claimed_at": "2026-12-13T03:37:30.123396+00:00",
+        "lease_expires_at": "2026-12-13T09:37:30.123396+00:00",
+        "run_id": "49050983794"
       }
     },
     "21386": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:37:26.526456+00:00"
+  "updated_at": "2026-12-13T03:37:30.530478+00:00"
 }
