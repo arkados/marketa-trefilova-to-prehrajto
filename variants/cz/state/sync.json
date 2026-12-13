@@ -230507,13 +230507,6 @@
           "source_id": "34526944",
           "reason": "Source detail has no authenticated download link; source_id=34526944",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:45:16.881124+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34526944",
-          "reason": "Source detail has no authenticated download link; source_id=34526944",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:10:11.383932+00:00"
         },
         {
@@ -230522,6 +230515,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34526944",
           "permanent": false,
           "attempted_at": "2026-12-11T00:20:50.085312+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34526944",
+          "reason": "Request failed for https://sdilej.cz/34526944/ztracene-mesto-z-the-lost-city-of-z-2016-dobrodruzny-historicky-zivotopisny-czdab.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:47:16.612293+00:00"
         }
       ],
       "last_plan": {
@@ -230531,7 +230531,7 @@
       },
       "source_repair_requested": {
         "source_id": "34526944",
-        "requested_at": "2026-12-11T00:20:50.085289+00:00"
+        "requested_at": "2026-12-13T03:47:16.612274+00:00"
       }
     },
     "3601": {
@@ -230964,6 +230964,12 @@
       "source_repair_requested": {
         "source_id": "34059079",
         "requested_at": "2026-12-11T00:21:05.356399+00:00"
+      },
+      "claim": {
+        "worker_id": "cd87463ae07d469f9767a796a2032563-shard-0",
+        "claimed_at": "2026-12-13T03:47:16.255253+00:00",
+        "lease_expires_at": "2026-12-13T09:47:16.255253+00:00",
+        "run_id": "49050983794"
       }
     },
     "32063": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:47:12.147270+00:00"
+  "updated_at": "2026-12-13T03:47:16.612297+00:00"
 }
