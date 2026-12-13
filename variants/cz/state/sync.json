@@ -487225,6 +487225,13 @@
           "reason": "Request failed for https://sdilej.cz/30456836/smrtelny-virus-2007-.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:36:31.800270+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30456836",
+          "reason": "Request failed for https://sdilej.cz/30456836/smrtelny-virus-2007-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:49:57.810009+00:00"
         }
       ],
       "last_plan": {
@@ -487234,7 +487241,7 @@
       },
       "source_repair_requested": {
         "source_id": "30456836",
-        "requested_at": "2026-12-12T10:36:31.800254+00:00"
+        "requested_at": "2026-12-13T04:49:57.809986+00:00"
       }
     },
     "12737": {
@@ -487255,6 +487262,12 @@
       "source_repair_requested": {
         "source_id": "34676238",
         "requested_at": "2026-12-12T10:36:43.206281+00:00"
+      },
+      "claim": {
+        "worker_id": "3d70f9bcde8d488a94eb38e96b398902-shard-0",
+        "claimed_at": "2026-12-13T04:49:57.455744+00:00",
+        "lease_expires_at": "2026-12-13T10:49:57.455744+00:00",
+        "run_id": "49050983794"
       }
     },
     "14641": {
@@ -504168,5 +504181,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:49:51.906803+00:00"
+  "updated_at": "2026-12-13T04:49:57.810015+00:00"
 }
