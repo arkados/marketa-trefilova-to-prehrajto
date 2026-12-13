@@ -157177,7 +157177,7 @@
       "last_plan": {
         "source_id": "26751022",
         "display_name": "Garbage, the City and Death (Odpad město smrt) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T13:45:21.669362+00:00"
+        "planned_at": "2026-12-13T13:46:48.088783+00:00"
       },
       "previous_target_id": "30988588",
       "prepared": {
@@ -157185,6 +157185,12 @@
         "size_bytes": 1500000000,
         "prepared_at": "2026-11-11T08:49:48.909659+00:00",
         "relay_source_id": "26751022"
+      },
+      "claim": {
+        "worker_id": "0ddafcc916eb432ba19dc114c7728825-shard-0",
+        "claimed_at": "2026-12-13T13:46:49.343229+00:00",
+        "lease_expires_at": "2026-12-13T19:46:49.343229+00:00",
+        "run_id": "49099241424"
       }
     },
     "16585": {
@@ -363532,13 +363538,6 @@
           "source_id": "33459996",
           "target_video_id": "31518768",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:20:48.316334+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33459996",
-          "target_video_id": "31518768",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:31:53.814640+00:00"
         },
         {
@@ -363547,6 +363546,14 @@
           "target_video_id": "31518768",
           "permanent": false,
           "attempted_at": "2026-12-12T11:36:19.628957+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "33459996",
+          "target_video_id": "31518768",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T13:47:07.970606+00:00"
         }
       ],
       "last_plan": {
@@ -363560,12 +363567,6 @@
         "size_bytes": 1778721346,
         "prepared_at": "2026-11-29T01:19:39.191498+00:00",
         "relay_source_id": "33459996"
-      },
-      "claim": {
-        "worker_id": "efe75d8807ec41dabe0e7f2053b8990e-shard-0",
-        "claimed_at": "2026-12-13T13:45:13.397951+00:00",
-        "lease_expires_at": "2026-12-13T19:45:13.397951+00:00",
-        "run_id": "49099241424"
       }
     },
     "22000": {
@@ -500144,7 +500145,7 @@
       "last_plan": {
         "source_id": "14701200",
         "display_name": "Sense, Sensibility & Snowmen 1080p CZ Dabing",
-        "planned_at": "2026-12-13T13:45:22.233461+00:00"
+        "planned_at": "2026-12-13T13:46:48.634844+00:00"
       },
       "source_repair_requested": {
         "source_id": "14701200",
@@ -507527,5 +507528,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T13:45:22.233473+00:00"
+  "updated_at": "2026-12-13T13:47:07.970624+00:00"
 }
