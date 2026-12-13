@@ -119275,13 +119275,6 @@
           "source_id": "30224289",
           "reason": "Source detail has no authenticated download link; source_id=30224289",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:14:29.656913+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30224289",
-          "reason": "Source detail has no authenticated download link; source_id=30224289",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:27:59.333544+00:00"
         },
         {
@@ -119290,6 +119283,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30224289",
           "permanent": false,
           "attempted_at": "2026-12-11T00:02:41.488191+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30224289",
+          "reason": "Request failed for https://sdilej.cz/30224289/svet.patri.nam.1937.dvdrip.1080p.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:38:24.426649+00:00"
         }
       ],
       "last_plan": {
@@ -119299,13 +119299,7 @@
       },
       "source_repair_requested": {
         "source_id": "30224289",
-        "requested_at": "2026-12-11T00:02:41.488171+00:00"
-      },
-      "claim": {
-        "worker_id": "97d6ac889ee04ca3a0fd833b835b558a-shard-0",
-        "claimed_at": "2026-12-13T03:38:20.559918+00:00",
-        "lease_expires_at": "2026-12-13T09:38:20.559918+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:38:24.426626+00:00"
       }
     },
     "11680": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:38:20.965237+00:00"
+  "updated_at": "2026-12-13T03:38:24.426656+00:00"
 }
