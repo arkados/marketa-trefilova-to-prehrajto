@@ -501726,11 +501726,23 @@
       }
     },
     "32498": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "17259083",
+          "reason": "Request failed for https://sdilej.cz/17259083/hymna-aneb-urfidlovacka.dvb-t.x264-pdna.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:19:53.082154+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "17259083",
         "display_name": "Hymna aneb Urfidlovačka SD CZ Dabing",
         "planned_at": "2026-12-13T03:19:48.010484+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "17259083",
+        "requested_at": "2026-12-13T03:19:53.082130+00:00"
       }
     },
     "31534": {
@@ -501771,5 +501783,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:19:48.010501+00:00"
+  "updated_at": "2026-12-13T03:19:53.082161+00:00"
 }
