@@ -492917,6 +492917,12 @@
       "source_repair_requested": {
         "source_id": "34781692",
         "requested_at": "2026-12-12T11:52:34.292973+00:00"
+      },
+      "claim": {
+        "worker_id": "6e84d908fada40f28871b42f65264a8b-shard-0",
+        "claimed_at": "2026-12-13T05:18:37.359406+00:00",
+        "lease_expires_at": "2026-12-13T11:18:37.359406+00:00",
+        "run_id": "49050983794"
       }
     },
     "11848": {
@@ -492930,6 +492936,13 @@
           "reason": "Request failed for https://sdilej.cz/34857381/o-princezne-amelii-2015-cz-dabing-1080p-fhd.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:53:12.088033+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34857381",
+          "reason": "Request failed for https://sdilej.cz/34857381/o-princezne-amelii-2015-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:18:37.710688+00:00"
         }
       ],
       "last_plan": {
@@ -492939,7 +492952,7 @@
       },
       "source_repair_requested": {
         "source_id": "34857381",
-        "requested_at": "2026-12-12T11:53:12.088017+00:00"
+        "requested_at": "2026-12-13T05:18:37.710671+00:00"
       }
     },
     "35449": {
@@ -505638,5 +505651,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:18:32.482625+00:00"
+  "updated_at": "2026-12-13T05:18:37.710692+00:00"
 }
