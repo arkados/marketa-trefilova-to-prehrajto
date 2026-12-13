@@ -494581,11 +494581,23 @@
       }
     },
     "33570": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14701200",
+          "reason": "Request failed for https://sdilej.cz/14701200/rozum-cit-a-snehulaci-sense-sensibility-snowmen-2019-cz-dabing-1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:34:23.444109+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14701200",
         "display_name": "Sense, Sensibility & Snowmen 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:34:17.464227+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "14701200",
+        "requested_at": "2026-12-13T02:34:23.444084+00:00"
       }
     },
     "14331": {
@@ -495742,5 +495754,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:34:17.464249+00:00"
+  "updated_at": "2026-12-13T02:34:23.444117+00:00"
 }
