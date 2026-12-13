@@ -498227,14 +498227,32 @@
         "source_id": "34660665",
         "display_name": "Justice League: Crisis on Infinite Earths Part Three 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:57:46.167803+00:00"
+      },
+      "claim": {
+        "worker_id": "f5c3bdfa74344392be931c32203d294d-shard-0",
+        "claimed_at": "2026-12-13T02:57:55.802499+00:00",
+        "lease_expires_at": "2026-12-13T08:57:55.802499+00:00",
+        "run_id": "49050983794"
       }
     },
     "5817": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30959869",
+          "reason": "Request failed for https://sdilej.cz/30959869/ti-nejlepsi-2023-cz-dabing-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:57:57.008261+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30959869",
         "display_name": "Finestkind 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:57:50.318615+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30959869",
+        "requested_at": "2026-12-13T02:57:57.008243+00:00"
       }
     },
     "32141": {
@@ -498818,5 +498836,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:57:50.318639+00:00"
+  "updated_at": "2026-12-13T02:57:57.008267+00:00"
 }
