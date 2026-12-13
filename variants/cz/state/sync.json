@@ -70229,6 +70229,12 @@
         "size_bytes": 5000000000,
         "prepared_at": "2026-11-05T12:23:58.720921+00:00",
         "relay_source_id": "34095247"
+      },
+      "claim": {
+        "worker_id": "2d2d0a6d828d4fe3b464ff7435bebfb3-shard-0",
+        "claimed_at": "2026-12-13T14:38:01.567429+00:00",
+        "lease_expires_at": "2026-12-13T20:38:01.567429+00:00",
+        "run_id": "49099241424"
       }
     },
     "13126": {
@@ -74300,13 +74306,6 @@
           "source_id": "22557019",
           "target_video_id": "30840608",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:44:18.284596+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22557019",
-          "target_video_id": "30840608",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:51:20.333652+00:00"
         },
         {
@@ -74315,6 +74314,13 @@
           "target_video_id": "30840608",
           "permanent": false,
           "attempted_at": "2026-12-12T12:09:02.890733+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "22557019",
+          "target_video_id": "30840608",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:38:01.055691+00:00"
         }
       ],
       "last_plan": {
@@ -74328,12 +74334,6 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-06T01:22:25.472864+00:00",
         "relay_source_id": "22557019"
-      },
-      "claim": {
-        "worker_id": "dea5faebf9f14a3eb610abf533a71d09-shard-0",
-        "claimed_at": "2026-12-13T14:37:48.499178+00:00",
-        "lease_expires_at": "2026-12-13T20:37:48.499178+00:00",
-        "run_id": "49099241424"
       }
     },
     "1894": {
@@ -445214,7 +445214,7 @@
       "last_plan": {
         "source_id": "12019585",
         "display_name": "Paintball 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:09:16.865131+00:00"
+        "planned_at": "2026-12-13T14:38:02.158236+00:00"
       },
       "previous_target_id": "31663756",
       "prepared": {
@@ -502561,7 +502561,7 @@
       "last_plan": {
         "source_id": "33054984",
         "display_name": "Bermondsey Tales: Fall of the Roman Empire 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:37:57.146555+00:00"
+        "planned_at": "2026-12-13T14:38:02.672217+00:00"
       },
       "source_repair_requested": {
         "source_id": "33054984",
@@ -508192,5 +508192,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:37:57.146569+00:00"
+  "updated_at": "2026-12-13T14:38:02.672229+00:00"
 }
