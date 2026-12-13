@@ -494255,17 +494255,23 @@
       }
     },
     "15766": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694187",
+          "reason": "Request failed for https://sdilej.cz/34694187/sweet-on-you-2023-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:30:45.224792+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694187",
         "display_name": "Sweet on You 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:30:36.629797+00:00"
       },
-      "claim": {
-        "worker_id": "d518bff07a24450180c31407aa1f2fbf-shard-0",
-        "claimed_at": "2026-12-13T02:30:40.250225+00:00",
-        "lease_expires_at": "2026-12-13T08:30:40.250225+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34694187",
+        "requested_at": "2026-12-13T02:30:45.224764+00:00"
       }
     },
     "24770": {
@@ -495470,5 +495476,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:30:40.583283+00:00"
+  "updated_at": "2026-12-13T02:30:45.224802+00:00"
 }
