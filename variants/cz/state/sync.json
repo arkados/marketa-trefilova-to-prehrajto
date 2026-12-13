@@ -495375,17 +495375,23 @@
       }
     },
     "16292": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33756366",
+          "reason": "Request failed for https://sdilej.cz/33756366/what.happens.in.miami.webrip.cz.2024.1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:39:10.215828+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33756366",
         "display_name": "What Happens in Miami 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:39:00.120595+00:00"
       },
-      "claim": {
-        "worker_id": "5105911250c5441cab5af173ab33f5a5-shard-0",
-        "claimed_at": "2026-12-13T02:39:05.046825+00:00",
-        "lease_expires_at": "2026-12-13T08:39:05.046825+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33756366",
+        "requested_at": "2026-12-13T02:39:10.215805+00:00"
       }
     },
     "14401": {
@@ -496422,5 +496428,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:39:05.046881+00:00"
+  "updated_at": "2026-12-13T02:39:10.215834+00:00"
 }
