@@ -252282,7 +252282,7 @@
       "last_plan": {
         "source_id": "34850648",
         "display_name": "A Little Chaos 1080p CZ Dabing",
-        "planned_at": "2026-12-12T22:46:10.700944+00:00"
+        "planned_at": "2026-12-13T02:30:19.304158+00:00"
       },
       "previous_target_id": "31326197",
       "prepared": {
@@ -252290,6 +252290,12 @@
         "size_bytes": 2737632781,
         "prepared_at": "2026-11-24T07:38:04.695580+00:00",
         "relay_source_id": "34850648"
+      },
+      "claim": {
+        "worker_id": "0ff8ae8f80d94a68be1a24181ac4fa41-shard-0",
+        "claimed_at": "2026-12-13T02:30:20.718419+00:00",
+        "lease_expires_at": "2026-12-13T08:30:20.718419+00:00",
+        "run_id": "49050983794"
       }
     },
     "17565": {
@@ -252429,6 +252435,12 @@
         "size_bytes": 2205447763,
         "prepared_at": "2026-11-24T07:43:08.390393+00:00",
         "relay_source_id": "11212511"
+      },
+      "claim": {
+        "worker_id": "539d51e2ae894b4daaa41adc1bc68c69-shard-0",
+        "claimed_at": "2026-12-13T02:30:17.294644+00:00",
+        "lease_expires_at": "2026-12-13T08:30:17.294644+00:00",
+        "run_id": "49050983794"
       }
     },
     "28401": {
@@ -494235,11 +494247,23 @@
       }
     },
     "16291": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32831311",
+          "reason": "Request failed for https://sdilej.cz/32831311/two.scoops.of.italy.webrip.cz.2024.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:30:21.072708+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32831311",
         "display_name": "Two Scoops of Italy 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:30:13.421582+00:00"
+        "planned_at": "2026-12-13T02:30:19.641811+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32831311",
+        "requested_at": "2026-12-13T02:30:21.072692+00:00"
       }
     },
     "15766": {
@@ -494247,7 +494271,7 @@
       "last_plan": {
         "source_id": "34694187",
         "display_name": "Sweet on You 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:30:00.243437+00:00"
+        "planned_at": "2026-12-13T02:30:20.015935+00:00"
       }
     },
     "24770": {
@@ -495452,5 +495476,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:30:13.421604+00:00"
+  "updated_at": "2026-12-13T02:30:21.072712+00:00"
 }
