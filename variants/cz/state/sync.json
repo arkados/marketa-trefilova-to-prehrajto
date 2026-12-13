@@ -497236,11 +497236,23 @@
       }
     },
     "27809": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25769731",
+          "reason": "Request failed for https://sdilej.cz/25769731/lez-ma-kratke-nohy-2011-komedie-dvdrip.-xvid.-cz-dabing-1-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:50:47.120853+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25769731",
         "display_name": "Coming & Going 720p CZ Dabing",
         "planned_at": "2026-12-13T02:50:41.781031+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "25769731",
+        "requested_at": "2026-12-13T02:50:47.120824+00:00"
       }
     },
     "13096": {
@@ -497980,5 +497992,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:50:41.781051+00:00"
+  "updated_at": "2026-12-13T02:50:47.120863+00:00"
 }
