@@ -495575,17 +495575,23 @@
       }
     },
     "13658": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34681592",
+          "reason": "Request failed for https://sdilej.cz/34681592/kristalova-reka-2008-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:40:29.752582+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34681592",
         "display_name": "Crystal River 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:40:21.449050+00:00"
       },
-      "claim": {
-        "worker_id": "50965ed4a5e641ac8a309a55518e4b87-shard-0",
-        "claimed_at": "2026-12-13T02:40:25.830919+00:00",
-        "lease_expires_at": "2026-12-13T08:40:25.830919+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34681592",
+        "requested_at": "2026-12-13T02:40:29.752545+00:00"
       }
     },
     "35150": {
@@ -496609,5 +496615,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:40:26.219100+00:00"
+  "updated_at": "2026-12-13T02:40:29.752587+00:00"
 }
