@@ -500740,17 +500740,23 @@
       }
     },
     "23207": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33724112",
+          "reason": "Request failed for https://sdilej.cz/33724112/kral-ralph-1991-1080p-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:13:36.795814+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33724112",
         "display_name": "King Ralph 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:13:32.427409+00:00"
       },
-      "claim": {
-        "worker_id": "e59c1e62f02543b98ab9519b55e92bdb-shard-0",
-        "claimed_at": "2026-12-13T03:13:33.177671+00:00",
-        "lease_expires_at": "2026-12-13T09:13:33.177671+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33724112",
+        "requested_at": "2026-12-13T03:13:36.795796+00:00"
       }
     },
     "7802": {
@@ -500950,5 +500956,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:13:33.541135+00:00"
+  "updated_at": "2026-12-13T03:13:36.795820+00:00"
 }
