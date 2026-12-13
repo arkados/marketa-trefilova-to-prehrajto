@@ -497985,15 +497985,32 @@
       "attempts": []
     },
     "16598": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33265979",
+          "reason": "Request failed for https://sdilej.cz/33265979/v-sevreni-strachu-2026-akcni-krimi-czdab.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:56:11.557444+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33265979",
         "display_name": "Salve Geral: Irmandade 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:56:06.979174+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33265979",
+        "requested_at": "2026-12-13T02:56:11.557419+00:00"
       }
     },
     "29341": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29729575",
+        "display_name": "Čtverec mizení 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:56:11.127472+00:00"
+      }
     },
     "10151": {
       "attempts": []
@@ -498615,5 +498632,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:56:06.979194+00:00"
+  "updated_at": "2026-12-13T02:56:11.557452+00:00"
 }
