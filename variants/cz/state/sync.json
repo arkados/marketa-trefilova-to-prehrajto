@@ -497482,15 +497482,32 @@
       }
     },
     "16623": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13480709",
+          "reason": "Request failed for https://sdilej.cz/13480709/rande-s-nepritelem-2018-1080p-x264-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:52:31.476875+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13480709",
         "display_name": "A Dangerous Date 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:52:26.503908+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13480709",
+        "requested_at": "2026-12-13T02:52:31.476844+00:00"
       }
     },
     "37317": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34399936",
+        "display_name": "Primal Instinct SD CZ Dabing",
+        "planned_at": "2026-12-13T02:52:30.999673+00:00"
+      }
     },
     "15755": {
       "attempts": []
@@ -498190,5 +498207,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:52:26.503927+00:00"
+  "updated_at": "2026-12-13T02:52:31.476883+00:00"
 }
