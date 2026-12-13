@@ -495801,11 +495801,23 @@
       }
     },
     "16394": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32386891",
+          "reason": "Request failed for https://sdilej.cz/32386891/lefter-fotbalovy-profesor-2025-drama-turecko-czdab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:41:55.810439+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32386891",
         "display_name": "Lefter: Bir Ordinaryüs Hikayesi 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:41:50.757286+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32386891",
+        "requested_at": "2026-12-13T02:41:55.810416+00:00"
       }
     },
     "14297": {
@@ -495814,6 +495826,12 @@
         "source_id": "30704116",
         "display_name": "Sinister Stalker 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:41:51.091163+00:00"
+      },
+      "claim": {
+        "worker_id": "9c1ee97fdca248d992604a24c2b96dce-shard-0",
+        "claimed_at": "2026-12-13T02:41:55.432092+00:00",
+        "lease_expires_at": "2026-12-13T08:41:55.432092+00:00",
+        "run_id": "49050983794"
       }
     },
     "17063": {
@@ -496778,5 +496796,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:41:51.091181+00:00"
+  "updated_at": "2026-12-13T02:41:55.810444+00:00"
 }
