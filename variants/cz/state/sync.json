@@ -259109,13 +259109,6 @@
           "source_id": "34160137",
           "reason": "Source detail has no authenticated download link; source_id=34160137",
           "permanent": false,
-          "attempted_at": "2026-12-08T22:41:02.270690+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34160137",
-          "reason": "Source detail has no authenticated download link; source_id=34160137",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:42:21.374342+00:00"
         },
         {
@@ -259124,6 +259117,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34160137",
           "permanent": false,
           "attempted_at": "2026-12-11T00:38:39.521442+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34160137",
+          "reason": "Request failed for https://sdilej.cz/34160137/jezek-sonic-2-2022-uhdr-2160p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:56:03.783276+00:00"
         }
       ],
       "last_plan": {
@@ -259133,13 +259133,7 @@
       },
       "source_repair_requested": {
         "source_id": "34160137",
-        "requested_at": "2026-12-11T00:38:39.521423+00:00"
-      },
-      "claim": {
-        "worker_id": "68f112651d1744a9aaabc82a6f66ec5f-shard-0",
-        "claimed_at": "2026-12-13T03:56:00.373766+00:00",
-        "lease_expires_at": "2026-12-13T09:56:00.373766+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:56:03.783257+00:00"
       }
     },
     "4025": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:56:00.373794+00:00"
+  "updated_at": "2026-12-13T03:56:03.783282+00:00"
 }
