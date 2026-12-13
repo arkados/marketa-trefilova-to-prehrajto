@@ -131828,6 +131828,12 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-11-10T17:48:50.251668+00:00",
         "relay_source_id": "34903564"
+      },
+      "claim": {
+        "worker_id": "a24587782d3840b2acf933602934b16f-shard-0",
+        "claimed_at": "2026-12-13T14:19:55.370921+00:00",
+        "lease_expires_at": "2026-12-13T20:19:55.370921+00:00",
+        "run_id": "49099241424"
       }
     },
     "17858": {
@@ -400284,7 +400290,7 @@
       "last_plan": {
         "source_id": "11744812",
         "display_name": "Serial Teachers (Les profs) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:50:00.399887+00:00"
+        "planned_at": "2026-12-13T14:19:57.483226+00:00"
       },
       "previous_target_id": "31573074",
       "prepared": {
@@ -400292,6 +400298,12 @@
         "size_bytes": 2411680584,
         "prepared_at": "2026-11-30T13:05:28.159789+00:00",
         "relay_source_id": "11744812"
+      },
+      "claim": {
+        "worker_id": "254b3d3412674a80af716d813eb48f4d-shard-0",
+        "claimed_at": "2026-12-13T14:19:59.556756+00:00",
+        "lease_expires_at": "2026-12-13T20:19:59.556756+00:00",
+        "run_id": "49099241424"
       }
     },
     "31783": {
@@ -501026,16 +501038,23 @@
           "reason": "Request failed for https://sdilej.cz/24887523/labuti-pisen-2015-cz.avi (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:37:53.462644+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24887523",
+          "reason": "Request failed for https://sdilej.cz/24887523/labuti-pisen-2015-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:20:00.075909+00:00"
         }
       ],
       "last_plan": {
         "source_id": "24887523",
         "display_name": "Away and Back SD CZ Dabing",
-        "planned_at": "2026-12-13T14:19:51.067258+00:00"
+        "planned_at": "2026-12-13T14:19:58.060833+00:00"
       },
       "source_repair_requested": {
         "source_id": "24887523",
-        "requested_at": "2026-12-13T02:37:53.462621+00:00"
+        "requested_at": "2026-12-13T14:20:00.075890+00:00"
       }
     },
     "16732": {
@@ -501051,7 +501070,7 @@
       "last_plan": {
         "source_id": "21389836",
         "display_name": "Driven Underground 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:37:52.997951+00:00"
+        "planned_at": "2026-12-13T14:19:58.584234+00:00"
       },
       "source_repair_requested": {
         "source_id": "21389836",
@@ -507794,5 +507813,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:19:51.067271+00:00"
+  "updated_at": "2026-12-13T14:20:00.075915+00:00"
 }
