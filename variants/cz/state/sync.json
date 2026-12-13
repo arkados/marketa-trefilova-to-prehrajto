@@ -498182,17 +498182,23 @@
       }
     },
     "14010": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34023629",
+          "reason": "Request failed for https://sdilej.cz/34023629/mafia-wars-tom-welling-cam-gigandet-desiree-hall-2024-akcni-thriller-bdrip.-1080p.-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:57:37.199828+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34023629",
         "display_name": "Mafia Wars 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:57:27.249484+00:00"
       },
-      "claim": {
-        "worker_id": "b8cc6f3b94a94966855516c8fb0afc98-shard-0",
-        "claimed_at": "2026-12-13T02:57:33.344897+00:00",
-        "lease_expires_at": "2026-12-13T08:57:33.344897+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34023629",
+        "requested_at": "2026-12-13T02:57:37.199805+00:00"
       }
     },
     "11305": {
@@ -498785,5 +498791,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:57:33.700052+00:00"
+  "updated_at": "2026-12-13T02:57:37.199835+00:00"
 }
