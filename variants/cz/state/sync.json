@@ -496767,11 +496767,23 @@
       }
     },
     "16583": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695052",
+          "reason": "Request failed for https://sdilej.cz/34695052/v-nouzi-poznas-podlesi-2026-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:47:48.009324+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695052",
         "display_name": "Podlasie 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:47:42.453145+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34695052",
+        "requested_at": "2026-12-13T02:47:48.009306+00:00"
       }
     },
     "31457": {
@@ -496780,6 +496792,12 @@
         "source_id": "34904206",
         "display_name": "Godzilla Vs Gomora - Part 3 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:47:43.057232+00:00"
+      },
+      "claim": {
+        "worker_id": "43070ea69f9e46ecb928db967ae13fcc-shard-0",
+        "claimed_at": "2026-12-13T02:47:47.589784+00:00",
+        "lease_expires_at": "2026-12-13T08:47:47.589784+00:00",
+        "run_id": "49050983794"
       }
     },
     "31143": {
@@ -497594,5 +497612,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:47:43.057252+00:00"
+  "updated_at": "2026-12-13T02:47:48.009328+00:00"
 }
