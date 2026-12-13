@@ -77164,6 +77164,12 @@
       "source_repair_requested": {
         "source_id": "34856730",
         "requested_at": "2026-12-10T23:56:14.587366+00:00"
+      },
+      "claim": {
+        "worker_id": "ae7c890e407f411faeb3cc4b2cc1c149-shard-0",
+        "claimed_at": "2026-12-13T03:35:40.376654+00:00",
+        "lease_expires_at": "2026-12-13T09:35:40.376654+00:00",
+        "run_id": "49050983794"
       }
     },
     "10759": {
@@ -77625,13 +77631,6 @@
           "source_id": "32114505",
           "reason": "Source detail has no authenticated download link; source_id=32114505",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:07:59.473385+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32114505",
-          "reason": "Source detail has no authenticated download link; source_id=32114505",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:15:36.167870+00:00"
         },
         {
@@ -77640,6 +77639,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32114505",
           "permanent": false,
           "attempted_at": "2026-12-10T23:56:38.507538+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32114505",
+          "reason": "Request failed for https://sdilej.cz/32114505/dobry-sef-2021-komedie-spanelsko-czdasb-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:35:40.745727+00:00"
         }
       ],
       "last_plan": {
@@ -77649,7 +77655,7 @@
       },
       "source_repair_requested": {
         "source_id": "32114505",
-        "requested_at": "2026-12-10T23:56:38.507517+00:00"
+        "requested_at": "2026-12-13T03:35:40.745703+00:00"
       }
     },
     "15970": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:35:35.020363+00:00"
+  "updated_at": "2026-12-13T03:35:40.745733+00:00"
 }
