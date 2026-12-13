@@ -426287,7 +426287,7 @@
       "last_plan": {
         "source_id": "34525178",
         "display_name": "C.I.Ape 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:59:13.478057+00:00"
+        "planned_at": "2026-12-13T14:28:49.075795+00:00"
       },
       "previous_target_id": "31612820",
       "prepared": {
@@ -426295,6 +426295,12 @@
         "size_bytes": 1908856114,
         "prepared_at": "2026-12-01T21:11:59.221191+00:00",
         "relay_source_id": "34525178"
+      },
+      "claim": {
+        "worker_id": "f81a267f2c494e4d947da8cb21a6e4ea-shard-0",
+        "claimed_at": "2026-12-13T14:28:51.127029+00:00",
+        "lease_expires_at": "2026-12-13T20:28:51.127029+00:00",
+        "run_id": "49099241424"
       }
     },
     "28676": {
@@ -501767,16 +501773,23 @@
           "reason": "Request failed for https://sdilej.cz/14155972/deadly.pursuit.2015.cz.webrip.x264.dd2.0-bst.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:41:26.581046+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14155972",
+          "reason": "Request failed for https://sdilej.cz/14155972/deadly.pursuit.2015.cz.webrip.x264.dd2.0-bst.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:28:51.647181+00:00"
         }
       ],
       "last_plan": {
         "source_id": "14155972",
         "display_name": "Deadly Pursuit SD CZ Dabing",
-        "planned_at": "2026-12-13T14:28:39.641193+00:00"
+        "planned_at": "2026-12-13T14:28:49.658163+00:00"
       },
       "source_repair_requested": {
         "source_id": "14155972",
-        "requested_at": "2026-12-13T02:41:26.581018+00:00"
+        "requested_at": "2026-12-13T14:28:51.647166+00:00"
       }
     },
     "31302": {
@@ -501812,7 +501825,7 @@
       "last_plan": {
         "source_id": "33826115",
         "display_name": "The Boathouse 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:41:30.969317+00:00"
+        "planned_at": "2026-12-13T14:28:50.136551+00:00"
       },
       "source_repair_requested": {
         "source_id": "33826115",
@@ -507989,5 +508002,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:28:43.413205+00:00"
+  "updated_at": "2026-12-13T14:28:51.647187+00:00"
 }
