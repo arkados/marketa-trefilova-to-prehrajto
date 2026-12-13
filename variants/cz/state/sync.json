@@ -409024,7 +409024,7 @@
       "last_plan": {
         "source_id": "32704030",
         "display_name": "Play Dead 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:53:15.909394+00:00"
+        "planned_at": "2026-12-13T14:22:57.850018+00:00"
       },
       "previous_target_id": "31582790",
       "prepared": {
@@ -409032,6 +409032,12 @@
         "size_bytes": 2432909183,
         "prepared_at": "2026-11-30T22:25:08.676177+00:00",
         "relay_source_id": "32704030"
+      },
+      "claim": {
+        "worker_id": "5723b30b81354c70a21f34fc72a79ed8-shard-0",
+        "claimed_at": "2026-12-13T14:23:00.486670+00:00",
+        "lease_expires_at": "2026-12-13T20:23:00.486670+00:00",
+        "run_id": "49099241424"
       }
     },
     "29616": {
@@ -501302,16 +501308,23 @@
           "reason": "Request failed for https://sdilej.cz/34686234/vrazedne-zaslepeni-2020-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:39:19.827867+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34686234",
+          "reason": "Request failed for https://sdilej.cz/34686234/vrazedne-zaslepeni-2020-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:23:01.166702+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34686234",
         "display_name": "The Captive Nanny 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:22:49.444194+00:00"
+        "planned_at": "2026-12-13T14:22:58.363864+00:00"
       },
       "source_repair_requested": {
         "source_id": "34686234",
-        "requested_at": "2026-12-13T02:39:19.827845+00:00"
+        "requested_at": "2026-12-13T14:23:01.166683+00:00"
       }
     },
     "17537": {
@@ -501327,7 +501340,7 @@
       "last_plan": {
         "source_id": "12904689",
         "display_name": "The Sisterhood SD CZ Dabing",
-        "planned_at": "2026-12-13T02:39:15.434839+00:00"
+        "planned_at": "2026-12-13T14:22:59.372255+00:00"
       },
       "source_repair_requested": {
         "source_id": "12904689",
@@ -507870,5 +507883,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:22:53.721265+00:00"
+  "updated_at": "2026-12-13T14:23:01.166708+00:00"
 }
