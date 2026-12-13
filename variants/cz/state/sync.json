@@ -497116,17 +497116,23 @@
       }
     },
     "17527": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34696244",
+          "reason": "Request failed for https://sdilej.cz/34696244/tajemstvi-pod-povrchem-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:50:00.967788+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34696244",
         "display_name": "Erasing His Dark Past 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:49:53.863866+00:00"
       },
-      "claim": {
-        "worker_id": "1aba185dd4c24da7b0fc68cdea83ea84-shard-0",
-        "claimed_at": "2026-12-13T02:49:57.419639+00:00",
-        "lease_expires_at": "2026-12-13T08:49:57.419639+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34696244",
+        "requested_at": "2026-12-13T02:50:00.967764+00:00"
       }
     },
     "17347": {
@@ -497884,5 +497890,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:49:57.419671+00:00"
+  "updated_at": "2026-12-13T02:50:00.967796+00:00"
 }
