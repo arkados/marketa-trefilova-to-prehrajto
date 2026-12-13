@@ -496593,15 +496593,32 @@
       }
     },
     "29489": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34711937",
+          "reason": "Request failed for https://sdilej.cz/34711937/chudak-muzika-1981-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:46:16.341893+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34711937",
         "display_name": "Chudák muzika SD CZ Dabing",
         "planned_at": "2026-12-13T02:46:11.280625+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34711937",
+        "requested_at": "2026-12-13T02:46:16.341866+00:00"
       }
     },
     "16940": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34695435",
+        "display_name": "Road Less Traveled 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:46:15.908371+00:00"
+      }
     },
     "17502": {
       "attempts": []
@@ -497442,5 +497459,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:46:11.715394+00:00"
+  "updated_at": "2026-12-13T02:46:16.341902+00:00"
 }
