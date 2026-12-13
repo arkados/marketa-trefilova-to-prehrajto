@@ -489586,6 +489586,13 @@
           "reason": "Request failed for https://sdilej.cz/27463422/rukojmi-v-bella-vista-h265-1980.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:59:41.994781+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27463422",
+          "reason": "Request failed for https://sdilej.cz/27463422/rukojmi-v-bella-vista-h265-1980.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:02:14.844154+00:00"
         }
       ],
       "last_plan": {
@@ -489595,7 +489602,7 @@
       },
       "source_repair_requested": {
         "source_id": "27463422",
-        "requested_at": "2026-12-12T10:59:41.994766+00:00"
+        "requested_at": "2026-12-13T05:02:14.844130+00:00"
       }
     },
     "33854": {
@@ -489643,6 +489650,12 @@
       "source_repair_requested": {
         "source_id": "34088573",
         "requested_at": "2026-12-12T11:00:01.753532+00:00"
+      },
+      "claim": {
+        "worker_id": "17ddfaf029284aa484b8d957e0b31e0f-shard-0",
+        "claimed_at": "2026-12-13T05:02:14.510195+00:00",
+        "lease_expires_at": "2026-12-13T11:02:14.510195+00:00",
+        "run_id": "49050983794"
       }
     },
     "14893": {
@@ -504784,5 +504797,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:02:09.563685+00:00"
+  "updated_at": "2026-12-13T05:02:14.844161+00:00"
 }
