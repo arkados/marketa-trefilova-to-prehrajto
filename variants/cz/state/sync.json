@@ -498202,15 +498202,32 @@
       }
     },
     "11305": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33690475",
+          "reason": "Request failed for https://sdilej.cz/33690475/james-bond-11-moonraker-1979-1080p-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:57:46.527396+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33690475",
         "display_name": "Moonraker 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:57:40.686860+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33690475",
+        "requested_at": "2026-12-13T02:57:46.527373+00:00"
       }
     },
     "5788": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34660665",
+        "display_name": "Justice League: Crisis on Infinite Earths Part Three 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:57:46.167803+00:00"
+      }
     },
     "5817": {
       "attempts": []
@@ -498796,5 +498813,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:57:40.686879+00:00"
+  "updated_at": "2026-12-13T02:57:46.527403+00:00"
 }
