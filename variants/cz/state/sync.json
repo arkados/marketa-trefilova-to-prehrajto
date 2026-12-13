@@ -495121,11 +495121,23 @@
       }
     },
     "13924": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33677735",
+          "reason": "Request failed for https://sdilej.cz/33677735/i.almost.married.a.serial.killer.webrip.cz.2019.1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:37:17.985430+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33677735",
         "display_name": "I Almost Married a Serial Killer 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:37:10.369096+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33677735",
+        "requested_at": "2026-12-13T02:37:17.985408+00:00"
       }
     },
     "16037": {
@@ -496201,5 +496213,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:37:11.498996+00:00"
+  "updated_at": "2026-12-13T02:37:17.985436+00:00"
 }
