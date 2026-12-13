@@ -494601,15 +494601,32 @@
       }
     },
     "14331": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27491403",
+          "reason": "Request failed for https://sdilej.cz/27491403/vrazedna-konspirace-2020-cz-dabing-hd-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:34:33.815869+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27491403",
         "display_name": "Ruthless Renegade 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:34:27.917731+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27491403",
+        "requested_at": "2026-12-13T02:34:33.815844+00:00"
       }
     },
     "13904": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34439363",
+        "display_name": "Revenge for Daddy 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:34:32.991885+00:00"
+      }
     },
     "19200": {
       "attempts": []
@@ -495759,5 +495776,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:34:27.917750+00:00"
+  "updated_at": "2026-12-13T02:34:33.815876+00:00"
 }
