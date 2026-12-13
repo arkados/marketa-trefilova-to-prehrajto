@@ -483790,6 +483790,13 @@
           "reason": "Request failed for https://sdilej.cz/34786231/tobogan-1989-.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:07:07.057452+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786231",
+          "reason": "Request failed for https://sdilej.cz/34786231/tobogan-1989-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:32:55.784280+00:00"
         }
       ],
       "last_plan": {
@@ -483799,7 +483806,7 @@
       },
       "source_repair_requested": {
         "source_id": "34786231",
-        "requested_at": "2026-12-12T10:07:07.057436+00:00"
+        "requested_at": "2026-12-13T04:32:55.784262+00:00"
       }
     },
     "24231": {
@@ -483820,6 +483827,12 @@
       "source_repair_requested": {
         "source_id": "28760419",
         "requested_at": "2026-12-12T10:07:20.514955+00:00"
+      },
+      "claim": {
+        "worker_id": "a569fc24fded48709dfb43a364ebec9b-shard-0",
+        "claimed_at": "2026-12-13T04:32:55.449008+00:00",
+        "lease_expires_at": "2026-12-13T10:32:55.449008+00:00",
+        "run_id": "49050983794"
       }
     },
     "24309": {
@@ -503279,5 +503292,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:32:50.200773+00:00"
+  "updated_at": "2026-12-13T04:32:55.784284+00:00"
 }
