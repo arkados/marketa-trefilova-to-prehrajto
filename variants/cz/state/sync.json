@@ -496533,15 +496533,32 @@
       }
     },
     "16015": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31570269",
+          "reason": "Request failed for https://sdilej.cz/31570269/petka-s-hvezdickou-f-plus-2025-1080p-h264-5.1-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:46:00.173476+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31570269",
         "display_name": "F+ 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:45:54.020263+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31570269",
+        "requested_at": "2026-12-13T02:46:00.173453+00:00"
       }
     },
     "9758": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30130424",
+        "display_name": "Dognapped: A Hound for the Holidays 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:45:59.854023+00:00"
+      }
     },
     "15585": {
       "attempts": []
@@ -497391,5 +497408,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:45:54.443661+00:00"
+  "updated_at": "2026-12-13T02:46:00.173482+00:00"
 }
