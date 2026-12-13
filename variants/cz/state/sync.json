@@ -499048,15 +499048,32 @@
       }
     },
     "16431": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12087634",
+          "reason": "Request failed for https://sdilej.cz/12087634/invaze-terordaktylu-2016-dvd-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:03:45.257339+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12087634",
         "display_name": "Terrordactyl SD CZ Dabing",
         "planned_at": "2026-12-13T03:03:40.010131+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "12087634",
+        "requested_at": "2026-12-13T03:03:45.257314+00:00"
       }
     },
     "33263": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28457841",
+        "display_name": "10 způsobů lásky SD CZ Dabing",
+        "planned_at": "2026-12-13T03:03:44.750510+00:00"
+      }
     },
     "17322": {
       "attempts": []
@@ -499516,5 +499533,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:03:40.465164+00:00"
+  "updated_at": "2026-12-13T03:03:45.257346+00:00"
 }
