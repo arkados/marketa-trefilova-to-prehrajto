@@ -107,6 +107,19 @@ def test_automatic_upload_recovery_observes_source_cooldown():
     workflows = Path(__file__).parents[1] / ".github/workflows"
     sync = (workflows / "sync.yml").read_text()
     assert "value: ${{ jobs.sync.outputs.source_login_deferred }}" in sync
-    assert "source_login_deferred: ${{ steps.continuous.outputs.source_login_deferred }}" in sync
+    assert "steps.source-session.outputs.source_login_deferred || steps.continuous.outputs.source_login_deferred" in sync
     assert "needs.upload.outputs.source_login_deferred != 'true'" in (workflows / "continuous.yml").read_text()
     assert SOURCE_LOGIN_COOLDOWN in (workflows / "pipeline-health.yml").read_text()
+
+
+def test_workflows_publish_the_verified_session_before_media_setup():
+    github = Path(__file__).parents[1] / ".github"
+    action = (github / "actions/source-session/action.yml").read_text()
+    assert action.index("actions/cache/restore@v4") < action.index("python -m marketa_sync.source_access")
+    assert action.index("python -m marketa_sync.source_access") < action.index("actions/cache/save@v4")
+    assert "if: steps.bootstrap.outputs.available == 'true'" in action
+    assert "path: ${{ runner.temp }}/sdilej-sessions" in action
+    for workflow, media_step in (("sync.yml", "Install media tools"), ("repair.yml", "Install discovery runtime")):
+        content = (github / "workflows" / workflow).read_text()
+        assert content.index("uses: ./.github/actions/source-session") < content.index(media_step)
+        assert "SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions" in content

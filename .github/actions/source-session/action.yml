@@ -1,0 +1,44 @@
+name: Verify and save the Sdilej session
+description: Restore or establish a session and persist it before media setup
+inputs:
+  cache-key:
+    description: Fernet master key for the encrypted cookie jar
+    required: true
+  email:
+    description: Sdilej account
+    required: true
+  password:
+    description: Sdilej password
+    required: true
+outputs:
+  available:
+    description: Whether the verified source session is available
+    value: ${{ steps.bootstrap.outputs.available }}
+  source_login_deferred:
+    description: Whether the shared source login cooldown is active
+    value: ${{ steps.bootstrap.outputs.source_login_deferred }}
+runs:
+  using: composite
+  steps:
+    - name: Restore encrypted Sdilej session
+      id: restore
+      uses: actions/cache/restore@v4
+      with:
+        path: ${{ runner.temp }}/sdilej-sessions
+        key: marketa-sdilej-sessions-v1-${{ github.run_id }}-${{ github.run_attempt }}
+        restore-keys: marketa-sdilej-sessions-v1-
+    - name: Verify the cached session or establish a new one
+      id: bootstrap
+      shell: bash
+      env:
+        SDILEJ_SESSION_CACHE_KEY: ${{ inputs.cache-key }}
+        SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
+        SDILEJ_EMAIL: ${{ inputs.email }}
+        SDILEJ_PASSWORD: ${{ inputs.password }}
+      run: python -m marketa_sync.source_access
+    - name: Save verified encrypted session immediately
+      if: steps.bootstrap.outputs.available == 'true'
+      uses: actions/cache/save@v4
+      with:
+        path: ${{ runner.temp }}/sdilej-sessions
+        key: ${{ steps.restore.outputs.cache-primary-key }}
