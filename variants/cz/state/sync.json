@@ -222295,6 +222295,12 @@
       "source_repair_requested": {
         "source_id": "35180344",
         "requested_at": "2026-12-11T00:18:07.661230+00:00"
+      },
+      "claim": {
+        "worker_id": "371e17dd8e3d4e8b8e2ef02e6ab47e65-shard-0",
+        "claimed_at": "2026-12-13T03:45:24.203044+00:00",
+        "lease_expires_at": "2026-12-13T09:45:24.203044+00:00",
+        "run_id": "49050983794"
       }
     },
     "20573": {
@@ -222333,13 +222339,6 @@
           "source_id": "29500998",
           "reason": "Source detail has no authenticated download link; source_id=29500998",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:35:09.275244+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29500998",
-          "reason": "Source detail has no authenticated download link; source_id=29500998",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:06:58.321874+00:00"
         },
         {
@@ -222348,6 +222347,13 @@
           "reason": "Source detail has no authenticated download link; source_id=29500998",
           "permanent": false,
           "attempted_at": "2026-12-11T00:18:20.885984+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29500998",
+          "reason": "Request failed for https://sdilej.cz/29500998/gympl-2007-cz-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:45:24.582641+00:00"
         }
       ],
       "last_plan": {
@@ -222357,7 +222363,7 @@
       },
       "source_repair_requested": {
         "source_id": "29500998",
-        "requested_at": "2026-12-11T00:18:20.885964+00:00"
+        "requested_at": "2026-12-13T03:45:24.582622+00:00"
       }
     },
     "32473": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:45:19.993808+00:00"
+  "updated_at": "2026-12-13T03:45:24.582645+00:00"
 }
