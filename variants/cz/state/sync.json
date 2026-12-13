@@ -496293,17 +496293,23 @@
       }
     },
     "7890": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34849750",
+          "reason": "Request failed for https://sdilej.cz/34849750/vzorny-otec-pribeh-martina-macneilla-2021-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:44:28.248343+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34849750",
         "display_name": "The Good Father: The Martin MacNeill Story 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:44:22.098879+00:00"
       },
-      "claim": {
-        "worker_id": "c14f04136d184413b1807dc34a49ec91-shard-0",
-        "claimed_at": "2026-12-13T02:44:23.118727+00:00",
-        "lease_expires_at": "2026-12-13T08:44:23.118727+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34849750",
+        "requested_at": "2026-12-13T02:44:28.248324+00:00"
       }
     },
     "36840": {
@@ -497198,5 +497204,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:44:23.118748+00:00"
+  "updated_at": "2026-12-13T02:44:28.248348+00:00"
 }
