@@ -9530,6 +9530,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "016546bc717347bcb759588efbdf8d76-shard-0",
+        "claimed_at": "2026-12-13T05:21:10.192440+00:00",
+        "lease_expires_at": "2026-12-13T11:21:10.192440+00:00",
+        "run_id": "49050983794"
       }
     },
     "29922": {
@@ -493396,6 +493402,13 @@
           "reason": "Request failed for https://sdilej.cz/13266017/muj-autak-brouk-herbie-na-plny-plyn-czdabing-2005-komedie-.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T12:05:23.452273+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13266017",
+          "reason": "Request failed for https://sdilej.cz/13266017/muj-autak-brouk-herbie-na-plny-plyn-czdabing-2005-komedie-.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:21:10.549227+00:00"
         }
       ],
       "last_plan": {
@@ -493405,7 +493418,7 @@
       },
       "source_repair_requested": {
         "source_id": "13266017",
-        "requested_at": "2026-12-12T12:05:23.452257+00:00"
+        "requested_at": "2026-12-13T05:21:10.549209+00:00"
       }
     },
     "31844": {
@@ -505764,5 +505777,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:21:05.183303+00:00"
+  "updated_at": "2026-12-13T05:21:10.549230+00:00"
 }
