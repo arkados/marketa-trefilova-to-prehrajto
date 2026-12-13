@@ -286949,6 +286949,12 @@
       "source_repair_requested": {
         "source_id": "33961103",
         "requested_at": "2026-12-11T00:33:14.417044+00:00"
+      },
+      "claim": {
+        "worker_id": "bc6998feea0b4b3ca93950eaac344f16-shard-0",
+        "claimed_at": "2026-12-13T03:53:35.428471+00:00",
+        "lease_expires_at": "2026-12-13T09:53:35.428471+00:00",
+        "run_id": "49050983794"
       }
     },
     "4638": {
@@ -287080,13 +287086,6 @@
           "source_id": "32384052",
           "reason": "Source detail has no authenticated download link; source_id=32384052",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:13:29.096160+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32384052",
-          "reason": "Source detail has no authenticated download link; source_id=32384052",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:30:28.247388+00:00"
         },
         {
@@ -287095,6 +287094,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32384052",
           "permanent": false,
           "attempted_at": "2026-12-11T00:33:36.509309+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32384052",
+          "reason": "Request failed for https://sdilej.cz/32384052/broken-voices-2025-cz-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:53:35.772103+00:00"
         }
       ],
       "last_plan": {
@@ -287104,7 +287110,7 @@
       },
       "source_repair_requested": {
         "source_id": "32384052",
-        "requested_at": "2026-12-11T00:33:36.509284+00:00"
+        "requested_at": "2026-12-13T03:53:35.772085+00:00"
       }
     },
     "4822": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:53:31.151964+00:00"
+  "updated_at": "2026-12-13T03:53:35.772107+00:00"
 }
