@@ -450811,13 +450811,6 @@
           "source_id": "33993994",
           "reason": "Source detail has no authenticated download link; source_id=33993994",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:19:56.063463+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33993994",
-          "reason": "Source detail has no authenticated download link; source_id=33993994",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:14:48.074923+00:00"
         },
         {
@@ -450826,6 +450819,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33993994",
           "permanent": false,
           "attempted_at": "2026-12-10T23:41:46.941443+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33993994",
+          "reason": "Request failed for https://sdilej.cz/33993994/zraloci-smrst-2026-cz-dabing-1080p-full-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:27:09.860570+00:00"
         }
       ],
       "last_plan": {
@@ -450835,13 +450835,7 @@
       },
       "source_repair_requested": {
         "source_id": "33993994",
-        "requested_at": "2026-12-10T23:41:46.941420+00:00"
-      },
-      "claim": {
-        "worker_id": "f5897af6cf5f44f689fe29c55d4c8556-shard-0",
-        "claimed_at": "2026-12-13T03:27:06.555492+00:00",
-        "lease_expires_at": "2026-12-13T09:27:06.555492+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:27:09.860533+00:00"
       }
     },
     "33314": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:27:06.555519+00:00"
+  "updated_at": "2026-12-13T03:27:09.860579+00:00"
 }
