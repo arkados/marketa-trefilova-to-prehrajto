@@ -492745,6 +492745,13 @@
           "reason": "Request failed for https://sdilej.cz/30836792/v-dobrem-i-zlem-2024-cz-komedie-hd.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:49:43.197630+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30836792",
+          "reason": "Request failed for https://sdilej.cz/30836792/v-dobrem-i-zlem-2024-cz-komedie-hd.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:17:53.161598+00:00"
         }
       ],
       "last_plan": {
@@ -492754,7 +492761,7 @@
       },
       "source_repair_requested": {
         "source_id": "30836792",
-        "requested_at": "2026-12-12T11:49:43.197615+00:00"
+        "requested_at": "2026-12-13T05:17:53.161578+00:00"
       }
     },
     "17319": {
@@ -492775,6 +492782,12 @@
       "source_repair_requested": {
         "source_id": "20064487",
         "requested_at": "2026-12-12T11:50:00.836092+00:00"
+      },
+      "claim": {
+        "worker_id": "e188a1bc3ca84167a60d79b68a3ec2c7-shard-0",
+        "claimed_at": "2026-12-13T05:17:52.792805+00:00",
+        "lease_expires_at": "2026-12-13T11:17:52.792805+00:00",
+        "run_id": "49050983794"
       }
     },
     "8119": {
@@ -505596,5 +505609,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:17:47.930724+00:00"
+  "updated_at": "2026-12-13T05:17:53.161602+00:00"
 }
