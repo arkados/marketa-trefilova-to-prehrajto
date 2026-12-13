@@ -187220,12 +187220,24 @@
       }
     },
     "47548423": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35046199",
+          "reason": "Request failed for https://sdilej.cz/35046199/nimrods-2026-eng1080p-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:24:22.235297+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35046199",
         "display_name": "Nimrods -2026 [ENG1080p].mp4",
         "planned_at": "2026-12-13T02:24:14.362762+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "35046199",
+        "requested_at": "2026-12-13T02:24:22.235275+00:00"
       }
     },
     "17257": {
@@ -187245,5 +187257,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:24:14.362778+00:00"
+  "updated_at": "2026-12-13T02:24:22.235304+00:00"
 }
