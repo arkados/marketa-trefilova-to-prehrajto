@@ -188252,12 +188252,24 @@
       }
     },
     "35718": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756804",
+          "reason": "Request failed for https://sdilej.cz/34756804/conrad-michelle-if-words-could-kill-2018-sk-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:08:42.965335+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34756804",
         "display_name": "Conrad & Michelle: If Words Could Kill (2018) SK Dabing.mp4",
-        "planned_at": "2026-12-13T14:08:34.135169+00:00",
+        "planned_at": "2026-12-13T14:08:42.210891+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34756804",
+        "requested_at": "2026-12-13T14:08:42.965322+00:00"
       }
     },
     "24324": {
@@ -188283,5 +188295,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:08:34.135185+00:00"
+  "updated_at": "2026-12-13T14:08:42.965340+00:00"
 }
