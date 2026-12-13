@@ -487316,6 +487316,12 @@
       "source_repair_requested": {
         "source_id": "24359405",
         "requested_at": "2026-12-12T10:36:56.546420+00:00"
+      },
+      "claim": {
+        "worker_id": "249a793a2b2f4bc2b5cb0c538c5a243a-shard-0",
+        "claimed_at": "2026-12-13T04:50:23.865585+00:00",
+        "lease_expires_at": "2026-12-13T10:50:23.865585+00:00",
+        "run_id": "49050983794"
       }
     },
     "36825": {
@@ -487326,6 +487332,13 @@
           "reason": "Request failed for https://sdilej.cz/30659780/ztratila-se-bila-pani.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:37:13.829626+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30659780",
+          "reason": "Request failed for https://sdilej.cz/30659780/ztratila-se-bila-pani.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:50:26.113042+00:00"
         }
       ],
       "last_plan": {
@@ -487335,7 +487348,7 @@
       },
       "source_repair_requested": {
         "source_id": "30659780",
-        "requested_at": "2026-12-12T10:37:13.829611+00:00"
+        "requested_at": "2026-12-13T04:50:26.113017+00:00"
       }
     },
     "24869": {
@@ -504189,5 +504202,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:50:16.929762+00:00"
+  "updated_at": "2026-12-13T04:50:26.113047+00:00"
 }
