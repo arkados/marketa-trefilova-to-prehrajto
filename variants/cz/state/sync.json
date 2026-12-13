@@ -500420,17 +500420,23 @@
       }
     },
     "35149": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32573286",
+          "reason": "Request failed for https://sdilej.cz/32573286/komici-s.r.o.-the-tour-2016-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:12:08.478514+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32573286",
         "display_name": "Komici s.r.o. The Tour SD CZ Dabing",
         "planned_at": "2026-12-13T03:12:04.250852+00:00"
       },
-      "claim": {
-        "worker_id": "7ee568204a934a4f809e70c4126ff0fc-shard-0",
-        "claimed_at": "2026-12-13T03:12:04.945957+00:00",
-        "lease_expires_at": "2026-12-13T09:12:04.945957+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "32573286",
+        "requested_at": "2026-12-13T03:12:08.478499+00:00"
       }
     },
     "27794": {
@@ -500678,5 +500684,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:12:05.345575+00:00"
+  "updated_at": "2026-12-13T03:12:08.478519+00:00"
 }
