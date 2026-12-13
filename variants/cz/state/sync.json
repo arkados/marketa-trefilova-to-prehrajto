@@ -497682,15 +497682,32 @@
       }
     },
     "14998": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34479988",
+          "reason": "Request failed for https://sdilej.cz/34479988/matcina-pomsta-2023-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:54:09.295171+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34479988",
         "display_name": "Outrage (2023) 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:54:02.468893+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34479988",
+        "requested_at": "2026-12-13T02:54:09.295145+00:00"
       }
     },
     "16737": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "14087859",
+        "display_name": "Stolen from the Suburbs 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:54:08.852192+00:00"
+      }
     },
     "37522": {
       "attempts": []
@@ -498360,5 +498377,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:54:02.468912+00:00"
+  "updated_at": "2026-12-13T02:54:09.295178+00:00"
 }
