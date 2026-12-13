@@ -499311,15 +499311,32 @@
       }
     },
     "37547": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34886988",
+          "reason": "Request failed for https://sdilej.cz/34886988/ztroskotane-manzelky-2024-1080p-hdtv-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:05:25.242544+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34886988",
         "display_name": "Hunting Housewives 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:05:19.972647+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34886988",
+        "requested_at": "2026-12-13T03:05:25.242521+00:00"
       }
     },
     "10317": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "11783146",
+        "display_name": "Crystal Inferno 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:05:24.870943+00:00"
+      }
     },
     "16543": {
       "attempts": []
@@ -499737,5 +499754,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:05:19.972663+00:00"
+  "updated_at": "2026-12-13T03:05:25.242549+00:00"
 }
