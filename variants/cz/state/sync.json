@@ -367929,13 +367929,6 @@
           "source_id": "34879371",
           "reason": "Source detail has no authenticated download link; source_id=34879371",
           "permanent": false,
-          "attempted_at": "2026-12-09T11:07:43.861747+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34879371",
-          "reason": "Source detail has no authenticated download link; source_id=34879371",
-          "permanent": false,
           "attempted_at": "2026-12-10T11:08:07.265393+00:00"
         },
         {
@@ -367944,6 +367937,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34879371",
           "permanent": false,
           "attempted_at": "2026-12-11T11:08:09.809785+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34879371",
+          "reason": "Request failed for https://sdilej.cz/34879371/purpurove-reky-2-andele-apokalypsy-2004-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:04:54.976804+00:00"
         }
       ],
       "last_plan": {
@@ -367953,7 +367953,7 @@
       },
       "source_repair_requested": {
         "source_id": "34879371",
-        "requested_at": "2026-12-11T11:08:09.809766+00:00"
+        "requested_at": "2026-12-13T04:04:54.976785+00:00"
       }
     },
     "21036": {
@@ -368177,6 +368177,12 @@
       "source_repair_requested": {
         "source_id": "34040956",
         "requested_at": "2026-12-11T11:07:57.491683+00:00"
+      },
+      "claim": {
+        "worker_id": "d30bd9cc5fc8423ea5ce2ee28da97355-shard-0",
+        "claimed_at": "2026-12-13T04:04:54.614061+00:00",
+        "lease_expires_at": "2026-12-13T10:04:54.614061+00:00",
+        "run_id": "49050983794"
       }
     },
     "19797": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:04:49.344863+00:00"
+  "updated_at": "2026-12-13T04:04:54.976808+00:00"
 }
