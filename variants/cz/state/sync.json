@@ -482905,16 +482905,23 @@
           "reason": "Request failed for https://sdilej.cz/30225049/bohyne-krasy-1984-czdab.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:00:35.183477+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30225049",
+          "reason": "Request failed for https://sdilej.cz/30225049/bohyne-krasy-1984-czdab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:28:39.213589+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30225049",
         "display_name": "Bohyně krásy 720p CZ Dabing",
-        "planned_at": "2026-12-12T10:00:21.325707+00:00"
+        "planned_at": "2026-12-13T04:28:36.314611+00:00"
       },
       "source_repair_requested": {
         "source_id": "30225049",
-        "requested_at": "2026-12-12T10:00:35.183460+00:00"
+        "requested_at": "2026-12-13T04:28:39.213565+00:00"
       }
     },
     "32717": {
@@ -482977,11 +482984,17 @@
       "last_plan": {
         "source_id": "26750956",
         "display_name": "Husiarka a kráľ 1080p CZ Dabing",
-        "planned_at": "2026-12-12T10:00:49.245636+00:00"
+        "planned_at": "2026-12-13T04:28:36.650099+00:00"
       },
       "source_repair_requested": {
         "source_id": "26750956",
         "requested_at": "2026-12-12T10:00:54.819280+00:00"
+      },
+      "claim": {
+        "worker_id": "5c030cd6d9e24ac5922cdaf2aaca5b9d-shard-0",
+        "claimed_at": "2026-12-13T04:28:38.642733+00:00",
+        "lease_expires_at": "2026-12-13T10:28:38.642733+00:00",
+        "run_id": "49050983794"
       }
     },
     "14619": {
@@ -503061,5 +503074,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:28:28.125213+00:00"
+  "updated_at": "2026-12-13T04:28:39.213595+00:00"
 }
