@@ -9530,6 +9530,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "6da07dec3c5b414c9a4a51cb61364055-shard-0",
+        "claimed_at": "2026-12-13T04:44:05.844396+00:00",
+        "lease_expires_at": "2026-12-13T10:44:05.844396+00:00",
+        "run_id": "49050983794"
       }
     },
     "29922": {
@@ -486064,6 +486070,13 @@
           "reason": "Request failed for https://sdilej.cz/33390819/websterovi-pribehy-na-pavoucim-vlakne-2025.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:26:06.096316+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33390819",
+          "reason": "Request failed for https://sdilej.cz/33390819/websterovi-pribehy-na-pavoucim-vlakne-2025.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:44:06.993823+00:00"
         }
       ],
       "last_plan": {
@@ -486073,7 +486086,7 @@
       },
       "source_repair_requested": {
         "source_id": "33390819",
-        "requested_at": "2026-12-12T10:26:06.096296+00:00"
+        "requested_at": "2026-12-13T04:44:06.993798+00:00"
       }
     },
     "25486": {
@@ -486089,7 +486102,7 @@
       "last_plan": {
         "source_id": "34876634",
         "display_name": "Žena na rozcestí 1080p CZ Dabing",
-        "planned_at": "2026-12-13T04:44:00.849881+00:00"
+        "planned_at": "2026-12-13T04:44:06.650229+00:00"
       },
       "source_repair_requested": {
         "source_id": "34876634",
@@ -503867,5 +503880,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:44:00.849896+00:00"
+  "updated_at": "2026-12-13T04:44:06.993829+00:00"
 }
