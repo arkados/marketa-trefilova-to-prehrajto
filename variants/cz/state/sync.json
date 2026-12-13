@@ -495081,15 +495081,32 @@
       }
     },
     "9149": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33021349",
+          "reason": "Request failed for https://sdilej.cz/33021349/lasko-neblazni-komedie-2025-cz-dab..mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:37:05.873501+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33021349",
         "display_name": "Délocalisés 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:37:01.606455+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33021349",
+        "requested_at": "2026-12-13T02:37:05.873477+00:00"
       }
     },
     "16780": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34695254",
+        "display_name": "International Falls 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:37:05.545858+00:00"
+      }
     },
     "13924": {
       "attempts": []
@@ -496167,5 +496184,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:37:01.606473+00:00"
+  "updated_at": "2026-12-13T02:37:05.873509+00:00"
 }
