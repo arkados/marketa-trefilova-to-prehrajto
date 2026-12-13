@@ -453420,13 +453420,6 @@
           "source_id": "32111633",
           "reason": "Source detail has no authenticated download link; source_id=32111633",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:20:38.857207+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32111633",
-          "reason": "Source detail has no authenticated download link; source_id=32111633",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:15:45.819822+00:00"
         },
         {
@@ -453435,6 +453428,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32111633",
           "permanent": false,
           "attempted_at": "2026-12-10T23:42:24.296304+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32111633",
+          "reason": "Request failed for https://sdilej.cz/32111633/halloween-v-konci-2022-ultra-hd-2160p-4k.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:27:32.543679+00:00"
         }
       ],
       "last_plan": {
@@ -453444,13 +453444,7 @@
       },
       "source_repair_requested": {
         "source_id": "32111633",
-        "requested_at": "2026-12-10T23:42:24.296287+00:00"
-      },
-      "claim": {
-        "worker_id": "bc52f14495b44b38839962c67820bedc-shard-0",
-        "claimed_at": "2026-12-13T03:27:29.243048+00:00",
-        "lease_expires_at": "2026-12-13T09:27:29.243048+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:27:32.543657+00:00"
       }
     },
     "27601": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:27:29.243076+00:00"
+  "updated_at": "2026-12-13T03:27:32.543689+00:00"
 }
