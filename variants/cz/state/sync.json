@@ -497376,17 +497376,23 @@
       }
     },
     "16279": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32060882",
+          "reason": "Request failed for https://sdilej.cz/32060882/zivot-s-manipulatorem-pribeh-morgan-metzerove-the-morgan-metzer-story-2024-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:51:53.823398+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32060882",
         "display_name": "Gaslit by My Husband: The Morgan Metzer Story 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:51:46.710587+00:00"
       },
-      "claim": {
-        "worker_id": "17e641d68dd94becb0b2e23e002cceaa-shard-0",
-        "claimed_at": "2026-12-13T02:51:50.426613+00:00",
-        "lease_expires_at": "2026-12-13T08:51:50.426613+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "32060882",
+        "requested_at": "2026-12-13T02:51:53.823380+00:00"
       }
     },
     "14249": {
@@ -498105,5 +498111,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:51:50.426642+00:00"
+  "updated_at": "2026-12-13T02:51:53.823404+00:00"
 }
