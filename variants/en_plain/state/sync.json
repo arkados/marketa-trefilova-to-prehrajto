@@ -187052,12 +187052,24 @@
       }
     },
     "70455304": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "16917911",
+          "reason": "Request failed for https://sdilej.cz/16917911/winchester.73.1967.1080p.webrip.hevc.x265.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:14:18.473975+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "16917911",
         "display_name": "winchester.73.1967.1080p.webrip.hevc.x265.mkv",
         "planned_at": "2026-12-13T02:14:08.963240+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "16917911",
+        "requested_at": "2026-12-13T02:14:18.473954+00:00"
       }
     },
     "30816": {
@@ -187107,5 +187119,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:14:09.083627+00:00"
+  "updated_at": "2026-12-13T02:14:18.473980+00:00"
 }
