@@ -188294,12 +188294,24 @@
       }
     },
     "37014": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34771105",
+          "reason": "Request failed for https://sdilej.cz/34771105/netflix-tudum-2025-2025-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:10:06.544229+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34771105",
         "display_name": "Netflix Tudum 2025 (2025).mp4",
-        "planned_at": "2026-12-13T14:09:58.326021+00:00",
+        "planned_at": "2026-12-13T14:10:05.512534+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34771105",
+        "requested_at": "2026-12-13T14:10:06.544209+00:00"
       }
     },
     "28506": {
@@ -188307,7 +188319,7 @@
       "last_plan": {
         "source_id": "34757156",
         "display_name": "Zázraky se dějí na Vánoce (2013) SK Dabing.mp4",
-        "planned_at": "2026-12-13T14:09:45.540925+00:00",
+        "planned_at": "2026-12-13T14:10:05.682564+00:00",
         "preserve_source_name": true
       }
     },
@@ -188325,5 +188337,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:09:58.326036+00:00"
+  "updated_at": "2026-12-13T14:10:06.544239+00:00"
 }
