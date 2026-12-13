@@ -93212,6 +93212,12 @@
       "source_repair_requested": {
         "source_id": "33623099",
         "requested_at": "2026-12-10T23:58:25.249223+00:00"
+      },
+      "claim": {
+        "worker_id": "cb32bc3b3c2b43749a522af12bbbb8b1-shard-0",
+        "claimed_at": "2026-12-13T03:36:26.445720+00:00",
+        "lease_expires_at": "2026-12-13T09:36:26.445720+00:00",
+        "run_id": "49050983794"
       }
     },
     "20937": {
@@ -93816,13 +93822,6 @@
           "source_id": "33689528",
           "reason": "Source detail has no authenticated download link; source_id=33689528",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:10:16.169012+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33689528",
-          "reason": "Source detail has no authenticated download link; source_id=33689528",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:18:19.751560+00:00"
         },
         {
@@ -93831,6 +93830,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33689528",
           "permanent": false,
           "attempted_at": "2026-12-10T23:58:44.190270+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33689528",
+          "reason": "Request failed for https://sdilej.cz/33689528/indocina-1992-1080p-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:36:26.775789+00:00"
         }
       ],
       "last_plan": {
@@ -93840,7 +93846,7 @@
       },
       "source_repair_requested": {
         "source_id": "33689528",
-        "requested_at": "2026-12-10T23:58:44.190247+00:00"
+        "requested_at": "2026-12-13T03:36:26.775770+00:00"
       }
     },
     "21289": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:36:22.638644+00:00"
+  "updated_at": "2026-12-13T03:36:26.775794+00:00"
 }
