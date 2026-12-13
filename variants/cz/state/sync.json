@@ -498788,15 +498788,32 @@
       }
     },
     "10458": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34671542",
+          "reason": "Request failed for https://sdilej.cz/34671542/tenkrat-v-deadwoodu-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:02:05.637690+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671542",
         "display_name": "Once Upon a Time in Deadwood 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:01:58.478124+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34671542",
+        "requested_at": "2026-12-13T03:02:05.637664+00:00"
       }
     },
     "26835": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "25844989",
+        "display_name": "Resurrection County SD CZ Dabing",
+        "planned_at": "2026-12-13T03:02:04.874436+00:00"
+      }
     },
     "10167": {
       "attempts": []
@@ -499295,5 +499312,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:01:58.932689+00:00"
+  "updated_at": "2026-12-13T03:02:05.637699+00:00"
 }
