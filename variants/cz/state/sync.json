@@ -481694,6 +481694,12 @@
       "source_repair_requested": {
         "source_id": "26246853",
         "requested_at": "2026-12-12T09:51:05.549605+00:00"
+      },
+      "claim": {
+        "worker_id": "326b9edb94594f4e99ef7aaaafa43ff5-shard-0",
+        "claimed_at": "2026-12-13T04:23:23.396105+00:00",
+        "lease_expires_at": "2026-12-13T10:23:23.396105+00:00",
+        "run_id": "49050983794"
       }
     },
     "32680": {
@@ -481704,6 +481710,13 @@
           "reason": "Request failed for https://sdilej.cz/34788583/kralici-ve-vysoke-trave-1962-.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:51:09.162479+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788583",
+          "reason": "Request failed for https://sdilej.cz/34788583/kralici-ve-vysoke-trave-1962-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:23:23.767293+00:00"
         }
       ],
       "last_plan": {
@@ -481713,7 +481726,7 @@
       },
       "source_repair_requested": {
         "source_id": "34788583",
-        "requested_at": "2026-12-12T09:51:09.162461+00:00"
+        "requested_at": "2026-12-13T04:23:23.767277+00:00"
       }
     },
     "30304": {
@@ -502733,5 +502746,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:23:18.257641+00:00"
+  "updated_at": "2026-12-13T04:23:23.767297+00:00"
 }
