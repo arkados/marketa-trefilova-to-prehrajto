@@ -496816,11 +496816,23 @@
       "attempts": []
     },
     "17051": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35257533",
+          "reason": "Request failed for https://sdilej.cz/35257533/desne-rande-merritt-patterson-justin-kelly-2017-romanticky-komedie-hdtvrip.-1080p.-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:48:00.284029+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35257533",
         "display_name": "Bad Date Chronicles 720p CZ Dabing",
         "planned_at": "2026-12-13T02:47:55.255422+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35257533",
+        "requested_at": "2026-12-13T02:48:00.284004+00:00"
       }
     },
     "10112": {
@@ -497623,5 +497635,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:47:55.255439+00:00"
+  "updated_at": "2026-12-13T02:48:00.284036+00:00"
 }
