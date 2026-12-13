@@ -500136,14 +500136,32 @@
         "source_id": "27781829",
         "display_name": "Coyote Ugly 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:10:42.232041+00:00"
+      },
+      "claim": {
+        "worker_id": "2e3c9b705d524503923162617f2f1e34-shard-0",
+        "claimed_at": "2026-12-13T03:10:46.412072+00:00",
+        "lease_expires_at": "2026-12-13T09:10:46.412072+00:00",
+        "run_id": "49050983794"
       }
     },
     "6761": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27647035",
+          "reason": "Request failed for https://sdilej.cz/27647035/rolnicky-kam-se-podivas-2x-czdabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:10:46.780458+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27647035",
         "display_name": "Jingle All the Way 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:10:42.539075+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27647035",
+        "requested_at": "2026-12-13T03:10:46.780443+00:00"
       }
     },
     "7010": {
@@ -500433,5 +500451,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:10:42.539095+00:00"
+  "updated_at": "2026-12-13T03:10:46.780461+00:00"
 }
