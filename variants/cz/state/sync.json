@@ -500480,10 +500480,38 @@
       }
     },
     "13597": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33806790",
+          "reason": "Request failed for https://sdilej.cz/33806790/rodinna-dovolena-a-jina-nestesti-2006-fhd-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:12:24.252838+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "33806790",
+        "display_name": "RV 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:12:22.752611+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33806790",
+        "requested_at": "2026-12-13T03:12:24.252823+00:00"
+      }
     },
     "14183": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "27561088",
+        "display_name": "The Ravine 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:12:23.166338+00:00"
+      },
+      "claim": {
+        "worker_id": "bb391e1aec4c40eda59a6d3e1c913acc-shard-0",
+        "claimed_at": "2026-12-13T03:12:23.913084+00:00",
+        "lease_expires_at": "2026-12-13T09:12:23.913084+00:00",
+        "run_id": "49050983794"
+      }
     },
     "23809": {
       "attempts": []
@@ -500718,5 +500746,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:12:17.090216+00:00"
+  "updated_at": "2026-12-13T03:12:24.252841+00:00"
 }
