@@ -141819,13 +141819,6 @@
           "source_id": "34700359",
           "target_video_id": "30986557",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:39:45.601770+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34700359",
-          "target_video_id": "30986557",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:46:51.210112+00:00"
         },
         {
@@ -141834,6 +141827,13 @@
           "target_video_id": "30986557",
           "permanent": false,
           "attempted_at": "2026-12-12T12:02:27.480805+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34700359",
+          "target_video_id": "30986557",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:30:59.097245+00:00"
         }
       ],
       "last_plan": {
@@ -141847,12 +141847,6 @@
         "size_bytes": 1300000000,
         "prepared_at": "2026-11-11T00:51:07.543064+00:00",
         "relay_source_id": "34700359"
-      },
-      "claim": {
-        "worker_id": "a50a33422c914176ae3ddec36f462850-shard-0",
-        "claimed_at": "2026-12-13T14:30:52.108117+00:00",
-        "lease_expires_at": "2026-12-13T20:30:52.108117+00:00",
-        "run_id": "49099241424"
       }
     },
     "22110": {
@@ -430337,7 +430331,7 @@
       "last_plan": {
         "source_id": "29388491",
         "display_name": "Bleeding Steel (JiQiZhiXue) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:30:54.693501+00:00"
+        "planned_at": "2026-12-13T14:31:00.209034+00:00"
       },
       "previous_target_id": "31625192",
       "prepared": {
@@ -501959,6 +501953,13 @@
           "reason": "Request failed for https://sdilej.cz/34713975/konec-krale-delfinu-2022-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:42:16.487805+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713975",
+          "reason": "Request failed for https://sdilej.cz/34713975/konec-krale-delfinu-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:31:00.687729+00:00"
         }
       ],
       "last_plan": {
@@ -501968,7 +501969,7 @@
       },
       "source_repair_requested": {
         "source_id": "34713975",
-        "requested_at": "2026-12-13T02:42:16.487784+00:00"
+        "requested_at": "2026-12-13T14:31:00.687713+00:00"
       }
     },
     "16803": {
@@ -508038,5 +508039,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:30:55.212243+00:00"
+  "updated_at": "2026-12-13T14:31:00.687735+00:00"
 }
