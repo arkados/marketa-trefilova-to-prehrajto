@@ -499656,14 +499656,32 @@
         "source_id": "34526302",
         "display_name": "Peklem s čertem 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:07:30.868245+00:00"
+      },
+      "claim": {
+        "worker_id": "87114a1e01d343289d0b9625cb158005-shard-0",
+        "claimed_at": "2026-12-13T03:07:35.275223+00:00",
+        "lease_expires_at": "2026-12-13T09:07:35.275223+00:00",
+        "run_id": "49050983794"
       }
     },
     "29050": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25393153",
+          "reason": "Request failed for https://sdilej.cz/25393153/kristalova-lebka-2014-scifi-drama-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:07:35.715621+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25393153",
         "display_name": "Crystal Skulls 720p CZ Dabing",
         "planned_at": "2026-12-13T03:07:31.194823+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "25393153",
+        "requested_at": "2026-12-13T03:07:35.715599+00:00"
       }
     },
     "23789": {
@@ -500025,5 +500043,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:07:31.194843+00:00"
+  "updated_at": "2026-12-13T03:07:35.715626+00:00"
 }
