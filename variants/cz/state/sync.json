@@ -394017,13 +394017,6 @@
           "source_id": "31899512",
           "reason": "Source detail has no authenticated download link; source_id=31899512",
           "permanent": false,
-          "attempted_at": "2026-12-09T11:17:07.559486+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31899512",
-          "reason": "Source detail has no authenticated download link; source_id=31899512",
-          "permanent": false,
           "attempted_at": "2026-12-10T11:17:39.526278+00:00"
         },
         {
@@ -394032,6 +394025,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31899512",
           "permanent": false,
           "attempted_at": "2026-12-11T11:18:03.372575+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31899512",
+          "reason": "Request failed for https://sdilej.cz/31899512/zavrazdeni-johna-lennona-2007-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:07:40.068968+00:00"
         }
       ],
       "last_plan": {
@@ -394041,13 +394041,7 @@
       },
       "source_repair_requested": {
         "source_id": "31899512",
-        "requested_at": "2026-12-11T11:18:03.372557+00:00"
-      },
-      "claim": {
-        "worker_id": "0209e19d4cad48eb87eddc7265f20469-shard-0",
-        "claimed_at": "2026-12-13T04:07:36.198527+00:00",
-        "lease_expires_at": "2026-12-13T10:07:36.198527+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:07:40.068945+00:00"
       }
     },
     "30593": {
@@ -501982,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:07:36.198551+00:00"
+  "updated_at": "2026-12-13T04:07:40.068974+00:00"
 }
