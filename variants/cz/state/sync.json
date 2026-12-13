@@ -501577,17 +501577,23 @@
       "attempts": []
     },
     "37488": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34910738",
+          "reason": "Request failed for https://sdilej.cz/34910738/rodina-co-neumi-fetovat-2025-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:18:56.867858+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34910738",
         "display_name": "Rodina co neumí fetovat 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:18:47.929223+00:00"
       },
-      "claim": {
-        "worker_id": "5f7b7143148349b4afecf841b1843ea2-shard-0",
-        "claimed_at": "2026-12-13T03:18:52.476676+00:00",
-        "lease_expires_at": "2026-12-13T09:18:52.476676+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34910738",
+        "requested_at": "2026-12-13T03:18:56.867838+00:00"
       }
     },
     "37392": {
@@ -501658,5 +501664,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:18:53.247532+00:00"
+  "updated_at": "2026-12-13T03:18:56.867864+00:00"
 }
