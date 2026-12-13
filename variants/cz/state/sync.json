@@ -501663,17 +501663,23 @@
       "attempts": []
     },
     "30733": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26985764",
+          "reason": "Request failed for https://sdilej.cz/26985764/stin.shadow.webrip.cz.2018.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:19:31.715955+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26985764",
         "display_name": "Shadow (2018) [ID 30733] 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:19:21.751126+00:00"
       },
-      "claim": {
-        "worker_id": "58b176bcb0c84b6db329f08a9037be1b-shard-0",
-        "claimed_at": "2026-12-13T03:19:26.727409+00:00",
-        "lease_expires_at": "2026-12-13T09:19:26.727409+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "26985764",
+        "requested_at": "2026-12-13T03:19:31.715935+00:00"
       }
     },
     "32128": {
@@ -501726,5 +501732,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:19:26.727450+00:00"
+  "updated_at": "2026-12-13T03:19:31.715959+00:00"
 }
