@@ -287448,13 +287448,6 @@
           "source_id": "34971926",
           "reason": "Source detail has no authenticated download link; source_id=34971926",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:13:41.978109+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34971926",
-          "reason": "Source detail has no authenticated download link; source_id=34971926",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:31:01.360440+00:00"
         },
         {
@@ -287463,6 +287456,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34971926",
           "permanent": false,
           "attempted_at": "2026-12-11T00:33:52.711135+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34971926",
+          "reason": "Request failed for https://sdilej.cz/34971926/okamzik-vzkriseni-adam-resurrected-2008-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:53:49.993600+00:00"
         }
       ],
       "last_plan": {
@@ -287472,13 +287472,7 @@
       },
       "source_repair_requested": {
         "source_id": "34971926",
-        "requested_at": "2026-12-11T00:33:52.711114+00:00"
-      },
-      "claim": {
-        "worker_id": "ca4d917bc568470a85e4e846837fbaec-shard-0",
-        "claimed_at": "2026-12-13T03:53:46.318516+00:00",
-        "lease_expires_at": "2026-12-13T09:53:46.318516+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:53:49.993576+00:00"
       }
     },
     "27618": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:53:46.318543+00:00"
+  "updated_at": "2026-12-13T03:53:49.993607+00:00"
 }
