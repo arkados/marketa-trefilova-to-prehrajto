@@ -235559,13 +235559,6 @@
     "29096": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "5965772",
-          "target_video_id": "31293753",
-          "permanent": false,
-          "attempted_at": "2026-12-11T10:53:56.019188+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "5965772",
@@ -235579,6 +235572,13 @@
           "target_video_id": "31293753",
           "permanent": false,
           "attempted_at": "2026-12-11T20:12:41.366684+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "5965772",
+          "target_video_id": "31293753",
+          "permanent": false,
+          "attempted_at": "2026-12-13T00:31:19.276721+00:00"
         }
       ],
       "last_plan": {
@@ -235857,7 +235857,7 @@
       "last_plan": {
         "source_id": "34993928",
         "display_name": "Everybody Loves Jeanne (Tout le monde aime Jeanne) 720p CZ Dabing",
-        "planned_at": "2026-12-11T20:13:07.371544+00:00"
+        "planned_at": "2026-12-13T00:31:16.112781+00:00"
       },
       "previous_target_id": "31294442",
       "prepared": {
@@ -235865,6 +235865,12 @@
         "size_bytes": 2900000000,
         "prepared_at": "2026-11-23T17:31:44.813658+00:00",
         "relay_source_id": "34993928"
+      },
+      "claim": {
+        "worker_id": "e4f7f7f63be743fba70c4141b1e62f57-shard-0",
+        "claimed_at": "2026-12-13T00:31:18.110040+00:00",
+        "lease_expires_at": "2026-12-13T06:31:18.110040+00:00",
+        "run_id": "49027554162"
       }
     },
     "15382": {
@@ -492367,11 +492373,16 @@
       "last_plan": {
         "source_id": "34689947",
         "display_name": "Curious Caterer: Dying for Chocolate 1080p CZ Dabing",
-        "planned_at": "2026-12-13T00:31:08.362978+00:00"
+        "planned_at": "2026-12-13T00:31:16.604901+00:00"
       }
     },
     "15676": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32746960",
+        "display_name": "The Manny (2022) 1080p CZ Dabing",
+        "planned_at": "2026-12-13T00:31:17.105856+00:00"
+      }
     },
     "34773": {
       "attempts": []
@@ -493812,5 +493823,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:31:08.362996+00:00"
+  "updated_at": "2026-12-13T00:31:19.276739+00:00"
 }
