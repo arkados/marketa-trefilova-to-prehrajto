@@ -501434,17 +501434,23 @@
       }
     },
     "24617": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28312230",
+          "reason": "Request failed for https://sdilej.cz/28312230/kangaroo.jack.2003.web-dl.720p.cze.eng.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:18:07.247582+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28312230",
         "display_name": "Kangaroo Jack 720p CZ Dabing",
         "planned_at": "2026-12-13T03:17:58.576819+00:00"
       },
-      "claim": {
-        "worker_id": "b51709f91d11475c86ad165975225a7a-shard-0",
-        "claimed_at": "2026-12-13T03:18:03.100402+00:00",
-        "lease_expires_at": "2026-12-13T09:18:03.100402+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "28312230",
+        "requested_at": "2026-12-13T03:18:07.247545+00:00"
       }
     },
     "9781": {
@@ -501556,5 +501562,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:18:03.534213+00:00"
+  "updated_at": "2026-12-13T03:18:07.247589+00:00"
 }
