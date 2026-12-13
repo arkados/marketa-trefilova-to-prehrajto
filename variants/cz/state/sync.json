@@ -500380,17 +500380,23 @@
       }
     },
     "15786": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32658046",
+          "reason": "Request failed for https://sdilej.cz/32658046/agenti-2024-1080p-cz-akcni.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:11:58.031761+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32658046",
         "display_name": "Agents 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:11:52.843529+00:00"
       },
-      "claim": {
-        "worker_id": "28cdf0b5cd8746d4a8de4ea6a3b4d862-shard-0",
-        "claimed_at": "2026-12-13T03:11:53.905204+00:00",
-        "lease_expires_at": "2026-12-13T09:11:53.905204+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "32658046",
+        "requested_at": "2026-12-13T03:11:58.031746+00:00"
       }
     },
     "19398": {
@@ -500649,5 +500655,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:11:53.905228+00:00"
+  "updated_at": "2026-12-13T03:11:58.031766+00:00"
 }
