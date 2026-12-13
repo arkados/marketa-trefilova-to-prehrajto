@@ -376226,7 +376226,7 @@
       "last_plan": {
         "source_id": "11595340",
         "display_name": "Crash Landing 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:41:39.406391+00:00"
+        "planned_at": "2026-12-13T14:11:15.318886+00:00"
       },
       "previous_target_id": "31532448",
       "prepared": {
@@ -376234,6 +376234,12 @@
         "size_bytes": 2192771763,
         "prepared_at": "2026-11-29T10:37:38.960048+00:00",
         "relay_source_id": "11595340"
+      },
+      "claim": {
+        "worker_id": "6fb242b8dc6f4bcba60cb8498731771f-shard-0",
+        "claimed_at": "2026-12-13T14:11:17.756765+00:00",
+        "lease_expires_at": "2026-12-13T20:11:17.756765+00:00",
+        "run_id": "49099241424"
       }
     },
     "6750": {
@@ -500411,16 +500417,23 @@
           "reason": "Request failed for https://sdilej.cz/34688968/vrazedna-zast-2021-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:35:13.222065+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34688968",
+          "reason": "Request failed for https://sdilej.cz/34688968/vrazedna-zast-2021-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:11:18.273547+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34688968",
         "display_name": "A Sister's Grudge 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:11:06.585608+00:00"
+        "planned_at": "2026-12-13T14:11:15.836583+00:00"
       },
       "source_repair_requested": {
         "source_id": "34688968",
-        "requested_at": "2026-12-13T02:35:13.222041+00:00"
+        "requested_at": "2026-12-13T14:11:18.273528+00:00"
       }
     },
     "31182": {
@@ -500436,7 +500449,7 @@
       "last_plan": {
         "source_id": "34904039",
         "display_name": "My Boss' Wedding 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:35:12.774358+00:00"
+        "planned_at": "2026-12-13T14:11:16.386534+00:00"
       },
       "source_repair_requested": {
         "source_id": "34904039",
@@ -507639,5 +507652,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:11:11.264216+00:00"
+  "updated_at": "2026-12-13T14:11:18.273562+00:00"
 }
