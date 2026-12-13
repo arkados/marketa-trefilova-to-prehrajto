@@ -496613,15 +496613,32 @@
       }
     },
     "16940": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695435",
+          "reason": "Request failed for https://sdilej.cz/34695435/neobvykla-cesta-2017-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:46:21.836339+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695435",
         "display_name": "Road Less Traveled 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:46:15.908371+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34695435",
+        "requested_at": "2026-12-13T02:46:21.836314+00:00"
       }
     },
     "17502": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "29979812",
+        "display_name": "Homegrown Christmas 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:46:20.904250+00:00"
+      }
     },
     "17135": {
       "attempts": []
@@ -497459,5 +497476,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:46:16.341902+00:00"
+  "updated_at": "2026-12-13T02:46:21.836347+00:00"
 }
