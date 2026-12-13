@@ -499691,11 +499691,23 @@
       }
     },
     "23789": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25403342",
+          "reason": "Request failed for https://sdilej.cz/25403342/pidilidi-1997.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:07:48.575328+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "25403342",
         "display_name": "The Borrowers (1997) 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:07:42.968851+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "25403342",
+        "requested_at": "2026-12-13T03:07:48.575303+00:00"
       }
     },
     "32234": {
@@ -500054,5 +500066,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:07:42.968872+00:00"
+  "updated_at": "2026-12-13T03:07:48.575336+00:00"
 }
