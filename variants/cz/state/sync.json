@@ -130035,13 +130035,6 @@
           "source_id": "34757966",
           "target_video_id": "30984690",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:32:47.831554+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34757966",
-          "target_video_id": "30984690",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:40:56.163180+00:00"
         },
         {
@@ -130050,6 +130043,13 @@
           "target_video_id": "30984690",
           "permanent": false,
           "attempted_at": "2026-12-12T11:51:14.459921+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34757966",
+          "target_video_id": "30984690",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:20:56.846539+00:00"
         }
       ],
       "last_plan": {
@@ -130063,12 +130063,6 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-10T17:18:42.473688+00:00",
         "relay_source_id": "34757966"
-      },
-      "claim": {
-        "worker_id": "ebf498bf379b4a6f9a92022a4682d4bf-shard-0",
-        "claimed_at": "2026-12-13T14:20:49.483940+00:00",
-        "lease_expires_at": "2026-12-13T20:20:49.483940+00:00",
-        "run_id": "49099241424"
       }
     },
     "2787": {
@@ -405287,7 +405281,7 @@
       "last_plan": {
         "source_id": "11878299",
         "display_name": "Serial Teachers 2 SD CZ Dabing",
-        "planned_at": "2026-12-13T14:20:52.277332+00:00"
+        "planned_at": "2026-12-13T14:20:57.958364+00:00"
       },
       "previous_target_id": "31576961",
       "prepared": {
@@ -501113,6 +501107,13 @@
           "reason": "Request failed for https://sdilej.cz/30038768/pan-pravy-for-the-love-of-pasta-2022-cz-1080p-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:38:21.181485+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30038768",
+          "reason": "Request failed for https://sdilej.cz/30038768/pan-pravy-for-the-love-of-pasta-2022-cz-1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:20:58.433521+00:00"
         }
       ],
       "last_plan": {
@@ -501122,7 +501123,7 @@
       },
       "source_repair_requested": {
         "source_id": "30038768",
-        "requested_at": "2026-12-13T02:38:21.181459+00:00"
+        "requested_at": "2026-12-13T14:20:58.433501+00:00"
       }
     },
     "15082": {
@@ -507821,5 +507822,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:20:52.861187+00:00"
+  "updated_at": "2026-12-13T14:20:58.433528+00:00"
 }
