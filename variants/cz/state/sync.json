@@ -488800,6 +488800,13 @@
           "reason": "Request failed for https://sdilej.cz/25974818/cierne-na-bielom-koni-720p.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:52:27.855308+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25974818",
+          "reason": "Request failed for https://sdilej.cz/25974818/cierne-na-bielom-koni-720p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:57:54.329974+00:00"
         }
       ],
       "last_plan": {
@@ -488809,7 +488816,7 @@
       },
       "source_repair_requested": {
         "source_id": "25974818",
-        "requested_at": "2026-12-12T10:52:27.855290+00:00"
+        "requested_at": "2026-12-13T04:57:54.329956+00:00"
       }
     },
     "16418": {
@@ -488830,6 +488837,12 @@
       "source_repair_requested": {
         "source_id": "35428525",
         "requested_at": "2026-12-12T10:52:39.144280+00:00"
+      },
+      "claim": {
+        "worker_id": "d731ab6986354a0d8bb0897b110ebb9a-shard-0",
+        "claimed_at": "2026-12-13T04:57:53.929707+00:00",
+        "lease_expires_at": "2026-12-13T10:57:53.929707+00:00",
+        "run_id": "49050983794"
       }
     },
     "31470": {
@@ -504574,5 +504587,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:57:48.826652+00:00"
+  "updated_at": "2026-12-13T04:57:54.329978+00:00"
 }
