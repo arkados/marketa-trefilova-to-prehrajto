@@ -343127,13 +343127,6 @@
           "source_id": "32633935",
           "reason": "Source detail has no authenticated download link; source_id=32633935",
           "permanent": false,
-          "attempted_at": "2026-12-09T10:20:20.309264+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32633935",
-          "reason": "Source detail has no authenticated download link; source_id=32633935",
-          "permanent": false,
           "attempted_at": "2026-12-10T10:22:31.144974+00:00"
         },
         {
@@ -343142,6 +343135,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32633935",
           "permanent": false,
           "attempted_at": "2026-12-11T10:22:41.818665+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32633935",
+          "reason": "Request failed for https://sdilej.cz/32633935/ironclad-r.2011-1920x1080-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:02:27.375424+00:00"
         }
       ],
       "last_plan": {
@@ -343151,7 +343151,7 @@
       },
       "source_repair_requested": {
         "source_id": "32633935",
-        "requested_at": "2026-12-11T10:22:41.818641+00:00"
+        "requested_at": "2026-12-13T04:02:27.375405+00:00"
       }
     },
     "5300": {
@@ -344679,6 +344679,12 @@
       "source_repair_requested": {
         "source_id": "30652528",
         "requested_at": "2026-12-11T10:22:48.817526+00:00"
+      },
+      "claim": {
+        "worker_id": "2492d9a87d07471cb9efc1a78e483c7a-shard-0",
+        "claimed_at": "2026-12-13T04:02:27.043857+00:00",
+        "lease_expires_at": "2026-12-13T10:02:27.043857+00:00",
+        "run_id": "49050983794"
       }
     },
     "34368": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:02:21.544697+00:00"
+  "updated_at": "2026-12-13T04:02:27.375429+00:00"
 }
