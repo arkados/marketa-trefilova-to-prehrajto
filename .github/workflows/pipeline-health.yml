@@ -37,5 +37,11 @@ jobs:
             echo "Upload is already active or queued; no additional run needed"
             exit 0
           fi
+          resume_at=$(gh api "repos/$GITHUB_REPOSITORY/contents/state/source-login-cooldown" \
+            -H 'Accept: application/vnd.github.raw+json')
+          if (( resume_at > $(date +%s) )); then
+            echo "Sdilej login is cooling down until epoch $resume_at"
+            exit 0
+          fi
           echo "No active upload run; resuming the continuous uploader"
           gh workflow run continuous.yml --repo "$GITHUB_REPOSITORY" --ref main -f automatic=true

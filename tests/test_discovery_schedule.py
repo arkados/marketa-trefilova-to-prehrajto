@@ -62,12 +62,14 @@ def test_prepare_requests_successor_only_for_active_work_that_exhausted_budget(
     calls = []
     output = tmp_path / "outputs"
     monkeypatch.setenv("GITHUB_OUTPUT", str(output))
-    monkeypatch.setattr("sys.argv", ["marketa-sync", "prepare", "--limit", "0", "--runtime-minutes", "1"])
+    monkeypatch.setattr("sys.argv", [
+        "marketa-sync", "prepare", "--root", str(tmp_path), "--limit", "0", "--runtime-minutes", "1",
+    ])
     monkeypatch.setattr(cli, "audit_history", lambda _: {})
     monkeypatch.setattr(cli, "read_rows", lambda _: [])
     monkeypatch.setattr(cli, "EnglishTitles", lambda _: None)
     monkeypatch.setattr(cli, "named_films", lambda *_: ([], {}))
-    monkeypatch.setattr(cli, "source_session", lambda: None)
+    monkeypatch.setattr(cli, "source_session", object)
     monkeypatch.setattr(cli, "prepare_films", lambda *args: calls.append(args[4:6]) or attempted)
     clock = iter([100, 100 + elapsed])
     monkeypatch.setattr(cli.time, "monotonic", lambda: next(clock))

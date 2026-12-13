@@ -55,6 +55,12 @@ class SdilejError(RuntimeError):
         self.permanent = permanent
 
 
+class SourceLoginRateLimited(SdilejError):
+    def __init__(self, retry_after: float):
+        super().__init__("Sdilej login returned HTTP 429")
+        self.retry_after = retry_after
+
+
 class DeepScanRequired(SdilejError):
     """The fast discovery lane found work that needs exhaustive verification."""
 
@@ -252,10 +258,21 @@ def login(
         raise SdilejError("SDILEJ_EMAIL and SDILEJ_PASSWORD are required")
     client = session or requests.Session()
     client.headers.update({"User-Agent": USER_AGENT})
-    prime = http_request(lambda: client.get(LOGIN_PAGE, timeout=30),
+    def auth_request(operation, *, phase, retry_safe=False):
+        def checked_response():
+            response = operation()
+            if response.status_code == 429:
+                delay = retry_after_seconds(response)
+                response.close()
+                raise SourceLoginRateLimited(delay)
+            return response
+
+        return http_request(checked_response, phase=phase, retry_safe=retry_safe)
+
+    prime = auth_request(lambda: client.get(LOGIN_PAGE, timeout=30),
                          phase="source_login_page", retry_safe=True)
     prime.raise_for_status()
-    response = http_request(lambda: client.post(
+    response = auth_request(lambda: client.post(
         LOGIN_URL,
         data={"login": email, "heslo": password},
         headers={"Referer": LOGIN_PAGE},
@@ -263,10 +280,17 @@ def login(
         timeout=30,
     ), phase="source_login_submit")
     response.raise_for_status()
-    profile = http_request(lambda: client.get(f"{BASE_URL}/nastaveni", allow_redirects=False, timeout=30),
+    profile = auth_request(lambda: client.get(f"{BASE_URL}/nastaveni", allow_redirects=False, timeout=30),
                            phase="source_login_verify", retry_safe=True)
     if profile.status_code != 200 or "SDILEJ" not in client.cookies:
         raise SdilejError("Sdilej.cz login verification failed")
+    return client
+
+
+def copy_authenticated_session(source: requests.Session) -> requests.Session:
+    client = requests.Session()
+    client.headers.update(source.headers)
+    client.cookies.update(source.cookies)
     return client
 
 

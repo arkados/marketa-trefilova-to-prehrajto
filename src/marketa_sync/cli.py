@@ -16,7 +16,8 @@ from marketa_sync.media.git_state import GitStatePersister
 from marketa_sync.media.language import WhisperLanguageDetector
 from marketa_sync.media.prehrajto import login as target_login
 from marketa_sync.media.prehrajto import rename_video, uploaded_video_confirmed, PrehrajtoError
-from marketa_sync.media.sdilej import login as source_login, SdilejProvider, PremiumRequiredError
+from marketa_sync.media.sdilej import copy_authenticated_session, login as source_login
+from marketa_sync.media.sdilej import SdilejProvider, PremiumRequiredError
 from marketa_sync.media.state import StateStore
 from marketa_sync.media.subtitle_backfill import Backfill, atomic_write
 from marketa_sync.media.subtitle_target import SubtitleTarget, trusted_detail
@@ -30,6 +31,7 @@ from .naming import MarketaPipeline, with_resolution, reconcile_resolution_names
 from .history import VARIANTS, audit_history, owns_target, target_source_ids
 from .source_repair import FEED_PATH, SEARCH_PATH, apply_replacements, repair_sources, load
 from .site_catalog import sync_catalog
+from .source_access import session_or_defer
 from .producer import prepare_films, providers_for
 
 
@@ -444,10 +446,14 @@ def main():
             persist(titles.path, "flush")
         return 0
     films, names = named_films(rows, titles)
+    source = None
+    if args.mode in {"prepare", "repair-sources", "subtitles", "upload", "continuous"}:
+        source = session_or_defer(root, source_session, durable=args.persist_git_state)
+        if source is None:
+            return 0
     if args.mode == "prepare":
-        session = source_session()
         started = time.monotonic()
-        attempted = prepare_films(root, films, names, session, args.limit, args.runtime_minutes, persist)
+        attempted = prepare_films(root, films, names, source, args.limit, args.runtime_minutes, persist)
         budget_used = (0 < args.limit <= attempted or time.monotonic() - started >= args.runtime_minutes * 60)
         if output := os.environ.get("GITHUB_OUTPUT"):
             with open(output, "a", encoding="utf-8") as handle:
@@ -455,13 +461,13 @@ def main():
         print(f"preparation_checked={attempted} budget_used={budget_used}", flush=True)
         return 0
     if args.mode == "repair-sources":
-        repair_sources(root, films, names, providers_for(root, films, source_session(), repair=True),
+        repair_sources(root, films, names, providers_for(root, films, source, repair=True),
                        args.limit, args.runtime_minutes, persist)
         return 0
     if args.mode == "subtitles":
-        run_subtitles(root, source_session(), target_session(), persist, args.limit, args.runtime_minutes)
+        run_subtitles(root, source, target_session(), persist, args.limit, args.runtime_minutes)
         return 0
-    source, target = (source_session(), target_session()) if args.mode in {"upload", "continuous"} else (None, None)
+    target = target_session() if args.mode in {"upload", "continuous"} else None
     checkpoint_lock = threading.RLock()
     pipelines = {variant: make_pipeline(root, variant, names, source, target, persist=persist,
                                        checkpoint_lock=checkpoint_lock)
@@ -476,11 +482,11 @@ def main():
                               "source": row["selected"]["url"],
                               "width": row["selected"]["width"], "height": row["selected"]["height"]}, ensure_ascii=False))
         return 0
-    # Requests sessions are private to a transfer slot; sharing cookie jars
-    # across concurrent logins and uploads is not safe.
+    # Each transfer owns its cookie jar and connection pool. Copy the
+    # authenticated source before starting any worker so login happens once.
     pairs = [(source, target)]
     for _ in range(1, args.workers):
-        pairs.append((source_session(), target_session()))
+        pairs.append((copy_authenticated_session(source), target_session()))
     def refresh():
         if persist:
             with checkpoint_lock:
@@ -494,14 +500,17 @@ def main():
         names.update(refreshed_names)
         return refreshed_films
 
+    continuous = args.mode == "continuous"
+    subtitle_source = copy_authenticated_session(source) if continuous else None
     subtitle_sessions = None
+
     def subtitles(remaining_minutes):
         nonlocal subtitle_sessions
         with checkpoint_lock:
             has_targets = any(entry.get("upload") or entry.get("prepared")
                               for entry in pipelines["en"].state.data["films"].values())
         if subtitle_sessions is None:
-            subtitle_sessions = (source_session(), target_session())
+            subtitle_sessions = (subtitle_source, target_session())
         deadline = time.monotonic() + remaining_minutes * 60
         reconcile_resolution_names(pipelines, subtitle_sessions[1], deadline=deadline)
         remaining_minutes = int((deadline - time.monotonic()) / 60)
@@ -509,7 +518,6 @@ def main():
             run_subtitles(root, *subtitle_sessions, persist, 20, remaining_minutes,
                           checkpoint_lock=checkpoint_lock, state_store=pipelines["en"].state)
 
-    continuous = args.mode == "continuous"
     counts = drain_queue(root, pipelines, films, limit=args.limit,
                          runtime_minutes=args.runtime_minutes, persist=persist,
                          continuous=continuous, refresh=refresh if continuous else None,

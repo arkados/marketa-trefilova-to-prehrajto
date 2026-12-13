@@ -21,7 +21,7 @@ jobs:
     secrets: inherit
   resume:
     needs: upload
-    if: ${{ !cancelled() && needs.upload.result != 'skipped' && github.ref == 'refs/heads/main' && vars.AUTOMATION_ENABLED == 'true' }}
+    if: ${{ !cancelled() && needs.upload.result != 'skipped' && needs.upload.outputs.source_login_deferred != 'true' && github.ref == 'refs/heads/main' && vars.AUTOMATION_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
