@@ -172632,7 +172632,7 @@
       "last_plan": {
         "source_id": "23285912",
         "display_name": "Casting na lásku 720p CZ Dabing",
-        "planned_at": "2026-12-13T14:37:27.589930+00:00"
+        "planned_at": "2026-12-13T14:37:33.308316+00:00"
       },
       "previous_target_id": "31068538",
       "prepared": {
@@ -444154,13 +444154,6 @@
           "source_id": "23505502",
           "target_video_id": "31662380",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:43:59.337598+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "23505502",
-          "target_video_id": "31662380",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:51:01.954396+00:00"
         },
         {
@@ -444169,6 +444162,13 @@
           "target_video_id": "31662380",
           "permanent": false,
           "attempted_at": "2026-12-12T12:08:46.256496+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "23505502",
+          "target_video_id": "31662380",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:37:32.204163+00:00"
         }
       ],
       "last_plan": {
@@ -444182,12 +444182,6 @@
         "size_bytes": 3041060937,
         "prepared_at": "2026-12-02T22:16:28.490482+00:00",
         "relay_source_id": "23505502"
-      },
-      "claim": {
-        "worker_id": "9b5bff83b5e84c95bb68a8f436de00c2-shard-0",
-        "claimed_at": "2026-12-13T14:37:25.963284+00:00",
-        "lease_expires_at": "2026-12-13T20:37:25.963284+00:00",
-        "run_id": "49099241424"
       }
     },
     "14293": {
@@ -502502,6 +502496,13 @@
           "reason": "Request failed for https://sdilej.cz/34849750/vzorny-otec-pribeh-martina-macneilla-2021-cz-dabing-1080p-fhd.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:44:28.248343+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34849750",
+          "reason": "Request failed for https://sdilej.cz/34849750/vzorny-otec-pribeh-martina-macneilla-2021-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:37:33.794464+00:00"
         }
       ],
       "last_plan": {
@@ -502511,7 +502512,7 @@
       },
       "source_repair_requested": {
         "source_id": "34849750",
-        "requested_at": "2026-12-13T02:44:28.248324+00:00"
+        "requested_at": "2026-12-13T14:37:33.794440+00:00"
       }
     },
     "36840": {
@@ -508178,5 +508179,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:37:28.185356+00:00"
+  "updated_at": "2026-12-13T14:37:33.794471+00:00"
 }
