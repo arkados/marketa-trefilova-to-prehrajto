@@ -9530,6 +9530,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "404ea016740c4ab7ac433760385feec1-shard-0",
+        "claimed_at": "2026-12-13T05:12:02.905425+00:00",
+        "lease_expires_at": "2026-12-13T11:12:02.905425+00:00",
+        "run_id": "49050983794"
       }
     },
     "29922": {
@@ -491584,6 +491590,13 @@
           "reason": "Request failed for https://sdilej.cz/34714414/zkroceni-zleho-muze-1987-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:22:28.281270+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714414",
+          "reason": "Request failed for https://sdilej.cz/34714414/zkroceni-zleho-muze-1987-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:12:03.294266+00:00"
         }
       ],
       "last_plan": {
@@ -491593,7 +491606,7 @@
       },
       "source_repair_requested": {
         "source_id": "34714414",
-        "requested_at": "2026-12-12T11:22:28.281254+00:00"
+        "requested_at": "2026-12-13T05:12:03.294250+00:00"
       }
     },
     "15780": {
@@ -505295,5 +505308,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:11:58.456502+00:00"
+  "updated_at": "2026-12-13T05:12:03.294269+00:00"
 }
