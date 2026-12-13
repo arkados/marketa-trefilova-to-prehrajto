@@ -481208,6 +481208,12 @@
       "source_repair_requested": {
         "source_id": "34681012",
         "requested_at": "2026-12-12T09:47:15.621562+00:00"
+      },
+      "claim": {
+        "worker_id": "d9cf6c8669944251bc9b3121940584af-shard-0",
+        "claimed_at": "2026-12-13T04:20:54.965359+00:00",
+        "lease_expires_at": "2026-12-13T10:20:54.965359+00:00",
+        "run_id": "49050983794"
       }
     },
     "31338": {
@@ -481218,6 +481224,13 @@
           "reason": "Request failed for https://sdilej.cz/34713880/o-terezce-a-pani-madam-1976-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:47:39.381886+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713880",
+          "reason": "Request failed for https://sdilej.cz/34713880/o-terezce-a-pani-madam-1976-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:20:55.306079+00:00"
         }
       ],
       "last_plan": {
@@ -481227,7 +481240,7 @@
       },
       "source_repair_requested": {
         "source_id": "34713880",
-        "requested_at": "2026-12-12T09:47:39.381868+00:00"
+        "requested_at": "2026-12-13T04:20:55.306061+00:00"
       }
     },
     "24229": {
@@ -502607,5 +502620,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:20:49.917425+00:00"
+  "updated_at": "2026-12-13T04:20:55.306083+00:00"
 }
