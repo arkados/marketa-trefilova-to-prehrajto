@@ -501394,17 +501394,23 @@
       }
     },
     "10466": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34934426",
+          "reason": "Request failed for https://sdilej.cz/34934426/zvuk-sireny-black-noise-2023-1080p-cz-akcni-scifi.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:17:43.013137+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34934426",
         "display_name": "Black Noise 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:17:35.354322+00:00"
       },
-      "claim": {
-        "worker_id": "603fee270606480190a73a229b0769b3-shard-0",
-        "claimed_at": "2026-12-13T03:17:39.303045+00:00",
-        "lease_expires_at": "2026-12-13T09:17:39.303045+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34934426",
+        "requested_at": "2026-12-13T03:17:43.013119+00:00"
       }
     },
     "12161": {
@@ -501505,5 +501511,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:17:39.681595+00:00"
+  "updated_at": "2026-12-13T03:17:43.013142+00:00"
 }
