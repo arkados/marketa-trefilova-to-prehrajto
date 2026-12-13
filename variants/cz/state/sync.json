@@ -311928,13 +311928,6 @@
           "source_id": "28977851",
           "target_video_id": "31403639",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:10:28.962559+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "28977851",
-          "target_video_id": "31403639",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:19:58.426825+00:00"
         },
         {
@@ -311943,12 +311936,20 @@
           "target_video_id": "31403639",
           "permanent": false,
           "attempted_at": "2026-12-12T11:21:09.960761+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28977851",
+          "target_video_id": "31403639",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T11:40:34.199514+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28977851",
         "display_name": "Waterworld 1080p CZ Dabing",
-        "planned_at": "2026-12-13T11:36:37.029496+00:00"
+        "planned_at": "2026-12-13T11:38:40.284194+00:00"
       },
       "previous_target_id": "31403639",
       "prepared": {
@@ -498214,7 +498215,7 @@
       "last_plan": {
         "source_id": "31095789",
         "display_name": "Deadly Daughter Switch SD CZ Dabing",
-        "planned_at": "2026-12-13T02:13:20.050119+00:00"
+        "planned_at": "2026-12-13T11:38:40.847473+00:00"
       },
       "source_repair_requested": {
         "source_id": "31095789",
@@ -506600,5 +506601,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T11:38:23.461363+00:00"
+  "updated_at": "2026-12-13T11:40:34.199532+00:00"
 }
