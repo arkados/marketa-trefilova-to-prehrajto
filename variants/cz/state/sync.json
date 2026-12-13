@@ -499028,15 +499028,32 @@
       }
     },
     "11476": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34128870",
+          "reason": "Request failed for https://sdilej.cz/34128870/planeta-krull-1983-akcni-sci-fi-v.britanie-czdab.uhdrdv.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:03:40.465156+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34128870",
         "display_name": "Krull 4K CZ Dabing",
         "planned_at": "2026-12-13T03:03:35.082826+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34128870",
+        "requested_at": "2026-12-13T03:03:40.465131+00:00"
       }
     },
     "16431": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "12087634",
+        "display_name": "Terrordactyl SD CZ Dabing",
+        "planned_at": "2026-12-13T03:03:40.010131+00:00"
+      }
     },
     "33263": {
       "attempts": []
@@ -499499,5 +499516,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:03:35.513505+00:00"
+  "updated_at": "2026-12-13T03:03:40.465164+00:00"
 }
