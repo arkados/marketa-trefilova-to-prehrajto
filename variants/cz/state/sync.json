@@ -498025,17 +498025,23 @@
       }
     },
     "10151": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30864248",
+          "reason": "Request failed for https://sdilej.cz/30864248/dnes-nebudes-spat-you-shall-not-sleep-tonight-2024-cz-dabing-tv-rip-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:56:25.130589+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30864248",
         "display_name": "You Shall Not Sleep Tonight 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:56:15.860014+00:00"
       },
-      "claim": {
-        "worker_id": "957388a62b984ce0be04d26af87038ee-shard-0",
-        "claimed_at": "2026-12-13T02:56:20.702586+00:00",
-        "lease_expires_at": "2026-12-13T08:56:20.702586+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "30864248",
+        "requested_at": "2026-12-13T02:56:25.130566+00:00"
       }
     },
     "16170": {
@@ -498655,5 +498661,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:56:20.702614+00:00"
+  "updated_at": "2026-12-13T02:56:25.130597+00:00"
 }
