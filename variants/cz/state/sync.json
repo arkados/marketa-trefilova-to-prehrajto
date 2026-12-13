@@ -496573,15 +496573,32 @@
       }
     },
     "15585": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31576333",
+          "reason": "Request failed for https://sdilej.cz/31576333/zarijove-deti-september-babies-2024-1080p-h264-ac3-cz-dab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:46:11.715387+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31576333",
         "display_name": "September Babies 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:46:04.664546+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31576333",
+        "requested_at": "2026-12-13T02:46:11.715362+00:00"
       }
     },
     "29489": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34711937",
+        "display_name": "Chudák muzika SD CZ Dabing",
+        "planned_at": "2026-12-13T02:46:11.280625+00:00"
+      }
     },
     "16940": {
       "attempts": []
@@ -497425,5 +497442,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:46:05.023308+00:00"
+  "updated_at": "2026-12-13T02:46:11.715394+00:00"
 }
