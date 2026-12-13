@@ -387958,13 +387958,6 @@
           "source_id": "34134780",
           "target_video_id": "31559652",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:29:42.780344+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34134780",
-          "target_video_id": "31559652",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:38:17.744736+00:00"
         },
         {
@@ -387973,6 +387966,13 @@
           "target_video_id": "31559652",
           "permanent": false,
           "attempted_at": "2026-12-12T11:46:24.041683+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34134780",
+          "target_video_id": "31559652",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:16:13.584394+00:00"
         }
       ],
       "last_plan": {
@@ -387986,12 +387986,6 @@
         "size_bytes": 2066963975,
         "prepared_at": "2026-11-30T02:53:54.262366+00:00",
         "relay_source_id": "34134780"
-      },
-      "claim": {
-        "worker_id": "2799ce5dbf5e4e178cadceb6e3d9a909-shard-0",
-        "claimed_at": "2026-12-13T14:16:06.441865+00:00",
-        "lease_expires_at": "2026-12-13T20:16:06.441865+00:00",
-        "run_id": "49099241424"
       }
     },
     "6804": {
@@ -388214,7 +388208,7 @@
       "last_plan": {
         "source_id": "24673378",
         "display_name": "Freezer 720p CZ Dabing",
-        "planned_at": "2026-12-13T14:16:09.033179+00:00"
+        "planned_at": "2026-12-13T14:16:14.685526+00:00"
       },
       "previous_target_id": "31560145",
       "prepared": {
@@ -500681,6 +500675,13 @@
           "reason": "Request failed for https://sdilej.cz/34775039/prazdninova-laska-2016-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:36:21.081789+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34775039",
+          "reason": "Request failed for https://sdilej.cz/34775039/prazdninova-laska-2016-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:16:15.168053+00:00"
         }
       ],
       "last_plan": {
@@ -500690,7 +500691,7 @@
       },
       "source_repair_requested": {
         "source_id": "34775039",
-        "requested_at": "2026-12-13T02:36:21.081772+00:00"
+        "requested_at": "2026-12-13T14:16:15.168033+00:00"
       }
     },
     "8726": {
@@ -507709,5 +507710,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:16:09.598596+00:00"
+  "updated_at": "2026-12-13T14:16:15.168059+00:00"
 }
