@@ -485558,6 +485558,12 @@
       "source_repair_requested": {
         "source_id": "32900140",
         "requested_at": "2026-12-12T10:21:45.278016+00:00"
+      },
+      "claim": {
+        "worker_id": "9c52b614d4f0440ca13e5ab16477f0d6-shard-0",
+        "claimed_at": "2026-12-13T04:41:46.922794+00:00",
+        "lease_expires_at": "2026-12-13T10:41:46.922794+00:00",
+        "run_id": "49050983794"
       }
     },
     "30462": {
@@ -485595,6 +485601,13 @@
           "reason": "Request failed for https://sdilej.cz/34659477/hello-welcome-2024-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:21:55.367250+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34659477",
+          "reason": "Request failed for https://sdilej.cz/34659477/hello-welcome-2024-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:41:47.272385+00:00"
         }
       ],
       "last_plan": {
@@ -485604,7 +485617,7 @@
       },
       "source_repair_requested": {
         "source_id": "34659477",
-        "requested_at": "2026-12-12T10:21:55.367230+00:00"
+        "requested_at": "2026-12-13T04:41:47.272365+00:00"
       }
     },
     "12811": {
@@ -503741,5 +503754,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:41:41.847251+00:00"
+  "updated_at": "2026-12-13T04:41:47.272389+00:00"
 }
