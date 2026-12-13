@@ -499508,17 +499508,23 @@
       }
     },
     "12907": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34219360",
+          "reason": "Request failed for https://sdilej.cz/34219360/6.-den-2000-akcni-sci-fi-usa-kanada-a.-schwarzenegger-czdab.uhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:06:40.784369+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34219360",
         "display_name": "The 6th Day 4K CZ Dabing",
         "planned_at": "2026-12-13T03:06:33.936578+00:00"
       },
-      "claim": {
-        "worker_id": "579ac164fa9b4dde8703e360bf0a975b-shard-0",
-        "claimed_at": "2026-12-13T03:06:37.364652+00:00",
-        "lease_expires_at": "2026-12-13T09:06:37.364652+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34219360",
+        "requested_at": "2026-12-13T03:06:40.784352+00:00"
       }
     },
     "12559": {
@@ -499907,5 +499913,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:06:37.364678+00:00"
+  "updated_at": "2026-12-13T03:06:40.784375+00:00"
 }
