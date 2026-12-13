@@ -359819,13 +359819,6 @@
           "source_id": "34102641",
           "reason": "Source detail has no authenticated download link; source_id=34102641",
           "permanent": false,
-          "attempted_at": "2026-12-09T10:36:49.176741+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34102641",
-          "reason": "Source detail has no authenticated download link; source_id=34102641",
-          "permanent": false,
           "attempted_at": "2026-12-10T10:41:20.539810+00:00"
         },
         {
@@ -359834,6 +359827,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34102641",
           "permanent": false,
           "attempted_at": "2026-12-11T10:41:31.610189+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34102641",
+          "reason": "Request failed for https://sdilej.cz/34102641/2020-vanocni-vysadek-komedie-rodinny-romanticky-51-1-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:04:08.314997+00:00"
         }
       ],
       "last_plan": {
@@ -359843,7 +359843,7 @@
       },
       "source_repair_requested": {
         "source_id": "34102641",
-        "requested_at": "2026-12-11T10:41:31.610170+00:00"
+        "requested_at": "2026-12-13T04:04:08.314979+00:00"
       }
     },
     "23542": {
@@ -360620,6 +360620,12 @@
       "source_repair_requested": {
         "source_id": "30135343",
         "requested_at": "2026-12-11T10:42:02.831020+00:00"
+      },
+      "claim": {
+        "worker_id": "da13649cfeae4642b6d961ec1f5c4e2e-shard-0",
+        "claimed_at": "2026-12-13T04:04:07.948323+00:00",
+        "lease_expires_at": "2026-12-13T10:04:07.948323+00:00",
+        "run_id": "49050983794"
       }
     },
     "36930": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:04:02.574007+00:00"
+  "updated_at": "2026-12-13T04:04:08.315001+00:00"
 }
