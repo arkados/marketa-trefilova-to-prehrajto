@@ -497962,17 +497962,23 @@
       }
     },
     "15684": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32276856",
+          "reason": "Request failed for https://sdilej.cz/32276856/kraven-the-hunter-2024-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:56:00.858522+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32276856",
         "display_name": "The Hunted (2024) 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:55:52.484780+00:00"
       },
-      "claim": {
-        "worker_id": "8fcc22735e0a48ecb76d24b8caf40c85-shard-0",
-        "claimed_at": "2026-12-13T02:55:56.911981+00:00",
-        "lease_expires_at": "2026-12-13T08:55:56.911981+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "32276856",
+        "requested_at": "2026-12-13T02:56:00.858502+00:00"
       }
     },
     "28969": {
@@ -498604,5 +498610,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:55:56.912005+00:00"
+  "updated_at": "2026-12-13T02:56:00.858528+00:00"
 }
