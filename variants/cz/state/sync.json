@@ -57142,13 +57142,6 @@
           "source_id": "31636452",
           "reason": "Source detail has no authenticated download link; source_id=31636452",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:00:25.831421+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31636452",
-          "reason": "Source detail has no authenticated download link; source_id=31636452",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:10:00.674058+00:00"
         },
         {
@@ -57157,6 +57150,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31636452",
           "permanent": false,
           "attempted_at": "2026-12-10T23:52:06.765296+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31636452",
+          "reason": "Request failed for https://sdilej.cz/31636452/rocknrolla-2008-uhd-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:33:43.283427+00:00"
         }
       ],
       "last_plan": {
@@ -57166,7 +57166,7 @@
       },
       "source_repair_requested": {
         "source_id": "31636452",
-        "requested_at": "2026-12-10T23:52:06.765274+00:00"
+        "requested_at": "2026-12-13T03:33:43.283409+00:00"
       }
     },
     "1682": {
@@ -57201,6 +57201,12 @@
       "source_repair_requested": {
         "source_id": "33477342",
         "requested_at": "2026-12-10T23:52:22.363294+00:00"
+      },
+      "claim": {
+        "worker_id": "21ad87f1f1934708a1ff857e461353a3-shard-0",
+        "claimed_at": "2026-12-13T03:33:42.951109+00:00",
+        "lease_expires_at": "2026-12-13T09:33:42.951109+00:00",
+        "run_id": "49050983794"
       }
     },
     "19570": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:33:37.857269+00:00"
+  "updated_at": "2026-12-13T03:33:43.283432+00:00"
 }
