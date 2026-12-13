@@ -395733,6 +395733,12 @@
         "size_bytes": 3027406200,
         "prepared_at": "2026-11-30T09:23:53.289162+00:00",
         "relay_source_id": "20452421"
+      },
+      "claim": {
+        "worker_id": "5c0b2ae17b7944ef8ca16b18b54715f6-shard-0",
+        "claimed_at": "2026-12-13T14:19:20.194511+00:00",
+        "lease_expires_at": "2026-12-13T20:19:20.194511+00:00",
+        "run_id": "49099241424"
       }
     },
     "28283": {
@@ -396332,7 +396338,7 @@
       "last_plan": {
         "source_id": "32923404",
         "display_name": "Clown (2014) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:49:21.413592+00:00"
+        "planned_at": "2026-12-13T14:19:20.828439+00:00"
       },
       "previous_target_id": "31569178",
       "prepared": {
@@ -396340,6 +396346,12 @@
         "size_bytes": 2056569172,
         "prepared_at": "2026-11-30T09:49:16.626340+00:00",
         "relay_source_id": "32923404"
+      },
+      "claim": {
+        "worker_id": "dc321be6171b4909bb911e655dc24863-shard-0",
+        "claimed_at": "2026-12-13T14:19:22.973408+00:00",
+        "lease_expires_at": "2026-12-13T20:19:22.973408+00:00",
+        "run_id": "49099241424"
       }
     },
     "33422": {
@@ -500972,16 +500984,23 @@
           "reason": "Request failed for https://sdilej.cz/30542002/mejdan.jak.se.patri.-later-days-.web-dl.cz.2021.1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:37:33.852549+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30542002",
+          "reason": "Request failed for https://sdilej.cz/30542002/mejdan.jak.se.patri.-later-days-.web-dl.cz.2021.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:19:23.464740+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30542002",
         "display_name": "Later Days 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:19:15.813112+00:00"
+        "planned_at": "2026-12-13T14:19:21.352010+00:00"
       },
       "source_repair_requested": {
         "source_id": "30542002",
-        "requested_at": "2026-12-13T02:37:33.852528+00:00"
+        "requested_at": "2026-12-13T14:19:23.464723+00:00"
       }
     },
     "7961": {
@@ -500997,7 +501016,7 @@
       "last_plan": {
         "source_id": "35009422",
         "display_name": "The Mongolian Connection 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:37:33.482941+00:00"
+        "planned_at": "2026-12-13T14:19:21.927377+00:00"
       },
       "source_repair_requested": {
         "source_id": "35009422",
@@ -507780,5 +507799,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:19:15.813126+00:00"
+  "updated_at": "2026-12-13T14:19:23.464745+00:00"
 }
