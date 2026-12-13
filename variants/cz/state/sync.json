@@ -497216,17 +497216,23 @@
       }
     },
     "17159": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33690155",
+          "reason": "Request failed for https://sdilej.cz/33690155/bad.stepmother.webrip.cz.2018.1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:50:38.120783+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33690155",
         "display_name": "Bad Stepmother 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:50:30.513118+00:00"
       },
-      "claim": {
-        "worker_id": "19185182594c4fada7a1fe349bfd14af-shard-0",
-        "claimed_at": "2026-12-13T02:50:34.380096+00:00",
-        "lease_expires_at": "2026-12-13T08:50:34.380096+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33690155",
+        "requested_at": "2026-12-13T02:50:38.120763+00:00"
       }
     },
     "27809": {
@@ -497969,5 +497975,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:50:34.755306+00:00"
+  "updated_at": "2026-12-13T02:50:38.120789+00:00"
 }
