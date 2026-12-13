@@ -54333,13 +54333,6 @@
           "source_id": "34078947",
           "reason": "Source detail has no authenticated download link; source_id=34078947",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:59:10.846110+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34078947",
-          "reason": "Source detail has no authenticated download link; source_id=34078947",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:09:55.778247+00:00"
         },
         {
@@ -54348,6 +54341,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34078947",
           "permanent": false,
           "attempted_at": "2026-12-10T23:51:46.741384+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34078947",
+          "reason": "Request failed for https://sdilej.cz/34078947/d-di-2024-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:33:34.113352+00:00"
         }
       ],
       "last_plan": {
@@ -54357,13 +54357,7 @@
       },
       "source_repair_requested": {
         "source_id": "34078947",
-        "requested_at": "2026-12-10T23:51:46.741365+00:00"
-      },
-      "claim": {
-        "worker_id": "e29988cd326148b28ad878cf7062420b-shard-0",
-        "claimed_at": "2026-12-13T03:33:30.853868+00:00",
-        "lease_expires_at": "2026-12-13T09:33:30.853868+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:33:34.113333+00:00"
       }
     },
     "36792": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:33:30.853891+00:00"
+  "updated_at": "2026-12-13T03:33:34.113359+00:00"
 }
