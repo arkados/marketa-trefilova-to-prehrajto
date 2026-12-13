@@ -109690,6 +109690,12 @@
       "source_repair_requested": {
         "source_id": "30139427",
         "requested_at": "2026-12-11T00:01:38.930097+00:00"
+      },
+      "claim": {
+        "worker_id": "f581d8651fdd4483b32d3b1cb68a2d7a-shard-0",
+        "claimed_at": "2026-12-13T03:37:51.331002+00:00",
+        "lease_expires_at": "2026-12-13T09:37:51.331002+00:00",
+        "run_id": "49050983794"
       }
     },
     "21725": {
@@ -114649,13 +114655,6 @@
           "source_id": "31178117",
           "reason": "Source detail has no authenticated download link; source_id=31178117",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:13:45.275581+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31178117",
-          "reason": "Source detail has no authenticated download link; source_id=31178117",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:26:22.509408+00:00"
         },
         {
@@ -114664,6 +114663,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31178117",
           "permanent": false,
           "attempted_at": "2026-12-11T00:01:52.864621+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31178117",
+          "reason": "Request failed for https://sdilej.cz/31178117/zemrit-stastny-hd-ready.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:37:51.735600+00:00"
         }
       ],
       "last_plan": {
@@ -114673,7 +114679,7 @@
       },
       "source_repair_requested": {
         "source_id": "31178117",
-        "requested_at": "2026-12-11T00:01:52.864598+00:00"
+        "requested_at": "2026-12-13T03:37:51.735581+00:00"
       }
     },
     "1897": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:37:47.575455+00:00"
+  "updated_at": "2026-12-13T03:37:51.735605+00:00"
 }
