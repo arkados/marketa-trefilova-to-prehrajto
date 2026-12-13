@@ -499108,17 +499108,23 @@
       }
     },
     "26799": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35031558",
+          "reason": "Request failed for https://sdilej.cz/35031558/smrtici-stezka-thriller-2009-cz.dabing.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:04:12.087250+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35031558",
         "display_name": "Deadfall Trail SD CZ Dabing",
         "planned_at": "2026-12-13T03:04:04.187813+00:00"
       },
-      "claim": {
-        "worker_id": "81f9bcf895c548d4aa46d2e2693c666e-shard-0",
-        "claimed_at": "2026-12-13T03:04:08.354888+00:00",
-        "lease_expires_at": "2026-12-13T09:04:08.354888+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "35031558",
+        "requested_at": "2026-12-13T03:04:12.087224+00:00"
       }
     },
     "11074": {
@@ -499573,5 +499579,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:04:08.354915+00:00"
+  "updated_at": "2026-12-13T03:04:12.087257+00:00"
 }
