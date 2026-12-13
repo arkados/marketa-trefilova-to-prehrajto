@@ -501254,11 +501254,23 @@
       }
     },
     "8828": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34709769",
+          "reason": "Request failed for https://sdilej.cz/34709769/smrtonosna-past-5-opet-v-akci.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:16:55.631460+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34709769",
         "display_name": "A Good Day to Die Hard 4K CZ Dabing",
         "planned_at": "2026-12-13T03:16:50.835371+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34709769",
+        "requested_at": "2026-12-13T03:16:55.631380+00:00"
       }
     },
     "8893": {
@@ -501267,6 +501279,12 @@
         "source_id": "33563892",
         "display_name": "Morbius 4K CZ Dabing",
         "planned_at": "2026-12-13T03:16:51.159520+00:00"
+      },
+      "claim": {
+        "worker_id": "8bf3aee166064dbfa6c61ebd8d84f172-shard-0",
+        "claimed_at": "2026-12-13T03:16:55.191126+00:00",
+        "lease_expires_at": "2026-12-13T09:16:55.191126+00:00",
+        "run_id": "49050983794"
       }
     },
     "17109": {
@@ -501385,5 +501403,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:16:51.159537+00:00"
+  "updated_at": "2026-12-13T03:16:55.631466+00:00"
 }
