@@ -494681,15 +494681,32 @@
       }
     },
     "16955": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695461",
+          "reason": "Request failed for https://sdilej.cz/34695461/v-dzungli-lasky-2016-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:34:56.823964+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695461",
         "display_name": "A Midsummer's Hawaiian Dream 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:34:50.677178+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34695461",
+        "requested_at": "2026-12-13T02:34:56.823940+00:00"
       }
     },
     "16188": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34694605",
+        "display_name": "Neuilly-Poissy 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:34:56.453114+00:00"
+      }
     },
     "30395": {
       "attempts": []
@@ -495827,5 +495844,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:34:51.005752+00:00"
+  "updated_at": "2026-12-13T02:34:56.823970+00:00"
 }
