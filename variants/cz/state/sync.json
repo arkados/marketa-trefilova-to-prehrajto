@@ -499751,11 +499751,23 @@
       }
     },
     "31507": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32105101",
+          "reason": "Request failed for https://sdilej.cz/32105101/ritual.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:08:10.730200+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32105101",
         "display_name": "Ritual (2025) SD CZ Dabing",
         "planned_at": "2026-12-13T03:08:05.202744+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32105101",
+        "requested_at": "2026-12-13T03:08:10.730173+00:00"
       }
     },
     "26316": {
@@ -500105,5 +500117,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:08:05.202763+00:00"
+  "updated_at": "2026-12-13T03:08:10.730208+00:00"
 }
