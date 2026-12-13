@@ -495495,11 +495495,23 @@
       }
     },
     "17023": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13426463",
+          "reason": "Request failed for https://sdilej.cz/13426463/the.killing.pact.2017.1080p.web.x264.cz-dfw.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:39:53.462584+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13426463",
         "display_name": "The Killing Pact 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:39:47.964189+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13426463",
+        "requested_at": "2026-12-13T02:39:53.462530+00:00"
       }
     },
     "6186": {
@@ -496518,5 +496530,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:39:47.964210+00:00"
+  "updated_at": "2026-12-13T02:39:53.462596+00:00"
 }
