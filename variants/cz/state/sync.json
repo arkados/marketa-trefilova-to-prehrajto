@@ -496856,17 +496856,23 @@
       }
     },
     "32040": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714670",
+          "reason": "Request failed for https://sdilej.cz/34714670/vrazedny-tyden-1970-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:48:13.530349+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714670",
         "display_name": "Vražedný týden 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:48:05.509223+00:00"
       },
-      "claim": {
-        "worker_id": "3acbc808568c4d6ca2aeeb360e82a05d-shard-0",
-        "claimed_at": "2026-12-13T02:48:09.298170+00:00",
-        "lease_expires_at": "2026-12-13T08:48:09.298170+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34714670",
+        "requested_at": "2026-12-13T02:48:13.530330+00:00"
       }
     },
     "14820": {
@@ -497663,5 +497669,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:48:10.190510+00:00"
+  "updated_at": "2026-12-13T02:48:13.530355+00:00"
 }
