@@ -501374,11 +501374,23 @@
       }
     },
     "10219": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31963972",
+          "reason": "Request failed for https://sdilej.cz/31963972/vesmirni-kanibalove-cz-dab-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:17:39.681591+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31963972",
         "display_name": "Tribal: Get Out Alive SD CZ Dabing",
         "planned_at": "2026-12-13T03:17:34.974012+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31963972",
+        "requested_at": "2026-12-13T03:17:39.681569+00:00"
       }
     },
     "10466": {
@@ -501387,6 +501399,12 @@
         "source_id": "34934426",
         "display_name": "Black Noise 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:17:35.354322+00:00"
+      },
+      "claim": {
+        "worker_id": "603fee270606480190a73a229b0769b3-shard-0",
+        "claimed_at": "2026-12-13T03:17:39.303045+00:00",
+        "lease_expires_at": "2026-12-13T09:17:39.303045+00:00",
+        "run_id": "49050983794"
       }
     },
     "12161": {
@@ -501487,5 +501505,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:17:35.354342+00:00"
+  "updated_at": "2026-12-13T03:17:39.681595+00:00"
 }
