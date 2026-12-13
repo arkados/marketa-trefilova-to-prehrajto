@@ -440241,7 +440241,7 @@
       "last_plan": {
         "source_id": "26667559",
         "display_name": "Frankenfish SD CZ Dabing",
-        "planned_at": "2026-12-12T12:06:25.618465+00:00"
+        "planned_at": "2026-12-13T14:35:20.729706+00:00"
       },
       "previous_target_id": "31652554",
       "prepared": {
@@ -440249,6 +440249,12 @@
         "size_bytes": 732521622,
         "prepared_at": "2026-12-02T17:00:16.168978+00:00",
         "relay_source_id": "26667559"
+      },
+      "claim": {
+        "worker_id": "062c443f1e6745a29b9798afe72976b0-shard-0",
+        "claimed_at": "2026-12-13T14:35:22.765266+00:00",
+        "lease_expires_at": "2026-12-13T20:35:22.765266+00:00",
+        "run_id": "49099241424"
       }
     },
     "8532": {
@@ -502313,16 +502319,23 @@
           "reason": "Request failed for https://sdilej.cz/34971893/bratz-superhrdinky-cz-ipad.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:43:44.819258+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34971893",
+          "reason": "Request failed for https://sdilej.cz/34971893/bratz-superhrdinky-cz-ipad.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:35:23.284585+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34971893",
         "display_name": "Bratz: Super Babyz SD CZ Dabing",
-        "planned_at": "2026-12-13T14:35:11.199268+00:00"
+        "planned_at": "2026-12-13T14:35:21.263068+00:00"
       },
       "source_repair_requested": {
         "source_id": "34971893",
-        "requested_at": "2026-12-13T02:43:44.819236+00:00"
+        "requested_at": "2026-12-13T14:35:23.284570+00:00"
       }
     },
     "14002": {
@@ -502338,7 +502351,7 @@
       "last_plan": {
         "source_id": "34684748",
         "display_name": "Stressed to Death 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:43:49.704423+00:00"
+        "planned_at": "2026-12-13T14:35:21.784428+00:00"
       },
       "source_repair_requested": {
         "source_id": "34684748",
@@ -508129,5 +508142,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:35:14.944383+00:00"
+  "updated_at": "2026-12-13T14:35:23.284591+00:00"
 }
