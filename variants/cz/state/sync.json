@@ -131377,13 +131377,6 @@
           "source_id": "34884217",
           "reason": "Source detail has no authenticated download link; source_id=34884217",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:20:26.434693+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34884217",
-          "reason": "Source detail has no authenticated download link; source_id=34884217",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:37:03.152031+00:00"
         },
         {
@@ -131392,6 +131385,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34884217",
           "permanent": false,
           "attempted_at": "2026-12-11T00:06:19.154664+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34884217",
+          "reason": "Request failed for https://sdilej.cz/34884217/velky-draft-2014-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:40:06.942592+00:00"
         }
       ],
       "last_plan": {
@@ -131401,13 +131401,7 @@
       },
       "source_repair_requested": {
         "source_id": "34884217",
-        "requested_at": "2026-12-11T00:06:19.154646+00:00"
-      },
-      "claim": {
-        "worker_id": "ed01606356754191af1738355fc7ae4b-shard-0",
-        "claimed_at": "2026-12-13T03:40:03.300108+00:00",
-        "lease_expires_at": "2026-12-13T09:40:03.300108+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:40:06.942576+00:00"
       }
     },
     "20634": {
@@ -501982,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:40:03.300133+00:00"
+  "updated_at": "2026-12-13T03:40:06.942596+00:00"
 }
