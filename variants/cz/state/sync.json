@@ -153356,7 +153356,7 @@
       "last_plan": {
         "source_id": "32433843",
         "display_name": "One Way Ticket (Piko) SD CZ Dabing",
-        "planned_at": "2026-12-12T11:42:25.834123+00:00"
+        "planned_at": "2026-12-13T14:12:04.182946+00:00"
       },
       "previous_target_id": "30987933",
       "prepared": {
@@ -153364,6 +153364,12 @@
         "size_bytes": 732200000,
         "prepared_at": "2026-11-11T06:53:27.837708+00:00",
         "relay_source_id": "32433843"
+      },
+      "claim": {
+        "worker_id": "2b4c7b4ecc1b4cccad7c268d80620b82-shard-0",
+        "claimed_at": "2026-12-13T14:12:07.461991+00:00",
+        "lease_expires_at": "2026-12-13T20:12:07.461991+00:00",
+        "run_id": "49099241424"
       }
     },
     "3970": {
@@ -378721,13 +378727,6 @@
           "source_id": "33171560",
           "target_video_id": "31535328",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:27:20.016696+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "33171560",
-          "target_video_id": "31535328",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:35:49.344510+00:00"
         },
         {
@@ -378736,6 +378735,13 @@
           "target_video_id": "31535328",
           "permanent": false,
           "attempted_at": "2026-12-12T11:42:31.540015+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "33171560",
+          "target_video_id": "31535328",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:12:08.052340+00:00"
         }
       ],
       "last_plan": {
@@ -378749,12 +378755,6 @@
         "size_bytes": 2308450961,
         "prepared_at": "2026-11-29T12:56:25.019513+00:00",
         "relay_source_id": "33171560"
-      },
-      "claim": {
-        "worker_id": "6cf7a1e9996b40afa3dddb8019f4e0b1-shard-0",
-        "claimed_at": "2026-12-13T14:11:57.096390+00:00",
-        "lease_expires_at": "2026-12-13T20:11:57.096390+00:00",
-        "run_id": "49099241424"
       }
     },
     "33910": {
@@ -500465,16 +500465,23 @@
           "reason": "Request failed for https://sdilej.cz/24689143/blaznive-vanoce-rodinny-2005-cz-adriatic.avi (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:35:28.271876+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24689143",
+          "reason": "Request failed for https://sdilej.cz/24689143/blaznive-vanoce-rodinny-2005-cz-adriatic.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:12:08.754015+00:00"
         }
       ],
       "last_plan": {
         "source_id": "24689143",
         "display_name": "Crazy for Christmas SD CZ Dabing",
-        "planned_at": "2026-12-13T14:11:55.369242+00:00"
+        "planned_at": "2026-12-13T14:12:04.943589+00:00"
       },
       "source_repair_requested": {
         "source_id": "24689143",
-        "requested_at": "2026-12-13T02:35:28.271851+00:00"
+        "requested_at": "2026-12-13T14:12:08.753984+00:00"
       }
     },
     "15904": {
@@ -500490,7 +500497,7 @@
       "last_plan": {
         "source_id": "30454901",
         "display_name": "The Abigail Mysteries 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:35:32.505300+00:00"
+        "planned_at": "2026-12-13T14:12:05.895223+00:00"
       },
       "source_repair_requested": {
         "source_id": "30454901",
@@ -507653,5 +507660,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:11:58.676860+00:00"
+  "updated_at": "2026-12-13T14:12:08.754022+00:00"
 }
