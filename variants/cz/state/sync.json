@@ -39861,7 +39861,7 @@
       "last_plan": {
         "source_id": "35001441",
         "display_name": "The Sheep Detectives 4K CZ Dabing",
-        "planned_at": "2026-12-13T14:00:47.681904+00:00"
+        "planned_at": "2026-12-13T14:01:00.623303+00:00"
       },
       "previous_target_id": "30741679",
       "prepared": {
@@ -39869,6 +39869,12 @@
         "size_bytes": 13300000000,
         "prepared_at": "2026-11-02T20:47:14.278455+00:00",
         "relay_source_id": "35001441"
+      },
+      "claim": {
+        "worker_id": "8aff59fd73ec49a8acb266e4ccf1d3b6-shard-0",
+        "claimed_at": "2026-12-13T14:01:01.822880+00:00",
+        "lease_expires_at": "2026-12-13T20:01:01.822880+00:00",
+        "run_id": "49099241424"
       }
     },
     "33118": {
@@ -368611,13 +368617,6 @@
           "source_id": "14156198",
           "target_video_id": "31524963",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:22:33.273606+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "14156198",
-          "target_video_id": "31524963",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:33:00.363261+00:00"
         },
         {
@@ -368626,6 +368625,14 @@
           "target_video_id": "31524963",
           "permanent": false,
           "attempted_at": "2026-12-12T11:38:41.839211+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "14156198",
+          "target_video_id": "31524963",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T14:01:25.594359+00:00"
         }
       ],
       "last_plan": {
@@ -368639,12 +368646,6 @@
         "size_bytes": 808630682,
         "prepared_at": "2026-11-29T04:48:10.440762+00:00",
         "relay_source_id": "14156198"
-      },
-      "claim": {
-        "worker_id": "f30bf5cfa15f4051b322ac024872b267-shard-0",
-        "claimed_at": "2026-12-13T13:59:31.225557+00:00",
-        "lease_expires_at": "2026-12-13T19:59:31.225557+00:00",
-        "run_id": "49099241424"
       }
     },
     "30108": {
@@ -500263,7 +500264,7 @@
       "last_plan": {
         "source_id": "32616189",
         "display_name": "New York Prison Break: The Seduction of Joyce Mitchell 720p CZ Dabing",
-        "planned_at": "2026-12-13T02:34:38.592827+00:00"
+        "planned_at": "2026-12-13T14:01:01.142210+00:00"
       },
       "source_repair_requested": {
         "source_id": "32616189",
@@ -507586,5 +507587,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:00:56.340089+00:00"
+  "updated_at": "2026-12-13T14:01:25.594378+00:00"
 }
