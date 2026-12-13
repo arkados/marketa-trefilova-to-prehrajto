@@ -420220,6 +420220,12 @@
         "size_bytes": 3415645524,
         "prepared_at": "2026-12-01T14:20:19.734782+00:00",
         "relay_source_id": "31289529"
+      },
+      "claim": {
+        "worker_id": "54121ce6c88d4440900edf2e827f840c-shard-0",
+        "claimed_at": "2026-12-13T14:27:32.164850+00:00",
+        "lease_expires_at": "2026-12-13T20:27:32.164850+00:00",
+        "run_id": "49099241424"
       }
     },
     "34599": {
@@ -422992,7 +422998,7 @@
       "last_plan": {
         "source_id": "34813182",
         "display_name": "Never Let Go (2024) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:57:53.385230+00:00"
+        "planned_at": "2026-12-13T14:27:34.445836+00:00"
       },
       "previous_target_id": "31606576",
       "prepared": {
@@ -423000,6 +423006,12 @@
         "size_bytes": 2368405038,
         "prepared_at": "2026-12-01T17:10:33.657881+00:00",
         "relay_source_id": "34813182"
+      },
+      "claim": {
+        "worker_id": "c26e27ef9e5249e0b12d6e761686b938-shard-0",
+        "claimed_at": "2026-12-13T14:27:36.503379+00:00",
+        "lease_expires_at": "2026-12-13T20:27:36.503379+00:00",
+        "run_id": "49099241424"
       }
     },
     "23015": {
@@ -501653,16 +501665,23 @@
           "reason": "Request failed for https://sdilej.cz/34624960/neni-co-ztratit-nothing-to-lose-2026-1080p-cz-komedie.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:40:50.308216+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34624960",
+          "reason": "Request failed for https://sdilej.cz/34624960/neni-co-ztratit-nothing-to-lose-2026-1080p-cz-komedie.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:27:37.042104+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34624960",
         "display_name": "Nothing to Lose (2026) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:27:27.981365+00:00"
+        "planned_at": "2026-12-13T14:27:35.001731+00:00"
       },
       "source_repair_requested": {
         "source_id": "34624960",
-        "requested_at": "2026-12-13T02:40:50.308194+00:00"
+        "requested_at": "2026-12-13T14:27:37.042085+00:00"
       }
     },
     "35073": {
@@ -501678,7 +501697,7 @@
       "last_plan": {
         "source_id": "34786605",
         "display_name": "Tlustý pradědeček 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:40:57.166915+00:00"
+        "planned_at": "2026-12-13T14:27:35.521489+00:00"
       },
       "source_repair_requested": {
         "source_id": "34786605",
@@ -507955,5 +507974,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:27:27.981377+00:00"
+  "updated_at": "2026-12-13T14:27:37.042110+00:00"
 }
