@@ -487154,6 +487154,12 @@
       "source_repair_requested": {
         "source_id": "34502011",
         "requested_at": "2026-12-12T10:35:48.269270+00:00"
+      },
+      "claim": {
+        "worker_id": "6760b57229f64bb4a9c8de14bd7c193c-shard-0",
+        "claimed_at": "2026-12-13T04:49:29.495112+00:00",
+        "lease_expires_at": "2026-12-13T10:49:29.495112+00:00",
+        "run_id": "49050983794"
       }
     },
     "31929": {
@@ -487164,6 +487170,13 @@
           "reason": "Request failed for https://sdilej.cz/33271961/o-trech-ospalych-princeznach.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:36:00.414165+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33271961",
+          "reason": "Request failed for https://sdilej.cz/33271961/o-trech-ospalych-princeznach.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:49:29.905343+00:00"
         }
       ],
       "last_plan": {
@@ -487173,7 +487186,7 @@
       },
       "source_repair_requested": {
         "source_id": "33271961",
-        "requested_at": "2026-12-12T10:36:00.414146+00:00"
+        "requested_at": "2026-12-13T04:49:29.905320+00:00"
       }
     },
     "5779": {
@@ -504147,5 +504160,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:49:24.128629+00:00"
+  "updated_at": "2026-12-13T04:49:29.905347+00:00"
 }
