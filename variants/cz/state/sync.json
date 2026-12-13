@@ -14824,13 +14824,6 @@
           "source_id": "31642324",
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:34:15.057430+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31642324",
-          "reason": "Source detail has no authenticated download link; source_id=31642324",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:49:44.366357+00:00"
         },
         {
@@ -14839,6 +14832,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
           "attempted_at": "2026-12-10T23:47:43.967146+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31642324",
+          "reason": "Request failed for https://sdilej.cz/31642324/serenity-2005-2160p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:31:01.752697+00:00"
         }
       ],
       "last_plan": {
@@ -14848,13 +14848,7 @@
       },
       "source_repair_requested": {
         "source_id": "31642324",
-        "requested_at": "2026-12-10T23:47:43.967130+00:00"
-      },
-      "claim": {
-        "worker_id": "ec150732ed9c474a8d3319a2edbfd828-shard-0",
-        "claimed_at": "2026-12-13T03:30:58.559681+00:00",
-        "lease_expires_at": "2026-12-13T09:30:58.559681+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:31:01.752679+00:00"
       }
     },
     "515": {
@@ -501982,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:30:58.559699+00:00"
+  "updated_at": "2026-12-13T03:31:01.752702+00:00"
 }
