@@ -188315,12 +188315,24 @@
       }
     },
     "28506": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34757156",
+          "reason": "Request failed for https://sdilej.cz/34757156/zazraky-se-deji-na-vanoce-2013-sk-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:11:40.696783+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34757156",
         "display_name": "Zázraky se dějí na Vánoce (2013) SK Dabing.mp4",
         "planned_at": "2026-12-13T14:11:35.724012+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34757156",
+        "requested_at": "2026-12-13T14:11:40.696761+00:00"
       }
     },
     "31468": {
@@ -188343,5 +188355,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:11:35.724030+00:00"
+  "updated_at": "2026-12-13T14:11:40.696790+00:00"
 }
