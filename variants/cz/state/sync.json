@@ -108470,13 +108470,6 @@
           "source_id": "33847432",
           "reason": "Source detail has no authenticated download link; source_id=33847432",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:12:23.522952+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33847432",
-          "reason": "Source detail has no authenticated download link; source_id=33847432",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:24:31.974714+00:00"
         },
         {
@@ -108485,6 +108478,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33847432",
           "permanent": false,
           "attempted_at": "2026-12-11T00:01:08.104387+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33847432",
+          "reason": "Request failed for https://sdilej.cz/33847432/moje-slunce-2024-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:37:34.654912+00:00"
         }
       ],
       "last_plan": {
@@ -108494,13 +108494,7 @@
       },
       "source_repair_requested": {
         "source_id": "33847432",
-        "requested_at": "2026-12-11T00:01:08.104367+00:00"
-      },
-      "claim": {
-        "worker_id": "bc9af391cb2c42b58f7406c055bcf2fc-shard-0",
-        "claimed_at": "2026-12-13T03:37:30.123396+00:00",
-        "lease_expires_at": "2026-12-13T09:37:30.123396+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:37:34.654893+00:00"
       }
     },
     "21386": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:37:30.530478+00:00"
+  "updated_at": "2026-12-13T03:37:34.654918+00:00"
 }
