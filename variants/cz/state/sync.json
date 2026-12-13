@@ -498322,11 +498322,23 @@
       }
     },
     "33950": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "18872535",
+          "reason": "Request failed for https://sdilej.cz/18872535/sveraz-ceskeho-rybolovu-2021-cz-dab-dokument.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:58:38.855056+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "18872535",
         "display_name": "Svéráz českého rybolovu 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:58:33.098952+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "18872535",
+        "requested_at": "2026-12-13T02:58:38.855032+00:00"
       }
     },
     "29049": {
@@ -498898,5 +498910,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:58:33.098972+00:00"
+  "updated_at": "2026-12-13T02:58:38.855063+00:00"
 }
