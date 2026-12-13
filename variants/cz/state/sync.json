@@ -494661,15 +494661,32 @@
       }
     },
     "17292": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21525784",
+          "reason": "Request failed for https://sdilej.cz/21525784/ukradene-detstvi-hd-cz-2018.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:34:51.005744+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21525784",
         "display_name": "Deadly Lessons 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:34:45.568441+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "21525784",
+        "requested_at": "2026-12-13T02:34:51.005718+00:00"
       }
     },
     "16955": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34695461",
+        "display_name": "A Midsummer's Hawaiian Dream 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:34:50.677178+00:00"
+      }
     },
     "16188": {
       "attempts": []
@@ -495810,5 +495827,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:34:46.031521+00:00"
+  "updated_at": "2026-12-13T02:34:51.005752+00:00"
 }
