@@ -498099,11 +498099,23 @@
       }
     },
     "29799": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34712591",
+          "reason": "Request failed for https://sdilej.cz/34712591/nebezpecna-najemnice-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:57:09.367521+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34712591",
         "display_name": "Home Is Where The Killer Is 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:56:59.714534+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34712591",
+        "requested_at": "2026-12-13T02:57:09.367502+00:00"
       }
     },
     "35362": {
@@ -498115,6 +498127,12 @@
         "source_id": "34705149",
         "display_name": "Tiger Claws II SD CZ Dabing",
         "planned_at": "2026-12-13T02:57:03.386293+00:00"
+      },
+      "claim": {
+        "worker_id": "a9770cd07b1f4c90820af95be2b8e449-shard-0",
+        "claimed_at": "2026-12-13T02:57:08.985110+00:00",
+        "lease_expires_at": "2026-12-13T08:57:08.985110+00:00",
+        "run_id": "49050983794"
       }
     },
     "5370": {
@@ -498716,5 +498734,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:57:03.386309+00:00"
+  "updated_at": "2026-12-13T02:57:09.367526+00:00"
 }
