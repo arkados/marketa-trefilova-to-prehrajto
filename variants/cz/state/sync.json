@@ -494441,15 +494441,32 @@
       }
     },
     "34602": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27999461",
+          "reason": "Request failed for https://sdilej.cz/27999461/akce-rys-1979.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:33:30.047963+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27999461",
         "display_name": "Akce Rys 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:33:24.099858+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27999461",
+        "requested_at": "2026-12-13T02:33:30.047906+00:00"
       }
     },
     "9035": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34564065",
+        "display_name": "Paula 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:33:29.582714+00:00"
+      }
     },
     "9657": {
       "attempts": []
@@ -495623,5 +495640,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:33:24.858960+00:00"
+  "updated_at": "2026-12-13T02:33:30.048041+00:00"
 }
