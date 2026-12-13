@@ -492664,6 +492664,13 @@
           "reason": "Request failed for https://sdilej.cz/26553367/corka-the-fence-2022-hd-5.1-cz-dabing.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:47:59.235769+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26553367",
+          "reason": "Request failed for https://sdilej.cz/26553367/corka-the-fence-2022-hd-5.1-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:17:27.576361+00:00"
         }
       ],
       "last_plan": {
@@ -492673,7 +492680,7 @@
       },
       "source_repair_requested": {
         "source_id": "26553367",
-        "requested_at": "2026-12-12T11:47:59.235751+00:00"
+        "requested_at": "2026-12-13T05:17:27.576346+00:00"
       }
     },
     "14519": {
@@ -492694,6 +492701,12 @@
       "source_repair_requested": {
         "source_id": "34686485",
         "requested_at": "2026-12-12T11:48:34.103805+00:00"
+      },
+      "claim": {
+        "worker_id": "fd7234c997e84d9298b465986f5e94c1-shard-0",
+        "claimed_at": "2026-12-13T05:17:27.205565+00:00",
+        "lease_expires_at": "2026-12-13T11:17:27.205565+00:00",
+        "run_id": "49050983794"
       }
     },
     "37480": {
@@ -505575,5 +505588,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:17:22.277992+00:00"
+  "updated_at": "2026-12-13T05:17:27.576365+00:00"
 }
