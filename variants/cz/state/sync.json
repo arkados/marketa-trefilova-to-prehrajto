@@ -501074,17 +501074,23 @@
       }
     },
     "8572": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34871632",
+          "reason": "Request failed for https://sdilej.cz/34871632/knez-je-podes-komedie-usa-australie-r.williams-2007-czdab.1080p.bluray.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:15:29.165072+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34871632",
         "display_name": "License to Wed 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:15:19.364936+00:00"
       },
-      "claim": {
-        "worker_id": "385c7bdd60ff4db4ac3f2b7d6d35e9f7-shard-0",
-        "claimed_at": "2026-12-13T03:15:24.903122+00:00",
-        "lease_expires_at": "2026-12-13T09:15:24.903122+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34871632",
+        "requested_at": "2026-12-13T03:15:29.165048+00:00"
       }
     },
     "15125": {
@@ -501238,5 +501244,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:15:24.903156+00:00"
+  "updated_at": "2026-12-13T03:15:29.165077+00:00"
 }
