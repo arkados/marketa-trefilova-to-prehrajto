@@ -496936,17 +496936,23 @@
       }
     },
     "37388": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34910200",
+          "reason": "Request failed for https://sdilej.cz/34910200/z-pekla-do-pekla-2018-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:48:51.159063+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34910200",
         "display_name": "Z pekla do pekla 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:48:39.064908+00:00"
       },
-      "claim": {
-        "worker_id": "d2cbcd3a4e7b4ba7b392b14d8b07d78e-shard-0",
-        "claimed_at": "2026-12-13T02:48:47.470327+00:00",
-        "lease_expires_at": "2026-12-13T08:48:47.470327+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34910200",
+        "requested_at": "2026-12-13T02:48:51.159046+00:00"
       }
     },
     "10095": {
@@ -497731,5 +497737,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:48:47.470352+00:00"
+  "updated_at": "2026-12-13T02:48:51.159068+00:00"
 }
