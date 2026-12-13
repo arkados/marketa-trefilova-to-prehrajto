@@ -498602,11 +498602,23 @@
       }
     },
     "10344": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "15954227",
+          "reason": "Request failed for https://sdilej.cz/15954227/chorobna-touha-deviant-love-2019-cz-dabing-.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:00:55.031925+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "15954227",
         "display_name": "Deviant Love SD CZ Dabing",
         "planned_at": "2026-12-13T03:00:50.070827+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "15954227",
+        "requested_at": "2026-12-13T03:00:55.031899+00:00"
       }
     },
     "21147": {
@@ -499136,5 +499148,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:00:50.070846+00:00"
+  "updated_at": "2026-12-13T03:00:55.031934+00:00"
 }
