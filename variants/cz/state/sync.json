@@ -40325,7 +40325,7 @@
       "last_plan": {
         "source_id": "11952213",
         "display_name": "Blow Out 1080p CZ Dabing",
-        "planned_at": "2026-12-12T20:30:02.010745+00:00"
+        "planned_at": "2026-12-13T02:17:49.259405+00:00"
       },
       "previous_target_id": "30742444",
       "prepared": {
@@ -40333,6 +40333,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-02T21:13:53.287139+00:00",
         "relay_source_id": "11952213"
+      },
+      "claim": {
+        "worker_id": "0039e50c7f0849488dd0ba99dc81604c-shard-0",
+        "claimed_at": "2026-12-13T02:17:51.261631+00:00",
+        "lease_expires_at": "2026-12-13T08:17:51.261631+00:00",
+        "run_id": "49050983794"
       }
     },
     "10749": {
@@ -493741,15 +493747,32 @@
       "attempts": []
     },
     "14741": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34686950",
+          "reason": "Request failed for https://sdilej.cz/34686950/vanoce-jako-malovane-2021-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:17:52.514668+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34686950",
         "display_name": "The Picture of Christmas 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:17:39.078915+00:00"
+        "planned_at": "2026-12-13T02:17:50.182023+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34686950",
+        "requested_at": "2026-12-13T02:17:52.514649+00:00"
       }
     },
     "16307": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31417618",
+        "display_name": "The Girl Locked Upstairs: The Tanya Kach Story SD CZ Dabing",
+        "planned_at": "2026-12-13T02:17:50.510404+00:00"
+      }
     },
     "24589": {
       "attempts": []
@@ -495028,5 +495051,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:17:43.748930+00:00"
+  "updated_at": "2026-12-13T02:17:52.514672+00:00"
 }
