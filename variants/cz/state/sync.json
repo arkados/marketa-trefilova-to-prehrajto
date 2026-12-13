@@ -446800,7 +446800,7 @@
       "last_plan": {
         "source_id": "27555060",
         "display_name": "Obsessed 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:09:27.263029+00:00"
+        "planned_at": "2026-12-13T14:38:20.847815+00:00"
       },
       "previous_target_id": "31666006",
       "prepared": {
@@ -446808,6 +446808,12 @@
         "size_bytes": 2738880512,
         "prepared_at": "2026-12-03T01:17:21.422296+00:00",
         "relay_source_id": "27555060"
+      },
+      "claim": {
+        "worker_id": "ebdf4ce32b3a4582b700f7a4d4a80e17-shard-0",
+        "claimed_at": "2026-12-13T14:38:22.917303+00:00",
+        "lease_expires_at": "2026-12-13T20:38:22.917303+00:00",
+        "run_id": "49099241424"
       }
     },
     "9492": {
@@ -502583,16 +502589,23 @@
           "reason": "Request failed for https://sdilej.cz/34687380/pet-dni-do-lasky-2022-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:44:45.451399+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34687380",
+          "reason": "Request failed for https://sdilej.cz/34687380/pet-dni-do-lasky-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:38:23.410573+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34687380",
         "display_name": "Ask Me to Dance 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:38:13.368966+00:00"
+        "planned_at": "2026-12-13T14:38:21.365940+00:00"
       },
       "source_repair_requested": {
         "source_id": "34687380",
-        "requested_at": "2026-12-13T02:44:45.451379+00:00"
+        "requested_at": "2026-12-13T14:38:23.410556+00:00"
       }
     },
     "32154": {
@@ -502608,7 +502621,7 @@
       "last_plan": {
         "source_id": "33752597",
         "display_name": "Secrets in the Woods 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:44:52.705928+00:00"
+        "planned_at": "2026-12-13T14:38:21.917182+00:00"
       },
       "source_repair_requested": {
         "source_id": "33752597",
@@ -508199,5 +508212,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:38:16.925935+00:00"
+  "updated_at": "2026-12-13T14:38:23.410579+00:00"
 }
