@@ -495618,17 +495618,23 @@
       }
     },
     "14825": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27487188",
+          "reason": "Request failed for https://sdilej.cz/27487188/stastne-a-znovu-vesele-2021-cz-dabing-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:40:40.355018+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27487188",
         "display_name": "Christmas with Felicity 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:40:33.256403+00:00"
       },
-      "claim": {
-        "worker_id": "fd1f899ba62f491fa2ae8d616f0bb745-shard-0",
-        "claimed_at": "2026-12-13T02:40:36.848847+00:00",
-        "lease_expires_at": "2026-12-13T08:40:36.848847+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "27487188",
+        "requested_at": "2026-12-13T02:40:40.354997+00:00"
       }
     },
     "14148": {
@@ -496626,5 +496632,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:40:36.848872+00:00"
+  "updated_at": "2026-12-13T02:40:40.355026+00:00"
 }
