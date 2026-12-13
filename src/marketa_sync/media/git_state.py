@@ -8,6 +8,9 @@ import threading
 from pathlib import Path
 
 
+SOURCE_LOGIN_COOLDOWN = "state/source-login-cooldown"
+
+
 class GitStateError(RuntimeError):
     pass
 
@@ -219,9 +222,24 @@ class GitStatePersister:
             if not conflicts or not set(conflicts).issubset(checkpoint_paths):
                 break
             # During a rebase, "theirs" is the checkpoint commit being replayed.
-            restored = self._run("checkout", "--theirs", "--", *conflicts, check=False)
-            if restored.returncode == 0:
+            if conflicts == [SOURCE_LOGIN_COOLDOWN]:
+                # Concurrent source workflows may receive different Retry-After
+                # values. Never shorten the deadline already published to main.
+                deadline = max(int(self._run("show", f":{stage}:{SOURCE_LOGIN_COOLDOWN}").stdout)
+                               for stage in (2, 3))
+                (self.repo_root / SOURCE_LOGIN_COOLDOWN).write_text(f"{deadline}\n")
+                restored = True
+            else:
+                restored = self._run("checkout", "--theirs", "--", *conflicts, check=False).returncode == 0
+            if restored:
                 self._run("add", "--", *conflicts)
+                if (conflicts == [SOURCE_LOGIN_COOLDOWN]
+                        and self._run("diff", "--cached", "--quiet", check=False).returncode == 0):
+                    skipped = self._run("rebase", "--skip", check=False)
+                    if skipped.returncode == 0:
+                        return True, ""
+                    detail = self._failure_detail(skipped)
+                    continue
                 continued = self._run(
                     "-c", "core.editor=true", "rebase", "--continue", check=False
                 )

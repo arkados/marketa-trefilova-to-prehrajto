@@ -4,6 +4,8 @@ on:
     outputs:
       continue_preparation:
         value: ${{ jobs.sync.outputs.continue_preparation }}
+      source_login_deferred:
+        value: ${{ jobs.sync.outputs.source_login_deferred }}
     inputs:
       mode:
         type: string
@@ -46,6 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       continue_preparation: ${{ steps.prepare.outputs.continue_preparation }}
+      source_login_deferred: ${{ steps.continuous.outputs.source_login_deferred }}
     timeout-minutes: 350
     env:
       MODE: ${{ inputs.mode }}
@@ -115,6 +118,7 @@ jobs:
           PREHRAJTO_PASSWORD: ${{ secrets.PREHRAJTO_PASSWORD }}
         run: marketa-sync upload --limit "$BATCH_LIMIT" --workers "$UPLOAD_WORKERS" --runtime-minutes 240 --persist-git-state
       - name: Continuously drain prepared films and follow up subtitles
+        id: continuous
         if: env.MODE == 'continuous'
         # Stop starting transfers before the runner deadline so a large file
         # can finish before the queued successor takes over.
