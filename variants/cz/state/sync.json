@@ -411890,6 +411890,12 @@
         "size_bytes": 1312547033,
         "prepared_at": "2026-12-01T00:48:57.245538+00:00",
         "relay_source_id": "19683489"
+      },
+      "claim": {
+        "worker_id": "4a2f6c2f5d11428ba66e37c43e884758-shard-0",
+        "claimed_at": "2026-12-13T14:24:44.950800+00:00",
+        "lease_expires_at": "2026-12-13T20:24:44.950800+00:00",
+        "run_id": "49099241424"
       }
     },
     "32555": {
@@ -501377,6 +501383,13 @@
           "reason": "Request failed for https://sdilej.cz/14521047/the.au.pair.nightmare.2020.cz.1080p.web-dl.x264.dd2.0-bst.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:39:44.225637+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14521047",
+          "reason": "Request failed for https://sdilej.cz/14521047/the.au.pair.nightmare.2020.cz.1080p.web-dl.x264.dd2.0-bst.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:24:45.426942+00:00"
         }
       ],
       "last_plan": {
@@ -501386,7 +501399,7 @@
       },
       "source_repair_requested": {
         "source_id": "14521047",
-        "requested_at": "2026-12-13T02:39:44.225620+00:00"
+        "requested_at": "2026-12-13T14:24:45.426928+00:00"
       }
     },
     "14765": {
@@ -507892,5 +507905,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:24:39.182852+00:00"
+  "updated_at": "2026-12-13T14:24:45.426947+00:00"
 }
