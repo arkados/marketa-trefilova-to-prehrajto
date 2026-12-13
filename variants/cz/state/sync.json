@@ -496513,15 +496513,32 @@
       }
     },
     "15656": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30135283",
+          "reason": "Request failed for https://sdilej.cz/30135283/vanocni-zahada-a-christmas-mystery-2022-usa-mystery-komedie-cz-dab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:45:54.443655+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30135283",
         "display_name": "A Christmas Mystery 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:45:49.592093+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30135283",
+        "requested_at": "2026-12-13T02:45:54.443631+00:00"
       }
     },
     "16015": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31570269",
+        "display_name": "F+ 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:45:54.020263+00:00"
+      }
     },
     "9758": {
       "attempts": []
@@ -497374,5 +497391,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:45:49.592114+00:00"
+  "updated_at": "2026-12-13T02:45:54.443661+00:00"
 }
