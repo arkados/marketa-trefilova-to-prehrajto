@@ -499248,18 +499248,35 @@
       }
     },
     "10403": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33569373",
+          "reason": "Request failed for https://sdilej.cz/33569373/hex.hdtv.cz.2022.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:05:00.082448+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33569373",
         "display_name": "Hex 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:04:53.046391+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33569373",
+        "requested_at": "2026-12-13T03:05:00.082423+00:00"
       }
     },
     "26917": {
       "attempts": []
     },
     "31637": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34095059",
+        "display_name": "Lost Horizon 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:04:59.597697+00:00"
+      }
     },
     "7121": {
       "attempts": []
@@ -499686,5 +499703,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:04:53.486228+00:00"
+  "updated_at": "2026-12-13T03:05:00.082456+00:00"
 }
