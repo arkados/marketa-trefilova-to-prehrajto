@@ -495175,17 +495175,23 @@
       }
     },
     "7961": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35009422",
+          "reason": "Request failed for https://sdilej.cz/35009422/mongolska-spojka-2019-cz-dabing-.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:37:44.116073+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35009422",
         "display_name": "The Mongolian Connection 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:37:33.482941+00:00"
       },
-      "claim": {
-        "worker_id": "5f0e2f61d0ea4f41883a3e35edadbf3a-shard-0",
-        "claimed_at": "2026-12-13T02:37:39.147217+00:00",
-        "lease_expires_at": "2026-12-13T08:37:39.147217+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "35009422",
+        "requested_at": "2026-12-13T02:37:44.116053+00:00"
       }
     },
     "18904": {
@@ -496252,5 +496258,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:37:40.616859+00:00"
+  "updated_at": "2026-12-13T02:37:44.116079+00:00"
 }
