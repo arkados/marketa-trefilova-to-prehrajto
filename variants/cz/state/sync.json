@@ -488891,6 +488891,12 @@
       "source_repair_requested": {
         "source_id": "24696577",
         "requested_at": "2026-12-12T10:53:14.318272+00:00"
+      },
+      "claim": {
+        "worker_id": "ead10ee68fda4aed9c7acb2dcfbb1fe8-shard-0",
+        "claimed_at": "2026-12-13T04:58:20.052064+00:00",
+        "lease_expires_at": "2026-12-13T10:58:20.052064+00:00",
+        "run_id": "49050983794"
       }
     },
     "37529": {
@@ -488901,6 +488907,13 @@
           "reason": "Request failed for https://sdilej.cz/34864232/zraloci-batolata-2022-cz-tvrip-1080p-.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:53:56.485953+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34864232",
+          "reason": "Request failed for https://sdilej.cz/34864232/zraloci-batolata-2022-cz-tvrip-1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:58:20.419451+00:00"
         }
       ],
       "last_plan": {
@@ -488910,7 +488923,7 @@
       },
       "source_repair_requested": {
         "source_id": "34864232",
-        "requested_at": "2026-12-12T10:53:56.485934+00:00"
+        "requested_at": "2026-12-13T04:58:20.419431+00:00"
       }
     },
     "8890": {
@@ -504595,5 +504608,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:58:14.353238+00:00"
+  "updated_at": "2026-12-13T04:58:20.419455+00:00"
 }
