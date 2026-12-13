@@ -91195,13 +91195,6 @@
           "source_id": "24749155",
           "reason": "Source detail has no authenticated download link; source_id=24749155",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:09:37.757617+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "24749155",
-          "reason": "Source detail has no authenticated download link; source_id=24749155",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:17:38.018948+00:00"
         },
         {
@@ -91210,6 +91203,13 @@
           "reason": "Source detail has no authenticated download link; source_id=24749155",
           "permanent": false,
           "attempted_at": "2026-12-10T23:58:15.365317+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24749155",
+          "reason": "Request failed for https://sdilej.cz/24749155/titus-1999-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:36:17.163489+00:00"
         }
       ],
       "last_plan": {
@@ -91219,13 +91219,7 @@
       },
       "source_repair_requested": {
         "source_id": "24749155",
-        "requested_at": "2026-12-10T23:58:15.365293+00:00"
-      },
-      "claim": {
-        "worker_id": "e98b0464cc704a459610a6b4fc991ebb-shard-0",
-        "claimed_at": "2026-12-13T03:36:13.674785+00:00",
-        "lease_expires_at": "2026-12-13T09:36:13.674785+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:36:17.163467+00:00"
       }
     },
     "32607": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:36:13.674815+00:00"
+  "updated_at": "2026-12-13T03:36:17.163497+00:00"
 }
