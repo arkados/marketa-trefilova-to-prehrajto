@@ -314919,13 +314919,6 @@
           "source_id": "34443445",
           "target_video_id": "31406377",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:11:23.639229+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34443445",
-          "target_video_id": "31406377",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:20:41.761251+00:00"
         },
         {
@@ -314934,12 +314927,20 @@
           "target_video_id": "31406377",
           "permanent": false,
           "attempted_at": "2026-12-12T11:22:04.696397+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34443445",
+          "target_video_id": "31406377",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T11:58:07.447446+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34443445",
         "display_name": "Torpedo SD CZ Dabing",
-        "planned_at": "2026-12-13T11:54:29.236747+00:00"
+        "planned_at": "2026-12-13T11:56:13.279710+00:00"
       },
       "previous_target_id": "31406377",
       "prepared": {
@@ -498322,7 +498323,7 @@
       "last_plan": {
         "source_id": "34723492",
         "display_name": "Malicious Mind Games 1080p CZ Dabing",
-        "planned_at": "2026-12-13T11:54:29.817714+00:00"
+        "planned_at": "2026-12-13T11:56:13.885764+00:00"
       },
       "source_repair_requested": {
         "source_id": "34723492",
@@ -506648,5 +506649,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T11:54:29.817727+00:00"
+  "updated_at": "2026-12-13T11:58:07.447465+00:00"
 }
