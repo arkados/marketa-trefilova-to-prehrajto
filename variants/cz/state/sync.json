@@ -495101,15 +495101,32 @@
       }
     },
     "16780": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695254",
+          "reason": "Request failed for https://sdilej.cz/34695254/mestecko-international-falls-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:37:11.498988+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695254",
         "display_name": "International Falls 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:37:05.545858+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34695254",
+        "requested_at": "2026-12-13T02:37:11.498965+00:00"
       }
     },
     "13924": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33677735",
+        "display_name": "I Almost Married a Serial Killer 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:37:10.369096+00:00"
+      }
     },
     "16037": {
       "attempts": []
@@ -496184,5 +496201,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:37:05.873509+00:00"
+  "updated_at": "2026-12-13T02:37:11.498996+00:00"
 }
