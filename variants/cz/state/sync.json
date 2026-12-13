@@ -480142,6 +480142,13 @@
           "reason": "Request failed for https://sdilej.cz/23691551/certova-nevesta-tv.pohadka.cst.1975.tvrip.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:38:23.085083+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23691551",
+          "reason": "Request failed for https://sdilej.cz/23691551/certova-nevesta-tv.pohadka.cst.1975.tvrip.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:15:32.085134+00:00"
         }
       ],
       "last_plan": {
@@ -480151,7 +480158,7 @@
       },
       "source_repair_requested": {
         "source_id": "23691551",
-        "requested_at": "2026-12-12T09:38:23.085067+00:00"
+        "requested_at": "2026-12-13T04:15:32.085118+00:00"
       }
     },
     "24733": {
@@ -480172,6 +480179,12 @@
       "source_repair_requested": {
         "source_id": "34706261",
         "requested_at": "2026-12-12T09:38:34.926637+00:00"
+      },
+      "claim": {
+        "worker_id": "83fa9c2a76524a128322fe1fa7a31a20-shard-0",
+        "claimed_at": "2026-12-13T04:15:31.729546+00:00",
+        "lease_expires_at": "2026-12-13T10:15:31.729546+00:00",
+        "run_id": "49050983794"
       }
     },
     "23979": {
@@ -502334,5 +502347,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:15:27.108715+00:00"
+  "updated_at": "2026-12-13T04:15:32.085138+00:00"
 }
