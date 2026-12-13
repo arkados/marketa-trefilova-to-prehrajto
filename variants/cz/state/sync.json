@@ -495904,11 +495904,23 @@
       }
     },
     "16803": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13907806",
+          "reason": "Request failed for https://sdilej.cz/13907806/pirko-2016-1080p-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:42:28.400815+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13907806",
         "display_name": "Pirko 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:42:23.156609+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13907806",
+        "requested_at": "2026-12-13T02:42:28.400778+00:00"
       }
     },
     "15711": {
@@ -496858,5 +496870,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:42:23.156630+00:00"
+  "updated_at": "2026-12-13T02:42:28.400827+00:00"
 }
