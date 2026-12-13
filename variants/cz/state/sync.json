@@ -427034,13 +427034,6 @@
           "source_id": "11882825",
           "target_video_id": "31614688",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:39:11.983292+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "11882825",
-          "target_video_id": "31614688",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:46:15.536353+00:00"
         },
         {
@@ -427049,6 +427042,13 @@
           "target_video_id": "31614688",
           "permanent": false,
           "attempted_at": "2026-12-12T12:01:29.475504+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11882825",
+          "target_video_id": "31614688",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:30:23.131761+00:00"
         }
       ],
       "last_plan": {
@@ -427062,12 +427062,6 @@
         "size_bytes": 2219879310,
         "prepared_at": "2026-12-01T22:19:43.531466+00:00",
         "relay_source_id": "11882825"
-      },
-      "claim": {
-        "worker_id": "1dbf6546ceeb47d4b20ff6a81622649f-shard-0",
-        "claimed_at": "2026-12-13T14:30:17.706585+00:00",
-        "lease_expires_at": "2026-12-13T20:30:17.706585+00:00",
-        "run_id": "49099241424"
       }
     },
     "26459": {
@@ -501902,6 +501896,13 @@
           "reason": "Request failed for https://sdilej.cz/26842951/jak-najit-lasku-2020-cz-dabing-hd-1080p.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:42:07.928098+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26842951",
+          "reason": "Request failed for https://sdilej.cz/26842951/jak-najit-lasku-2020-cz-dabing-hd-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:30:23.624026+00:00"
         }
       ],
       "last_plan": {
@@ -501911,7 +501912,7 @@
       },
       "source_repair_requested": {
         "source_id": "26842951",
-        "requested_at": "2026-12-13T02:42:07.928071+00:00"
+        "requested_at": "2026-12-13T14:30:23.623992+00:00"
       }
     },
     "34016": {
@@ -508024,5 +508025,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:30:18.825724+00:00"
+  "updated_at": "2026-12-13T14:30:23.624048+00:00"
 }
