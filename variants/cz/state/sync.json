@@ -500960,17 +500960,23 @@
       }
     },
     "17687": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34696534",
+          "reason": "Request failed for https://sdilej.cz/34696534/pepek-namornik-1980-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:14:39.789602+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34696534",
         "display_name": "Popeye 720p CZ Dabing",
         "planned_at": "2026-12-13T03:14:34.785607+00:00"
       },
-      "claim": {
-        "worker_id": "cbd12a3dfee946adb14a1451773973eb-shard-0",
-        "claimed_at": "2026-12-13T03:14:35.548919+00:00",
-        "lease_expires_at": "2026-12-13T09:14:35.548919+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34696534",
+        "requested_at": "2026-12-13T03:14:39.789583+00:00"
       }
     },
     "15091": {
@@ -501137,5 +501143,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:14:35.905247+00:00"
+  "updated_at": "2026-12-13T03:14:39.789609+00:00"
 }
