@@ -9530,6 +9530,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
+      },
+      "claim": {
+        "worker_id": "fbf971ffa3b14696941c14ac2f3faeb9-shard-0",
+        "claimed_at": "2026-12-13T04:06:33.719234+00:00",
+        "lease_expires_at": "2026-12-13T10:06:33.719234+00:00",
+        "run_id": "49050983794"
       }
     },
     "29922": {
@@ -383777,13 +383783,6 @@
           "source_id": "30733759",
           "reason": "Source detail has no authenticated download link; source_id=30733759",
           "permanent": false,
-          "attempted_at": "2026-12-09T11:14:21.502897+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30733759",
-          "reason": "Source detail has no authenticated download link; source_id=30733759",
-          "permanent": false,
           "attempted_at": "2026-12-10T11:14:54.908489+00:00"
         },
         {
@@ -383792,16 +383791,23 @@
           "reason": "Source detail has no authenticated download link; source_id=30733759",
           "permanent": false,
           "attempted_at": "2026-12-11T11:14:58.592316+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30733759",
+          "reason": "Request failed for https://sdilej.cz/30733759/krokodyl-zabijak-killer-crocodile-1989-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:06:36.082300+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30733759",
         "display_name": "Killer Crocodile SD CZ Dabing",
-        "planned_at": "2026-12-13T04:06:30.006694+00:00"
+        "planned_at": "2026-12-13T04:06:34.246130+00:00"
       },
       "source_repair_requested": {
         "source_id": "30733759",
-        "requested_at": "2026-12-11T11:14:58.592297+00:00"
+        "requested_at": "2026-12-13T04:06:36.082277+00:00"
       }
     },
     "28882": {
@@ -386201,11 +386207,17 @@
       "last_plan": {
         "source_id": "34062253",
         "display_name": "White Noise: The Light (White Noise 2: The Light) SD CZ Dabing",
-        "planned_at": "2026-12-11T11:15:17.482523+00:00"
+        "planned_at": "2026-12-13T04:06:34.580825+00:00"
       },
       "source_repair_requested": {
         "source_id": "34062253",
         "requested_at": "2026-12-11T11:15:19.227340+00:00"
+      },
+      "claim": {
+        "worker_id": "4d14160c7b454671b969b07e99f1e0a0-shard-0",
+        "claimed_at": "2026-12-13T04:06:35.370989+00:00",
+        "lease_expires_at": "2026-12-13T10:06:35.370989+00:00",
+        "run_id": "49050983794"
       }
     },
     "23489": {
@@ -501970,5 +501982,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:06:30.006709+00:00"
+  "updated_at": "2026-12-13T04:06:36.082306+00:00"
 }
