@@ -434669,13 +434669,6 @@
           "source_id": "32938449",
           "reason": "Source detail has no authenticated download link; source_id=32938449",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:14:30.890621+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32938449",
-          "reason": "Source detail has no authenticated download link; source_id=32938449",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:06:34.109271+00:00"
         },
         {
@@ -434684,6 +434677,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32938449",
           "permanent": false,
           "attempted_at": "2026-12-10T23:37:47.595175+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32938449",
+          "reason": "Request failed for https://sdilej.cz/32938449/mumie-the-mummy-2017-en-cz-dabing-uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:25:11.661960+00:00"
         }
       ],
       "last_plan": {
@@ -434693,13 +434693,7 @@
       },
       "source_repair_requested": {
         "source_id": "32938449",
-        "requested_at": "2026-12-10T23:37:47.595151+00:00"
-      },
-      "claim": {
-        "worker_id": "e02090f458254621824a4263f79788ee-shard-0",
-        "claimed_at": "2026-12-13T03:25:07.985484+00:00",
-        "lease_expires_at": "2026-12-13T09:25:07.985484+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:25:11.661942+00:00"
       }
     },
     "10129": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:25:08.338722+00:00"
+  "updated_at": "2026-12-13T03:25:11.661965+00:00"
 }
