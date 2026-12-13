@@ -271825,13 +271825,6 @@
           "source_id": "34058556",
           "reason": "Source detail has no authenticated download link; source_id=34058556",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:09:51.001142+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34058556",
-          "reason": "Source detail has no authenticated download link; source_id=34058556",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:26:25.004171+00:00"
         },
         {
@@ -271840,6 +271833,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34058556",
           "permanent": false,
           "attempted_at": "2026-12-11T00:31:13.325153+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34058556",
+          "reason": "Request failed for https://sdilej.cz/34058556/ozi-hlas-pralesa-2023-gbr-fra-animovany-cz-dab-720p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:52:25.853082+00:00"
         }
       ],
       "last_plan": {
@@ -271849,7 +271849,7 @@
       },
       "source_repair_requested": {
         "source_id": "34058556",
-        "requested_at": "2026-12-11T00:31:13.325131+00:00"
+        "requested_at": "2026-12-13T03:52:25.853063+00:00"
       }
     },
     "32970": {
@@ -271887,6 +271887,12 @@
       "source_repair_requested": {
         "source_id": "32908755",
         "requested_at": "2026-12-11T00:31:24.017757+00:00"
+      },
+      "claim": {
+        "worker_id": "840461ec314a4d6d80eae1653d97c2bc-shard-0",
+        "claimed_at": "2026-12-13T03:52:25.486652+00:00",
+        "lease_expires_at": "2026-12-13T09:52:25.486652+00:00",
+        "run_id": "49050983794"
       }
     },
     "26313": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:52:20.162925+00:00"
+  "updated_at": "2026-12-13T03:52:25.853086+00:00"
 }
