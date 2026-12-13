@@ -178903,7 +178903,7 @@
       "last_plan": {
         "source_id": "11186054",
         "display_name": "Rumburak 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:57:26.583930+00:00"
+        "planned_at": "2026-12-13T14:27:17.064072+00:00"
       },
       "previous_target_id": "31100173",
       "prepared": {
@@ -178911,6 +178911,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-16T21:51:03.827088+00:00",
         "relay_source_id": "11186054"
+      },
+      "claim": {
+        "worker_id": "aa441dd075154226b7076600b04ef414-shard-0",
+        "claimed_at": "2026-12-13T14:27:19.110070+00:00",
+        "lease_expires_at": "2026-12-13T20:27:19.110070+00:00",
+        "run_id": "49099241424"
       }
     },
     "29530": {
@@ -501629,16 +501635,23 @@
           "reason": "Request failed for https://sdilej.cz/34685784/temer-dokonaly-partner-2020-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:40:53.688931+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34685784",
+          "reason": "Request failed for https://sdilej.cz/34685784/temer-dokonaly-partner-2020-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:27:19.636258+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34685784",
         "display_name": "Lies For Rent 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:40:45.417512+00:00"
+        "planned_at": "2026-12-13T14:27:18.119651+00:00"
       },
       "source_repair_requested": {
         "source_id": "34685784",
-        "requested_at": "2026-12-13T02:40:53.688904+00:00"
+        "requested_at": "2026-12-13T14:27:19.636239+00:00"
       }
     },
     "31451": {
@@ -501657,7 +501670,7 @@
       "last_plan": {
         "source_id": "34624960",
         "display_name": "Nothing to Lose (2026) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:27:07.335862+00:00"
+        "planned_at": "2026-12-13T14:27:17.601079+00:00"
       },
       "source_repair_requested": {
         "source_id": "34624960",
@@ -507954,5 +507967,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:27:11.758241+00:00"
+  "updated_at": "2026-12-13T14:27:19.636267+00:00"
 }
