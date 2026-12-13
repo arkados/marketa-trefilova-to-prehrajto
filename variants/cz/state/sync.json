@@ -437097,13 +437097,6 @@
           "source_id": "34942605",
           "reason": "Source detail has no authenticated download link; source_id=34942605",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:15:47.397960+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34942605",
-          "reason": "Source detail has no authenticated download link; source_id=34942605",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:08:15.763548+00:00"
         },
         {
@@ -437112,6 +437105,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34942605",
           "permanent": false,
           "attempted_at": "2026-12-10T23:38:19.978650+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34942605",
+          "reason": "Request failed for https://sdilej.cz/34942605/milenka-2004-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:25:32.430201+00:00"
         }
       ],
       "last_plan": {
@@ -437121,13 +437121,7 @@
       },
       "source_repair_requested": {
         "source_id": "34942605",
-        "requested_at": "2026-12-10T23:38:19.978630+00:00"
-      },
-      "claim": {
-        "worker_id": "b0f89e1523bf4f44aa9b9405aa020254-shard-0",
-        "claimed_at": "2026-12-13T03:25:28.381454+00:00",
-        "lease_expires_at": "2026-12-13T09:25:28.381454+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:25:32.430183+00:00"
       }
     },
     "8570": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:25:28.785128+00:00"
+  "updated_at": "2026-12-13T03:25:32.430206+00:00"
 }
