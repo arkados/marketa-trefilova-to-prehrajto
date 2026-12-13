@@ -289282,13 +289282,6 @@
           "source_id": "12976900",
           "reason": "Source detail has no authenticated download link; source_id=12976900",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:15:44.250725+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "12976900",
-          "reason": "Source detail has no authenticated download link; source_id=12976900",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:33:31.467378+00:00"
         },
         {
@@ -289297,6 +289290,13 @@
           "reason": "Source detail has no authenticated download link; source_id=12976900",
           "permanent": false,
           "attempted_at": "2026-12-11T00:35:04.697610+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12976900",
+          "reason": "Request failed for https://sdilej.cz/12976900/shrek-4-zvonec-a-konec-2010-czdab.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:54:36.791656+00:00"
         }
       ],
       "last_plan": {
@@ -289306,13 +289306,7 @@
       },
       "source_repair_requested": {
         "source_id": "12976900",
-        "requested_at": "2026-12-11T00:35:04.697587+00:00"
-      },
-      "claim": {
-        "worker_id": "13e0d3e4413741ccbf485d7c617126f7-shard-0",
-        "claimed_at": "2026-12-13T03:54:33.178630+00:00",
-        "lease_expires_at": "2026-12-13T09:54:33.178630+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:54:36.791632+00:00"
       }
     },
     "6236": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:54:33.178661+00:00"
+  "updated_at": "2026-12-13T03:54:36.791665+00:00"
 }
