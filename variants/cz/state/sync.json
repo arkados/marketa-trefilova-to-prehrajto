@@ -501746,11 +501746,23 @@
       }
     },
     "31534": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35389272",
+          "reason": "Request failed for https://sdilej.cz/35389272/par-parmenu-spolecenstvo-zluteho-tentononc-2004-parodie-czdab.uhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:20:01.454439+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35389272",
         "display_name": "Pár Pařmenů: Společenstvo žlutého tentononcu 4K CZ Dabing",
         "planned_at": "2026-12-13T03:19:57.026588+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35389272",
+        "requested_at": "2026-12-13T03:20:01.454424+00:00"
       }
     },
     "37533": {
@@ -501759,6 +501771,12 @@
         "source_id": "34910856",
         "display_name": "Zelený rytíř SD CZ Dabing",
         "planned_at": "2026-12-13T03:19:57.348735+00:00"
+      },
+      "claim": {
+        "worker_id": "4a6fb5661ae547b1932365cb0549e85c-shard-0",
+        "claimed_at": "2026-12-13T03:20:01.039274+00:00",
+        "lease_expires_at": "2026-12-13T09:20:01.039274+00:00",
+        "run_id": "49050983794"
       }
     },
     "36910": {
@@ -501793,5 +501811,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:19:57.348754+00:00"
+  "updated_at": "2026-12-13T03:20:01.454443+00:00"
 }
