@@ -497922,15 +497922,32 @@
       }
     },
     "37458": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34715936",
+          "reason": "Request failed for https://sdilej.cz/34715936/the-debt-collector-2026-4k-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:55:47.995396+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34715936",
         "display_name": "The Debt Collector (2026) 4K CZ Dabing",
         "planned_at": "2026-12-13T02:55:41.297442+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34715936",
+        "requested_at": "2026-12-13T02:55:47.995374+00:00"
       }
     },
     "37017": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33063825",
+        "display_name": "Švábi 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:55:47.556681+00:00"
+      }
     },
     "15684": {
       "attempts": []
@@ -498564,5 +498581,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:55:41.703200+00:00"
+  "updated_at": "2026-12-13T02:55:47.995404+00:00"
 }
