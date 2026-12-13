@@ -4118,13 +4118,6 @@
           "source_id": "34040749",
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:22:39.250143+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040749",
-          "reason": "Source detail has no authenticated download link; source_id=34040749",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:17:41.736628+00:00"
         },
         {
@@ -4133,6 +4126,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
           "attempted_at": "2026-12-10T23:43:51.056738+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040749",
+          "reason": "Request failed for https://sdilej.cz/34040749/obcan-kane-1941-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:28:09.824611+00:00"
         }
       ],
       "last_plan": {
@@ -4142,13 +4142,7 @@
       },
       "source_repair_requested": {
         "source_id": "34040749",
-        "requested_at": "2026-12-10T23:43:51.056720+00:00"
-      },
-      "claim": {
-        "worker_id": "d2b52a7cbdfd4901b4ce04cfbcf88197-shard-0",
-        "claimed_at": "2026-12-13T03:28:05.868403+00:00",
-        "lease_expires_at": "2026-12-13T09:28:05.868403+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:28:09.824594+00:00"
       }
     },
     "169": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:28:06.248298+00:00"
+  "updated_at": "2026-12-13T03:28:09.824617+00:00"
 }
