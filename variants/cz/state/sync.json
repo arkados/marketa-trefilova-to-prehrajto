@@ -211001,6 +211001,12 @@
       "source_repair_requested": {
         "source_id": "33867156",
         "requested_at": "2026-12-11T00:16:14.625753+00:00"
+      },
+      "claim": {
+        "worker_id": "4aa13f69832e476b904f6aaddedf6abb-shard-0",
+        "claimed_at": "2026-12-13T03:44:16.257710+00:00",
+        "lease_expires_at": "2026-12-13T09:44:16.257710+00:00",
+        "run_id": "49050983794"
       }
     },
     "25995": {
@@ -212507,13 +212513,6 @@
           "source_id": "32732534",
           "reason": "Source detail has no authenticated download link; source_id=32732534",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:29:17.442639+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32732534",
-          "reason": "Source detail has no authenticated download link; source_id=32732534",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:04:54.927246+00:00"
         },
         {
@@ -212522,6 +212521,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32732534",
           "permanent": false,
           "attempted_at": "2026-12-11T00:16:24.209423+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32732534",
+          "reason": "Request failed for https://sdilej.cz/32732534/veznice-v-andach-2023-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:44:16.650065+00:00"
         }
       ],
       "last_plan": {
@@ -212531,7 +212537,7 @@
       },
       "source_repair_requested": {
         "source_id": "32732534",
-        "requested_at": "2026-12-11T00:16:24.209401+00:00"
+        "requested_at": "2026-12-13T03:44:16.650044+00:00"
       }
     },
     "35206": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:44:11.569532+00:00"
+  "updated_at": "2026-12-13T03:44:16.650070+00:00"
 }
