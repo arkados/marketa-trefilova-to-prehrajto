@@ -497136,17 +497136,23 @@
       }
     },
     "17347": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34695893",
+          "reason": "Request failed for https://sdilej.cz/34695893/nekonecna-romance-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:50:14.373942+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34695893",
         "display_name": "Love on Repeat 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:50:06.176535+00:00"
       },
-      "claim": {
-        "worker_id": "5c826235109d44efb11c0513c0682906-shard-0",
-        "claimed_at": "2026-12-13T02:50:10.461164+00:00",
-        "lease_expires_at": "2026-12-13T08:50:10.461164+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34695893",
+        "requested_at": "2026-12-13T02:50:14.373921+00:00"
       }
     },
     "31499": {
@@ -497918,5 +497924,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:50:10.823801+00:00"
+  "updated_at": "2026-12-13T02:50:14.373948+00:00"
 }
