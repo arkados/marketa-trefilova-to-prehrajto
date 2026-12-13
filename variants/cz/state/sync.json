@@ -471196,7 +471196,7 @@
       "last_plan": {
         "source_id": "22159844",
         "display_name": "Apocalypse Now Redux (Apocalypse Now) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:48:12.489978+00:00"
+        "planned_at": "2026-12-13T14:18:10.717257+00:00"
       },
       "previous_target_id": "30984960",
       "prepared": {
@@ -471204,6 +471204,12 @@
         "size_bytes": 14900000000,
         "prepared_at": "2026-11-10T18:20:07.517848+00:00",
         "relay_source_id": "22159844"
+      },
+      "claim": {
+        "worker_id": "9d6bb668ad084fa7acc7307d94ef2c0b-shard-0",
+        "claimed_at": "2026-12-13T14:18:12.831710+00:00",
+        "lease_expires_at": "2026-12-13T20:18:12.831710+00:00",
+        "run_id": "49099241424"
       }
     },
     "28332": {
@@ -500870,16 +500876,23 @@
           "reason": "Request failed for https://sdilej.cz/33021349/lasko-neblazni-komedie-2025-cz-dab..mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:37:05.873501+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33021349",
+          "reason": "Request failed for https://sdilej.cz/33021349/lasko-neblazni-komedie-2025-cz-dab..mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:18:13.332580+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33021349",
         "display_name": "Délocalisés 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:18:03.191721+00:00"
+        "planned_at": "2026-12-13T14:18:11.238377+00:00"
       },
       "source_repair_requested": {
         "source_id": "33021349",
-        "requested_at": "2026-12-13T02:37:05.873477+00:00"
+        "requested_at": "2026-12-13T14:18:13.332565+00:00"
       }
     },
     "16780": {
@@ -500895,7 +500908,7 @@
       "last_plan": {
         "source_id": "34695254",
         "display_name": "International Falls 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:37:05.545858+00:00"
+        "planned_at": "2026-12-13T14:18:11.800433+00:00"
       },
       "source_repair_requested": {
         "source_id": "34695254",
@@ -507758,5 +507771,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:18:06.898490+00:00"
+  "updated_at": "2026-12-13T14:18:13.332586+00:00"
 }
