@@ -483142,6 +483142,13 @@
           "reason": "Request failed for https://sdilej.cz/30450442/jak-se-krade-milion-1967-.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:02:21.748822+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30450442",
+          "reason": "Request failed for https://sdilej.cz/30450442/jak-se-krade-milion-1967-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:29:44.458974+00:00"
         }
       ],
       "last_plan": {
@@ -483151,7 +483158,7 @@
       },
       "source_repair_requested": {
         "source_id": "30450442",
-        "requested_at": "2026-12-12T10:02:21.748806+00:00"
+        "requested_at": "2026-12-13T04:29:44.458953+00:00"
       }
     },
     "6271": {
@@ -483172,6 +483179,12 @@
       "source_repair_requested": {
         "source_id": "21973127",
         "requested_at": "2026-12-12T10:02:31.652068+00:00"
+      },
+      "claim": {
+        "worker_id": "1d9d9477612043b985e489ff040feafe-shard-0",
+        "claimed_at": "2026-12-13T04:29:44.085717+00:00",
+        "lease_expires_at": "2026-12-13T10:29:44.085717+00:00",
+        "run_id": "49050983794"
       }
     },
     "32054": {
@@ -503111,5 +503124,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:29:38.836153+00:00"
+  "updated_at": "2026-12-13T04:29:44.458979+00:00"
 }
