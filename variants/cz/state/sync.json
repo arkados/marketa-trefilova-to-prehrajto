@@ -430703,7 +430703,7 @@
       "last_plan": {
         "source_id": "27394690",
         "display_name": "The Lost Future SD CZ Dabing",
-        "planned_at": "2026-12-12T12:02:32.857574+00:00"
+        "planned_at": "2026-12-13T14:31:13.453121+00:00"
       },
       "previous_target_id": "31625596",
       "prepared": {
@@ -430711,6 +430711,12 @@
         "size_bytes": 915605724,
         "prepared_at": "2026-12-02T02:49:02.409243+00:00",
         "relay_source_id": "27394690"
+      },
+      "claim": {
+        "worker_id": "db89e180f9b04d079400edc40298dd56-shard-0",
+        "claimed_at": "2026-12-13T14:31:15.541319+00:00",
+        "lease_expires_at": "2026-12-13T20:31:15.541319+00:00",
+        "run_id": "49099241424"
       }
     },
     "16640": {
@@ -501986,16 +501992,23 @@
           "reason": "Request failed for https://sdilej.cz/13907806/pirko-2016-1080p-cz-dabing.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:42:28.400815+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13907806",
+          "reason": "Request failed for https://sdilej.cz/13907806/pirko-2016-1080p-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:31:16.012111+00:00"
         }
       ],
       "last_plan": {
         "source_id": "13907806",
         "display_name": "Pirko 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:31:04.163431+00:00"
+        "planned_at": "2026-12-13T14:31:14.033349+00:00"
       },
       "source_repair_requested": {
         "source_id": "13907806",
-        "requested_at": "2026-12-13T02:42:28.400778+00:00"
+        "requested_at": "2026-12-13T14:31:16.012096+00:00"
       }
     },
     "15711": {
@@ -502031,7 +502044,7 @@
       "last_plan": {
         "source_id": "34713284",
         "display_name": "Fist 2 Fist 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:42:33.102215+00:00"
+        "planned_at": "2026-12-13T14:31:14.512507+00:00"
       },
       "source_repair_requested": {
         "source_id": "34713284",
@@ -508045,5 +508058,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:31:07.903396+00:00"
+  "updated_at": "2026-12-13T14:31:16.012117+00:00"
 }
