@@ -496233,17 +496233,23 @@
       }
     },
     "29353": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34834713",
+          "reason": "Request failed for https://sdilej.cz/34834713/laska-prochazi-zaludkem-taylor-cole-andrew-w.-walker-2016-komedie-romanticky-bdrip.-1080p.-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:44:07.170952+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34834713",
         "display_name": "Appetite for Love 720p CZ Dabing",
         "planned_at": "2026-12-13T02:44:02.520036+00:00"
       },
-      "claim": {
-        "worker_id": "0a8a9dc4bddd45d5a7f4cf99fbba1f6c-shard-0",
-        "claimed_at": "2026-12-13T02:44:03.270916+00:00",
-        "lease_expires_at": "2026-12-13T08:44:03.270916+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34834713",
+        "requested_at": "2026-12-13T02:44:07.170932+00:00"
       }
     },
     "37008": {
@@ -497142,5 +497148,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:44:03.611644+00:00"
+  "updated_at": "2026-12-13T02:44:07.170958+00:00"
 }
