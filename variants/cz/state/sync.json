@@ -501154,11 +501154,23 @@
       }
     },
     "10409": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21686310",
+          "reason": "Request failed for https://sdilej.cz/21686310/vrazdy-v-dome-panenek-the-row-cz-1080p-2018-malasorte.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:16:11.470062+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21686310",
         "display_name": "The Row 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:16:06.673125+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "21686310",
+        "requested_at": "2026-12-13T03:16:11.470039+00:00"
       }
     },
     "8595": {
@@ -501167,6 +501179,12 @@
         "source_id": "29318589",
         "display_name": "Little Nicky 720p CZ Dabing",
         "planned_at": "2026-12-13T03:16:07.005274+00:00"
+      },
+      "claim": {
+        "worker_id": "6d250fb599e44b87bb0603f9fe1fbcb3-shard-0",
+        "claimed_at": "2026-12-13T03:16:11.086252+00:00",
+        "lease_expires_at": "2026-12-13T09:16:11.086252+00:00",
+        "run_id": "49050983794"
       }
     },
     "23331": {
@@ -501300,5 +501318,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:16:07.005295+00:00"
+  "updated_at": "2026-12-13T03:16:11.470068+00:00"
 }
