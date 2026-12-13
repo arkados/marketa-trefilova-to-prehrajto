@@ -498442,17 +498442,23 @@
       }
     },
     "37243": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24367011",
+          "reason": "Request failed for https://sdilej.cz/24367011/100-1-princezna-2006-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:59:43.055853+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24367011",
         "display_name": "100 + 1 princezna 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:59:33.889482+00:00"
       },
-      "claim": {
-        "worker_id": "ddd25d46b4a64478bf6189a1464f9247-shard-0",
-        "claimed_at": "2026-12-13T02:59:38.741092+00:00",
-        "lease_expires_at": "2026-12-13T08:59:38.741092+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "24367011",
+        "requested_at": "2026-12-13T02:59:43.055834+00:00"
       }
     },
     "31502": {
@@ -499011,5 +499017,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:59:38.741126+00:00"
+  "updated_at": "2026-12-13T02:59:43.055859+00:00"
 }
