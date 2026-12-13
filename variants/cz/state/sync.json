@@ -500660,17 +500660,23 @@
       }
     },
     "7562": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34496617",
+          "reason": "Request failed for https://sdilej.cz/34496617/jursky-svet-jurassic-world-nadvlada-2022-en-cz-dabing-uhdrdv.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:13:10.657061+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34496617",
         "display_name": "Jurassic World Dominion 4K CZ Dabing",
         "planned_at": "2026-12-13T03:13:06.103325+00:00"
       },
-      "claim": {
-        "worker_id": "70c12f4da1614ab68107527d9e7c0433-shard-0",
-        "claimed_at": "2026-12-13T03:13:06.858144+00:00",
-        "lease_expires_at": "2026-12-13T09:13:06.858144+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34496617",
+        "requested_at": "2026-12-13T03:13:10.657042+00:00"
       }
     },
     "7575": {
@@ -500882,5 +500888,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:13:07.258789+00:00"
+  "updated_at": "2026-12-13T03:13:10.657067+00:00"
 }
