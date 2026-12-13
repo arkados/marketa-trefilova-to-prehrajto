@@ -291064,6 +291064,12 @@
       "source_repair_requested": {
         "source_id": "34466734",
         "requested_at": "2026-12-11T00:37:04.982164+00:00"
+      },
+      "claim": {
+        "worker_id": "b71c0259388148bc97b82ad7013545ea-shard-0",
+        "claimed_at": "2026-12-13T03:55:29.131053+00:00",
+        "lease_expires_at": "2026-12-13T09:55:29.131053+00:00",
+        "run_id": "49050983794"
       }
     },
     "29215": {
@@ -294231,13 +294237,6 @@
           "source_id": "32943134",
           "reason": "Source detail has no authenticated download link; source_id=32943134",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:19:17.567788+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32943134",
-          "reason": "Source detail has no authenticated download link; source_id=32943134",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:36:16.803217+00:00"
         },
         {
@@ -294246,6 +294245,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32943134",
           "permanent": false,
           "attempted_at": "2026-12-11T00:37:20.534983+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32943134",
+          "reason": "Request failed for https://sdilej.cz/32943134/rockmanie-the-stoned-age-1994-en-cz-dabing-slaba-kvalita.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:55:29.538865+00:00"
         }
       ],
       "last_plan": {
@@ -294255,7 +294261,7 @@
       },
       "source_repair_requested": {
         "source_id": "32943134",
-        "requested_at": "2026-12-11T00:37:20.534965+00:00"
+        "requested_at": "2026-12-13T03:55:29.538848+00:00"
       }
     },
     "22114": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:55:25.543968+00:00"
+  "updated_at": "2026-12-13T03:55:29.538869+00:00"
 }
