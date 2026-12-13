@@ -498382,11 +498382,23 @@
       }
     },
     "16816": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13772178",
+          "reason": "Request failed for https://sdilej.cz/13772178/lide-ktere-mozna-znas-people.you.may.know.2017.1080p.webrip.dd5.1.x264-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:59:01.062429+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13772178",
         "display_name": "People You May Know 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:58:55.857226+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13772178",
+        "requested_at": "2026-12-13T02:59:01.062403+00:00"
       }
     },
     "31509": {
@@ -498949,5 +498961,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:58:55.857246+00:00"
+  "updated_at": "2026-12-13T02:59:01.062437+00:00"
 }
