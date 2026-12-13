@@ -497562,15 +497562,32 @@
       }
     },
     "17425": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13375409",
+          "reason": "Request failed for https://sdilej.cz/13375409/nebezpecny-svudce-the-sweetheart-2018-1080p-x264-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:53:11.623037+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13375409",
         "display_name": "The Sweetheart 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:53:04.667100+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13375409",
+        "requested_at": "2026-12-13T02:53:11.623014+00:00"
       }
     },
     "4947": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33876244",
+        "display_name": "The Girl Who Escaped: The Kara Robinson Story 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:53:11.185480+00:00"
+      }
     },
     "29675": {
       "attempts": []
@@ -498258,5 +498275,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:53:04.667118+00:00"
+  "updated_at": "2026-12-13T02:53:11.623044+00:00"
 }
