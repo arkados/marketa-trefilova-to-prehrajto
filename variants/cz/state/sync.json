@@ -494461,15 +494461,32 @@
       }
     },
     "9035": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34564065",
+          "reason": "Request failed for https://sdilej.cz/34564065/jaula-2022-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:33:36.580891+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34564065",
         "display_name": "Paula 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:33:29.582714+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34564065",
+        "requested_at": "2026-12-13T02:33:36.580862+00:00"
       }
     },
     "9657": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34670637",
+        "display_name": "Dying to Marry Him 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:33:36.244574+00:00"
+      }
     },
     "30694": {
       "attempts": []
@@ -495640,5 +495657,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:33:30.048041+00:00"
+  "updated_at": "2026-12-13T02:33:36.580899+00:00"
 }
