@@ -289540,13 +289540,6 @@
           "source_id": "32457317",
           "reason": "Source detail has no authenticated download link; source_id=32457317",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:16:10.857602+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32457317",
-          "reason": "Source detail has no authenticated download link; source_id=32457317",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:34:05.888106+00:00"
         },
         {
@@ -289555,6 +289548,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32457317",
           "permanent": false,
           "attempted_at": "2026-12-11T00:35:23.647060+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32457317",
+          "reason": "Request failed for https://sdilej.cz/32457317/predator-3-predatori-2010-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:54:49.500943+00:00"
         }
       ],
       "last_plan": {
@@ -289564,13 +289564,7 @@
       },
       "source_repair_requested": {
         "source_id": "32457317",
-        "requested_at": "2026-12-11T00:35:23.647041+00:00"
-      },
-      "claim": {
-        "worker_id": "7e2e7cccd9bc4b0e92c84e906fd18afe-shard-0",
-        "claimed_at": "2026-12-13T03:54:45.886954+00:00",
-        "lease_expires_at": "2026-12-13T09:54:45.886954+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:54:49.500918+00:00"
       }
     },
     "27257": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:54:46.212811+00:00"
+  "updated_at": "2026-12-13T03:54:49.500950+00:00"
 }
