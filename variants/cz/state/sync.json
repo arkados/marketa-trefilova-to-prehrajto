@@ -500880,10 +500880,38 @@
       }
     },
     "12993": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34084465",
+          "reason": "Request failed for https://sdilej.cz/34084465/hele-vole-kde-mam-karu-2000-1080p-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:14:15.452456+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "34084465",
+        "display_name": "Dude, Where's My Car? 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:14:13.920453+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34084465",
+        "requested_at": "2026-12-13T03:14:15.452436+00:00"
+      }
     },
     "7863": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31105277",
+        "display_name": "Batman Forever 4K CZ Dabing",
+        "planned_at": "2026-12-13T03:14:14.328716+00:00"
+      },
+      "claim": {
+        "worker_id": "b5ba3cfa757b483bb5a863b26b6f4498-shard-0",
+        "claimed_at": "2026-12-13T03:14:15.079524+00:00",
+        "lease_expires_at": "2026-12-13T09:14:15.079524+00:00",
+        "run_id": "49050983794"
+      }
     },
     "26504": {
       "attempts": []
@@ -501058,5 +501086,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:14:07.065165+00:00"
+  "updated_at": "2026-12-13T03:14:15.452459+00:00"
 }
