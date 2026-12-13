@@ -501020,17 +501020,23 @@
       }
     },
     "12220": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34253406",
+          "reason": "Request failed for https://sdilej.cz/34253406/kongo-1995-akcni-dobrodruzny-usa-czdab.uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:15:00.288959+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34253406",
         "display_name": "Congo 4K CZ Dabing",
         "planned_at": "2026-12-13T03:14:55.705349+00:00"
       },
-      "claim": {
-        "worker_id": "1522185763ea444388315ea59ef7688d-shard-0",
-        "claimed_at": "2026-12-13T03:14:56.773838+00:00",
-        "lease_expires_at": "2026-12-13T09:14:56.773838+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34253406",
+        "requested_at": "2026-12-13T03:15:00.288941+00:00"
       }
     },
     "8359": {
@@ -501205,5 +501211,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:14:57.213666+00:00"
+  "updated_at": "2026-12-13T03:15:00.288965+00:00"
 }
