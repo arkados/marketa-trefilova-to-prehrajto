@@ -497902,15 +497902,32 @@
       }
     },
     "21105": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33555175",
+          "reason": "Request failed for https://sdilej.cz/33555175/prodigy-2005.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:55:41.703192+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33555175",
         "display_name": "The Prodigy (2005) SD CZ Dabing",
         "planned_at": "2026-12-13T02:55:33.609121+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33555175",
+        "requested_at": "2026-12-13T02:55:41.703166+00:00"
       }
     },
     "37458": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34715936",
+        "display_name": "The Debt Collector (2026) 4K CZ Dabing",
+        "planned_at": "2026-12-13T02:55:41.297442+00:00"
+      }
     },
     "37017": {
       "attempts": []
@@ -498547,5 +498564,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:55:34.054241+00:00"
+  "updated_at": "2026-12-13T02:55:41.703200+00:00"
 }
