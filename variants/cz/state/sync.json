@@ -482018,6 +482018,12 @@
       "source_repair_requested": {
         "source_id": "34786184",
         "requested_at": "2026-12-12T09:53:20.690123+00:00"
+      },
+      "claim": {
+        "worker_id": "41d62d8c7fef44499774985efd77abdb-shard-0",
+        "claimed_at": "2026-12-13T04:25:00.698904+00:00",
+        "lease_expires_at": "2026-12-13T10:25:00.698904+00:00",
+        "run_id": "49050983794"
       }
     },
     "32048": {
@@ -482028,6 +482034,13 @@
           "reason": "Request failed for https://sdilej.cz/34714709/certe-drz-se-sveho-kopyta-2007-cz.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:53:31.523888+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714709",
+          "reason": "Request failed for https://sdilej.cz/34714709/certe-drz-se-sveho-kopyta-2007-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:25:01.070587+00:00"
         }
       ],
       "last_plan": {
@@ -482037,7 +482050,7 @@
       },
       "source_repair_requested": {
         "source_id": "34714709",
-        "requested_at": "2026-12-12T09:53:31.523872+00:00"
+        "requested_at": "2026-12-13T04:25:01.070569+00:00"
       }
     },
     "25531": {
@@ -502817,5 +502830,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:24:55.609374+00:00"
+  "updated_at": "2026-12-13T04:25:01.070591+00:00"
 }
