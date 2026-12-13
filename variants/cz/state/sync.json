@@ -283635,13 +283635,6 @@
           "source_id": "34083064",
           "reason": "Source detail has no authenticated download link; source_id=34083064",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:12:05.801051+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34083064",
-          "reason": "Source detail has no authenticated download link; source_id=34083064",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:29:13.025256+00:00"
         },
         {
@@ -283650,6 +283643,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34083064",
           "permanent": false,
           "attempted_at": "2026-12-11T00:32:46.693120+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34083064",
+          "reason": "Request failed for https://sdilej.cz/34083064/misa-vodni-priserka-2005-rodinny-fantasy-czdab.dvd.rip.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:53:10.296765+00:00"
         }
       ],
       "last_plan": {
@@ -283659,7 +283659,7 @@
       },
       "source_repair_requested": {
         "source_id": "34083064",
-        "requested_at": "2026-12-11T00:32:46.693097+00:00"
+        "requested_at": "2026-12-13T03:53:10.296741+00:00"
       }
     },
     "7258": {
@@ -284293,6 +284293,12 @@
       "source_repair_requested": {
         "source_id": "28934330",
         "requested_at": "2026-12-11T00:33:02.790732+00:00"
+      },
+      "claim": {
+        "worker_id": "994e8fcc6f864dd3b64459f257e3ebfa-shard-0",
+        "claimed_at": "2026-12-13T03:53:09.437618+00:00",
+        "lease_expires_at": "2026-12-13T09:53:09.437618+00:00",
+        "run_id": "49050983794"
       }
     },
     "4756": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:53:04.934968+00:00"
+  "updated_at": "2026-12-13T03:53:10.296772+00:00"
 }
