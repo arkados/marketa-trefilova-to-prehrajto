@@ -434358,13 +434358,6 @@
           "source_id": "34466264",
           "reason": "Source detail has no authenticated download link; source_id=34466264",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:13:42.960328+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34466264",
-          "reason": "Source detail has no authenticated download link; source_id=34466264",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:06:11.008679+00:00"
         },
         {
@@ -434373,6 +434366,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34466264",
           "permanent": false,
           "attempted_at": "2026-12-10T23:36:52.645709+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34466264",
+          "reason": "Request failed for https://sdilej.cz/34466264/scary-movie-2-desnej-bijak-2-2001-up-2160p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:24:59.014531+00:00"
         }
       ],
       "last_plan": {
@@ -434382,13 +434382,7 @@
       },
       "source_repair_requested": {
         "source_id": "34466264",
-        "requested_at": "2026-12-10T23:36:52.645691+00:00"
-      },
-      "claim": {
-        "worker_id": "dc2d1066facd458ca421932b97d4860e-shard-0",
-        "claimed_at": "2026-12-13T03:24:55.721857+00:00",
-        "lease_expires_at": "2026-12-13T09:24:55.721857+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:24:59.014509+00:00"
       }
     },
     "34943": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:24:55.721879+00:00"
+  "updated_at": "2026-12-13T03:24:59.014539+00:00"
 }
