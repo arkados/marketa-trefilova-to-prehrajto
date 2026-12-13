@@ -499271,17 +499271,23 @@
       "attempts": []
     },
     "31637": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34095059",
+          "reason": "Request failed for https://sdilej.cz/34095059/lost-horizon-cz-dabing-2025.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:05:07.052182+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34095059",
         "display_name": "Lost Horizon 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:04:59.597697+00:00"
       },
-      "claim": {
-        "worker_id": "266f356435424d638d86b312f290603c-shard-0",
-        "claimed_at": "2026-12-13T03:05:03.454722+00:00",
-        "lease_expires_at": "2026-12-13T09:05:03.454722+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34095059",
+        "requested_at": "2026-12-13T03:05:07.052160+00:00"
       }
     },
     "7121": {
@@ -499709,5 +499715,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:05:03.454742+00:00"
+  "updated_at": "2026-12-13T03:05:07.052187+00:00"
 }
