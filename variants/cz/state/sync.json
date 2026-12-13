@@ -490693,6 +490693,13 @@
           "reason": "Request failed for https://sdilej.cz/14854645/casino.sk-2019-.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:09:39.781639+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14854645",
+          "reason": "Request failed for https://sdilej.cz/14854645/casino.sk-2019-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:07:31.082380+00:00"
         }
       ],
       "last_plan": {
@@ -490702,7 +490709,7 @@
       },
       "source_repair_requested": {
         "source_id": "14854645",
-        "requested_at": "2026-12-12T11:09:39.781619+00:00"
+        "requested_at": "2026-12-13T05:07:31.082363+00:00"
       }
     },
     "33255": {
@@ -490723,6 +490730,12 @@
       "source_repair_requested": {
         "source_id": "34716308",
         "requested_at": "2026-12-12T11:10:00.671721+00:00"
+      },
+      "claim": {
+        "worker_id": "0740376137804f38af4b5ba0f6c0db86-shard-0",
+        "claimed_at": "2026-12-13T05:07:30.747535+00:00",
+        "lease_expires_at": "2026-12-13T11:07:30.747535+00:00",
+        "run_id": "49050983794"
       }
     },
     "35670": {
@@ -505064,5 +505077,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:07:26.249702+00:00"
+  "updated_at": "2026-12-13T05:07:31.082384+00:00"
 }
