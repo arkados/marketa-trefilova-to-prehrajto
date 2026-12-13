@@ -218748,6 +218748,12 @@
       "source_repair_requested": {
         "source_id": "34058008",
         "requested_at": "2026-12-11T00:17:08.827005+00:00"
+      },
+      "claim": {
+        "worker_id": "88ec36c33e9549929a35575c6a90b52e-shard-0",
+        "claimed_at": "2026-12-13T03:45:00.344904+00:00",
+        "lease_expires_at": "2026-12-13T09:45:00.344904+00:00",
+        "run_id": "49050983794"
       }
     },
     "26457": {
@@ -220242,13 +220248,6 @@
           "source_id": "30135136",
           "reason": "Source detail has no authenticated download link; source_id=30135136",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:30:31.737197+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30135136",
-          "reason": "Source detail has no authenticated download link; source_id=30135136",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:06:02.337009+00:00"
         },
         {
@@ -220257,6 +220256,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30135136",
           "permanent": false,
           "attempted_at": "2026-12-11T00:17:33.775682+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30135136",
+          "reason": "Request failed for https://sdilej.cz/30135136/vanocni-srdce-vianocne-srdce-2012-usa-drama-cz-dab.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:45:00.699549+00:00"
         }
       ],
       "last_plan": {
@@ -220266,7 +220272,7 @@
       },
       "source_repair_requested": {
         "source_id": "30135136",
-        "requested_at": "2026-12-11T00:17:33.775640+00:00"
+        "requested_at": "2026-12-13T03:45:00.699532+00:00"
       }
     },
     "31960": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:44:56.633575+00:00"
+  "updated_at": "2026-12-13T03:45:00.699568+00:00"
 }
