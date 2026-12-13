@@ -495520,14 +495520,32 @@
         "source_id": "28516561",
         "display_name": "Gringa 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:39:57.722430+00:00"
+      },
+      "claim": {
+        "worker_id": "4872a757f11b477ea764b1fda41350c6-shard-0",
+        "claimed_at": "2026-12-13T02:40:02.067114+00:00",
+        "lease_expires_at": "2026-12-13T08:40:02.067114+00:00",
+        "run_id": "49050983794"
       }
     },
     "16895": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "10585343",
+          "reason": "Request failed for https://sdilej.cz/10585343/vrazedna-afera-a-deadly-affair-2017-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:40:02.402151+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "10585343",
         "display_name": "A Deadly Affair SD CZ Dabing",
         "planned_at": "2026-12-13T02:39:58.061100+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "10585343",
+        "requested_at": "2026-12-13T02:40:02.402133+00:00"
       }
     },
     "8722": {
@@ -496540,5 +496558,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:39:58.061122+00:00"
+  "updated_at": "2026-12-13T02:40:02.402156+00:00"
 }
