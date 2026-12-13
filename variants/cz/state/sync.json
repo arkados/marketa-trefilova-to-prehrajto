@@ -479339,6 +479339,12 @@
       "source_repair_requested": {
         "source_id": "34716694",
         "requested_at": "2026-12-12T09:31:02.366909+00:00"
+      },
+      "claim": {
+        "worker_id": "05aa0b6463fa473680658d1462f9237d-shard-0",
+        "claimed_at": "2026-12-13T04:11:46.506597+00:00",
+        "lease_expires_at": "2026-12-13T10:11:46.506597+00:00",
+        "run_id": "49050983794"
       }
     },
     "37499": {
@@ -479349,6 +479355,13 @@
           "reason": "Request failed for https://sdilej.cz/34796504/boure-v-sesame-street-2026.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:31:13.331502+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34796504",
+          "reason": "Request failed for https://sdilej.cz/34796504/boure-v-sesame-street-2026.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:11:46.863044+00:00"
         }
       ],
       "last_plan": {
@@ -479358,7 +479371,7 @@
       },
       "source_repair_requested": {
         "source_id": "34796504",
-        "requested_at": "2026-12-12T09:31:13.331485+00:00"
+        "requested_at": "2026-12-13T04:11:46.863025+00:00"
       }
     },
     "27860": {
@@ -502124,5 +502137,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:11:42.633761+00:00"
+  "updated_at": "2026-12-13T04:11:46.863049+00:00"
 }
