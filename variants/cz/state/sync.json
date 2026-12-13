@@ -259040,7 +259040,7 @@
       "last_plan": {
         "source_id": "28306592",
         "display_name": "Hostage (2005) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T23:00:40.412650+00:00"
+        "planned_at": "2026-12-13T02:32:19.052274+00:00"
       },
       "previous_target_id": "31334816",
       "prepared": {
@@ -259048,6 +259048,12 @@
         "size_bytes": 2448778495,
         "prepared_at": "2026-11-24T12:24:24.470107+00:00",
         "relay_source_id": "28306592"
+      },
+      "claim": {
+        "worker_id": "ff3a5cc23e444bd7bda74f2c7bc13b99-shard-0",
+        "claimed_at": "2026-12-13T02:32:20.460862+00:00",
+        "lease_expires_at": "2026-12-13T08:32:20.460862+00:00",
+        "run_id": "49050983794"
       }
     },
     "4016": {
@@ -494361,15 +494367,32 @@
       }
     },
     "14970": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30055209",
+          "reason": "Request failed for https://sdilej.cz/30055209/-sladke.vanoce.hdtv.cz.2021.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:32:20.812654+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30055209",
         "display_name": "Sweet Navidad 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:32:10.593720+00:00"
+        "planned_at": "2026-12-13T02:32:19.396267+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30055209",
+        "requested_at": "2026-12-13T02:32:20.812636+00:00"
       }
     },
     "14099": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "18791183",
+        "display_name": "Breaking Them Up 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:32:19.749346+00:00"
+      }
     },
     "6496": {
       "attempts": []
@@ -495555,5 +495578,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:32:14.195730+00:00"
+  "updated_at": "2026-12-13T02:32:20.812657+00:00"
 }
