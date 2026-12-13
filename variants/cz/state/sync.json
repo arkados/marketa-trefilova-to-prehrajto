@@ -500320,17 +500320,23 @@
       }
     },
     "7377": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34238579",
+          "reason": "Request failed for https://sdilej.cz/34238579/tri-musketyri-2011-.mpg (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:11:37.281239+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34238579",
         "display_name": "The Three Musketeers (2011) 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:11:33.000209+00:00"
       },
-      "claim": {
-        "worker_id": "8b45385da2764690828ef05e5caca443-shard-0",
-        "claimed_at": "2026-12-13T03:11:33.736444+00:00",
-        "lease_expires_at": "2026-12-13T09:11:33.736444+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34238579",
+        "requested_at": "2026-12-13T03:11:37.281222+00:00"
       }
     },
     "7136": {
@@ -500593,5 +500599,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:11:34.136141+00:00"
+  "updated_at": "2026-12-13T03:11:37.281245+00:00"
 }
