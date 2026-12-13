@@ -90233,13 +90233,6 @@
           "source_id": "33952462",
           "reason": "Source detail has no authenticated download link; source_id=33952462",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:09:23.142579+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33952462",
-          "reason": "Source detail has no authenticated download link; source_id=33952462",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:17:04.146118+00:00"
         },
         {
@@ -90248,6 +90241,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33952462",
           "permanent": false,
           "attempted_at": "2026-12-10T23:57:58.187219+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33952462",
+          "reason": "Request failed for https://sdilej.cz/33952462/zlouni-2-the-bad-guys-2-2025-cz-en-animak.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:36:06.451113+00:00"
         }
       ],
       "last_plan": {
@@ -90257,13 +90257,7 @@
       },
       "source_repair_requested": {
         "source_id": "33952462",
-        "requested_at": "2026-12-10T23:57:58.187198+00:00"
-      },
-      "claim": {
-        "worker_id": "375c87cdf96347498342257299a1413f-shard-0",
-        "claimed_at": "2026-12-13T03:36:02.367545+00:00",
-        "lease_expires_at": "2026-12-13T09:36:02.367545+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:36:06.451087+00:00"
       }
     },
     "26144": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:36:02.700007+00:00"
+  "updated_at": "2026-12-13T03:36:06.451122+00:00"
 }
