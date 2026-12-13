@@ -501234,17 +501234,23 @@
       }
     },
     "8788": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31891686",
+          "reason": "Request failed for https://sdilej.cz/31891686/transformers-5-the-last-knight-2017-4k-h265-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:16:38.930738+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31891686",
         "display_name": "Transformers: The Last Knight 4K CZ Dabing",
         "planned_at": "2026-12-13T03:16:31.074021+00:00"
       },
-      "claim": {
-        "worker_id": "322d3944ae1745c1aa5c8c6383468bae-shard-0",
-        "claimed_at": "2026-12-13T03:16:35.285255+00:00",
-        "lease_expires_at": "2026-12-13T09:16:35.285255+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "31891686",
+        "requested_at": "2026-12-13T03:16:38.930716+00:00"
       }
     },
     "8828": {
@@ -501369,5 +501375,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:16:35.654323+00:00"
+  "updated_at": "2026-12-13T03:16:38.930745+00:00"
 }
