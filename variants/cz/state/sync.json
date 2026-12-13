@@ -499371,15 +499371,32 @@
       }
     },
     "28858": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26588853",
+          "reason": "Request failed for https://sdilej.cz/26588853/kolej-dorm-the-horor-2014-cz.dabing.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:05:47.058533+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26588853",
         "display_name": "The Dorm SD CZ Dabing",
         "planned_at": "2026-12-13T03:05:42.459084+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "26588853",
+        "requested_at": "2026-12-13T03:05:47.058510+00:00"
       }
     },
     "27495": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34710061",
+        "display_name": "Christmas Mail SD CZ Dabing",
+        "planned_at": "2026-12-13T03:05:46.717191+00:00"
+      }
     },
     "16428": {
       "attempts": []
@@ -499788,5 +499805,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:05:42.459104+00:00"
+  "updated_at": "2026-12-13T03:05:47.058540+00:00"
 }
