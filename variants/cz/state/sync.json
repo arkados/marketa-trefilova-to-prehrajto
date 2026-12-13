@@ -501912,18 +501912,46 @@
       }
     },
     "31261": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33767645",
+        "display_name": "Byt (1960) 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:20:46.698249+00:00"
+      },
+      "claim": {
+        "worker_id": "381f594d81cd4067afa0253df244406b-shard-0",
+        "claimed_at": "2026-12-13T03:20:47.890614+00:00",
+        "lease_expires_at": "2026-12-13T09:20:47.890614+00:00",
+        "run_id": "49050983794"
+      }
     },
     "30932": {
       "attempts": []
     },
     "31415": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27773135",
+          "reason": "Request failed for https://sdilej.cz/27773135/57-vterin-2023-cz-dab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:20:48.286792+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "27773135",
+        "display_name": "Veteran [ID 31415] 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:20:47.118437+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27773135",
+        "requested_at": "2026-12-13T03:20:48.286780+00:00"
+      }
     },
     "37004": {
       "attempts": []
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:20:42.400216+00:00"
+  "updated_at": "2026-12-13T03:20:48.286795+00:00"
 }
