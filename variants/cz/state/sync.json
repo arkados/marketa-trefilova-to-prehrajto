@@ -500860,17 +500860,23 @@
       }
     },
     "7784": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "15621842",
+          "reason": "Request failed for https://sdilej.cz/15621842/hadi-v-letadle-2006-1080p-5.1-cze.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:14:07.065159+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "15621842",
         "display_name": "Snakes on a Plane 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:14:02.209671+00:00"
       },
-      "claim": {
-        "worker_id": "16c4451358324f2fa95980cb0ea87099-shard-0",
-        "claimed_at": "2026-12-13T03:14:02.950495+00:00",
-        "lease_expires_at": "2026-12-13T09:14:02.950495+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "15621842",
+        "requested_at": "2026-12-13T03:14:07.065140+00:00"
       }
     },
     "12993": {
@@ -501052,5 +501058,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:14:03.718262+00:00"
+  "updated_at": "2026-12-13T03:14:07.065165+00:00"
 }
