@@ -188378,12 +188378,24 @@
       }
     },
     "31375": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34725302",
+          "reason": "Request failed for https://sdilej.cz/34725302/the-swan-princess-a-fairytale-is-born-2023-cz-titulky.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:13:08.134120+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34725302",
         "display_name": "The Swan Princess: A Fairytale is Born (2023) CZ Titulky.mp4",
         "planned_at": "2026-12-13T14:13:02.851520+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34725302",
+        "requested_at": "2026-12-13T14:13:08.134100+00:00"
       }
     },
     "35307": {
@@ -188391,5 +188403,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:13:02.851537+00:00"
+  "updated_at": "2026-12-13T14:13:08.134127+00:00"
 }
