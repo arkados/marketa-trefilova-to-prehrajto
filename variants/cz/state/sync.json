@@ -409317,13 +409317,6 @@
           "source_id": "12646135",
           "target_video_id": "31583134",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:34:24.083387+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "12646135",
-          "target_video_id": "31583134",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:42:27.171266+00:00"
         },
         {
@@ -409332,6 +409325,13 @@
           "target_video_id": "31583134",
           "permanent": false,
           "attempted_at": "2026-12-12T11:53:41.606496+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "12646135",
+          "target_video_id": "31583134",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:23:24.782945+00:00"
         }
       ],
       "last_plan": {
@@ -409345,12 +409345,6 @@
         "size_bytes": 1130059960,
         "prepared_at": "2026-11-30T22:50:17.153767+00:00",
         "relay_source_id": "12646135"
-      },
-      "claim": {
-        "worker_id": "0da3abe95dab4bb0be6befd954dc73a5-shard-0",
-        "claimed_at": "2026-12-13T14:23:14.905541+00:00",
-        "lease_expires_at": "2026-12-13T20:23:14.905541+00:00",
-        "run_id": "49099241424"
       }
     },
     "8370": {
@@ -501329,6 +501323,13 @@
           "reason": "Request failed for https://sdilej.cz/12904689/sesterstvo-the-sisterhood-2019-cz-dabing.avi (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:39:23.299105+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12904689",
+          "reason": "Request failed for https://sdilej.cz/12904689/sesterstvo-the-sisterhood-2019-cz-dabing.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:23:25.298623+00:00"
         }
       ],
       "last_plan": {
@@ -501338,13 +501339,7 @@
       },
       "source_repair_requested": {
         "source_id": "12904689",
-        "requested_at": "2026-12-13T02:39:23.299080+00:00"
-      },
-      "claim": {
-        "worker_id": "4671176c41924fe7adeb47403ace8946-shard-0",
-        "claimed_at": "2026-12-13T14:23:21.144972+00:00",
-        "lease_expires_at": "2026-12-13T20:23:21.144972+00:00",
-        "run_id": "49099241424"
+        "requested_at": "2026-12-13T14:23:25.298609+00:00"
       }
     },
     "16688": {
@@ -507883,5 +507878,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:23:21.145016+00:00"
+  "updated_at": "2026-12-13T14:23:25.298629+00:00"
 }
