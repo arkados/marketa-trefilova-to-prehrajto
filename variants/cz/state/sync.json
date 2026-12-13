@@ -491270,6 +491270,12 @@
       "source_repair_requested": {
         "source_id": "14384093",
         "requested_at": "2026-12-12T11:16:22.018693+00:00"
+      },
+      "claim": {
+        "worker_id": "97b3667fee444858abf44afb0f45353a-shard-0",
+        "claimed_at": "2026-12-13T05:10:22.141909+00:00",
+        "lease_expires_at": "2026-12-13T11:10:22.141909+00:00",
+        "run_id": "49050983794"
       }
     },
     "9535": {
@@ -491280,6 +491286,13 @@
           "reason": "Request failed for https://sdilej.cz/19985570/poslouchej-2019-cz-thriller-1920x1080p-.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:16:49.848724+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "19985570",
+          "reason": "Request failed for https://sdilej.cz/19985570/poslouchej-2019-cz-thriller-1920x1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:10:22.501380+00:00"
         }
       ],
       "last_plan": {
@@ -491289,7 +491302,7 @@
       },
       "source_repair_requested": {
         "source_id": "19985570",
-        "requested_at": "2026-12-12T11:16:49.848705+00:00"
+        "requested_at": "2026-12-13T05:10:22.501363+00:00"
       }
     },
     "14816": {
@@ -505211,5 +505224,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:10:17.437803+00:00"
+  "updated_at": "2026-12-13T05:10:22.501383+00:00"
 }
