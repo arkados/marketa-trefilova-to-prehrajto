@@ -500051,17 +500051,23 @@
       }
     },
     "7105": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33184273",
+          "reason": "Request failed for https://sdilej.cz/33184273/happy-feet-2-2011-animovany-komedie-rodinny-hudebni-bdrip.-1080p.-cz-sk-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:10:16.169212+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33184273",
         "display_name": "Happy Feet Two 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:10:08.907967+00:00"
       },
-      "claim": {
-        "worker_id": "848c22cd12cc4ab9a41da1575384f1fb-shard-0",
-        "claimed_at": "2026-12-13T03:10:12.730490+00:00",
-        "lease_expires_at": "2026-12-13T09:10:12.730490+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33184273",
+        "requested_at": "2026-12-13T03:10:16.169195+00:00"
       }
     },
     "35681": {
@@ -500366,5 +500372,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:10:12.730520+00:00"
+  "updated_at": "2026-12-13T03:10:16.169218+00:00"
 }
