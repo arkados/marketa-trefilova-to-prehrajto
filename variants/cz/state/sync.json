@@ -499168,15 +499168,32 @@
       }
     },
     "12362": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33793596",
+          "reason": "Request failed for https://sdilej.cz/33793596/rozpoutane-peklo-1997-1080p-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:04:32.821537+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33793596",
         "display_name": "Dante's Peak 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:04:27.648066+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33793596",
+        "requested_at": "2026-12-13T03:04:32.821511+00:00"
       }
     },
     "6033": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "20153155",
+        "display_name": "Miami Vice 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:04:32.379124+00:00"
+      }
     },
     "5844": {
       "attempts": []
@@ -499618,5 +499635,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:04:28.011345+00:00"
+  "updated_at": "2026-12-13T03:04:32.821544+00:00"
 }
