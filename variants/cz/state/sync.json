@@ -316413,13 +316413,6 @@
           "source_id": "6596497",
           "target_video_id": "31414622",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:11:28.286053+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "6596497",
-          "target_video_id": "31414622",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:20:46.437295+00:00"
         },
         {
@@ -316428,12 +316421,20 @@
           "target_video_id": "31414622",
           "permanent": false,
           "attempted_at": "2026-12-12T11:22:11.459416+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "6596497",
+          "target_video_id": "31414622",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T12:00:28.027441+00:00"
         }
       ],
       "last_plan": {
         "source_id": "6596497",
         "display_name": "Overnight Delivery SD CZ Dabing",
-        "planned_at": "2026-12-13T11:58:22.908963+00:00"
+        "planned_at": "2026-12-13T11:58:33.769703+00:00"
       },
       "previous_target_id": "31414622",
       "prepared": {
@@ -498328,7 +498329,7 @@
       "last_plan": {
         "source_id": "34723492",
         "display_name": "Malicious Mind Games 1080p CZ Dabing",
-        "planned_at": "2026-12-13T11:58:23.497831+00:00"
+        "planned_at": "2026-12-13T11:58:34.326733+00:00"
       },
       "source_repair_requested": {
         "source_id": "34723492",
@@ -506654,5 +506655,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T11:58:23.497846+00:00"
+  "updated_at": "2026-12-13T12:00:28.027460+00:00"
 }
