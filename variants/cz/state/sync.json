@@ -499488,17 +499488,23 @@
       }
     },
     "30928": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30130452",
+          "reason": "Request failed for https://sdilej.cz/30130452/ples-s-princeznou-a-winter-princess-2019-usa-romanticky-cz-dab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:06:30.458696+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30130452",
         "display_name": "Winter 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:06:21.415279+00:00"
       },
-      "claim": {
-        "worker_id": "e6a4332acbb344e1968f66670c04d938-shard-0",
-        "claimed_at": "2026-12-13T03:06:26.651984+00:00",
-        "lease_expires_at": "2026-12-13T09:06:26.651984+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "30130452",
+        "requested_at": "2026-12-13T03:06:30.458674+00:00"
       }
     },
     "12907": {
@@ -499890,5 +499896,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:06:26.971323+00:00"
+  "updated_at": "2026-12-13T03:06:30.458703+00:00"
 }
