@@ -498362,17 +498362,23 @@
       }
     },
     "24999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34706813",
+          "reason": "Request failed for https://sdilej.cz/34706813/nekale-umysly-2003-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:58:52.129254+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34706813",
         "display_name": "Wicked Minds 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:58:43.814484+00:00"
       },
-      "claim": {
-        "worker_id": "6e366ceadd96493495ef0611a98cf2cb-shard-0",
-        "claimed_at": "2026-12-13T02:58:47.837648+00:00",
-        "lease_expires_at": "2026-12-13T08:58:47.837648+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34706813",
+        "requested_at": "2026-12-13T02:58:52.129231+00:00"
       }
     },
     "16816": {
@@ -498938,5 +498944,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:58:48.253512+00:00"
+  "updated_at": "2026-12-13T02:58:52.129260+00:00"
 }
