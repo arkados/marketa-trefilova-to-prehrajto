@@ -494035,17 +494035,23 @@
       }
     },
     "35192": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35348405",
+          "reason": "Request failed for https://sdilej.cz/35348405/sara.1997.cz.pl.fhd.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:25:03.100250+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35348405",
         "display_name": "Sara 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:24:54.053562+00:00"
       },
-      "claim": {
-        "worker_id": "95e8aa0cfa5c497c90a8792ec8593bd8-shard-0",
-        "claimed_at": "2026-12-13T02:24:58.452307+00:00",
-        "lease_expires_at": "2026-12-13T08:24:58.452307+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "35348405",
+        "requested_at": "2026-12-13T02:25:03.100222+00:00"
       }
     },
     "17081": {
@@ -495283,5 +495289,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:24:58.778088+00:00"
+  "updated_at": "2026-12-13T02:25:03.100259+00:00"
 }
