@@ -499331,15 +499331,32 @@
       }
     },
     "10317": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "11783146",
+          "reason": "Request failed for https://sdilej.cz/11783146/sklenene-peklo.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:05:29.878179+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11783146",
         "display_name": "Crystal Inferno 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:05:24.870943+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "11783146",
+        "requested_at": "2026-12-13T03:05:29.878160+00:00"
       }
     },
     "16543": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33825665",
+        "display_name": "Família, Pero no Mucho 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:05:29.452997+00:00"
+      }
     },
     "28858": {
       "attempts": []
@@ -499754,5 +499771,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:05:25.242549+00:00"
+  "updated_at": "2026-12-13T03:05:29.878184+00:00"
 }
