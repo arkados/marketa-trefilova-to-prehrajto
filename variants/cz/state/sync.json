@@ -501194,17 +501194,23 @@
       }
     },
     "23331": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33687728",
+          "reason": "Request failed for https://sdilej.cz/33687728/hracky-1992-1080p-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:16:25.900506+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33687728",
         "display_name": "Toys 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:16:18.395132+00:00"
       },
-      "claim": {
-        "worker_id": "c3b62dbe343340e3a038912594f0e060-shard-0",
-        "claimed_at": "2026-12-13T03:16:22.393864+00:00",
-        "lease_expires_at": "2026-12-13T09:16:22.393864+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33687728",
+        "requested_at": "2026-12-13T03:16:25.900483+00:00"
       }
     },
     "13651": {
@@ -501335,5 +501341,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:16:22.393896+00:00"
+  "updated_at": "2026-12-13T03:16:25.900515+00:00"
 }
