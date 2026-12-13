@@ -501683,11 +501683,23 @@
       }
     },
     "32128": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714887",
+          "reason": "Request failed for https://sdilej.cz/34714887/tiger-woods-return-of-the-roar-2018-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:19:41.092114+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34714887",
         "display_name": "Tiger Woods: Return of the Roar 720p CZ Dabing",
         "planned_at": "2026-12-13T03:19:36.633308+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34714887",
+        "requested_at": "2026-12-13T03:19:41.092098+00:00"
       }
     },
     "31290": {
@@ -501699,6 +501711,12 @@
         "source_id": "34285190",
         "display_name": "Life With Bacteria 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:19:36.957582+00:00"
+      },
+      "claim": {
+        "worker_id": "43265c3fa99f449b9f2a96374eb99b21-shard-0",
+        "claimed_at": "2026-12-13T03:19:40.729847+00:00",
+        "lease_expires_at": "2026-12-13T09:19:40.729847+00:00",
+        "run_id": "49050983794"
       }
     },
     "32498": {
@@ -501742,5 +501760,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:19:36.957601+00:00"
+  "updated_at": "2026-12-13T03:19:41.092117+00:00"
 }
