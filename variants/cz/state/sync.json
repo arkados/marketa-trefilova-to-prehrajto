@@ -498868,15 +498868,32 @@
       }
     },
     "29099": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13798268",
+          "reason": "Request failed for https://sdilej.cz/13798268/zabij-nebo-zemri-odepsanec-decommissioned-2016-usa-akcni-cz-dab-hd.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:02:36.984503+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13798268",
         "display_name": "Decommissioned 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:02:31.666307+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13798268",
+        "requested_at": "2026-12-13T03:02:36.984476+00:00"
       }
     },
     "6771": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33672011",
+        "display_name": "Metruk Adam 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:02:36.580138+00:00"
+      }
     },
     "17066": {
       "attempts": []
@@ -499363,5 +499380,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:02:31.666323+00:00"
+  "updated_at": "2026-12-13T03:02:36.984511+00:00"
 }
