@@ -393391,13 +393391,6 @@
           "source_id": "12001078",
           "target_video_id": "31566869",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:30:42.102560+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "12001078",
-          "target_video_id": "31566869",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:39:10.934433+00:00"
         },
         {
@@ -393406,6 +393399,13 @@
           "target_video_id": "31566869",
           "permanent": false,
           "attempted_at": "2026-12-12T11:47:57.795126+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "12001078",
+          "target_video_id": "31566869",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:17:56.265496+00:00"
         }
       ],
       "last_plan": {
@@ -393419,12 +393419,6 @@
         "size_bytes": 1573304320,
         "prepared_at": "2026-11-30T07:40:45.738199+00:00",
         "relay_source_id": "12001078"
-      },
-      "claim": {
-        "worker_id": "a853a55605c94cbd8f6caee2c0d98daa-shard-0",
-        "claimed_at": "2026-12-13T14:17:51.417931+00:00",
-        "lease_expires_at": "2026-12-13T20:17:51.417931+00:00",
-        "run_id": "49099241424"
       }
     },
     "13121": {
@@ -500843,6 +500837,13 @@
           "reason": "Request failed for https://sdilej.cz/12375903/zavazna-stopa-1972-dvb-t-cz.avi (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:36:56.934745+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12375903",
+          "reason": "Request failed for https://sdilej.cz/12375903/zavazna-stopa-1972-dvb-t-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:17:58.329574+00:00"
         }
       ],
       "last_plan": {
@@ -500852,7 +500853,7 @@
       },
       "source_repair_requested": {
         "source_id": "12375903",
-        "requested_at": "2026-12-13T02:36:56.934718+00:00"
+        "requested_at": "2026-12-13T14:17:58.329552+00:00"
       }
     },
     "9149": {
@@ -507751,5 +507752,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:17:52.518484+00:00"
+  "updated_at": "2026-12-13T14:17:58.329582+00:00"
 }
