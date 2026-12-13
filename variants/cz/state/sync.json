@@ -500520,10 +500520,38 @@
       }
     },
     "23809": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32925577",
+          "reason": "Request failed for https://sdilej.cz/32925577/kral-dzungle-1997-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:12:34.010169+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "32925577",
+        "display_name": "George of the Jungle 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:12:32.530196+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32925577",
+        "requested_at": "2026-12-13T03:12:34.010153+00:00"
+      }
     },
     "34040": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34716952",
+        "display_name": "Shark Hunter SD CZ Dabing",
+        "planned_at": "2026-12-13T03:12:32.937263+00:00"
+      },
+      "claim": {
+        "worker_id": "7dad9f54caea42999725a96e86b5ffe5-shard-0",
+        "claimed_at": "2026-12-13T03:12:33.678436+00:00",
+        "lease_expires_at": "2026-12-13T09:12:33.678436+00:00",
+        "run_id": "49050983794"
+      }
     },
     "7474": {
       "attempts": []
@@ -500752,5 +500780,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:12:28.153312+00:00"
+  "updated_at": "2026-12-13T03:12:34.010172+00:00"
 }
