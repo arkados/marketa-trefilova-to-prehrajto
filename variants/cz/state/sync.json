@@ -485912,6 +485912,12 @@
       "source_repair_requested": {
         "source_id": "24615752",
         "requested_at": "2026-12-12T10:24:45.225912+00:00"
+      },
+      "claim": {
+        "worker_id": "c6dd93441bd7412ebc368a6acd11f121-shard-0",
+        "claimed_at": "2026-12-13T04:43:20.694821+00:00",
+        "lease_expires_at": "2026-12-13T10:43:20.694821+00:00",
+        "run_id": "49050983794"
       }
     },
     "12702": {
@@ -485922,6 +485928,13 @@
           "reason": "Request failed for https://sdilej.cz/34756315/divka-svetovych-parametru-1980-cz.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:25:06.945733+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34756315",
+          "reason": "Request failed for https://sdilej.cz/34756315/divka-svetovych-parametru-1980-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:43:21.041820+00:00"
         }
       ],
       "last_plan": {
@@ -485931,7 +485944,7 @@
       },
       "source_repair_requested": {
         "source_id": "34756315",
-        "requested_at": "2026-12-12T10:25:06.945714+00:00"
+        "requested_at": "2026-12-13T04:43:21.041802+00:00"
       }
     },
     "24050": {
@@ -503825,5 +503838,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:43:15.929294+00:00"
+  "updated_at": "2026-12-13T04:43:21.041823+00:00"
 }
