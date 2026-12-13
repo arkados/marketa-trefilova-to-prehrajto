@@ -487805,6 +487805,12 @@
       "source_repair_requested": {
         "source_id": "28002783",
         "requested_at": "2026-12-12T10:42:29.035614+00:00"
+      },
+      "claim": {
+        "worker_id": "863dfcdb52704dfbba9ef3cacd874ffa-shard-0",
+        "claimed_at": "2026-12-13T04:52:57.047462+00:00",
+        "lease_expires_at": "2026-12-13T10:52:57.047462+00:00",
+        "run_id": "49050983794"
       }
     },
     "25865": {
@@ -487815,6 +487821,13 @@
           "reason": "Request failed for https://sdilej.cz/25071589/pohadka-cz-kralovstvi-potoku.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:42:45.293903+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25071589",
+          "reason": "Request failed for https://sdilej.cz/25071589/pohadka-cz-kralovstvi-potoku.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:52:57.414725+00:00"
         }
       ],
       "last_plan": {
@@ -487824,7 +487837,7 @@
       },
       "source_repair_requested": {
         "source_id": "25071589",
-        "requested_at": "2026-12-12T10:42:45.293889+00:00"
+        "requested_at": "2026-12-13T04:52:57.414705+00:00"
       }
     },
     "27673": {
@@ -504315,5 +504328,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:52:51.637507+00:00"
+  "updated_at": "2026-12-13T04:52:57.414730+00:00"
 }
