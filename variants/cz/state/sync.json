@@ -500560,10 +500560,38 @@
       }
     },
     "7474": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33199774",
+          "reason": "Request failed for https://sdilej.cz/33199774/lod-duchu-2002-fhd-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:12:44.661461+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "33199774",
+        "display_name": "Ghost Ship 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:12:43.160514+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33199774",
+        "requested_at": "2026-12-13T03:12:44.661445+00:00"
+      }
     },
     "26717": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32394741",
+        "display_name": "Silent Venom SD CZ Dabing",
+        "planned_at": "2026-12-13T03:12:43.573831+00:00"
+      },
+      "claim": {
+        "worker_id": "b21af713ea6e4066b3ccea56440e5885-shard-0",
+        "claimed_at": "2026-12-13T03:12:44.297290+00:00",
+        "lease_expires_at": "2026-12-13T09:12:44.297290+00:00",
+        "run_id": "49050983794"
+      }
     },
     "7679": {
       "attempts": []
@@ -500786,5 +500814,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:12:37.470710+00:00"
+  "updated_at": "2026-12-13T03:12:44.661464+00:00"
 }
