@@ -407787,7 +407787,7 @@
       "last_plan": {
         "source_id": "23858468",
         "display_name": "Mothers and Daughters 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:51:55.353974+00:00"
+        "planned_at": "2026-12-13T14:21:45.774670+00:00"
       },
       "previous_target_id": "31579697",
       "prepared": {
@@ -407795,6 +407795,12 @@
         "size_bytes": 2420444026,
         "prepared_at": "2026-11-30T19:51:56.333108+00:00",
         "relay_source_id": "23858468"
+      },
+      "claim": {
+        "worker_id": "20f8f84d33ff491da3533ce88f137d82-shard-0",
+        "claimed_at": "2026-12-13T14:21:48.164064+00:00",
+        "lease_expires_at": "2026-12-13T20:21:48.164064+00:00",
+        "run_id": "49099241424"
       }
     },
     "18313": {
@@ -501194,16 +501200,23 @@
           "reason": "Request failed for https://sdilej.cz/27578486/tajemstvi-vanocniho-jmeli-the-mistletoe-secret-2019-hd-5.1-cz-dabing.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:38:43.222465+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27578486",
+          "reason": "Request failed for https://sdilej.cz/27578486/tajemstvi-vanocniho-jmeli-the-mistletoe-secret-2019-hd-5.1-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:21:48.759458+00:00"
         }
       ],
       "last_plan": {
         "source_id": "27578486",
         "display_name": "The Mistletoe Secret 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:21:38.099304+00:00"
+        "planned_at": "2026-12-13T14:21:46.302758+00:00"
       },
       "source_repair_requested": {
         "source_id": "27578486",
-        "requested_at": "2026-12-13T02:38:43.222436+00:00"
+        "requested_at": "2026-12-13T14:21:48.759443+00:00"
       }
     },
     "30194": {
@@ -501219,7 +501232,7 @@
       "last_plan": {
         "source_id": "32285382",
         "display_name": "Tough Luck SD CZ Dabing",
-        "planned_at": "2026-12-13T02:38:48.184326+00:00"
+        "planned_at": "2026-12-13T14:21:46.965102+00:00"
       },
       "source_repair_requested": {
         "source_id": "32285382",
@@ -507842,5 +507855,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:21:41.607687+00:00"
+  "updated_at": "2026-12-13T14:21:48.759464+00:00"
 }
