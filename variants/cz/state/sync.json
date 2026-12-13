@@ -486982,6 +486982,13 @@
           "reason": "Request failed for https://sdilej.cz/26747553/absence-blizkosti-2017-.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:34:07.085321+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26747553",
+          "reason": "Request failed for https://sdilej.cz/26747553/absence-blizkosti-2017-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:48:34.639488+00:00"
         }
       ],
       "last_plan": {
@@ -486991,7 +486998,7 @@
       },
       "source_repair_requested": {
         "source_id": "26747553",
-        "requested_at": "2026-12-12T10:34:07.085301+00:00"
+        "requested_at": "2026-12-13T04:48:34.639469+00:00"
       }
     },
     "36737": {
@@ -487012,6 +487019,12 @@
       "source_repair_requested": {
         "source_id": "34720891",
         "requested_at": "2026-12-12T10:34:13.890055+00:00"
+      },
+      "claim": {
+        "worker_id": "52e96ed420a74913807567b0d39616b4-shard-0",
+        "claimed_at": "2026-12-13T04:48:34.275637+00:00",
+        "lease_expires_at": "2026-12-13T10:48:34.275637+00:00",
+        "run_id": "49050983794"
       }
     },
     "12817": {
@@ -504105,5 +504118,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:48:29.014961+00:00"
+  "updated_at": "2026-12-13T04:48:34.639493+00:00"
 }
