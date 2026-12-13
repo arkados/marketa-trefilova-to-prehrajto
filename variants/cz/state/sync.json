@@ -496836,11 +496836,23 @@
       }
     },
     "10112": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34671163",
+          "reason": "Request failed for https://sdilej.cz/34671163/skvara-a-kvery-2023-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:48:10.190507+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671163",
         "display_name": "Big Nunu's Little Heist 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:48:04.693580+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34671163",
+        "requested_at": "2026-12-13T02:48:10.190488+00:00"
       }
     },
     "32040": {
@@ -496849,6 +496861,12 @@
         "source_id": "34714670",
         "display_name": "Vražedný týden 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:48:05.509223+00:00"
+      },
+      "claim": {
+        "worker_id": "3acbc808568c4d6ca2aeeb360e82a05d-shard-0",
+        "claimed_at": "2026-12-13T02:48:09.298170+00:00",
+        "lease_expires_at": "2026-12-13T08:48:09.298170+00:00",
+        "run_id": "49050983794"
       }
     },
     "14820": {
@@ -497645,5 +497663,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:48:05.509242+00:00"
+  "updated_at": "2026-12-13T02:48:10.190510+00:00"
 }
