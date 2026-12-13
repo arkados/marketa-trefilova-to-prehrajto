@@ -501792,15 +501792,38 @@
       }
     },
     "36910": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35067552",
+          "reason": "Request failed for https://sdilej.cz/35067552/rapotinska-tragedie.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:20:19.077435+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35067552",
         "display_name": "Rapotínská tragedie SD CZ Dabing",
-        "planned_at": "2026-12-13T03:20:08.526889+00:00"
+        "planned_at": "2026-12-13T03:20:17.137150+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35067552",
+        "requested_at": "2026-12-13T03:20:19.077415+00:00"
       }
     },
     "37368": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34591217",
+        "display_name": "Někdo schází u stolu 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:20:17.579013+00:00"
+      },
+      "claim": {
+        "worker_id": "31d0ff67a9d447a9979d91d323edc57f-shard-0",
+        "claimed_at": "2026-12-13T03:20:18.357797+00:00",
+        "lease_expires_at": "2026-12-13T09:20:18.357797+00:00",
+        "run_id": "49050983794"
+      }
     },
     "31332": {
       "attempts": []
@@ -501828,5 +501851,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:20:11.739986+00:00"
+  "updated_at": "2026-12-13T03:20:19.077440+00:00"
 }
