@@ -479545,6 +479545,13 @@
           "reason": "Request failed for https://sdilej.cz/31432079/5-krasny-cas.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:33:16.292065+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31432079",
+          "reason": "Request failed for https://sdilej.cz/31432079/5-krasny-cas.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:12:45.226546+00:00"
         }
       ],
       "last_plan": {
@@ -479554,13 +479561,7 @@
       },
       "source_repair_requested": {
         "source_id": "31432079",
-        "requested_at": "2026-12-12T09:33:16.292049+00:00"
-      },
-      "claim": {
-        "worker_id": "2b06ade861754d9381c0ad4aca78efb8-shard-0",
-        "claimed_at": "2026-12-13T04:12:41.706587+00:00",
-        "lease_expires_at": "2026-12-13T10:12:41.706587+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:12:45.226523+00:00"
       }
     },
     "13177": {
@@ -502186,5 +502187,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:12:41.706620+00:00"
+  "updated_at": "2026-12-13T04:12:45.226564+00:00"
 }
