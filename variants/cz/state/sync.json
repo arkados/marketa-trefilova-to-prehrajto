@@ -373900,13 +373900,6 @@
           "source_id": "34972127",
           "reason": "Source detail has no authenticated download link; source_id=34972127",
           "permanent": false,
-          "attempted_at": "2026-12-09T11:10:34.605340+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34972127",
-          "reason": "Source detail has no authenticated download link; source_id=34972127",
-          "permanent": false,
           "attempted_at": "2026-12-10T11:11:03.455024+00:00"
         },
         {
@@ -373915,6 +373908,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34972127",
           "permanent": false,
           "attempted_at": "2026-12-11T11:11:09.654000+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34972127",
+          "reason": "Request failed for https://sdilej.cz/34972127/tvrda-hra-3-juniorska-liga-2008-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:05:44.708215+00:00"
         }
       ],
       "last_plan": {
@@ -373924,13 +373924,7 @@
       },
       "source_repair_requested": {
         "source_id": "34972127",
-        "requested_at": "2026-12-11T11:11:09.653981+00:00"
-      },
-      "claim": {
-        "worker_id": "b9517369793444bd8765f91300632613-shard-0",
-        "claimed_at": "2026-12-13T04:05:40.139696+00:00",
-        "lease_expires_at": "2026-12-13T10:05:40.139696+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:05:44.708191+00:00"
       }
     },
     "15185": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:05:41.177457+00:00"
+  "updated_at": "2026-12-13T04:05:44.708222+00:00"
 }
