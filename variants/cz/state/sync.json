@@ -288637,13 +288637,6 @@
           "source_id": "33817808",
           "reason": "Source detail has no authenticated download link; source_id=33817808",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:14:08.598408+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33817808",
-          "reason": "Source detail has no authenticated download link; source_id=33817808",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:32:02.436136+00:00"
         },
         {
@@ -288652,6 +288645,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33817808",
           "permanent": false,
           "attempted_at": "2026-12-11T00:34:24.828951+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33817808",
+          "reason": "Request failed for https://sdilej.cz/33817808/to-byl-zitra-flam-1-2010-hevc-h265-ntp-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:54:03.475383+00:00"
         }
       ],
       "last_plan": {
@@ -288661,13 +288661,7 @@
       },
       "source_repair_requested": {
         "source_id": "33817808",
-        "requested_at": "2026-12-11T00:34:24.828914+00:00"
-      },
-      "claim": {
-        "worker_id": "dfdccc4a55e540898db503e0c4bb2092-shard-0",
-        "claimed_at": "2026-12-13T03:53:59.436535+00:00",
-        "lease_expires_at": "2026-12-13T09:53:59.436535+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:54:03.475367+00:00"
       }
     },
     "17345": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:53:59.842499+00:00"
+  "updated_at": "2026-12-13T03:54:03.475389+00:00"
 }
