@@ -499528,11 +499528,23 @@
       }
     },
     "12559": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34977006",
+          "reason": "Request failed for https://sdilej.cz/34977006/utok-z-hlubin-1999-uhdrdv-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:06:50.515916+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34977006",
         "display_name": "Deep Blue Sea 4K CZ Dabing",
         "planned_at": "2026-12-13T03:06:44.596567+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34977006",
+        "requested_at": "2026-12-13T03:06:50.515896+00:00"
       }
     },
     "6184": {
@@ -499541,6 +499553,12 @@
         "source_id": "34059236",
         "display_name": "Night at the Museum: Battle of the Smithsonian 4K CZ Dabing",
         "planned_at": "2026-12-13T03:06:44.920746+00:00"
+      },
+      "claim": {
+        "worker_id": "2b7b92856c3c46ccbd3066eeda09c4ae-shard-0",
+        "claimed_at": "2026-12-13T03:06:50.134489+00:00",
+        "lease_expires_at": "2026-12-13T09:06:50.134489+00:00",
+        "run_id": "49050983794"
       }
     },
     "6390": {
@@ -499923,5 +499941,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:06:44.920767+00:00"
+  "updated_at": "2026-12-13T03:06:50.515920+00:00"
 }
