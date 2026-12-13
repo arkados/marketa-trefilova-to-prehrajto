@@ -499831,17 +499831,23 @@
       }
     },
     "7495": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33424386",
+          "reason": "Request failed for https://sdilej.cz/33424386/liga-spravedlnosti-krize-na-nekonecnu-zemi-druha-cast-2024-animovany-akcni-dobrodruzny-czdab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:08:52.751092+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33424386",
         "display_name": "Justice League: Crisis on Infinite Earths Part Two 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:08:43.469039+00:00"
       },
-      "claim": {
-        "worker_id": "a9ee759fc9c24ac59b6dff2d24ecef9b-shard-0",
-        "claimed_at": "2026-12-13T03:08:48.630508+00:00",
-        "lease_expires_at": "2026-12-13T09:08:48.630508+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33424386",
+        "requested_at": "2026-12-13T03:08:52.751072+00:00"
       }
     },
     "11873": {
@@ -500196,5 +500202,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:08:49.032714+00:00"
+  "updated_at": "2026-12-13T03:08:52.751097+00:00"
 }
