@@ -121240,6 +121240,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-10T14:05:43.545596+00:00",
         "relay_source_id": "32711232"
+      },
+      "claim": {
+        "worker_id": "373f9da2fb944aa2a51444df37d3bbfc-shard-0",
+        "claimed_at": "2026-12-13T02:22:09.191684+00:00",
+        "lease_expires_at": "2026-12-13T08:22:09.191684+00:00",
+        "run_id": "49050983794"
       }
     },
     "12717": {
@@ -149466,7 +149472,7 @@
       "last_plan": {
         "source_id": "29321867",
         "display_name": "Murder in La Rochefoucauld SD CZ Dabing",
-        "planned_at": "2026-12-12T20:56:40.954596+00:00"
+        "planned_at": "2026-12-13T02:22:09.639953+00:00"
       },
       "previous_target_id": "30987570",
       "prepared": {
@@ -149474,6 +149480,12 @@
         "size_bytes": 890400000,
         "prepared_at": "2026-11-11T05:14:37.324017+00:00",
         "relay_source_id": "29321867"
+      },
+      "claim": {
+        "worker_id": "7f3f02c921d749d3803496e6f1882f08-shard-0",
+        "claimed_at": "2026-12-13T02:22:11.317985+00:00",
+        "lease_expires_at": "2026-12-13T08:22:11.317985+00:00",
+        "run_id": "49050983794"
       }
     },
     "12757": {
@@ -493935,15 +493947,32 @@
       }
     },
     "15710": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30977091",
+          "reason": "Request failed for https://sdilej.cz/30977091/bolestiva-zrada-thriller.us.2022.tvrip.cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:22:11.664829+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30977091",
         "display_name": "Betrayed by My Bridesmaid SD CZ Dabing",
-        "planned_at": "2026-12-13T02:22:03.973671+00:00"
+        "planned_at": "2026-12-13T02:22:09.980287+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30977091",
+        "requested_at": "2026-12-13T02:22:11.664813+00:00"
       }
     },
     "26746": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "28743694",
+        "display_name": "Bitter/Sweet SD CZ Dabing",
+        "planned_at": "2026-12-13T02:22:10.370523+00:00"
+      }
     },
     "34191": {
       "attempts": []
@@ -495192,5 +495221,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:22:03.973692+00:00"
+  "updated_at": "2026-12-13T02:22:11.664833+00:00"
 }
