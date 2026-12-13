@@ -146985,6 +146985,12 @@
         "size_bytes": 586700000,
         "prepared_at": "2026-11-11T03:55:20.932250+00:00",
         "relay_source_id": "34715394"
+      },
+      "claim": {
+        "worker_id": "2f8abd3813484728b9c8a92bf5ac0eba-shard-0",
+        "claimed_at": "2026-12-13T02:18:18.154012+00:00",
+        "lease_expires_at": "2026-12-13T08:18:18.154012+00:00",
+        "run_id": "49050983794"
       }
     },
     "23538": {
@@ -493755,11 +493761,23 @@
       }
     },
     "16307": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31417618",
+          "reason": "Request failed for https://sdilej.cz/31417618/divka-za-zamcenymi-dvermi-krimi.drama.us.2024.tvrip.cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:18:19.142627+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31417618",
         "display_name": "The Girl Locked Upstairs: The Tanya Kach Story SD CZ Dabing",
         "planned_at": "2026-12-13T02:18:07.312676+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31417618",
+        "requested_at": "2026-12-13T02:18:19.142607+00:00"
       }
     },
     "24589": {
@@ -495044,5 +495062,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:18:07.659401+00:00"
+  "updated_at": "2026-12-13T02:18:19.142632+00:00"
 }
