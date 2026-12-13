@@ -295373,13 +295373,6 @@
           "source_id": "32380954",
           "reason": "Source detail has no authenticated download link; source_id=32380954",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:21:14.604414+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32380954",
-          "reason": "Source detail has no authenticated download link; source_id=32380954",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:37:43.451307+00:00"
         },
         {
@@ -295388,6 +295381,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32380954",
           "permanent": false,
           "attempted_at": "2026-12-11T00:38:49.793933+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32380954",
+          "reason": "Request failed for https://sdilej.cz/32380954/vyprahla.prerie-2008-western-czdab-m.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:56:16.593976+00:00"
         }
       ],
       "last_plan": {
@@ -295397,13 +295397,7 @@
       },
       "source_repair_requested": {
         "source_id": "32380954",
-        "requested_at": "2026-12-11T00:38:49.793915+00:00"
-      },
-      "claim": {
-        "worker_id": "fd05823f7f1b4f89a43bae969d756a0e-shard-0",
-        "claimed_at": "2026-12-13T03:56:12.553229+00:00",
-        "lease_expires_at": "2026-12-13T09:56:12.553229+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:56:16.593951+00:00"
       }
     },
     "33227": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:56:12.886896+00:00"
+  "updated_at": "2026-12-13T03:56:16.593982+00:00"
 }
