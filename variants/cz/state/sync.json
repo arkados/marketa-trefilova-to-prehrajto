@@ -494701,15 +494701,32 @@
       }
     },
     "16188": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694605",
+          "reason": "Request failed for https://sdilej.cz/34694605/z-luxusu-do-lochu-2024-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:35:03.528688+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694605",
         "display_name": "Neuilly-Poissy 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:34:56.453114+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34694605",
+        "requested_at": "2026-12-13T02:35:03.528664+00:00"
       }
     },
     "30395": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34713493",
+        "display_name": "The Soccer Nanny 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:35:03.151834+00:00"
+      }
     },
     "14964": {
       "attempts": []
@@ -495844,5 +495861,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:34:56.823970+00:00"
+  "updated_at": "2026-12-13T02:35:03.528694+00:00"
 }
