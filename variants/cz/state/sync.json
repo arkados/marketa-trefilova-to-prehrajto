@@ -500620,17 +500620,23 @@
       }
     },
     "7633": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33840428",
+          "reason": "Request failed for https://sdilej.cz/33840428/muzi-v-cernem-4-globalni-hrozba-2019-uhdr-dv-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:12:59.656215+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33840428",
         "display_name": "Men in Black: International 4K CZ Dabing",
         "planned_at": "2026-12-13T03:12:54.816969+00:00"
       },
-      "claim": {
-        "worker_id": "b608d6c10fb7444d978089bef12d513c-shard-0",
-        "claimed_at": "2026-12-13T03:12:55.567793+00:00",
-        "lease_expires_at": "2026-12-13T09:12:55.567793+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33840428",
+        "requested_at": "2026-12-13T03:12:59.656196+00:00"
       }
     },
     "7761": {
@@ -500848,5 +500854,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:12:56.298498+00:00"
+  "updated_at": "2026-12-13T03:12:59.656220+00:00"
 }
