@@ -188336,12 +188336,24 @@
       }
     },
     "31468": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34904207",
+          "reason": "Request failed for https://sdilej.cz/34904207/butas-2024-cz-titulky.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:12:20.789860+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34904207",
         "display_name": "Butas (2024) CZ titulky.mp4",
-        "planned_at": "2026-12-13T14:12:06.414771+00:00",
+        "planned_at": "2026-12-13T14:12:18.617257+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34904207",
+        "requested_at": "2026-12-13T14:12:20.789841+00:00"
       }
     },
     "30836": {
@@ -188349,7 +188361,7 @@
       "last_plan": {
         "source_id": "34773535",
         "display_name": "The Legend of 5 Mile Cave (2019).mp4",
-        "planned_at": "2026-12-13T14:12:06.742870+00:00",
+        "planned_at": "2026-12-13T14:12:18.988624+00:00",
         "preserve_source_name": true
       }
     },
@@ -188361,5 +188373,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:12:06.742887+00:00"
+  "updated_at": "2026-12-13T14:12:20.789867+00:00"
 }
