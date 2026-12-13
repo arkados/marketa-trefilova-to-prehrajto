@@ -485666,6 +485666,12 @@
       "source_repair_requested": {
         "source_id": "34880650",
         "requested_at": "2026-12-12T10:22:36.608694+00:00"
+      },
+      "claim": {
+        "worker_id": "e2f6159930dd41e08e2eeabb6150b464-shard-0",
+        "claimed_at": "2026-12-13T04:42:12.602912+00:00",
+        "lease_expires_at": "2026-12-13T10:42:12.602912+00:00",
+        "run_id": "49050983794"
       }
     },
     "31889": {
@@ -485676,6 +485682,13 @@
           "reason": "Request failed for https://sdilej.cz/34714464/rubikova-kostka-1985-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:22:56.167309+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714464",
+          "reason": "Request failed for https://sdilej.cz/34714464/rubikova-kostka-1985-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:42:12.966259+00:00"
         }
       ],
       "last_plan": {
@@ -485685,7 +485698,7 @@
       },
       "source_repair_requested": {
         "source_id": "34714464",
-        "requested_at": "2026-12-12T10:22:56.167293+00:00"
+        "requested_at": "2026-12-13T04:42:12.966240+00:00"
       }
     },
     "31572": {
@@ -503762,5 +503775,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:42:07.486392+00:00"
+  "updated_at": "2026-12-13T04:42:12.966263+00:00"
 }
