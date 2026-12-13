@@ -100040,13 +100040,6 @@
           "source_id": "30162743",
           "reason": "Source detail has no authenticated download link; source_id=30162743",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:11:28.793526+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30162743",
-          "reason": "Source detail has no authenticated download link; source_id=30162743",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:21:35.582961+00:00"
         },
         {
@@ -100055,6 +100048,13 @@
           "reason": "Source detail has no authenticated download link; source_id=30162743",
           "permanent": false,
           "attempted_at": "2026-12-11T00:00:04.887022+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30162743",
+          "reason": "Request failed for https://sdilej.cz/30162743/snehova-sestricka-cz-dabing-2024-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:37:09.038261+00:00"
         }
       ],
       "last_plan": {
@@ -100064,7 +100064,7 @@
       },
       "source_repair_requested": {
         "source_id": "30162743",
-        "requested_at": "2026-12-11T00:00:04.887004+00:00"
+        "requested_at": "2026-12-13T03:37:09.038239+00:00"
       }
     },
     "21073": {
@@ -100536,6 +100536,12 @@
       "source_repair_requested": {
         "source_id": "31441620",
         "requested_at": "2026-12-11T00:00:28.222317+00:00"
+      },
+      "claim": {
+        "worker_id": "cd9fcb28571a4a5bb23677dbae2fac2d-shard-0",
+        "claimed_at": "2026-12-13T03:37:08.668204+00:00",
+        "lease_expires_at": "2026-12-13T09:37:08.668204+00:00",
+        "run_id": "49050983794"
       }
     },
     "2655": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:37:04.913004+00:00"
+  "updated_at": "2026-12-13T03:37:09.038266+00:00"
 }
