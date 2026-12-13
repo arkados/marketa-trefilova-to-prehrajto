@@ -498462,17 +498462,23 @@
       }
     },
     "31502": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32598219",
+          "reason": "Request failed for https://sdilej.cz/32598219/mango-2025-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:00:05.313479+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32598219",
         "display_name": "Mango 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:59:56.361012+00:00"
       },
-      "claim": {
-        "worker_id": "40820977af7744aea1e81958a288a1f7-shard-0",
-        "claimed_at": "2026-12-13T03:00:00.797774+00:00",
-        "lease_expires_at": "2026-12-13T09:00:00.797774+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "32598219",
+        "requested_at": "2026-12-13T03:00:05.313460+00:00"
       }
     },
     "25594": {
@@ -499040,5 +499046,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:00:01.179703+00:00"
+  "updated_at": "2026-12-13T03:00:05.313485+00:00"
 }
