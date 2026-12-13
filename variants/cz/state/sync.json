@@ -498005,15 +498005,32 @@
       }
     },
     "29341": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29729575",
+          "reason": "Request failed for https://sdilej.cz/29729575/ctverec-mizeni-cely-film-cz-krimi-hd-1982.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:56:16.294312+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29729575",
         "display_name": "Čtverec mizení 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:56:11.127472+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29729575",
+        "requested_at": "2026-12-13T02:56:16.294287+00:00"
       }
     },
     "10151": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30864248",
+        "display_name": "You Shall Not Sleep Tonight 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:56:15.860014+00:00"
+      }
     },
     "16170": {
       "attempts": []
@@ -498632,5 +498649,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:56:11.557452+00:00"
+  "updated_at": "2026-12-13T02:56:16.294321+00:00"
 }
