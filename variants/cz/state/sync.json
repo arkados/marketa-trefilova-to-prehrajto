@@ -194289,7 +194289,7 @@
       "last_plan": {
         "source_id": "34737394",
         "display_name": "High Tension (Haute tension) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:24:07.844572+00:00"
+        "planned_at": "2026-12-13T14:24:21.543212+00:00"
       },
       "previous_target_id": "31182365",
       "prepared": {
@@ -411070,13 +411070,6 @@
           "source_id": "16543907",
           "target_video_id": "31584382",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:34:54.424911+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "16543907",
-          "target_video_id": "31584382",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:42:42.794113+00:00"
         },
         {
@@ -411085,6 +411078,13 @@
           "target_video_id": "31584382",
           "permanent": false,
           "attempted_at": "2026-12-12T11:54:27.928302+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "16543907",
+          "target_video_id": "31584382",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:24:20.428161+00:00"
         }
       ],
       "last_plan": {
@@ -411098,12 +411098,6 @@
         "size_bytes": 943290368,
         "prepared_at": "2026-12-01T00:17:35.998379+00:00",
         "relay_source_id": "16543907"
-      },
-      "claim": {
-        "worker_id": "e4cd01665efd4a7298c76d390dd9e5e8-shard-0",
-        "claimed_at": "2026-12-13T14:24:06.464496+00:00",
-        "lease_expires_at": "2026-12-13T20:24:06.464496+00:00",
-        "run_id": "49099241424"
       }
     },
     "36805": {
@@ -501403,6 +501397,13 @@
           "reason": "Request failed for https://sdilej.cz/34687087/laska-s-vuni-vanoc-2022-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:39:40.882650+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34687087",
+          "reason": "Request failed for https://sdilej.cz/34687087/laska-s-vuni-vanoc-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:24:22.020778+00:00"
         }
       ],
       "last_plan": {
@@ -501412,7 +501413,7 @@
       },
       "source_repair_requested": {
         "source_id": "34687087",
-        "requested_at": "2026-12-13T02:39:40.882637+00:00"
+        "requested_at": "2026-12-13T14:24:22.020760+00:00"
       }
     },
     "17023": {
@@ -507891,5 +507892,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:24:15.472093+00:00"
+  "updated_at": "2026-12-13T14:24:22.020784+00:00"
 }
