@@ -497802,15 +497802,32 @@
       }
     },
     "7868": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34667541",
+          "reason": "Request failed for https://sdilej.cz/34667541/gabby-petito-a-jeji-pribeh-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:55:05.493102+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34667541",
         "display_name": "The Gabby Petito Story 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:54:59.024497+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34667541",
+        "requested_at": "2026-12-13T02:55:05.493077+00:00"
       }
     },
     "9789": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "14114297",
+        "display_name": "My Nightmare Landlord 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:55:05.055392+00:00"
+      }
     },
     "15027": {
       "attempts": []
@@ -498462,5 +498479,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:54:59.463111+00:00"
+  "updated_at": "2026-12-13T02:55:05.493110+00:00"
 }
