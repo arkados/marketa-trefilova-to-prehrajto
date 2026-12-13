@@ -496413,10 +496413,32 @@
       }
     },
     "32732": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34787277",
+          "reason": "Request failed for https://sdilej.cz/34787277/chod-a-neluc-sa-1979-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:45:06.113084+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "34787277",
+        "display_name": "Choď a nelúč sa SD CZ Dabing",
+        "planned_at": "2026-12-13T02:45:04.401917+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34787277",
+        "requested_at": "2026-12-13T02:45:06.113066+00:00"
+      }
     },
     "14677": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30160161",
+        "display_name": "Kost v krku 720p CZ Dabing",
+        "planned_at": "2026-12-13T02:45:04.751889+00:00"
+      }
     },
     "17192": {
       "attempts": []
@@ -497284,5 +497306,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:44:58.341105+00:00"
+  "updated_at": "2026-12-13T02:45:06.113087+00:00"
 }
