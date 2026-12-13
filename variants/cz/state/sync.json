@@ -495161,15 +495161,32 @@
       }
     },
     "31161": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30542002",
+          "reason": "Request failed for https://sdilej.cz/30542002/mejdan.jak.se.patri.-later-days-.web-dl.cz.2021.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:37:33.852549+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30542002",
         "display_name": "Later Days 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:37:27.091442+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30542002",
+        "requested_at": "2026-12-13T02:37:33.852528+00:00"
       }
     },
     "7961": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35009422",
+        "display_name": "The Mongolian Connection 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:37:33.482941+00:00"
+      }
     },
     "18904": {
       "attempts": []
@@ -496235,5 +496252,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:37:27.537077+00:00"
+  "updated_at": "2026-12-13T02:37:33.852570+00:00"
 }
