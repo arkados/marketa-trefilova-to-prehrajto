@@ -501020,10 +501020,38 @@
       }
     },
     "12220": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34253406",
+        "display_name": "Congo 4K CZ Dabing",
+        "planned_at": "2026-12-13T03:14:55.705349+00:00"
+      },
+      "claim": {
+        "worker_id": "1522185763ea444388315ea59ef7688d-shard-0",
+        "claimed_at": "2026-12-13T03:14:56.773838+00:00",
+        "lease_expires_at": "2026-12-13T09:14:56.773838+00:00",
+        "run_id": "49050983794"
+      }
     },
     "8359": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35257676",
+          "reason": "Request failed for https://sdilej.cz/35257676/2013-konzultant-thriller-drama-krimi-54-.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:14:57.213662+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "35257676",
+        "display_name": "The Counselor 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:14:56.039390+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35257676",
+        "requested_at": "2026-12-13T03:14:57.213644+00:00"
+      }
     },
     "26161": {
       "attempts": []
@@ -501177,5 +501205,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:14:49.661265+00:00"
+  "updated_at": "2026-12-13T03:14:57.213666+00:00"
 }
