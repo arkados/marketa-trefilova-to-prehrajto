@@ -32556,7 +32556,7 @@
       "last_plan": {
         "source_id": "28442451",
         "display_name": "Synecdoche, New York SD CZ Dabing",
-        "planned_at": "2026-12-12T20:22:13.451346+00:00"
+        "planned_at": "2026-12-13T02:16:05.697325+00:00"
       },
       "previous_target_id": "30721408",
       "prepared": {
@@ -32564,6 +32564,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-02T07:58:12.679475+00:00",
         "relay_source_id": "28442451"
+      },
+      "claim": {
+        "worker_id": "51c1da9fd94443b387a1891ee17da32c-shard-0",
+        "claimed_at": "2026-12-13T02:16:07.350041+00:00",
+        "lease_expires_at": "2026-12-13T08:16:07.350041+00:00",
+        "run_id": "49050983794"
       }
     },
     "22988": {
@@ -493658,15 +493664,32 @@
       }
     },
     "15626": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27524579",
+          "reason": "Request failed for https://sdilej.cz/27524579/the.art.of.christmas.webrip.cz.2022.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:16:07.737891+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27524579",
         "display_name": "The Art of Christmas 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:15:55.543273+00:00"
+        "planned_at": "2026-12-13T02:16:06.066873+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27524579",
+        "requested_at": "2026-12-13T02:16:07.737869+00:00"
       }
     },
     "15939": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34771629",
+        "display_name": "The Adventures of Jurassic Pet: Return to the Wild 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:16:06.414004+00:00"
+      }
     },
     "37365": {
       "attempts": []
@@ -494960,5 +494983,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:16:00.375128+00:00"
+  "updated_at": "2026-12-13T02:16:07.737897+00:00"
 }
