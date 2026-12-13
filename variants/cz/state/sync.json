@@ -436070,6 +436070,12 @@
         "size_bytes": 1968996352,
         "prepared_at": "2026-12-02T06:57:04.489450+00:00",
         "relay_source_id": "32147461"
+      },
+      "claim": {
+        "worker_id": "f8bf551ecaec4bedb0173ce8dbc12bb9-shard-0",
+        "claimed_at": "2026-12-13T14:33:20.168030+00:00",
+        "lease_expires_at": "2026-12-13T20:33:20.168030+00:00",
+        "run_id": "49099241424"
       }
     },
     "19188": {
@@ -436824,7 +436830,7 @@
       "last_plan": {
         "source_id": "25460571",
         "display_name": "One for the Money 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:04:39.200983+00:00"
+        "planned_at": "2026-12-13T14:33:20.986659+00:00"
       },
       "previous_target_id": "31635213",
       "prepared": {
@@ -436832,6 +436838,12 @@
         "size_bytes": 2364570028,
         "prepared_at": "2026-12-02T08:12:42.716293+00:00",
         "relay_source_id": "25460571"
+      },
+      "claim": {
+        "worker_id": "aae93f89b4a441678eab83609c82be28-shard-0",
+        "claimed_at": "2026-12-13T14:33:23.196614+00:00",
+        "lease_expires_at": "2026-12-13T20:33:23.196614+00:00",
+        "run_id": "49099241424"
       }
     },
     "29058": {
@@ -502169,16 +502181,23 @@
           "reason": "Request failed for https://sdilej.cz/34839812/sintonia-nando-mezi-dvema-svety-2026-cz-dab.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:43:20.023039+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34839812",
+          "reason": "Request failed for https://sdilej.cz/34839812/sintonia-nando-mezi-dvema-svety-2026-cz-dab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:33:23.786426+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34839812",
         "display_name": "Nando Between Two Worlds - A Sintonia Film 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:33:16.116031+00:00"
+        "planned_at": "2026-12-13T14:33:21.636049+00:00"
       },
       "source_repair_requested": {
         "source_id": "34839812",
-        "requested_at": "2026-12-13T02:43:20.023018+00:00"
+        "requested_at": "2026-12-13T14:33:23.786405+00:00"
       }
     },
     "6220": {
@@ -502197,7 +502216,7 @@
       "last_plan": {
         "source_id": "34810218",
         "display_name": "Unexpected (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:43:18.379168+00:00"
+        "planned_at": "2026-12-13T14:33:22.116263+00:00"
       },
       "source_repair_requested": {
         "source_id": "34810218",
@@ -508088,5 +508107,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:33:16.116046+00:00"
+  "updated_at": "2026-12-13T14:33:23.786432+00:00"
 }
