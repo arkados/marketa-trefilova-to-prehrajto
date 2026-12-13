@@ -310333,13 +310333,6 @@
           "source_id": "27699354",
           "target_video_id": "31401718",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:10:25.040580+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "27699354",
-          "target_video_id": "31401718",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:19:39.473143+00:00"
         },
         {
@@ -310348,12 +310341,20 @@
           "target_video_id": "31401718",
           "permanent": false,
           "attempted_at": "2026-12-12T11:20:52.411385+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "27699354",
+          "target_video_id": "31401718",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T11:36:30.268747+00:00"
         }
       ],
       "last_plan": {
         "source_id": "27699354",
         "display_name": "The Last Stand 1080p CZ Dabing",
-        "planned_at": "2026-12-13T11:33:52.242483+00:00"
+        "planned_at": "2026-12-13T11:34:36.203429+00:00"
       },
       "previous_target_id": "31401718",
       "prepared": {
@@ -498175,7 +498176,7 @@
       "last_plan": {
         "source_id": "34694223",
         "display_name": "The Dog Lover's Guide to Dating 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:12:59.168012+00:00"
+        "planned_at": "2026-12-13T11:34:36.807961+00:00"
       },
       "source_repair_requested": {
         "source_id": "34694223",
@@ -506581,5 +506582,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T11:34:29.616637+00:00"
+  "updated_at": "2026-12-13T11:36:30.268764+00:00"
 }
