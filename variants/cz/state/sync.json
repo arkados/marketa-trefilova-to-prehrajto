@@ -494975,6 +494975,12 @@
       "source_repair_requested": {
         "source_id": "31637241",
         "requested_at": "2026-12-12T13:21:56.844292+00:00"
+      },
+      "claim": {
+        "worker_id": "d7ee04ae9b6240e0ab65e9b8c5e9bc6d-shard-0",
+        "claimed_at": "2026-12-13T05:25:54.528294+00:00",
+        "lease_expires_at": "2026-12-13T11:25:54.528294+00:00",
+        "run_id": "49050983794"
       }
     },
     "25347": {
@@ -494985,6 +494991,13 @@
           "reason": "Request failed for https://sdilej.cz/28203755/pacholatko-csfr-1991-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-12T13:22:12.926420+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28203755",
+          "reason": "Request failed for https://sdilej.cz/28203755/pacholatko-csfr-1991-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:25:54.864805+00:00"
         }
       ],
       "last_plan": {
@@ -494994,7 +495007,7 @@
       },
       "source_repair_requested": {
         "source_id": "28203755",
-        "requested_at": "2026-12-12T13:22:12.926404+00:00"
+        "requested_at": "2026-12-13T05:25:54.864788+00:00"
       }
     },
     "10104": {
@@ -506009,5 +506022,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:25:48.746749+00:00"
+  "updated_at": "2026-12-13T05:25:54.864808+00:00"
 }
