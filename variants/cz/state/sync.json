@@ -482284,16 +482284,23 @@
           "reason": "Request failed for https://sdilej.cz/34720499/pripad-hodneho-vedouciho-1977-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:55:43.825741+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34720499",
+          "reason": "Request failed for https://sdilej.cz/34720499/pripad-hodneho-vedouciho-1977-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:26:06.425201+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34720499",
         "display_name": "Případ hodného vedoucího 1080p CZ Dabing",
-        "planned_at": "2026-12-12T09:55:33.559889+00:00"
+        "planned_at": "2026-12-13T04:26:04.018030+00:00"
       },
       "source_repair_requested": {
         "source_id": "34720499",
-        "requested_at": "2026-12-12T09:55:43.825724+00:00"
+        "requested_at": "2026-12-13T04:26:06.425179+00:00"
       }
     },
     "32913": {
@@ -482309,11 +482316,17 @@
       "last_plan": {
         "source_id": "34715944",
         "display_name": "Sen noci svatojánské 1080p CZ Dabing",
-        "planned_at": "2026-12-12T09:55:33.991835+00:00"
+        "planned_at": "2026-12-13T04:26:04.481471+00:00"
       },
       "source_repair_requested": {
         "source_id": "34715944",
         "requested_at": "2026-12-12T09:55:47.176755+00:00"
+      },
+      "claim": {
+        "worker_id": "cb3376f0113941c9920f983d0cc4f516-shard-0",
+        "claimed_at": "2026-12-13T04:26:05.523222+00:00",
+        "lease_expires_at": "2026-12-13T10:26:05.523222+00:00",
+        "run_id": "49050983794"
       }
     },
     "10945": {
@@ -502893,5 +502906,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:25:57.716010+00:00"
+  "updated_at": "2026-12-13T04:26:06.425206+00:00"
 }
