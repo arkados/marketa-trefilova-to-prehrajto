@@ -500111,11 +500111,23 @@
       }
     },
     "6754": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33479705",
+          "reason": "Request failed for https://sdilej.cz/33479705/konec-sveta-1999-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:10:38.192604+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33479705",
         "display_name": "End of Days 4K CZ Dabing",
         "planned_at": "2026-12-13T03:10:33.187990+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33479705",
+        "requested_at": "2026-12-13T03:10:38.192579+00:00"
       }
     },
     "19443": {
@@ -500411,5 +500423,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:10:33.188004+00:00"
+  "updated_at": "2026-12-13T03:10:38.192612+00:00"
 }
