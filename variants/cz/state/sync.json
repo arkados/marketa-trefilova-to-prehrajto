@@ -57176,13 +57176,6 @@
           "source_id": "33477342",
           "reason": "Source detail has no authenticated download link; source_id=33477342",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:01:16.140799+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33477342",
-          "reason": "Source detail has no authenticated download link; source_id=33477342",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:10:15.980280+00:00"
         },
         {
@@ -57191,6 +57184,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33477342",
           "permanent": false,
           "attempted_at": "2026-12-10T23:52:22.363312+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33477342",
+          "reason": "Request failed for https://sdilej.cz/33477342/pad-do-tmy-2005-horor-v.britanie-czdab-uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:33:46.861393+00:00"
         }
       ],
       "last_plan": {
@@ -57200,13 +57200,7 @@
       },
       "source_repair_requested": {
         "source_id": "33477342",
-        "requested_at": "2026-12-10T23:52:22.363294+00:00"
-      },
-      "claim": {
-        "worker_id": "21ad87f1f1934708a1ff857e461353a3-shard-0",
-        "claimed_at": "2026-12-13T03:33:42.951109+00:00",
-        "lease_expires_at": "2026-12-13T09:33:42.951109+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:33:46.861372+00:00"
       }
     },
     "19570": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:33:43.283432+00:00"
+  "updated_at": "2026-12-13T03:33:46.861400+00:00"
 }
