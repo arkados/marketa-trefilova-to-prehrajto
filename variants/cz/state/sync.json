@@ -479258,6 +479258,12 @@
       "source_repair_requested": {
         "source_id": "29707906",
         "requested_at": "2026-12-12T09:30:27.671206+00:00"
+      },
+      "claim": {
+        "worker_id": "1b4bf6063337413787469d0c9986a22c-shard-0",
+        "claimed_at": "2026-12-13T04:11:22.881362+00:00",
+        "lease_expires_at": "2026-12-13T10:11:22.881362+00:00",
+        "run_id": "49050983794"
       }
     },
     "28941": {
@@ -479268,6 +479274,13 @@
           "reason": "Request failed for https://sdilej.cz/34405680/dvacet-tisic-mil-pod-morem-1980-cz-cz-1080p-tvrip-.ts (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:30:36.466744+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34405680",
+          "reason": "Request failed for https://sdilej.cz/34405680/dvacet-tisic-mil-pod-morem-1980-cz-cz-1080p-tvrip-.ts (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:11:23.276753+00:00"
         }
       ],
       "last_plan": {
@@ -479277,7 +479290,7 @@
       },
       "source_repair_requested": {
         "source_id": "34405680",
-        "requested_at": "2026-12-12T09:30:36.466723+00:00"
+        "requested_at": "2026-12-13T04:11:23.276734+00:00"
       }
     },
     "13031": {
@@ -502103,5 +502116,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:11:18.859651+00:00"
+  "updated_at": "2026-12-13T04:11:23.276757+00:00"
 }
