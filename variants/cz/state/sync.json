@@ -460601,13 +460601,6 @@
           "source_id": "33823865",
           "reason": "Source detail has no authenticated download link; source_id=33823865",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:24:09.868600+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33823865",
-          "reason": "Source detail has no authenticated download link; source_id=33823865",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:29:01.640522+00:00"
         },
         {
@@ -460616,6 +460609,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33823865",
           "permanent": false,
           "attempted_at": "2026-12-10T23:46:29.400348+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823865",
+          "reason": "Request failed for https://sdilej.cz/33823865/twilight-saga-2-novy-mesic-2009-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:30:03.922686+00:00"
         }
       ],
       "last_plan": {
@@ -460625,13 +460625,7 @@
       },
       "source_repair_requested": {
         "source_id": "33823865",
-        "requested_at": "2026-12-10T23:46:29.400332+00:00"
-      },
-      "claim": {
-        "worker_id": "a0cdd4734c6e4d59badb91ae9785004c-shard-0",
-        "claimed_at": "2026-12-13T03:30:00.450461+00:00",
-        "lease_expires_at": "2026-12-13T09:30:00.450461+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:30:03.922669+00:00"
       }
     },
     "28582": {
@@ -501982,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:30:00.450482+00:00"
+  "updated_at": "2026-12-13T03:30:03.922692+00:00"
 }
