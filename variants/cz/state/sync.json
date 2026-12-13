@@ -494861,15 +494861,32 @@
       }
     },
     "16921": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12147891",
+          "reason": "Request failed for https://sdilej.cz/12147891/ve-stinu-slavy-2017-cz-dabing.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:35:59.285037+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12147891",
         "display_name": "The Rachels 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:35:52.165379+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "12147891",
+        "requested_at": "2026-12-13T02:35:59.285013+00:00"
       }
     },
     "13999": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "21473538",
+        "display_name": "Who Wants Me Dead? 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:35:58.812018+00:00"
+      }
     },
     "15341": {
       "attempts": []
@@ -495980,5 +495997,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:35:52.615461+00:00"
+  "updated_at": "2026-12-13T02:35:59.285045+00:00"
 }
