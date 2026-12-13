@@ -496213,10 +496213,38 @@
       }
     },
     "12656": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32204729",
+          "reason": "Request failed for https://sdilej.cz/32204729/msta-1989-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:44:03.611640+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "32204729",
+        "display_name": "American Rampage 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:44:02.132755+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32204729",
+        "requested_at": "2026-12-13T02:44:03.611623+00:00"
+      }
     },
     "29353": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34834713",
+        "display_name": "Appetite for Love 720p CZ Dabing",
+        "planned_at": "2026-12-13T02:44:02.520036+00:00"
+      },
+      "claim": {
+        "worker_id": "0a8a9dc4bddd45d5a7f4cf99fbba1f6c-shard-0",
+        "claimed_at": "2026-12-13T02:44:03.270916+00:00",
+        "lease_expires_at": "2026-12-13T08:44:03.270916+00:00",
+        "run_id": "49050983794"
+      }
     },
     "37008": {
       "attempts": []
@@ -497114,5 +497142,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:43:55.472766+00:00"
+  "updated_at": "2026-12-13T02:44:03.611644+00:00"
 }
