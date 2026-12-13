@@ -498262,17 +498262,23 @@
       }
     },
     "32141": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28759967",
+          "reason": "Request failed for https://sdilej.cz/28759967/michal-david-zit-tak-jak-se-ma-ivysilani-2021-1080p-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:58:12.548469+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28759967",
         "display_name": "Michal David – žít tak, jak se má 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:58:04.446075+00:00"
       },
-      "claim": {
-        "worker_id": "860cde4729c24790b9d7c333625ed26e-shard-0",
-        "claimed_at": "2026-12-13T02:58:08.465714+00:00",
-        "lease_expires_at": "2026-12-13T08:58:08.465714+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "28759967",
+        "requested_at": "2026-12-13T02:58:12.548447+00:00"
       }
     },
     "16319": {
@@ -498853,5 +498859,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:58:08.465742+00:00"
+  "updated_at": "2026-12-13T02:58:12.548476+00:00"
 }
