@@ -487036,6 +487036,13 @@
           "reason": "Request failed for https://sdilej.cz/25460746/tchan-1980-czdab.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:34:21.200501+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "25460746",
+          "reason": "Request failed for https://sdilej.cz/25460746/tchan-1980-czdab.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:48:50.723652+00:00"
         }
       ],
       "last_plan": {
@@ -487045,13 +487052,7 @@
       },
       "source_repair_requested": {
         "source_id": "25460746",
-        "requested_at": "2026-12-12T10:34:21.200484+00:00"
-      },
-      "claim": {
-        "worker_id": "64ca67cbc24044db9747eccf90d9dc21-shard-0",
-        "claimed_at": "2026-12-13T04:48:46.674055+00:00",
-        "lease_expires_at": "2026-12-13T10:48:46.674055+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:48:50.723631+00:00"
       }
     },
     "28984": {
@@ -504125,5 +504126,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:48:46.674092+00:00"
+  "updated_at": "2026-12-13T04:48:50.723658+00:00"
 }
