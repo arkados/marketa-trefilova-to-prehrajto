@@ -494901,15 +494901,32 @@
       }
     },
     "15341": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34692234",
+          "reason": "Request failed for https://sdilej.cz/34692234/zatazeno-misty-vanoce-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:36:09.199528+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34692234",
         "display_name": "Cloudy with a Chance of Christmas 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:36:03.753498+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34692234",
+        "requested_at": "2026-12-13T02:36:09.199505+00:00"
       }
     },
     "37310": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34383127",
+        "display_name": "Million Dollar Madness 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:36:08.732291+00:00"
+      }
     },
     "16759": {
       "attempts": []
@@ -496014,5 +496031,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:36:04.108521+00:00"
+  "updated_at": "2026-12-13T02:36:09.199536+00:00"
 }
