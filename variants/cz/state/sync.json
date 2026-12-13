@@ -482770,16 +482770,23 @@
           "reason": "Request failed for https://sdilej.cz/23508222/5-milionu-svedku-1965-.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:59:20.788171+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23508222",
+          "reason": "Request failed for https://sdilej.cz/23508222/5-milionu-svedku-1965-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:27:55.964405+00:00"
         }
       ],
       "last_plan": {
         "source_id": "23508222",
         "display_name": "5 milionů svědků 720p CZ Dabing",
-        "planned_at": "2026-12-12T09:59:11.002287+00:00"
+        "planned_at": "2026-12-13T04:27:53.971580+00:00"
       },
       "source_repair_requested": {
         "source_id": "23508222",
-        "requested_at": "2026-12-12T09:59:20.788155+00:00"
+        "requested_at": "2026-12-13T04:27:55.964385+00:00"
       }
     },
     "36892": {
@@ -482795,11 +482802,17 @@
       "last_plan": {
         "source_id": "35067342",
         "display_name": "Svatej z Krejcárku SD CZ Dabing",
-        "planned_at": "2026-12-12T09:59:20.244822+00:00"
+        "planned_at": "2026-12-13T04:27:54.434131+00:00"
       },
       "source_repair_requested": {
         "source_id": "35067342",
         "requested_at": "2026-12-12T09:59:27.663020+00:00"
+      },
+      "claim": {
+        "worker_id": "0fbc261e66674b1482945c5397691b64-shard-0",
+        "claimed_at": "2026-12-13T04:27:55.619103+00:00",
+        "lease_expires_at": "2026-12-13T10:27:55.619103+00:00",
+        "run_id": "49050983794"
       }
     },
     "24276": {
@@ -503019,5 +503032,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:27:49.776541+00:00"
+  "updated_at": "2026-12-13T04:27:55.964409+00:00"
 }
