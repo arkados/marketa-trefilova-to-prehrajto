@@ -426842,13 +426842,6 @@
           "source_id": "11575215",
           "target_video_id": "31614452",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:39:00.733611+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "11575215",
-          "target_video_id": "31614452",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:46:03.934674+00:00"
         },
         {
@@ -426857,6 +426850,13 @@
           "target_video_id": "31614452",
           "permanent": false,
           "attempted_at": "2026-12-12T12:00:15.108541+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11575215",
+          "target_video_id": "31614452",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:29:46.850761+00:00"
         }
       ],
       "last_plan": {
@@ -426870,12 +426870,6 @@
         "size_bytes": 1310508400,
         "prepared_at": "2026-12-01T22:13:51.370739+00:00",
         "relay_source_id": "11575215"
-      },
-      "claim": {
-        "worker_id": "9790667896534bc997d5f72733262102-shard-0",
-        "claimed_at": "2026-12-13T14:29:42.062304+00:00",
-        "lease_expires_at": "2026-12-13T20:29:42.062304+00:00",
-        "run_id": "49099241424"
       }
     },
     "29206": {
@@ -429015,7 +429009,7 @@
       "last_plan": {
         "source_id": "34850755",
         "display_name": "Unfinished Business 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:29:42.676239+00:00"
+        "planned_at": "2026-12-13T14:29:49.329980+00:00"
       },
       "previous_target_id": "31621879",
       "prepared": {
@@ -501848,6 +501842,13 @@
           "reason": "Request failed for https://sdilej.cz/32386891/lefter-fotbalovy-profesor-2025-drama-turecko-czdab-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:41:55.810439+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32386891",
+          "reason": "Request failed for https://sdilej.cz/32386891/lefter-fotbalovy-profesor-2025-drama-turecko-czdab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:29:49.809656+00:00"
         }
       ],
       "last_plan": {
@@ -501857,7 +501858,7 @@
       },
       "source_repair_requested": {
         "source_id": "32386891",
-        "requested_at": "2026-12-13T02:41:55.810416+00:00"
+        "requested_at": "2026-12-13T14:29:49.809638+00:00"
       }
     },
     "14297": {
@@ -508010,5 +508011,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:29:43.207320+00:00"
+  "updated_at": "2026-12-13T14:29:49.809663+00:00"
 }
