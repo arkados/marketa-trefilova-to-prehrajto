@@ -497542,11 +497542,23 @@
       }
     },
     "35638": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "9852358",
+          "reason": "Request failed for https://sdilej.cz/9852358/kurz-pro-nevesty-rom.komedie-usa-2017-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:52:54.724447+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "9852358",
         "display_name": "Bridal Boot Camp SD CZ Dabing",
         "planned_at": "2026-12-13T02:52:48.755485+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "9852358",
+        "requested_at": "2026-12-13T02:52:54.724427+00:00"
       }
     },
     "17425": {
@@ -498241,5 +498253,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:52:48.755505+00:00"
+  "updated_at": "2026-12-13T02:52:54.724453+00:00"
 }
