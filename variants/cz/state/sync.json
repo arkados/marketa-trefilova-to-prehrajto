@@ -497742,15 +497742,32 @@
       }
     },
     "7241": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "19998032",
+          "reason": "Request failed for https://sdilej.cz/19998032/rose-milostny-pribeh-2020-cz-1080p-web-dl-aac-h264-top.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:54:47.762968+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "19998032",
         "display_name": "Rose: A Love Story 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:54:41.264982+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "19998032",
+        "requested_at": "2026-12-13T02:54:47.762948+00:00"
       }
     },
     "16035": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34694468",
+        "display_name": "Mystery Island 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:54:47.432451+00:00"
+      }
     },
     "15923": {
       "attempts": []
@@ -498411,5 +498428,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:54:41.265002+00:00"
+  "updated_at": "2026-12-13T02:54:47.762976+00:00"
 }
