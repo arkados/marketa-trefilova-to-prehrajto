@@ -498542,11 +498542,23 @@
       }
     },
     "9976": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29955570",
+          "reason": "Request failed for https://sdilej.cz/29955570/nocni-monstrum-nocni-monstrum-2021-cz-dab.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:00:34.033376+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "29955570",
         "display_name": "Take Back the Night 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:00:29.022550+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29955570",
+        "requested_at": "2026-12-13T03:00:34.033349+00:00"
       }
     },
     "32731": {
@@ -499085,5 +499097,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:00:29.022578+00:00"
+  "updated_at": "2026-12-13T03:00:34.033384+00:00"
 }
