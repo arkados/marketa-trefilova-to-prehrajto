@@ -287745,13 +287745,6 @@
           "source_id": "33756107",
           "reason": "Source detail has no authenticated download link; source_id=33756107",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:13:52.259017+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33756107",
-          "reason": "Source detail has no authenticated download link; source_id=33756107",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:31:33.218320+00:00"
         },
         {
@@ -287760,6 +287753,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33756107",
           "permanent": false,
           "attempted_at": "2026-12-11T00:34:05.240121+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33756107",
+          "reason": "Request failed for https://sdilej.cz/33756107/na-tuhle-nemam-2010-fhd-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:53:59.842494+00:00"
         }
       ],
       "last_plan": {
@@ -287769,7 +287769,7 @@
       },
       "source_repair_requested": {
         "source_id": "33756107",
-        "requested_at": "2026-12-11T00:34:05.240095+00:00"
+        "requested_at": "2026-12-13T03:53:59.842477+00:00"
       }
     },
     "4933": {
@@ -288662,6 +288662,12 @@
       "source_repair_requested": {
         "source_id": "33817808",
         "requested_at": "2026-12-11T00:34:24.828914+00:00"
+      },
+      "claim": {
+        "worker_id": "dfdccc4a55e540898db503e0c4bb2092-shard-0",
+        "claimed_at": "2026-12-13T03:53:59.436535+00:00",
+        "lease_expires_at": "2026-12-13T09:53:59.436535+00:00",
+        "run_id": "49050983794"
       }
     },
     "17345": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:53:55.499654+00:00"
+  "updated_at": "2026-12-13T03:53:59.842499+00:00"
 }
