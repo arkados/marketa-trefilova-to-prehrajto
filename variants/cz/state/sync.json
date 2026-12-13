@@ -495255,11 +495255,23 @@
       }
     },
     "15281": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30038768",
+          "reason": "Request failed for https://sdilej.cz/30038768/pan-pravy-for-the-love-of-pasta-2022-cz-1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:38:21.181485+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30038768",
         "display_name": "From Italy with Amore 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:38:15.971618+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30038768",
+        "requested_at": "2026-12-13T02:38:21.181459+00:00"
       }
     },
     "15082": {
@@ -496314,5 +496326,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:38:15.971637+00:00"
+  "updated_at": "2026-12-13T02:38:21.181492+00:00"
 }
