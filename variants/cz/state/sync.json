@@ -497622,15 +497622,32 @@
       }
     },
     "28964": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "11952318",
+          "reason": "Request failed for https://sdilej.cz/11952318/pohledny-mizera.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:53:38.554112+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "11952318",
         "display_name": "Naughty & Nice 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:53:32.883817+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "11952318",
+        "requested_at": "2026-12-13T02:53:38.554084+00:00"
       }
     },
     "31785": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35474310",
+        "display_name": "The Protector (2025) 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:53:38.096365+00:00"
+      }
     },
     "14027": {
       "attempts": []
@@ -498309,5 +498326,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:53:33.339824+00:00"
+  "updated_at": "2026-12-13T02:53:38.554119+00:00"
 }
