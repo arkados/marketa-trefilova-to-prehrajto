@@ -500780,17 +500780,23 @@
       }
     },
     "13048": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26732679",
+          "reason": "Request failed for https://sdilej.cz/26732679/zabij-me-nezne-2002-thriller-drama-romanticky-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:13:46.452481+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26732679",
         "display_name": "Killing Me Softly 720p CZ Dabing",
         "planned_at": "2026-12-13T03:13:41.537606+00:00"
       },
-      "claim": {
-        "worker_id": "0aa7b71ddaee478a9956b68f10bf01e6-shard-0",
-        "claimed_at": "2026-12-13T03:13:42.671528+00:00",
-        "lease_expires_at": "2026-12-13T09:13:42.671528+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "26732679",
+        "requested_at": "2026-12-13T03:13:46.452461+00:00"
       }
     },
     "7790": {
@@ -500984,5 +500990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:13:43.059381+00:00"
+  "updated_at": "2026-12-13T03:13:46.452487+00:00"
 }
