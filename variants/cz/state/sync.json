@@ -371445,13 +371445,6 @@
           "source_id": "33167625",
           "reason": "Source detail has no authenticated download link; source_id=33167625",
           "permanent": false,
-          "attempted_at": "2026-12-09T11:10:21.094027+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33167625",
-          "reason": "Source detail has no authenticated download link; source_id=33167625",
-          "permanent": false,
           "attempted_at": "2026-12-10T11:10:35.497325+00:00"
         },
         {
@@ -371460,6 +371453,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33167625",
           "permanent": false,
           "attempted_at": "2026-12-11T11:10:45.534803+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33167625",
+          "reason": "Request failed for https://sdilej.cz/33167625/ohniva-liska-firefox-1982-en-cz-dabing-tvrip-1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:05:32.014757+00:00"
         }
       ],
       "last_plan": {
@@ -371469,13 +371469,7 @@
       },
       "source_repair_requested": {
         "source_id": "33167625",
-        "requested_at": "2026-12-11T11:10:45.534782+00:00"
-      },
-      "claim": {
-        "worker_id": "5b1d637e3ad34a5eac2ea79686c14e03-shard-0",
-        "claimed_at": "2026-12-13T04:05:28.748718+00:00",
-        "lease_expires_at": "2026-12-13T10:05:28.748718+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:05:32.014735+00:00"
       }
     },
     "6521": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:05:28.748747+00:00"
+  "updated_at": "2026-12-13T04:05:32.014764+00:00"
 }
