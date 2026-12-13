@@ -482662,16 +482662,23 @@
           "reason": "Request failed for https://sdilej.cz/30248461/paleta-lasky-1976-cz.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:58:20.628867+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30248461",
+          "reason": "Request failed for https://sdilej.cz/30248461/paleta-lasky-1976-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:27:32.043990+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30248461",
         "display_name": "Paleta lásky SD CZ Dabing",
-        "planned_at": "2026-12-12T09:58:10.924793+00:00"
+        "planned_at": "2026-12-13T04:27:29.745563+00:00"
       },
       "source_repair_requested": {
         "source_id": "30248461",
-        "requested_at": "2026-12-12T09:58:20.628848+00:00"
+        "requested_at": "2026-12-13T04:27:32.043972+00:00"
       }
     },
     "13015": {
@@ -482687,11 +482694,17 @@
       "last_plan": {
         "source_id": "29473258",
         "display_name": "Smrť chodí po horách 1080p CZ Dabing",
-        "planned_at": "2026-12-12T09:58:20.134009+00:00"
+        "planned_at": "2026-12-13T04:27:30.213772+00:00"
       },
       "source_repair_requested": {
         "source_id": "29473258",
         "requested_at": "2026-12-12T09:58:27.320744+00:00"
+      },
+      "claim": {
+        "worker_id": "acc678ccfe63477080f81b84fbd662ac-shard-0",
+        "claimed_at": "2026-12-13T04:27:31.665185+00:00",
+        "lease_expires_at": "2026-12-13T10:27:31.665185+00:00",
+        "run_id": "49050983794"
       }
     },
     "10880": {
@@ -502991,5 +503004,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:27:24.738291+00:00"
+  "updated_at": "2026-12-13T04:27:32.043995+00:00"
 }
