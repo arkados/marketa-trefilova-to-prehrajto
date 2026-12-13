@@ -211191,7 +211191,7 @@
       "last_plan": {
         "source_id": "33021584",
         "display_name": "Your Family or Your Life 1080p CZ Dabing",
-        "planned_at": "2026-12-12T20:33:06.575726+00:00"
+        "planned_at": "2026-12-13T02:18:36.521585+00:00"
       },
       "previous_target_id": "31234022",
       "prepared": {
@@ -211199,6 +211199,12 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-21T18:27:34.775355+00:00",
         "relay_source_id": "33021584"
+      },
+      "claim": {
+        "worker_id": "5ac3fbdc968e4f91af618be0af445948-shard-0",
+        "claimed_at": "2026-12-13T02:18:38.187332+00:00",
+        "lease_expires_at": "2026-12-13T08:18:38.187332+00:00",
+        "run_id": "49050983794"
       }
     },
     "14122": {
@@ -493781,15 +493787,32 @@
       }
     },
     "24589": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34706023",
+          "reason": "Request failed for https://sdilej.cz/34706023/tri-tuny-prachu-1960-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:18:38.541360+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34706023",
         "display_name": "Tři tuny prachu 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:18:26.251858+00:00"
+        "planned_at": "2026-12-13T02:18:36.869132+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34706023",
+        "requested_at": "2026-12-13T02:18:38.541342+00:00"
       }
     },
     "14806": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34687205",
+        "display_name": "The Killer in My Backyard 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:18:37.230123+00:00"
+      }
     },
     "25063": {
       "attempts": []
@@ -495062,5 +495085,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:18:30.848724+00:00"
+  "updated_at": "2026-12-13T02:18:38.541363+00:00"
 }
