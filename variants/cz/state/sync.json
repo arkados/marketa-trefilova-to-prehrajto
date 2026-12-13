@@ -498562,11 +498562,23 @@
       }
     },
     "32731": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28719227",
+          "reason": "Request failed for https://sdilej.cz/28719227/pohadka-kralovny-kouzelneho-lesa.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:00:42.921147+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28719227",
         "display_name": "Královny kouzelného lesa SD CZ Dabing",
         "planned_at": "2026-12-13T03:00:38.286419+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28719227",
+        "requested_at": "2026-12-13T03:00:42.921128+00:00"
       }
     },
     "24350": {
@@ -498575,6 +498587,12 @@
         "source_id": "34705684",
         "display_name": "Tiger Claws III SD CZ Dabing",
         "planned_at": "2026-12-13T03:00:38.627613+00:00"
+      },
+      "claim": {
+        "worker_id": "ca63f4508da74564926ddcbde82d3621-shard-0",
+        "claimed_at": "2026-12-13T03:00:42.552783+00:00",
+        "lease_expires_at": "2026-12-13T09:00:42.552783+00:00",
+        "run_id": "49050983794"
       }
     },
     "10344": {
@@ -499107,5 +499125,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:00:38.627635+00:00"
+  "updated_at": "2026-12-13T03:00:42.921151+00:00"
 }
