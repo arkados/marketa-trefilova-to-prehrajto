@@ -495235,17 +495235,23 @@
       }
     },
     "5050": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27781447",
+          "reason": "Request failed for https://sdilej.cz/27781447/country-v-srdci-2020-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:38:06.829093+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27781447",
         "display_name": "Country at Heart 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:37:56.966975+00:00"
       },
-      "claim": {
-        "worker_id": "46a7d6845ade4636ab433a02d842aa1a-shard-0",
-        "claimed_at": "2026-12-13T02:38:02.879147+00:00",
-        "lease_expires_at": "2026-12-13T08:38:02.879147+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "27781447",
+        "requested_at": "2026-12-13T02:38:06.829072+00:00"
       }
     },
     "15281": {
@@ -496303,5 +496309,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:38:03.234354+00:00"
+  "updated_at": "2026-12-13T02:38:06.829099+00:00"
 }
