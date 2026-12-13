@@ -492421,6 +492421,13 @@
           "reason": "Request failed for https://sdilej.cz/34717811/zbojnik-ondras-1974-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:39:12.389834+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34717811",
+          "reason": "Request failed for https://sdilej.cz/34717811/zbojnik-ondras-1974-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:16:16.703352+00:00"
         }
       ],
       "last_plan": {
@@ -492430,7 +492437,7 @@
       },
       "source_repair_requested": {
         "source_id": "34717811",
-        "requested_at": "2026-12-12T11:39:12.389819+00:00"
+        "requested_at": "2026-12-13T05:16:16.703331+00:00"
       }
     },
     "7086": {
@@ -492451,6 +492458,12 @@
       "source_repair_requested": {
         "source_id": "27469223",
         "requested_at": "2026-12-12T11:39:33.689606+00:00"
+      },
+      "claim": {
+        "worker_id": "b921ce20ae4946d4b8743480ea5cdfc7-shard-0",
+        "claimed_at": "2026-12-13T05:16:16.277156+00:00",
+        "lease_expires_at": "2026-12-13T11:16:16.277156+00:00",
+        "run_id": "49050983794"
       }
     },
     "14982": {
@@ -505512,5 +505525,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:16:11.581491+00:00"
+  "updated_at": "2026-12-13T05:16:16.703357+00:00"
 }
