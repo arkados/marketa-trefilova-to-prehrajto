@@ -207862,13 +207862,6 @@
           "source_id": "34144514",
           "reason": "Source detail has no authenticated download link; source_id=34144514",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:28:04.020882+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34144514",
-          "reason": "Source detail has no authenticated download link; source_id=34144514",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:02:41.834236+00:00"
         },
         {
@@ -207877,6 +207870,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34144514",
           "permanent": false,
           "attempted_at": "2026-12-11T00:15:13.360041+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34144514",
+          "reason": "Request failed for https://sdilej.cz/34144514/mrtve-telo-2024-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:43:54.350604+00:00"
         }
       ],
       "last_plan": {
@@ -207886,7 +207886,7 @@
       },
       "source_repair_requested": {
         "source_id": "34144514",
-        "requested_at": "2026-12-11T00:15:13.360023+00:00"
+        "requested_at": "2026-12-13T03:43:54.350587+00:00"
       }
     },
     "31003": {
@@ -208348,6 +208348,12 @@
       "source_repair_requested": {
         "source_id": "31102791",
         "requested_at": "2026-12-11T00:15:40.287270+00:00"
+      },
+      "claim": {
+        "worker_id": "c01a53cb53a149a49fd5243d9f2d0014-shard-0",
+        "claimed_at": "2026-12-13T03:43:54.002055+00:00",
+        "lease_expires_at": "2026-12-13T09:43:54.002055+00:00",
+        "run_id": "49050983794"
       }
     },
     "18531": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:43:49.120031+00:00"
+  "updated_at": "2026-12-13T03:43:54.350610+00:00"
 }
