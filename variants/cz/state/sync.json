@@ -495315,11 +495315,23 @@
       }
     },
     "5051": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27578486",
+          "reason": "Request failed for https://sdilej.cz/27578486/tajemstvi-vanocniho-jmeli-the-mistletoe-secret-2019-hd-5.1-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:38:43.222465+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27578486",
         "display_name": "The Mistletoe Secret 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:38:37.453444+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27578486",
+        "requested_at": "2026-12-13T02:38:43.222436+00:00"
       }
     },
     "30194": {
@@ -496365,5 +496377,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:38:37.453464+00:00"
+  "updated_at": "2026-12-13T02:38:43.222474+00:00"
 }
