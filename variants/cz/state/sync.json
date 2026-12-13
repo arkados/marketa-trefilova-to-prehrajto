@@ -490622,6 +490622,12 @@
       "source_repair_requested": {
         "source_id": "34866226",
         "requested_at": "2026-12-12T11:09:07.402394+00:00"
+      },
+      "claim": {
+        "worker_id": "3f05b521051b4496ad6fd38b5e3ae637-shard-0",
+        "claimed_at": "2026-12-13T05:07:06.322721+00:00",
+        "lease_expires_at": "2026-12-13T11:07:06.322721+00:00",
+        "run_id": "49050983794"
       }
     },
     "13920": {
@@ -490632,6 +490638,13 @@
           "reason": "Request failed for https://sdilej.cz/34684505/mr.-johnson-2009-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:09:23.561133+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34684505",
+          "reason": "Request failed for https://sdilej.cz/34684505/mr.-johnson-2009-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:07:06.713253+00:00"
         }
       ],
       "last_plan": {
@@ -490641,7 +490654,7 @@
       },
       "source_repair_requested": {
         "source_id": "34684505",
-        "requested_at": "2026-12-12T11:09:23.561114+00:00"
+        "requested_at": "2026-12-13T05:07:06.713233+00:00"
       }
     },
     "13362": {
@@ -505043,5 +505056,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:07:01.823590+00:00"
+  "updated_at": "2026-12-13T05:07:06.713257+00:00"
 }
