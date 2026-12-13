@@ -202604,13 +202604,6 @@
           "source_id": "35298374",
           "reason": "Source detail has no authenticated download link; source_id=35298374",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:27:38.366315+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35298374",
-          "reason": "Source detail has no authenticated download link; source_id=35298374",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:00:32.059852+00:00"
         },
         {
@@ -202619,6 +202612,13 @@
           "reason": "Source detail has no authenticated download link; source_id=35298374",
           "permanent": false,
           "attempted_at": "2026-12-11T00:14:16.708161+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35298374",
+          "reason": "Request failed for https://sdilej.cz/35298374/goethe-2010-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:43:31.859826+00:00"
         }
       ],
       "last_plan": {
@@ -202628,7 +202628,7 @@
       },
       "source_repair_requested": {
         "source_id": "35298374",
-        "requested_at": "2026-12-11T00:14:16.708142+00:00"
+        "requested_at": "2026-12-13T03:43:31.859784+00:00"
       }
     },
     "12272": {
@@ -203072,6 +203072,12 @@
       "source_repair_requested": {
         "source_id": "33852925",
         "requested_at": "2026-12-11T00:14:37.214526+00:00"
+      },
+      "claim": {
+        "worker_id": "24392e288d8c431a83749aff1b6faace-shard-0",
+        "claimed_at": "2026-12-13T03:43:31.488709+00:00",
+        "lease_expires_at": "2026-12-13T09:43:31.488709+00:00",
+        "run_id": "49050983794"
       }
     },
     "16831": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:43:26.411309+00:00"
+  "updated_at": "2026-12-13T03:43:31.859831+00:00"
 }
