@@ -492512,6 +492512,12 @@
       "source_repair_requested": {
         "source_id": "30629024",
         "requested_at": "2026-12-12T11:40:21.410588+00:00"
+      },
+      "claim": {
+        "worker_id": "3d81df99f62741238fb4892d36c4354d-shard-0",
+        "claimed_at": "2026-12-13T05:16:39.352262+00:00",
+        "lease_expires_at": "2026-12-13T11:16:39.352262+00:00",
+        "run_id": "49050983794"
       }
     },
     "31351": {
@@ -492522,6 +492528,13 @@
           "reason": "Request failed for https://sdilej.cz/34713901/o-zpivajicim-stromku-2016-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:40:47.101027+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713901",
+          "reason": "Request failed for https://sdilej.cz/34713901/o-zpivajicim-stromku-2016-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:16:39.711466+00:00"
         }
       ],
       "last_plan": {
@@ -492531,7 +492544,7 @@
       },
       "source_repair_requested": {
         "source_id": "34713901",
-        "requested_at": "2026-12-12T11:40:47.101011+00:00"
+        "requested_at": "2026-12-13T05:16:39.711446+00:00"
       }
     },
     "7228": {
@@ -505533,5 +505546,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:16:34.331874+00:00"
+  "updated_at": "2026-12-13T05:16:39.711470+00:00"
 }
