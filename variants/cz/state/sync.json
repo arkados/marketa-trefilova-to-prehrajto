@@ -51069,7 +51069,7 @@
       "last_plan": {
         "source_id": "20443534",
         "display_name": "The Proposition (2005) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:03:46.051156+00:00"
+        "planned_at": "2026-12-13T14:32:28.003002+00:00"
       },
       "previous_target_id": "30871258",
       "prepared": {
@@ -51077,6 +51077,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-06T22:18:15.551292+00:00",
         "relay_source_id": "20443534"
+      },
+      "claim": {
+        "worker_id": "79a4eff711c349718b95753fd5333bf0-shard-0",
+        "claimed_at": "2026-12-13T14:32:30.815840+00:00",
+        "lease_expires_at": "2026-12-13T20:32:30.815840+00:00",
+        "run_id": "49099241424"
       }
     },
     "1104": {
@@ -434149,13 +434155,6 @@
           "source_id": "30147455",
           "target_video_id": "31630542",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:40:45.559073+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30147455",
-          "target_video_id": "31630542",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:47:43.275681+00:00"
         },
         {
@@ -434164,6 +434163,13 @@
           "target_video_id": "31630542",
           "permanent": false,
           "attempted_at": "2026-12-12T12:03:48.830698+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30147455",
+          "target_video_id": "31630542",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:32:31.508786+00:00"
         }
       ],
       "last_plan": {
@@ -434177,12 +434183,6 @@
         "size_bytes": 2315321344,
         "prepared_at": "2026-12-02T05:36:00.930318+00:00",
         "relay_source_id": "30147455"
-      },
-      "claim": {
-        "worker_id": "15a0e67a716849dfb413facb96d8ed66-shard-0",
-        "claimed_at": "2026-12-13T14:32:22.036120+00:00",
-        "lease_expires_at": "2026-12-13T20:32:22.036120+00:00",
-        "run_id": "49099241424"
       }
     },
     "8353": {
@@ -502094,16 +502094,23 @@
           "reason": "Request failed for https://sdilej.cz/24512931/vanoce-ve-washingtonu-2021-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:42:56.683421+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24512931",
+          "reason": "Request failed for https://sdilej.cz/24512931/vanoce-ve-washingtonu-2021-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:32:32.442940+00:00"
         }
       ],
       "last_plan": {
         "source_id": "24512931",
         "display_name": "Match Made in Mistletoe 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:32:18.423955+00:00"
+        "planned_at": "2026-12-13T14:32:28.975181+00:00"
       },
       "source_repair_requested": {
         "source_id": "24512931",
-        "requested_at": "2026-12-13T02:42:56.683404+00:00"
+        "requested_at": "2026-12-13T14:32:32.442921+00:00"
       }
     },
     "16218": {
@@ -502119,7 +502126,7 @@
       "last_plan": {
         "source_id": "34694636",
         "display_name": "Baby Bootcamp 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:43:01.313128+00:00"
+        "planned_at": "2026-12-13T14:32:29.656052+00:00"
       },
       "source_repair_requested": {
         "source_id": "34694636",
@@ -508073,5 +508080,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:32:22.036142+00:00"
+  "updated_at": "2026-12-13T14:32:32.442946+00:00"
 }
