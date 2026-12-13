@@ -478616,6 +478616,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34057624",
           "permanent": false,
           "attempted_at": "2026-12-12T06:13:05.167022+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34057624",
+          "reason": "Request failed for https://sdilej.cz/34057624/2021-laska-pod-kapotou-dkumentarni-74-.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:10:21.947063+00:00"
         }
       ],
       "last_plan": {
@@ -478625,13 +478632,7 @@
       },
       "source_repair_requested": {
         "source_id": "34057624",
-        "requested_at": "2026-12-12T06:13:05.167010+00:00"
-      },
-      "claim": {
-        "worker_id": "06aba8eb023d4e0eb075f4d6a52d6a7e-shard-0",
-        "claimed_at": "2026-12-13T04:10:18.550726+00:00",
-        "lease_expires_at": "2026-12-13T10:10:18.550726+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:10:21.947041+00:00"
       }
     },
     "32135": {
@@ -502059,5 +502060,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:10:18.550747+00:00"
+  "updated_at": "2026-12-13T04:10:21.947069+00:00"
 }
