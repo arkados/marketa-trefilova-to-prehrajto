@@ -141698,13 +141698,6 @@
           "source_id": "32484287",
           "target_video_id": "30986499",
           "permanent": false,
-          "attempted_at": "2026-12-11T10:33:59.581198+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32484287",
-          "target_video_id": "30986499",
-          "permanent": false,
           "attempted_at": "2026-12-11T14:20:04.713786+00:00"
         },
         {
@@ -141714,6 +141707,13 @@
           "target_video_id": "30986499",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T19:52:24.505176+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32484287",
+          "target_video_id": "30986499",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:13:51.161982+00:00"
         }
       ],
       "last_plan": {
@@ -141727,12 +141727,6 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-11T00:40:39.948679+00:00",
         "relay_source_id": "32484287"
-      },
-      "claim": {
-        "worker_id": "e73e81e949f748c29f0540b307216efa-shard-0",
-        "claimed_at": "2026-12-13T02:13:42.569259+00:00",
-        "lease_expires_at": "2026-12-13T08:13:42.569259+00:00",
-        "run_id": "49050983794"
       }
     },
     "16080": {
@@ -155099,7 +155093,7 @@
       "last_plan": {
         "source_id": "34720000",
         "display_name": "Hasici (Hasiči) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T19:52:34.527258+00:00"
+        "planned_at": "2026-12-13T02:13:47.854581+00:00"
       },
       "previous_target_id": "30988159",
       "prepared": {
@@ -155107,6 +155101,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-11T07:43:08.881258+00:00",
         "relay_source_id": "34720000"
+      },
+      "claim": {
+        "worker_id": "503972bfa6504c4586d5fe9db85e205f-shard-0",
+        "claimed_at": "2026-12-13T02:13:48.813278+00:00",
+        "lease_expires_at": "2026-12-13T08:13:48.813278+00:00",
+        "run_id": "49050983794"
       }
     },
     "24478": {
@@ -493617,7 +493617,7 @@
       "last_plan": {
         "source_id": "33506242",
         "display_name": "LOVEní 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:13:41.616776+00:00"
+        "planned_at": "2026-12-13T02:13:48.277512+00:00"
       }
     },
     "15165": {
@@ -494921,5 +494921,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:13:42.942290+00:00"
+  "updated_at": "2026-12-13T02:13:51.162005+00:00"
 }
