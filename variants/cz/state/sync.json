@@ -407827,13 +407827,6 @@
           "source_id": "22223649",
           "target_video_id": "31579739",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:33:39.235075+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22223649",
-          "target_video_id": "31579739",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:41:43.949287+00:00"
         },
         {
@@ -407842,6 +407835,13 @@
           "target_video_id": "31579739",
           "permanent": false,
           "attempted_at": "2026-12-12T11:52:19.548928+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "22223649",
+          "target_video_id": "31579739",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:22:10.168816+00:00"
         }
       ],
       "last_plan": {
@@ -407855,12 +407855,6 @@
         "size_bytes": 1049026560,
         "prepared_at": "2026-11-30T19:54:21.658526+00:00",
         "relay_source_id": "22223649"
-      },
-      "claim": {
-        "worker_id": "4a79857b99774ca29e133cfdfcb30549-shard-0",
-        "claimed_at": "2026-12-13T14:22:04.575159+00:00",
-        "lease_expires_at": "2026-12-13T20:22:04.575159+00:00",
-        "run_id": "49099241424"
       }
     },
     "24662": {
@@ -407924,7 +407918,7 @@
       "last_plan": {
         "source_id": "34900594",
         "display_name": "'Til There Was You SD CZ Dabing",
-        "planned_at": "2026-12-13T14:22:05.285153+00:00"
+        "planned_at": "2026-12-13T14:22:11.887567+00:00"
       },
       "previous_target_id": "31579765",
       "prepared": {
@@ -501221,6 +501215,13 @@
           "reason": "Request failed for https://sdilej.cz/32285382/horky-prachy-tough-luck-2003-thriller-czdab.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:38:52.718295+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32285382",
+          "reason": "Request failed for https://sdilej.cz/32285382/horky-prachy-tough-luck-2003-thriller-czdab.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:22:12.531221+00:00"
         }
       ],
       "last_plan": {
@@ -501230,7 +501231,7 @@
       },
       "source_repair_requested": {
         "source_id": "32285382",
-        "requested_at": "2026-12-13T02:38:52.718276+00:00"
+        "requested_at": "2026-12-13T14:22:12.531202+00:00"
       }
     },
     "15592": {
@@ -507849,5 +507850,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:22:05.953196+00:00"
+  "updated_at": "2026-12-13T14:22:12.531227+00:00"
 }
