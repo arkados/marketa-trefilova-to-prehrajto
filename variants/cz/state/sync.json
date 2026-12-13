@@ -495741,11 +495741,23 @@
       }
     },
     "28999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14155972",
+          "reason": "Request failed for https://sdilej.cz/14155972/deadly.pursuit.2015.cz.webrip.x264.dd2.0-bst.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:41:26.581046+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14155972",
         "display_name": "Deadly Pursuit SD CZ Dabing",
         "planned_at": "2026-12-13T02:41:21.552225+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "14155972",
+        "requested_at": "2026-12-13T02:41:26.581018+00:00"
       }
     },
     "31302": {
@@ -496722,5 +496734,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:41:21.552244+00:00"
+  "updated_at": "2026-12-13T02:41:26.581056+00:00"
 }
