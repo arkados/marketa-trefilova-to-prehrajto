@@ -495866,17 +495866,35 @@
         "source_id": "29859107",
         "display_name": "Nůž pro všechno 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:42:11.944311+00:00"
+      },
+      "claim": {
+        "worker_id": "04a83d32bb2845c6a4fab0135d308e00-shard-0",
+        "claimed_at": "2026-12-13T02:42:16.137986+00:00",
+        "lease_expires_at": "2026-12-13T08:42:16.137986+00:00",
+        "run_id": "49050983794"
       }
     },
     "8103": {
       "attempts": []
     },
     "31337": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713975",
+          "reason": "Request failed for https://sdilej.cz/34713975/konec-krale-delfinu-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:42:16.487805+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713975",
         "display_name": "The Last Dolphin King 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:42:12.276944+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713975",
+        "requested_at": "2026-12-13T02:42:16.487784+00:00"
       }
     },
     "16803": {
@@ -496829,5 +496847,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:42:12.276966+00:00"
+  "updated_at": "2026-12-13T02:42:16.487809+00:00"
 }
