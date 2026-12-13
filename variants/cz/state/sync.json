@@ -496433,15 +496433,32 @@
       }
     },
     "14677": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30160161",
+          "reason": "Request failed for https://sdilej.cz/30160161/kost-v-krku-komedie-1973-cz-film.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:45:18.271520+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30160161",
         "display_name": "Kost v krku 720p CZ Dabing",
         "planned_at": "2026-12-13T02:45:12.946540+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30160161",
+        "requested_at": "2026-12-13T02:45:18.271498+00:00"
       }
     },
     "17192": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "13617718",
+        "display_name": "The Secret Garden (2017) SD CZ Dabing",
+        "planned_at": "2026-12-13T02:45:17.831095+00:00"
+      }
     },
     "16602": {
       "attempts": []
@@ -497306,5 +497323,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:45:12.946564+00:00"
+  "updated_at": "2026-12-13T02:45:18.271526+00:00"
 }
