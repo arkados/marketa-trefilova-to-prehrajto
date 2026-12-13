@@ -770,4 +770,4 @@ Attach subtitles only after target processing has finished.
 | Late Night with the Devil 1080p CZ titulky | 32010721 | https://sdilej.cz/28842320/late.night.with.the.devil-2023-cztit-v-obraze-1080p.mkv | Complete: Czech subtitles verified |
 | Greyhound 4K CZ titulky | 32010964 | https://sdilej.cz/34643125/greyhound-bitva-o-atlantik-2020-valecny-ceske.titulky.mp4 | Complete: Czech subtitles verified |
 | Strange Darling 1080p CZ titulky | 32011647 | https://sdilej.cz/30703700/strange.darling-2023-sktit-v-obraze-1080p.mkv | Complete: Czech subtitles verified |
-| Dating Amber 1080p CZ titulky | 32033445 | https://sdilej.cz/15647495/dating.amber.2020.1080p.amzn.web-dl.ddp5.1.h.264.cz.tit.mkv | Extract Czech track from exact source after processing |
+| Dating Amber 1080p CZ titulky | 32033445 | https://sdilej.cz/15647495/dating.amber.2020.1080p.amzn.web-dl.ddp5.1.h.264.cz.tit.mkv | Complete: Czech subtitles verified |
