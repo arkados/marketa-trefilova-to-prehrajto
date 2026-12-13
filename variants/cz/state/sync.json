@@ -481532,6 +481532,12 @@
       "source_repair_requested": {
         "source_id": "26750388",
         "requested_at": "2026-12-12T09:49:51.554846+00:00"
+      },
+      "claim": {
+        "worker_id": "2ec3abc690db4f1e8af939a2a2a7bf0b-shard-0",
+        "claimed_at": "2026-12-13T04:22:34.171491+00:00",
+        "lease_expires_at": "2026-12-13T10:22:34.171491+00:00",
+        "run_id": "49050983794"
       }
     },
     "33329": {
@@ -481542,6 +481548,13 @@
           "reason": "Request failed for https://sdilej.cz/34716404/robinsonka-1957-cz.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:49:58.363219+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716404",
+          "reason": "Request failed for https://sdilej.cz/34716404/robinsonka-1957-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:22:34.523997+00:00"
         }
       ],
       "last_plan": {
@@ -481551,7 +481564,7 @@
       },
       "source_repair_requested": {
         "source_id": "34716404",
-        "requested_at": "2026-12-12T09:49:58.363199+00:00"
+        "requested_at": "2026-12-13T04:22:34.523976+00:00"
       }
     },
     "29566": {
@@ -502691,5 +502704,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:22:28.887026+00:00"
+  "updated_at": "2026-12-13T04:22:34.524002+00:00"
 }
