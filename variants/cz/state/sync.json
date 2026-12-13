@@ -495841,11 +495841,23 @@
       }
     },
     "17063": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26842951",
+          "reason": "Request failed for https://sdilej.cz/26842951/jak-najit-lasku-2020-cz-dabing-hd-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:42:07.928098+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26842951",
         "display_name": "False Hopes 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:42:02.719055+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "26842951",
+        "requested_at": "2026-12-13T02:42:07.928071+00:00"
       }
     },
     "34016": {
@@ -496807,5 +496819,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:42:02.719076+00:00"
+  "updated_at": "2026-12-13T02:42:07.928108+00:00"
 }
