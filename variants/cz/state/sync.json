@@ -495195,15 +495195,32 @@
       }
     },
     "18904": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "24887523",
+          "reason": "Request failed for https://sdilej.cz/24887523/labuti-pisen-2015-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:37:53.462644+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "24887523",
         "display_name": "Away and Back SD CZ Dabing",
         "planned_at": "2026-12-13T02:37:48.295330+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "24887523",
+        "requested_at": "2026-12-13T02:37:53.462621+00:00"
       }
     },
     "16732": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "21389836",
+        "display_name": "Driven Underground 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:37:52.997951+00:00"
+      }
     },
     "5050": {
       "attempts": []
@@ -496263,5 +496280,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:37:48.295349+00:00"
+  "updated_at": "2026-12-13T02:37:53.462651+00:00"
 }
