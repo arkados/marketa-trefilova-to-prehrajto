@@ -498522,17 +498522,23 @@
       }
     },
     "8840": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34420656",
+          "reason": "Request failed for https://sdilej.cz/34420656/uprostred-boure-mikaela---1-2025-1080p-cz-dabing-new.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:00:25.652691+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34420656",
         "display_name": "Mikaela 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:00:17.350245+00:00"
       },
-      "claim": {
-        "worker_id": "e0b61d736fa24ee59b309d9b68599802-shard-0",
-        "claimed_at": "2026-12-13T03:00:21.926988+00:00",
-        "lease_expires_at": "2026-12-13T09:00:21.926988+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34420656",
+        "requested_at": "2026-12-13T03:00:25.652672+00:00"
       }
     },
     "9976": {
@@ -499074,5 +499080,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:00:22.288390+00:00"
+  "updated_at": "2026-12-13T03:00:25.652697+00:00"
 }
