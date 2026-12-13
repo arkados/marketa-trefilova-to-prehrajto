@@ -187262,12 +187262,24 @@
       }
     },
     "9468": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34637215",
+          "reason": "Request failed for https://sdilej.cz/34637215/ultima-ratio-2023-cz-titulky.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:28:56.525717+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34637215",
         "display_name": "Ultima Ratio (2023) CZ titulky.mp4",
-        "planned_at": "2026-12-13T02:28:46.010416+00:00",
+        "planned_at": "2026-12-13T02:28:55.802010+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34637215",
+        "requested_at": "2026-12-13T02:28:56.525699+00:00"
       }
     },
     "28442": {
@@ -187275,7 +187287,7 @@
       "last_plan": {
         "source_id": "34710937",
         "display_name": "Patnácté léto (1994) CZ Dabing.mp4",
-        "planned_at": "2026-12-13T02:28:08.728307+00:00",
+        "planned_at": "2026-12-13T02:28:55.910505+00:00",
         "preserve_source_name": true
       }
     },
@@ -187287,5 +187299,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:28:46.010433+00:00"
+  "updated_at": "2026-12-13T02:28:56.525721+00:00"
 }
