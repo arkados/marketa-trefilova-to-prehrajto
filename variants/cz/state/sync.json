@@ -499631,17 +499631,23 @@
       "attempts": []
     },
     "29563": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26851678",
+          "reason": "Request failed for https://sdilej.cz/26851678/pekelna-maturita-2003-pohadka-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:07:27.016291+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26851678",
         "display_name": "Pekelná maturita SD CZ Dabing",
         "planned_at": "2026-12-13T03:07:18.552510+00:00"
       },
-      "claim": {
-        "worker_id": "dd00b29009ad4afdbc760b09b9d85fdf-shard-0",
-        "claimed_at": "2026-12-13T03:07:22.562810+00:00",
-        "lease_expires_at": "2026-12-13T09:07:22.562810+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "26851678",
+        "requested_at": "2026-12-13T03:07:27.016265+00:00"
       }
     },
     "31917": {
@@ -500009,5 +500015,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:07:22.562837+00:00"
+  "updated_at": "2026-12-13T03:07:27.016299+00:00"
 }
