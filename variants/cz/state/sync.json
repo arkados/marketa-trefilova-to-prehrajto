@@ -499811,17 +499811,23 @@
       }
     },
     "31436": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713956",
+          "reason": "Request failed for https://sdilej.cz/34713956/liga-nepotrebnych-2014-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:08:38.464966+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713956",
         "display_name": "Liga nepotřebných SD CZ Dabing",
         "planned_at": "2026-12-13T03:08:31.211649+00:00"
       },
-      "claim": {
-        "worker_id": "39c7c6514be4478dba3941bc733c2805-shard-0",
-        "claimed_at": "2026-12-13T03:08:34.932998+00:00",
-        "lease_expires_at": "2026-12-13T09:08:34.932998+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34713956",
+        "requested_at": "2026-12-13T03:08:38.464942+00:00"
       }
     },
     "7495": {
@@ -500162,5 +500168,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:08:34.933028+00:00"
+  "updated_at": "2026-12-13T03:08:38.464974+00:00"
 }
