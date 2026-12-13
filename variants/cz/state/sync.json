@@ -494941,11 +494941,23 @@
       }
     },
     "16759": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34775039",
+          "reason": "Request failed for https://sdilej.cz/34775039/prazdninova-laska-2016-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:36:21.081789+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34775039",
         "display_name": "Summer Love 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:36:15.739960+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34775039",
+        "requested_at": "2026-12-13T02:36:21.081772+00:00"
       }
     },
     "8726": {
@@ -496048,5 +496060,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:36:16.184780+00:00"
+  "updated_at": "2026-12-13T02:36:21.081792+00:00"
 }
