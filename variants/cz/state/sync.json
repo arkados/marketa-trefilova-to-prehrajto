@@ -497442,17 +497442,23 @@
       }
     },
     "14435": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27866550",
+          "reason": "Request failed for https://sdilej.cz/27866550/zachranena.svatba.2021.webrip.1080p.cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:52:22.140698+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "27866550",
         "display_name": "Save the Wedding 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:52:16.592986+00:00"
       },
-      "claim": {
-        "worker_id": "6f06cbadb2c0448ebe8af0b99772ee99-shard-0",
-        "claimed_at": "2026-12-13T02:52:18.141571+00:00",
-        "lease_expires_at": "2026-12-13T08:52:18.141571+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "27866550",
+        "requested_at": "2026-12-13T02:52:22.140677+00:00"
       }
     },
     "26632": {
@@ -498179,5 +498185,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:52:18.519812+00:00"
+  "updated_at": "2026-12-13T02:52:22.140705+00:00"
 }
