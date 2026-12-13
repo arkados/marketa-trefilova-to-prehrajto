@@ -483881,6 +483881,12 @@
       "source_repair_requested": {
         "source_id": "34787791",
         "requested_at": "2026-12-12T10:07:38.270333+00:00"
+      },
+      "claim": {
+        "worker_id": "bcb0814b5b5e4cc881cb67507aa98455-shard-0",
+        "claimed_at": "2026-12-13T04:33:18.320186+00:00",
+        "lease_expires_at": "2026-12-13T10:33:18.320186+00:00",
+        "run_id": "49050983794"
       }
     },
     "24526": {
@@ -483891,6 +483897,13 @@
           "reason": "Request failed for https://sdilej.cz/34705932/u-svateho-antonicka-1933-cz.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:07:45.023547+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34705932",
+          "reason": "Request failed for https://sdilej.cz/34705932/u-svateho-antonicka-1933-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:33:18.695848+00:00"
         }
       ],
       "last_plan": {
@@ -483900,7 +483913,7 @@
       },
       "source_repair_requested": {
         "source_id": "34705932",
-        "requested_at": "2026-12-12T10:07:45.023532+00:00"
+        "requested_at": "2026-12-13T04:33:18.695825+00:00"
       }
     },
     "13333": {
@@ -503300,5 +503313,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:33:13.452730+00:00"
+  "updated_at": "2026-12-13T04:33:18.695852+00:00"
 }
