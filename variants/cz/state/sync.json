@@ -499148,15 +499148,32 @@
       }
     },
     "27546": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34710105",
+          "reason": "Request failed for https://sdilej.cz/34710105/normandie-2011-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:04:28.011337+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34710105",
         "display_name": "Red Rose of Normandy SD CZ Dabing",
         "planned_at": "2026-12-13T03:04:22.176163+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34710105",
+        "requested_at": "2026-12-13T03:04:28.011310+00:00"
       }
     },
     "12362": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33793596",
+        "display_name": "Dante's Peak 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:04:27.648066+00:00"
+      }
     },
     "6033": {
       "attempts": []
@@ -499601,5 +499618,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:04:22.902712+00:00"
+  "updated_at": "2026-12-13T03:04:28.011345+00:00"
 }
