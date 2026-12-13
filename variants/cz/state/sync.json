@@ -482608,16 +482608,23 @@
           "reason": "Request failed for https://sdilej.cz/34876224/pani-edisoni-1987-cz-dabing-1080p-fhd.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:57:41.140005+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34876224",
+          "reason": "Request failed for https://sdilej.cz/34876224/pani-edisoni-1987-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:27:20.464283+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34876224",
         "display_name": "Páni Edisoni 1080p CZ Dabing",
-        "planned_at": "2026-12-12T09:57:33.664954+00:00"
+        "planned_at": "2026-12-13T04:27:18.564407+00:00"
       },
       "source_repair_requested": {
         "source_id": "34876224",
-        "requested_at": "2026-12-12T09:57:41.139985+00:00"
+        "requested_at": "2026-12-13T04:27:20.464265+00:00"
       }
     },
     "13128": {
@@ -482633,11 +482640,17 @@
       "last_plan": {
         "source_id": "33399960",
         "display_name": "Červená ještěrka SD CZ Dabing",
-        "planned_at": "2026-12-12T09:57:40.663302+00:00"
+        "planned_at": "2026-12-13T04:27:18.963316+00:00"
       },
       "source_repair_requested": {
         "source_id": "33399960",
         "requested_at": "2026-12-12T09:57:48.592007+00:00"
+      },
+      "claim": {
+        "worker_id": "77f6344c4e814f3e981014b8636eceaa-shard-0",
+        "claimed_at": "2026-12-13T04:27:20.107689+00:00",
+        "lease_expires_at": "2026-12-13T10:27:20.107689+00:00",
+        "run_id": "49050983794"
       }
     },
     "33429": {
@@ -502977,5 +502990,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:27:12.584983+00:00"
+  "updated_at": "2026-12-13T04:27:20.464288+00:00"
 }
