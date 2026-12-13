@@ -497782,15 +497782,32 @@
       }
     },
     "15923": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31675206",
+          "reason": "Request failed for https://sdilej.cz/31675206/sane-smrti-schlitter-1080p-bluray-x264-dts-fr-ac3-5.1-cz-2023.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:54:59.463102+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31675206",
         "display_name": "Schlitter 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:54:52.784753+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31675206",
+        "requested_at": "2026-12-13T02:54:59.463076+00:00"
       }
     },
     "7868": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34667541",
+        "display_name": "The Gabby Petito Story 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:54:59.024497+00:00"
+      }
     },
     "9789": {
       "attempts": []
@@ -498445,5 +498462,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:54:53.123825+00:00"
+  "updated_at": "2026-12-13T02:54:59.463111+00:00"
 }
