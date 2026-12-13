@@ -479737,6 +479737,13 @@
           "reason": "Request failed for https://sdilej.cz/35124356/klicka.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:34:54.305209+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35124356",
+          "reason": "Request failed for https://sdilej.cz/35124356/klicka.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:13:40.703822+00:00"
         }
       ],
       "last_plan": {
@@ -479746,13 +479753,7 @@
       },
       "source_repair_requested": {
         "source_id": "35124356",
-        "requested_at": "2026-12-12T09:34:54.305179+00:00"
-      },
-      "claim": {
-        "worker_id": "7b94d45e6a9247ef92b77e8a4764783b-shard-0",
-        "claimed_at": "2026-12-13T04:13:37.069455+00:00",
-        "lease_expires_at": "2026-12-13T10:13:37.069455+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:13:40.703803+00:00"
       }
     },
     "32096": {
@@ -502242,5 +502243,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:13:37.414083+00:00"
+  "updated_at": "2026-12-13T04:13:40.703829+00:00"
 }
