@@ -361548,13 +361548,6 @@
           "source_id": "34477489",
           "reason": "Source detail has no authenticated download link; source_id=34477489",
           "permanent": false,
-          "attempted_at": "2026-12-09T10:37:41.986027+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34477489",
-          "reason": "Source detail has no authenticated download link; source_id=34477489",
-          "permanent": false,
           "attempted_at": "2026-12-10T10:42:08.078338+00:00"
         },
         {
@@ -361563,6 +361556,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34477489",
           "permanent": false,
           "attempted_at": "2026-12-11T10:42:23.669485+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34477489",
+          "reason": "Request failed for https://sdilej.cz/34477489/cerny-telefon-2-2025-2160p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:04:22.215314+00:00"
         }
       ],
       "last_plan": {
@@ -361572,13 +361572,7 @@
       },
       "source_repair_requested": {
         "source_id": "34477489",
-        "requested_at": "2026-12-11T10:42:23.669466+00:00"
-      },
-      "claim": {
-        "worker_id": "cf501e06c3484864b2708b2a0e9c63d1-shard-0",
-        "claimed_at": "2026-12-13T04:04:18.822658+00:00",
-        "lease_expires_at": "2026-12-13T10:04:18.822658+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:04:22.215287+00:00"
       }
     },
     "8216": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:04:18.822691+00:00"
+  "updated_at": "2026-12-13T04:04:22.215322+00:00"
 }
