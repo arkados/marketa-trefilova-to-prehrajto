@@ -494881,15 +494881,32 @@
       }
     },
     "13999": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21473538",
+          "reason": "Request failed for https://sdilej.cz/21473538/ztracena-sestra-who-wants-me-dead-cz-1080p-2020-malasorte.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:36:04.108516+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "21473538",
         "display_name": "Who Wants Me Dead? 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:35:58.812018+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "21473538",
+        "requested_at": "2026-12-13T02:36:04.108494+00:00"
       }
     },
     "15341": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34692234",
+        "display_name": "Cloudy with a Chance of Christmas 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:36:03.753498+00:00"
+      }
     },
     "37310": {
       "attempts": []
@@ -495997,5 +496014,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:35:59.285045+00:00"
+  "updated_at": "2026-12-13T02:36:04.108521+00:00"
 }
