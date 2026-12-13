@@ -224640,7 +224640,7 @@
       "last_plan": {
         "source_id": "34719985",
         "display_name": "Zwanger & Co 1080p CZ Dabing",
-        "planned_at": "2026-12-12T21:44:41.642731+00:00"
+        "planned_at": "2026-12-13T02:25:15.827708+00:00"
       },
       "previous_target_id": "31269958",
       "prepared": {
@@ -224648,6 +224648,12 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-23T02:57:49.238530+00:00",
         "relay_source_id": "34719985"
+      },
+      "claim": {
+        "worker_id": "c0f3ea84f98e4a5a86f063b8ed7aa78c-shard-0",
+        "claimed_at": "2026-12-13T02:25:17.539628+00:00",
+        "lease_expires_at": "2026-12-13T08:25:17.539628+00:00",
+        "run_id": "49050983794"
       }
     },
     "34314": {
@@ -494061,15 +494067,32 @@
       }
     },
     "17081": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13484668",
+          "reason": "Request failed for https://sdilej.cz/13484668/escaping.dad.2017.cz.webrip.xvid.dd2.0-bst.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:25:17.896344+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13484668",
         "display_name": "Escaping Dad SD CZ Dabing",
-        "planned_at": "2026-12-13T02:25:07.791648+00:00"
+        "planned_at": "2026-12-13T02:25:16.191769+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13484668",
+        "requested_at": "2026-12-13T02:25:17.896326+00:00"
       }
     },
     "37503": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34825554",
+        "display_name": "If I Go Missing 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:25:16.606424+00:00"
+      }
     },
     "16541": {
       "attempts": []
@@ -495300,5 +495323,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:25:12.246608+00:00"
+  "updated_at": "2026-12-13T02:25:17.896347+00:00"
 }
