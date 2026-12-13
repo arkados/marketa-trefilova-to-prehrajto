@@ -188231,12 +188231,24 @@
       }
     },
     "29404": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34711887",
+          "reason": "Request failed for https://sdilej.cz/34711887/doktorka-k-nakousnuti-2016-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:08:29.323020+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34711887",
         "display_name": "Doktorka k nakousnutí (2016) CZ Dabing.mp4",
         "planned_at": "2026-12-13T14:08:24.118491+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34711887",
+        "requested_at": "2026-12-13T14:08:29.322990+00:00"
       }
     },
     "35718": {
@@ -188265,5 +188277,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:08:24.118508+00:00"
+  "updated_at": "2026-12-13T14:08:29.323027+00:00"
 }
