@@ -187115,12 +187115,24 @@
       }
     },
     "26998": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34773065",
+          "reason": "Request failed for https://sdilej.cz/34773065/blonde.-purple-2021-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:16:35.847253+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34773065",
         "display_name": "BLONDE. Purple (2021).mp4",
         "planned_at": "2026-12-13T02:16:27.551242+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34773065",
+        "requested_at": "2026-12-13T02:16:35.847227+00:00"
       }
     },
     "25939": {
@@ -187161,5 +187173,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:16:27.551258+00:00"
+  "updated_at": "2026-12-13T02:16:35.847260+00:00"
 }
