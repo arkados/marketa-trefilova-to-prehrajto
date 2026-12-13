@@ -496453,15 +496453,32 @@
       }
     },
     "17192": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "13617718",
+          "reason": "Request failed for https://sdilej.cz/13617718/tajuplna-zahrada-the.secret.garden.2017.480p.webrip.cz.dabing.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:45:31.845284+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "13617718",
         "display_name": "The Secret Garden (2017) SD CZ Dabing",
         "planned_at": "2026-12-13T02:45:25.763094+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "13617718",
+        "requested_at": "2026-12-13T02:45:31.845260+00:00"
       }
     },
     "16602": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30617936",
+        "display_name": "Tainted (2020) 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:45:31.422815+00:00"
+      }
     },
     "9501": {
       "attempts": []
@@ -497323,5 +497340,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:45:25.763110+00:00"
+  "updated_at": "2026-12-13T02:45:31.845292+00:00"
 }
