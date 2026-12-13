@@ -256753,13 +256753,6 @@
           "source_id": "5851841",
           "target_video_id": "31331202",
           "permanent": false,
-          "attempted_at": "2026-12-11T11:02:14.153618+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "5851841",
-          "target_video_id": "31331202",
-          "permanent": false,
           "attempted_at": "2026-12-11T15:10:29.566246+00:00"
         },
         {
@@ -256769,6 +256762,13 @@
           "target_video_id": "31331202",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T22:58:30.280867+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "5851841",
+          "target_video_id": "31331202",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:32:03.156157+00:00"
         }
       ],
       "last_plan": {
@@ -256782,12 +256782,6 @@
         "size_bytes": 2406514688,
         "prepared_at": "2026-11-24T10:23:30.558930+00:00",
         "relay_source_id": "5851841"
-      },
-      "claim": {
-        "worker_id": "b2ab008d952a41b485061626c6296bb9-shard-0",
-        "claimed_at": "2026-12-13T02:31:57.891022+00:00",
-        "lease_expires_at": "2026-12-13T08:31:57.891022+00:00",
-        "run_id": "49050983794"
       }
     },
     "5440": {
@@ -494346,6 +494340,12 @@
         "source_id": "34695241",
         "display_name": "October Kiss 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:31:58.692918+00:00"
+      },
+      "claim": {
+        "worker_id": "0927f9a2055d4fb296c96330d797d411-shard-0",
+        "claimed_at": "2026-12-13T02:32:02.790320+00:00",
+        "lease_expires_at": "2026-12-13T08:32:02.790320+00:00",
+        "run_id": "49050983794"
       }
     },
     "14970": {
@@ -495538,5 +495538,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:31:58.692939+00:00"
+  "updated_at": "2026-12-13T02:32:03.156181+00:00"
 }
