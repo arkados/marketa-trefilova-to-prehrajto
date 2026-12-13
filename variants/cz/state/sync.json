@@ -493612,17 +493612,23 @@
       }
     },
     "9686": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33506242",
+          "reason": "Request failed for https://sdilej.cz/33506242/loveni-2019-cz-dab-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:14:42.167674+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33506242",
         "display_name": "LOVEní 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:14:33.867657+00:00"
       },
-      "claim": {
-        "worker_id": "32b62b2190964b55ab78d6283dfd50a0-shard-0",
-        "claimed_at": "2026-12-13T02:14:38.382273+00:00",
-        "lease_expires_at": "2026-12-13T08:14:38.382273+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "33506242",
+        "requested_at": "2026-12-13T02:14:42.167647+00:00"
       }
     },
     "15165": {
@@ -494931,5 +494937,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:14:38.745342+00:00"
+  "updated_at": "2026-12-13T02:14:42.167682+00:00"
 }
