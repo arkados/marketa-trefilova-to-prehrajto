@@ -403168,13 +403168,6 @@
           "source_id": "32953332",
           "target_video_id": "31575327",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:32:18.247209+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32953332",
-          "target_video_id": "31575327",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:40:37.447732+00:00"
         },
         {
@@ -403183,6 +403176,13 @@
           "target_video_id": "31575327",
           "permanent": false,
           "attempted_at": "2026-12-12T11:50:31.570292+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32953332",
+          "target_video_id": "31575327",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:20:19.935325+00:00"
         }
       ],
       "last_plan": {
@@ -403196,12 +403196,6 @@
         "size_bytes": 1953190857,
         "prepared_at": "2026-11-30T15:26:55.113992+00:00",
         "relay_source_id": "32953332"
-      },
-      "claim": {
-        "worker_id": "d5f2238c6d364b2abbf40b9c48ea71f1-shard-0",
-        "claimed_at": "2026-12-13T14:20:13.090524+00:00",
-        "lease_expires_at": "2026-12-13T20:20:13.090524+00:00",
-        "run_id": "49099241424"
       }
     },
     "7288": {
@@ -403416,7 +403410,7 @@
       "last_plan": {
         "source_id": "34850712",
         "display_name": "Failure to Launch 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:20:15.505662+00:00"
+        "planned_at": "2026-12-13T14:20:21.032216+00:00"
       },
       "previous_target_id": "31575411",
       "prepared": {
@@ -501059,6 +501053,13 @@
           "reason": "Request failed for https://sdilej.cz/21389836/hra-zla-driven.underground.2015.1080p-cz-dabing.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:38:03.234350+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21389836",
+          "reason": "Request failed for https://sdilej.cz/21389836/hra-zla-driven.underground.2015.1080p-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:20:21.516929+00:00"
         }
       ],
       "last_plan": {
@@ -501068,7 +501069,7 @@
       },
       "source_repair_requested": {
         "source_id": "21389836",
-        "requested_at": "2026-12-13T02:38:03.234333+00:00"
+        "requested_at": "2026-12-13T14:20:21.516911+00:00"
       }
     },
     "5050": {
@@ -507807,5 +507808,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:20:16.026494+00:00"
+  "updated_at": "2026-12-13T14:20:21.516936+00:00"
 }
