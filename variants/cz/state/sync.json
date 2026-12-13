@@ -289793,13 +289793,6 @@
           "source_id": "34849941",
           "reason": "Source detail has no authenticated download link; source_id=34849941",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:16:55.944711+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34849941",
-          "reason": "Source detail has no authenticated download link; source_id=34849941",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:35:01.584805+00:00"
         },
         {
@@ -289808,6 +289801,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34849941",
           "permanent": false,
           "attempted_at": "2026-12-11T00:35:55.408663+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34849941",
+          "reason": "Request failed for https://sdilej.cz/34849941/vetrelec-covenant-2017-en-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:55:09.733822+00:00"
         }
       ],
       "last_plan": {
@@ -289817,13 +289817,7 @@
       },
       "source_repair_requested": {
         "source_id": "34849941",
-        "requested_at": "2026-12-11T00:35:55.408640+00:00"
-      },
-      "claim": {
-        "worker_id": "9ce2fed3cf6e4d7c9eb88a1c79bc95af-shard-0",
-        "claimed_at": "2026-12-13T03:55:05.893148+00:00",
-        "lease_expires_at": "2026-12-13T09:55:05.893148+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:55:09.733802+00:00"
       }
     },
     "4603": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:55:06.283441+00:00"
+  "updated_at": "2026-12-13T03:55:09.733827+00:00"
 }
