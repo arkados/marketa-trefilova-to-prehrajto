@@ -497276,17 +497276,23 @@
       }
     },
     "13958": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34684639",
+          "reason": "Request failed for https://sdilej.cz/34684639/andel-smrti-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:51:00.641455+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34684639",
         "display_name": "Munchausen By Internet 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:50:52.246310+00:00"
       },
-      "claim": {
-        "worker_id": "28cb907e568647e291336af9ecd8a06b-shard-0",
-        "claimed_at": "2026-12-13T02:50:56.498098+00:00",
-        "lease_expires_at": "2026-12-13T08:50:56.498098+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34684639",
+        "requested_at": "2026-12-13T02:51:00.641435+00:00"
       }
     },
     "27194": {
@@ -498020,5 +498026,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:50:56.895121+00:00"
+  "updated_at": "2026-12-13T02:51:00.641462+00:00"
 }
