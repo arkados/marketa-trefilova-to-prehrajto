@@ -495766,14 +495766,32 @@
         "source_id": "23773169",
         "display_name": "Jewel 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:41:30.631129+00:00"
+      },
+      "claim": {
+        "worker_id": "ffc0493d164141ba939dfaf8e7a2d7e2-shard-0",
+        "claimed_at": "2026-12-13T02:41:34.852880+00:00",
+        "lease_expires_at": "2026-12-13T08:41:34.852880+00:00",
+        "run_id": "49050983794"
       }
     },
     "14554": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33826115",
+          "reason": "Request failed for https://sdilej.cz/33826115/temne-podezreni-2021-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:41:35.266746+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33826115",
         "display_name": "The Boathouse 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:41:30.969317+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33826115",
+        "requested_at": "2026-12-13T02:41:35.266712+00:00"
       }
     },
     "16394": {
@@ -496744,5 +496762,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:41:30.969337+00:00"
+  "updated_at": "2026-12-13T02:41:35.266754+00:00"
 }
