@@ -481441,6 +481441,13 @@
           "reason": "Request failed for https://sdilej.cz/30647722/pohled-do-oci.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:49:16.322905+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30647722",
+          "reason": "Request failed for https://sdilej.cz/30647722/pohled-do-oci.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:22:10.647112+00:00"
         }
       ],
       "last_plan": {
@@ -481450,7 +481457,7 @@
       },
       "source_repair_requested": {
         "source_id": "30647722",
-        "requested_at": "2026-12-12T09:49:16.322886+00:00"
+        "requested_at": "2026-12-13T04:22:10.647095+00:00"
       }
     },
     "37540": {
@@ -481471,6 +481478,12 @@
       "source_repair_requested": {
         "source_id": "28307613",
         "requested_at": "2026-12-12T09:49:24.828736+00:00"
+      },
+      "claim": {
+        "worker_id": "ab690669d748485da74f56e5a16fe0be-shard-0",
+        "claimed_at": "2026-12-13T04:22:10.273306+00:00",
+        "lease_expires_at": "2026-12-13T10:22:10.273306+00:00",
+        "run_id": "49050983794"
       }
     },
     "12665": {
@@ -502670,5 +502683,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:22:05.130019+00:00"
+  "updated_at": "2026-12-13T04:22:10.647117+00:00"
 }
