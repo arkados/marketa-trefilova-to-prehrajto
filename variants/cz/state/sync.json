@@ -223438,7 +223438,7 @@
       "last_plan": {
         "source_id": "28565891",
         "display_name": "Dark Blue 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:23:06.197684+00:00"
+        "planned_at": "2026-12-13T02:23:19.820851+00:00"
       },
       "previous_target_id": "31268558",
       "prepared": {
@@ -493975,11 +493975,23 @@
       }
     },
     "34191": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34788208",
+          "reason": "Request failed for https://sdilej.cz/34788208/josefina-1968-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:23:20.138815+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34788208",
         "display_name": "Josefina 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:23:06.535703+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34788208",
+        "requested_at": "2026-12-13T02:23:20.138790+00:00"
       }
     },
     "15093": {
@@ -495231,5 +495243,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:23:14.890023+00:00"
+  "updated_at": "2026-12-13T02:23:20.138822+00:00"
 }
