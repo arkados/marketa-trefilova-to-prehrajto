@@ -501955,14 +501955,26 @@
       }
     },
     "37004": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34909625",
+          "reason": "Request failed for https://sdilej.cz/34909625/janek-ledecky-vsechno-bude-fajn-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:21:02.636469+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34909625",
         "display_name": "Janek Ledecký - Všechno bude fajn 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:20:58.118218+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34909625",
+        "requested_at": "2026-12-13T03:21:02.636451+00:00"
       }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:20:58.118234+00:00"
+  "updated_at": "2026-12-13T03:21:02.636473+00:00"
 }
