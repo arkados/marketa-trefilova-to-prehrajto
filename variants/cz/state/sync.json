@@ -151429,7 +151429,7 @@
       "last_plan": {
         "source_id": "34712153",
         "display_name": "Punching the World 1080p CZ Dabing",
-        "planned_at": "2026-12-12T11:52:41.758348+00:00"
+        "planned_at": "2026-12-13T14:22:34.666226+00:00"
       },
       "previous_target_id": "30987770",
       "prepared": {
@@ -151437,6 +151437,12 @@
         "size_bytes": 4300000000,
         "prepared_at": "2026-11-11T05:59:52.831179+00:00",
         "relay_source_id": "34712153"
+      },
+      "claim": {
+        "worker_id": "aa728ce2dd1c4301a1b7d6e70cdb1a89-shard-0",
+        "claimed_at": "2026-12-13T14:22:37.433328+00:00",
+        "lease_expires_at": "2026-12-13T20:22:37.433328+00:00",
+        "run_id": "49099241424"
       }
     },
     "11200": {
@@ -501275,16 +501281,23 @@
           "reason": "Request failed for https://sdilej.cz/33756366/what.happens.in.miami.webrip.cz.2024.1080p-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:39:10.215828+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33756366",
+          "reason": "Request failed for https://sdilej.cz/33756366/what.happens.in.miami.webrip.cz.2024.1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:22:37.923179+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33756366",
         "display_name": "What Happens in Miami 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:22:24.373095+00:00"
+        "planned_at": "2026-12-13T14:22:35.657926+00:00"
       },
       "source_repair_requested": {
         "source_id": "33756366",
-        "requested_at": "2026-12-13T02:39:10.215805+00:00"
+        "requested_at": "2026-12-13T14:22:37.923162+00:00"
       }
     },
     "14401": {
@@ -501300,7 +501313,7 @@
       "last_plan": {
         "source_id": "34686234",
         "display_name": "The Captive Nanny 1080p CZ Dabing",
-        "planned_at": "2026-12-13T02:39:15.075494+00:00"
+        "planned_at": "2026-12-13T14:22:36.233188+00:00"
       },
       "source_repair_requested": {
         "source_id": "34686234",
@@ -507863,5 +507876,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:22:30.347059+00:00"
+  "updated_at": "2026-12-13T14:22:37.923184+00:00"
 }
