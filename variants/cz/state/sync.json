@@ -495415,17 +495415,23 @@
       }
     },
     "17537": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12904689",
+          "reason": "Request failed for https://sdilej.cz/12904689/sesterstvo-the-sisterhood-2019-cz-dabing.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:39:23.299105+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12904689",
         "display_name": "The Sisterhood SD CZ Dabing",
         "planned_at": "2026-12-13T02:39:15.434839+00:00"
       },
-      "claim": {
-        "worker_id": "4fe8db58eff240a0aab50f02ea21208c-shard-0",
-        "claimed_at": "2026-12-13T02:39:19.445688+00:00",
-        "lease_expires_at": "2026-12-13T08:39:19.445688+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "12904689",
+        "requested_at": "2026-12-13T02:39:23.299080+00:00"
       }
     },
     "16688": {
@@ -496456,5 +496462,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:39:19.827871+00:00"
+  "updated_at": "2026-12-13T02:39:23.299112+00:00"
 }
