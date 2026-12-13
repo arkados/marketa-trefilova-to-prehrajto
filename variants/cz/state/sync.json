@@ -496073,17 +496073,23 @@
       "attempts": []
     },
     "37491": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34810218",
+          "reason": "Request failed for https://sdilej.cz/34810218/necekana-rodina-komedie-usa-2022-czdab.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:43:23.547284+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34810218",
         "display_name": "Unexpected (2022) 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:43:18.379168+00:00"
       },
-      "claim": {
-        "worker_id": "30546a3cc686408b9b32f0000ac5aed9-shard-0",
-        "claimed_at": "2026-12-13T02:43:19.571870+00:00",
-        "lease_expires_at": "2026-12-13T08:43:19.571870+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34810218",
+        "requested_at": "2026-12-13T02:43:23.547263+00:00"
       }
     },
     "32809": {
@@ -497006,5 +497012,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:43:20.023044+00:00"
+  "updated_at": "2026-12-13T02:43:23.547288+00:00"
 }
