@@ -482446,16 +482446,23 @@
           "reason": "Request failed for https://sdilej.cz/32500443/utek-ze-serialu-1989-cz-cz-1080p-webrip-.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:56:43.645220+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32500443",
+          "reason": "Request failed for https://sdilej.cz/32500443/utek-ze-serialu-1989-cz-cz-1080p-webrip-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:26:42.029198+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32500443",
         "display_name": "Útěk ze seriálu 1080p CZ Dabing",
-        "planned_at": "2026-12-12T09:56:41.083563+00:00"
+        "planned_at": "2026-12-13T04:26:39.556811+00:00"
       },
       "source_repair_requested": {
         "source_id": "32500443",
-        "requested_at": "2026-12-12T09:56:43.645188+00:00"
+        "requested_at": "2026-12-13T04:26:42.029180+00:00"
       }
     },
     "32363": {
@@ -482471,11 +482478,17 @@
       "last_plan": {
         "source_id": "5033053",
         "display_name": "Jak se ševcem šili čerti SD CZ Dabing",
-        "planned_at": "2026-12-12T09:56:41.634466+00:00"
+        "planned_at": "2026-12-13T04:26:40.534760+00:00"
       },
       "source_repair_requested": {
         "source_id": "5033053",
         "requested_at": "2026-12-12T09:56:48.536478+00:00"
+      },
+      "claim": {
+        "worker_id": "08554aa331f44b4dbfc48a780f51c5ab-shard-0",
+        "claimed_at": "2026-12-13T04:26:41.691653+00:00",
+        "lease_expires_at": "2026-12-13T10:26:41.691653+00:00",
+        "run_id": "49050983794"
       }
     },
     "16899": {
@@ -502935,5 +502948,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:26:35.366999+00:00"
+  "updated_at": "2026-12-13T04:26:42.029202+00:00"
 }
