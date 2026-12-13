@@ -497942,15 +497942,32 @@
       }
     },
     "37017": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33063825",
+          "reason": "Request failed for https://sdilej.cz/33063825/svabi-2025-cz-dab.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:55:52.918137+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33063825",
         "display_name": "Švábi 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:55:47.556681+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33063825",
+        "requested_at": "2026-12-13T02:55:52.918111+00:00"
       }
     },
     "15684": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32276856",
+        "display_name": "The Hunted (2024) 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:55:52.484780+00:00"
+      }
     },
     "28969": {
       "attempts": []
@@ -498581,5 +498598,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:55:47.995404+00:00"
+  "updated_at": "2026-12-13T02:55:52.918144+00:00"
 }
