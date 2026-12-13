@@ -497401,14 +497401,32 @@
         "source_id": "34721632",
         "display_name": "From the Shadows (2009) 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:51:58.683845+00:00"
+      },
+      "claim": {
+        "worker_id": "f394f3d53bb54bfba5bba553fe3efece-shard-0",
+        "claimed_at": "2026-12-13T02:52:03.280354+00:00",
+        "lease_expires_at": "2026-12-13T08:52:03.280354+00:00",
+        "run_id": "49050983794"
       }
     },
     "19076": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32847911",
+          "reason": "Request failed for https://sdilej.cz/32847911/falesny-pribeh-james-maslow-haley-webb-brittany-underwood-2017-komedie-romanticky-bdrip.-1080p.-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:52:03.635859+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32847911",
         "display_name": "It Happened One Valentine's 720p CZ Dabing",
         "planned_at": "2026-12-13T02:51:59.020414+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32847911",
+        "requested_at": "2026-12-13T02:52:03.635841+00:00"
       }
     },
     "14435": {
@@ -498121,5 +498139,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:51:59.020433+00:00"
+  "updated_at": "2026-12-13T02:52:03.635863+00:00"
 }
