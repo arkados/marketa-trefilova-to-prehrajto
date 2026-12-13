@@ -493001,6 +493001,12 @@
       "source_repair_requested": {
         "source_id": "34695102",
         "requested_at": "2026-12-12T11:54:06.170482+00:00"
+      },
+      "claim": {
+        "worker_id": "a1af1e4b0bb643ae8eb3a1b6090396ab-shard-0",
+        "claimed_at": "2026-12-13T05:19:00.924536+00:00",
+        "lease_expires_at": "2026-12-13T11:19:00.924536+00:00",
+        "run_id": "49050983794"
       }
     },
     "14248": {
@@ -493011,6 +493017,13 @@
           "reason": "Request failed for https://sdilej.cz/34685983/pustina-mercy-2022-cz-dabing.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:54:35.913923+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34685983",
+          "reason": "Request failed for https://sdilej.cz/34685983/pustina-mercy-2022-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:19:01.359902+00:00"
         }
       ],
       "last_plan": {
@@ -493020,7 +493033,7 @@
       },
       "source_repair_requested": {
         "source_id": "34685983",
-        "requested_at": "2026-12-12T11:54:35.913902+00:00"
+        "requested_at": "2026-12-13T05:19:01.359882+00:00"
       }
     },
     "11938": {
@@ -505659,5 +505672,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:18:55.615112+00:00"
+  "updated_at": "2026-12-13T05:19:01.359908+00:00"
 }
