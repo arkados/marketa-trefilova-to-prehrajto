@@ -371324,13 +371324,6 @@
           "source_id": "31598142",
           "reason": "Source detail has no authenticated download link; source_id=31598142",
           "permanent": false,
-          "attempted_at": "2026-12-09T11:09:49.191359+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31598142",
-          "reason": "Source detail has no authenticated download link; source_id=31598142",
-          "permanent": false,
           "attempted_at": "2026-12-10T11:10:06.371733+00:00"
         },
         {
@@ -371339,6 +371332,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31598142",
           "permanent": false,
           "attempted_at": "2026-12-11T11:10:13.470386+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31598142",
+          "reason": "Request failed for https://sdilej.cz/31598142/my-oxford-year-muj-oxfordsky-rok-2025-4k-h265-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:05:21.476576+00:00"
         }
       ],
       "last_plan": {
@@ -371348,13 +371348,7 @@
       },
       "source_repair_requested": {
         "source_id": "31598142",
-        "requested_at": "2026-12-11T11:10:13.470367+00:00"
-      },
-      "claim": {
-        "worker_id": "e4db3153b9164efea918cc5a53543689-shard-0",
-        "claimed_at": "2026-12-13T04:05:17.724592+00:00",
-        "lease_expires_at": "2026-12-13T10:05:17.724592+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:05:21.476542+00:00"
       }
     },
     "26471": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:05:18.087494+00:00"
+  "updated_at": "2026-12-13T04:05:21.476584+00:00"
 }
