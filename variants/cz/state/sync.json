@@ -498039,11 +498039,23 @@
       }
     },
     "16170": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32319623",
+          "reason": "Request failed for https://sdilej.cz/32319623/influencerky-2024-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:56:48.063910+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32319623",
         "display_name": "Dziewczyna influencera 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:56:41.897531+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32319623",
+        "requested_at": "2026-12-13T02:56:48.063886+00:00"
       }
     },
     "36778": {
@@ -498052,6 +498064,12 @@
         "source_id": "26565871",
         "display_name": "Zlatá panna 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:56:42.214059+00:00"
+      },
+      "claim": {
+        "worker_id": "0621d374469c4ab3b40aca27b11f721d-shard-0",
+        "claimed_at": "2026-12-13T02:56:47.674263+00:00",
+        "lease_expires_at": "2026-12-13T08:56:47.674263+00:00",
+        "run_id": "49050983794"
       }
     },
     "36779": {
@@ -498665,5 +498683,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:56:42.214079+00:00"
+  "updated_at": "2026-12-13T02:56:48.063914+00:00"
 }
