@@ -129622,7 +129622,7 @@
       "last_plan": {
         "source_id": "32994723",
         "display_name": "Superman II 4K CZ Dabing",
-        "planned_at": "2026-12-13T01:45:47.064412+00:00"
+        "planned_at": "2026-12-13T01:46:11.564925+00:00"
       },
       "previous_target_id": "30984651",
       "prepared": {
@@ -129630,6 +129630,12 @@
         "size_bytes": 5600000000,
         "prepared_at": "2026-11-10T17:13:25.479454+00:00",
         "relay_source_id": "32994723"
+      },
+      "claim": {
+        "worker_id": "899484335afb45deab64caa7d05c12a0-shard-0",
+        "claimed_at": "2026-12-13T01:46:13.270692+00:00",
+        "lease_expires_at": "2026-12-13T07:46:13.270692+00:00",
+        "run_id": "49050983794"
       }
     },
     "25281": {
@@ -493057,10 +493063,32 @@
       }
     },
     "14989": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30132965",
+          "reason": "Source detail has no authenticated download link; source_id=30132965",
+          "permanent": false,
+          "attempted_at": "2026-12-13T01:46:14.060438+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "30132965",
+        "display_name": "A Picture Perfect Holiday 1080p CZ Dabing",
+        "planned_at": "2026-12-13T01:46:11.920542+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "30132965",
+        "requested_at": "2026-12-13T01:46:14.060419+00:00"
+      }
     },
     "15040": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34689423",
+        "display_name": "Les Lapins Crétins - Invasion : Objectif Mars 1080p CZ Dabing",
+        "planned_at": "2026-12-13T01:46:12.279657+00:00"
+      }
     },
     "14983": {
       "attempts": []
@@ -494423,5 +494451,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T01:46:02.719238+00:00"
+  "updated_at": "2026-12-13T01:46:14.060442+00:00"
 }
