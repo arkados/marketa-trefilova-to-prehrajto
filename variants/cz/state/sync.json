@@ -485828,6 +485828,12 @@
       "source_repair_requested": {
         "source_id": "34716949",
         "requested_at": "2026-12-12T10:23:41.488790+00:00"
+      },
+      "claim": {
+        "worker_id": "47e24dad366f486dbc9058b5bea35ad9-shard-0",
+        "claimed_at": "2026-12-13T04:42:57.823813+00:00",
+        "lease_expires_at": "2026-12-13T10:42:57.823813+00:00",
+        "run_id": "49050983794"
       }
     },
     "24196": {
@@ -485838,6 +485844,13 @@
           "reason": "Request failed for https://sdilej.cz/33077794/usmevava-zem-1952-.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:23:51.362562+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33077794",
+          "reason": "Request failed for https://sdilej.cz/33077794/usmevava-zem-1952-.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:42:58.180310+00:00"
         }
       ],
       "last_plan": {
@@ -485847,7 +485860,7 @@
       },
       "source_repair_requested": {
         "source_id": "33077794",
-        "requested_at": "2026-12-12T10:23:51.362540+00:00"
+        "requested_at": "2026-12-13T04:42:58.180292+00:00"
       }
     },
     "34997": {
@@ -503804,5 +503817,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:42:53.027637+00:00"
+  "updated_at": "2026-12-13T04:42:58.180314+00:00"
 }
