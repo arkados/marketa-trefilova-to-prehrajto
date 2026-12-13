@@ -427062,6 +427062,12 @@
         "size_bytes": 2219879310,
         "prepared_at": "2026-12-01T22:19:43.531466+00:00",
         "relay_source_id": "11882825"
+      },
+      "claim": {
+        "worker_id": "1dbf6546ceeb47d4b20ff6a81622649f-shard-0",
+        "claimed_at": "2026-12-13T14:30:17.706585+00:00",
+        "lease_expires_at": "2026-12-13T20:30:17.706585+00:00",
+        "run_id": "49099241424"
       }
     },
     "26459": {
@@ -428288,13 +428294,6 @@
           "source_id": "34851005",
           "target_video_id": "31620352",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:39:16.060088+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34851005",
-          "target_video_id": "31620352",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:46:19.482738+00:00"
         },
         {
@@ -428303,6 +428302,13 @@
           "target_video_id": "31620352",
           "permanent": false,
           "attempted_at": "2026-12-12T12:01:29.041044+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34851005",
+          "target_video_id": "31620352",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:30:17.181041+00:00"
         }
       ],
       "last_plan": {
@@ -428316,12 +428322,6 @@
         "size_bytes": 2130228105,
         "prepared_at": "2026-12-01T23:46:28.672719+00:00",
         "relay_source_id": "34851005"
-      },
-      "claim": {
-        "worker_id": "ba80d80ecdb244e0b29d70f6cd32981c-shard-0",
-        "claimed_at": "2026-12-13T14:30:03.120100+00:00",
-        "lease_expires_at": "2026-12-13T20:30:03.120100+00:00",
-        "run_id": "49099241424"
       }
     },
     "18034": {
@@ -429396,7 +429396,7 @@
       "last_plan": {
         "source_id": "27511812",
         "display_name": "Maximum Overdrive 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:01:43.708792+00:00"
+        "planned_at": "2026-12-13T14:30:18.296293+00:00"
       },
       "previous_target_id": "31623320",
       "prepared": {
@@ -501907,7 +501907,7 @@
       "last_plan": {
         "source_id": "26842951",
         "display_name": "False Hopes 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:30:13.394425+00:00"
+        "planned_at": "2026-12-13T14:30:18.825712+00:00"
       },
       "source_repair_requested": {
         "source_id": "26842951",
@@ -508024,5 +508024,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:30:13.394438+00:00"
+  "updated_at": "2026-12-13T14:30:18.825724+00:00"
 }
