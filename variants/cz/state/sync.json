@@ -451384,6 +451384,12 @@
       "source_repair_requested": {
         "source_id": "34911357",
         "requested_at": "2026-12-10T23:42:00.887336+00:00"
+      },
+      "claim": {
+        "worker_id": "0225848a40284389bf6d8bb11799d18f-shard-0",
+        "claimed_at": "2026-12-13T03:27:18.862706+00:00",
+        "lease_expires_at": "2026-12-13T09:27:18.862706+00:00",
+        "run_id": "49050983794"
       }
     },
     "23708": {
@@ -451422,13 +451428,6 @@
           "source_id": "33823975",
           "reason": "Source detail has no authenticated download link; source_id=33823975",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:20:23.882984+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33823975",
-          "reason": "Source detail has no authenticated download link; source_id=33823975",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:15:27.878622+00:00"
         },
         {
@@ -451437,6 +451436,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33823975",
           "permanent": false,
           "attempted_at": "2026-12-10T23:42:16.946701+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823975",
+          "reason": "Request failed for https://sdilej.cz/33823975/twilight-saga-3-zatmeni-2010-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:27:19.199344+00:00"
         }
       ],
       "last_plan": {
@@ -451446,7 +451452,7 @@
       },
       "source_repair_requested": {
         "source_id": "33823975",
-        "requested_at": "2026-12-10T23:42:16.946679+00:00"
+        "requested_at": "2026-12-13T03:27:19.199330+00:00"
       }
     },
     "9436": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:27:15.078630+00:00"
+  "updated_at": "2026-12-13T03:27:19.199347+00:00"
 }
