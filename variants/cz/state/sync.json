@@ -490865,6 +490865,12 @@
       "source_repair_requested": {
         "source_id": "14813458",
         "requested_at": "2026-12-12T11:11:09.832640+00:00"
+      },
+      "claim": {
+        "worker_id": "a873b7dfec9d4bf584f1dd2b8f7822a8-shard-0",
+        "claimed_at": "2026-12-13T05:08:17.352173+00:00",
+        "lease_expires_at": "2026-12-13T11:08:17.352173+00:00",
+        "run_id": "49050983794"
       }
     },
     "37024": {
@@ -490875,6 +490881,13 @@
           "reason": "Request failed for https://sdilej.cz/34867854/the.plastic.detox.2026.docu.1080p.nf.web-dl.ddp5.1.h264-trezzor.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T11:11:51.618024+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34867854",
+          "reason": "Request failed for https://sdilej.cz/34867854/the.plastic.detox.2026.docu.1080p.nf.web-dl.ddp5.1.h264-trezzor.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:08:17.740887+00:00"
         }
       ],
       "last_plan": {
@@ -490884,7 +490897,7 @@
       },
       "source_repair_requested": {
         "source_id": "34867854",
-        "requested_at": "2026-12-12T11:11:51.618005+00:00"
+        "requested_at": "2026-12-13T05:08:17.740869+00:00"
       }
     },
     "14722": {
@@ -505106,5 +505119,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:08:12.313710+00:00"
+  "updated_at": "2026-12-13T05:08:17.740891+00:00"
 }
