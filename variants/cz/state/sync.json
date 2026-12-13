@@ -123936,13 +123936,6 @@
           "source_id": "31983154",
           "reason": "Source detail has no authenticated download link; source_id=31983154",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:15:36.179855+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31983154",
-          "reason": "Source detail has no authenticated download link; source_id=31983154",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:29:27.121261+00:00"
         },
         {
@@ -123951,6 +123944,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31983154",
           "permanent": false,
           "attempted_at": "2026-12-11T00:03:29.337232+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31983154",
+          "reason": "Request failed for https://sdilej.cz/31983154/ucitel-tance-1995-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:38:54.521411+00:00"
         }
       ],
       "last_plan": {
@@ -123960,13 +123960,7 @@
       },
       "source_repair_requested": {
         "source_id": "31983154",
-        "requested_at": "2026-12-11T00:03:29.337215+00:00"
-      },
-      "claim": {
-        "worker_id": "959972925d0641d89fcd022245fc1ae4-shard-0",
-        "claimed_at": "2026-12-13T03:38:49.846846+00:00",
-        "lease_expires_at": "2026-12-13T09:38:49.846846+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:38:54.521392+00:00"
       }
     },
     "13032": {
@@ -501982,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:38:50.219944+00:00"
+  "updated_at": "2026-12-13T03:38:54.521416+00:00"
 }
