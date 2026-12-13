@@ -499568,15 +499568,32 @@
       }
     },
     "6390": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32789319",
+          "reason": "Request failed for https://sdilej.cz/32789319/kovbojove-a-vetrelci-2011-uhd-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:07:02.859887+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "32789319",
         "display_name": "Cowboys & Aliens 4K CZ Dabing",
         "planned_at": "2026-12-13T03:06:57.784728+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "32789319",
+        "requested_at": "2026-12-13T03:07:02.859861+00:00"
       }
     },
     "6432": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "32932605",
+        "display_name": "Jurassic Park III 4K CZ Dabing",
+        "planned_at": "2026-12-13T03:07:02.538023+00:00"
+      }
     },
     "23417": {
       "attempts": []
@@ -499952,5 +499969,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:06:57.784747+00:00"
+  "updated_at": "2026-12-13T03:07:02.859895+00:00"
 }
