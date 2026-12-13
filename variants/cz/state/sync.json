@@ -495435,11 +495435,23 @@
       }
     },
     "16688": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "14038186",
+          "reason": "Request failed for https://sdilej.cz/14038186/cradle.of.lies.2016.cz.1080p.web-dl.x264.dd2.0-bst.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:39:32.174777+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "14038186",
         "display_name": "Cradle of Lies (2016) 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:39:26.954770+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "14038186",
+        "requested_at": "2026-12-13T02:39:32.174750+00:00"
       }
     },
     "8669": {
@@ -496467,5 +496479,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:39:26.954790+00:00"
+  "updated_at": "2026-12-13T02:39:32.174786+00:00"
 }
