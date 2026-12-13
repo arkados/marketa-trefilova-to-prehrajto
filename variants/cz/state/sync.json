@@ -501439,14 +501439,32 @@
         "source_id": "28312230",
         "display_name": "Kangaroo Jack 720p CZ Dabing",
         "planned_at": "2026-12-13T03:17:58.576819+00:00"
+      },
+      "claim": {
+        "worker_id": "b51709f91d11475c86ad165975225a7a-shard-0",
+        "claimed_at": "2026-12-13T03:18:03.100402+00:00",
+        "lease_expires_at": "2026-12-13T09:18:03.100402+00:00",
+        "run_id": "49050983794"
       }
     },
     "9781": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35103991",
+          "reason": "Request failed for https://sdilej.cz/35103991/space-jam-novy-zacatek-fantasy-komedie-usa-2021-czdab.uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:18:03.534207+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35103991",
         "display_name": "Space Jam: A New Legacy 4K CZ Dabing",
         "planned_at": "2026-12-13T03:17:59.014690+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35103991",
+        "requested_at": "2026-12-13T03:18:03.534187+00:00"
       }
     },
     "35219": {
@@ -501538,5 +501556,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:17:59.014711+00:00"
+  "updated_at": "2026-12-13T03:18:03.534213+00:00"
 }
