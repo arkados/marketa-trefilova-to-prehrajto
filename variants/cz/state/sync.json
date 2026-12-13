@@ -499128,15 +499128,32 @@
       }
     },
     "11074": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34671371",
+          "reason": "Request failed for https://sdilej.cz/34671371/boxcar.bertha-bertha.z.dobytcaku.1972.eng.cze.1080p.bdrip.x264.ac3.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:04:22.902703+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34671371",
         "display_name": "Boxcar Bertha 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:04:15.565977+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34671371",
+        "requested_at": "2026-12-13T03:04:22.902677+00:00"
       }
     },
     "27546": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34710105",
+        "display_name": "Red Rose of Normandy SD CZ Dabing",
+        "planned_at": "2026-12-13T03:04:22.176163+00:00"
+      }
     },
     "12362": {
       "attempts": []
@@ -499584,5 +499601,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:04:15.565997+00:00"
+  "updated_at": "2026-12-13T03:04:22.902712+00:00"
 }
