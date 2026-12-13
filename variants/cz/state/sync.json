@@ -9500,14 +9500,6 @@
           "source_id": "28293597",
           "target_video_id": "30631236",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-13T04:29:32.157949+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "28293597",
-          "target_video_id": "30631236",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-13T04:38:55.441421+00:00"
         },
         {
@@ -9517,6 +9509,14 @@
           "target_video_id": "30631236",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-13T04:48:14.253887+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "28293597",
+          "target_video_id": "30631236",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T04:57:31.324217+00:00"
         }
       ],
       "last_plan": {
@@ -9530,12 +9530,6 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-10-30T10:42:16.949236+00:00",
         "relay_source_id": "28293597"
-      },
-      "claim": {
-        "worker_id": "133d796122ff45a6906069cc37e7de2a-shard-0",
-        "claimed_at": "2026-12-13T04:53:20.296233+00:00",
-        "lease_expires_at": "2026-12-13T10:53:20.296233+00:00",
-        "run_id": "49050983794"
       }
     },
     "29922": {
@@ -488762,6 +488756,12 @@
       "source_repair_requested": {
         "source_id": "33873165",
         "requested_at": "2026-12-12T10:51:43.059900+00:00"
+      },
+      "claim": {
+        "worker_id": "fad56c5918064288b7652eeb3cab3b4a-shard-0",
+        "claimed_at": "2026-12-13T04:57:30.830068+00:00",
+        "lease_expires_at": "2026-12-13T10:57:30.830068+00:00",
+        "run_id": "49050983794"
       }
     },
     "12582": {
@@ -504566,5 +504566,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:57:26.168241+00:00"
+  "updated_at": "2026-12-13T04:57:31.324243+00:00"
 }
