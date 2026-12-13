@@ -379622,6 +379622,12 @@
       "source_repair_requested": {
         "source_id": "33167599",
         "requested_at": "2026-12-11T11:12:24.450961+00:00"
+      },
+      "claim": {
+        "worker_id": "8e1663a9b74d4a51978a413123bd66b6-shard-0",
+        "claimed_at": "2026-12-13T04:06:01.203948+00:00",
+        "lease_expires_at": "2026-12-13T10:06:01.203948+00:00",
+        "run_id": "49050983794"
       }
     },
     "26029": {
@@ -379629,13 +379635,6 @@
     },
     "6518": {
       "attempts": [
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31983942",
-          "reason": "Source detail has no authenticated download link; source_id=31983942",
-          "permanent": false,
-          "attempted_at": "2026-12-09T11:12:23.872275+00:00"
-        },
         {
           "status": "source_refresh_failed",
           "source_id": "31983942",
@@ -379649,6 +379648,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31983942",
           "permanent": false,
           "attempted_at": "2026-12-11T11:12:48.871174+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31983942",
+          "reason": "Request failed for https://sdilej.cz/31983942/blue-beetle-2023-cz-dabing-2160p-ultra-hd-4k.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:06:02.250802+00:00"
         }
       ],
       "last_plan": {
@@ -379658,7 +379664,7 @@
       },
       "source_repair_requested": {
         "source_id": "31983942",
-        "requested_at": "2026-12-11T11:12:48.871154+00:00"
+        "requested_at": "2026-12-13T04:06:02.250786+00:00"
       }
     },
     "26870": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:05:56.665661+00:00"
+  "updated_at": "2026-12-13T04:06:02.250808+00:00"
 }
