@@ -224400,13 +224400,6 @@
           "source_id": "32203656",
           "target_video_id": "31269805",
           "permanent": false,
-          "attempted_at": "2026-12-11T10:48:15.932458+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32203656",
-          "target_video_id": "31269805",
-          "permanent": false,
           "attempted_at": "2026-12-11T14:34:16.350213+00:00"
         },
         {
@@ -224416,6 +224409,13 @@
           "target_video_id": "31269805",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T21:42:37.523159+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32203656",
+          "target_video_id": "31269805",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:24:58.778063+00:00"
         }
       ],
       "last_plan": {
@@ -224429,12 +224429,6 @@
         "size_bytes": 15500000000,
         "prepared_at": "2026-11-23T02:50:22.902257+00:00",
         "relay_source_id": "32203656"
-      },
-      "claim": {
-        "worker_id": "e6d0e1c90d064a9e935e579d391d4b28-shard-0",
-        "claimed_at": "2026-12-13T02:24:53.313993+00:00",
-        "lease_expires_at": "2026-12-13T08:24:53.313993+00:00",
-        "run_id": "49050983794"
       }
     },
     "6218": {
@@ -494046,6 +494040,12 @@
         "source_id": "35348405",
         "display_name": "Sara 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:24:54.053562+00:00"
+      },
+      "claim": {
+        "worker_id": "95e8aa0cfa5c497c90a8792ec8593bd8-shard-0",
+        "claimed_at": "2026-12-13T02:24:58.452307+00:00",
+        "lease_expires_at": "2026-12-13T08:24:58.452307+00:00",
+        "run_id": "49050983794"
       }
     },
     "17081": {
@@ -495283,5 +495283,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:24:54.053582+00:00"
+  "updated_at": "2026-12-13T02:24:58.778088+00:00"
 }
