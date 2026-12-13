@@ -434398,13 +434398,6 @@
           "source_id": "33837245",
           "reason": "Source detail has no authenticated download link; source_id=33837245",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:14:06.928340+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33837245",
-          "reason": "Source detail has no authenticated download link; source_id=33837245",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:06:21.320547+00:00"
         },
         {
@@ -434413,6 +434406,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33837245",
           "permanent": false,
           "attempted_at": "2026-12-10T23:37:06.952349+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33837245",
+          "reason": "Request failed for https://sdilej.cz/33837245/zlo-prichazi-z-hlubin-2005-horor-thriller-czdab.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:25:08.338718+00:00"
         }
       ],
       "last_plan": {
@@ -434422,7 +434422,7 @@
       },
       "source_repair_requested": {
         "source_id": "33837245",
-        "requested_at": "2026-12-10T23:37:06.952330+00:00"
+        "requested_at": "2026-12-13T03:25:08.338703+00:00"
       }
     },
     "26813": {
@@ -434694,6 +434694,12 @@
       "source_repair_requested": {
         "source_id": "32938449",
         "requested_at": "2026-12-10T23:37:47.595151+00:00"
+      },
+      "claim": {
+        "worker_id": "e02090f458254621824a4263f79788ee-shard-0",
+        "claimed_at": "2026-12-13T03:25:07.985484+00:00",
+        "lease_expires_at": "2026-12-13T09:25:07.985484+00:00",
+        "run_id": "49050983794"
       }
     },
     "10129": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:25:04.196894+00:00"
+  "updated_at": "2026-12-13T03:25:08.338722+00:00"
 }
