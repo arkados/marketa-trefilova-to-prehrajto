@@ -48007,13 +48007,6 @@
           "source_id": "34357032",
           "target_video_id": "30755710",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:21:42.399131+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34357032",
-          "target_video_id": "30755710",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:32:33.921675+00:00"
         },
         {
@@ -48022,6 +48015,14 @@
           "target_video_id": "30755710",
           "permanent": false,
           "attempted_at": "2026-12-12T11:37:29.582162+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "34357032",
+          "target_video_id": "30755710",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-13T13:53:31.816333+00:00"
         }
       ],
       "last_plan": {
@@ -48035,12 +48036,6 @@
         "size_bytes": 31200000000,
         "prepared_at": "2026-11-03T07:52:26.317997+00:00",
         "relay_source_id": "34357032"
-      },
-      "claim": {
-        "worker_id": "83536ee56a624ac3a08fd916932fb6ba-shard-0",
-        "claimed_at": "2026-12-13T13:51:39.020204+00:00",
-        "lease_expires_at": "2026-12-13T19:51:39.020204+00:00",
-        "run_id": "49099241424"
       }
     },
     "1395": {
@@ -366319,7 +366314,7 @@
       "last_plan": {
         "source_id": "13394981",
         "display_name": "Grey Lady 1080p CZ Dabing",
-        "planned_at": "2026-12-13T13:52:07.292624+00:00"
+        "planned_at": "2026-12-13T13:52:29.678133+00:00"
       },
       "previous_target_id": "31522778",
       "prepared": {
@@ -366327,6 +366322,12 @@
         "size_bytes": 2766134961,
         "prepared_at": "2026-11-29T03:22:15.525834+00:00",
         "relay_source_id": "13394981"
+      },
+      "claim": {
+        "worker_id": "6b866b930d9543ebb82217000c554d65-shard-0",
+        "claimed_at": "2026-12-13T13:52:30.788934+00:00",
+        "lease_expires_at": "2026-12-13T19:52:30.788934+00:00",
+        "run_id": "49099241424"
       }
     },
     "26213": {
@@ -500182,7 +500183,7 @@
       "last_plan": {
         "source_id": "27491403",
         "display_name": "Ruthless Renegade 1080p CZ Dabing",
-        "planned_at": "2026-12-13T13:42:18.546531+00:00"
+        "planned_at": "2026-12-13T13:52:30.248587+00:00"
       },
       "source_repair_requested": {
         "source_id": "27491403",
@@ -507545,5 +507546,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T13:52:23.780522+00:00"
+  "updated_at": "2026-12-13T13:53:31.816349+00:00"
 }
