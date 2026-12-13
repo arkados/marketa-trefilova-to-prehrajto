@@ -501852,17 +501852,23 @@
       }
     },
     "31333": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35068536",
+          "reason": "Request failed for https://sdilej.cz/35068536/svedomi.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:20:31.645354+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "35068536",
         "display_name": "Svědomí (1974) SD CZ Dabing",
         "planned_at": "2026-12-13T03:20:27.293468+00:00"
       },
-      "claim": {
-        "worker_id": "49071059f3064225a3b44243b4eb134a-shard-0",
-        "claimed_at": "2026-12-13T03:20:28.038686+00:00",
-        "lease_expires_at": "2026-12-13T09:20:28.038686+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "35068536",
+        "requested_at": "2026-12-13T03:20:31.645335+00:00"
       }
     },
     "37282": {
@@ -501885,5 +501891,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:20:28.458975+00:00"
+  "updated_at": "2026-12-13T03:20:31.645360+00:00"
 }
