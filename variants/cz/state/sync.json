@@ -395744,13 +395744,6 @@
           "source_id": "32876649",
           "reason": "Source detail has no authenticated download link; source_id=32876649",
           "permanent": false,
-          "attempted_at": "2026-12-09T11:17:31.953555+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32876649",
-          "reason": "Source detail has no authenticated download link; source_id=32876649",
-          "permanent": false,
           "attempted_at": "2026-12-10T11:18:00.960600+00:00"
         },
         {
@@ -395759,6 +395752,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32876649",
           "permanent": false,
           "attempted_at": "2026-12-11T11:18:48.940680+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32876649",
+          "reason": "Request failed for https://sdilej.cz/32876649/v-pasti-trap-house-r.2025-dave-bautista-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:07:58.196329+00:00"
         }
       ],
       "last_plan": {
@@ -395768,13 +395768,7 @@
       },
       "source_repair_requested": {
         "source_id": "32876649",
-        "requested_at": "2026-12-11T11:18:48.940658+00:00"
-      },
-      "claim": {
-        "worker_id": "06ee158e3d2a4fe2804b3bea1be49c29-shard-0",
-        "claimed_at": "2026-12-13T04:07:54.798243+00:00",
-        "lease_expires_at": "2026-12-13T10:07:54.798243+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:07:58.196307+00:00"
       }
     },
     "28471": {
@@ -501982,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:07:54.798259+00:00"
+  "updated_at": "2026-12-13T04:07:58.196335+00:00"
 }
