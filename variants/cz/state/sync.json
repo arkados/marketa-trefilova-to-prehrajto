@@ -493315,6 +493315,13 @@
           "reason": "Request failed for https://sdilej.cz/34219212/neni-cesty-zpet-2025-1080p-h264-ac3-cz-drama.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T12:02:47.381470+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34219212",
+          "reason": "Request failed for https://sdilej.cz/34219212/neni-cesty-zpet-2025-1080p-h264-ac3-cz-drama.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T05:20:45.599159+00:00"
         }
       ],
       "last_plan": {
@@ -493324,7 +493331,7 @@
       },
       "source_repair_requested": {
         "source_id": "34219212",
-        "requested_at": "2026-12-12T12:02:47.381451+00:00"
+        "requested_at": "2026-12-13T05:20:45.599140+00:00"
       }
     },
     "10538": {
@@ -493345,6 +493352,12 @@
       "source_repair_requested": {
         "source_id": "33021931",
         "requested_at": "2026-12-12T12:03:49.688214+00:00"
+      },
+      "claim": {
+        "worker_id": "50221084025146699f9e310350ca4514-shard-0",
+        "claimed_at": "2026-12-13T05:20:43.655804+00:00",
+        "lease_expires_at": "2026-12-13T11:20:43.655804+00:00",
+        "run_id": "49050983794"
       }
     },
     "31866": {
@@ -505743,5 +505756,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:20:37.520042+00:00"
+  "updated_at": "2026-12-13T05:20:45.599166+00:00"
 }
