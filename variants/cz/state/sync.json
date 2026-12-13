@@ -408361,13 +408361,6 @@
           "source_id": "34061764",
           "reason": "Source detail has no authenticated download link; source_id=34061764",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:09:26.276193+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34061764",
-          "reason": "Source detail has no authenticated download link; source_id=34061764",
-          "permanent": false,
           "attempted_at": "2026-12-09T19:17:36.832918+00:00"
         },
         {
@@ -408376,6 +408369,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34061764",
           "permanent": false,
           "attempted_at": "2026-12-10T23:30:45.715754+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34061764",
+          "reason": "Request failed for https://sdilej.cz/34061764/prokleta-romance-2022-4k-2160p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:21:56.365736+00:00"
         }
       ],
       "last_plan": {
@@ -408385,13 +408385,7 @@
       },
       "source_repair_requested": {
         "source_id": "34061764",
-        "requested_at": "2026-12-10T23:30:45.715736+00:00"
-      },
-      "claim": {
-        "worker_id": "14b20c2a208a4ea9963d5987d20a4036-shard-0",
-        "claimed_at": "2026-12-13T03:21:52.441467+00:00",
-        "lease_expires_at": "2026-12-13T09:21:52.441467+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:21:56.365718+00:00"
       }
     },
     "22524": {
@@ -501982,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:21:52.441484+00:00"
+  "updated_at": "2026-12-13T03:21:56.365746+00:00"
 }
