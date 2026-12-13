@@ -501872,10 +501872,38 @@
       }
     },
     "37282": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27693129",
+          "reason": "Request failed for https://sdilej.cz/27693129/mandragora-1971-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:20:38.936497+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "27693129",
+        "display_name": "Mandragora (1971) SD CZ Dabing",
+        "planned_at": "2026-12-13T03:20:37.357251+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "27693129",
+        "requested_at": "2026-12-13T03:20:38.936481+00:00"
+      }
     },
     "31286": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "34713843",
+        "display_name": "Jak Honza ke štěstí přišel 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:20:37.681319+00:00"
+      },
+      "claim": {
+        "worker_id": "7654f777ab3940f78c1e7e440b045623-shard-0",
+        "claimed_at": "2026-12-13T03:20:38.604461+00:00",
+        "lease_expires_at": "2026-12-13T09:20:38.604461+00:00",
+        "run_id": "49050983794"
+      }
     },
     "31261": {
       "attempts": []
@@ -501891,5 +501919,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:20:31.645360+00:00"
+  "updated_at": "2026-12-13T03:20:38.936500+00:00"
 }
