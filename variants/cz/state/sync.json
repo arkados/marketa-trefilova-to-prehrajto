@@ -501832,10 +501832,38 @@
       }
     },
     "31332": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29046243",
+          "reason": "Request failed for https://sdilej.cz/29046243/sluha-dvou-panu.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:20:28.458971+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "29046243",
+        "display_name": "Sluha dvou pánů (1974) SD CZ Dabing",
+        "planned_at": "2026-12-13T03:20:26.876408+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "29046243",
+        "requested_at": "2026-12-13T03:20:28.458955+00:00"
+      }
     },
     "31333": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "35068536",
+        "display_name": "Svědomí (1974) SD CZ Dabing",
+        "planned_at": "2026-12-13T03:20:27.293468+00:00"
+      },
+      "claim": {
+        "worker_id": "49071059f3064225a3b44243b4eb134a-shard-0",
+        "claimed_at": "2026-12-13T03:20:28.038686+00:00",
+        "lease_expires_at": "2026-12-13T09:20:28.038686+00:00",
+        "run_id": "49050983794"
+      }
     },
     "37282": {
       "attempts": []
@@ -501857,5 +501885,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:20:22.476331+00:00"
+  "updated_at": "2026-12-13T03:20:28.458975+00:00"
 }
