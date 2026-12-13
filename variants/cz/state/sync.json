@@ -496976,17 +496976,23 @@
       }
     },
     "37461": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716016",
+          "reason": "Request failed for https://sdilej.cz/34716016/laska-ve-slow-motion-love-in-slow-motion-2026-1080p-cz-rom-komedie-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:49:04.132404+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716016",
         "display_name": "Love in Slow Motion 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:48:56.598850+00:00"
       },
-      "claim": {
-        "worker_id": "2020f0ea4f104f15b527e5bcca4e14bc-shard-0",
-        "claimed_at": "2026-12-13T02:49:00.450152+00:00",
-        "lease_expires_at": "2026-12-13T08:49:00.450152+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34716016",
+        "requested_at": "2026-12-13T02:49:04.132385+00:00"
       }
     },
     "7487": {
@@ -497765,5 +497771,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:49:00.801789+00:00"
+  "updated_at": "2026-12-13T02:49:04.132408+00:00"
 }
