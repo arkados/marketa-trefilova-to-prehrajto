@@ -495929,14 +495929,32 @@
         "source_id": "23954014",
         "display_name": "Holiday Harmony 720p CZ Dabing",
         "planned_at": "2026-12-13T02:42:32.742907+00:00"
+      },
+      "claim": {
+        "worker_id": "7168f9163d6c45d59598b6ffaeb91225-shard-0",
+        "claimed_at": "2026-12-13T02:42:37.409997+00:00",
+        "lease_expires_at": "2026-12-13T08:42:37.409997+00:00",
+        "run_id": "49050983794"
       }
     },
     "30257": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34713284",
+          "reason": "Request failed for https://sdilej.cz/34713284/pest-na-pest-2011-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:42:37.743623+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34713284",
         "display_name": "Fist 2 Fist 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:42:33.102215+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34713284",
+        "requested_at": "2026-12-13T02:42:37.743604+00:00"
       }
     },
     "6665": {
@@ -496880,5 +496898,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:42:33.102236+00:00"
+  "updated_at": "2026-12-13T02:42:37.743627+00:00"
 }
