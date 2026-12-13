@@ -495295,17 +495295,23 @@
       }
     },
     "10328": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30280570",
+          "reason": "Request failed for https://sdilej.cz/30280570/tri-princezny-2024-fhd-cz-s-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:38:33.612016+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30280570",
         "display_name": "Tři princezny 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:38:25.951087+00:00"
       },
-      "claim": {
-        "worker_id": "c564c1cc1f254ef39df63aec123d4082-shard-0",
-        "claimed_at": "2026-12-13T02:38:29.786275+00:00",
-        "lease_expires_at": "2026-12-13T08:38:29.786275+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "30280570",
+        "requested_at": "2026-12-13T02:38:33.611995+00:00"
       }
     },
     "5051": {
@@ -496354,5 +496360,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:38:30.242838+00:00"
+  "updated_at": "2026-12-13T02:38:33.612022+00:00"
 }
