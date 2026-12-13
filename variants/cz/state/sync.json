@@ -365124,13 +365124,6 @@
           "source_id": "31444858",
           "reason": "Source detail has no authenticated download link; source_id=31444858",
           "permanent": false,
-          "attempted_at": "2026-12-09T10:58:39.325853+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31444858",
-          "reason": "Source detail has no authenticated download link; source_id=31444858",
-          "permanent": false,
           "attempted_at": "2026-12-10T10:59:44.341405+00:00"
         },
         {
@@ -365139,6 +365132,13 @@
           "reason": "Source detail has no authenticated download link; source_id=31444858",
           "permanent": false,
           "attempted_at": "2026-12-11T10:59:52.484207+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31444858",
+          "reason": "Request failed for https://sdilej.cz/31444858/godzilla-ii-kral-monster-2019-sci-fi-thriller-usa-czdab-uhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:04:31.578491+00:00"
         }
       ],
       "last_plan": {
@@ -365148,7 +365148,7 @@
       },
       "source_repair_requested": {
         "source_id": "31444858",
-        "requested_at": "2026-12-11T10:59:52.484180+00:00"
+        "requested_at": "2026-12-13T04:04:31.578472+00:00"
       }
     },
     "16879": {
@@ -365521,6 +365521,12 @@
       "source_repair_requested": {
         "source_id": "33639332",
         "requested_at": "2026-12-11T11:01:54.422420+00:00"
+      },
+      "claim": {
+        "worker_id": "1c5272ccbc5f4478aec703b46c6109e4-shard-0",
+        "claimed_at": "2026-12-13T04:04:31.200540+00:00",
+        "lease_expires_at": "2026-12-13T10:04:31.200540+00:00",
+        "run_id": "49050983794"
       }
     },
     "31827": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:04:26.177061+00:00"
+  "updated_at": "2026-12-13T04:04:31.578495+00:00"
 }
