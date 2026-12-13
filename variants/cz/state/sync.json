@@ -499445,18 +499445,35 @@
       }
     },
     "6272": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28179475",
+          "reason": "Request failed for https://sdilej.cz/28179475/absolutely-anything-2015-.cz-sk-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:06:18.139168+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "28179475",
         "display_name": "Absolutely Anything 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:06:13.550276+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "28179475",
+        "requested_at": "2026-12-13T03:06:18.139143+00:00"
       }
     },
     "33946": {
       "attempts": []
     },
     "13431": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "33734114",
+        "display_name": "The Legend of Zorro 4K CZ Dabing",
+        "planned_at": "2026-12-13T03:06:17.817073+00:00"
+      }
     },
     "30928": {
       "attempts": []
@@ -499850,5 +499867,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:06:13.550291+00:00"
+  "updated_at": "2026-12-13T03:06:18.139175+00:00"
 }
