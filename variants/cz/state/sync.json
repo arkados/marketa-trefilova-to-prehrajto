@@ -481279,6 +481279,13 @@
           "reason": "Request failed for https://sdilej.cz/33726991/bubak-2025-webrip-cesky-dabing.mkv (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:47:57.066872+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33726991",
+          "reason": "Request failed for https://sdilej.cz/33726991/bubak-2025-webrip-cesky-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:21:18.676110+00:00"
         }
       ],
       "last_plan": {
@@ -481288,7 +481295,7 @@
       },
       "source_repair_requested": {
         "source_id": "33726991",
-        "requested_at": "2026-12-12T09:47:57.066850+00:00"
+        "requested_at": "2026-12-13T04:21:18.676095+00:00"
       }
     },
     "6797": {
@@ -481309,6 +481316,12 @@
       "source_repair_requested": {
         "source_id": "34884653",
         "requested_at": "2026-12-12T09:48:23.856974+00:00"
+      },
+      "claim": {
+        "worker_id": "2f9d0927c2584026bcfe422503468252-shard-0",
+        "claimed_at": "2026-12-13T04:21:18.315127+00:00",
+        "lease_expires_at": "2026-12-13T10:21:18.315127+00:00",
+        "run_id": "49050983794"
       }
     },
     "24709": {
@@ -502628,5 +502641,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:21:13.175249+00:00"
+  "updated_at": "2026-12-13T04:21:18.676114+00:00"
 }
