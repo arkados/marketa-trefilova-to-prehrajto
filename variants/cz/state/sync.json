@@ -496747,17 +496747,23 @@
       }
     },
     "37439": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34637605",
+          "reason": "Request failed for https://sdilej.cz/34637605/myvali-pribeh-2012-cz-tvrip-1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:47:37.247326+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34637605",
         "display_name": "Raccoons: The New Europeans 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:47:30.213842+00:00"
       },
-      "claim": {
-        "worker_id": "2ddade1ca7c74a5fad5ff6b6d6930faa-shard-0",
-        "claimed_at": "2026-12-13T02:47:33.770140+00:00",
-        "lease_expires_at": "2026-12-13T08:47:33.770140+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34637605",
+        "requested_at": "2026-12-13T02:47:37.247304+00:00"
       }
     },
     "16583": {
@@ -497578,5 +497584,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:47:33.770168+00:00"
+  "updated_at": "2026-12-13T02:47:37.247334+00:00"
 }
