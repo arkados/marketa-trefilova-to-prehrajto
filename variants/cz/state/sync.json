@@ -497056,11 +497056,23 @@
       }
     },
     "33984": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "23911417",
+          "reason": "Request failed for https://sdilej.cz/23911417/idiot-2022-hd-1080p-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:49:37.651998+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "23911417",
         "display_name": "Idiot 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:49:32.676672+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "23911417",
+        "requested_at": "2026-12-13T02:49:37.651972+00:00"
       }
     },
     "17236": {
@@ -497827,5 +497839,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:49:32.676692+00:00"
+  "updated_at": "2026-12-13T02:49:37.652006+00:00"
 }
