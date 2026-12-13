@@ -500217,10 +500217,38 @@
       }
     },
     "9159": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35319549",
+          "reason": "Request failed for https://sdilej.cz/35319549/stand-your-ground-2025-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:11:13.103352+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "35319549",
+        "display_name": "Stand Your Ground 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:11:11.613861+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "35319549",
+        "requested_at": "2026-12-13T03:11:13.103333+00:00"
+      }
     },
     "9063": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "30852708",
+        "display_name": "Night at the Museum: Kahmunrah Rises Again 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:11:11.934805+00:00"
+      },
+      "claim": {
+        "worker_id": "db806712d8ac4acaa16da95744988d82-shard-0",
+        "claimed_at": "2026-12-13T03:11:12.687932+00:00",
+        "lease_expires_at": "2026-12-13T09:11:12.687932+00:00",
+        "run_id": "49050983794"
+      }
     },
     "29521": {
       "attempts": []
@@ -500497,5 +500525,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:11:07.449982+00:00"
+  "updated_at": "2026-12-13T03:11:13.103358+00:00"
 }
