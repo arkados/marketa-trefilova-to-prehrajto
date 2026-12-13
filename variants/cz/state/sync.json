@@ -281768,13 +281768,6 @@
           "source_id": "24659069",
           "target_video_id": "31365701",
           "permanent": false,
-          "attempted_at": "2026-12-11T11:08:29.910408+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "24659069",
-          "target_video_id": "31365701",
-          "permanent": false,
           "attempted_at": "2026-12-11T15:16:17.854231+00:00"
         },
         {
@@ -281784,6 +281777,13 @@
           "target_video_id": "31365701",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-12T23:26:57.851740+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "24659069",
+          "target_video_id": "31365701",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:32:42.449763+00:00"
         }
       ],
       "last_plan": {
@@ -281797,12 +281797,6 @@
         "size_bytes": 1104382814,
         "prepared_at": "2026-11-25T09:38:10.465551+00:00",
         "relay_source_id": "24659069"
-      },
-      "claim": {
-        "worker_id": "dd4d67c5232646c2a8ab990d74ddbe8b-shard-0",
-        "claimed_at": "2026-12-13T02:32:36.048875+00:00",
-        "lease_expires_at": "2026-12-13T08:32:36.048875+00:00",
-        "run_id": "49050983794"
       }
     },
     "32178": {
@@ -494386,6 +494380,12 @@
         "source_id": "18791183",
         "display_name": "Breaking Them Up 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:32:36.855130+00:00"
+      },
+      "claim": {
+        "worker_id": "b9aa69c03c054dccb3210408e865524a-shard-0",
+        "claimed_at": "2026-12-13T02:32:41.244895+00:00",
+        "lease_expires_at": "2026-12-13T08:32:41.244895+00:00",
+        "run_id": "49050983794"
       }
     },
     "6496": {
@@ -495572,5 +495572,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:32:36.855153+00:00"
+  "updated_at": "2026-12-13T02:32:42.449785+00:00"
 }
