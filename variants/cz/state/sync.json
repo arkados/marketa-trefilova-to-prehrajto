@@ -439932,7 +439932,7 @@
       "last_plan": {
         "source_id": "29574357",
         "display_name": "Alpha and Omega 1080p CZ Dabing",
-        "planned_at": "2026-12-12T12:06:00.590560+00:00"
+        "planned_at": "2026-12-13T14:34:59.423833+00:00"
       },
       "previous_target_id": "31651404",
       "prepared": {
@@ -439940,6 +439940,12 @@
         "size_bytes": 3525277592,
         "prepared_at": "2026-12-02T16:28:18.044149+00:00",
         "relay_source_id": "29574357"
+      },
+      "claim": {
+        "worker_id": "fcba4cd58713450e9d59dbcbb557a890-shard-0",
+        "claimed_at": "2026-12-13T14:35:01.450642+00:00",
+        "lease_expires_at": "2026-12-13T20:35:01.450642+00:00",
+        "run_id": "49099241424"
       }
     },
     "17577": {
@@ -502286,16 +502292,23 @@
           "reason": "Request failed for https://sdilej.cz/20866110/kruh-podvodu-ring.of.deception.2017.1080p.hdtv.cz.dabing.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:43:41.145156+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "20866110",
+          "reason": "Request failed for https://sdilej.cz/20866110/kruh-podvodu-ring.of.deception.2017.1080p.hdtv.cz.dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:35:01.974286+00:00"
         }
       ],
       "last_plan": {
         "source_id": "20866110",
         "display_name": "Ring of Deception 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:34:49.761298+00:00"
+        "planned_at": "2026-12-13T14:34:59.951818+00:00"
       },
       "source_repair_requested": {
         "source_id": "20866110",
-        "requested_at": "2026-12-13T02:43:41.145139+00:00"
+        "requested_at": "2026-12-13T14:35:01.974272+00:00"
       }
     },
     "35175": {
@@ -502311,7 +502324,7 @@
       "last_plan": {
         "source_id": "34971893",
         "display_name": "Bratz: Super Babyz SD CZ Dabing",
-        "planned_at": "2026-12-13T02:43:39.973605+00:00"
+        "planned_at": "2026-12-13T14:35:00.451158+00:00"
       },
       "source_repair_requested": {
         "source_id": "34971893",
@@ -508122,5 +508135,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:34:53.859379+00:00"
+  "updated_at": "2026-12-13T14:35:01.974301+00:00"
 }
