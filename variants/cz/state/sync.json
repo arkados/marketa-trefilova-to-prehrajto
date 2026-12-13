@@ -495041,15 +495041,32 @@
       }
     },
     "16006": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34694443",
+          "reason": "Request failed for https://sdilej.cz/34694443/pest-na-pest-2-vybrana-zbran-2015-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:36:51.474336+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34694443",
         "display_name": "Fist 2 Fist 2: Weapon of Choice 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:36:46.175681+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34694443",
+        "requested_at": "2026-12-13T02:36:51.474313+00:00"
       }
     },
     "22035": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "12375903",
+        "display_name": "The Bull of the West SD CZ Dabing",
+        "planned_at": "2026-12-13T02:36:51.148242+00:00"
+      }
     },
     "9149": {
       "attempts": []
@@ -496133,5 +496150,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:36:46.530168+00:00"
+  "updated_at": "2026-12-13T02:36:51.474343+00:00"
 }
