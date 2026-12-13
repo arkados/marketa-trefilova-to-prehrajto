@@ -497076,11 +497076,23 @@
       }
     },
     "17236": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "22149136",
+          "reason": "Request failed for https://sdilej.cz/22149136/party-mama-webrip-hd-cz-2018.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:49:46.776194+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "22149136",
         "display_name": "Party Mom 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:49:42.168138+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "22149136",
+        "requested_at": "2026-12-13T02:49:46.776175+00:00"
       }
     },
     "29198": {
@@ -497089,6 +497101,12 @@
         "source_id": "34711730",
         "display_name": "Girl Missing 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:49:42.502480+00:00"
+      },
+      "claim": {
+        "worker_id": "346db28e6beb448799e9374ff47ae784-shard-0",
+        "claimed_at": "2026-12-13T02:49:46.422417+00:00",
+        "lease_expires_at": "2026-12-13T08:49:46.422417+00:00",
+        "run_id": "49050983794"
       }
     },
     "17527": {
@@ -497849,5 +497867,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:49:42.502501+00:00"
+  "updated_at": "2026-12-13T02:49:46.776198+00:00"
 }
