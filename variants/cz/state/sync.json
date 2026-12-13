@@ -454728,13 +454728,6 @@
           "source_id": "34904417",
           "reason": "Source detail has no authenticated download link; source_id=34904417",
           "permanent": false,
-          "attempted_at": "2026-12-08T19:22:49.773833+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34904417",
-          "reason": "Source detail has no authenticated download link; source_id=34904417",
-          "permanent": false,
           "attempted_at": "2026-12-09T20:27:21.497395+00:00"
         },
         {
@@ -454743,6 +454736,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34904417",
           "permanent": false,
           "attempted_at": "2026-12-10T23:45:46.300016+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34904417",
+          "reason": "Request failed for https://sdilej.cz/34904417/102-dalmatinov-2000-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:29:10.828835+00:00"
         }
       ],
       "last_plan": {
@@ -454752,13 +454752,7 @@
       },
       "source_repair_requested": {
         "source_id": "34904417",
-        "requested_at": "2026-12-10T23:45:46.300001+00:00"
-      },
-      "claim": {
-        "worker_id": "cdbbc2a9e55f4c929c513757335dd102-shard-0",
-        "claimed_at": "2026-12-13T03:29:07.482976+00:00",
-        "lease_expires_at": "2026-12-13T09:29:07.482976+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:29:10.828814+00:00"
       }
     },
     "16416": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:29:07.483002+00:00"
+  "updated_at": "2026-12-13T03:29:10.828842+00:00"
 }
