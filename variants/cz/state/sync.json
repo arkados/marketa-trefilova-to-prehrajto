@@ -280958,13 +280958,6 @@
           "source_id": "34879492",
           "reason": "Source detail has no authenticated download link; source_id=34879492",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:11:52.817645+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34879492",
-          "reason": "Source detail has no authenticated download link; source_id=34879492",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:28:42.516401+00:00"
         },
         {
@@ -280973,6 +280966,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34879492",
           "permanent": false,
           "attempted_at": "2026-12-11T00:32:27.064931+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34879492",
+          "reason": "Request failed for https://sdilej.cz/34879492/zatceni.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:53:00.887659+00:00"
         }
       ],
       "last_plan": {
@@ -280982,13 +280982,7 @@
       },
       "source_repair_requested": {
         "source_id": "34879492",
-        "requested_at": "2026-12-11T00:32:27.064913+00:00"
-      },
-      "claim": {
-        "worker_id": "4935c603de0144f6b86c68fdb44890fb-shard-0",
-        "claimed_at": "2026-12-13T03:52:57.650202+00:00",
-        "lease_expires_at": "2026-12-13T09:52:57.650202+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T03:53:00.887633+00:00"
       }
     },
     "4453": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:52:57.650228+00:00"
+  "updated_at": "2026-12-13T03:53:00.887668+00:00"
 }
