@@ -416119,13 +416119,6 @@
           "source_id": "6625738",
           "target_video_id": "31588269",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:36:34.377478+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "6625738",
-          "target_video_id": "31588269",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:44:04.044336+00:00"
         },
         {
@@ -416134,6 +416127,13 @@
           "target_video_id": "31588269",
           "permanent": false,
           "attempted_at": "2026-12-12T11:56:52.025690+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "6625738",
+          "target_video_id": "31588269",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:26:45.301600+00:00"
         }
       ],
       "last_plan": {
@@ -416147,12 +416147,6 @@
         "size_bytes": 1131784454,
         "prepared_at": "2026-12-01T04:41:39.112227+00:00",
         "relay_source_id": "6625738"
-      },
-      "claim": {
-        "worker_id": "b39a1e12657f4b74bcb50e9072390b96-shard-0",
-        "claimed_at": "2026-12-13T14:26:39.855126+00:00",
-        "lease_expires_at": "2026-12-13T20:26:39.855126+00:00",
-        "run_id": "49099241424"
       }
     },
     "28611": {
@@ -501575,6 +501569,13 @@
           "reason": "Request failed for https://sdilej.cz/27428384/ohniva-laska-a-christmas-wish-in-hudson-2021-cz-dabing-hd-2.88-gb-online-ke-zhlednuti-sledujteto.cz.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:40:26.219096+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27428384",
+          "reason": "Request failed for https://sdilej.cz/27428384/ohniva-laska-a-christmas-wish-in-hudson-2021-cz-dabing-hd-2.88-gb-online-ke-zhlednuti-sledujteto.cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:26:45.808758+00:00"
         }
       ],
       "last_plan": {
@@ -501584,7 +501585,7 @@
       },
       "source_repair_requested": {
         "source_id": "27428384",
-        "requested_at": "2026-12-13T02:40:26.219075+00:00"
+        "requested_at": "2026-12-13T14:26:45.808743+00:00"
       }
     },
     "14825": {
@@ -507940,5 +507941,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:26:40.949751+00:00"
+  "updated_at": "2026-12-13T14:26:45.808763+00:00"
 }
