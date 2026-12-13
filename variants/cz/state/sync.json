@@ -494841,15 +494841,32 @@
       }
     },
     "33683": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34716641",
+          "reason": "Request failed for https://sdilej.cz/34716641/daleko-od-stromu-1983-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:35:52.615455+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34716641",
         "display_name": "Daleko od stromu 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:35:47.003329+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34716641",
+        "requested_at": "2026-12-13T02:35:52.615431+00:00"
       }
     },
     "16921": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "12147891",
+        "display_name": "The Rachels 1080p CZ Dabing",
+        "planned_at": "2026-12-13T02:35:52.165379+00:00"
+      }
     },
     "13999": {
       "attempts": []
@@ -495963,5 +495980,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:35:47.451353+00:00"
+  "updated_at": "2026-12-13T02:35:52.615461+00:00"
 }
