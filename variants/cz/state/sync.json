@@ -500680,10 +500680,38 @@
       }
     },
     "7575": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34164970",
+          "reason": "Request failed for https://sdilej.cz/34164970/matrix-resurrections-2021-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:13:21.526424+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "34164970",
+        "display_name": "The Matrix Resurrections 4K CZ Dabing",
+        "planned_at": "2026-12-13T03:13:19.995241+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34164970",
+        "requested_at": "2026-12-13T03:13:21.526408+00:00"
+      }
     },
     "7763": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "31891642",
+        "display_name": "Transformers: Age of Extinction 4K CZ Dabing",
+        "planned_at": "2026-12-13T03:13:20.399524+00:00"
+      },
+      "claim": {
+        "worker_id": "7553b30bdb704b36baebb41e55d78ab9-shard-0",
+        "claimed_at": "2026-12-13T03:13:21.158766+00:00",
+        "lease_expires_at": "2026-12-13T09:13:21.158766+00:00",
+        "run_id": "49050983794"
+      }
     },
     "23626": {
       "attempts": []
@@ -500888,5 +500916,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:13:10.657067+00:00"
+  "updated_at": "2026-12-13T03:13:21.526427+00:00"
 }
