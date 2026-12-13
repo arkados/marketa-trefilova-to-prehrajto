@@ -234014,11 +234014,17 @@
       "last_plan": {
         "source_id": "31763917",
         "display_name": "Glass 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:47:47.290118+00:00"
+        "planned_at": "2026-12-13T03:47:56.995671+00:00"
       },
       "source_repair_requested": {
         "source_id": "31763917",
         "requested_at": "2026-12-11T00:22:06.811794+00:00"
+      },
+      "claim": {
+        "worker_id": "a94b5ad1ea0b4af89aeb7368513b6f1b-shard-0",
+        "claimed_at": "2026-12-13T03:47:57.925704+00:00",
+        "lease_expires_at": "2026-12-13T09:47:57.925704+00:00",
+        "run_id": "49050983794"
       }
     },
     "3993": {
@@ -234115,13 +234121,6 @@
           "source_id": "33821092",
           "reason": "Source detail has no authenticated download link; source_id=33821092",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:51:04.689832+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33821092",
-          "reason": "Source detail has no authenticated download link; source_id=33821092",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:11:36.382629+00:00"
         },
         {
@@ -234130,16 +234129,23 @@
           "reason": "Source detail has no authenticated download link; source_id=33821092",
           "permanent": false,
           "attempted_at": "2026-12-11T00:22:26.290518+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33821092",
+          "reason": "Request failed for https://sdilej.cz/33821092/bourneuv-odkaz-2012-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:47:59.323016+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33821092",
         "display_name": "The Bourne Legacy 4K CZ Dabing",
-        "planned_at": "2026-12-11T00:22:20.038127+00:00"
+        "planned_at": "2026-12-13T03:47:57.333662+00:00"
       },
       "source_repair_requested": {
         "source_id": "33821092",
-        "requested_at": "2026-12-11T00:22:26.290495+00:00"
+        "requested_at": "2026-12-13T03:47:59.322998+00:00"
       }
     },
     "28633": {
@@ -501976,5 +501982,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:47:50.889333+00:00"
+  "updated_at": "2026-12-13T03:47:59.323020+00:00"
 }
