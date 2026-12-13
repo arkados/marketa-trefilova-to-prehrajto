@@ -481856,6 +481856,12 @@
       "source_repair_requested": {
         "source_id": "33996150",
         "requested_at": "2026-12-12T09:52:04.391612+00:00"
+      },
+      "claim": {
+        "worker_id": "22a06b7fb9a346879eb50422fc33c92a-shard-0",
+        "claimed_at": "2026-12-13T04:24:11.083190+00:00",
+        "lease_expires_at": "2026-12-13T10:24:11.083190+00:00",
+        "run_id": "49050983794"
       }
     },
     "22421": {
@@ -481866,6 +481872,13 @@
           "reason": "Request failed for https://sdilej.cz/30246671/nechci-nic-slyset-1978-cz.avi (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T09:52:15.813002+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30246671",
+          "reason": "Request failed for https://sdilej.cz/30246671/nechci-nic-slyset-1978-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:24:11.448746+00:00"
         }
       ],
       "last_plan": {
@@ -481875,7 +481888,7 @@
       },
       "source_repair_requested": {
         "source_id": "30246671",
-        "requested_at": "2026-12-12T09:52:15.812987+00:00"
+        "requested_at": "2026-12-13T04:24:11.448726+00:00"
       }
     },
     "24573": {
@@ -502775,5 +502788,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:24:05.893237+00:00"
+  "updated_at": "2026-12-13T04:24:11.448750+00:00"
 }
