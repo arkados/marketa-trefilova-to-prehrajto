@@ -500440,10 +500440,38 @@
       }
     },
     "27794": {
-      "attempts": []
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34871671",
+          "reason": "Request failed for https://sdilej.cz/34871671/velka-svatba-komedie-r.de-niro-robin-williams-s.sarandon-2013-czdab.1080p.blury.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:12:13.885434+00:00"
+        }
+      ],
+      "last_plan": {
+        "source_id": "34871671",
+        "display_name": "The Big Wedding 1080p CZ Dabing",
+        "planned_at": "2026-12-13T03:12:12.477222+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "34871671",
+        "requested_at": "2026-12-13T03:12:13.885422+00:00"
+      }
     },
     "14733": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "27361364",
+        "display_name": "The Quest for Tom Sawyer's Gold SD CZ Dabing",
+        "planned_at": "2026-12-13T03:12:12.794379+00:00"
+      },
+      "claim": {
+        "worker_id": "07b4589631304a2fbb34064930782194-shard-0",
+        "claimed_at": "2026-12-13T03:12:13.496548+00:00",
+        "lease_expires_at": "2026-12-13T09:12:13.496548+00:00",
+        "run_id": "49050983794"
+      }
     },
     "13597": {
       "attempts": []
@@ -500684,5 +500712,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:12:08.478519+00:00"
+  "updated_at": "2026-12-13T03:12:13.885437+00:00"
 }
