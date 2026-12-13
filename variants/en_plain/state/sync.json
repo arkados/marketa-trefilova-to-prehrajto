@@ -187283,12 +187283,24 @@
       }
     },
     "28442": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34710937",
+          "reason": "Request failed for https://sdilej.cz/34710937/patnacte-leto-1994-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:29:25.622267+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34710937",
         "display_name": "Patnácté léto (1994) CZ Dabing.mp4",
         "planned_at": "2026-12-13T02:29:17.725192+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "34710937",
+        "requested_at": "2026-12-13T02:29:25.622242+00:00"
       }
     },
     "29754": {
@@ -187299,5 +187311,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:29:17.725207+00:00"
+  "updated_at": "2026-12-13T02:29:25.622274+00:00"
 }
