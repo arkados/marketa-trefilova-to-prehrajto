@@ -351744,6 +351744,12 @@
       "source_repair_requested": {
         "source_id": "30167353",
         "requested_at": "2026-12-11T10:25:47.461597+00:00"
+      },
+      "claim": {
+        "worker_id": "6940a261cddd4d8b894ef45274dfed37-shard-0",
+        "claimed_at": "2026-12-13T04:03:27.095067+00:00",
+        "lease_expires_at": "2026-12-13T10:03:27.095067+00:00",
+        "run_id": "49050983794"
       }
     },
     "33904": {
@@ -354006,13 +354012,6 @@
           "source_id": "32838288",
           "reason": "Source detail has no authenticated download link; source_id=32838288",
           "permanent": false,
-          "attempted_at": "2026-12-09T10:25:36.771834+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32838288",
-          "reason": "Source detail has no authenticated download link; source_id=32838288",
-          "permanent": false,
           "attempted_at": "2026-12-10T10:26:04.601203+00:00"
         },
         {
@@ -354021,6 +354020,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32838288",
           "permanent": false,
           "attempted_at": "2026-12-11T10:26:08.523411+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32838288",
+          "reason": "Request failed for https://sdilej.cz/32838288/velka-odvazna-nadherna-cesta-2025-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:03:27.926797+00:00"
         }
       ],
       "last_plan": {
@@ -354030,7 +354036,7 @@
       },
       "source_repair_requested": {
         "source_id": "32838288",
-        "requested_at": "2026-12-11T10:26:08.523394+00:00"
+        "requested_at": "2026-12-13T04:03:27.926778+00:00"
       }
     },
     "6189": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:03:22.178956+00:00"
+  "updated_at": "2026-12-13T04:03:27.926803+00:00"
 }
