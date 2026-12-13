@@ -440583,7 +440583,7 @@
       "last_plan": {
         "source_id": "28552208",
         "display_name": "First Daughter 1080p CZ Dabing",
-        "planned_at": "2026-12-13T14:35:38.614158+00:00"
+        "planned_at": "2026-12-13T14:35:44.170216+00:00"
       },
       "previous_target_id": "31653024",
       "prepared": {
@@ -440600,13 +440600,6 @@
           "source_id": "34850706",
           "target_video_id": "31653161",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:42:50.048487+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34850706",
-          "target_video_id": "31653161",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:49:36.743621+00:00"
         },
         {
@@ -440615,6 +440608,13 @@
           "target_video_id": "31653161",
           "permanent": false,
           "attempted_at": "2026-12-12T12:06:54.308042+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34850706",
+          "target_video_id": "31653161",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:35:43.074813+00:00"
         }
       ],
       "last_plan": {
@@ -440628,12 +440628,6 @@
         "size_bytes": 2078023989,
         "prepared_at": "2026-12-02T17:27:44.876808+00:00",
         "relay_source_id": "34850706"
-      },
-      "claim": {
-        "worker_id": "0781800e34fd40a8a615704fb5eafe4b-shard-0",
-        "claimed_at": "2026-12-13T14:35:36.318878+00:00",
-        "lease_expires_at": "2026-12-13T20:35:36.318878+00:00",
-        "run_id": "49099241424"
       }
     },
     "30333": {
@@ -502340,6 +502334,13 @@
           "reason": "Request failed for https://sdilej.cz/34684748/v-zajeti-strachu-2019-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:43:51.910331+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34684748",
+          "reason": "Request failed for https://sdilej.cz/34684748/v-zajeti-strachu-2019-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:35:44.654599+00:00"
         }
       ],
       "last_plan": {
@@ -502349,7 +502350,7 @@
       },
       "source_repair_requested": {
         "source_id": "34684748",
-        "requested_at": "2026-12-13T02:43:51.910308+00:00"
+        "requested_at": "2026-12-13T14:35:44.654583+00:00"
       }
     },
     "14608": {
@@ -508136,5 +508137,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:35:39.225985+00:00"
+  "updated_at": "2026-12-13T14:35:44.654605+00:00"
 }
