@@ -385501,6 +385501,12 @@
         "size_bytes": 3145282108,
         "prepared_at": "2026-11-30T00:31:14.069322+00:00",
         "relay_source_id": "14650535"
+      },
+      "claim": {
+        "worker_id": "b52a9e3a9db1414a8db2646b0f7d08c5-shard-0",
+        "claimed_at": "2026-12-13T14:15:07.863373+00:00",
+        "lease_expires_at": "2026-12-13T20:15:07.863373+00:00",
+        "run_id": "49099241424"
       }
     },
     "23201": {
@@ -500594,6 +500600,13 @@
           "reason": "Request failed for https://sdilej.cz/21473538/ztracena-sestra-who-wants-me-dead-cz-1080p-2020-malasorte.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:36:04.108516+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "21473538",
+          "reason": "Request failed for https://sdilej.cz/21473538/ztracena-sestra-who-wants-me-dead-cz-1080p-2020-malasorte.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:15:08.331428+00:00"
         }
       ],
       "last_plan": {
@@ -500603,7 +500616,7 @@
       },
       "source_repair_requested": {
         "source_id": "21473538",
-        "requested_at": "2026-12-13T02:36:04.108494+00:00"
+        "requested_at": "2026-12-13T14:15:08.331410+00:00"
       }
     },
     "15341": {
@@ -507682,5 +507695,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:15:02.232657+00:00"
+  "updated_at": "2026-12-13T14:15:08.331432+00:00"
 }
