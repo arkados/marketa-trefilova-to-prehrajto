@@ -495681,17 +495681,23 @@
       }
     },
     "35073": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34786605",
+          "reason": "Request failed for https://sdilej.cz/34786605/tlusty-pradedecek-1985-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:41:04.150513+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "34786605",
         "display_name": "Tlustý pradědeček 1080p CZ Dabing",
         "planned_at": "2026-12-13T02:40:57.166915+00:00"
       },
-      "claim": {
-        "worker_id": "8ccc1eabc01d4813a4b588a4c304acd8-shard-0",
-        "claimed_at": "2026-12-13T02:41:00.679584+00:00",
-        "lease_expires_at": "2026-12-13T08:41:00.679584+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "34786605",
+        "requested_at": "2026-12-13T02:41:04.150488+00:00"
       }
     },
     "6820": {
@@ -496677,5 +496683,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:41:00.679616+00:00"
+  "updated_at": "2026-12-13T02:41:04.150522+00:00"
 }
