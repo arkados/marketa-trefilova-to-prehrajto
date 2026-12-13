@@ -499291,11 +499291,23 @@
       }
     },
     "7121": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33814300",
+          "reason": "Request failed for https://sdilej.cz/33814300/vzdycky-prijde-noc-2025-cz-dabing-hd-diablo-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:05:15.655504+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "33814300",
         "display_name": "Diablo (2025) 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:05:10.762475+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "33814300",
+        "requested_at": "2026-12-13T03:05:15.655479+00:00"
       }
     },
     "37547": {
@@ -499720,5 +499732,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:05:10.762493+00:00"
+  "updated_at": "2026-12-13T03:05:15.655512+00:00"
 }
