@@ -88756,13 +88756,6 @@
           "source_id": "32982602",
           "reason": "Source detail has no authenticated download link; source_id=32982602",
           "permanent": false,
-          "attempted_at": "2026-12-08T20:08:49.776162+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32982602",
-          "reason": "Source detail has no authenticated download link; source_id=32982602",
-          "permanent": false,
           "attempted_at": "2026-12-09T21:16:16.449407+00:00"
         },
         {
@@ -88771,6 +88764,13 @@
           "reason": "Source detail has no authenticated download link; source_id=32982602",
           "permanent": false,
           "attempted_at": "2026-12-10T23:57:42.845246+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32982602",
+          "reason": "Request failed for https://sdilej.cz/32982602/potize-s-harrym-1955-uhdr-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:36:02.700001+00:00"
         }
       ],
       "last_plan": {
@@ -88780,7 +88780,7 @@
       },
       "source_repair_requested": {
         "source_id": "32982602",
-        "requested_at": "2026-12-10T23:57:42.845223+00:00"
+        "requested_at": "2026-12-13T03:36:02.699979+00:00"
       }
     },
     "2466": {
@@ -90258,6 +90258,12 @@
       "source_repair_requested": {
         "source_id": "33952462",
         "requested_at": "2026-12-10T23:57:58.187198+00:00"
+      },
+      "claim": {
+        "worker_id": "375c87cdf96347498342257299a1413f-shard-0",
+        "claimed_at": "2026-12-13T03:36:02.367545+00:00",
+        "lease_expires_at": "2026-12-13T09:36:02.367545+00:00",
+        "run_id": "49050983794"
       }
     },
     "26144": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:35:56.520883+00:00"
+  "updated_at": "2026-12-13T03:36:02.700007+00:00"
 }
