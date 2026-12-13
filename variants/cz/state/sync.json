@@ -75041,7 +75041,7 @@
       "last_plan": {
         "source_id": "28778728",
         "display_name": "White Oleander SD CZ Dabing",
-        "planned_at": "2026-12-13T14:34:35.177668+00:00"
+        "planned_at": "2026-12-13T14:34:42.344598+00:00"
       },
       "previous_target_id": "30854802",
       "prepared": {
@@ -439562,13 +439562,6 @@
           "source_id": "25940365",
           "target_video_id": "31649591",
           "permanent": false,
-          "attempted_at": "2026-12-11T07:42:07.074384+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "25940365",
-          "target_video_id": "31649591",
-          "permanent": false,
           "attempted_at": "2026-12-11T11:49:11.277549+00:00"
         },
         {
@@ -439577,6 +439570,13 @@
           "target_video_id": "31649591",
           "permanent": false,
           "attempted_at": "2026-12-12T12:05:45.224226+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25940365",
+          "target_video_id": "31649591",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:34:41.241745+00:00"
         }
       ],
       "last_plan": {
@@ -439590,12 +439590,6 @@
         "size_bytes": 845390329,
         "prepared_at": "2026-12-02T15:35:14.188686+00:00",
         "relay_source_id": "25940365"
-      },
-      "claim": {
-        "worker_id": "b93035caffe947bd9ae33e075368f247-shard-0",
-        "claimed_at": "2026-12-13T14:34:34.560643+00:00",
-        "lease_expires_at": "2026-12-13T20:34:34.560643+00:00",
-        "run_id": "49099241424"
       }
     },
     "8658": {
@@ -502259,6 +502253,13 @@
           "reason": "Request failed for https://sdilej.cz/34688976/panicky-ze-severniho-polu-2021-cz.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T02:43:33.134701+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34688976",
+          "reason": "Request failed for https://sdilej.cz/34688976/panicky-ze-severniho-polu-2021-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T14:34:42.823385+00:00"
         }
       ],
       "last_plan": {
@@ -502268,7 +502269,7 @@
       },
       "source_repair_requested": {
         "source_id": "34688976",
-        "requested_at": "2026-12-13T02:43:33.134681+00:00"
+        "requested_at": "2026-12-13T14:34:42.823369+00:00"
       }
     },
     "16935": {
@@ -508115,5 +508116,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:34:35.720715+00:00"
+  "updated_at": "2026-12-13T14:34:42.823391+00:00"
 }
