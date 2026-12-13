@@ -495061,11 +495061,23 @@
       }
     },
     "22035": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "12375903",
+          "reason": "Request failed for https://sdilej.cz/12375903/zavazna-stopa-1972-dvb-t-cz.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T02:36:56.934745+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "12375903",
         "display_name": "The Bull of the West SD CZ Dabing",
         "planned_at": "2026-12-13T02:36:51.148242+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "12375903",
+        "requested_at": "2026-12-13T02:36:56.934718+00:00"
       }
     },
     "9149": {
@@ -496150,5 +496162,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:36:51.474343+00:00"
+  "updated_at": "2026-12-13T02:36:56.934753+00:00"
 }
