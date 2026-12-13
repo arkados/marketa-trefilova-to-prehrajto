@@ -289565,6 +289565,12 @@
       "source_repair_requested": {
         "source_id": "32457317",
         "requested_at": "2026-12-11T00:35:23.647041+00:00"
+      },
+      "claim": {
+        "worker_id": "7e2e7cccd9bc4b0e92c84e906fd18afe-shard-0",
+        "claimed_at": "2026-12-13T03:54:45.886954+00:00",
+        "lease_expires_at": "2026-12-13T09:54:45.886954+00:00",
+        "run_id": "49050983794"
       }
     },
     "27257": {
@@ -289759,13 +289765,6 @@
           "source_id": "34058865",
           "reason": "Source detail has no authenticated download link; source_id=34058865",
           "permanent": false,
-          "attempted_at": "2026-12-08T21:16:39.916434+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34058865",
-          "reason": "Source detail has no authenticated download link; source_id=34058865",
-          "permanent": false,
           "attempted_at": "2026-12-09T22:34:29.855062+00:00"
         },
         {
@@ -289774,6 +289773,13 @@
           "reason": "Source detail has no authenticated download link; source_id=34058865",
           "permanent": false,
           "attempted_at": "2026-12-11T00:35:40.405007+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34058865",
+          "reason": "Request failed for https://sdilej.cz/34058865/grinch-2000-4k-2160p-uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:54:46.212806+00:00"
         }
       ],
       "last_plan": {
@@ -289783,7 +289789,7 @@
       },
       "source_repair_requested": {
         "source_id": "34058865",
-        "requested_at": "2026-12-11T00:35:40.404988+00:00"
+        "requested_at": "2026-12-13T03:54:46.212786+00:00"
       }
     },
     "4732": {
@@ -501970,5 +501976,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:54:42.230914+00:00"
+  "updated_at": "2026-12-13T03:54:46.212811+00:00"
 }
