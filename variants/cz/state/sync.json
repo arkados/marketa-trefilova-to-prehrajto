@@ -501314,17 +501314,23 @@
       }
     },
     "24471": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26224575",
+          "reason": "Request failed for https://sdilej.cz/26224575/krokodyl-dundee-v-los-angeles-2001-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T03:17:22.478686+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "26224575",
         "display_name": "Crocodile Dundee in Los Angeles 1080p CZ Dabing",
         "planned_at": "2026-12-13T03:17:14.503869+00:00"
       },
-      "claim": {
-        "worker_id": "aeaa487f4aaf442a925ab44952757a13-shard-0",
-        "claimed_at": "2026-12-13T03:17:18.798232+00:00",
-        "lease_expires_at": "2026-12-13T09:17:18.798232+00:00",
-        "run_id": "49050983794"
+      "source_repair_requested": {
+        "source_id": "26224575",
+        "requested_at": "2026-12-13T03:17:22.478667+00:00"
       }
     },
     "16263": {
@@ -501454,5 +501460,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:17:19.160372+00:00"
+  "updated_at": "2026-12-13T03:17:22.478691+00:00"
 }
