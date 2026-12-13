@@ -341097,13 +341097,6 @@
           "source_id": "33943346",
           "reason": "Source detail has no authenticated download link; source_id=33943346",
           "permanent": false,
-          "attempted_at": "2026-12-09T10:19:05.741734+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33943346",
-          "reason": "Source detail has no authenticated download link; source_id=33943346",
-          "permanent": false,
           "attempted_at": "2026-12-10T10:20:14.966897+00:00"
         },
         {
@@ -341112,6 +341105,13 @@
           "reason": "Source detail has no authenticated download link; source_id=33943346",
           "permanent": false,
           "attempted_at": "2026-12-11T10:20:25.642755+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33943346",
+          "reason": "Request failed for https://sdilej.cz/33943346/neporazitelny-2002-akcni-usa-nemecko-japonsko-w.-snipes-czdab.uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:01:43.677608+00:00"
         }
       ],
       "last_plan": {
@@ -341121,13 +341121,7 @@
       },
       "source_repair_requested": {
         "source_id": "33943346",
-        "requested_at": "2026-12-11T10:20:25.642723+00:00"
-      },
-      "claim": {
-        "worker_id": "042173d08d714a46b7e0aacd9ef2675d-shard-0",
-        "claimed_at": "2026-12-13T04:01:39.594121+00:00",
-        "lease_expires_at": "2026-12-13T10:01:39.594121+00:00",
-        "run_id": "49050983794"
+        "requested_at": "2026-12-13T04:01:43.677585+00:00"
       }
     },
     "14862": {
@@ -501976,5 +501970,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:01:39.922409+00:00"
+  "updated_at": "2026-12-13T04:01:43.677615+00:00"
 }
