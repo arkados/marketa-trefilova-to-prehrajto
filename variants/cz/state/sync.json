@@ -489043,6 +489043,13 @@
           "reason": "Request failed for https://sdilej.cz/34781891/mala-morska-vila-2005-.mp4 (HTTP 403)",
           "permanent": false,
           "attempted_at": "2026-12-12T10:55:02.776028+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34781891",
+          "reason": "Request failed for https://sdilej.cz/34781891/mala-morska-vila-2005-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-13T04:59:13.197815+00:00"
         }
       ],
       "last_plan": {
@@ -489052,7 +489059,7 @@
       },
       "source_repair_requested": {
         "source_id": "34781891",
-        "requested_at": "2026-12-12T10:55:02.776012+00:00"
+        "requested_at": "2026-12-13T04:59:13.197794+00:00"
       }
     },
     "30557": {
@@ -489073,6 +489080,12 @@
       "source_repair_requested": {
         "source_id": "35129476",
         "requested_at": "2026-12-12T10:55:14.478111+00:00"
+      },
+      "claim": {
+        "worker_id": "984d343d9d1d4abfa455a71e12e76a35-shard-0",
+        "claimed_at": "2026-12-13T04:59:12.739758+00:00",
+        "lease_expires_at": "2026-12-13T10:59:12.739758+00:00",
+        "run_id": "49050983794"
       }
     },
     "16547": {
@@ -504637,5 +504650,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:59:07.699446+00:00"
+  "updated_at": "2026-12-13T04:59:13.197819+00:00"
 }
