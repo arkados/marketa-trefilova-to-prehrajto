@@ -120779,7 +120779,7 @@
       "last_plan": {
         "source_id": "34883971",
         "display_name": "Václav 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:06:20.053744+00:00"
+        "planned_at": "2026-12-14T09:16:33.754624+00:00"
       },
       "previous_target_id": "30983122",
       "prepared": {
@@ -120787,6 +120787,12 @@
         "size_bytes": 4500000000,
         "prepared_at": "2026-11-10T13:52:34.466559+00:00",
         "relay_source_id": "34883971"
+      },
+      "claim": {
+        "worker_id": "98ea78ecb87a4babae32ff9849fe2fb5-shard-0",
+        "claimed_at": "2026-12-14T09:16:35.917471+00:00",
+        "lease_expires_at": "2026-12-14T15:16:35.917471+00:00",
+        "run_id": "49220069283"
       }
     },
     "30300": {
@@ -134432,6 +134438,12 @@
         "size_bytes": 5300000000,
         "prepared_at": "2026-11-10T18:34:52.542208+00:00",
         "relay_source_id": "10458356"
+      },
+      "claim": {
+        "worker_id": "2371bf8fa58f4d62894a2e63eee2e5f4-shard-0",
+        "claimed_at": "2026-12-14T09:16:30.957495+00:00",
+        "lease_expires_at": "2026-12-14T15:16:30.957495+00:00",
+        "run_id": "49220069283"
       }
     },
     "20300": {
@@ -222303,13 +222315,6 @@
           "source_id": "35180344",
           "reason": "Source detail has no authenticated download link; source_id=35180344",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:06:32.474216+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35180344",
-          "reason": "Source detail has no authenticated download link; source_id=35180344",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:18:07.661256+00:00"
         },
         {
@@ -222318,16 +222323,23 @@
           "reason": "Request failed for https://sdilej.cz/35180344/hunger-games-5-balada-o-ptacich-a-hadech-2023-cz-dabing-2160p-ultra-hd-nejlepsi-kvalita.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:45:27.685005+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35180344",
+          "reason": "Request failed for https://sdilej.cz/35180344/hunger-games-5-balada-o-ptacich-a-hadech-2023-cz-dabing-2160p-ultra-hd-nejlepsi-kvalita.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:16:36.749321+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35180344",
         "display_name": "Hunger (2023) 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:45:19.656616+00:00"
+        "planned_at": "2026-12-14T09:16:34.886870+00:00"
       },
       "source_repair_requested": {
         "source_id": "35180344",
-        "requested_at": "2026-12-13T03:45:27.684984+00:00"
+        "requested_at": "2026-12-14T09:16:36.749298+00:00"
       }
     },
     "20573": {
@@ -222386,7 +222398,7 @@
       "last_plan": {
         "source_id": "29500998",
         "display_name": "Gympl 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:16:26.480714+00:00"
+        "planned_at": "2026-12-14T09:16:34.328224+00:00"
       },
       "source_repair_requested": {
         "source_id": "29500998",
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:16:26.480731+00:00"
+  "updated_at": "2026-12-14T09:16:36.749329+00:00"
 }
