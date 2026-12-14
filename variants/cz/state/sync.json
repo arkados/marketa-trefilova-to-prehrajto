@@ -14653,13 +14653,6 @@
           "source_id": "33846131",
           "reason": "Source detail has no authenticated download link; source_id=33846131",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:48:30.936894+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33846131",
-          "reason": "Source detail has no authenticated download link; source_id=33846131",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:47:30.153497+00:00"
         },
         {
@@ -14668,16 +14661,23 @@
           "reason": "Request failed for https://sdilej.cz/33846131/uprchlik-1993-cz-en-uhdr-dv-2160p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:30:55.121355+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33846131",
+          "reason": "Request failed for https://sdilej.cz/33846131/uprchlik-1993-cz-en-uhdr-dv-2160p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:42:08.585259+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33846131",
         "display_name": "The Fugitive 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:42:01.814403+00:00"
+        "planned_at": "2026-12-14T08:42:07.043883+00:00"
       },
       "source_repair_requested": {
         "source_id": "33846131",
-        "requested_at": "2026-12-13T03:30:55.121338+00:00"
+        "requested_at": "2026-12-14T08:42:08.585241+00:00"
       }
     },
     "430": {
@@ -130398,7 +130398,7 @@
       "last_plan": {
         "source_id": "29789292",
         "display_name": "Monkey Man 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:11:55.502380+00:00"
+        "planned_at": "2026-12-14T08:42:06.474573+00:00"
       },
       "previous_target_id": "30984723",
       "prepared": {
@@ -130443,6 +130443,12 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-10T17:25:25.051179+00:00",
         "relay_source_id": "31226262"
+      },
+      "claim": {
+        "worker_id": "0b937d0c2d7a41f0b8b5a70b199ee938-shard-0",
+        "claimed_at": "2026-12-14T08:42:05.811667+00:00",
+        "lease_expires_at": "2026-12-14T14:42:05.811667+00:00",
+        "run_id": "49220069283"
       }
     },
     "2998": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:42:01.814420+00:00"
+  "updated_at": "2026-12-14T08:42:08.585263+00:00"
 }
