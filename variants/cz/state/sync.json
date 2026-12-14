@@ -68319,13 +68319,6 @@
           "source_id": "34854442",
           "reason": "Source detail has no authenticated download link; source_id=34854442",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:12:37.337286+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34854442",
-          "reason": "Source detail has no authenticated download link; source_id=34854442",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:54:48.944035+00:00"
         },
         {
@@ -68334,6 +68327,13 @@
           "reason": "Request failed for https://sdilej.cz/34854442/jumanji-1995-uhdrdv-cz-en.mkv.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:34:55.846922+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34854442",
+          "reason": "Request failed for https://sdilej.cz/34854442/jumanji-1995-uhdrdv-cz-en.mkv.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:51:29.451032+00:00"
         }
       ],
       "last_plan": {
@@ -68343,7 +68343,7 @@
       },
       "source_repair_requested": {
         "source_id": "34854442",
-        "requested_at": "2026-12-13T03:34:55.846897+00:00"
+        "requested_at": "2026-12-14T08:51:29.451011+00:00"
       }
     },
     "23968": {
@@ -135320,13 +135320,6 @@
           "source_id": "30979384",
           "target_video_id": "30985353",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:43:47.165073+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30979384",
-          "target_video_id": "30985353",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:46:07.344927+00:00"
         },
         {
@@ -135335,6 +135328,13 @@
           "target_video_id": "30985353",
           "permanent": false,
           "attempted_at": "2026-12-12T14:19:53.094978+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30979384",
+          "target_video_id": "30985353",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:51:28.929231+00:00"
         }
       ],
       "last_plan": {
@@ -135348,12 +135348,6 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-10T18:59:01.634983+00:00",
         "relay_source_id": "30979384"
-      },
-      "claim": {
-        "worker_id": "e112d5a1fb37491b98e03feb19ac1617-shard-0",
-        "claimed_at": "2026-12-14T08:51:23.011019+00:00",
-        "lease_expires_at": "2026-12-14T14:51:23.011019+00:00",
-        "run_id": "49220069283"
       }
     },
     "11153": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:51:24.125695+00:00"
+  "updated_at": "2026-12-14T08:51:29.451039+00:00"
 }
