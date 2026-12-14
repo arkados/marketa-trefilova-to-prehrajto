@@ -127200,6 +127200,12 @@
         "size_bytes": 5600000000,
         "prepared_at": "2026-11-10T15:22:38.900895+00:00",
         "relay_source_id": "33115659"
+      },
+      "claim": {
+        "worker_id": "e4ce126bd5674f9089f93f39ccd3f420-shard-0",
+        "claimed_at": "2026-12-14T09:08:27.378283+00:00",
+        "lease_expires_at": "2026-12-14T15:08:27.378283+00:00",
+        "run_id": "49220069283"
       }
     },
     "3042": {
@@ -142068,7 +142074,7 @@
       "last_plan": {
         "source_id": "33819340",
         "display_name": "The Girl with Nine Wigs (Heute bin ich blond) SD CZ Dabing",
-        "planned_at": "2026-12-12T14:36:38.776358+00:00"
+        "planned_at": "2026-12-14T09:08:29.553248+00:00"
       },
       "previous_target_id": "30986583",
       "prepared": {
@@ -142076,6 +142082,12 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-11T01:01:16.742865+00:00",
         "relay_source_id": "33819340"
+      },
+      "claim": {
+        "worker_id": "d378815438a54991b3c301037ec6fc8b-shard-0",
+        "claimed_at": "2026-12-14T09:08:31.992825+00:00",
+        "lease_expires_at": "2026-12-14T15:08:31.992825+00:00",
+        "run_id": "49220069283"
       }
     },
     "19104": {
@@ -175464,13 +175476,6 @@
           "source_id": "33903301",
           "reason": "Source detail has no authenticated download link; source_id=33903301",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:48:43.855513+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33903301",
-          "reason": "Source detail has no authenticated download link; source_id=33903301",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:10:30.993701+00:00"
         },
         {
@@ -175479,16 +175484,23 @@
           "reason": "Request failed for https://sdilej.cz/33903301/srdce-je-sval-the-heart-is-a-muscle-2025-1080p-cz-drama.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:41:44.869158+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33903301",
+          "reason": "Request failed for https://sdilej.cz/33903301/srdce-je-sval-the-heart-is-a-muscle-2025-1080p-cz-drama.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:08:32.513729+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33903301",
         "display_name": "The Heart Is a Muscle 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:08:23.253101+00:00"
+        "planned_at": "2026-12-14T09:08:30.151956+00:00"
       },
       "source_repair_requested": {
         "source_id": "33903301",
-        "requested_at": "2026-12-13T03:41:44.869132+00:00"
+        "requested_at": "2026-12-14T09:08:32.513697+00:00"
       }
     },
     "3252": {
@@ -181286,7 +181298,7 @@
       "last_plan": {
         "source_id": "33806769",
         "display_name": "The Country I Come From 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:41:44.552373+00:00"
+        "planned_at": "2026-12-14T09:08:30.693641+00:00"
       },
       "source_repair_requested": {
         "source_id": "33806769",
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:08:23.253117+00:00"
+  "updated_at": "2026-12-14T09:08:32.513735+00:00"
 }
