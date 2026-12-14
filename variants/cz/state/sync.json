@@ -122218,13 +122218,6 @@
           "source_id": "27463973",
           "target_video_id": "30983590",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:55:02.330671+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "27463973",
-          "target_video_id": "30983590",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:54:27.705689+00:00"
         },
         {
@@ -122233,6 +122226,13 @@
           "target_video_id": "30983590",
           "permanent": false,
           "attempted_at": "2026-12-12T14:33:25.024660+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "27463973",
+          "target_video_id": "30983590",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:05:08.752665+00:00"
         }
       ],
       "last_plan": {
@@ -122246,12 +122246,6 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-10T14:19:39.157638+00:00",
         "relay_source_id": "27463973"
-      },
-      "claim": {
-        "worker_id": "b9ad575c17854bf5b16ab3c078a1cd1f-shard-0",
-        "claimed_at": "2026-12-14T09:05:02.622384+00:00",
-        "lease_expires_at": "2026-12-14T15:05:02.622384+00:00",
-        "run_id": "49220069283"
       }
     },
     "16570": {
@@ -136435,13 +136429,6 @@
           "source_id": "28050708",
           "reason": "Source detail has no authenticated download link; source_id=28050708",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:39:25.641001+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "28050708",
-          "reason": "Source detail has no authenticated download link; source_id=28050708",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:07:11.288093+00:00"
         },
         {
@@ -136450,6 +136437,13 @@
           "reason": "Request failed for https://sdilej.cz/28050708/zero-effect-1998-----------497-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:40:27.688141+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28050708",
+          "reason": "Request failed for https://sdilej.cz/28050708/zero-effect-1998-----------497-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:05:09.280267+00:00"
         }
       ],
       "last_plan": {
@@ -136459,7 +136453,7 @@
       },
       "source_repair_requested": {
         "source_id": "28050708",
-        "requested_at": "2026-12-13T03:40:27.688119+00:00"
+        "requested_at": "2026-12-14T09:05:09.280245+00:00"
       }
     },
     "30007": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:05:03.964314+00:00"
+  "updated_at": "2026-12-14T09:05:09.280274+00:00"
 }
