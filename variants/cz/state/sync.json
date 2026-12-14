@@ -134763,7 +134763,7 @@
       "last_plan": {
         "source_id": "34011156",
         "display_name": "Blue Moon 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:17:12.257685+00:00"
+        "planned_at": "2026-12-14T09:27:35.007164+00:00"
       },
       "previous_target_id": "30985031",
       "prepared": {
@@ -134771,6 +134771,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-10T18:37:51.807112+00:00",
         "relay_source_id": "34011156"
+      },
+      "claim": {
+        "worker_id": "6dd4a9b41894404faa6922e558495008-shard-0",
+        "claimed_at": "2026-12-14T09:27:36.588633+00:00",
+        "lease_expires_at": "2026-12-14T15:27:36.588633+00:00",
+        "run_id": "49220069283"
       }
     },
     "18201": {
@@ -142088,13 +142094,6 @@
           "source_id": "14705539",
           "target_video_id": "30986601",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:14:36.823689+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "14705539",
-          "target_video_id": "30986601",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:12:53.935854+00:00"
         },
         {
@@ -142103,6 +142102,13 @@
           "target_video_id": "30986601",
           "permanent": false,
           "attempted_at": "2026-12-12T15:17:10.836328+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "14705539",
+          "target_video_id": "30986601",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:27:37.902684+00:00"
         }
       ],
       "last_plan": {
@@ -142116,12 +142122,6 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T01:09:19.180383+00:00",
         "relay_source_id": "14705539"
-      },
-      "claim": {
-        "worker_id": "4fdc32ed7bf94d2185b510edb6f77c30-shard-0",
-        "claimed_at": "2026-12-14T09:27:29.175152+00:00",
-        "lease_expires_at": "2026-12-14T15:27:29.175152+00:00",
-        "run_id": "49220069283"
       }
     },
     "29329": {
@@ -253363,13 +253363,6 @@
           "source_id": "33875134",
           "reason": "Source detail has no authenticated download link; source_id=33875134",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:19:12.226598+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33875134",
-          "reason": "Source detail has no authenticated download link; source_id=33875134",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:26:55.990138+00:00"
         },
         {
@@ -253378,16 +253371,23 @@
           "reason": "Request failed for https://sdilej.cz/33875134/babovresky-2-2014-blazniva-komedie-cesko-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:50:16.796794+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33875134",
+          "reason": "Request failed for https://sdilej.cz/33875134/babovresky-2-2014-blazniva-komedie-cesko-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:27:38.437144+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33875134",
         "display_name": "Babovresky 2 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:27:25.153121+00:00"
+        "planned_at": "2026-12-14T09:27:35.545632+00:00"
       },
       "source_repair_requested": {
         "source_id": "33875134",
-        "requested_at": "2026-12-13T03:50:16.796769+00:00"
+        "requested_at": "2026-12-14T09:27:38.437119+00:00"
       }
     },
     "15575": {
@@ -258495,7 +258495,7 @@
       "last_plan": {
         "source_id": "34828583",
         "display_name": "The Charlots vs. Dracula (Les Charlots contre Dracula) 720p CZ Dabing",
-        "planned_at": "2026-12-13T03:50:22.448619+00:00"
+        "planned_at": "2026-12-14T09:27:36.081206+00:00"
       },
       "source_repair_requested": {
         "source_id": "34828583",
@@ -512424,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:27:29.175189+00:00"
+  "updated_at": "2026-12-14T09:27:38.437153+00:00"
 }
