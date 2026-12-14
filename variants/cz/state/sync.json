@@ -10704,13 +10704,6 @@
           "source_id": "32934317",
           "reason": "Source detail has no authenticated download link; source_id=32934317",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:28:09.674217+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32934317",
-          "reason": "Source detail has no authenticated download link; source_id=32934317",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:45:35.518815+00:00"
         },
         {
@@ -10719,16 +10712,23 @@
           "reason": "Request failed for https://sdilej.cz/32934317/velka-ryba-2003-uhdrdv-cz-en.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:28:56.959394+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32934317",
+          "reason": "Request failed for https://sdilej.cz/32934317/velka-ryba-2003-uhdrdv-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:39:02.277677+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32934317",
         "display_name": "Big Fish 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:38:55.685500+00:00"
+        "planned_at": "2026-12-14T08:39:00.745168+00:00"
       },
       "source_repair_requested": {
         "source_id": "32934317",
-        "requested_at": "2026-12-13T03:28:56.959380+00:00"
+        "requested_at": "2026-12-14T08:39:02.277660+00:00"
       }
     },
     "352": {
@@ -126902,7 +126902,7 @@
       "last_plan": {
         "source_id": "31202256",
         "display_name": "Men in Black 3 4K CZ Dabing",
-        "planned_at": "2026-12-12T14:09:55.907198+00:00"
+        "planned_at": "2026-12-14T08:39:00.179073+00:00"
       },
       "previous_target_id": "30984050",
       "prepared": {
@@ -161652,6 +161652,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-12T04:54:16.332507+00:00",
         "relay_source_id": "19973532"
+      },
+      "claim": {
+        "worker_id": "517066b2f78445bd883997b9033a9136-shard-0",
+        "claimed_at": "2026-12-14T08:38:59.552578+00:00",
+        "lease_expires_at": "2026-12-14T14:38:59.552578+00:00",
+        "run_id": "49220069283"
       }
     },
     "30971": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:38:55.685515+00:00"
+  "updated_at": "2026-12-14T08:39:02.277682+00:00"
 }
