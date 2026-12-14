@@ -121937,6 +121937,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-10T14:17:57.478000+00:00",
         "relay_source_id": "34715818"
+      },
+      "claim": {
+        "worker_id": "fca2d6f1b2544ca680016e87b7a9c1f8-shard-0",
+        "claimed_at": "2026-12-14T08:29:44.429763+00:00",
+        "lease_expires_at": "2026-12-14T14:29:44.429763+00:00",
+        "run_id": "49220069283"
       }
     },
     "12666": {
@@ -153866,7 +153872,7 @@
       "last_plan": {
         "source_id": "32326508",
         "display_name": "Where Butterflies Don't Fly (Kam motýli nelétají) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:03:58.100168+00:00"
+        "planned_at": "2026-12-14T08:29:45.122861+00:00"
       },
       "previous_target_id": "30987972",
       "prepared": {
@@ -434417,13 +434423,6 @@
           "source_id": "34466264",
           "reason": "Source detail has no authenticated download link; source_id=34466264",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:06:11.008679+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34466264",
-          "reason": "Source detail has no authenticated download link; source_id=34466264",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:36:52.645709+00:00"
         },
         {
@@ -434432,16 +434431,23 @@
           "reason": "Request failed for https://sdilej.cz/34466264/scary-movie-2-desnej-bijak-2-2001-up-2160p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:24:59.014531+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34466264",
+          "reason": "Request failed for https://sdilej.cz/34466264/scary-movie-2-desnej-bijak-2-2001-up-2160p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:29:47.268679+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34466264",
         "display_name": "Scary Movie 2 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:29:40.257658+00:00"
+        "planned_at": "2026-12-14T08:29:45.787006+00:00"
       },
       "source_repair_requested": {
         "source_id": "34466264",
-        "requested_at": "2026-12-13T03:24:59.014509+00:00"
+        "requested_at": "2026-12-14T08:29:47.268663+00:00"
       }
     },
     "34943": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:29:40.257673+00:00"
+  "updated_at": "2026-12-14T08:29:47.268684+00:00"
 }
