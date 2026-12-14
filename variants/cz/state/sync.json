@@ -121657,6 +121657,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-10T14:15:09.197894+00:00",
         "relay_source_id": "12755157"
+      },
+      "claim": {
+        "worker_id": "36c0f1628a16419cb53ce01471acfc14-shard-0",
+        "claimed_at": "2026-12-14T08:14:15.615680+00:00",
+        "lease_expires_at": "2026-12-14T14:14:15.615680+00:00",
+        "run_id": "49220069283"
       }
     },
     "11675": {
@@ -151792,7 +151798,7 @@
       "last_plan": {
         "source_id": "34676174",
         "display_name": "The Flood (Povodeň) (1958) SD CZ Dabing",
-        "planned_at": "2026-12-12T13:54:01.584745+00:00"
+        "planned_at": "2026-12-14T08:14:16.872554+00:00"
       },
       "previous_target_id": "30987799",
       "prepared": {
@@ -511722,16 +511728,23 @@
           "reason": "Request failed for https://sdilej.cz/35103991/space-jam-novy-zacatek-fantasy-komedie-usa-2021-czdab.uhdr.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:18:03.534207+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35103991",
+          "reason": "Request failed for https://sdilej.cz/35103991/space-jam-novy-zacatek-fantasy-komedie-usa-2021-czdab.uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:14:19.642959+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35103991",
         "display_name": "Space Jam: A New Legacy 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:14:10.576200+00:00"
+        "planned_at": "2026-12-14T08:14:17.562116+00:00"
       },
       "source_repair_requested": {
         "source_id": "35103991",
-        "requested_at": "2026-12-13T03:18:03.534187+00:00"
+        "requested_at": "2026-12-14T08:14:19.642943+00:00"
       }
     },
     "35219": {
@@ -512231,5 +512244,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:14:10.576216+00:00"
+  "updated_at": "2026-12-14T08:14:19.642963+00:00"
 }
