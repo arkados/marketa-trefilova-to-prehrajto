@@ -139882,6 +139882,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-10T22:31:34.920838+00:00",
         "relay_source_id": "34150939"
+      },
+      "claim": {
+        "worker_id": "ff0347bb154544938b6d4141ab155c85-shard-0",
+        "claimed_at": "2026-12-14T09:21:44.183870+00:00",
+        "lease_expires_at": "2026-12-14T15:21:44.183870+00:00",
+        "run_id": "49220069283"
       }
     },
     "2850": {
@@ -140917,13 +140923,6 @@
           "source_id": "29549918",
           "target_video_id": "30986280",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:10:59.381572+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "29549918",
-          "target_video_id": "30986280",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:09:28.791508+00:00"
         },
         {
@@ -140932,6 +140931,13 @@
           "target_video_id": "30986280",
           "permanent": false,
           "attempted_at": "2026-12-12T15:10:52.226828+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "29549918",
+          "target_video_id": "30986280",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:21:43.682433+00:00"
         }
       ],
       "last_plan": {
@@ -140945,12 +140951,6 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-10T23:52:40.570565+00:00",
         "relay_source_id": "29549918"
-      },
-      "claim": {
-        "worker_id": "933bb48a5d074c8b9c9c16298cece888-shard-0",
-        "claimed_at": "2026-12-14T09:21:30.440042+00:00",
-        "lease_expires_at": "2026-12-14T15:21:30.440042+00:00",
-        "run_id": "49220069283"
       }
     },
     "31175": {
@@ -180543,7 +180543,7 @@
       "last_plan": {
         "source_id": "29448015",
         "display_name": "Mustang Country SD CZ Dabing",
-        "planned_at": "2026-12-12T15:11:07.384130+00:00"
+        "planned_at": "2026-12-14T09:21:46.681008+00:00"
       },
       "previous_target_id": "31108694",
       "prepared": {
@@ -233782,7 +233782,7 @@
       "last_plan": {
         "source_id": "33639853",
         "display_name": "The Fate of the Furious 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:21:39.630149+00:00"
+        "planned_at": "2026-12-14T09:21:47.272736+00:00"
       },
       "source_repair_requested": {
         "source_id": "33639853",
@@ -512424,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:21:39.630165+00:00"
+  "updated_at": "2026-12-14T09:21:47.272754+00:00"
 }
