@@ -96850,13 +96850,6 @@
           "source_id": "28375423",
           "reason": "Source detail has no authenticated download link; source_id=28375423",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:20:56.266982+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "28375423",
-          "reason": "Source detail has no authenticated download link; source_id=28375423",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:59:49.342862+00:00"
         },
         {
@@ -96865,16 +96858,23 @@
           "reason": "Request failed for https://sdilej.cz/28375423/greedy.avi (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:37:00.466572+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28375423",
+          "reason": "Request failed for https://sdilej.cz/28375423/greedy.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:56:34.528546+00:00"
         }
       ],
       "last_plan": {
         "source_id": "28375423",
         "display_name": "Breezy SD CZ Dabing",
-        "planned_at": "2026-12-14T08:56:23.173543+00:00"
+        "planned_at": "2026-12-14T08:56:32.312303+00:00"
       },
       "source_repair_requested": {
         "source_id": "28375423",
-        "requested_at": "2026-12-13T03:37:00.466527+00:00"
+        "requested_at": "2026-12-14T08:56:34.528523+00:00"
       }
     },
     "22349": {
@@ -100069,7 +100069,7 @@
       "last_plan": {
         "source_id": "30162743",
         "display_name": "The Snow Sister (Snøsøsteren) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:37:04.575100+00:00"
+        "planned_at": "2026-12-14T08:56:32.798140+00:00"
       },
       "source_repair_requested": {
         "source_id": "30162743",
@@ -141416,7 +141416,7 @@
       "last_plan": {
         "source_id": "34703676",
         "display_name": "The Children of Noisy Village SD CZ Dabing",
-        "planned_at": "2026-12-12T14:24:58.958356+00:00"
+        "planned_at": "2026-12-14T08:56:31.637869+00:00"
       },
       "previous_target_id": "30986415",
       "prepared": {
@@ -141424,6 +141424,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-11T00:24:10.511742+00:00",
         "relay_source_id": "34703676"
+      },
+      "claim": {
+        "worker_id": "406693cd36a146db862fde23ffb85b31-shard-0",
+        "claimed_at": "2026-12-14T08:56:33.987941+00:00",
+        "lease_expires_at": "2026-12-14T14:56:33.987941+00:00",
+        "run_id": "49220069283"
       }
     },
     "31344": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:56:27.171329+00:00"
+  "updated_at": "2026-12-14T08:56:34.528554+00:00"
 }
