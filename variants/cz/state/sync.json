@@ -93818,13 +93818,6 @@
           "source_id": "33689528",
           "reason": "Source detail has no authenticated download link; source_id=33689528",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:18:19.751560+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33689528",
-          "reason": "Source detail has no authenticated download link; source_id=33689528",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:58:44.190270+00:00"
         },
         {
@@ -93833,6 +93826,13 @@
           "reason": "Request failed for https://sdilej.cz/33689528/indocina-1992-1080p-cz.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:36:26.775789+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33689528",
+          "reason": "Request failed for https://sdilej.cz/33689528/indocina-1992-1080p-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:55:00.848614+00:00"
         }
       ],
       "last_plan": {
@@ -93842,7 +93842,7 @@
       },
       "source_repair_requested": {
         "source_id": "33689528",
-        "requested_at": "2026-12-13T03:36:26.775770+00:00"
+        "requested_at": "2026-12-14T08:55:00.848592+00:00"
       }
     },
     "21289": {
@@ -140727,7 +140727,7 @@
       "last_plan": {
         "source_id": "26438020",
         "display_name": "Planet Single (Planeta Singli) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:54:53.478943+00:00"
+        "planned_at": "2026-12-14T08:55:00.328462+00:00"
       },
       "previous_target_id": "30986262",
       "prepared": {
@@ -153920,13 +153920,6 @@
           "source_id": "30326245",
           "target_video_id": "30987991",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:46:26.128396+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "30326245",
-          "target_video_id": "30987991",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:48:26.710583+00:00"
         },
         {
@@ -153935,6 +153928,13 @@
           "target_video_id": "30987991",
           "permanent": false,
           "attempted_at": "2026-12-12T14:23:30.337732+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "30326245",
+          "target_video_id": "30987991",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:54:58.509104+00:00"
         }
       ],
       "last_plan": {
@@ -153948,12 +153948,6 @@
         "size_bytes": 734000000,
         "prepared_at": "2026-11-11T07:11:18.758095+00:00",
         "relay_source_id": "30326245"
-      },
-      "claim": {
-        "worker_id": "12ba0c3f055a4eafaf3eba8be9eefbad-shard-0",
-        "claimed_at": "2026-12-14T08:54:50.093409+00:00",
-        "lease_expires_at": "2026-12-14T14:54:50.093409+00:00",
-        "run_id": "49220069283"
       }
     },
     "21125": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:54:54.203409+00:00"
+  "updated_at": "2026-12-14T08:55:00.848621+00:00"
 }
