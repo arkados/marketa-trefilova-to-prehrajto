@@ -4118,13 +4118,6 @@
           "source_id": "34040749",
           "reason": "Source detail has no authenticated download link; source_id=34040749",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:17:41.736628+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34040749",
-          "reason": "Source detail has no authenticated download link; source_id=34040749",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:43:51.056738+00:00"
         },
         {
@@ -4133,16 +4126,23 @@
           "reason": "Request failed for https://sdilej.cz/34040749/obcan-kane-1941-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:28:09.824611+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34040749",
+          "reason": "Request failed for https://sdilej.cz/34040749/obcan-kane-1941-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:37:30.894310+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34040749",
         "display_name": "Citizen Kane 720p CZ Dabing",
-        "planned_at": "2026-12-14T08:37:23.966901+00:00"
+        "planned_at": "2026-12-14T08:37:29.419395+00:00"
       },
       "source_repair_requested": {
         "source_id": "34040749",
-        "requested_at": "2026-12-13T03:28:09.824594+00:00"
+        "requested_at": "2026-12-14T08:37:30.894293+00:00"
       }
     },
     "169": {
@@ -147419,6 +147419,12 @@
         "size_bytes": 955300000,
         "prepared_at": "2026-11-11T04:04:21.001639+00:00",
         "relay_source_id": "13939613"
+      },
+      "claim": {
+        "worker_id": "56309c3f489043ebbff0b90852a5cdff-shard-0",
+        "claimed_at": "2026-12-14T08:37:28.140368+00:00",
+        "lease_expires_at": "2026-12-14T14:37:28.140368+00:00",
+        "run_id": "49220069283"
       }
     },
     "21726": {
@@ -150069,7 +150075,7 @@
       "last_plan": {
         "source_id": "33530416",
         "display_name": "The 1848 Revolutionary Year (Revoluční rok 1848) SD CZ Dabing",
-        "planned_at": "2026-12-12T14:08:57.720688+00:00"
+        "planned_at": "2026-12-14T08:37:28.826926+00:00"
       },
       "previous_target_id": "30987619",
       "prepared": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:37:23.966918+00:00"
+  "updated_at": "2026-12-14T08:37:30.894314+00:00"
 }
