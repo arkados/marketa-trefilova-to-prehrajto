@@ -67275,13 +67275,6 @@
           "source_id": "35186775",
           "reason": "Source detail has no authenticated download link; source_id=35186775",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:11:28.419948+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35186775",
-          "reason": "Source detail has no authenticated download link; source_id=35186775",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:53:58.494660+00:00"
         },
         {
@@ -67290,6 +67283,13 @@
           "reason": "Request failed for https://sdilej.cz/35186775/rychle-a-zbesile-8-2017-cz-dabing-2160p-nejlepsi-kvalita.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:34:28.156885+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35186775",
+          "reason": "Request failed for https://sdilej.cz/35186775/rychle-a-zbesile-8-2017-cz-dabing-2160p-nejlepsi-kvalita.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:50:15.312393+00:00"
         }
       ],
       "last_plan": {
@@ -67299,7 +67299,7 @@
       },
       "source_repair_requested": {
         "source_id": "35186775",
-        "requested_at": "2026-12-13T03:34:28.156862+00:00"
+        "requested_at": "2026-12-14T08:50:15.312368+00:00"
       }
     },
     "32503": {
@@ -136631,7 +136631,7 @@
       "last_plan": {
         "source_id": "26657066",
         "display_name": "The Last Full Measure 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:50:09.011789+00:00"
+        "planned_at": "2026-12-14T08:50:14.822192+00:00"
       },
       "previous_target_id": "30985478",
       "prepared": {
@@ -144079,13 +144079,6 @@
           "source_id": "34527419",
           "target_video_id": "30986880",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:42:59.381805+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34527419",
-          "target_video_id": "30986880",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:45:26.203835+00:00"
         },
         {
@@ -144094,6 +144087,13 @@
           "target_video_id": "30986880",
           "permanent": false,
           "attempted_at": "2026-12-12T14:18:50.448452+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34527419",
+          "target_video_id": "30986880",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:50:13.696027+00:00"
         }
       ],
       "last_plan": {
@@ -144107,12 +144107,6 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-11T02:26:54.198108+00:00",
         "relay_source_id": "34527419"
-      },
-      "claim": {
-        "worker_id": "affe5505a0054d67be4881f113a8b98f-shard-0",
-        "claimed_at": "2026-12-14T08:50:08.372291+00:00",
-        "lease_expires_at": "2026-12-14T14:50:08.372291+00:00",
-        "run_id": "49220069283"
       }
     },
     "2932": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:50:09.589397+00:00"
+  "updated_at": "2026-12-14T08:50:15.312402+00:00"
 }
