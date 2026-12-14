@@ -121808,6 +121808,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-10T14:17:06.512346+00:00",
         "relay_source_id": "27896203"
+      },
+      "claim": {
+        "worker_id": "3c5bd7a15f06449aab2abd010cf857b4-shard-0",
+        "claimed_at": "2026-12-14T08:25:44.616409+00:00",
+        "lease_expires_at": "2026-12-14T14:25:44.616409+00:00",
+        "run_id": "49220069283"
       }
     },
     "11488": {
@@ -133689,7 +133695,7 @@
       "last_plan": {
         "source_id": "19756021",
         "display_name": "Munich: The Edge of War (Munich – The Edge of War) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:01:10.610590+00:00"
+        "planned_at": "2026-12-14T08:25:45.477219+00:00"
       },
       "previous_target_id": "30984979",
       "prepared": {
@@ -416631,13 +416637,6 @@
           "source_id": "33876809",
           "reason": "Source detail has no authenticated download link; source_id=33876809",
           "permanent": false,
-          "attempted_at": "2026-12-09T19:37:35.865236+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33876809",
-          "reason": "Source detail has no authenticated download link; source_id=33876809",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:33:09.795696+00:00"
         },
         {
@@ -416646,16 +416645,23 @@
           "reason": "Request failed for https://sdilej.cz/33876809/mali-rostaci-2006-cz-dab-360p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:22:52.882180+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33876809",
+          "reason": "Request failed for https://sdilej.cz/33876809/mali-rostaci-2006-cz-dab-360p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:25:48.409125+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33876809",
         "display_name": "Unaccompanied Minors SD CZ Dabing",
-        "planned_at": "2026-12-14T08:25:40.108949+00:00"
+        "planned_at": "2026-12-14T08:25:46.425742+00:00"
       },
       "source_repair_requested": {
         "source_id": "33876809",
-        "requested_at": "2026-12-13T03:22:52.882163+00:00"
+        "requested_at": "2026-12-14T08:25:48.409109+00:00"
       }
     },
     "24681": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:25:40.108964+00:00"
+  "updated_at": "2026-12-14T08:25:48.409130+00:00"
 }
