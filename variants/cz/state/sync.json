@@ -45619,13 +45619,6 @@
           "source_id": "34143566",
           "reason": "Source detail has no authenticated download link; source_id=34143566",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:08:01.914144+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34143566",
-          "reason": "Source detail has no authenticated download link; source_id=34143566",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:50:24.026839+00:00"
         },
         {
@@ -45634,6 +45627,13 @@
           "reason": "Request failed for https://sdilej.cz/34143566/ja-padouch-2-2013-uhd-bd-r-remux-2160p-hevc-cz-en-2xrus-dabing-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:32:42.212709+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34143566",
+          "reason": "Request failed for https://sdilej.cz/34143566/ja-padouch-2-2013-uhd-bd-r-remux-2160p-hevc-cz-en-2xrus-dabing-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:46:32.656302+00:00"
         }
       ],
       "last_plan": {
@@ -45643,13 +45643,7 @@
       },
       "source_repair_requested": {
         "source_id": "34143566",
-        "requested_at": "2026-12-13T03:32:42.212689+00:00"
-      },
-      "claim": {
-        "worker_id": "a6bdf0204c39430b917b5761226f2405-shard-0",
-        "claimed_at": "2026-12-14T08:46:28.497751+00:00",
-        "lease_expires_at": "2026-12-14T14:46:28.497751+00:00",
-        "run_id": "49220069283"
+        "requested_at": "2026-12-14T08:46:32.656282+00:00"
       }
     },
     "1528": {
@@ -146109,13 +146103,6 @@
           "source_id": "34676090",
           "target_video_id": "30987054",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:40:13.047239+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34676090",
-          "target_video_id": "30987054",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:42:48.372415+00:00"
         },
         {
@@ -146124,6 +146111,13 @@
           "target_video_id": "30987054",
           "permanent": false,
           "attempted_at": "2026-12-12T14:15:14.629728+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34676090",
+          "target_video_id": "30987054",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:46:32.163532+00:00"
         }
       ],
       "last_plan": {
@@ -146137,12 +146131,6 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-11T03:30:58.282506+00:00",
         "relay_source_id": "34676090"
-      },
-      "claim": {
-        "worker_id": "3cbef60e34424a3fa68d475dd6fecd3e-shard-0",
-        "claimed_at": "2026-12-14T08:46:19.641973+00:00",
-        "lease_expires_at": "2026-12-14T14:46:19.641973+00:00",
-        "run_id": "49220069283"
       }
     },
     "24051": {
@@ -512436,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:46:28.497779+00:00"
+  "updated_at": "2026-12-14T08:46:32.656309+00:00"
 }
