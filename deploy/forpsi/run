@@ -1,0 +1,54 @@
+#!/bin/bash
+# One mode of the pipeline on Forpsi uploaders-2; systemd runs one instance per mode.
+# GitHub main stays the only durable state: every pass starts from its newest
+# checkpoint, as a fresh Actions checkout did, and pushes its own checkpoints.
+set -euo pipefail
+
+mode=${1:-}
+python=${MARKETA_PYTHON:-/opt/marketa-trefilova-to-prehrajto/venv/bin/python}
+passes=${MARKETA_PASSES:-0}  # 0 = run until stopped (tests run a fixed number)
+export PYTHONPATH="$PWD/src"
+export PYTHONUNBUFFERED=1
+export SOURCE_PROVIDER=${SOURCE_PROVIDER:-fastshare}
+
+case "$mode" in
+    prepare|continuous|repair) ;;
+    *) echo "usage: run prepare|continuous|repair" >&2; exit 2 ;;
+esac
+
+refresh() {
+    git fetch --depth 1 origin main
+    git reset --hard origin/main
+    git clean -fdq
+}
+
+sync() {
+    "$python" -m marketa_sync.cli "$@" --persist-git-state
+}
+
+pass=0
+while true; do
+    pass=$((pass + 1))
+    refresh
+    # Claims of an earlier pass (a crashed worker) are released by the next one.
+    export GITHUB_RUN_ID="forpsi-${INVOCATION_ID:-manual}-$pass"
+    "$python" -c 'from pathlib import Path; from marketa_sync.history import audit_history; print(audit_history(Path.cwd()))'
+    case "$mode" in
+        prepare)
+            sync catalog --limit 100 || echo "catalog refresh failed; preparing the known catalog"
+            sync titles --limit 100 || echo "title refresh failed; preparing with known titles"
+            sync prepare --limit 0 --runtime-minutes "${PREPARE_MINUTES:-210}"
+            ;;
+        continuous)
+            sync continuous --limit "${BATCH_LIMIT:-3}" --workers "${UPLOAD_WORKERS:-3}" --runtime-minutes 240
+            ;;
+        repair)
+            sync repair-sources --limit 100 --runtime-minutes 210
+            ;;
+    esac
+    if (( passes > 0 && pass >= passes )); then
+        exit 0
+    fi
+    # A login cooldown or an empty queue returns at once; do not spin.
+    sleep "${PASS_DELAY_SECONDS:-60}"
+done
