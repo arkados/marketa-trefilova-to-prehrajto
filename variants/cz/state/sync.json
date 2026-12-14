@@ -124289,6 +124289,12 @@
         "size_bytes": 1000000000,
         "prepared_at": "2026-11-10T14:45:54.577022+00:00",
         "relay_source_id": "35067260"
+      },
+      "claim": {
+        "worker_id": "72fd43e5236c4c92ad198dab89b77bbc-shard-0",
+        "claimed_at": "2026-12-14T08:18:19.912892+00:00",
+        "lease_expires_at": "2026-12-14T14:18:19.912892+00:00",
+        "run_id": "49220069283"
       }
     },
     "33022": {
@@ -124321,7 +124327,7 @@
       "last_plan": {
         "source_id": "25235773",
         "display_name": "Karel and I (Karel a já) SD CZ Dabing",
-        "planned_at": "2026-12-12T13:56:20.217112+00:00"
+        "planned_at": "2026-12-14T08:18:20.575899+00:00"
       },
       "previous_target_id": "30983777",
       "prepared": {
@@ -512065,16 +512071,23 @@
           "reason": "Request failed for https://sdilej.cz/34285190/zivot-s-bakteriemi-2017-cz-tvrip-1080p-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:19:44.386289+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34285190",
+          "reason": "Request failed for https://sdilej.cz/34285190/zivot-s-bakteriemi-2017-cz-tvrip-1080p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:18:22.612264+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34285190",
         "display_name": "Life With Bacteria 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:18:16.016744+00:00"
+        "planned_at": "2026-12-14T08:18:21.136106+00:00"
       },
       "source_repair_requested": {
         "source_id": "34285190",
-        "requested_at": "2026-12-13T03:19:44.386272+00:00"
+        "requested_at": "2026-12-14T08:18:22.612247+00:00"
       }
     },
     "32498": {
@@ -512322,5 +512335,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:18:16.016759+00:00"
+  "updated_at": "2026-12-14T08:18:22.612269+00:00"
 }
