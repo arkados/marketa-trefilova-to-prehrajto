@@ -135836,7 +135836,7 @@
       "last_plan": {
         "source_id": "29835020",
         "display_name": "Year of the Dragon 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:18:59.618190+00:00"
+        "planned_at": "2026-12-14T09:29:36.728042+00:00"
       },
       "previous_target_id": "30985406",
       "prepared": {
@@ -135844,6 +135844,12 @@
         "size_bytes": 10700000000,
         "prepared_at": "2026-11-10T19:09:14.207602+00:00",
         "relay_source_id": "29835020"
+      },
+      "claim": {
+        "worker_id": "b634b67f6370470db95ea301dae3b78c-shard-0",
+        "claimed_at": "2026-12-14T09:29:38.318702+00:00",
+        "lease_expires_at": "2026-12-14T15:29:38.318702+00:00",
+        "run_id": "49220069283"
       }
     },
     "10791": {
@@ -141588,6 +141594,12 @@
         "size_bytes": 4000000000,
         "prepared_at": "2026-11-11T00:29:17.128720+00:00",
         "relay_source_id": "34189395"
+      },
+      "claim": {
+        "worker_id": "b9ca7dfb534243ba8c4cb35d08d041ca-shard-0",
+        "claimed_at": "2026-12-14T09:29:34.489366+00:00",
+        "lease_expires_at": "2026-12-14T15:29:34.489366+00:00",
+        "run_id": "49220069283"
       }
     },
     "2890": {
@@ -261374,13 +261386,6 @@
           "source_id": "33846152",
           "reason": "Source detail has no authenticated download link; source_id=33846152",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:21:58.828761+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33846152",
-          "reason": "Source detail has no authenticated download link; source_id=33846152",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:29:03.730840+00:00"
         },
         {
@@ -261389,16 +261394,23 @@
           "reason": "Request failed for https://sdilej.cz/33846152/x-2022-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:51:12.107097+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33846152",
+          "reason": "Request failed for https://sdilej.cz/33846152/x-2022-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:29:39.653924+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33846152",
         "display_name": "X 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:29:30.533224+00:00"
+        "planned_at": "2026-12-14T09:29:37.270759+00:00"
       },
       "source_repair_requested": {
         "source_id": "33846152",
-        "requested_at": "2026-12-13T03:51:12.107072+00:00"
+        "requested_at": "2026-12-14T09:29:39.653907+00:00"
       }
     },
     "4162": {
@@ -261949,7 +261961,7 @@
       "last_plan": {
         "source_id": "34809308",
         "display_name": "American Pie 2 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:51:11.666332+00:00"
+        "planned_at": "2026-12-14T09:29:37.759485+00:00"
       },
       "source_repair_requested": {
         "source_id": "34809308",
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:29:30.533239+00:00"
+  "updated_at": "2026-12-14T09:29:39.653929+00:00"
 }
