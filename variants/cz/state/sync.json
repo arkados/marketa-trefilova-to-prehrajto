@@ -23323,13 +23323,6 @@
           "source_id": "34013840",
           "reason": "Source detail has no authenticated download link; source_id=34013840",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:05:50.267813+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34013840",
-          "reason": "Source detail has no authenticated download link; source_id=34013840",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:49:00.493243+00:00"
         },
         {
@@ -23338,16 +23331,23 @@
           "reason": "Request failed for https://sdilej.cz/34013840/obchodnik-se-smrti-2005-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:31:50.200254+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34013840",
+          "reason": "Request failed for https://sdilej.cz/34013840/obchodnik-se-smrti-2005-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:44:39.987179+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34013840",
         "display_name": "Lord of War 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:44:28.947114+00:00"
+        "planned_at": "2026-12-14T08:44:36.372673+00:00"
       },
       "source_repair_requested": {
         "source_id": "34013840",
-        "requested_at": "2026-12-13T03:31:50.200240+00:00"
+        "requested_at": "2026-12-14T08:44:39.987158+00:00"
       }
     },
     "796": {
@@ -38520,7 +38520,7 @@
       "last_plan": {
         "source_id": "30973758",
         "display_name": "Army of Darkness 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:31:53.665681+00:00"
+        "planned_at": "2026-12-14T08:44:37.331082+00:00"
       },
       "source_repair_requested": {
         "source_id": "30973758",
@@ -132151,13 +132151,6 @@
           "source_id": "32263146",
           "target_video_id": "30984860",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:39:14.823833+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32263146",
-          "target_video_id": "30984860",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:41:41.555991+00:00"
         },
         {
@@ -132166,6 +132159,13 @@
           "target_video_id": "30984860",
           "permanent": false,
           "attempted_at": "2026-12-12T14:13:43.950525+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32263146",
+          "target_video_id": "30984860",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:44:39.272368+00:00"
         }
       ],
       "last_plan": {
@@ -147448,7 +147448,7 @@
       "last_plan": {
         "source_id": "29078551",
         "display_name": "The Comedy with Mr Klika (Komedie s Klikou) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:13:38.543792+00:00"
+        "planned_at": "2026-12-14T08:44:35.648292+00:00"
       },
       "previous_target_id": "30987286",
       "prepared": {
@@ -147456,6 +147456,12 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-11T04:10:06.485517+00:00",
         "relay_source_id": "29078551"
+      },
+      "claim": {
+        "worker_id": "8723e03d1295470791822d2500eeeaff-shard-0",
+        "claimed_at": "2026-12-14T08:44:38.022765+00:00",
+        "lease_expires_at": "2026-12-14T14:44:38.022765+00:00",
+        "run_id": "49220069283"
       }
     },
     "13137": {
@@ -512418,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:44:28.947129+00:00"
+  "updated_at": "2026-12-14T08:44:39.987187+00:00"
 }
