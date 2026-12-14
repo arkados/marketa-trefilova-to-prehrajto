@@ -43886,13 +43886,6 @@
           "source_id": "35159661",
           "reason": "Source detail has no authenticated download link; source_id=35159661",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:06:44.277567+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35159661",
-          "reason": "Source detail has no authenticated download link; source_id=35159661",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:49:47.147419+00:00"
         },
         {
@@ -43901,16 +43894,23 @@
           "reason": "Request failed for https://sdilej.cz/35159661/obecna-skola-1991-cz.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:32:16.052483+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35159661",
+          "reason": "Request failed for https://sdilej.cz/35159661/obecna-skola-1991-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:45:40.634328+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35159661",
         "display_name": "The Elementary School (Obecná škola) 720p CZ Dabing",
-        "planned_at": "2026-12-14T08:45:26.096076+00:00"
+        "planned_at": "2026-12-14T08:45:37.122722+00:00"
       },
       "source_repair_requested": {
         "source_id": "35159661",
-        "requested_at": "2026-12-13T03:32:16.052469+00:00"
+        "requested_at": "2026-12-14T08:45:40.634303+00:00"
       }
     },
     "33735": {
@@ -45081,7 +45081,7 @@
       "last_plan": {
         "source_id": "31099025",
         "display_name": "Wonder Woman (2017) 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:32:21.222638+00:00"
+        "planned_at": "2026-12-14T08:45:37.783344+00:00"
       },
       "source_repair_requested": {
         "source_id": "31099025",
@@ -141347,13 +141347,6 @@
           "source_id": "6308804",
           "target_video_id": "30986400",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:39:43.740774+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "6308804",
-          "target_video_id": "30986400",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:42:12.739058+00:00"
         },
         {
@@ -141362,6 +141355,13 @@
           "target_video_id": "30986400",
           "permanent": false,
           "attempted_at": "2026-12-12T14:14:30.573847+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "6308804",
+          "target_video_id": "30986400",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:45:39.914932+00:00"
         }
       ],
       "last_plan": {
@@ -141375,12 +141375,6 @@
         "size_bytes": 1500000000,
         "prepared_at": "2026-11-11T00:20:06.635921+00:00",
         "relay_source_id": "6308804"
-      },
-      "claim": {
-        "worker_id": "879bc6d6ea63401096b9d543bf98aae6-shard-0",
-        "claimed_at": "2026-12-14T08:45:30.407033+00:00",
-        "lease_expires_at": "2026-12-14T14:45:30.407033+00:00",
-        "run_id": "49220069283"
       }
     },
     "31317": {
@@ -147506,7 +147500,7 @@
       "last_plan": {
         "source_id": "30864230",
         "display_name": "The Night Guest SD CZ Dabing",
-        "planned_at": "2026-12-12T14:14:32.581001+00:00"
+        "planned_at": "2026-12-14T08:45:36.407571+00:00"
       },
       "previous_target_id": "30987287",
       "prepared": {
@@ -147514,6 +147508,12 @@
         "size_bytes": 912100000,
         "prepared_at": "2026-11-11T04:10:15.307743+00:00",
         "relay_source_id": "30864230"
+      },
+      "claim": {
+        "worker_id": "d237f390edb849d49174e26707a94afb-shard-0",
+        "claimed_at": "2026-12-14T08:45:38.374102+00:00",
+        "lease_expires_at": "2026-12-14T14:45:38.374102+00:00",
+        "run_id": "49220069283"
       }
     },
     "31705": {
@@ -512424,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:45:30.407062+00:00"
+  "updated_at": "2026-12-14T08:45:40.634337+00:00"
 }
