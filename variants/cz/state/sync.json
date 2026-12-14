@@ -121929,7 +121929,7 @@
       "last_plan": {
         "source_id": "34715818",
         "display_name": "Traces of a Dragon (Traces of a Dragon: Jackie Chan & His Lost Family) SD CZ Dabing",
-        "planned_at": "2026-12-12T14:03:46.748622+00:00"
+        "planned_at": "2026-12-14T08:29:28.367708+00:00"
       },
       "previous_target_id": "30983577",
       "prepared": {
@@ -122020,6 +122020,12 @@
         "size_bytes": 3900000000,
         "prepared_at": "2026-11-10T14:18:00.406570+00:00",
         "relay_source_id": "30111915"
+      },
+      "claim": {
+        "worker_id": "3774d7ce083d4f1c9a7b49f4f1d1019c-shard-0",
+        "claimed_at": "2026-12-14T08:29:27.745892+00:00",
+        "lease_expires_at": "2026-12-14T14:29:27.745892+00:00",
+        "run_id": "49220069283"
       }
     },
     "34824": {
@@ -432296,13 +432302,6 @@
           "source_id": "33807876",
           "reason": "Source detail has no authenticated download link; source_id=33807876",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:06:00.082386+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33807876",
-          "reason": "Source detail has no authenticated download link; source_id=33807876",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:36:26.802478+00:00"
         },
         {
@@ -432311,16 +432310,23 @@
           "reason": "Request failed for https://sdilej.cz/33807876/mrozi-muz-2014-1080p-hevc.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:24:52.046072+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33807876",
+          "reason": "Request failed for https://sdilej.cz/33807876/mrozi-muz-2014-1080p-hevc.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:29:30.365064+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33807876",
         "display_name": "Tusk 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:29:23.670193+00:00"
+        "planned_at": "2026-12-14T08:29:28.916193+00:00"
       },
       "source_repair_requested": {
         "source_id": "33807876",
-        "requested_at": "2026-12-13T03:24:52.046056+00:00"
+        "requested_at": "2026-12-14T08:29:30.365046+00:00"
       }
     },
     "8934": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:29:23.670208+00:00"
+  "updated_at": "2026-12-14T08:29:30.365069+00:00"
 }
