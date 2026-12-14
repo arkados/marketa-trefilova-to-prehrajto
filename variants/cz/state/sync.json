@@ -146489,6 +146489,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-11T03:41:48.198507+00:00",
         "relay_source_id": "33767536"
+      },
+      "claim": {
+        "worker_id": "74e6e8ad72ce4de0af1016ccd65ac5a1-shard-0",
+        "claimed_at": "2026-12-14T09:31:17.293522+00:00",
+        "lease_expires_at": "2026-12-14T15:31:17.293522+00:00",
+        "run_id": "49220069283"
       }
     },
     "16969": {
@@ -150529,13 +150535,6 @@
           "source_id": "34782671",
           "target_video_id": "30987682",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:17:00.609314+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34782671",
-          "target_video_id": "30987682",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:15:46.587872+00:00"
         },
         {
@@ -150544,6 +150543,13 @@
           "target_video_id": "30987682",
           "permanent": false,
           "attempted_at": "2026-12-12T15:20:36.852317+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34782671",
+          "target_video_id": "30987682",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:31:16.755849+00:00"
         }
       ],
       "last_plan": {
@@ -150557,12 +150563,6 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-11T05:39:27.151760+00:00",
         "relay_source_id": "34782671"
-      },
-      "claim": {
-        "worker_id": "828b7ea003d24b0c9f5565de5e72d1d2-shard-0",
-        "claimed_at": "2026-12-14T09:31:01.930147+00:00",
-        "lease_expires_at": "2026-12-14T15:31:01.930147+00:00",
-        "run_id": "49220069283"
       }
     },
     "34108": {
@@ -156114,7 +156114,7 @@
       "last_plan": {
         "source_id": "32763852",
         "display_name": "Šviháci 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:20:42.967741+00:00"
+        "planned_at": "2026-12-14T09:31:17.897405+00:00"
       },
       "previous_target_id": "30988393",
       "prepared": {
@@ -269002,7 +269002,7 @@
       "last_plan": {
         "source_id": "34131990",
         "display_name": "Cry, Onion! (Cipolla Colt) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:31:12.768070+00:00"
+        "planned_at": "2026-12-14T09:31:18.419085+00:00"
       },
       "source_repair_requested": {
         "source_id": "34131990",
@@ -512424,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:31:12.768087+00:00"
+  "updated_at": "2026-12-14T09:31:18.419099+00:00"
 }
