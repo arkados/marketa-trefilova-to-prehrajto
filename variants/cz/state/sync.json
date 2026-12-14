@@ -124912,7 +124912,7 @@
       "last_plan": {
         "source_id": "34952768",
         "display_name": "Hotel (Hôtel) (2013) 720p CZ Dabing",
-        "planned_at": "2026-12-12T14:30:01.330071+00:00"
+        "planned_at": "2026-12-14T09:01:48.078796+00:00"
       },
       "previous_target_id": "30983806",
       "prepared": {
@@ -124920,6 +124920,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T14:51:02.683791+00:00",
         "relay_source_id": "34952768"
+      },
+      "claim": {
+        "worker_id": "fc75e7a4831343919c19026ab4cd600d-shard-0",
+        "claimed_at": "2026-12-14T09:01:49.690733+00:00",
+        "lease_expires_at": "2026-12-14T15:01:49.690733+00:00",
+        "run_id": "49220069283"
       }
     },
     "13010": {
@@ -127283,13 +127289,6 @@
           "source_id": "32938636",
           "reason": "Source detail has no authenticated download link; source_id=32938636",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:31:05.743123+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32938636",
-          "reason": "Source detail has no authenticated download link; source_id=32938636",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:04:15.077355+00:00"
         },
         {
@@ -127298,16 +127297,23 @@
           "reason": "Request failed for https://sdilej.cz/32938636/nakaza-contagion-2011-en-cz-dabing-uhdrdv.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:39:11.886086+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32938636",
+          "reason": "Request failed for https://sdilej.cz/32938636/nakaza-contagion-2011-en-cz-dabing-uhdrdv.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:01:51.033105+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32938636",
         "display_name": "Contagion 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:01:38.446840+00:00"
+        "planned_at": "2026-12-14T09:01:48.684806+00:00"
       },
       "source_repair_requested": {
         "source_id": "32938636",
-        "requested_at": "2026-12-13T03:39:11.886064+00:00"
+        "requested_at": "2026-12-14T09:01:51.033088+00:00"
       }
     },
     "18149": {
@@ -127522,7 +127528,7 @@
       "last_plan": {
         "source_id": "32962863",
         "display_name": "1408 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:39:11.398392+00:00"
+        "planned_at": "2026-12-14T09:01:49.177641+00:00"
       },
       "source_repair_requested": {
         "source_id": "32962863",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:01:42.331857+00:00"
+  "updated_at": "2026-12-14T09:01:51.033110+00:00"
 }
