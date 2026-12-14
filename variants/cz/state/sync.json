@@ -101420,11 +101420,23 @@
       }
     },
     "16720": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31284801",
+          "reason": "Request failed for https://sdilej.cz/31284801/zatopek-2021-full-hd-sd-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:02:12.714260+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "31284801",
         "display_name": "Zátopek 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:02:00.958145+00:00"
+        "planned_at": "2026-12-14T08:02:11.262004+00:00"
+      },
+      "source_repair_requested": {
+        "source_id": "31284801",
+        "requested_at": "2026-12-14T08:02:12.714222+00:00"
       }
     },
     "2660": {
@@ -149937,7 +149949,7 @@
       "last_plan": {
         "source_id": "34515639",
         "display_name": "Runaway (Útěk) (2025) 4K CZ Dabing",
-        "planned_at": "2026-12-12T13:46:08.553650+00:00"
+        "planned_at": "2026-12-14T08:02:10.672468+00:00"
       },
       "previous_target_id": "30987605",
       "prepared": {
@@ -511939,5 +511951,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:02:06.465100+00:00"
+  "updated_at": "2026-12-14T08:02:12.714265+00:00"
 }
