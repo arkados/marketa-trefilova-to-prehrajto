@@ -93189,13 +93189,6 @@
           "source_id": "33623099",
           "reason": "Source detail has no authenticated download link; source_id=33623099",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:18:00.592698+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33623099",
-          "reason": "Source detail has no authenticated download link; source_id=33623099",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:58:25.249240+00:00"
         },
         {
@@ -93204,16 +93197,23 @@
           "reason": "Request failed for https://sdilej.cz/33623099/kvet-meho-tajemstvi-1995-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:36:30.061779+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33623099",
+          "reason": "Request failed for https://sdilej.cz/33623099/kvet-meho-tajemstvi-1995-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:55:18.359795+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33623099",
         "display_name": "The Flower of My Secret SD CZ Dabing",
-        "planned_at": "2026-12-14T08:55:04.758192+00:00"
+        "planned_at": "2026-12-14T08:55:15.845499+00:00"
       },
       "source_repair_requested": {
         "source_id": "33623099",
-        "requested_at": "2026-12-13T03:36:30.061753+00:00"
+        "requested_at": "2026-12-14T08:55:18.359776+00:00"
       }
     },
     "20937": {
@@ -94020,7 +94020,7 @@
       "last_plan": {
         "source_id": "30311485",
         "display_name": "I Dutifully Report (Poslušně hlásím) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:36:33.570205+00:00"
+        "planned_at": "2026-12-14T08:55:16.547681+00:00"
       },
       "source_repair_requested": {
         "source_id": "30311485",
@@ -135377,7 +135377,7 @@
       "last_plan": {
         "source_id": "30780911",
         "display_name": "The Sugarland Express 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:23:43.309611+00:00"
+        "planned_at": "2026-12-14T08:55:15.302924+00:00"
       },
       "previous_target_id": "30985356",
       "prepared": {
@@ -135385,6 +135385,12 @@
         "size_bytes": 4000000000,
         "prepared_at": "2026-11-10T18:59:10.136746+00:00",
         "relay_source_id": "30780911"
+      },
+      "claim": {
+        "worker_id": "ea07af2f27214d6b85fe61d1e6387ffa-shard-0",
+        "claimed_at": "2026-12-14T08:55:17.665694+00:00",
+        "lease_expires_at": "2026-12-14T14:55:17.665694+00:00",
+        "run_id": "49220069283"
       }
     },
     "27155": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:55:08.632491+00:00"
+  "updated_at": "2026-12-14T08:55:18.359801+00:00"
 }
