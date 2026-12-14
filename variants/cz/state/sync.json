@@ -36421,13 +36421,6 @@
           "source_id": "34837134",
           "reason": "Source detail has no authenticated download link; source_id=34837134",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:06:11.472332+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34837134",
-          "reason": "Source detail has no authenticated download link; source_id=34837134",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:49:32.225493+00:00"
         },
         {
@@ -36436,16 +36429,23 @@
           "reason": "Request failed for https://sdilej.cz/34837134/spider-man-homecoming-cz-dabing-2017-1080p..mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:32:04.382094+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34837134",
+          "reason": "Request failed for https://sdilej.cz/34837134/spider-man-homecoming-cz-dabing-2017-1080p..mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:44:53.330133+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34837134",
         "display_name": "Spider-Man: Homecoming 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:31:59.037493+00:00"
+        "planned_at": "2026-12-14T08:44:50.594235+00:00"
       },
       "source_repair_requested": {
         "source_id": "34837134",
-        "requested_at": "2026-12-13T03:32:04.382077+00:00"
+        "requested_at": "2026-12-14T08:44:53.330108+00:00"
       }
     },
     "32143": {
@@ -38520,7 +38520,7 @@
       "last_plan": {
         "source_id": "30973758",
         "display_name": "Army of Darkness 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:44:37.331082+00:00"
+        "planned_at": "2026-12-14T08:44:50.090905+00:00"
       },
       "source_repair_requested": {
         "source_id": "30973758",
@@ -41545,7 +41545,7 @@
       "last_plan": {
         "source_id": "33911744",
         "display_name": "Gallipoli 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:32:03.875063+00:00"
+        "planned_at": "2026-12-14T08:44:51.548225+00:00"
       },
       "source_repair_requested": {
         "source_id": "33911744",
@@ -155871,7 +155871,7 @@
       "last_plan": {
         "source_id": "34757832",
         "display_name": "Escape to Budapest (Útek do Budína) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:13:56.235191+00:00"
+        "planned_at": "2026-12-14T08:44:49.395495+00:00"
       },
       "previous_target_id": "30988300",
       "prepared": {
@@ -155879,6 +155879,12 @@
         "size_bytes": 4099999999,
         "prepared_at": "2026-11-11T08:06:44.146020+00:00",
         "relay_source_id": "34757832"
+      },
+      "claim": {
+        "worker_id": "086c77c6e4ca42f7a77fee3fa004d5a5-shard-0",
+        "claimed_at": "2026-12-14T08:44:52.753550+00:00",
+        "lease_expires_at": "2026-12-14T14:44:52.753550+00:00",
+        "run_id": "49220069283"
       }
     },
     "11152": {
@@ -512418,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:44:44.457958+00:00"
+  "updated_at": "2026-12-14T08:44:53.330141+00:00"
 }
