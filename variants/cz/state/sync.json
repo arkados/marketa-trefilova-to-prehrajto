@@ -122491,13 +122491,6 @@
           "source_id": "34686041",
           "target_video_id": "30983624",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:10:44.280075+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34686041",
-          "target_video_id": "30983624",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:09:16.140866+00:00"
         },
         {
@@ -122506,6 +122499,13 @@
           "target_video_id": "30983624",
           "permanent": false,
           "attempted_at": "2026-12-12T15:10:34.225881+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34686041",
+          "target_video_id": "30983624",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:21:12.708799+00:00"
         }
       ],
       "last_plan": {
@@ -122519,12 +122519,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T14:23:31.273129+00:00",
         "relay_source_id": "34686041"
-      },
-      "claim": {
-        "worker_id": "431e481bc4964323bf0dcab25520a5d9-shard-0",
-        "claimed_at": "2026-12-14T09:21:06.746738+00:00",
-        "lease_expires_at": "2026-12-14T15:21:06.746738+00:00",
-        "run_id": "49220069283"
       }
     },
     "11527": {
@@ -174212,7 +174206,7 @@
       "last_plan": {
         "source_id": "26692246",
         "display_name": "The Third Prince (Třetí princ) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:21:07.992481+00:00"
+        "planned_at": "2026-12-14T09:21:13.852310+00:00"
       },
       "previous_target_id": "31073555",
       "prepared": {
@@ -231702,13 +231696,6 @@
           "source_id": "29561514",
           "reason": "Source detail has no authenticated download link; source_id=29561514",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:10:48.028314+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29561514",
-          "reason": "Source detail has no authenticated download link; source_id=29561514",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:21:25.915386+00:00"
         },
         {
@@ -231717,6 +231704,13 @@
           "reason": "Request failed for https://sdilej.cz/29561514/santa-claus-1994--2001-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:47:30.521228+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29561514",
+          "reason": "Request failed for https://sdilej.cz/29561514/santa-claus-1994--2001-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:21:14.349376+00:00"
         }
       ],
       "last_plan": {
@@ -231726,7 +231720,7 @@
       },
       "source_repair_requested": {
         "source_id": "29561514",
-        "requested_at": "2026-12-13T03:47:30.521205+00:00"
+        "requested_at": "2026-12-14T09:21:14.349352+00:00"
       }
     },
     "3783": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:21:08.514006+00:00"
+  "updated_at": "2026-12-14T09:21:14.349385+00:00"
 }
