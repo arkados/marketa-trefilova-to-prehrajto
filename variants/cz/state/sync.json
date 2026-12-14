@@ -126956,13 +126956,6 @@
           "source_id": "27019498",
           "reason": "Source detail has no authenticated download link; source_id=27019498",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:29:56.145512+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "27019498",
-          "reason": "Source detail has no authenticated download link; source_id=27019498",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:03:45.236427+00:00"
         },
         {
@@ -126971,6 +126964,13 @@
           "reason": "Request failed for https://sdilej.cz/27019498/navrh-sandra-bullock-ryan-reynolds-2009-komedie-drama-romanticky-1080p.-cz-dabing.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:38:50.219939+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27019498",
+          "reason": "Request failed for https://sdilej.cz/27019498/navrh-sandra-bullock-ryan-reynolds-2009-komedie-drama-romanticky-1080p.-cz-dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:01:15.863338+00:00"
         }
       ],
       "last_plan": {
@@ -126980,7 +126980,7 @@
       },
       "source_repair_requested": {
         "source_id": "27019498",
-        "requested_at": "2026-12-13T03:38:50.219921+00:00"
+        "requested_at": "2026-12-14T09:01:15.863313+00:00"
       }
     },
     "2974": {
@@ -130694,7 +130694,7 @@
       "last_plan": {
         "source_id": "33853425",
         "display_name": "Crime 101 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:01:09.579032+00:00"
+        "planned_at": "2026-12-14T09:01:15.357459+00:00"
       },
       "previous_target_id": "30984743",
       "prepared": {
@@ -141427,13 +141427,6 @@
           "source_id": "26168894",
           "target_video_id": "30986421",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:51:38.619185+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "26168894",
-          "target_video_id": "30986421",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:51:58.288339+00:00"
         },
         {
@@ -141442,6 +141435,13 @@
           "target_video_id": "30986421",
           "permanent": false,
           "attempted_at": "2026-12-12T14:29:25.899514+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "26168894",
+          "target_video_id": "30986421",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:01:14.221222+00:00"
         }
       ],
       "last_plan": {
@@ -141455,12 +141455,6 @@
         "size_bytes": 4500000000,
         "prepared_at": "2026-11-11T00:25:57.856645+00:00",
         "relay_source_id": "26168894"
-      },
-      "claim": {
-        "worker_id": "6557778f75354a7f84644d45ff353820-shard-0",
-        "claimed_at": "2026-12-14T09:01:08.973170+00:00",
-        "lease_expires_at": "2026-12-14T15:01:08.973170+00:00",
-        "run_id": "49220069283"
       }
     },
     "16562": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:01:10.107522+00:00"
+  "updated_at": "2026-12-14T09:01:15.863348+00:00"
 }
