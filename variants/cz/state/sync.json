@@ -139665,7 +139665,7 @@
       "last_plan": {
         "source_id": "23031428",
         "display_name": "Accident 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:40:00.762735+00:00"
+        "planned_at": "2026-12-14T09:12:03.177910+00:00"
       },
       "previous_target_id": "30985892",
       "prepared": {
@@ -139673,6 +139673,12 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-10T22:27:10.798206+00:00",
         "relay_source_id": "23031428"
+      },
+      "claim": {
+        "worker_id": "d4c776c74cb145a28ea3be4ef646d46a-shard-0",
+        "claimed_at": "2026-12-14T09:12:04.767880+00:00",
+        "lease_expires_at": "2026-12-14T15:12:04.767880+00:00",
+        "run_id": "49220069283"
       }
     },
     "2966": {
@@ -199806,13 +199812,6 @@
           "source_id": "35324034",
           "reason": "Source detail has no authenticated download link; source_id=35324034",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:59:11.958007+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "35324034",
-          "reason": "Source detail has no authenticated download link; source_id=35324034",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:13:39.947597+00:00"
         },
         {
@@ -199821,16 +199820,23 @@
           "reason": "Request failed for https://sdilej.cz/35324034/probudim-se-vcera.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:43:01.292686+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "35324034",
+          "reason": "Request failed for https://sdilej.cz/35324034/probudim-se-vcera.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:12:06.086133+00:00"
         }
       ],
       "last_plan": {
         "source_id": "35324034",
         "display_name": "I Wake Up Yesterday (Probudím se včera) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:11:53.712104+00:00"
+        "planned_at": "2026-12-14T09:12:03.734840+00:00"
       },
       "source_repair_requested": {
         "source_id": "35324034",
-        "requested_at": "2026-12-13T03:43:01.292666+00:00"
+        "requested_at": "2026-12-14T09:12:06.086116+00:00"
       }
     },
     "27960": {
@@ -201791,7 +201797,7 @@
       "last_plan": {
         "source_id": "34841855",
         "display_name": "Free Fall 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:43:08.421703+00:00"
+        "planned_at": "2026-12-14T09:12:04.215690+00:00"
       },
       "source_repair_requested": {
         "source_id": "34841855",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:11:57.644958+00:00"
+  "updated_at": "2026-12-14T09:12:06.086138+00:00"
 }
