@@ -17987,13 +17987,6 @@
           "source_id": "34836355",
           "reason": "Source detail has no authenticated download link; source_id=34836355",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:05:17.014578+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34836355",
-          "reason": "Source detail has no authenticated download link; source_id=34836355",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:48:16.709451+00:00"
         },
         {
@@ -18002,16 +17995,23 @@
           "reason": "Request failed for https://sdilej.cz/34836355/harry-potter-a-ohnivy-pohar-2005-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:31:26.351367+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34836355",
+          "reason": "Request failed for https://sdilej.cz/34836355/harry-potter-a-ohnivy-pohar-2005-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:43:34.732781+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34836355",
         "display_name": "Harry Potter and the Goblet of Fire 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:43:28.219215+00:00"
+        "planned_at": "2026-12-14T08:43:33.283644+00:00"
       },
       "source_repair_requested": {
         "source_id": "34836355",
-        "requested_at": "2026-12-13T03:31:26.351354+00:00"
+        "requested_at": "2026-12-14T08:43:34.732764+00:00"
       }
     },
     "634": {
@@ -124843,6 +124843,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-10T14:50:04.632161+00:00",
         "relay_source_id": "34710916"
+      },
+      "claim": {
+        "worker_id": "56a7f144c7a6419b947150fbd59630bc-shard-0",
+        "claimed_at": "2026-12-14T08:43:32.076079+00:00",
+        "lease_expires_at": "2026-12-14T14:43:32.076079+00:00",
+        "run_id": "49220069283"
       }
     },
     "21346": {
@@ -138677,7 +138683,7 @@
       "last_plan": {
         "source_id": "31149109",
         "display_name": "Hope Gap 720p CZ Dabing",
-        "planned_at": "2026-12-12T14:12:50.663597+00:00"
+        "planned_at": "2026-12-14T08:43:32.713206+00:00"
       },
       "previous_target_id": "30985758",
       "prepared": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:43:28.219229+00:00"
+  "updated_at": "2026-12-14T08:43:34.732786+00:00"
 }
