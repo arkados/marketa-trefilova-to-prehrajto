@@ -1,44 +1,63 @@
-name: Verify and save the Sdilej session
-description: Restore or establish a session and persist it before media setup
+name: Verify and save the source session
+description: Restore or establish a session of the active source host and persist it before media setup
 inputs:
+  provider:
+    description: Active source host (sdilej or fastshare)
+    required: false
+    default: sdilej
   cache-key:
-    description: Fernet master key for the encrypted cookie jar
-    required: true
+    description: Fernet master key for the encrypted Sdilej cookie jar
+    required: false
   email:
     description: Sdilej account
-    required: true
+    required: false
   password:
     description: Sdilej password
-    required: true
+    required: false
+  fastshare-cache-key:
+    description: Fernet master key for the encrypted FastShare session
+    required: false
+  fastshare-email:
+    description: FastShare account
+    required: false
+  fastshare-password:
+    description: FastShare password
+    required: false
 outputs:
   available:
     description: Whether the verified source session is available
     value: ${{ steps.bootstrap.outputs.available }}
   source_login_deferred:
-    description: Whether the shared source login cooldown is active
+    description: Whether the login cooldown of the active source host is active
     value: ${{ steps.bootstrap.outputs.source_login_deferred }}
 runs:
   using: composite
   steps:
-    - name: Restore encrypted Sdilej session
+    - name: Restore encrypted source session
       id: restore
       uses: actions/cache/restore@v4
       with:
-        path: ${{ runner.temp }}/sdilej-sessions
-        key: marketa-sdilej-sessions-v1-${{ github.run_id }}-${{ github.run_attempt }}
-        restore-keys: marketa-sdilej-sessions-v1-
+        # Each host has its own cache, so one host's session never replaces the other's.
+        path: ${{ runner.temp }}/${{ inputs.provider }}-sessions
+        key: marketa-${{ inputs.provider }}-sessions-v1-${{ github.run_id }}-${{ github.run_attempt }}
+        restore-keys: marketa-${{ inputs.provider }}-sessions-v1-
     - name: Verify the cached session or establish a new one
       id: bootstrap
       shell: bash
       env:
+        SOURCE_PROVIDER: ${{ inputs.provider }}
         SDILEJ_SESSION_CACHE_KEY: ${{ inputs.cache-key }}
         SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
         SDILEJ_EMAIL: ${{ inputs.email }}
         SDILEJ_PASSWORD: ${{ inputs.password }}
+        FASTSHARE_SESSION_CACHE_KEY: ${{ inputs.fastshare-cache-key }}
+        FASTSHARE_SESSION_CACHE_DIR: ${{ runner.temp }}/fastshare-sessions
+        FASTSHARE_EMAIL: ${{ inputs.fastshare-email }}
+        FASTSHARE_PASSWORD: ${{ inputs.fastshare-password }}
       run: python -m marketa_sync.source_access
     - name: Save verified encrypted session immediately
       if: steps.bootstrap.outputs.available == 'true'
       uses: actions/cache/save@v4
       with:
-        path: ${{ runner.temp }}/sdilej-sessions
+        path: ${{ runner.temp }}/${{ inputs.provider }}-sessions
         key: ${{ steps.restore.outputs.cache-primary-key }}

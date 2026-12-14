@@ -466,6 +466,10 @@ def relay_upload(
             raise PrehrajtoError(
                 f"Source download returned HTTP {source_response.status_code}"
             )
+        if source_response.headers.get("Content-Type", "").lower().startswith("text/html"):
+            # An expired source login serves a web page with HTTP 200. Never
+            # relay that page to the target as if it were the film.
+            raise PrehrajtoError("Source download returned a web page instead of media")
         size = response_total_size(source_response)
         if on_allocating:
             on_allocating()

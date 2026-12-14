@@ -118,8 +118,12 @@ def test_workflows_publish_the_verified_session_before_media_setup():
     assert action.index("actions/cache/restore@v4") < action.index("python -m marketa_sync.source_access")
     assert action.index("python -m marketa_sync.source_access") < action.index("actions/cache/save@v4")
     assert "if: steps.bootstrap.outputs.available == 'true'" in action
-    assert "path: ${{ runner.temp }}/sdilej-sessions" in action
+    assert "path: ${{ runner.temp }}/${{ inputs.provider }}-sessions" in action
+    assert "restore-keys: marketa-${{ inputs.provider }}-sessions-v1-" in action
     for workflow, media_step in (("sync.yml", "Install media tools"), ("repair.yml", "Install discovery runtime")):
         content = (github / "workflows" / workflow).read_text()
         assert content.index("uses: ./.github/actions/source-session") < content.index(media_step)
         assert "SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions" in content
+        assert "FASTSHARE_SESSION_CACHE_DIR: ${{ runner.temp }}/fastshare-sessions" in content
+        assert "SOURCE_PROVIDER: ${{ vars.SOURCE_PROVIDER || 'sdilej' }}" in content
+        assert "provider: ${{ env.SOURCE_PROVIDER }}" in content

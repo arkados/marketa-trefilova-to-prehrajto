@@ -9,6 +9,8 @@ from collections import defaultdict
 from multiprocessing.connection import Connection
 from pathlib import Path
 
+from .media_auth import input_options
+
 
 class LanguageDetectionError(RuntimeError):
     pass
@@ -191,6 +193,7 @@ class WhisperLanguageDetector:
                 str(offset),
                 "-t",
                 str(self.seconds),
+                *input_options(media_url),
                 "-i",
                 media_url,
                 *(["-map", self.audio_stream] if getattr(self, "audio_stream", None) else []),

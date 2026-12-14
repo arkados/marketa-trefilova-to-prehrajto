@@ -13,7 +13,9 @@ from bs4 import BeautifulSoup
 import requests
 
 from .models import Candidate
-from .sdilej import parse_detail_html
+from . import fastshare
+from .media_auth import input_options
+from .sdilej import SdilejError, parse_detail_html
 
 MAX_SUBTITLE_BYTES = 8 * 1024 * 1024
 CZECH = {"cs", "cz", "ces", "cze", "czech", "čeština", "česky", "české"}
@@ -139,6 +141,12 @@ def extract_original(session, source: dict, *, deadline: float | None = None) ->
 
 def _extract_original(session, source: dict, *, deadline: float | None) -> tuple[bytes, dict]:
     source_id, url = str(source["source_id"]), source["source_url"]
+    if fastshare.is_source_id(source_id) != bool(fastshare.session_token(session)):
+        # Only the logged-in host can serve its file; never send a request to
+        # the other host, which may be rate limiting this account.
+        raise SubtitleUnavailable("source_provider_inactive")
+    if fastshare.is_source_id(source_id):
+        return _extract_fastshare(session, source, deadline=deadline)
     parsed = urlsplit(url)
     if parsed.scheme != "https" or parsed.hostname != "sdilej.cz" or parsed.path.split("/")[1] != source_id:
         raise SubtitleUnavailable("source_provenance_invalid")
@@ -173,15 +181,38 @@ def _extract_original(session, source: dict, *, deadline: float | None) -> tuple
                      timeout=(extraction_timeout(20, deadline), extraction_timeout(30, deadline))) as original:
         original.raise_for_status()
         resolved = original.url
+    return _extract_embedded(resolved, source_id, deadline=deadline)
+
+
+def _extract_fastshare(session, source: dict, *, deadline: float | None) -> tuple[bytes, dict]:
+    """FastShare pages carry no tracks: read the embedded text subtitles."""
+    source_id, url = str(source["source_id"]), source["source_url"]
+    if not fastshare.stable_detail_url(url, source_id):
+        raise SubtitleUnavailable("source_provenance_invalid")
+    response = session.get(url, timeout=extraction_timeout(45, deadline))
+    response.raise_for_status()
+    final = urlsplit(response.url or url)
+    if final.hostname != fastshare.DETAIL_HOST or final.path.split("/")[1:2] != [fastshare.file_id(source_id)]:
+        raise SubtitleUnavailable("source_detail_changed")
+    try:
+        detail = fastshare.parse_detail_page(
+            response.text, Candidate(source_id, url, source.get("source_filename") or source_id))
+        fastshare.verify_download(session, detail)
+    except SdilejError:
+        raise SubtitleUnavailable("source_download_unavailable") from None
+    return _extract_embedded(detail.download_url, source_id, deadline=deadline)
+
+
+def _extract_embedded(resolved: str, source_id: str, *, deadline: float | None) -> tuple[bytes, dict]:
     metadata = json.loads(run_media([
         "ffprobe", "-v", "error", "-rw_timeout", "20000000", "-select_streams", "s",
-        "-show_streams", "-of", "json", resolved,
+        "-show_streams", "-of", "json", *input_options(resolved), resolved,
     ], extraction_timeout(90, deadline)))
     stream = choose_stream(metadata.get("streams", []))
     with tempfile.TemporaryDirectory(prefix="original-subtitle-") as directory:
         output = Path(directory) / "cs.srt"
         run_media([
-            "ffmpeg", "-nostdin", "-v", "error", "-rw_timeout", "20000000", "-i", resolved,
+            "ffmpeg", "-nostdin", "-v", "error", "-rw_timeout", "20000000", *input_options(resolved), "-i", resolved,
             "-map", f"0:{int(stream['index'])}", "-c:s", "srt", "-fs", str(MAX_SUBTITLE_BYTES), str(output),
         ], extraction_timeout(900, deadline))
         if output.stat().st_size >= MAX_SUBTITLE_BYTES:

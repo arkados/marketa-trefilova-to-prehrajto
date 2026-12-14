@@ -16,6 +16,7 @@ from marketa_sync.media.git_state import GitStatePersister
 from marketa_sync.media.language import WhisperLanguageDetector
 from marketa_sync.media.prehrajto import login as target_login
 from marketa_sync.media.prehrajto import rename_video, uploaded_video_confirmed, PrehrajtoError
+from marketa_sync.media import fastshare
 from marketa_sync.media.sdilej import copy_authenticated_session, login as source_login
 from marketa_sync.media.sdilej import SdilejProvider, PremiumRequiredError
 from marketa_sync.media.state import StateStore
@@ -32,7 +33,8 @@ from .history import VARIANTS, audit_history, owns_target, target_source_ids
 from .source_repair import FEED_PATH, SEARCH_PATH, apply_replacements, repair_sources, load
 from .site_catalog import sync_catalog
 from .source_access import login_with_session_cache, session_or_defer
-from .producer import prepare_films, providers_for
+from .producer import english_provider_type, prepare_films, providers_for
+from . import source_provider
 
 
 def required_env(name):
@@ -43,9 +45,21 @@ def required_env(name):
 
 
 def source_session():
+    if source_provider.active() == source_provider.FASTSHARE:
+        return login_with_session_cache(
+            fastshare.login, required_env("FASTSHARE_EMAIL"), required_env("FASTSHARE_PASSWORD"),
+            provider=source_provider.FASTSHARE,
+        )
     return login_with_session_cache(
-        source_login, required_env("SDILEJ_EMAIL"), required_env("SDILEJ_PASSWORD")
+        source_login, required_env("SDILEJ_EMAIL"), required_env("SDILEJ_PASSWORD"),
+        provider=source_provider.SDILEJ,
     )
+
+
+def upload_provider(session):
+    if source_provider.active() == source_provider.FASTSHARE:
+        return fastshare.FastShareProvider(session, None)
+    return SdilejProvider(session, None)
 
 
 def target_session():
@@ -56,7 +70,7 @@ def make_pipeline(root, variant, names, source=None, target=None, provider=None,
                   checkpoint_lock=None):
     lane = root / "variants" / variant
     return MarketaPipeline(
-        source_provider=provider or SdilejProvider(source, None),
+        source_provider=provider or upload_provider(source),
         source_session=source, target_session=target,
         state=StateStore(lane / "state/sync.json", on_persist=persist, checkpoint_lock=checkpoint_lock),
         selected_sources=VariantSourceStore(lane / "manifests/selected-sources.jsonl", variant),
@@ -83,8 +97,12 @@ def ordered_plans(pipelines, films, limit, *, excluded=(), reserved_sources=(), 
                         ids.add(manifest[int(film_id)])
                     bound.update(ids)
 
+    active_provider = source_provider.active()
     for variant, pipeline in pipelines.items():
+        # Only the active host's sources are uploadable. Sources found on the
+        # other host stay bound above, so they still block duplicates.
         available = [film for film in films if film.cr_film_id in manifests[variant]
+                     and source_provider.owns(manifests[variant][film.cr_film_id], active_provider)
                      and (variant, film.cr_film_id) not in excluded and not pipeline.state.uploaded(film.cr_film_id)]
         pending = [film for film in available if pipeline.state.pending_prepared(film.cr_film_id)]
         pending_ids = {film.cr_film_id for film in pending}
@@ -117,7 +135,7 @@ def prepare(root, films, names, limit, persist, runtime_minutes):
     detector.audio_stream = "0:a:0"
     title_catalog = EnglishTitles(root)
     search_titles = {film.cr_film_id: title_catalog.name_title(film.to_dict()) for film in films}
-    provider = EnglishProvider(session, detector, english_titles=search_titles,
+    provider = english_provider_type()(session, detector, english_titles=search_titles,
                                cache_path=root / "variants/en/state/candidate-scans.json",
                                visual_report_path=root / "variants/en/state/visual-subtitles.json",
                                discovery_timeout_seconds=900, max_candidates=None)

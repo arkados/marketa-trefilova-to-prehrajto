@@ -21,6 +21,7 @@ from marketa_sync.media.sources import SelectedSourceStore
 from marketa_sync.media.subtitle_backfill import atomic_write
 from .discovery import POLICY, LEGACY_POLICY, allowed_audio, has_subtitles
 from .media.models import SINGLE_SOURCE_POLICY
+from .media.fastshare import is_source_id as is_fastshare_id, stable_detail_url
 
 USER_AGENT = "MarketaFilmCatalog/0.1 (https://github.com/arkados/marketa-trefilova-to-prehrajto)"
 
@@ -41,6 +42,8 @@ def by_priority(rows: list[dict]) -> list[dict]:
 def stable_source(row: dict) -> bool:
     parsed = urlsplit(row.get("source_url", ""))
     source_id = str(row.get("source_id", ""))
+    if is_fastshare_id(source_id):
+        return stable_detail_url(row.get("source_url", ""), source_id)
     return bool(source_id.isdigit() and parsed.scheme == "https"
                 and parsed.hostname == "sdilej.cz" and not parsed.query
                 and not parsed.fragment and parsed.path.startswith(f"/{source_id}/"))

@@ -1,0 +1,620 @@
+"""FastShare source: search, login, stored session, switching and duplicate guards."""
+from dataclasses import replace
+import json
+from pathlib import Path
+import time
+from types import SimpleNamespace
+from unittest.mock import Mock
+from urllib.parse import parse_qs, urlsplit
+
+import pytest
+import requests
+
+from marketa_sync import cli, source_access, source_provider
+from marketa_sync.catalog import stable_source
+from marketa_sync.cli import make_pipeline, ordered_plans
+from marketa_sync.discovery import EnglishProvider, FastShareEnglishProvider, probe_original
+from marketa_sync.history import VARIANTS
+from marketa_sync.media import fastshare, media_auth
+from marketa_sync.media.git_state import FASTSHARE_LOGIN_COOLDOWN, SOURCE_LOGIN_COOLDOWN
+from marketa_sync.media.language import WhisperLanguageDetector
+from marketa_sync.media.models import Candidate
+from marketa_sync.media.prehrajto import PrehrajtoError, relay_upload
+from marketa_sync.media.sdilej import (
+    PremiumRequiredError, SdilejError, SourceLoginRateLimited, SourceUnavailable,
+)
+from marketa_sync.media.subtitle_media import SubtitleUnavailable, extract_original
+from marketa_sync.producer import english_provider_type, prepare_films
+from marketa_sync.source_session import FastShareSessionCache
+from test_marketa import candidate as sdilej_candidate
+from test_source_repair import setup
+
+TOKEN = "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6"
+SECRET = "fixture-password-never-logged"
+DETAIL = """<html><head><title>The.Film.2000.1080p.CZ.titulky.mkv online ke zhlédnutí a stažení| FastShare.cloud</title></head>
+<body><a href="https://data7.fastshare.cloud/download.php?id=4242&the.film.2000.1080p.mkv">Stáhnout</a></body></html>"""
+REMOVED = "<html><head><title>FastShare.cloud</title></head><body><p>Tento soubor již není dostupný</p></body></html>"
+ACCOUNT = "<html><body><a href='/odhlasit'>Odhlásit se</a><p>Neomezené stahování: Aktivní</p></body></html>"
+
+
+class Reply:
+    def __init__(self, status=200, *, text="", payload=None, headers=None, url=""):
+        self.status_code = status
+        self.text = text
+        self._payload = payload
+        self.headers = headers or {}
+        self.url = url
+        self.closed = False
+
+    def json(self):
+        if self._payload is None:
+            raise ValueError("not json")
+        return self._payload
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            error = requests.HTTPError(f"HTTP {self.status_code}")
+            error.response = self
+            raise error
+
+    def close(self):
+        self.closed = True
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        self.close()
+
+
+@pytest.fixture(autouse=True)
+def clean_media_auth(monkeypatch):
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    media_auth.clear()
+    yield
+    media_auth.clear()
+
+
+def api_file(number, filename, *, download_id=None, resolution="1080p"):
+    return {
+        "id": str(number), "filename": filename, "url": filename.lower(),
+        "data": {"unit": "B", "value": "5000000000"},
+        "duration": {"unit": "s", "value": "7200"},
+        "resolution": resolution,
+        "download_url": f"https://data7.fastshare.cloud/download.php?id={download_id or number}",
+    }
+
+
+def search_payload(files, total):
+    return {"search": {"total": str(total), "file": files}}
+
+
+def fs_candidate(number="4242", **changes):
+    base = Candidate(
+        f"fastshare:{number}", f"https://fastshare.cloud/{number}/the.film.2000.1080p.mkv",
+        "The.Film.2000.1080p.mkv", filename="The.Film.2000.1080p.mkv",
+        size_bytes=5_000_000_000, duration_sec=7200, width=1920, height=1080,
+    )
+    return replace(base, **changes)
+
+
+# --- search -------------------------------------------------------------
+
+
+def test_search_term_drops_diacritics_and_punctuation():
+    assert fastshare.search_term("Pelíšky: Čtvrtý díl (1999)") == "Pelisky Ctvrty dil 1999"
+    assert fastshare.search_term("  !!  ") == ""
+
+
+def test_search_results_get_prefixed_ids_and_stable_detail_urls():
+    rows, total = fastshare.parse_search_json(search_payload([
+        api_file(4242, "The.Film.2000.1080p.mkv"),
+        api_file(77, "The.Film.2000.srt"),                         # not a video
+        api_file(78, "The.Film.2000.720p.mkv", download_id=99),    # download of another file
+    ], 211), query="The Film")
+    assert total == 211
+    assert [row.source_id for row in rows] == ["fastshare:4242", "fastshare:78"]
+    first, second = rows
+    assert first.url == "https://fastshare.cloud/4242/the.film.2000.1080p.mkv"
+    assert first.download_url == "https://data7.fastshare.cloud/download.php?id=4242"
+    assert (first.width, first.height, first.size_bytes, first.duration_sec) == (1920, 1080, 5_000_000_000, 7200)
+    assert second.download_url is None
+    assert stable_source({"source_id": first.source_id, "source_url": first.url})
+
+
+def test_fastshare_ids_never_collide_with_sdilej_ids():
+    row, = fastshare.parse_search_json(search_payload([api_file(123, "The.Film.mkv")], 1))[0]
+    assert row.source_id == "fastshare:123" != sdilej_candidate("123").source_id
+    assert source_provider.provider_of(row.source_id) == "fastshare"
+    assert source_provider.provider_of("123") == "sdilej"
+    assert source_provider.provider_of("fastshare:x") is None
+
+
+@pytest.mark.parametrize("payload", [None, {}, {"search": {"file": []}}, {"search": {"total": "x"}}])
+def test_unrecognized_search_response_is_an_error_not_an_empty_result(payload):
+    with pytest.raises(fastshare.FastShareError):
+        fastshare.parse_search_json(payload)
+
+
+def provider_with(monkeypatch, replies, cls=fastshare.FastShareProvider):
+    provider = cls(None, None) if cls is fastshare.FastShareProvider else cls(
+        None, None, english_titles={1: "The Film"})
+    calls = []
+
+    def get(url, **_):
+        calls.append(url)
+        return replies.pop(0)
+    monkeypatch.setattr(provider, "_get", get)
+    return provider, calls
+
+
+def test_search_reads_one_based_pages_until_the_reported_total(monkeypatch):
+    # The API hides some files of a page: a short first page is not the end.
+    first = Reply(payload=search_payload([api_file(n, f"The.Film.{n}.mkv") for n in range(1, 138)], 211))
+    second = Reply(payload=search_payload([api_file(n, f"The.Film.{n}.mkv") for n in range(130, 141)], 211))
+    provider, calls = provider_with(monkeypatch, [first, second])
+    found = provider.search_by_quality("Počátek 2010")
+    pages = [parse_qs(urlsplit(url).query) for url in calls]
+    assert [p["page"] for p in pages] == [["1"], ["2"]]
+    assert all(p["term"] == ["Pocatek 2010"] and p["pagination"] == ["200"] for p in pages)
+    assert len(found) == 140 and len({c.source_id for c in found}) == 140
+
+
+def test_search_failure_defers_instead_of_reporting_no_sources(monkeypatch):
+    provider, _ = provider_with(monkeypatch, [Reply(text="<html>challenge</html>")])
+    with pytest.raises(fastshare.FastShareError):
+        provider.search_by_quality("The Film")
+
+
+# --- detail and download --------------------------------------------------
+
+
+def test_detail_page_reads_the_original_filename_and_current_download_host():
+    detail = fastshare.parse_detail_page(DETAIL, fs_candidate())
+    assert detail.filename == "The.Film.2000.1080p.CZ.titulky.mkv"
+    assert detail.download_url == "https://data7.fastshare.cloud/download.php?id=4242"
+    assert detail.sample_url == detail.download_url
+
+
+def test_removed_file_is_unavailable_and_a_page_without_its_link_is_an_error():
+    with pytest.raises(SourceUnavailable):
+        fastshare.parse_detail_page(REMOVED, fs_candidate())
+    with pytest.raises(fastshare.FastShareError):
+        fastshare.parse_detail_page(DETAIL.replace("id=4242", "id=4243"), fs_candidate())
+
+
+def test_discovery_claims_no_page_subtitles_for_fastshare(monkeypatch):
+    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL + '<video><track srclang="cs" src="x"></video>',
+                                                    url="https://fastshare.cloud/4242/x")],
+                                cls=FastShareEnglishProvider)
+    html, detail = provider.detail_page(fs_candidate())
+    assert html == "" and detail.download_url.endswith("id=4242")
+
+
+def download_session(reply):
+    session = Mock()
+    session.get.return_value = reply
+    return session
+
+
+def test_upload_refresh_proves_media_with_a_one_byte_range(monkeypatch):
+    media = Reply(206, headers={"Content-Type": "application/force-download",
+                                "Content-Range": "bytes 0-0/1989632275"})
+    session = download_session(media)
+    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL, url="https://fastshare.cloud/4242/x")])
+    detail = provider.refresh_approved(fs_candidate(), session=session)
+    assert detail.download_url == "https://data7.fastshare.cloud/download.php?id=4242"
+    assert session.get.call_args.kwargs["headers"]["Range"] == "bytes=0-0"
+
+
+@pytest.mark.parametrize("reply, error", [
+    (Reply(200, headers={"Content-Type": "text/html; charset=utf-8"}), PremiumRequiredError),
+    (Reply(404), SourceUnavailable),
+    (Reply(200, headers={"Content-Type": "video/x-matroska"}), fastshare.FastShareError),
+])
+def test_upload_refresh_refuses_a_page_or_missing_file(monkeypatch, reply, error):
+    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL, url="https://fastshare.cloud/4242/x")])
+    with pytest.raises(error):
+        provider.refresh_approved(fs_candidate(), session=download_session(reply))
+
+
+@pytest.mark.parametrize("url", ["https://fastshare.cloud/9999/x", "https://evil.example/4242/x"])
+def test_upload_refresh_refuses_a_redirect_to_another_file(monkeypatch, url):
+    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL, url=url)])
+    with pytest.raises(fastshare.FastShareError):
+        provider.refresh_approved(fs_candidate(), session=download_session(Reply(206)))
+
+
+def test_unstable_fastshare_rows_are_not_sources():
+    assert not stable_source({"source_id": "fastshare:4242", "source_url": "https://fastshare.cz/4242/x"})
+    assert not stable_source({"source_id": "fastshare:4242", "source_url": "https://fastshare.cloud/4243/x"})
+    assert not stable_source({"source_id": "fastshare:4242", "source_url": "https://fastshare.cloud/4242/x?a=1"})
+    assert stable_source({"source_id": "123", "source_url": "https://sdilej.cz/123/film.mkv"})
+
+
+def test_relay_never_uploads_an_html_page_as_the_film():
+    target = Mock()
+    source = download_session(Reply(200, headers={"Content-Type": "text/html"}))
+    allocating = Mock()
+    with pytest.raises(PrehrajtoError, match="web page"):
+        relay_upload(target, source, fs_candidate(download_url="https://data7.fastshare.cloud/download.php?id=4242"),
+                     "The Film", on_allocating=allocating, require_gateway_receipt=True)
+    allocating.assert_not_called()
+    target.post.assert_not_called()
+
+
+# --- login and stored session --------------------------------------------
+
+
+class LoginSession(requests.Session):
+    def __init__(self, replies):
+        super().__init__()
+        self.replies = list(replies)
+        self.calls = []
+
+    def get(self, url, **kwargs):
+        self.calls.append((url, kwargs))
+        return self.replies.pop(0)
+
+
+def test_login_activates_the_token_for_the_site_and_media_tools(monkeypatch):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    printed = []
+    monkeypatch.setattr("builtins.print", lambda *a, **_: printed.append(" ".join(map(str, a))))
+    session = LoginSession([
+        Reply(payload={"user": {"hash": TOKEN, "unlimited": True}}),
+        Reply(text=ACCOUNT),
+    ])
+    assert fastshare.login("user@example.com", SECRET, session=session) is session
+    assert session.calls[0][1]["params"]["process"] == "login"
+    assert fastshare.session_token(session) == TOKEN
+    assert {c.domain for c in session.cookies} == {".fastshare.cz", ".fastshare.cloud"}
+    assert media_auth.input_options("https://data7.fastshare.cloud/download.php?id=1") == [
+        "-headers", f"Cookie: FASTSHARE={TOKEN}\r\n"]
+    assert printed == [f"::add-mask::{TOKEN}"]
+
+
+@pytest.mark.parametrize("reply, error", [
+    (Reply(401, payload={"response": "INVALID_LOGIN"}), SdilejError),
+    (Reply(400, payload={"response": "INVALID_LOGIN"}), SdilejError),
+    (Reply(429, headers={"Retry-After": "2400"}), SourceLoginRateLimited),
+    (Reply(payload={"user": {"hash": TOKEN, "unlimited": False}}), PremiumRequiredError),
+    (Reply(payload={"user": {}}), SdilejError),
+    (Reply(text="<html></html>"), SdilejError),
+])
+def test_login_errors_never_contain_the_credentials(reply, error):
+    with pytest.raises(error) as raised:
+        fastshare.login("user@example.com", SECRET, session=LoginSession([reply]))
+    text = f"{raised.value!r} {raised.value} {raised.value.__cause__!r} {raised.value.__context__!r}"
+    assert SECRET not in text and "user@example.com" not in text and "api_kodi" not in text
+    if error is SourceLoginRateLimited:
+        assert raised.value.retry_after == 2400 and "FastShare" in str(raised.value)
+    if reply.status_code in {400, 401}:
+        assert raised.value.permanent
+
+
+def test_login_transport_error_hides_the_request_url():
+    session = LoginSession([])
+    session.get = Mock(side_effect=requests.ConnectionError(f"https://fastshare.cz/api?password={SECRET}"))
+    with pytest.raises(SdilejError) as raised:
+        fastshare.login("user@example.com", SECRET, session=session)
+    assert raised.value.__cause__ is None and raised.value.__suppress_context__
+    assert SECRET not in str(raised.value)
+
+
+def cache(tmp_path, key=None):
+    import base64
+    return FastShareSessionCache(tmp_path, key or base64.urlsafe_b64encode(b"k" * 32).decode(), "user", SECRET)
+
+
+def test_stored_session_is_encrypted_and_reused_without_a_new_login(tmp_path, monkeypatch):
+    stored = requests.Session()
+    fastshare.activate(stored, TOKEN)
+    cache(tmp_path).save(stored)
+    [path] = tmp_path.iterdir()
+    assert TOKEN.encode() not in path.read_bytes() and b"user" not in path.read_bytes()
+    monkeypatch.setattr(requests.Session, "get", lambda self, url, **_: Reply(text=ACCOUNT))
+    restored = cache(tmp_path).restore()
+    assert fastshare.session_token(restored) == TOKEN and restored.source_session_restored
+
+
+def test_expired_stored_session_is_deleted(tmp_path, monkeypatch):
+    stored = requests.Session()
+    fastshare.activate(stored, TOKEN)
+    cache(tmp_path).save(stored)
+    monkeypatch.setattr(requests.Session, "get", lambda self, url, **_: Reply(text="<a>Přihlásit</a>"))
+    assert cache(tmp_path).restore() is None
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_stored_session_of_a_downgraded_account_or_rate_limit_is_reported(tmp_path, monkeypatch):
+    stored = requests.Session()
+    fastshare.activate(stored, TOKEN)
+    cache(tmp_path).save(stored)
+    monkeypatch.setattr(requests.Session, "get", lambda self, url, **_: Reply(text="Odhlásit se"))
+    with pytest.raises(PremiumRequiredError):
+        cache(tmp_path).restore()
+    monkeypatch.setattr(requests.Session, "get", lambda self, url, **_: Reply(429, headers={"Retry-After": "60"}))
+    with pytest.raises(SourceLoginRateLimited):
+        cache(tmp_path).restore()
+
+
+def test_another_key_cannot_read_the_stored_session(tmp_path):
+    import base64
+    stored = requests.Session()
+    fastshare.activate(stored, TOKEN)
+    cache(tmp_path).save(stored)
+    assert cache(tmp_path, base64.urlsafe_b64encode(b"x" * 32).decode()).restore() is None
+
+
+def test_session_cache_and_login_follow_the_active_provider(tmp_path, monkeypatch):
+    import base64
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    monkeypatch.setenv("FASTSHARE_SESSION_CACHE_DIR", str(tmp_path / "fastshare"))
+    monkeypatch.setenv("FASTSHARE_SESSION_CACHE_KEY", base64.urlsafe_b64encode(b"k" * 32).decode())
+    monkeypatch.setenv("FASTSHARE_EMAIL", "user")
+    monkeypatch.setenv("FASTSHARE_PASSWORD", SECRET)
+    monkeypatch.delenv("SDILEJ_EMAIL", raising=False)
+    fresh = requests.Session()
+    fastshare.activate(fresh, TOKEN)
+    login = Mock(return_value=fresh)
+    sdilej_login = Mock()
+    monkeypatch.setattr(cli.fastshare, "login", login)
+    monkeypatch.setattr(cli, "source_login", sdilej_login)
+    assert cli.source_session() is fresh
+    login.assert_called_once_with("user", SECRET)
+    sdilej_login.assert_not_called()
+    assert len(list((tmp_path / "fastshare").iterdir())) == 1
+    # The next run reuses the stored token instead of logging in again.
+    monkeypatch.setattr(requests.Session, "get", lambda self, url, **_: Reply(text=ACCOUNT))
+    assert fastshare.session_token(cli.source_session()) == TOKEN
+    login.assert_called_once()
+
+
+def test_provider_switch_selects_fastshare_classes(monkeypatch):
+    monkeypatch.delenv("SOURCE_PROVIDER", raising=False)
+    assert source_provider.active() == "sdilej"
+    assert english_provider_type() is EnglishProvider
+    assert type(cli.upload_provider(None)).__name__ == "SdilejProvider"
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    assert english_provider_type() is FastShareEnglishProvider
+    assert isinstance(cli.upload_provider(None), fastshare.FastShareProvider)
+    monkeypatch.setenv("SOURCE_PROVIDER", "other")
+    with pytest.raises(SystemExit):
+        source_provider.active()
+
+
+# --- cooldowns -------------------------------------------------------------
+
+
+def test_sdilej_cooldown_never_delays_fastshare_logins(tmp_path, monkeypatch):
+    (tmp_path / "state").mkdir()
+    (tmp_path / SOURCE_LOGIN_COOLDOWN).write_text(f"{int(time.time()) + 86400}\n")
+    (tmp_path / FASTSHARE_LOGIN_COOLDOWN).write_text("0\n")
+    monkeypatch.delenv("GITHUB_OUTPUT", raising=False)
+    login = Mock(return_value="fastshare-session")
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    assert source_access.session_or_defer(tmp_path, login, durable=False) == "fastshare-session"
+    monkeypatch.setenv("SOURCE_PROVIDER", "sdilej")
+    assert source_access.session_or_defer(tmp_path, login, durable=False) is None
+    login.assert_called_once()
+
+
+def test_fastshare_429_cools_down_only_fastshare(tmp_path, monkeypatch):
+    (tmp_path / "state").mkdir()
+    (tmp_path / SOURCE_LOGIN_COOLDOWN).write_text("0\n")
+    monkeypatch.delenv("GITHUB_OUTPUT", raising=False)
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    limited = Mock(side_effect=SourceLoginRateLimited(60, "FastShare"))
+    assert source_access.session_or_defer(tmp_path, limited, durable=False) is None
+    assert int((tmp_path / FASTSHARE_LOGIN_COOLDOWN).read_text()) > time.time() + 1700
+    assert (tmp_path / SOURCE_LOGIN_COOLDOWN).read_text() == "0\n"
+
+
+def test_repository_starts_with_an_open_fastshare_cooldown():
+    assert (Path(__file__).parents[1] / FASTSHARE_LOGIN_COOLDOWN).read_text().strip() == "0"
+
+
+# --- duplicate guards ------------------------------------------------------
+
+
+def named(pipelines):
+    for pipeline in pipelines.values():
+        pipeline.name_builder = lambda film, _: f"Film {film.cr_film_id}"
+    return pipelines
+
+
+def fs_source(number, language="cs", subtitles=False):
+    base = sdilej_candidate("1", language=language, subtitles=subtitles)
+    return replace(base, source_id=f"fastshare:{number}",
+                   url=f"https://fastshare.cloud/{number}/the.film.2000.mkv")
+
+
+def test_fastshare_mode_uploads_only_fastshare_rows_but_keeps_sdilej_rows_bound(tmp_path, monkeypatch):
+    film, pipelines = setup(tmp_path)
+    second = replace(film, cr_film_id=2, priority_rank=2)
+    third = replace(film, cr_film_id=3, priority_rank=3)
+    cz = named(pipelines)["cz"]
+    cz._record_verified_source(film, sdilej_candidate("123", language="cs"), "The Film CZ Dabing")
+    cz._record_verified_source(second, fs_source(77), "Second CZ Dabing")
+    # A FastShare alias of a Sdílej-era source ID can never be uploaded twice.
+    cz._record_verified_source(third, fs_source(88), "Third CZ Dabing")
+    cz.state.film(3).update({"upload": {"target_video_id": "999", "source_id": "fastshare:88"}})
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    plans = ordered_plans(pipelines, [film, second, third], 10)
+    assert [(lane, row["selected"]["source_id"]) for lane, row in plans] == [("cz", "fastshare:77")]
+    monkeypatch.setenv("SOURCE_PROVIDER", "sdilej")
+    plans = ordered_plans(pipelines, [film, second, third], 10)
+    assert [(lane, row["selected"]["source_id"]) for lane, row in plans] == [("cz", "123")]
+
+
+def test_reserved_sdilej_source_still_blocks_its_alias_in_fastshare_mode(tmp_path, monkeypatch):
+    film, pipelines = setup(tmp_path)
+    alias = replace(film, cr_film_id=2, priority_rank=2)
+    named(pipelines)["cz"]._record_verified_source(alias, fs_source(77), "Alias CZ Dabing")
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    assert ordered_plans(pipelines, [alias], 10, reserved_sources={"fastshare:77"}) == []
+
+
+class Checkpoints:
+    def __init__(self, root):
+        self.root = root
+
+    def read_remote_files(self, paths):
+        return {p: (self.root / p).read_text() for p in paths}
+
+    def __call__(self, path, event):
+        pass
+
+
+def search_only(films, monkeypatch, found):
+    providers = {kind: FastShareEnglishProvider(None, None, english_titles={f.cr_film_id: f.title for f in films},
+                                                czech_audio=kind == "cz")
+                 for kind in ("cz", "original")}
+    searched = []
+    for provider in providers.values():
+        def search(query, provider=provider):
+            searched.append(query)
+            return list(found)
+        monkeypatch.setattr(provider, "search_by_quality", search)
+    return providers, searched
+
+
+def test_fastshare_search_replaces_a_waiting_sdilej_row_but_never_an_owned_target(tmp_path, monkeypatch):
+    film, pipelines = setup(tmp_path)
+    uploaded = replace(film, cr_film_id=2, priority_rank=2)
+    names = {1: "The Film", 2: "The Film"}
+    for number, (lane, pipeline) in enumerate(named(pipelines).items(), 101):
+        source = sdilej_candidate(str(number), language="cs" if lane == "cz" else "en", subtitles=lane == "en")
+        pipeline._record_verified_source(film, source, "The Film")
+        pipeline.state.film(2).update({"upload": {"target_video_id": f"7{number}", "source_id": str(number + 10)}})
+        pipeline.state.save("success")
+        pipeline.selected_sources.compact()
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    found = fs_source(555)
+    providers, searched = search_only([film, uploaded], monkeypatch, [found, fs_source(556)])
+    monkeypatch.setattr(FastShareEnglishProvider, "discover",
+                        lambda self, f, c=None: [found] if self.czech_audio else [])
+    monkeypatch.setattr(FastShareEnglishProvider, "discover_variants", lambda self, f, c=None: {})
+    monkeypatch.setattr(FastShareEnglishProvider, "refresh_approved", lambda self, c, session=None: c)
+    prepare_films(tmp_path, [film, uploaded], names, None, 0, 1, Checkpoints(tmp_path), providers)
+    assert searched  # the waiting Sdílej film was searched on FastShare
+    progress = json.loads((tmp_path / "state/film-discovery.json").read_text())
+    assert set(progress) == {"1"}
+    rows = {lane: make_pipeline(tmp_path, lane, names).selected_sources for lane in VARIANTS}
+    assert rows["cz"].get(1)["source_id"] == "fastshare:555"
+    assert rows["en"].get(1)["source_id"] == "102"
+    # Film 2 owns a target in every lane, so FastShare never searches it.
+    assert rows["cz"].get(2) is None
+
+
+def test_fastshare_source_already_known_is_never_recorded_twice(tmp_path, monkeypatch):
+    film, pipelines = setup(tmp_path)
+    other = replace(film, cr_film_id=2, priority_rank=2)
+    named(pipelines)["cz"]._record_verified_source(other, fs_source(555), "Other CZ Dabing")
+    pipelines["cz"].selected_sources.compact()
+    monkeypatch.setenv("SOURCE_PROVIDER", "fastshare")
+    found = fs_source(555)
+    providers, _ = search_only([film], monkeypatch, [found, fs_source(556)])
+    monkeypatch.setattr(FastShareEnglishProvider, "discover",
+                        lambda self, f, c=None: [found] if self.czech_audio else [])
+    monkeypatch.setattr(FastShareEnglishProvider, "discover_variants", lambda self, f, c=None: {})
+    monkeypatch.setattr(FastShareEnglishProvider, "refresh_approved", lambda self, c, session=None: c)
+    prepare_films(tmp_path, [film], {1: "The Film", 2: "The Film"}, None, 0, 1, Checkpoints(tmp_path), providers)
+    progress = json.loads((tmp_path / "state/film-discovery.json").read_text())
+    assert progress["1"]["variants"]["cz"] == "not_found"
+    assert make_pipeline(tmp_path, "cz", {1: "x"}).selected_sources.get(1) is None
+
+
+# --- media tools -------------------------------------------------------------
+
+
+def test_media_headers_only_reach_https_fastshare_hosts():
+    media_auth.register("fastshare.cloud", "Cookie: FASTSHARE=x\r\n")
+    assert media_auth.input_options("https://data7.fastshare.cloud/download.php?id=1")
+    assert media_auth.input_options("https://fastshare.cloud/1/x")
+    assert media_auth.input_options("http://data7.fastshare.cloud/download.php?id=1") == []
+    assert media_auth.input_options("https://evilfastshare.cloud/x") == []
+    assert media_auth.input_options("https://sdilej.cz/1/x") == []
+    with pytest.raises(ValueError):
+        media_auth.register("fastshare.cloud", "Cookie: no-crlf")
+
+
+def test_ffprobe_and_whisper_sampling_send_the_fastshare_cookie(monkeypatch, tmp_path):
+    media_auth.register("fastshare.cloud", "Cookie: FASTSHARE=x\r\n")
+    url = "https://data7.fastshare.cloud/download.php?id=1"
+    commands = []
+
+    def run(arguments, *args, **kwargs):
+        commands.append(arguments)
+        return '{"streams": []}'
+    monkeypatch.setattr("marketa_sync.discovery.run_media", run)
+    with pytest.raises(SdilejError):
+        probe_original(url)  # no video stream in the fake reply
+
+    def ffmpeg(command, **_):
+        commands.append(command)
+        return SimpleNamespace(returncode=1)
+    monkeypatch.setattr("marketa_sync.media.language.subprocess.run", ffmpeg)
+    detector = WhisperLanguageDetector.__new__(WhisperLanguageDetector)
+    detector.seconds = 30
+    with pytest.raises(Exception):
+        detector._detect_at(url, 60)
+    for command in commands:
+        position = command.index(url)
+        assert command[position - 2:position] == ["-headers", "Cookie: FASTSHARE=x\r\n"] or \
+            command[position - 3:position - 1] == ["-headers", "Cookie: FASTSHARE=x\r\n"]
+
+
+def test_subtitles_never_contact_the_inactive_host():
+    session = Mock()
+    session.cookies = requests.cookies.RequestsCookieJar()
+    with pytest.raises(SubtitleUnavailable, match="source_provider_inactive"):
+        extract_original(session, {"source_id": "fastshare:1", "source_url": "https://fastshare.cloud/1/x"})
+    fastshare_session = requests.Session()
+    fastshare.activate(fastshare_session, TOKEN)
+    fastshare_session.get = Mock()
+    with pytest.raises(SubtitleUnavailable, match="source_provider_inactive"):
+        extract_original(fastshare_session, {"source_id": "123", "source_url": "https://sdilej.cz/123/x"})
+    session.get.assert_not_called()
+    fastshare_session.get.assert_not_called()
+
+
+def test_fastshare_subtitles_read_the_embedded_track(monkeypatch):
+    session = requests.Session()
+    fastshare.activate(session, TOKEN)
+    replies = [Reply(text=DETAIL, url="https://fastshare.cloud/4242/x"),
+               Reply(206, headers={"Content-Type": "application/force-download",
+                                   "Content-Range": "bytes 0-0/10"})]
+    session.get = lambda *a, **k: replies.pop(0)
+    seen = []
+
+    def embedded(resolved, source_id, *, deadline):
+        seen.append((resolved, source_id))
+        return b"1\r\n", {"method": "original_embedded_track"}
+    monkeypatch.setattr("marketa_sync.media.subtitle_media._extract_embedded", embedded)
+    extract_original(session, {"source_id": "fastshare:4242", "source_url": "https://fastshare.cloud/4242/x"})
+    assert seen == [("https://data7.fastshare.cloud/download.php?id=4242", "fastshare:4242")]
+
+
+def test_subtitle_extraction_rejects_unstable_fastshare_rows():
+    session = requests.Session()
+    fastshare.activate(session, TOKEN)
+    session.get = Mock()
+    with pytest.raises(SubtitleUnavailable, match="source_provenance_invalid"):
+        extract_original(session, {"source_id": "fastshare:1", "source_url": "https://fastshare.cz/1/x"})
+    session.get.assert_not_called()
+
+
+def test_workflows_switch_the_source_host_by_repository_variable():
+    root = Path(__file__).parents[1]
+    action = (root / ".github/actions/source-session/action.yml").read_text()
+    assert "SOURCE_PROVIDER: ${{ inputs.provider }}" in action
+    assert "FASTSHARE_SESSION_CACHE_KEY: ${{ inputs.fastshare-cache-key }}" in action
+    health = (root / ".github/workflows/pipeline-health.yml").read_text()
+    assert FASTSHARE_LOGIN_COOLDOWN in health and SOURCE_LOGIN_COOLDOWN in health
+    for name in ("sync.yml", "repair.yml"):
+        workflow = (root / ".github/workflows" / name).read_text()
+        assert "fastshare-password: ${{ secrets.FASTSHARE_PASSWORD }}" in workflow
+        assert workflow.count("FASTSHARE_PASSWORD: ${{ secrets.FASTSHARE_PASSWORD }}") == workflow.count(
+            "SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}")
