@@ -136565,6 +136565,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-10T19:30:29.070562+00:00",
         "relay_source_id": "12118069"
+      },
+      "claim": {
+        "worker_id": "65e3725a3a4447718a5352b0d7846063-shard-0",
+        "claimed_at": "2026-12-14T08:35:58.240116+00:00",
+        "lease_expires_at": "2026-12-14T14:35:58.240116+00:00",
+        "run_id": "49220069283"
       }
     },
     "19819": {
@@ -151829,7 +151835,7 @@
       "last_plan": {
         "source_id": "35147319",
         "display_name": "One of Them Is the Murderer (Jeden z nich je vrah) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:08:03.134233+00:00"
+        "planned_at": "2026-12-14T08:35:59.228026+00:00"
       },
       "previous_target_id": "30987807",
       "prepared": {
@@ -453479,13 +453485,6 @@
           "source_id": "32111633",
           "reason": "Source detail has no authenticated download link; source_id=32111633",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:15:45.819822+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32111633",
-          "reason": "Source detail has no authenticated download link; source_id=32111633",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:42:24.296304+00:00"
         },
         {
@@ -453494,16 +453493,23 @@
           "reason": "Request failed for https://sdilej.cz/32111633/halloween-v-konci-2022-ultra-hd-2160p-4k.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:27:32.543679+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32111633",
+          "reason": "Request failed for https://sdilej.cz/32111633/halloween-v-konci-2022-ultra-hd-2160p-4k.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:36:02.408245+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32111633",
         "display_name": "Halloween Ends 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:35:54.192696+00:00"
+        "planned_at": "2026-12-14T08:36:00.261948+00:00"
       },
       "source_repair_requested": {
         "source_id": "32111633",
-        "requested_at": "2026-12-13T03:27:32.543657+00:00"
+        "requested_at": "2026-12-14T08:36:02.408228+00:00"
       }
     },
     "27601": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:35:54.192711+00:00"
+  "updated_at": "2026-12-14T08:36:02.408250+00:00"
 }
