@@ -51281,13 +51281,6 @@
           "source_id": "20038930",
           "reason": "Source detail has no authenticated download link; source_id=20038930",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:09:21.714392+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "20038930",
-          "reason": "Source detail has no authenticated download link; source_id=20038930",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:51:22.828524+00:00"
         },
         {
@@ -51296,16 +51289,23 @@
           "reason": "Request failed for https://sdilej.cz/20038930/krvave-pobrezi-the.battle.of.red.cliff.2008.1080p.bluray.cz-sk.dabing.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:33:13.231983+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "20038930",
+          "reason": "Request failed for https://sdilej.cz/20038930/krvave-pobrezi-the.battle.of.red.cliff.2008.1080p.bluray.cz-sk.dabing.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:47:31.514558+00:00"
         }
       ],
       "last_plan": {
         "source_id": "20038930",
         "display_name": "Red Cliff (Chi bi) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:47:20.844201+00:00"
+        "planned_at": "2026-12-14T08:47:29.405740+00:00"
       },
       "source_repair_requested": {
         "source_id": "20038930",
-        "requested_at": "2026-12-13T03:33:13.231962+00:00"
+        "requested_at": "2026-12-14T08:47:31.514533+00:00"
       }
     },
     "37391": {
@@ -54263,7 +54263,7 @@
       "last_plan": {
         "source_id": "33424861",
         "display_name": "The Front Page 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:33:12.845593+00:00"
+        "planned_at": "2026-12-14T08:47:30.014761+00:00"
       },
       "source_repair_requested": {
         "source_id": "33424861",
@@ -183029,7 +183029,7 @@
       "last_plan": {
         "source_id": "12938278",
         "display_name": "The Art of Us SD CZ Dabing",
-        "planned_at": "2026-12-12T14:16:10.559559+00:00"
+        "planned_at": "2026-12-14T08:47:28.887046+00:00"
       },
       "previous_target_id": "31118529",
       "prepared": {
@@ -183037,6 +183037,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-17T12:45:23.469542+00:00",
         "relay_source_id": "12938278"
+      },
+      "claim": {
+        "worker_id": "7b86425453d64000a682d6d69d478701-shard-0",
+        "claimed_at": "2026-12-14T08:47:31.006011+00:00",
+        "lease_expires_at": "2026-12-14T14:47:31.006011+00:00",
+        "run_id": "49220069283"
       }
     },
     "28020": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:47:24.801265+00:00"
+  "updated_at": "2026-12-14T08:47:31.514566+00:00"
 }
