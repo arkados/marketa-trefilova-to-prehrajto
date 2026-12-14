@@ -121518,13 +121518,6 @@
           "source_id": "32575918",
           "reason": "Source detail has no authenticated download link; source_id=32575918",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:28:37.968464+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32575918",
-          "reason": "Source detail has no authenticated download link; source_id=32575918",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:02:57.465479+00:00"
         },
         {
@@ -121533,16 +121526,23 @@
           "reason": "Request failed for https://sdilej.cz/32575918/popelka-1969.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:38:39.357872+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32575918",
+          "reason": "Request failed for https://sdilej.cz/32575918/popelka-1969.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:00:20.801291+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32575918",
         "display_name": "Popelka 720p CZ Dabing",
-        "planned_at": "2026-12-14T09:00:08.571850+00:00"
+        "planned_at": "2026-12-14T09:00:18.743861+00:00"
       },
       "source_repair_requested": {
         "source_id": "32575918",
-        "requested_at": "2026-12-13T03:38:39.357852+00:00"
+        "requested_at": "2026-12-14T09:00:20.801268+00:00"
       }
     },
     "31622": {
@@ -123403,7 +123403,7 @@
       "last_plan": {
         "source_id": "33063059",
         "display_name": "Krakonoš a lyžníci 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:38:37.983728+00:00"
+        "planned_at": "2026-12-14T09:00:19.235540+00:00"
       },
       "source_repair_requested": {
         "source_id": "33063059",
@@ -153983,7 +153983,7 @@
       "last_plan": {
         "source_id": "34787002",
         "display_name": "Don’t Look Round, a Horse Follows Us! (Don't Look Back, There Is a Horse Behind Us) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:28:30.937431+00:00"
+        "planned_at": "2026-12-14T09:00:18.200346+00:00"
       },
       "previous_target_id": "30987995",
       "prepared": {
@@ -153991,6 +153991,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-11T07:12:54.988294+00:00",
         "relay_source_id": "34787002"
+      },
+      "claim": {
+        "worker_id": "6fac813cf94e4304ac27a1249a246c19-shard-0",
+        "claimed_at": "2026-12-14T09:00:20.313787+00:00",
+        "lease_expires_at": "2026-12-14T15:00:20.313787+00:00",
+        "run_id": "49220069283"
       }
     },
     "13319": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:00:12.372576+00:00"
+  "updated_at": "2026-12-14T09:00:20.801298+00:00"
 }
