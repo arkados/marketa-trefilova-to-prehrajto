@@ -135810,6 +135810,12 @@
         "size_bytes": 22000000000,
         "prepared_at": "2026-11-10T19:09:15.571400+00:00",
         "relay_source_id": "35010063"
+      },
+      "claim": {
+        "worker_id": "1c4ec12f5cfb4806867d32ca9333f36c-shard-0",
+        "claimed_at": "2026-12-14T09:30:40.620166+00:00",
+        "lease_expires_at": "2026-12-14T15:30:40.620166+00:00",
+        "run_id": "49220069283"
       }
     },
     "35405": {
@@ -157960,7 +157966,7 @@
       "last_plan": {
         "source_id": "24531973",
         "display_name": "Tajemství staré bambitky 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:20:05.428551+00:00"
+        "planned_at": "2026-12-14T09:30:41.396669+00:00"
       },
       "previous_target_id": "30988677",
       "prepared": {
@@ -262780,13 +262786,6 @@
           "source_id": "31913624",
           "reason": "Source detail has no authenticated download link; source_id=31913624",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:24:29.442578+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31913624",
-          "reason": "Source detail has no authenticated download link; source_id=31913624",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:30:04.841261+00:00"
         },
         {
@@ -262795,16 +262794,23 @@
           "reason": "Request failed for https://sdilej.cz/31913624/dannyho-partaci-2-ocean-s-twelve-2004-en-cz-dabing-uhdrdv.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:51:34.097237+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31913624",
+          "reason": "Request failed for https://sdilej.cz/31913624/dannyho-partaci-2-ocean-s-twelve-2004-en-cz-dabing-uhdrdv.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:30:43.976291+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31913624",
         "display_name": "Ocean's Twelve 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:30:35.118608+00:00"
+        "planned_at": "2026-12-14T09:30:42.526140+00:00"
       },
       "source_repair_requested": {
         "source_id": "31913624",
-        "requested_at": "2026-12-13T03:51:34.097212+00:00"
+        "requested_at": "2026-12-14T09:30:43.976273+00:00"
       }
     },
     "4908": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:30:35.838511+00:00"
+  "updated_at": "2026-12-14T09:30:43.976296+00:00"
 }
