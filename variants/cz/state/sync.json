@@ -54335,13 +54335,6 @@
           "source_id": "34078947",
           "reason": "Source detail has no authenticated download link; source_id=34078947",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:09:55.778247+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34078947",
-          "reason": "Source detail has no authenticated download link; source_id=34078947",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:51:46.741384+00:00"
         },
         {
@@ -54350,16 +54343,23 @@
           "reason": "Request failed for https://sdilej.cz/34078947/d-di-2024-cz-dab-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:33:34.113352+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34078947",
+          "reason": "Request failed for https://sdilej.cz/34078947/d-di-2024-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:48:07.634545+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34078947",
         "display_name": "Dìdi (Didi (DiDi)) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:47:58.075607+00:00"
+        "planned_at": "2026-12-14T08:48:05.591588+00:00"
       },
       "source_repair_requested": {
         "source_id": "34078947",
-        "requested_at": "2026-12-13T03:33:34.113333+00:00"
+        "requested_at": "2026-12-14T08:48:07.634521+00:00"
       }
     },
     "36792": {
@@ -57164,7 +57164,7 @@
       "last_plan": {
         "source_id": "31636452",
         "display_name": "RocknRolla 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:33:37.542111+00:00"
+        "planned_at": "2026-12-14T08:48:06.124803+00:00"
       },
       "source_repair_requested": {
         "source_id": "31636452",
@@ -133966,7 +133966,7 @@
       "last_plan": {
         "source_id": "14652595",
         "display_name": "Oliver Twist (2005) 720p CZ Dabing",
-        "planned_at": "2026-12-12T14:16:43.902586+00:00"
+        "planned_at": "2026-12-14T08:48:05.045765+00:00"
       },
       "previous_target_id": "30984996",
       "prepared": {
@@ -133974,6 +133974,12 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-10T18:28:45.684654+00:00",
         "relay_source_id": "14652595"
+      },
+      "claim": {
+        "worker_id": "da3053be7c0f456993cf3d8208321035-shard-0",
+        "claimed_at": "2026-12-14T08:48:07.145466+00:00",
+        "lease_expires_at": "2026-12-14T14:48:07.145466+00:00",
+        "run_id": "49220069283"
       }
     },
     "23324": {
@@ -153911,6 +153917,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-11T07:10:17.965446+00:00",
         "relay_source_id": "27739188"
+      },
+      "claim": {
+        "worker_id": "f853600ec35f4576b8d9677dc9fc4b1c-shard-0",
+        "claimed_at": "2026-12-14T08:48:02.600594+00:00",
+        "lease_expires_at": "2026-12-14T14:48:02.600594+00:00",
+        "run_id": "49220069283"
       }
     },
     "12990": {
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:47:58.075624+00:00"
+  "updated_at": "2026-12-14T08:48:07.634553+00:00"
 }
