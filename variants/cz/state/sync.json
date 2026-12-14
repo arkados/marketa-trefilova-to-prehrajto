@@ -121983,6 +121983,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-10T14:17:58.919388+00:00",
         "relay_source_id": "34679606"
+      },
+      "claim": {
+        "worker_id": "6a5610459b7e4d2f9b1ad59ef6335941-shard-0",
+        "claimed_at": "2026-12-14T08:30:19.975638+00:00",
+        "lease_expires_at": "2026-12-14T14:30:19.975638+00:00",
+        "run_id": "49220069283"
       }
     },
     "12712": {
@@ -124601,7 +124607,7 @@
       "last_plan": {
         "source_id": "34877008",
         "display_name": "The Slinger (Práče) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:04:22.125721+00:00"
+        "planned_at": "2026-12-14T08:30:20.603425+00:00"
       },
       "previous_target_id": "30983790",
       "prepared": {
@@ -434728,13 +434734,6 @@
           "source_id": "32938449",
           "reason": "Source detail has no authenticated download link; source_id=32938449",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:06:34.109271+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32938449",
-          "reason": "Source detail has no authenticated download link; source_id=32938449",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:37:47.595175+00:00"
         },
         {
@@ -434743,16 +434742,23 @@
           "reason": "Request failed for https://sdilej.cz/32938449/mumie-the-mummy-2017-en-cz-dabing-uhdr.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:25:11.661960+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32938449",
+          "reason": "Request failed for https://sdilej.cz/32938449/mumie-the-mummy-2017-en-cz-dabing-uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:30:22.722267+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32938449",
         "display_name": "The Mummy (2017) 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:30:15.872781+00:00"
+        "planned_at": "2026-12-14T08:30:21.225615+00:00"
       },
       "source_repair_requested": {
         "source_id": "32938449",
-        "requested_at": "2026-12-13T03:25:11.661942+00:00"
+        "requested_at": "2026-12-14T08:30:22.722249+00:00"
       }
     },
     "10129": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:30:15.872796+00:00"
+  "updated_at": "2026-12-14T08:30:22.722272+00:00"
 }
