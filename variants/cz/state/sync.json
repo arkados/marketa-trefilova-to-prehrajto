@@ -134387,7 +134387,7 @@
       "last_plan": {
         "source_id": "26917489",
         "display_name": "Poison (2023) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:41:08.457310+00:00"
+        "planned_at": "2026-12-14T09:13:00.195086+00:00"
       },
       "previous_target_id": "30985015",
       "prepared": {
@@ -134395,6 +134395,12 @@
         "size_bytes": 1100000000,
         "prepared_at": "2026-11-10T18:33:48.985609+00:00",
         "relay_source_id": "26917489"
+      },
+      "claim": {
+        "worker_id": "b52efd763bf2416ba687266f53f7dfd3-shard-0",
+        "claimed_at": "2026-12-14T09:13:02.355732+00:00",
+        "lease_expires_at": "2026-12-14T15:13:02.355732+00:00",
+        "run_id": "49220069283"
       }
     },
     "36717": {
@@ -203086,13 +203092,6 @@
           "source_id": "33852925",
           "reason": "Source detail has no authenticated download link; source_id=33852925",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:01:09.049676+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33852925",
-          "reason": "Source detail has no authenticated download link; source_id=33852925",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:14:37.214545+00:00"
         },
         {
@@ -203101,16 +203100,23 @@
           "reason": "Request failed for https://sdilej.cz/33852925/rob-peace-2024-cz-dab-1080p.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:43:35.334379+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33852925",
+          "reason": "Request failed for https://sdilej.cz/33852925/rob-peace-2024-cz-dab-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:13:02.884629+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33852925",
         "display_name": "Rob Peace 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:12:49.934067+00:00"
+        "planned_at": "2026-12-14T09:13:00.784975+00:00"
       },
       "source_repair_requested": {
         "source_id": "33852925",
-        "requested_at": "2026-12-13T03:43:35.334360+00:00"
+        "requested_at": "2026-12-14T09:13:02.884606+00:00"
       }
     },
     "16831": {
@@ -203950,7 +203956,7 @@
       "last_plan": {
         "source_id": "30661368",
         "display_name": "Hostel (The Dorm) (2021) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:43:38.791333+00:00"
+        "planned_at": "2026-12-14T09:13:01.274698+00:00"
       },
       "source_repair_requested": {
         "source_id": "30661368",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:12:54.207859+00:00"
+  "updated_at": "2026-12-14T09:13:02.884637+00:00"
 }
