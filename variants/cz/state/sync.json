@@ -123956,13 +123956,6 @@
           "source_id": "31983154",
           "reason": "Source detail has no authenticated download link; source_id=31983154",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:29:27.121261+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31983154",
-          "reason": "Source detail has no authenticated download link; source_id=31983154",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:03:29.337232+00:00"
         },
         {
@@ -123971,16 +123964,23 @@
           "reason": "Request failed for https://sdilej.cz/31983154/ucitel-tance-1995-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:38:54.521411+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31983154",
+          "reason": "Request failed for https://sdilej.cz/31983154/ucitel-tance-1995-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:00:53.418619+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31983154",
         "display_name": "The Dance Teacher (Učitel tance) SD CZ Dabing",
-        "planned_at": "2026-12-13T03:38:48.004575+00:00"
+        "planned_at": "2026-12-14T09:00:51.849210+00:00"
       },
       "source_repair_requested": {
         "source_id": "31983154",
-        "requested_at": "2026-12-13T03:38:54.521392+00:00"
+        "requested_at": "2026-12-14T09:00:53.418595+00:00"
       }
     },
     "13032": {
@@ -126947,6 +126947,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-10T15:21:11.415854+00:00",
         "relay_source_id": "33199372"
+      },
+      "claim": {
+        "worker_id": "bb3a7a4115144b2b94defcb6a69f1bdb-shard-0",
+        "claimed_at": "2026-12-14T09:00:50.159291+00:00",
+        "lease_expires_at": "2026-12-14T15:00:50.159291+00:00",
+        "run_id": "49220069283"
       }
     },
     "3067": {
@@ -126976,7 +126982,7 @@
       "last_plan": {
         "source_id": "27019498",
         "display_name": "The Proposal (2009) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:00:46.301017+00:00"
+        "planned_at": "2026-12-14T09:00:51.360824+00:00"
       },
       "source_repair_requested": {
         "source_id": "27019498",
@@ -204984,7 +204990,7 @@
       "last_plan": {
         "source_id": "14360307",
         "display_name": "Bourák 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:29:02.885445+00:00"
+        "planned_at": "2026-12-14T09:00:50.800668+00:00"
       },
       "previous_target_id": "31220478",
       "prepared": {
@@ -204992,6 +204998,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-21T04:58:40.613169+00:00",
         "relay_source_id": "14360307"
+      },
+      "claim": {
+        "worker_id": "76d22bc0079946eab7f9630e6da4aa6c-shard-0",
+        "claimed_at": "2026-12-14T09:00:52.931725+00:00",
+        "lease_expires_at": "2026-12-14T15:00:52.931725+00:00",
+        "run_id": "49220069283"
       }
     },
     "18946": {
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:00:46.301034+00:00"
+  "updated_at": "2026-12-14T09:00:53.418633+00:00"
 }
