@@ -77627,13 +77627,6 @@
           "source_id": "32114505",
           "reason": "Source detail has no authenticated download link; source_id=32114505",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:15:36.167870+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32114505",
-          "reason": "Source detail has no authenticated download link; source_id=32114505",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:56:38.507538+00:00"
         },
         {
@@ -77642,16 +77635,23 @@
           "reason": "Request failed for https://sdilej.cz/32114505/dobry-sef-2021-komedie-spanelsko-czdasb-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:35:40.745727+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32114505",
+          "reason": "Request failed for https://sdilej.cz/32114505/dobry-sef-2021-komedie-spanelsko-czdasb-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:52:33.451950+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32114505",
         "display_name": "The Good Boss (El buen patrón) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:35:35.020348+00:00"
+        "planned_at": "2026-12-14T08:52:31.893414+00:00"
       },
       "source_repair_requested": {
         "source_id": "32114505",
-        "requested_at": "2026-12-13T03:35:40.745703+00:00"
+        "requested_at": "2026-12-14T08:52:33.451926+00:00"
       }
     },
     "15970": {
@@ -180469,7 +180469,7 @@
       "last_plan": {
         "source_id": "31000919",
         "display_name": "SPL II (SPL 2: A Time for Consequences) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:20:55.395616+00:00"
+        "planned_at": "2026-12-14T08:52:30.775935+00:00"
       },
       "previous_target_id": "31108013",
       "prepared": {
@@ -180477,6 +180477,12 @@
         "size_bytes": 4700000000,
         "prepared_at": "2026-11-17T04:21:29.782716+00:00",
         "relay_source_id": "31000919"
+      },
+      "claim": {
+        "worker_id": "c710923c21d84d9fb1741e08a200746d-shard-0",
+        "claimed_at": "2026-12-14T08:52:32.945446+00:00",
+        "lease_expires_at": "2026-12-14T14:52:32.945446+00:00",
+        "run_id": "49220069283"
       }
     },
     "3573": {
@@ -468739,7 +468745,7 @@
       "last_plan": {
         "source_id": "34058888",
         "display_name": "Halloween: Resurrection 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:52:23.848569+00:00"
+        "planned_at": "2026-12-14T08:52:31.305005+00:00"
       },
       "source_repair_requested": {
         "source_id": "34058888",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:52:25.864620+00:00"
+  "updated_at": "2026-12-14T08:52:33.451958+00:00"
 }
