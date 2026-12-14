@@ -152126,7 +152126,7 @@
       "last_plan": {
         "source_id": "29979237",
         "display_name": "Smetana 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:35:58.615137+00:00"
+        "planned_at": "2026-12-14T09:07:54.595907+00:00"
       },
       "previous_target_id": "30987839",
       "prepared": {
@@ -152134,6 +152134,12 @@
         "size_bytes": 4700000000,
         "prepared_at": "2026-11-11T06:20:47.389772+00:00",
         "relay_source_id": "29979237"
+      },
+      "claim": {
+        "worker_id": "62b2ec040e984686b5cea1fe583a2b9c-shard-0",
+        "claimed_at": "2026-12-14T09:07:56.714031+00:00",
+        "lease_expires_at": "2026-12-14T15:07:56.714031+00:00",
+        "run_id": "49220069283"
       }
     },
     "10741": {
@@ -168318,13 +168324,6 @@
           "source_id": "29487771",
           "reason": "Source detail has no authenticated download link; source_id=29487771",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:46:42.811559+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29487771",
-          "reason": "Source detail has no authenticated download link; source_id=29487771",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:09:52.347284+00:00"
         },
         {
@@ -168333,16 +168332,23 @@
           "reason": "Request failed for https://sdilej.cz/29487771/krakonosovo-tajemstvi-2022-cz-1080p.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:41:29.418822+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29487771",
+          "reason": "Request failed for https://sdilej.cz/29487771/krakonosovo-tajemstvi-2022-cz-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:07:57.244366+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29487771",
         "display_name": "Krakonoš's secret (Krakonošovo tajemství) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:07:44.544971+00:00"
+        "planned_at": "2026-12-14T09:07:55.151914+00:00"
       },
       "source_repair_requested": {
         "source_id": "29487771",
-        "requested_at": "2026-12-13T03:41:29.418799+00:00"
+        "requested_at": "2026-12-14T09:07:57.244343+00:00"
       }
     },
     "12987": {
@@ -169596,7 +169602,7 @@
       "last_plan": {
         "source_id": "34903787",
         "display_name": "Zázračný nos 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:41:29.095935+00:00"
+        "planned_at": "2026-12-14T09:07:55.683112+00:00"
       },
       "source_repair_requested": {
         "source_id": "34903787",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:07:48.543062+00:00"
+  "updated_at": "2026-12-14T09:07:57.244375+00:00"
 }
