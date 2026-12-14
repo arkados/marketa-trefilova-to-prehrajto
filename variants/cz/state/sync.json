@@ -14353,13 +14353,6 @@
           "source_id": "34796933",
           "reason": "Source detail has no authenticated download link; source_id=34796933",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:47:26.198028+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34796933",
-          "reason": "Source detail has no authenticated download link; source_id=34796933",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:47:13.526701+00:00"
         },
         {
@@ -14368,16 +14361,23 @@
           "reason": "Request failed for https://sdilej.cz/34796933/gentlemani-2019-cz-dabing-uhd.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:30:50.221093+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34796933",
+          "reason": "Request failed for https://sdilej.cz/34796933/gentlemani-2019-cz-dabing-uhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:41:51.170848+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34796933",
         "display_name": "The Gentlemen 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:41:44.131311+00:00"
+        "planned_at": "2026-12-14T08:41:49.676484+00:00"
       },
       "source_repair_requested": {
         "source_id": "34796933",
-        "requested_at": "2026-12-13T03:30:50.221076+00:00"
+        "requested_at": "2026-12-14T08:41:51.170830+00:00"
       }
     },
     "517": {
@@ -130435,7 +130435,7 @@
       "last_plan": {
         "source_id": "31226262",
         "display_name": "No Escape (2015) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:11:42.421082+00:00"
+        "planned_at": "2026-12-14T08:41:49.111372+00:00"
       },
       "previous_target_id": "30984724",
       "prepared": {
@@ -155839,6 +155839,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T08:04:27.998437+00:00",
         "relay_source_id": "26441524"
+      },
+      "claim": {
+        "worker_id": "b72460aec5474066856e5550c75650aa-shard-0",
+        "claimed_at": "2026-12-14T08:41:48.403864+00:00",
+        "lease_expires_at": "2026-12-14T14:41:48.403864+00:00",
+        "run_id": "49220069283"
       }
     },
     "32292": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:41:44.131327+00:00"
+  "updated_at": "2026-12-14T08:41:51.170852+00:00"
 }
