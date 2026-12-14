@@ -100520,13 +100520,6 @@
           "source_id": "31441620",
           "reason": "Source detail has no authenticated download link; source_id=31441620",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:22:12.393376+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31441620",
-          "reason": "Source detail has no authenticated download link; source_id=31441620",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:00:28.222337+00:00"
         },
         {
@@ -100535,16 +100528,23 @@
           "reason": "Request failed for https://sdilej.cz/31441620/pacific-rim-utok-na-zemi-2013-2160p-eac3-ces-eng-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:37:12.525162+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31441620",
+          "reason": "Request failed for https://sdilej.cz/31441620/pacific-rim-utok-na-zemi-2013-2160p-eac3-ces-eng-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:57:15.009602+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31441620",
         "display_name": "Pacific Rim 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:57:07.195416+00:00"
+        "planned_at": "2026-12-14T08:57:12.863263+00:00"
       },
       "source_repair_requested": {
         "source_id": "31441620",
-        "requested_at": "2026-12-13T03:37:12.525137+00:00"
+        "requested_at": "2026-12-14T08:57:15.009584+00:00"
       }
     },
     "2655": {
@@ -104432,7 +104432,7 @@
       "last_plan": {
         "source_id": "29089459",
         "display_name": "Traitor SD CZ Dabing",
-        "planned_at": "2026-12-13T03:37:16.331944+00:00"
+        "planned_at": "2026-12-14T08:57:13.451776+00:00"
       },
       "source_repair_requested": {
         "source_id": "29089459",
@@ -132544,7 +132544,7 @@
       "last_plan": {
         "source_id": "14091913",
         "display_name": "Judy (2019) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:25:37.872701+00:00"
+        "planned_at": "2026-12-14T08:57:12.332979+00:00"
       },
       "previous_target_id": "30984870",
       "prepared": {
@@ -132552,6 +132552,12 @@
         "size_bytes": 6200000000,
         "prepared_at": "2026-11-10T17:59:53.843118+00:00",
         "relay_source_id": "14091913"
+      },
+      "claim": {
+        "worker_id": "4ff5ece195e84f53a88d4518a0da654f-shard-0",
+        "claimed_at": "2026-12-14T08:57:14.528126+00:00",
+        "lease_expires_at": "2026-12-14T14:57:14.528126+00:00",
+        "run_id": "49220069283"
       }
     },
     "22616": {
@@ -137587,6 +137593,12 @@
         "size_bytes": 3000000000,
         "prepared_at": "2026-11-10T20:33:50.677706+00:00",
         "relay_source_id": "34504671"
+      },
+      "claim": {
+        "worker_id": "fa991fc9a3b64299a38966370a2cdc5f-shard-0",
+        "claimed_at": "2026-12-14T08:57:11.683413+00:00",
+        "lease_expires_at": "2026-12-14T14:57:11.683413+00:00",
+        "run_id": "49220069283"
       }
     },
     "30094": {
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:57:07.195432+00:00"
+  "updated_at": "2026-12-14T08:57:15.009608+00:00"
 }
