@@ -142994,6 +142994,12 @@
         "size_bytes": 1800000000,
         "prepared_at": "2026-11-11T01:41:50.314467+00:00",
         "relay_source_id": "34694034"
+      },
+      "claim": {
+        "worker_id": "d75e92be4c234eadb51d923faa5cba8d-shard-0",
+        "claimed_at": "2026-12-14T08:15:54.227531+00:00",
+        "lease_expires_at": "2026-12-14T14:15:54.227531+00:00",
+        "run_id": "49220069283"
       }
     },
     "26860": {
@@ -153792,7 +153798,7 @@
       "last_plan": {
         "source_id": "34877899",
         "display_name": "Poslední propadne peklu (The Last One Will Go to Hell) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:54:47.457564+00:00"
+        "planned_at": "2026-12-14T08:15:56.803752+00:00"
       },
       "previous_target_id": "30987968",
       "prepared": {
@@ -511837,16 +511843,23 @@
           "reason": "Request failed for https://sdilej.cz/34854925/flintstoneovi-2-viva-rock-vegas-2000-cz-dabing-1080p-fhd.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:18:42.510992+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34854925",
+          "reason": "Request failed for https://sdilej.cz/34854925/flintstoneovi-2-viva-rock-vegas-2000-cz-dabing-1080p-fhd.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:15:59.066873+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34854925",
         "display_name": "The Flintstones in Viva Rock Vegas 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:15:49.531666+00:00"
+        "planned_at": "2026-12-14T08:15:57.528980+00:00"
       },
       "source_repair_requested": {
         "source_id": "34854925",
-        "requested_at": "2026-12-13T03:18:42.510972+00:00"
+        "requested_at": "2026-12-14T08:15:59.066853+00:00"
       }
     },
     "10247": {
@@ -512266,5 +512279,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:15:49.531683+00:00"
+  "updated_at": "2026-12-14T08:15:59.066877+00:00"
 }
