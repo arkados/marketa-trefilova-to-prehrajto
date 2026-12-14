@@ -124686,6 +124686,12 @@
         "size_bytes": 807200000,
         "prepared_at": "2026-11-10T14:49:12.511698+00:00",
         "relay_source_id": "28004879"
+      },
+      "claim": {
+        "worker_id": "8bfdb1a001aa4a0090affab9a5bdbae7-shard-0",
+        "claimed_at": "2026-12-14T08:34:42.202463+00:00",
+        "lease_expires_at": "2026-12-14T14:34:42.202463+00:00",
+        "run_id": "49220069283"
       }
     },
     "13136": {
@@ -139502,7 +139508,7 @@
       "last_plan": {
         "source_id": "34824290",
         "display_name": "Borsalino 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:07:20.812973+00:00"
+        "planned_at": "2026-12-14T08:34:43.371587+00:00"
       },
       "previous_target_id": "30985867",
       "prepared": {
@@ -450795,13 +450801,6 @@
           "source_id": "33817577",
           "reason": "Source detail has no authenticated download link; source_id=33817577",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:14:40.027341+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33817577",
-          "reason": "Source detail has no authenticated download link; source_id=33817577",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:41:29.547699+00:00"
         },
         {
@@ -450810,16 +450809,23 @@
           "reason": "Request failed for https://sdilej.cz/33817577/scary-movie-4-2006-unrated-hevc-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:27:02.907580+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33817577",
+          "reason": "Request failed for https://sdilej.cz/33817577/scary-movie-4-2006-unrated-hevc-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:34:45.878387+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33817577",
         "display_name": "Scary Movie 4 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:34:37.899095+00:00"
+        "planned_at": "2026-12-14T08:34:44.035732+00:00"
       },
       "source_repair_requested": {
         "source_id": "33817577",
-        "requested_at": "2026-12-13T03:27:02.907568+00:00"
+        "requested_at": "2026-12-14T08:34:45.878371+00:00"
       }
     },
     "26920": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:34:37.899109+00:00"
+  "updated_at": "2026-12-14T08:34:45.878392+00:00"
 }
