@@ -189,15 +189,19 @@ def _extract_fastshare(session, source: dict, *, deadline: float | None) -> tupl
     source_id, url = str(source["source_id"]), source["source_url"]
     if not fastshare.stable_detail_url(url, source_id):
         raise SubtitleUnavailable("source_provenance_invalid")
-    response = session.get(url, timeout=extraction_timeout(45, deadline))
-    response.raise_for_status()
-    final = urlsplit(response.url or url)
-    if final.hostname != fastshare.DETAIL_HOST or final.path.split("/")[1:2] != [fastshare.file_id(source_id)]:
-        raise SubtitleUnavailable("source_detail_changed")
+    def get(address):
+        response = session.get(address, timeout=extraction_timeout(45, deadline))
+        response.raise_for_status()
+        return response
     try:
-        detail = fastshare.parse_detail_page(
-            response.text, Candidate(source_id, url, source.get("source_filename") or source_id))
+        detail = fastshare.resolve_download(
+            get, Candidate(source_id, url, source.get("source_filename") or source_id,
+                           filename=source.get("source_filename")))
         fastshare.verify_download(session, detail)
+    except fastshare.FastShareError as error:
+        if str(error) == "FastShare detail address changed":
+            raise SubtitleUnavailable("source_detail_changed") from None
+        raise SubtitleUnavailable("source_download_unavailable") from None
     except SdilejError:
         raise SubtitleUnavailable("source_download_unavailable") from None
     return _extract_embedded(detail.download_url, source_id, deadline=deadline)
