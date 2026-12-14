@@ -157971,13 +157971,6 @@
           "source_id": "32032449",
           "target_video_id": "30988678",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:01:34.401821+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32032449",
-          "target_video_id": "30988678",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:00:33.902554+00:00"
         },
         {
@@ -157986,6 +157979,13 @@
           "target_video_id": "30988678",
           "permanent": false,
           "attempted_at": "2026-12-12T14:41:37.849296+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32032449",
+          "target_video_id": "30988678",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:13:24.159583+00:00"
         }
       ],
       "last_plan": {
@@ -157999,12 +157999,6 @@
         "size_bytes": 945700000,
         "prepared_at": "2026-11-11T09:17:56.960440+00:00",
         "relay_source_id": "32032449"
-      },
-      "claim": {
-        "worker_id": "fd237e2f7e074e7eaf7456e0e47209fd-shard-0",
-        "claimed_at": "2026-12-14T09:13:17.418663+00:00",
-        "lease_expires_at": "2026-12-14T15:13:17.418663+00:00",
-        "run_id": "49220069283"
       }
     },
     "18971": {
@@ -203930,13 +203924,6 @@
           "source_id": "30661368",
           "reason": "Source detail has no authenticated download link; source_id=30661368",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:02:04.059158+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30661368",
-          "reason": "Source detail has no authenticated download link; source_id=30661368",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:14:57.768100+00:00"
         },
         {
@@ -203945,6 +203932,13 @@
           "reason": "Request failed for https://sdilej.cz/30661368/kolej-obscaga-the-dorm-2021-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:43:44.534390+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30661368",
+          "reason": "Request failed for https://sdilej.cz/30661368/kolej-obscaga-the-dorm-2021-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:13:24.724646+00:00"
         }
       ],
       "last_plan": {
@@ -203954,7 +203948,7 @@
       },
       "source_repair_requested": {
         "source_id": "30661368",
-        "requested_at": "2026-12-13T03:43:44.534365+00:00"
+        "requested_at": "2026-12-14T09:13:24.724621+00:00"
       }
     },
     "15574": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:13:19.193042+00:00"
+  "updated_at": "2026-12-14T09:13:24.724654+00:00"
 }
