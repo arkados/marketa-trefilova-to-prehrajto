@@ -134318,6 +134318,12 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-10T18:33:36.965358+00:00",
         "relay_source_id": "34674871"
+      },
+      "claim": {
+        "worker_id": "448a92cb297f4449a8b46589c2c976a2-shard-0",
+        "claimed_at": "2026-12-14T09:11:39.253264+00:00",
+        "lease_expires_at": "2026-12-14T15:11:39.253264+00:00",
+        "run_id": "49220069283"
       }
     },
     "3027": {
@@ -144185,7 +144191,7 @@
       "last_plan": {
         "source_id": "30420191",
         "display_name": "Melchior The Apothecary: The Executioner's Daughter (Apteeker Melchior. Timuka tütar) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:39:41.576517+00:00"
+        "planned_at": "2026-12-14T09:11:41.800818+00:00"
       },
       "previous_target_id": "30986888",
       "prepared": {
@@ -144193,6 +144199,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-11T02:29:25.576648+00:00",
         "relay_source_id": "30420191"
+      },
+      "claim": {
+        "worker_id": "e367afbcc00046319f57f8dcfce07f79-shard-0",
+        "claimed_at": "2026-12-14T09:11:43.892080+00:00",
+        "lease_expires_at": "2026-12-14T15:11:43.892080+00:00",
+        "run_id": "49220069283"
       }
     },
     "32254": {
@@ -198594,13 +198606,6 @@
           "source_id": "32938725",
           "reason": "Source detail has no authenticated download link; source_id=32938725",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:58:22.601406+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32938725",
-          "reason": "Source detail has no authenticated download link; source_id=32938725",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:13:25.766989+00:00"
         },
         {
@@ -198609,16 +198614,23 @@
           "reason": "Request failed for https://sdilej.cz/32938725/nezvratny-osud-1-final-destination-2000-en-cz-dabing-hdrdv.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:43:04.978866+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32938725",
+          "reason": "Request failed for https://sdilej.cz/32938725/nezvratny-osud-1-final-destination-2000-en-cz-dabing-hdrdv.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:11:44.381131+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32938725",
         "display_name": "Final Destination 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:42:50.781957+00:00"
+        "planned_at": "2026-12-14T09:11:42.871276+00:00"
       },
       "source_repair_requested": {
         "source_id": "32938725",
-        "requested_at": "2026-12-13T03:43:04.978844+00:00"
+        "requested_at": "2026-12-14T09:11:44.381112+00:00"
       }
     },
     "21914": {
@@ -199820,7 +199832,7 @@
       "last_plan": {
         "source_id": "35324034",
         "display_name": "I Wake Up Yesterday (Probudím se včera) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:11:34.393230+00:00"
+        "planned_at": "2026-12-14T09:11:42.359133+00:00"
       },
       "source_repair_requested": {
         "source_id": "35324034",
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:11:34.393247+00:00"
+  "updated_at": "2026-12-14T09:11:44.381137+00:00"
 }
