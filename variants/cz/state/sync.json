@@ -5209,13 +5209,6 @@
           "source_id": "31461476",
           "reason": "Source detail has no authenticated download link; source_id=31461476",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:18:20.139445+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31461476",
-          "reason": "Source detail has no authenticated download link; source_id=31461476",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:44:01.862254+00:00"
         },
         {
@@ -5224,16 +5217,23 @@
           "reason": "Request failed for https://sdilej.cz/31461476/big-lebowski-1998-2160p-eac3-ces-eng-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:28:20.978952+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31461476",
+          "reason": "Request failed for https://sdilej.cz/31461476/big-lebowski-1998-2160p-eac3-ces-eng-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:37:48.378135+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31461476",
         "display_name": "The Big Lebowski 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:37:41.473194+00:00"
+        "planned_at": "2026-12-14T08:37:46.912711+00:00"
       },
       "source_repair_requested": {
         "source_id": "31461476",
-        "requested_at": "2026-12-13T03:28:20.978935+00:00"
+        "requested_at": "2026-12-14T08:37:48.378118+00:00"
       }
     },
     "246": {
@@ -150077,6 +150077,12 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-11T05:28:01.752168+00:00",
         "relay_source_id": "33530416"
+      },
+      "claim": {
+        "worker_id": "049fdcbcd9104a77997be2cdd3b27804-shard-0",
+        "claimed_at": "2026-12-14T08:37:45.717023+00:00",
+        "lease_expires_at": "2026-12-14T14:37:45.717023+00:00",
+        "run_id": "49220069283"
       }
     },
     "13066": {
@@ -151872,7 +151878,7 @@
       "last_plan": {
         "source_id": "32511639",
         "display_name": "Kasaři 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:09:08.488389+00:00"
+        "planned_at": "2026-12-14T08:37:46.344454+00:00"
       },
       "previous_target_id": "30987808",
       "prepared": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:37:41.473210+00:00"
+  "updated_at": "2026-12-14T08:37:48.378140+00:00"
 }
