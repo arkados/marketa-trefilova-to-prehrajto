@@ -146387,13 +146387,6 @@
           "source_id": "34734279",
           "target_video_id": "30987118",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:08:13.077177+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34734279",
-          "target_video_id": "30987118",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:06:19.710463+00:00"
         },
         {
@@ -146402,6 +146395,13 @@
           "target_video_id": "30987118",
           "permanent": false,
           "attempted_at": "2026-12-12T15:06:47.604354+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34734279",
+          "target_video_id": "30987118",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:17:00.642472+00:00"
         }
       ],
       "last_plan": {
@@ -146415,12 +146415,6 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-11T03:39:51.407056+00:00",
         "relay_source_id": "34734279"
-      },
-      "claim": {
-        "worker_id": "c92e1223e0584175afcee978945988f0-shard-0",
-        "claimed_at": "2026-12-14T09:16:53.928719+00:00",
-        "lease_expires_at": "2026-12-14T15:16:53.928719+00:00",
-        "run_id": "49220069283"
       }
     },
     "16582": {
@@ -222372,13 +222366,6 @@
           "source_id": "29500998",
           "reason": "Source detail has no authenticated download link; source_id=29500998",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:06:58.321874+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29500998",
-          "reason": "Source detail has no authenticated download link; source_id=29500998",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:18:20.885984+00:00"
         },
         {
@@ -222387,6 +222374,13 @@
           "reason": "Request failed for https://sdilej.cz/29500998/gympl-2007-cz-1080p.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:45:24.582641+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29500998",
+          "reason": "Request failed for https://sdilej.cz/29500998/gympl-2007-cz-1080p.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:17:01.154822+00:00"
         }
       ],
       "last_plan": {
@@ -222396,7 +222390,7 @@
       },
       "source_repair_requested": {
         "source_id": "29500998",
-        "requested_at": "2026-12-13T03:45:24.582622+00:00"
+        "requested_at": "2026-12-14T09:17:01.154797+00:00"
       }
     },
     "32473": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:16:55.682557+00:00"
+  "updated_at": "2026-12-14T09:17:01.154829+00:00"
 }
