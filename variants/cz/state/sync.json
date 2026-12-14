@@ -139814,13 +139814,6 @@
           "source_id": "32203611",
           "target_video_id": "30985914",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:11:59.962251+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "32203611",
-          "target_video_id": "30985914",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:10:30.876940+00:00"
         },
         {
@@ -139829,6 +139822,13 @@
           "target_video_id": "30985914",
           "permanent": false,
           "attempted_at": "2026-12-12T15:12:27.086640+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "32203611",
+          "target_video_id": "30985914",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:23:08.696019+00:00"
         }
       ],
       "last_plan": {
@@ -139842,12 +139842,6 @@
         "size_bytes": 18600000000,
         "prepared_at": "2026-11-10T22:31:37.248887+00:00",
         "relay_source_id": "32203611"
-      },
-      "claim": {
-        "worker_id": "73939e37decd41e1a3cc6912a2284d3e-shard-0",
-        "claimed_at": "2026-12-14T09:23:02.324504+00:00",
-        "lease_expires_at": "2026-12-14T15:23:02.324504+00:00",
-        "run_id": "49220069283"
       }
     },
     "30263": {
@@ -234561,13 +234555,6 @@
           "source_id": "33823107",
           "reason": "Source detail has no authenticated download link; source_id=33823107",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:12:33.331401+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33823107",
-          "reason": "Source detail has no authenticated download link; source_id=33823107",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:23:00.980052+00:00"
         },
         {
@@ -234576,6 +234563,13 @@
           "reason": "Request failed for https://sdilej.cz/33823107/hunger-games-3-sila-vzdoru-1-cast-2014-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:48:27.003636+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823107",
+          "reason": "Request failed for https://sdilej.cz/33823107/hunger-games-3-sila-vzdoru-1-cast-2014-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:23:09.219244+00:00"
         }
       ],
       "last_plan": {
@@ -234585,7 +234579,7 @@
       },
       "source_repair_requested": {
         "source_id": "33823107",
-        "requested_at": "2026-12-13T03:48:27.003615+00:00"
+        "requested_at": "2026-12-14T09:23:09.219219+00:00"
       }
     },
     "3912": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:23:04.114104+00:00"
+  "updated_at": "2026-12-14T09:23:09.219251+00:00"
 }
