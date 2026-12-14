@@ -153715,7 +153715,7 @@
       "last_plan": {
         "source_id": "34851292",
         "display_name": "Všichni do jednoho SD CZ Dabing",
-        "planned_at": "2026-12-12T13:49:36.050022+00:00"
+        "planned_at": "2026-12-14T08:08:06.245596+00:00"
       },
       "previous_target_id": "30987959",
       "prepared": {
@@ -157654,6 +157654,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-11T09:00:32.047834+00:00",
         "relay_source_id": "34786206"
+      },
+      "claim": {
+        "worker_id": "ac7627a8d5ae47f8b719be4ac9253ab1-shard-0",
+        "claimed_at": "2026-12-14T08:08:05.563618+00:00",
+        "lease_expires_at": "2026-12-14T14:08:05.563618+00:00",
+        "run_id": "49220069283"
       }
     },
     "13448": {
@@ -511108,16 +511114,23 @@
           "reason": "Request failed for https://sdilej.cz/27655106/carodejnice-2020-1080p-cz.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:14:49.661260+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27655106",
+          "reason": "Request failed for https://sdilej.cz/27655106/carodejnice-2020-1080p-cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:08:08.271100+00:00"
         }
       ],
       "last_plan": {
         "source_id": "27655106",
         "display_name": "Roald Dahl's The Witches 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:08:01.938136+00:00"
+        "planned_at": "2026-12-14T08:08:06.800263+00:00"
       },
       "source_repair_requested": {
         "source_id": "27655106",
-        "requested_at": "2026-12-13T03:14:49.661241+00:00"
+        "requested_at": "2026-12-14T08:08:08.271084+00:00"
       }
     },
     "12220": {
@@ -512077,5 +512090,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:08:01.938151+00:00"
+  "updated_at": "2026-12-14T08:08:08.271104+00:00"
 }
