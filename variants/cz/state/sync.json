@@ -2164,13 +2164,6 @@
           "source_id": "34058706",
           "reason": "Source detail has no authenticated download link; source_id=34058706",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:16:30.975803+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34058706",
-          "reason": "Source detail has no authenticated download link; source_id=34058706",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:42:42.701362+00:00"
         },
         {
@@ -2179,16 +2172,23 @@
           "reason": "Request failed for https://sdilej.cz/34058706/coco-2017-uhdr-2160p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:27:45.385652+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34058706",
+          "reason": "Request failed for https://sdilej.cz/34058706/coco-2017-uhdr-2160p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:36:38.431358+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34058706",
         "display_name": "Coco 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:36:31.600389+00:00"
+        "planned_at": "2026-12-14T08:36:36.928319+00:00"
       },
       "source_repair_requested": {
         "source_id": "34058706",
-        "requested_at": "2026-12-13T03:27:45.385635+00:00"
+        "requested_at": "2026-12-14T08:36:38.431341+00:00"
       }
     },
     "21408": {
@@ -124763,6 +124763,12 @@
         "size_bytes": 3400000000,
         "prepared_at": "2026-11-10T14:49:36.076059+00:00",
         "relay_source_id": "35113183"
+      },
+      "claim": {
+        "worker_id": "b04d0936067444bfbec5833a25685fa1-shard-0",
+        "claimed_at": "2026-12-14T08:36:35.696800+00:00",
+        "lease_expires_at": "2026-12-14T14:36:35.696800+00:00",
+        "run_id": "49220069283"
       }
     },
     "12734": {
@@ -144059,7 +144065,7 @@
       "last_plan": {
         "source_id": "27023916",
         "display_name": "Candidate (Kandidát) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:08:25.893383+00:00"
+        "planned_at": "2026-12-14T08:36:36.321561+00:00"
       },
       "previous_target_id": "30986878",
       "prepared": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:36:31.600404+00:00"
+  "updated_at": "2026-12-14T08:36:38.431363+00:00"
 }
