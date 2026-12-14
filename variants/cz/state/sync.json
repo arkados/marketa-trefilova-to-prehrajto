@@ -157646,7 +157646,7 @@
       "last_plan": {
         "source_id": "34786206",
         "display_name": "Mark of Cain 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:49:24.443226+00:00"
+        "planned_at": "2026-12-14T08:07:51.803244+00:00"
       },
       "previous_target_id": "30988632",
       "prepared": {
@@ -203537,6 +203537,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-21T01:06:07.415651+00:00",
         "relay_source_id": "30860656"
+      },
+      "claim": {
+        "worker_id": "4be188b216c24c9caa5ad8a409f74257-shard-0",
+        "claimed_at": "2026-12-14T08:07:49.618338+00:00",
+        "lease_expires_at": "2026-12-14T14:07:49.618338+00:00",
+        "run_id": "49220069283"
       }
     },
     "31506": {
@@ -511081,16 +511087,23 @@
           "reason": "Request failed for https://sdilej.cz/26753229/bezos-web-dl-cz-2023-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:14:46.015403+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26753229",
+          "reason": "Request failed for https://sdilej.cz/26753229/bezos-web-dl-cz-2023-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:07:53.883765+00:00"
         }
       ],
       "last_plan": {
         "source_id": "26753229",
         "display_name": "Bezos 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:07:45.583674+00:00"
+        "planned_at": "2026-12-14T08:07:52.430019+00:00"
       },
       "source_repair_requested": {
         "source_id": "26753229",
-        "requested_at": "2026-12-13T03:14:46.015381+00:00"
+        "requested_at": "2026-12-14T08:07:53.883748+00:00"
       }
     },
     "8230": {
@@ -512070,5 +512083,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:07:45.583692+00:00"
+  "updated_at": "2026-12-14T08:07:53.883769+00:00"
 }
