@@ -140609,6 +140609,12 @@
         "size_bytes": 972500000,
         "prepared_at": "2026-11-10T23:41:45.195318+00:00",
         "relay_source_id": "10328836"
+      },
+      "claim": {
+        "worker_id": "47ab62f2270f41a0b5372e3ac58ccb97-shard-0",
+        "claimed_at": "2026-12-14T08:16:33.193880+00:00",
+        "lease_expires_at": "2026-12-14T14:16:33.193880+00:00",
+        "run_id": "49220069283"
       }
     },
     "29291": {
@@ -146040,7 +146046,7 @@
       "last_plan": {
         "source_id": "33873521",
         "display_name": "Nase bláznivá rodina (Naše bláznivá rodina) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:55:13.435630+00:00"
+        "planned_at": "2026-12-14T08:16:35.818052+00:00"
       },
       "previous_target_id": "30987048",
       "prepared": {
@@ -511894,16 +511900,23 @@
           "reason": "Request failed for https://sdilej.cz/34910738/rodina-co-neumi-fetovat-2025-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:18:56.867858+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34910738",
+          "reason": "Request failed for https://sdilej.cz/34910738/rodina-co-neumi-fetovat-2025-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:16:37.855360+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34910738",
         "display_name": "Rodina co neumí fetovat 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:16:29.031308+00:00"
+        "planned_at": "2026-12-14T08:16:36.389496+00:00"
       },
       "source_repair_requested": {
         "source_id": "34910738",
-        "requested_at": "2026-12-13T03:18:56.867838+00:00"
+        "requested_at": "2026-12-14T08:16:37.855342+00:00"
       }
     },
     "37392": {
@@ -512280,5 +512293,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:16:29.031324+00:00"
+  "updated_at": "2026-12-14T08:16:37.855364+00:00"
 }
