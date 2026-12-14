@@ -10093,13 +10093,6 @@
           "source_id": "34836329",
           "reason": "Source detail has no authenticated download link; source_id=34836329",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:20:57.999560+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34836329",
-          "reason": "Source detail has no authenticated download link; source_id=34836329",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:45:11.019352+00:00"
         },
         {
@@ -10108,16 +10101,23 @@
           "reason": "Request failed for https://sdilej.cz/34836329/-thor-ragnarok-4k-cz-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:29:00.218659+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34836329",
+          "reason": "Request failed for https://sdilej.cz/34836329/-thor-ragnarok-4k-cz-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:39:19.147621+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34836329",
         "display_name": "Thor: Ragnarok 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:39:10.582839+00:00"
+        "planned_at": "2026-12-14T08:39:17.595509+00:00"
       },
       "source_repair_requested": {
         "source_id": "34836329",
-        "requested_at": "2026-12-13T03:29:00.218642+00:00"
+        "requested_at": "2026-12-14T08:39:19.147598+00:00"
       }
     },
     "356": {
@@ -126910,6 +126910,12 @@
         "size_bytes": 5000000000,
         "prepared_at": "2026-11-10T15:20:21.843822+00:00",
         "relay_source_id": "31202256"
+      },
+      "claim": {
+        "worker_id": "3505855fe0a34366acf2a204921f50b0-shard-0",
+        "claimed_at": "2026-12-14T08:39:15.705124+00:00",
+        "lease_expires_at": "2026-12-14T14:39:15.705124+00:00",
+        "run_id": "49220069283"
       }
     },
     "3154": {
@@ -166517,7 +166523,7 @@
       "last_plan": {
         "source_id": "35428520",
         "display_name": "The Mysteries of Gallant Wood (Les Mystères du Bois Galant) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:10:08.525576+00:00"
+        "planned_at": "2026-12-14T08:39:17.014267+00:00"
       },
       "previous_target_id": "31034228",
       "prepared": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:39:10.582855+00:00"
+  "updated_at": "2026-12-14T08:39:19.147627+00:00"
 }
