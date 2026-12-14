@@ -13,6 +13,8 @@ from bs4 import BeautifulSoup
 import requests
 
 from marketa_sync.media.language import LanguageDetectionError
+from marketa_sync.media.fastshare import FastShareSource
+from marketa_sync.media.media_auth import input_options
 from marketa_sync.media.matching import classify_candidate, normalize_title
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.media.ranking import quality_acceptable, resolution_rank
@@ -77,7 +79,7 @@ def choose_english(candidates: list[Candidate], variant=None) -> Candidate | Non
 def probe_original(url: str) -> dict:
     payload = json.loads(run_media([
         "ffprobe", "-v", "error", "-rw_timeout", "20000000",
-        "-show_streams", "-show_format", "-of", "json", url,
+        "-show_streams", "-show_format", "-of", "json", *input_options(url), url,
     ], 90))
     if not any(s.get("codec_type") == "video" for s in payload.get("streams", [])):
         raise SdilejError("Original video stream could not be verified")
@@ -120,9 +122,14 @@ class EnglishProvider(SdilejProvider):
         tiers = {MatchTier.REJECT: 0, MatchTier.AMBIGUOUS: 1, MatchTier.SOLID: 2, MatchTier.STRONG: 3}
         return max(matches, key=lambda match: (tiers[match.tier], match.score))
 
+    def detail_page(self, candidate: Candidate, *, session=None):
+        """Sdílej detail HTML (for page tracks) and its download details."""
+        html = (self._get(candidate.url, session=session) if session is not None
+                else self._get(candidate.url)).text
+        return html, parse_detail_html(html, candidate)
+
     def verify_english(self, film: Film, candidate: Candidate) -> Candidate | None:
-        html = self._get(candidate.url).text
-        detail = parse_detail_html(html, candidate)
+        html, detail = self.detail_page(candidate)
         payload = self.probe_original(detail.download_url)
         audio = [s for s in payload["streams"] if s.get("codec_type") == "audio"]
         if not audio:
@@ -340,6 +347,11 @@ class EnglishProvider(SdilejProvider):
         resolved = self.discover_all(film, candidates)
         return {lane: selected for lane in ("en", "en_plain")
                 if (selected := choose_english(resolved, lane)) is not None}
+
+
+
+class FastShareEnglishProvider(FastShareSource, EnglishProvider):
+    """The same identity, audio and subtitle checks over FastShare files."""
 
 
 @dataclass

@@ -9,6 +9,10 @@ from pathlib import Path
 
 
 SOURCE_LOGIN_COOLDOWN = "state/source-login-cooldown"
+FASTSHARE_LOGIN_COOLDOWN = "state/fastshare-login-cooldown"
+# Each source host keeps its own login deadline: a blocked host never delays
+# logins to the other one.
+LOGIN_COOLDOWNS = frozenset({SOURCE_LOGIN_COOLDOWN, FASTSHARE_LOGIN_COOLDOWN})
 
 
 class GitStateError(RuntimeError):
@@ -222,18 +226,19 @@ class GitStatePersister:
             if not conflicts or not set(conflicts).issubset(checkpoint_paths):
                 break
             # During a rebase, "theirs" is the checkpoint commit being replayed.
-            if conflicts == [SOURCE_LOGIN_COOLDOWN]:
+            cooldown = len(conflicts) == 1 and conflicts[0] in LOGIN_COOLDOWNS
+            if cooldown:
                 # Concurrent source workflows may receive different Retry-After
                 # values. Never shorten the deadline already published to main.
-                deadline = max(int(self._run("show", f":{stage}:{SOURCE_LOGIN_COOLDOWN}").stdout)
+                deadline = max(int(self._run("show", f":{stage}:{conflicts[0]}").stdout)
                                for stage in (2, 3))
-                (self.repo_root / SOURCE_LOGIN_COOLDOWN).write_text(f"{deadline}\n")
+                (self.repo_root / conflicts[0]).write_text(f"{deadline}\n")
                 restored = True
             else:
                 restored = self._run("checkout", "--theirs", "--", *conflicts, check=False).returncode == 0
             if restored:
                 self._run("add", "--", *conflicts)
-                if (conflicts == [SOURCE_LOGIN_COOLDOWN]
+                if (cooldown
                         and self._run("diff", "--cached", "--quiet", check=False).returncode == 0):
                     skipped = self._run("rebase", "--skip", check=False)
                     if skipped.returncode == 0:

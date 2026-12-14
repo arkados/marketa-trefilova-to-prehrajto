@@ -26,6 +26,7 @@ from .ranking import (
 )
 from .security import redact, safe_url
 from .language import LanguageDetectionError
+from .media_auth import input_options
 
 
 BASE_URL = "https://sdilej.cz"
@@ -56,8 +57,8 @@ class SdilejError(RuntimeError):
 
 
 class SourceLoginRateLimited(SdilejError):
-    def __init__(self, retry_after: float):
-        super().__init__("Sdilej login returned HTTP 429")
+    def __init__(self, retry_after: float, provider: str = "Sdilej"):
+        super().__init__(f"{provider} login returned HTTP 429")
         self.retry_after = retry_after
 
 
@@ -225,6 +226,7 @@ def probe_media(download_url: str | None) -> dict[str, Any]:
                 "stream=codec_name,width,height:format=duration",
                 "-of",
                 "json",
+                *input_options(download_url),
                 download_url,
             ],
             text=True,
@@ -340,8 +342,17 @@ class SdilejProvider:
         self.media_probe = media_probe
         self.discovery_throttle = discovery_throttle or DiscoveryThrottle()
 
+    def detail_page(
+        self, candidate: Candidate, *, session: requests.Session | None = None
+    ) -> tuple[str, Candidate]:
+        """Return the source page HTML (for page subtitle tracks) and its detail."""
+        response = (self._get(candidate.url, session=session) if session is not None
+                    else self._get(candidate.url))
+        html_text = response.text
+        return html_text, parse_detail_html(html_text, candidate)
+
     def _verify_candidate(self, film: Film, candidate: Candidate) -> Candidate | None:
-        detail = parse_detail_html(self._get(candidate.url).text, candidate)
+        _html, detail = self.detail_page(candidate)
         media = self.media_probe(detail.download_url)
         detail.video_codec = media.get("video_codec") or detail.video_codec
         detail.width = int(media.get("width") or detail.width)

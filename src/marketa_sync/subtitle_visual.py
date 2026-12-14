@@ -15,6 +15,7 @@ import time
 from functools import lru_cache
 from pathlib import Path
 
+from marketa_sync.media.media_auth import input_options
 from marketa_sync.media.subtitle_media import SubtitleUnavailable, extraction_timeout
 
 VISUAL_POLICY = "burned-in-czech-v1"
@@ -107,7 +108,7 @@ def inspect_burned_in(url: str, duration_sec: int, *, deadline=None) -> dict:
             # a positive observation must prove that subtitles are burned in.
             run_private([
                 "ffmpeg", "-nostdin", "-v", "error", "-rw_timeout", "20000000",
-                "-ss", str(position), "-i", url, "-an", "-sn", "-dn",
+                "-ss", str(position), *input_options(url), "-i", url, "-an", "-sn", "-dn",
                 "-frames:v", "1", "-vf", "crop=iw:ih*0.45:0:ih*0.55,scale=1920:-2",
                 "-threads", "1", "-update", "1", "-y", str(image),
             ], extraction_timeout(30, deadline))

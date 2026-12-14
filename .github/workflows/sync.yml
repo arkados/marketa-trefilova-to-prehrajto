@@ -55,6 +55,8 @@ jobs:
       BATCH_LIMIT: ${{ inputs.limit }}
       PREPARE_MINUTES: ${{ inputs.prepare_minutes || 210 }}
       UPLOAD_WORKERS: ${{ inputs.workers || '3' }}
+      # sdilej (default) or fastshare: the host that supplies new sources.
+      SOURCE_PROVIDER: ${{ vars.SOURCE_PROVIDER || 'sdilej' }}
       HF_HOME: /tmp/huggingface
       WHISPER_CPU_THREADS: "2"
       WHISPER_NUM_WORKERS: "1"
@@ -79,9 +81,13 @@ jobs:
         if: env.MODE != 'plan'
         uses: ./.github/actions/source-session
         with:
+          provider: ${{ env.SOURCE_PROVIDER }}
           cache-key: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
           email: ${{ secrets.SDILEJ_EMAIL }}
           password: ${{ secrets.SDILEJ_PASSWORD }}
+          fastshare-cache-key: ${{ secrets.FASTSHARE_SESSION_CACHE_KEY }}
+          fastshare-email: ${{ secrets.FASTSHARE_EMAIL }}
+          fastshare-password: ${{ secrets.FASTSHARE_PASSWORD }}
       - uses: actions/cache@v4
         if: steps.source-session.outputs.available == 'true'
         with:
@@ -121,6 +127,10 @@ jobs:
           SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          FASTSHARE_SESSION_CACHE_KEY: ${{ secrets.FASTSHARE_SESSION_CACHE_KEY }}
+          FASTSHARE_SESSION_CACHE_DIR: ${{ runner.temp }}/fastshare-sessions
+          FASTSHARE_EMAIL: ${{ secrets.FASTSHARE_EMAIL }}
+          FASTSHARE_PASSWORD: ${{ secrets.FASTSHARE_PASSWORD }}
         run: marketa-sync prepare --limit "$BATCH_LIMIT" --runtime-minutes "$PREPARE_MINUTES" --persist-git-state
       - name: Transfer variants with parallel workers
         if: env.MODE == 'upload' && steps.source-session.outputs.available == 'true'
@@ -129,6 +139,10 @@ jobs:
           SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          FASTSHARE_SESSION_CACHE_KEY: ${{ secrets.FASTSHARE_SESSION_CACHE_KEY }}
+          FASTSHARE_SESSION_CACHE_DIR: ${{ runner.temp }}/fastshare-sessions
+          FASTSHARE_EMAIL: ${{ secrets.FASTSHARE_EMAIL }}
+          FASTSHARE_PASSWORD: ${{ secrets.FASTSHARE_PASSWORD }}
           PREHRAJTO_EMAIL: ${{ secrets.PREHRAJTO_EMAIL }}
           PREHRAJTO_PASSWORD: ${{ secrets.PREHRAJTO_PASSWORD }}
         run: marketa-sync upload --limit "$BATCH_LIMIT" --workers "$UPLOAD_WORKERS" --runtime-minutes 240 --persist-git-state
@@ -142,6 +156,10 @@ jobs:
           SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          FASTSHARE_SESSION_CACHE_KEY: ${{ secrets.FASTSHARE_SESSION_CACHE_KEY }}
+          FASTSHARE_SESSION_CACHE_DIR: ${{ runner.temp }}/fastshare-sessions
+          FASTSHARE_EMAIL: ${{ secrets.FASTSHARE_EMAIL }}
+          FASTSHARE_PASSWORD: ${{ secrets.FASTSHARE_PASSWORD }}
           PREHRAJTO_EMAIL: ${{ secrets.PREHRAJTO_EMAIL }}
           PREHRAJTO_PASSWORD: ${{ secrets.PREHRAJTO_PASSWORD }}
         run: marketa-sync continuous --limit "$BATCH_LIMIT" --workers "$UPLOAD_WORKERS" --runtime-minutes 240 --persist-git-state
@@ -152,6 +170,10 @@ jobs:
           SDILEJ_SESSION_CACHE_DIR: ${{ runner.temp }}/sdilej-sessions
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          FASTSHARE_SESSION_CACHE_KEY: ${{ secrets.FASTSHARE_SESSION_CACHE_KEY }}
+          FASTSHARE_SESSION_CACHE_DIR: ${{ runner.temp }}/fastshare-sessions
+          FASTSHARE_EMAIL: ${{ secrets.FASTSHARE_EMAIL }}
+          FASTSHARE_PASSWORD: ${{ secrets.FASTSHARE_PASSWORD }}
           PREHRAJTO_EMAIL: ${{ secrets.PREHRAJTO_EMAIL }}
           PREHRAJTO_PASSWORD: ${{ secrets.PREHRAJTO_PASSWORD }}
         run: marketa-sync subtitles --limit 20 --runtime-minutes 35 --persist-git-state

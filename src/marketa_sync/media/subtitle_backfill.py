@@ -19,6 +19,7 @@ import requests
 from .git_state import GitStatePersister
 from .http_recovery import log_failure
 from .prehrajto import login as target_login
+from . import fastshare
 from .sdilej import login as source_login, SdilejError
 from .subtitle_media import extract_original, SubtitleUnavailable
 from .subtitle_target import SubtitleTarget, TargetUnavailable, trusted_detail, LISTING
@@ -95,7 +96,10 @@ def source_map(root: Path) -> dict[str, dict]:
         url = source.get("source_url", "")
         source_id = str(source.get("source_id", ""))
         parsed = urlsplit(url)
-        if parsed.scheme != "https" or parsed.hostname != "sdilej.cz" or parsed.query or not parsed.path.startswith(f"/{source_id}/") or not source_id.isdigit():
+        if fastshare.is_source_id(source_id):
+            if not fastshare.stable_detail_url(url, source_id):
+                continue
+        elif parsed.scheme != "https" or parsed.hostname != "sdilej.cz" or parsed.query or not parsed.path.startswith(f"/{source_id}/") or not source_id.isdigit():
             continue
         mapped[target_id] = {"cr_film_id": int(film_id), "source_id": source_id,
                              "source_url": url, "source_filename": source.get("source_filename", ""),

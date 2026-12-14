@@ -11,12 +11,20 @@ import os
 import time
 
 from .catalog import EnglishTitles
-from .discovery import EnglishProvider, search_for_lanes, verify_for_lanes, display_name
+from . import source_provider
+from .discovery import EnglishProvider, FastShareEnglishProvider, search_for_lanes, verify_for_lanes, display_name
 from .history import VARIANTS, owns_target, source_owners
 from .media.language import WhisperLanguageDetector
 from .media.models import Candidate
 from .media.sdilej import DiscoveryThrottle
 from .media.subtitle_backfill import atomic_write
+
+
+def english_provider_type(provider=None):
+    """The discovery class of the active source host."""
+    if (provider or source_provider.active()) == source_provider.FASTSHARE:
+        return FastShareEnglishProvider
+    return EnglishProvider
 
 
 def providers_for(root, films, session, *, repair=False):
@@ -25,12 +33,13 @@ def providers_for(root, films, session, *, repair=False):
     titles = EnglishTitles(root)
     names = {film.cr_film_id: titles.name_title(film.to_dict()) for film in films}
     throttle = DiscoveryThrottle()
+    provider_type = english_provider_type()
     providers = {
-        "cz": EnglishProvider(session, detector, english_titles=names, czech_audio=True, discovery_throttle=throttle,
-                              cache_path=root / "state/czech-candidate-scans.json"),
-        "original": EnglishProvider(session, detector, english_titles=names, discovery_throttle=throttle,
-                                    cache_path=root / "variants/en/state/candidate-scans.json",
-                                    visual_report_path=root / "variants/en/state/visual-subtitles.json")}
+        "cz": provider_type(session, detector, english_titles=names, czech_audio=True, discovery_throttle=throttle,
+                            cache_path=root / "state/czech-candidate-scans.json"),
+        "original": provider_type(session, detector, english_titles=names, discovery_throttle=throttle,
+                                  cache_path=root / "variants/en/state/candidate-scans.json",
+                                  visual_report_path=root / "variants/en/state/visual-subtitles.json")}
     if repair:
         for provider in providers.values():
             provider.cache = {}
@@ -60,11 +69,20 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
     last_checkpoint = clock()
     pending = 0
 
+    active_provider = source_provider.active()
+
+    def queued(lane, film):
+        # A source of the inactive host cannot be uploaded now. It does not
+        # keep a lane from being searched on the active host. Targets and
+        # every known source ID still block duplicates below.
+        candidate = pipelines[lane].selected_sources.candidate(film.cr_film_id)
+        return candidate is not None and source_provider.owns(candidate.source_id, active_provider)
+
     def priority(film):
         key = str(film.cr_film_id)
         # Fill empty catalog entries before spending the search budget on
         # additional versions of films that already have a source or target.
-        covered = any(owns_target(histories[v].get(key, {})) or pipelines[v].selected_sources.candidate(film.cr_film_id)
+        covered = any(owns_target(histories[v].get(key, {})) or queued(v, film)
                       for v in VARIANTS)
         return covered, progress.get(key, {}).get("checked_at", ""), film.priority_rank or 10**9
 
@@ -92,9 +110,9 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
             next_refresh = clock() + 120
 
     def wanted_lanes(film):
-        return [v for v, pipeline in pipelines.items()
+        return [v for v in pipelines
                 if not owns_target(histories[v].get(str(film.cr_film_id), {}))
-                and not pipeline.selected_sources.candidate(film.cr_film_id)]
+                and not queued(v, film)]
 
     def record_result(film, selected, statuses):
         nonlocal pending

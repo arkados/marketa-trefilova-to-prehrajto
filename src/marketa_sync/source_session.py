@@ -1,4 +1,4 @@
-"""Authenticated encryption for Sdilej sessions saved outside the checkout."""
+"""Authenticated encryption for source sessions saved outside the checkout."""
 import base64
 import hashlib
 import hmac
@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 from cryptography.fernet import Fernet, InvalidToken
 import requests
 
+from .media import fastshare
 from .media.http_recovery import retry_after_seconds
 from .media.sdilej import BASE_URL, LOGIN_PAGE, USER_AGENT, SdilejError, SourceLoginRateLimited
 
@@ -83,6 +84,67 @@ class SourceSessionCache:
                     or not any(cookie.name == 'SDILEJ' and self.allowed(cookie) for cookie in session.cookies)):
                 raise SdilejError('Cached source session verification is inconclusive')
             session.source_settings_html = profile.text
+            session.source_session_restored = accepted = True
+            return session
+        finally:
+            if not accepted:
+                session.close()
+
+
+class FastShareSessionCache:
+    """Keep one FastShare login token encrypted between hosted runs.
+
+    FastShare authorizes downloads with a single FASTSHARE cookie. Reusing it
+    avoids a fresh login for every run; a token that no longer opens the
+    account page is deleted and replaced by one new login.
+    """
+
+    def __init__(self, directory, key, email, password):
+        self.directory = Path(directory)
+        master = base64.b64decode(key, altchars=b'-_', validate=True)
+        if len(master) != 32:
+            raise ValueError('Invalid source session cache key')
+        credentials = json.dumps([email, password]).encode()
+        digest = hmac.digest(master, b'fastshare-session-encryption/v1\0' + credentials, hashlib.sha256)
+        name = hmac.digest(master, b'fastshare-session-name/v1\0' + credentials, hashlib.sha256).hex()
+        self.cipher = Fernet(base64.urlsafe_b64encode(digest))
+        self.path = self.directory / f'{name}.fernet'
+
+    def load(self):
+        try:
+            if self.path.is_symlink() or self.path.stat().st_size > 4 * 1024:
+                return None
+            token = json.loads(self.cipher.decrypt(self.path.read_bytes()))['token']
+        except (FileNotFoundError, InvalidToken, TypeError, ValueError, KeyError):
+            return None
+        return token if isinstance(token, str) and fastshare.TOKEN_RE.fullmatch(token) else None
+
+    def save(self, session):
+        token = fastshare.session_token(session)
+        if not token:
+            return
+        encrypted = self.cipher.encrypt(json.dumps({'token': token}).encode())
+        self.directory.mkdir(mode=0o700, parents=True, exist_ok=True)
+        with NamedTemporaryFile(dir=self.directory, delete=False) as output:
+            pending = Path(output.name)
+            try:
+                output.write(encrypted)
+                output.close()
+                pending.replace(self.path)
+            finally:
+                pending.unlink(missing_ok=True)
+
+    def restore(self):
+        token = self.load()
+        if token is None:
+            return None
+        session = requests.Session()
+        accepted = False
+        try:
+            fastshare.activate(session, token)
+            if not fastshare.verify_account(session):
+                self.path.unlink(missing_ok=True)
+                return None
             session.source_session_restored = accepted = True
             return session
         finally:

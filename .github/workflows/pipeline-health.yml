@@ -40,6 +40,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           UPLOAD_WORKFLOW: continuous.yml
+          SOURCE_PROVIDER: ${{ vars.SOURCE_PROVIDER || 'sdilej' }}
         shell: bash
         run: |
           set -euo pipefail
@@ -50,10 +51,16 @@ jobs:
             echo "Upload is already active or queued; no additional run needed"
             exit 0
           fi
-          resume_at=$(gh api "repos/$GITHUB_REPOSITORY/contents/state/source-login-cooldown" \
+          # Only the active host's login cooldown can hold the uploader back.
+          case "${SOURCE_PROVIDER:-sdilej}" in
+            fastshare) cooldown=state/fastshare-login-cooldown ;;
+            sdilej) cooldown=state/source-login-cooldown ;;
+            *) echo "Unsupported SOURCE_PROVIDER"; exit 1 ;;
+          esac
+          resume_at=$(gh api "repos/$GITHUB_REPOSITORY/contents/$cooldown" \
             -H 'Accept: application/vnd.github.raw+json')
           if (( resume_at > $(date +%s) )); then
-            echo "Sdilej login is cooling down until epoch $resume_at"
+            echo "${SOURCE_PROVIDER:-sdilej} login is cooling down until epoch $resume_at"
             exit 0
           fi
           echo "No active upload run; resuming the continuous uploader"
