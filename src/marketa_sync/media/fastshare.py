@@ -91,11 +91,39 @@ def stable_detail_url(url: str, source: object) -> bool:
             and len(parts) == 3 and parts[1] == file_id(source) and bool(parts[2]))
 
 
+# Zero-width characters some uploads carry after every accented letter.
+INVISIBLE = re.compile("[\u00ad\u200b-\u200f\u2060\ufeff]")
+
+
+def _ascii_words(text: str) -> str:
+    return " ".join(re.sub(r"[^A-Za-z0-9]+", " ", text).split())
+
+
 def search_term(query: str) -> str:
     """The API matches plain ASCII words; it does not fold diacritics itself."""
-    normalized = unicodedata.normalize("NFKD", query or "")
-    plain = "".join(c for c in normalized if not unicodedata.combining(c))
-    return " ".join(re.sub(r"[^A-Za-z0-9]+", " ", plain).split())
+    normalized = unicodedata.normalize("NFKD", INVISIBLE.sub("", query or ""))
+    return _ascii_words("".join(c for c in normalized if not unicodedata.combining(c)))
+
+
+def split_search_term(query: str) -> str:
+    """The query for uploads indexed with a word break after each accent.
+
+    Some file names carry a zero-width space after every accented letter
+    ("Tatí\u200bnka Do Polepš\u200bovny"), and the index splits the word
+    there: "Jak dostat tatinka do polepsovny" lists no file, while
+    "Jak dostat tati nka do poleps ovny" finds the upload.
+    """
+    normalized = unicodedata.normalize("NFKD", INVISIBLE.sub("", query or ""))
+    return _ascii_words("".join(" " if unicodedata.combining(c) else c for c in normalized))
+
+
+def search_terms(query: str) -> list[str]:
+    """Every distinct query form of one title, the plain form first."""
+    terms: list[str] = []
+    for term in (search_term(query), split_search_term(query)):
+        if term and term.casefold() not in {item.casefold() for item in terms}:
+            terms.append(term)
+    return terms
 
 
 def search_url(term: str, page: int) -> str:
@@ -192,10 +220,19 @@ def parse_detail_page(html_text: str, candidate: Candidate) -> Candidate:
     )
 
 
-def lookup_term(candidate: Candidate) -> str:
+def _lookup_name(candidate: Candidate) -> str:
     name = candidate.filename or candidate.title or ""
     stem, _, extension = name.rpartition(".")
-    return search_term(stem if stem and extension.lower() in VIDEO_EXTENSIONS else name)
+    return stem if stem and extension.lower() in VIDEO_EXTENSIONS else name
+
+
+def lookup_term(candidate: Candidate) -> str:
+    return search_term(_lookup_name(candidate))
+
+
+def lookup_terms(candidate: Candidate) -> list[str]:
+    """Query forms that find one file again by its own name."""
+    return search_terms(_lookup_name(candidate))
 
 
 def resolve_download(get, candidate: Candidate) -> Candidate:
@@ -208,25 +245,25 @@ def resolve_download(get, candidate: Candidate) -> Candidate:
     """
     if not stable_detail_url(candidate.url, candidate.source_id):
         raise FastShareError("Unexpected FastShare detail address")
-    term = lookup_term(candidate)
-    for page in range(1, LOOKUP_PAGES + 1 if term else 1):
-        try:
-            rows, total = parse_search_json(get(search_url(term, page)).json(), term)
-        except ValueError:
-            raise FastShareError("Unrecognized FastShare search response") from None
-        found = next((row for row in rows if row.source_id == candidate.source_id and row.download_url), None)
-        if found:
-            return replace(
-                candidate,
-                title=found.filename,
-                filename=found.filename,
-                mime_type=found.mime_type,
-                video_codec=found.video_codec or candidate.video_codec,
-                download_url=found.download_url,
-                sample_url=found.download_url,
-            )
-        if page * PAGE_SIZE >= total:
-            break
+    for term in lookup_terms(candidate):
+        for page in range(1, LOOKUP_PAGES + 1):
+            try:
+                rows, total = parse_search_json(get(search_url(term, page)).json(), term)
+            except ValueError:
+                raise FastShareError("Unrecognized FastShare search response") from None
+            found = next((row for row in rows if row.source_id == candidate.source_id and row.download_url), None)
+            if found:
+                return replace(
+                    candidate,
+                    title=found.filename,
+                    filename=found.filename,
+                    mime_type=found.mime_type,
+                    video_codec=found.video_codec or candidate.video_codec,
+                    download_url=found.download_url,
+                    sample_url=found.download_url,
+                )
+            if page * PAGE_SIZE >= total:
+                break
     response = get(candidate.url)
     final = urllib.parse.urlsplit(str(getattr(response, "url", "") or candidate.url))
     if final.hostname != DETAIL_HOST or final.path.split("/")[1:2] != [file_id(candidate.source_id)]:
@@ -335,30 +372,33 @@ class FastShareSource:
         return self.search_by_quality(query)
 
     def search_by_quality(self, query: str) -> list[Candidate]:
-        term = search_term(query)
-        if not term:
+        terms = search_terms(query)
+        if not terms:
             raise FastShareError("No searchable FastShare term")
         candidates: dict[str, Candidate] = {}
-        page = 1
-        while True:
-            if page > MAX_PAGES or (
-                page > 1 and time.monotonic() >= getattr(self, "discovery_deadline", float("inf"))
-            ):
-                raise FastShareError("Source search pagination incomplete")
-            response = self._get(search_url(term, page))
-            try:
-                rows, total = parse_search_json(response.json(), query)
-            except (ValueError, FastShareError):
-                # A challenge page or a changed API is not proof of no sources.
-                self.discovery_throttle.search_failed()
-                raise FastShareError("Unrecognized FastShare search response") from None
-            for candidate in rows:
-                candidates.setdefault(candidate.source_id, candidate)
-            # The API hides some files of a page, so a short page is not the
-            # end. Only the reported total decides whether pages remain.
-            if page * PAGE_SIZE >= total:
-                break
-            page += 1
+        # A title with accents is also sent split at each accent: uploads
+        # whose names carry invisible breaks are indexed only in that form.
+        for index, term in enumerate(terms):
+            page = 1
+            while True:
+                if page > MAX_PAGES or ((page > 1 or index > 0) and time.monotonic() >= getattr(
+                    self, "discovery_deadline", float("inf")
+                )):
+                    raise FastShareError("Source search pagination incomplete")
+                response = self._get(search_url(term, page))
+                try:
+                    rows, total = parse_search_json(response.json(), query)
+                except (ValueError, FastShareError):
+                    # A challenge page or a changed API is not proof of no sources.
+                    self.discovery_throttle.search_failed()
+                    raise FastShareError("Unrecognized FastShare search response") from None
+                for candidate in rows:
+                    candidates.setdefault(candidate.source_id, candidate)
+                # The API hides some files of a page, so a short page is not the
+                # end. Only the reported total decides whether pages remain.
+                if page * PAGE_SIZE >= total:
+                    break
+                page += 1
         self.discovery_throttle.search_succeeded()
         return list(candidates.values())
 

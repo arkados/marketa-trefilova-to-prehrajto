@@ -18,7 +18,8 @@ from marketa_sync.history import VARIANTS
 from marketa_sync.media import fastshare, media_auth
 from marketa_sync.media.git_state import FASTSHARE_LOGIN_COOLDOWN, SOURCE_LOGIN_COOLDOWN
 from marketa_sync.media.language import WhisperLanguageDetector
-from marketa_sync.media.models import Candidate
+from marketa_sync.media.matching import classify_candidate, normalize_title
+from marketa_sync.media.models import Candidate, Film, MatchTier
 from marketa_sync.media.prehrajto import PrehrajtoError, relay_upload
 from marketa_sync.media.sdilej import (
     PremiumRequiredError, SdilejError, SourceLoginRateLimited, SourceUnavailable,
@@ -161,11 +162,12 @@ def test_search_reads_one_based_pages_until_the_reported_total(monkeypatch):
     # The API hides some files of a page: a short first page is not the end.
     first = Reply(payload=search_payload([api_file(n, f"The.Film.{n}.mkv") for n in range(1, 138)], 211))
     second = Reply(payload=search_payload([api_file(n, f"The.Film.{n}.mkv") for n in range(130, 141)], 211))
-    provider, calls = provider_with(monkeypatch, [first, second])
+    provider, calls = provider_with(monkeypatch, [first, second, Reply(payload=search_payload([], 0))])
     found = provider.search_by_quality("Počátek 2010")
     pages = [parse_qs(urlsplit(url).query) for url in calls]
-    assert [p["page"] for p in pages] == [["1"], ["2"]]
-    assert all(p["term"] == ["Pocatek 2010"] and p["pagination"] == ["200"] for p in pages)
+    assert [(p["term"], p["page"]) for p in pages] == [
+        (["Pocatek 2010"], ["1"]), (["Pocatek 2010"], ["2"]), (["Poc a tek 2010"], ["1"])]
+    assert all(p["pagination"] == ["200"] for p in pages)
     assert len(found) == 140 and len({c.source_id for c in found}) == 140
 
 
@@ -173,6 +175,79 @@ def test_search_failure_defers_instead_of_reporting_no_sources(monkeypatch):
     provider, _ = provider_with(monkeypatch, [Reply(text="<html>challenge</html>")])
     with pytest.raises(fastshare.FastShareError):
         provider.search_by_quality("The Film")
+
+
+# Live upload fastshare:35773650: a zero-width space follows each accented
+# letter, so the index holds "tati nka" and "poleps ovny", never "tatinka".
+SPLIT_NAME = "Jak Dostat Tatí\u200bnka Do Polepš\u200bovny_1978\u200b_.mp4"
+SPLIT_FILM = Film(996, "jak-dostat-tatinka-do-polepsovny", "Jak dostat tatínka do polepšovny",
+                  "Jak dostat tatínka do polepšovny", 1978, 120, "cs")
+
+
+def routed(monkeypatch, provider, rows_by_term):
+    """The live index: rows only for the exact terms it answers."""
+    terms = []
+
+    def get(url, **_):
+        query = parse_qs(urlsplit(url).query)
+        if "term" not in query:
+            raise AssertionError(f"unexpected page fetch {url}")
+        terms.append(query["term"][0])
+        rows = rows_by_term.get(query["term"][0], [])
+        # The plain form reports hidden matches but lists no file, as live.
+        return Reply(payload=search_payload(rows, len(rows) or 3))
+    monkeypatch.setattr(provider, "_get", get)
+    return terms
+
+
+def test_titles_with_accents_are_also_searched_split_at_each_accent():
+    assert fastshare.search_terms("Jak dostat tatínka do polepšovny 1978") == [
+        "Jak dostat tatinka do polepsovny 1978", "Jak dostat tati nka do poleps ovny 1978"]
+    assert fastshare.search_terms("The Film 2000") == ["The Film 2000"]
+    assert fastshare.search_term("Tatí\u200bnka") == "Tatinka"
+    assert fastshare.split_search_term("Tatí\u200bnka") == "Tati nka"
+    assert fastshare.search_terms("  !!  ") == []
+
+
+def test_search_finds_an_upload_indexed_only_with_split_words(monkeypatch):
+    # Regression: the film was not_found although FastShare had it.
+    provider, _ = provider_with(monkeypatch, [])
+    terms = routed(monkeypatch, provider, {
+        "Jak dostat tati nka do poleps ovny 1978": [api_file(35773650, SPLIT_NAME)]})
+    found = provider.search_by_quality("Jak dostat tatínka do polepšovny 1978")
+    assert [c.source_id for c in found] == ["fastshare:35773650"]
+    assert terms == ["Jak dostat tatinka do polepsovny 1978", "Jak dostat tati nka do poleps ovny 1978"]
+
+
+def test_split_word_upload_matches_the_film_after_invisible_breaks_are_dropped():
+    assert normalize_title(SPLIT_NAME) == "jak dostat tatinka do polepsovny"
+    match = classify_candidate(SPLIT_FILM, SPLIT_NAME, duration_sec=7200)
+    assert match.tier in (MatchTier.STRONG, MatchTier.SOLID) and match.evidence["title_contains_alias"]
+    # A visible break inside a word still matches the whole title.
+    spaced = classify_candidate(SPLIT_FILM, "Jak Dostat Tati nka Do Poleps ovny (1978).mkv", duration_sec=7200)
+    assert spaced.tier in (MatchTier.STRONG, MatchTier.SOLID) and spaced.evidence["title_contains_alias"]
+    # Joining words never accepts another film of a different year.
+    assert classify_candidate(SPLIT_FILM, SPLIT_NAME.replace("1978", "2011"), duration_sec=7200).reason == "wrong_year"
+
+
+def test_discovery_finds_the_split_word_upload_for_the_film(monkeypatch):
+    provider = FastShareEnglishProvider(None, None, english_titles={996: "Jak dostat tatínka do polepšovny"})
+    terms = routed(monkeypatch, provider, {
+        "Jak dostat tati nka do poleps ovny 1978": [api_file(35773650, SPLIT_NAME)]})
+    found = provider.search_candidates(SPLIT_FILM, time.monotonic() + 60)
+    assert [c.source_id for c in found] == ["fastshare:35773650"]
+    assert "Jak dostat tati nka do poleps ovny 1978" in terms
+
+
+def test_transfer_lookup_finds_a_split_word_upload_again(monkeypatch):
+    provider, _ = provider_with(monkeypatch, [])
+    row = api_file(35773650, SPLIT_NAME)
+    terms = routed(monkeypatch, provider, {"Jak Dostat Tati nka Do Poleps ovny 1978": [row]})
+    candidate = fs_candidate("35773650", url="https://fastshare.cloud/35773650/jak-dostat-tati-nka-do-poleps-ovny-1978-.mp4",
+                             title=SPLIT_NAME, filename=SPLIT_NAME)
+    detail = provider.refresh_approved(candidate)
+    assert detail.download_url == "https://data7.fastshare.cloud/download.php?id=35773650"
+    assert terms == ["Jak Dostat Tatinka Do Polepsovny 1978", "Jak Dostat Tati nka Do Poleps ovny 1978"]
 
 
 # --- detail and download --------------------------------------------------
