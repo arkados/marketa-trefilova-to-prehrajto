@@ -136420,6 +136420,12 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-10T19:26:20.062444+00:00",
         "relay_source_id": "28510712"
+      },
+      "claim": {
+        "worker_id": "8a9819462aed42eea9f60e158f43dba7-shard-0",
+        "claimed_at": "2026-12-14T08:22:02.248591+00:00",
+        "lease_expires_at": "2026-12-14T14:22:02.248591+00:00",
+        "run_id": "49220069283"
       }
     },
     "12443": {
@@ -141979,7 +141985,7 @@
       "last_plan": {
         "source_id": "34847608",
         "display_name": "Dead Over Heels: An Aurora Teagarden Mystery 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:58:44.998647+00:00"
+        "planned_at": "2026-12-14T08:22:02.870938+00:00"
       },
       "previous_target_id": "30986566",
       "prepared": {
@@ -406931,13 +406937,6 @@
           "source_id": "34966590",
           "reason": "Source detail has no authenticated download link; source_id=34966590",
           "permanent": false,
-          "attempted_at": "2026-12-09T19:16:05.583057+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34966590",
-          "reason": "Source detail has no authenticated download link; source_id=34966590",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:29:30.771588+00:00"
         },
         {
@@ -406946,16 +406945,23 @@
           "reason": "Request failed for https://sdilej.cz/34966590/po-sexu-2007-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:21:10.697125+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34966590",
+          "reason": "Request failed for https://sdilej.cz/34966590/po-sexu-2007-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:22:04.972247+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34966590",
         "display_name": "After Sex 720p CZ Dabing",
-        "planned_at": "2026-12-14T08:21:57.957203+00:00"
+        "planned_at": "2026-12-14T08:22:03.431075+00:00"
       },
       "source_repair_requested": {
         "source_id": "34966590",
-        "requested_at": "2026-12-13T03:21:10.697107+00:00"
+        "requested_at": "2026-12-14T08:22:04.972229+00:00"
       }
     },
     "15774": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:21:57.957220+00:00"
+  "updated_at": "2026-12-14T08:22:04.972252+00:00"
 }
