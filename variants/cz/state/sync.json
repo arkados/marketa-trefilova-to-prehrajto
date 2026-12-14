@@ -124678,7 +124678,7 @@
       "last_plan": {
         "source_id": "28004879",
         "display_name": "Paklíč SD CZ Dabing",
-        "planned_at": "2026-12-12T14:07:06.032868+00:00"
+        "planned_at": "2026-12-14T08:34:24.482545+00:00"
       },
       "previous_target_id": "30983794",
       "prepared": {
@@ -124726,6 +124726,12 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-10T14:49:23.310628+00:00",
         "relay_source_id": "26697838"
+      },
+      "claim": {
+        "worker_id": "0d1f91ca74f043e3ad85f2b8ce06a007-shard-0",
+        "claimed_at": "2026-12-14T08:34:23.777477+00:00",
+        "lease_expires_at": "2026-12-14T14:34:23.777477+00:00",
+        "run_id": "49220069283"
       }
     },
     "33771": {
@@ -446693,13 +446699,6 @@
           "source_id": "33849152",
           "reason": "Source detail has no authenticated download link; source_id=33849152",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:14:13.035272+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33849152",
-          "reason": "Source detail has no authenticated download link; source_id=33849152",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:41:09.553114+00:00"
         },
         {
@@ -446708,16 +446707,23 @@
           "reason": "Request failed for https://sdilej.cz/33849152/sefe-jsem-v-tom-2009-komedie-romanticky-czdab..mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:26:55.768709+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33849152",
+          "reason": "Request failed for https://sdilej.cz/33849152/sefe-jsem-v-tom-2009-komedie-romanticky-czdab..mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:34:26.619642+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33849152",
         "display_name": "Labor Pains 720p CZ Dabing",
-        "planned_at": "2026-12-14T08:34:19.617412+00:00"
+        "planned_at": "2026-12-14T08:34:25.135106+00:00"
       },
       "source_repair_requested": {
         "source_id": "33849152",
-        "requested_at": "2026-12-13T03:26:55.768695+00:00"
+        "requested_at": "2026-12-14T08:34:26.619624+00:00"
       }
     },
     "27977": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:34:19.617428+00:00"
+  "updated_at": "2026-12-14T08:34:26.619647+00:00"
 }
