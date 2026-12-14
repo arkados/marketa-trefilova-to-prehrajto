@@ -100049,13 +100049,6 @@
           "source_id": "30162743",
           "reason": "Source detail has no authenticated download link; source_id=30162743",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:21:35.582961+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30162743",
-          "reason": "Source detail has no authenticated download link; source_id=30162743",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:00:04.887022+00:00"
         },
         {
@@ -100064,6 +100057,13 @@
           "reason": "Request failed for https://sdilej.cz/30162743/snehova-sestricka-cz-dabing-2024-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:37:09.038261+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30162743",
+          "reason": "Request failed for https://sdilej.cz/30162743/snehova-sestricka-cz-dabing-2024-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:57:02.256815+00:00"
         }
       ],
       "last_plan": {
@@ -100073,7 +100073,7 @@
       },
       "source_repair_requested": {
         "source_id": "30162743",
-        "requested_at": "2026-12-13T03:37:09.038239+00:00"
+        "requested_at": "2026-12-14T08:57:02.256791+00:00"
       }
     },
     "21073": {
@@ -159281,13 +159281,6 @@
           "source_id": "35428706",
           "target_video_id": "30990467",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:47:50.950488+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "35428706",
-          "target_video_id": "30990467",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:49:39.677871+00:00"
         },
         {
@@ -159296,6 +159289,13 @@
           "target_video_id": "30990467",
           "permanent": false,
           "attempted_at": "2026-12-12T14:25:22.162816+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "35428706",
+          "target_video_id": "30990467",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:57:00.406803+00:00"
         }
       ],
       "last_plan": {
@@ -159309,12 +159309,6 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-11T13:33:55.032444+00:00",
         "relay_source_id": "35428706"
-      },
-      "claim": {
-        "worker_id": "af5fcafd3a024118b93b84672ff2ea8c-shard-0",
-        "claimed_at": "2026-12-14T08:56:50.130660+00:00",
-        "lease_expires_at": "2026-12-14T14:56:50.130660+00:00",
-        "run_id": "49220069283"
       }
     },
     "23397": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:56:56.632471+00:00"
+  "updated_at": "2026-12-14T08:57:02.256823+00:00"
 }
