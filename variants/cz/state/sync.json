@@ -121885,6 +121885,12 @@
         "size_bytes": 3700000000,
         "prepared_at": "2026-11-10T14:17:10.638463+00:00",
         "relay_source_id": "32363158"
+      },
+      "claim": {
+        "worker_id": "9312330ea8b046e39c4dd4cb4ccf28df-shard-0",
+        "claimed_at": "2026-12-14T08:26:36.555637+00:00",
+        "lease_expires_at": "2026-12-14T14:26:36.555637+00:00",
+        "run_id": "49220069283"
       }
     },
     "31265": {
@@ -124487,7 +124493,7 @@
       "last_plan": {
         "source_id": "34470295",
         "display_name": "Poslední muž (The Last Man) 720p CZ Dabing",
-        "planned_at": "2026-12-12T14:01:42.837920+00:00"
+        "planned_at": "2026-12-14T08:26:37.294537+00:00"
       },
       "previous_target_id": "30983785",
       "prepared": {
@@ -421628,13 +421634,6 @@
           "source_id": "29869455",
           "reason": "Source detail has no authenticated download link; source_id=29869455",
           "permanent": false,
-          "attempted_at": "2026-12-09T19:39:51.954067+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29869455",
-          "reason": "Source detail has no authenticated download link; source_id=29869455",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:33:51.388207+00:00"
         },
         {
@@ -421643,16 +421642,23 @@
           "reason": "Request failed for https://sdilej.cz/29869455/kluci-a-holky-boys-and-girls-2000-cz-komedie.avi (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:23:26.758861+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29869455",
+          "reason": "Request failed for https://sdilej.cz/29869455/kluci-a-holky-boys-and-girls-2000-cz-komedie.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:26:39.439272+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29869455",
         "display_name": "Boys and Girls SD CZ Dabing",
-        "planned_at": "2026-12-14T08:26:32.788444+00:00"
+        "planned_at": "2026-12-14T08:26:37.988907+00:00"
       },
       "source_repair_requested": {
         "source_id": "29869455",
-        "requested_at": "2026-12-13T03:23:26.758840+00:00"
+        "requested_at": "2026-12-14T08:26:39.439255+00:00"
       }
     },
     "17423": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:26:32.788461+00:00"
+  "updated_at": "2026-12-14T08:26:39.439277+00:00"
 }
