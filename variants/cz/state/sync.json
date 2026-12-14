@@ -14818,13 +14818,6 @@
           "source_id": "31642324",
           "reason": "Source detail has no authenticated download link; source_id=31642324",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:49:44.366357+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31642324",
-          "reason": "Source detail has no authenticated download link; source_id=31642324",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:47:43.967146+00:00"
         },
         {
@@ -14833,16 +14826,23 @@
           "reason": "Request failed for https://sdilej.cz/31642324/serenity-2005-2160p-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:31:01.752697+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31642324",
+          "reason": "Request failed for https://sdilej.cz/31642324/serenity-2005-2160p-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:42:26.493884+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31642324",
         "display_name": "Serenity (2005) 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:42:19.227818+00:00"
+        "planned_at": "2026-12-14T08:42:25.006816+00:00"
       },
       "source_repair_requested": {
         "source_id": "31642324",
-        "requested_at": "2026-12-13T03:31:01.752679+00:00"
+        "requested_at": "2026-12-14T08:42:26.493867+00:00"
       }
     },
     "515": {
@@ -130406,6 +130406,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-10T17:25:03.943578+00:00",
         "relay_source_id": "29789292"
+      },
+      "claim": {
+        "worker_id": "471b9d214c584fb989e69d0c59a12244-shard-0",
+        "claimed_at": "2026-12-14T08:42:23.799098+00:00",
+        "lease_expires_at": "2026-12-14T14:42:23.799098+00:00",
+        "run_id": "49220069283"
       }
     },
     "3072": {
@@ -140644,7 +140650,7 @@
       "last_plan": {
         "source_id": "13097673",
         "display_name": "The Merciless (BulHanDang: NaPpeun NomDeulUi SeSang) SD CZ Dabing",
-        "planned_at": "2026-12-12T14:12:04.577064+00:00"
+        "planned_at": "2026-12-14T08:42:24.438847+00:00"
       },
       "previous_target_id": "30986257",
       "prepared": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:42:19.227833+00:00"
+  "updated_at": "2026-12-14T08:42:26.493889+00:00"
 }
