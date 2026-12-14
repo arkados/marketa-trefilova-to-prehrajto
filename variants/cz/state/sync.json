@@ -199597,7 +199597,7 @@
       "last_plan": {
         "source_id": "35184481",
         "display_name": "State of Emergency (Výjimečný stav) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:19:37.125069+00:00"
+        "planned_at": "2026-12-14T09:30:24.031659+00:00"
       },
       "previous_target_id": "31203819",
       "prepared": {
@@ -199605,6 +199605,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-20T12:03:58.583785+00:00",
         "relay_source_id": "35184481"
+      },
+      "claim": {
+        "worker_id": "04e604aaec554d52b0987fbd3d8ec4f1-shard-0",
+        "claimed_at": "2026-12-14T09:30:26.877973+00:00",
+        "lease_expires_at": "2026-12-14T15:30:26.877973+00:00",
+        "run_id": "49220069283"
       }
     },
     "27250": {
@@ -262187,13 +262193,6 @@
           "source_id": "34059394",
           "reason": "Source detail has no authenticated download link; source_id=34059394",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:24:00.105430+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34059394",
-          "reason": "Source detail has no authenticated download link; source_id=34059394",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:29:46.559063+00:00"
         },
         {
@@ -262202,16 +262201,23 @@
           "reason": "Request failed for https://sdilej.cz/34059394/princ-z-persie-pisky-casu-2010-uhdr-cz-en.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:51:29.338652+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34059394",
+          "reason": "Request failed for https://sdilej.cz/34059394/princ-z-persie-pisky-casu-2010-uhdr-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:30:27.537858+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34059394",
         "display_name": "Prince of Persia: The Sands of Time 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:30:17.067925+00:00"
+        "planned_at": "2026-12-14T09:30:25.065843+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059394",
-        "requested_at": "2026-12-13T03:51:29.338628+00:00"
+        "requested_at": "2026-12-14T09:30:27.537839+00:00"
       }
     },
     "4342": {
@@ -262800,7 +262806,7 @@
       "last_plan": {
         "source_id": "31913624",
         "display_name": "Ocean's Twelve 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:51:28.889374+00:00"
+        "planned_at": "2026-12-14T09:30:25.706768+00:00"
       },
       "source_repair_requested": {
         "source_id": "31913624",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:30:19.106944+00:00"
+  "updated_at": "2026-12-14T09:30:27.537864+00:00"
 }
