@@ -66889,13 +66889,6 @@
           "source_id": "30175789",
           "reason": "Source detail has no authenticated download link; source_id=30175789",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:11:07.426817+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30175789",
-          "reason": "Source detail has no authenticated download link; source_id=30175789",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:53:42.169181+00:00"
         },
         {
@@ -66904,16 +66897,23 @@
           "reason": "Request failed for https://sdilej.cz/30175789/azur-a-asmar-2006-.czdab.720p.1h34m.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:34:31.760190+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30175789",
+          "reason": "Request failed for https://sdilej.cz/30175789/azur-a-asmar-2006-.czdab.720p.1h34m.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:50:31.829733+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30175789",
         "display_name": "Azur & Asmar: The Princes' Quest 720p CZ Dabing",
-        "planned_at": "2026-12-14T08:50:19.207651+00:00"
+        "planned_at": "2026-12-14T08:50:29.737171+00:00"
       },
       "source_repair_requested": {
         "source_id": "30175789",
-        "requested_at": "2026-12-13T03:34:31.760166+00:00"
+        "requested_at": "2026-12-14T08:50:31.829711+00:00"
       }
     },
     "10940": {
@@ -67932,7 +67932,7 @@
       "last_plan": {
         "source_id": "34025950",
         "display_name": "I, Robot 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:34:35.438749+00:00"
+        "planned_at": "2026-12-14T08:50:30.268184+00:00"
       },
       "source_repair_requested": {
         "source_id": "34025950",
@@ -128956,7 +128956,7 @@
       "last_plan": {
         "source_id": "32115488",
         "display_name": "Ballerina (2025) 4K CZ Dabing",
-        "planned_at": "2026-12-12T14:18:56.342824+00:00"
+        "planned_at": "2026-12-14T08:50:29.192472+00:00"
       },
       "previous_target_id": "30984591",
       "prepared": {
@@ -128964,6 +128964,12 @@
         "size_bytes": 5300000000,
         "prepared_at": "2026-11-10T16:56:11.661945+00:00",
         "relay_source_id": "32115488"
+      },
+      "claim": {
+        "worker_id": "f81af74f9b5e4e26a9c27b2b972b62c8-shard-0",
+        "claimed_at": "2026-12-14T08:50:31.299333+00:00",
+        "lease_expires_at": "2026-12-14T14:50:31.299333+00:00",
+        "run_id": "49220069283"
       }
     },
     "3147": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:50:23.410928+00:00"
+  "updated_at": "2026-12-14T08:50:31.829741+00:00"
 }
