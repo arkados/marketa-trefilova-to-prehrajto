@@ -140894,7 +140894,7 @@
       "last_plan": {
         "source_id": "28764555",
         "display_name": "The Quick and the Dead (1987) SD CZ Dabing",
-        "planned_at": "2026-12-12T15:11:18.047269+00:00"
+        "planned_at": "2026-12-14T09:22:07.674670+00:00"
       },
       "previous_target_id": "30986277",
       "prepared": {
@@ -140902,6 +140902,12 @@
         "size_bytes": 869700000,
         "prepared_at": "2026-11-10T23:51:42.939258+00:00",
         "relay_source_id": "28764555"
+      },
+      "claim": {
+        "worker_id": "e3b076de72c4452bb86f7f8a21a6b767-shard-0",
+        "claimed_at": "2026-12-14T09:22:09.795147+00:00",
+        "lease_expires_at": "2026-12-14T15:22:09.795147+00:00",
+        "run_id": "49220069283"
       }
     },
     "33773": {
@@ -234027,13 +234033,6 @@
           "source_id": "31763917",
           "reason": "Source detail has no authenticated download link; source_id=31763917",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:11:14.466398+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31763917",
-          "reason": "Source detail has no authenticated download link; source_id=31763917",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:22:06.811812+00:00"
         },
         {
@@ -234042,16 +234041,23 @@
           "reason": "Request failed for https://sdilej.cz/31763917/skleneny-2019-2160p-eac3-ces-eng-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:48:02.945320+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31763917",
+          "reason": "Request failed for https://sdilej.cz/31763917/skleneny-2019-2160p-eac3-ces-eng-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:22:10.290587+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31763917",
         "display_name": "Glass 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:47:56.995671+00:00"
+        "planned_at": "2026-12-14T09:22:08.754807+00:00"
       },
       "source_repair_requested": {
         "source_id": "31763917",
-        "requested_at": "2026-12-13T03:48:02.945299+00:00"
+        "requested_at": "2026-12-14T09:22:10.290569+00:00"
       }
     },
     "3993": {
@@ -234168,7 +234174,7 @@
       "last_plan": {
         "source_id": "33821092",
         "display_name": "The Bourne Legacy 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:21:57.411052+00:00"
+        "planned_at": "2026-12-14T09:22:08.223826+00:00"
       },
       "source_repair_requested": {
         "source_id": "33821092",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:22:01.513788+00:00"
+  "updated_at": "2026-12-14T09:22:10.290593+00:00"
 }
