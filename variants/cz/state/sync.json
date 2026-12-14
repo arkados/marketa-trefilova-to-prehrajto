@@ -62376,13 +62376,6 @@
           "source_id": "28201763",
           "reason": "Source detail has no authenticated download link; source_id=28201763",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:10:45.042620+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "28201763",
-          "reason": "Source detail has no authenticated download link; source_id=28201763",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:53:11.224663+00:00"
         },
         {
@@ -62391,6 +62384,13 @@
           "reason": "Request failed for https://sdilej.cz/28201763/americky-zlocin-2007-82-1080p-na-tab-na-phouna-ludasj.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:34:03.518036+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "28201763",
+          "reason": "Request failed for https://sdilej.cz/28201763/americky-zlocin-2007-82-1080p-na-tab-na-phouna-ludasj.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:49:41.587208+00:00"
         }
       ],
       "last_plan": {
@@ -62400,7 +62400,7 @@
       },
       "source_repair_requested": {
         "source_id": "28201763",
-        "requested_at": "2026-12-13T03:34:03.518008+00:00"
+        "requested_at": "2026-12-14T08:49:41.587183+00:00"
       }
     },
     "26035": {
@@ -130526,13 +130526,6 @@
           "source_id": "34455392",
           "target_video_id": "30984733",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:42:38.072591+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34455392",
-          "target_video_id": "30984733",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:44:59.722001+00:00"
         },
         {
@@ -130541,6 +130534,13 @@
           "target_video_id": "30984733",
           "permanent": false,
           "attempted_at": "2026-12-12T14:18:12.132949+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34455392",
+          "target_video_id": "30984733",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:49:38.203512+00:00"
         }
       ],
       "last_plan": {
@@ -130554,12 +130554,6 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-10T17:26:35.994058+00:00",
         "relay_source_id": "34455392"
-      },
-      "claim": {
-        "worker_id": "b2b00e1a00374e2bb310305f1318221c-shard-0",
-        "claimed_at": "2026-12-14T08:49:32.676544+00:00",
-        "lease_expires_at": "2026-12-14T14:49:32.676544+00:00",
-        "run_id": "49220069283"
       }
     },
     "11240": {
@@ -132362,7 +132356,7 @@
       "last_plan": {
         "source_id": "27866187",
         "display_name": "Great Expectations (1998) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:49:33.277616+00:00"
+        "planned_at": "2026-12-14T08:49:41.075714+00:00"
       },
       "previous_target_id": "30984865",
       "prepared": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:49:33.860738+00:00"
+  "updated_at": "2026-12-14T08:49:41.587216+00:00"
 }
