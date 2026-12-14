@@ -128890,6 +128890,12 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-10T16:54:29.152360+00:00",
         "relay_source_id": "32925649"
+      },
+      "claim": {
+        "worker_id": "e9766fac741747da8fbeafe9c467b13d-shard-0",
+        "claimed_at": "2026-12-14T08:30:54.792677+00:00",
+        "lease_expires_at": "2026-12-14T14:30:54.792677+00:00",
+        "run_id": "49220069283"
       }
     },
     "2842": {
@@ -206331,7 +206337,7 @@
       "last_plan": {
         "source_id": "34694694",
         "display_name": "Kyuka: Before Summer's End (Kioyka: Prin to telos toy kalokairioy) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:04:46.827346+00:00"
+        "planned_at": "2026-12-14T08:30:55.430552+00:00"
       },
       "previous_target_id": "31223005",
       "prepared": {
@@ -436316,13 +436322,6 @@
           "source_id": "34064054",
           "reason": "Source detail has no authenticated download link; source_id=34064054",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:07:39.827837+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34064054",
-          "reason": "Source detail has no authenticated download link; source_id=34064054",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:38:16.149977+00:00"
         },
         {
@@ -436331,16 +436330,23 @@
           "reason": "Request failed for https://sdilej.cz/34064054/hodina-nejistoty-2021-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:25:28.785124+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34064054",
+          "reason": "Request failed for https://sdilej.cz/34064054/hodina-nejistoty-2021-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:30:57.472173+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34064054",
         "display_name": "The Desperate Hour 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:30:50.605739+00:00"
+        "planned_at": "2026-12-14T08:30:55.986252+00:00"
       },
       "source_repair_requested": {
         "source_id": "34064054",
-        "requested_at": "2026-12-13T03:25:28.785110+00:00"
+        "requested_at": "2026-12-14T08:30:57.472131+00:00"
       }
     },
     "18918": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:30:50.605754+00:00"
+  "updated_at": "2026-12-14T08:30:57.472182+00:00"
 }
