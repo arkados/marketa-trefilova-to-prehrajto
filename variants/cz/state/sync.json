@@ -122131,6 +122131,12 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-10T14:18:45.157766+00:00",
         "relay_source_id": "29867066"
+      },
+      "claim": {
+        "worker_id": "0b1d457bc5614c89ade4531a7b1654f0-shard-0",
+        "claimed_at": "2026-12-14T08:32:56.471330+00:00",
+        "lease_expires_at": "2026-12-14T14:32:56.471330+00:00",
+        "run_id": "49220069283"
       }
     },
     "31159": {
@@ -423738,7 +423744,7 @@
       "last_plan": {
         "source_id": "26948738",
         "display_name": "Witchville SD CZ Dabing",
-        "planned_at": "2026-12-12T14:06:05.969537+00:00"
+        "planned_at": "2026-12-14T08:32:57.125709+00:00"
       },
       "source_repair_requested": {
         "source_id": "26948738",
@@ -440428,13 +440434,6 @@
           "source_id": "32264765",
           "reason": "Source detail has no authenticated download link; source_id=32264765",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:11:29.608476+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32264765",
-          "reason": "Source detail has no authenticated download link; source_id=32264765",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:39:31.532198+00:00"
         },
         {
@@ -440443,16 +440442,23 @@
           "reason": "Request failed for https://sdilej.cz/32264765/kryci-oddil-shadow-force-2025-1080p-cz-dab-akcni.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:26:15.975985+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32264765",
+          "reason": "Request failed for https://sdilej.cz/32264765/kryci-oddil-shadow-force-2025-1080p-cz-dab-akcni.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:32:59.206573+00:00"
         }
       ],
       "last_plan": {
         "source_id": "32264765",
         "display_name": "Shadow Force 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:32:52.242478+00:00"
+        "planned_at": "2026-12-14T08:32:57.690798+00:00"
       },
       "source_repair_requested": {
         "source_id": "32264765",
-        "requested_at": "2026-12-13T03:26:15.975972+00:00"
+        "requested_at": "2026-12-14T08:32:59.206556+00:00"
       }
     },
     "8984": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:32:52.242494+00:00"
+  "updated_at": "2026-12-14T08:32:59.206578+00:00"
 }
