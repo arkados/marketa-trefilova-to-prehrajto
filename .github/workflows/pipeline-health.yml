@@ -2,6 +2,11 @@ name: pipeline-health
 
 on:
   workflow_dispatch:
+    inputs:
+      delay_seconds:
+        description: Delay a recurring supervision pass (0 to 600 seconds)
+        type: string
+        default: '0'
   schedule:
     - cron: '3,13,23,33,43,53 * * * *'
   workflow_run:
@@ -19,10 +24,18 @@ concurrency:
 
 jobs:
   check:
-    if: vars.AUTOMATION_ENABLED == 'true'
+    if: github.ref == 'refs/heads/main' && vars.AUTOMATION_ENABLED == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
+      - name: Wait before a recurring supervision pass
+        env:
+          DELAY_SECONDS: ${{ inputs.delay_seconds || '0' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$DELAY_SECONDS" =~ ^(0|[1-9][0-9]{0,2})$ && "$DELAY_SECONDS" -le 600 ]]
+          sleep "$DELAY_SECONDS"
       - name: Resume continuous uploads when no uploader is active
         env:
           GH_TOKEN: ${{ github.token }}
@@ -45,3 +58,22 @@ jobs:
           fi
           echo "No active upload run; resuming the continuous uploader"
           gh workflow run continuous.yml --repo "$GITHUB_REPOSITORY" --ref main -f automatic=true
+      - name: Queue a recurring supervision pass
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          pending=$(gh run list --repo "$GITHUB_REPOSITORY" \
+            --workflow pipeline-health.yml --limit 30 --json databaseId,status |
+            jq --arg current "$GITHUB_RUN_ID" \
+              '[.[] | select((.databaseId | tostring) != $current) |
+                select(.status == "queued" or .status == "pending" or
+                       .status == "requested" or .status == "waiting")] | length')
+          if [[ "$pending" -gt 0 ]]; then
+            echo "Another supervision pass is already queued"
+            exit 0
+          fi
+          gh workflow run pipeline-health.yml --repo "$GITHUB_REPOSITORY" \
+            --ref main -f delay_seconds=600
