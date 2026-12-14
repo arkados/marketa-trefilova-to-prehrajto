@@ -132853,7 +132853,7 @@
       "last_plan": {
         "source_id": "13046628",
         "display_name": "The Rescuers Down Under 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:11:55.153305+00:00"
+        "planned_at": "2026-12-14T09:22:45.766722+00:00"
       },
       "previous_target_id": "30984895",
       "prepared": {
@@ -132861,6 +132861,12 @@
         "size_bytes": 1600000000,
         "prepared_at": "2026-11-10T18:04:17.321994+00:00",
         "relay_source_id": "13046628"
+      },
+      "claim": {
+        "worker_id": "9c776bf12ef04de5a92a7f6d317c3fdc-shard-0",
+        "claimed_at": "2026-12-14T09:22:47.971133+00:00",
+        "lease_expires_at": "2026-12-14T15:22:47.971133+00:00",
+        "run_id": "49220069283"
       }
     },
     "2922": {
@@ -234527,13 +234533,6 @@
           "source_id": "31983744",
           "reason": "Source detail has no authenticated download link; source_id=31983744",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:12:01.326632+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31983744",
-          "reason": "Source detail has no authenticated download link; source_id=31983744",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:22:41.379147+00:00"
         },
         {
@@ -234542,16 +234541,23 @@
           "reason": "Request failed for https://sdilej.cz/31983744/divergence-2014-cz-dabing-2160p-ultra-hd-4k.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:48:16.456342+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31983744",
+          "reason": "Request failed for https://sdilej.cz/31983744/divergence-2014-cz-dabing-2160p-ultra-hd-4k.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:22:48.481016+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31983744",
         "display_name": "Divergent 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:22:36.277039+00:00"
+        "planned_at": "2026-12-14T09:22:46.407120+00:00"
       },
       "source_repair_requested": {
         "source_id": "31983744",
-        "requested_at": "2026-12-13T03:48:16.456317+00:00"
+        "requested_at": "2026-12-14T09:22:48.480969+00:00"
       }
     },
     "18324": {
@@ -234581,7 +234587,7 @@
       "last_plan": {
         "source_id": "33823107",
         "display_name": "The Hunger Games: Mockingjay – Part 1 (The Hunger Games: Mockingjay - Part 1) 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:48:15.442803+00:00"
+        "planned_at": "2026-12-14T09:22:46.899037+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823107",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:22:40.186349+00:00"
+  "updated_at": "2026-12-14T09:22:48.481027+00:00"
 }
