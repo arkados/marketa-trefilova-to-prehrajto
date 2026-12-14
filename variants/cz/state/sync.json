@@ -132319,7 +132319,7 @@
       "last_plan": {
         "source_id": "29278547",
         "display_name": "Life (1999) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:19:18.917042+00:00"
+        "planned_at": "2026-12-14T09:30:15.972576+00:00"
       },
       "previous_target_id": "30984864",
       "prepared": {
@@ -132327,6 +132327,12 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T17:57:42.011415+00:00",
         "relay_source_id": "29278547"
+      },
+      "claim": {
+        "worker_id": "38db6313d6264e7fa94dd46bdc836d81-shard-0",
+        "claimed_at": "2026-12-14T09:30:18.059523+00:00",
+        "lease_expires_at": "2026-12-14T15:30:18.059523+00:00",
+        "run_id": "49220069283"
       }
     },
     "12374": {
@@ -180800,13 +180806,6 @@
           "source_id": "34847633",
           "target_video_id": "31110339",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:16:24.571798+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34847633",
-          "target_video_id": "31110339",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:15:17.710976+00:00"
         },
         {
@@ -180815,6 +180814,13 @@
           "target_video_id": "31110339",
           "permanent": false,
           "attempted_at": "2026-12-12T15:19:38.961685+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34847633",
+          "target_video_id": "31110339",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:30:18.586530+00:00"
         }
       ],
       "last_plan": {
@@ -180828,12 +180834,6 @@
         "size_bytes": 7300000000,
         "prepared_at": "2026-11-17T05:58:14.226533+00:00",
         "relay_source_id": "34847633"
-      },
-      "claim": {
-        "worker_id": "fe20f9fc399c4e029abf7ad2189fd2ec-shard-0",
-        "claimed_at": "2026-12-14T09:30:09.948583+00:00",
-        "lease_expires_at": "2026-12-14T15:30:09.948583+00:00",
-        "run_id": "49220069283"
       }
     },
     "10752": {
@@ -262073,13 +262073,6 @@
           "source_id": "33926639",
           "reason": "Source detail has no authenticated download link; source_id=33926639",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:23:21.728395+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33926639",
-          "reason": "Source detail has no authenticated download link; source_id=33926639",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:29:32.280301+00:00"
         },
         {
@@ -262088,16 +262081,23 @@
           "reason": "Request failed for https://sdilej.cz/33926639/pad-bileho-domu-2013-akcni-usa-g.-butler-a.-eckhart-czdab.uhdr.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:51:24.626818+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33926639",
+          "reason": "Request failed for https://sdilej.cz/33926639/pad-bileho-domu-2013-akcni-usa-g.-butler-a.-eckhart-czdab.uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:30:19.106936+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33926639",
         "display_name": "Olympus Has Fallen 4K CZ Dabing",
-        "planned_at": "2026-12-14T09:30:06.036398+00:00"
+        "planned_at": "2026-12-14T09:30:16.515563+00:00"
       },
       "source_repair_requested": {
         "source_id": "33926639",
-        "requested_at": "2026-12-13T03:51:24.626792+00:00"
+        "requested_at": "2026-12-14T09:30:19.106912+00:00"
       }
     },
     "4389": {
@@ -262207,7 +262207,7 @@
       "last_plan": {
         "source_id": "34059394",
         "display_name": "Prince of Persia: The Sands of Time 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:51:24.183132+00:00"
+        "planned_at": "2026-12-14T09:30:17.067925+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059394",
@@ -512424,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:30:09.948618+00:00"
+  "updated_at": "2026-12-14T09:30:19.106944+00:00"
 }
