@@ -141922,13 +141922,6 @@
           "source_id": "33956809",
           "reason": "Source detail has no authenticated download link; source_id=33956809",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:41:53.201746+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33956809",
-          "reason": "Source detail has no authenticated download link; source_id=33956809",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:08:08.632693+00:00"
         },
         {
@@ -141937,16 +141930,23 @@
           "reason": "Request failed for https://sdilej.cz/33956809/druhy-nejlepsi-1994-cz-dab-720p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:40:46.743369+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33956809",
+          "reason": "Request failed for https://sdilej.cz/33956809/druhy-nejlepsi-1994-cz-dab-720p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:06:08.118495+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33956809",
         "display_name": "Second Best 720p CZ Dabing",
-        "planned_at": "2026-12-14T09:05:56.638121+00:00"
+        "planned_at": "2026-12-14T09:06:05.411216+00:00"
       },
       "source_repair_requested": {
         "source_id": "33956809",
-        "requested_at": "2026-12-13T03:40:46.743346+00:00"
+        "requested_at": "2026-12-14T09:06:08.118475+00:00"
       }
     },
     "29213": {
@@ -142194,7 +142194,7 @@
       "last_plan": {
         "source_id": "33886529",
         "display_name": "Brother (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:40:50.252359+00:00"
+        "planned_at": "2026-12-14T09:06:06.402413+00:00"
       },
       "source_repair_requested": {
         "source_id": "33886529",
@@ -144225,7 +144225,7 @@
       "last_plan": {
         "source_id": "34255923",
         "display_name": "Ninety Degrees in the Shade (90° in the Shade) SD CZ Dabing",
-        "planned_at": "2026-12-12T14:34:10.519547+00:00"
+        "planned_at": "2026-12-14T09:06:04.706014+00:00"
       },
       "previous_target_id": "30986889",
       "prepared": {
@@ -144233,6 +144233,12 @@
         "size_bytes": 1300000000,
         "prepared_at": "2026-11-11T02:29:31.025469+00:00",
         "relay_source_id": "34255923"
+      },
+      "claim": {
+        "worker_id": "a04f66ef535b494fa7c2dcde6aa3b452-shard-0",
+        "claimed_at": "2026-12-14T09:06:07.562044+00:00",
+        "lease_expires_at": "2026-12-14T15:06:07.562044+00:00",
+        "run_id": "49220069283"
       }
     },
     "3086": {
@@ -157876,6 +157882,12 @@
         "size_bytes": 1700000000,
         "prepared_at": "2026-11-11T09:07:30.175373+00:00",
         "relay_source_id": "31011202"
+      },
+      "claim": {
+        "worker_id": "7870b44b6efc4ebf9a1bab1dd9166687-shard-0",
+        "claimed_at": "2026-12-14T09:06:01.693355+00:00",
+        "lease_expires_at": "2026-12-14T15:06:01.693355+00:00",
+        "run_id": "49220069283"
       }
     },
     "33112": {
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:05:56.638136+00:00"
+  "updated_at": "2026-12-14T09:06:08.118502+00:00"
 }
