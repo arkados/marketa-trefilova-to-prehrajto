@@ -140601,7 +140601,7 @@
       "last_plan": {
         "source_id": "10328836",
         "display_name": "What to Do in Case of Fire? SD CZ Dabing",
-        "planned_at": "2026-12-12T13:55:06.091952+00:00"
+        "planned_at": "2026-12-14T08:16:18.359818+00:00"
       },
       "previous_target_id": "30986239",
       "prepared": {
@@ -153800,6 +153800,12 @@
         "size_bytes": 3500000000,
         "prepared_at": "2026-11-11T07:04:56.331588+00:00",
         "relay_source_id": "34877899"
+      },
+      "claim": {
+        "worker_id": "9c9f606c4136495e90a4005f2cfc110c-shard-0",
+        "claimed_at": "2026-12-14T08:16:15.146844+00:00",
+        "lease_expires_at": "2026-12-14T14:16:15.146844+00:00",
+        "run_id": "49220069283"
       }
     },
     "15915": {
@@ -511864,16 +511870,23 @@
           "reason": "Request failed for https://sdilej.cz/29209816/batman-a-robin-1997-novinka-cz-dabing-full-hd-1080p-pucci-film.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:18:53.247527+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29209816",
+          "reason": "Request failed for https://sdilej.cz/29209816/batman-a-robin-1997-novinka-cz-dabing-full-hd-1080p-pucci-film.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:16:20.422239+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29209816",
         "display_name": "Batman & Robin 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:16:08.911254+00:00"
+        "planned_at": "2026-12-14T08:16:18.956078+00:00"
       },
       "source_repair_requested": {
         "source_id": "29209816",
-        "requested_at": "2026-12-13T03:18:53.247509+00:00"
+        "requested_at": "2026-12-14T08:16:20.422221+00:00"
       }
     },
     "31538": {
@@ -512273,5 +512286,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:16:08.911278+00:00"
+  "updated_at": "2026-12-14T08:16:20.422243+00:00"
 }
