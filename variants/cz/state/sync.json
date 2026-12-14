@@ -146048,6 +146048,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-11T03:29:43.954992+00:00",
         "relay_source_id": "33873521"
+      },
+      "claim": {
+        "worker_id": "7a266b80f7f34f52963bdfc3bb54a6d4-shard-0",
+        "claimed_at": "2026-12-14T08:16:50.845865+00:00",
+        "lease_expires_at": "2026-12-14T14:16:50.845865+00:00",
+        "run_id": "49220069283"
       }
     },
     "12646": {
@@ -153678,7 +153684,7 @@
       "last_plan": {
         "source_id": "34713910",
         "display_name": "She - Hero (She – Hero) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:54:59.887657+00:00"
+        "planned_at": "2026-12-14T08:16:53.439641+00:00"
       },
       "previous_target_id": "30987956",
       "prepared": {
@@ -511921,16 +511927,23 @@
           "reason": "Request failed for https://sdilej.cz/34501586/zvlceni-wilding-2024-cz-dab.-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:19:06.221402+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34501586",
+          "reason": "Request failed for https://sdilej.cz/34501586/zvlceni-wilding-2024-cz-dab.-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:16:55.488604+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34501586",
         "display_name": "Zvlčeni 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:16:46.540700+00:00"
+        "planned_at": "2026-12-14T08:16:54.016663+00:00"
       },
       "source_repair_requested": {
         "source_id": "34501586",
-        "requested_at": "2026-12-13T03:19:06.221391+00:00"
+        "requested_at": "2026-12-14T08:16:55.488585+00:00"
       }
     },
     "31384": {
@@ -512287,5 +512300,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:16:46.540716+00:00"
+  "updated_at": "2026-12-14T08:16:55.488608+00:00"
 }
