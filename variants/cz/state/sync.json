@@ -98424,13 +98424,6 @@
           "source_id": "34880122",
           "target_video_id": "30925382",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:14:23.314584+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34880122",
-          "target_video_id": "30925382",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:18:45.508007+00:00"
         },
         {
@@ -98439,6 +98432,13 @@
           "target_video_id": "30925382",
           "permanent": false,
           "attempted_at": "2026-12-12T13:43:09.373002+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34880122",
+          "target_video_id": "30925382",
+          "permanent": false,
+          "attempted_at": "2026-12-14T07:45:54.257881+00:00"
         }
       ],
       "last_plan": {
@@ -98452,12 +98452,6 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-08T20:27:42.991125+00:00",
         "relay_source_id": "34880122"
-      },
-      "claim": {
-        "worker_id": "a3c00fae2ba24bf7844997b7e23abe0d-shard-0",
-        "claimed_at": "2026-12-14T07:45:45.914496+00:00",
-        "lease_expires_at": "2026-12-14T13:45:45.914496+00:00",
-        "run_id": "49220069283"
       }
     },
     "12187": {
@@ -510173,33 +510167,32 @@
           "attempted_at": "2026-12-13T03:12:05.345572+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "34663953",
-        "display_name": "Nomads 720p CZ Dabing",
-        "planned_at": "2026-12-14T07:42:51.899709+00:00"
-      },
       "source_repair_requested": {
         "source_id": "34663953",
         "requested_at": "2026-12-13T03:12:05.345541+00:00"
       },
-      "claim": {
-        "worker_id": "47eba5795fb247838f56033d2898dba1-shard-0",
-        "claimed_at": "2026-12-14T07:42:52.462881+00:00",
-        "lease_expires_at": "2026-12-14T13:42:52.462881+00:00",
-        "run_id": "49220069283"
-      },
       "previous_target_id": "32073273",
-      "prepared": {
+      "upload": {
         "target_video_id": "32073273",
+        "display_name": "Nomads 720p CZ Dabing",
+        "source_id": "34663953",
+        "source_url": "https://sdilej.cz/34663953/kocovnici-smrti-pierce-brosnan-lesley-anne-down-1986-horor-mysteriozni-thriller-hdrip.-1080p.-cz-dabing.mp4",
+        "source_filename": "Kočovníci smrti (Pierce Brosnan,Lesley-Anne Down-1986 Horor Mysteriózní Thriller hdrip.-1080p.) Cz dabing.mp4",
         "size_bytes": 1902364629,
-        "prepared_at": "2026-12-14T07:43:07.320183+00:00",
-        "relay_source_id": "34663953",
+        "width": 1280,
+        "height": 720,
+        "audio_language": "cs",
+        "language_probability": 0.9705420136451721,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
         "transfer_receipt": {
           "target_video_id": "32073273",
           "size_bytes": 1902364629,
           "source_bytes_read": 1902364629,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-14T07:45:54.778821+00:00"
       }
     },
     "35149": {
@@ -511790,5 +511783,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T07:45:50.291759+00:00"
+  "updated_at": "2026-12-14T07:45:54.778846+00:00"
 }
