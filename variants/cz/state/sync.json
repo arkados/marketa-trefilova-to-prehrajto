@@ -126799,6 +126799,12 @@
         "size_bytes": 5100000000,
         "prepared_at": "2026-11-10T15:18:19.783537+00:00",
         "relay_source_id": "31063467"
+      },
+      "claim": {
+        "worker_id": "43c52dc2aa3c432180159a16cc609079-shard-0",
+        "claimed_at": "2026-12-14T08:40:22.453554+00:00",
+        "lease_expires_at": "2026-12-14T14:40:22.453554+00:00",
+        "run_id": "49220069283"
       }
     },
     "2887": {
@@ -150106,7 +150112,7 @@
       "last_plan": {
         "source_id": "30696489",
         "display_name": "Bláhový sen 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:10:55.879882+00:00"
+        "planned_at": "2026-12-14T08:40:23.070992+00:00"
       },
       "previous_target_id": "30987624",
       "prepared": {
@@ -460654,13 +460660,6 @@
           "source_id": "33823865",
           "reason": "Source detail has no authenticated download link; source_id=33823865",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:29:01.640522+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33823865",
-          "reason": "Source detail has no authenticated download link; source_id=33823865",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:46:29.400348+00:00"
         },
         {
@@ -460669,16 +460668,23 @@
           "reason": "Request failed for https://sdilej.cz/33823865/twilight-saga-2-novy-mesic-2009-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:30:03.922686+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33823865",
+          "reason": "Request failed for https://sdilej.cz/33823865/twilight-saga-2-novy-mesic-2009-cz-dabing-2160p-ultra-hd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:40:25.339825+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33823865",
         "display_name": "The Twilight Saga: New Moon 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:40:18.438852+00:00"
+        "planned_at": "2026-12-14T08:40:23.629114+00:00"
       },
       "source_repair_requested": {
         "source_id": "33823865",
-        "requested_at": "2026-12-13T03:30:03.922669+00:00"
+        "requested_at": "2026-12-14T08:40:25.339808+00:00"
       }
     },
     "28582": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:40:18.438868+00:00"
+  "updated_at": "2026-12-14T08:40:25.339830+00:00"
 }
