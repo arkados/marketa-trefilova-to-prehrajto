@@ -104412,13 +104412,6 @@
           "source_id": "29089459",
           "reason": "Source detail has no authenticated download link; source_id=29089459",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:23:39.526592+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29089459",
-          "reason": "Source detail has no authenticated download link; source_id=29089459",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:00:44.852869+00:00"
         },
         {
@@ -104427,6 +104420,13 @@
           "reason": "Request failed for https://sdilej.cz/29089459/zradce-traitor.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:37:22.094048+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29089459",
+          "reason": "Request failed for https://sdilej.cz/29089459/zradce-traitor.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:57:36.778707+00:00"
         }
       ],
       "last_plan": {
@@ -104436,7 +104436,7 @@
       },
       "source_repair_requested": {
         "source_id": "29089459",
-        "requested_at": "2026-12-13T03:37:22.094021+00:00"
+        "requested_at": "2026-12-14T08:57:36.778683+00:00"
       }
     },
     "12070": {
@@ -134137,13 +134137,6 @@
           "source_id": "25263125",
           "target_video_id": "30985003",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:48:24.591857+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "25263125",
-          "target_video_id": "30985003",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:49:56.960497+00:00"
         },
         {
@@ -134152,6 +134145,13 @@
           "target_video_id": "30985003",
           "permanent": false,
           "attempted_at": "2026-12-12T14:26:06.052364+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25263125",
+          "target_video_id": "30985003",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:57:35.097380+00:00"
         }
       ],
       "last_plan": {
@@ -134165,12 +134165,6 @@
         "size_bytes": 3800000000,
         "prepared_at": "2026-11-10T18:31:12.199895+00:00",
         "relay_source_id": "25263125"
-      },
-      "claim": {
-        "worker_id": "bb0dee8fc1f542618bc99a21bf79e241-shard-0",
-        "claimed_at": "2026-12-14T08:57:29.595671+00:00",
-        "lease_expires_at": "2026-12-14T14:57:29.595671+00:00",
-        "run_id": "49220069283"
       }
     },
     "23119": {
@@ -183072,7 +183066,7 @@
       "last_plan": {
         "source_id": "28623659",
         "display_name": "Alois Nebel 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:57:30.199969+00:00"
+        "planned_at": "2026-12-14T08:57:36.261689+00:00"
       },
       "previous_target_id": "31118563",
       "prepared": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:57:30.755175+00:00"
+  "updated_at": "2026-12-14T08:57:36.778716+00:00"
 }
