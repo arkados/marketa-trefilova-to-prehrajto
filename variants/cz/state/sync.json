@@ -135460,7 +135460,7 @@
       "last_plan": {
         "source_id": "34874346",
         "display_name": "Night Train to Lisbon SD CZ Dabing",
-        "planned_at": "2026-12-12T14:38:28.858527+00:00"
+        "planned_at": "2026-12-14T09:10:25.885829+00:00"
       },
       "previous_target_id": "30985387",
       "prepared": {
@@ -135468,6 +135468,12 @@
         "size_bytes": 1300000000,
         "prepared_at": "2026-11-10T19:01:52.904730+00:00",
         "relay_source_id": "34874346"
+      },
+      "claim": {
+        "worker_id": "515c4d683a2847a19723f87c7a36d2a3-shard-0",
+        "claimed_at": "2026-12-14T09:10:27.975924+00:00",
+        "lease_expires_at": "2026-12-14T15:10:27.975924+00:00",
+        "run_id": "49220069283"
       }
     },
     "20991": {
@@ -189594,13 +189600,6 @@
           "source_id": "33852768",
           "reason": "Source detail has no authenticated download link; source_id=33852768",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:54:52.757456+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33852768",
-          "reason": "Source detail has no authenticated download link; source_id=33852768",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:12:08.179820+00:00"
         },
         {
@@ -189609,16 +189608,23 @@
           "reason": "Request failed for https://sdilej.cz/33852768/ranarky-2021-cz-dab-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:42:24.687431+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33852768",
+          "reason": "Request failed for https://sdilej.cz/33852768/ranarky-2021-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:10:28.504642+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33852768",
         "display_name": "Moxie 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:10:16.147103+00:00"
+        "planned_at": "2026-12-14T09:10:26.433429+00:00"
       },
       "source_repair_requested": {
         "source_id": "33852768",
-        "requested_at": "2026-12-13T03:42:24.687404+00:00"
+        "requested_at": "2026-12-14T09:10:28.504619+00:00"
       }
     },
     "21152": {
@@ -196837,7 +196843,7 @@
       "last_plan": {
         "source_id": "34059564",
         "display_name": "Smile 2 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:42:24.256101+00:00"
+        "planned_at": "2026-12-14T09:10:26.964840+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059564",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:10:20.026769+00:00"
+  "updated_at": "2026-12-14T09:10:28.504650+00:00"
 }
