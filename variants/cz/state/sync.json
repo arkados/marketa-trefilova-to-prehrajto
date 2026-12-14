@@ -147773,13 +147773,6 @@
           "source_id": "9621938",
           "target_video_id": "30987320",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:10:23.950120+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "9621938",
-          "target_video_id": "30987320",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:08:58.725791+00:00"
         },
         {
@@ -147788,6 +147781,13 @@
           "target_video_id": "30987320",
           "permanent": false,
           "attempted_at": "2026-12-12T15:09:51.291465+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "9621938",
+          "target_video_id": "30987320",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:20:34.004934+00:00"
         }
       ],
       "last_plan": {
@@ -147801,12 +147801,6 @@
         "size_bytes": 1200000000,
         "prepared_at": "2026-11-11T04:16:35.918680+00:00",
         "relay_source_id": "9621938"
-      },
-      "claim": {
-        "worker_id": "81cca5d69e8449b7b19534c6776cfd4f-shard-0",
-        "claimed_at": "2026-12-14T09:20:28.122511+00:00",
-        "lease_expires_at": "2026-12-14T15:20:28.122511+00:00",
-        "run_id": "49220069283"
       }
     },
     "36732": {
@@ -230546,13 +230540,6 @@
           "source_id": "34526944",
           "reason": "Source detail has no authenticated download link; source_id=34526944",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:10:11.383932+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34526944",
-          "reason": "Source detail has no authenticated download link; source_id=34526944",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:20:50.085312+00:00"
         },
         {
@@ -230561,6 +230548,13 @@
           "reason": "Request failed for https://sdilej.cz/34526944/ztracene-mesto-z-the-lost-city-of-z-2016-dobrodruzny-historicky-zivotopisny-czdab.avi (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:47:16.612293+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34526944",
+          "reason": "Request failed for https://sdilej.cz/34526944/ztracene-mesto-z-the-lost-city-of-z-2016-dobrodruzny-historicky-zivotopisny-czdab.avi (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:20:34.537540+00:00"
         }
       ],
       "last_plan": {
@@ -230570,7 +230564,7 @@
       },
       "source_repair_requested": {
         "source_id": "34526944",
-        "requested_at": "2026-12-13T03:47:16.612274+00:00"
+        "requested_at": "2026-12-14T09:20:34.537515+00:00"
       }
     },
     "3601": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:20:29.243932+00:00"
+  "updated_at": "2026-12-14T09:20:34.537549+00:00"
 }
