@@ -122394,7 +122394,7 @@
       "last_plan": {
         "source_id": "11729861",
         "display_name": "Suspicion (Klec) (2019) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:05:22.198794+00:00"
+        "planned_at": "2026-12-14T09:15:44.116188+00:00"
       },
       "previous_target_id": "30983619",
       "prepared": {
@@ -122402,6 +122402,12 @@
         "size_bytes": 1900000000,
         "prepared_at": "2026-11-10T14:22:45.070793+00:00",
         "relay_source_id": "11729861"
+      },
+      "claim": {
+        "worker_id": "a95e7cd432bf4445b4fb6d7d34096240-shard-0",
+        "claimed_at": "2026-12-14T09:15:47.028463+00:00",
+        "lease_expires_at": "2026-12-14T15:15:47.028463+00:00",
+        "run_id": "49220069283"
       }
     },
     "2601": {
@@ -156008,13 +156014,6 @@
           "source_id": "22069348",
           "target_video_id": "30988344",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:07:34.236647+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "22069348",
-          "target_video_id": "30988344",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:05:23.393650+00:00"
         },
         {
@@ -156023,6 +156022,13 @@
           "target_video_id": "30988344",
           "permanent": false,
           "attempted_at": "2026-12-12T15:05:33.180320+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "22069348",
+          "target_video_id": "30988344",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:15:47.727911+00:00"
         }
       ],
       "last_plan": {
@@ -156036,12 +156042,6 @@
         "size_bytes": 1600000000,
         "prepared_at": "2026-11-11T08:12:54.569713+00:00",
         "relay_source_id": "22069348"
-      },
-      "claim": {
-        "worker_id": "587000166b9742a3b2ee13202d60d630-shard-0",
-        "claimed_at": "2026-12-14T09:15:37.247524+00:00",
-        "lease_expires_at": "2026-12-14T15:15:37.247524+00:00",
-        "run_id": "49220069283"
       }
     },
     "32326": {
@@ -218762,13 +218762,6 @@
           "source_id": "34058008",
           "reason": "Source detail has no authenticated download link; source_id=34058008",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:05:40.729722+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34058008",
-          "reason": "Source detail has no authenticated download link; source_id=34058008",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:17:08.827025+00:00"
         },
         {
@@ -218777,16 +218770,23 @@
           "reason": "Request failed for https://sdilej.cz/34058008/alias-jesse-james-1959-cz-dab-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:45:04.077872+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34058008",
+          "reason": "Request failed for https://sdilej.cz/34058008/alias-jesse-james-1959-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:15:48.247506+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34058008",
         "display_name": "Alias Jesse James 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:44:56.254144+00:00"
+        "planned_at": "2026-12-14T09:15:45.460038+00:00"
       },
       "source_repair_requested": {
         "source_id": "34058008",
-        "requested_at": "2026-12-13T03:45:04.077849+00:00"
+        "requested_at": "2026-12-14T09:15:48.247478+00:00"
       }
     },
     "26457": {
@@ -220301,7 +220301,7 @@
       "last_plan": {
         "source_id": "30135136",
         "display_name": "The Christmas Heart 720p CZ Dabing",
-        "planned_at": "2026-12-14T09:15:31.220477+00:00"
+        "planned_at": "2026-12-14T09:15:44.866074+00:00"
       },
       "source_repair_requested": {
         "source_id": "30135136",
@@ -512424,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:15:37.247569+00:00"
+  "updated_at": "2026-12-14T09:15:48.247514+00:00"
 }
