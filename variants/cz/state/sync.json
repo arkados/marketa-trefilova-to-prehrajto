@@ -60849,13 +60849,6 @@
           "source_id": "30411389",
           "reason": "Source detail has no authenticated download link; source_id=30411389",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:10:36.522422+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30411389",
-          "reason": "Source detail has no authenticated download link; source_id=30411389",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:52:57.880764+00:00"
         },
         {
@@ -60864,16 +60857,23 @@
           "reason": "Request failed for https://sdilej.cz/30411389/magnum-force-1973-upscaled-2160p-h265-10-bit-dv-hdr10-2x-cze-eng-aac.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:34:07.488168+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30411389",
+          "reason": "Request failed for https://sdilej.cz/30411389/magnum-force-1973-upscaled-2160p-h265-10-bit-dv-hdr10-2x-cze-eng-aac.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:49:20.011584+00:00"
         }
       ],
       "last_plan": {
         "source_id": "30411389",
         "display_name": "Magnum Force 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:33:54.754727+00:00"
+        "planned_at": "2026-12-14T08:49:18.461722+00:00"
       },
       "source_repair_requested": {
         "source_id": "30411389",
-        "requested_at": "2026-12-13T03:34:07.488149+00:00"
+        "requested_at": "2026-12-14T08:49:20.011560+00:00"
       }
     },
     "23319": {
@@ -62396,7 +62396,7 @@
       "last_plan": {
         "source_id": "28201763",
         "display_name": "An American Crime 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:49:10.646095+00:00"
+        "planned_at": "2026-12-14T08:49:17.915627+00:00"
       },
       "source_repair_requested": {
         "source_id": "28201763",
@@ -130517,6 +130517,12 @@
         "size_bytes": 3100000000,
         "prepared_at": "2026-11-10T17:26:29.839950+00:00",
         "relay_source_id": "12275349"
+      },
+      "claim": {
+        "worker_id": "3e0bc2cb773349d688f563ee6d450637-shard-0",
+        "claimed_at": "2026-12-14T08:49:14.909792+00:00",
+        "lease_expires_at": "2026-12-14T14:49:14.909792+00:00",
+        "run_id": "49220069283"
       }
     },
     "2814": {
@@ -140684,7 +140690,7 @@
       "last_plan": {
         "source_id": "34695449",
         "display_name": "Charlatan (Šarlatán) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:17:52.567290+00:00"
+        "planned_at": "2026-12-14T08:49:17.366003+00:00"
       },
       "previous_target_id": "30986259",
       "prepared": {
@@ -140692,6 +140698,12 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-10T23:46:02.414301+00:00",
         "relay_source_id": "34695449"
+      },
+      "claim": {
+        "worker_id": "db7d20ee9e5c41dd8c01604d6668da39-shard-0",
+        "claimed_at": "2026-12-14T08:49:19.521089+00:00",
+        "lease_expires_at": "2026-12-14T14:49:19.521089+00:00",
+        "run_id": "49220069283"
       }
     },
     "26536": {
@@ -512418,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:49:10.646110+00:00"
+  "updated_at": "2026-12-14T08:49:20.011592+00:00"
 }
