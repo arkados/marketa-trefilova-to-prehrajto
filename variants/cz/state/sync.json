@@ -115367,13 +115367,6 @@
           "source_id": "31441611",
           "reason": "Source detail has no authenticated download link; source_id=31441611",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:26:46.047361+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31441611",
-          "reason": "Source detail has no authenticated download link; source_id=31441611",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:02:08.452609+00:00"
         },
         {
@@ -115382,6 +115375,13 @@
           "reason": "Request failed for https://sdilej.cz/31441611/moudrost-stesti-2024-1080p-aac-ces-eng-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:38:05.374577+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31441611",
+          "reason": "Request failed for https://sdilej.cz/31441611/moudrost-stesti-2024-1080p-aac-ces-eng-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:59:24.809411+00:00"
         }
       ],
       "last_plan": {
@@ -115391,7 +115391,7 @@
       },
       "source_repair_requested": {
         "source_id": "31441611",
-        "requested_at": "2026-12-13T03:38:05.374543+00:00"
+        "requested_at": "2026-12-14T08:59:24.809388+00:00"
       }
     },
     "2367": {
@@ -139528,13 +139528,6 @@
           "source_id": "34651052",
           "target_video_id": "30985868",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:49:58.948896+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34651052",
-          "target_video_id": "30985868",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:50:59.891935+00:00"
         },
         {
@@ -139543,6 +139536,13 @@
           "target_video_id": "30985868",
           "permanent": false,
           "attempted_at": "2026-12-12T14:27:39.894213+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34651052",
+          "target_video_id": "30985868",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:59:24.293102+00:00"
         }
       ],
       "last_plan": {
@@ -139556,12 +139556,6 @@
         "size_bytes": 3300000000,
         "prepared_at": "2026-11-10T22:16:53.211077+00:00",
         "relay_source_id": "34651052"
-      },
-      "claim": {
-        "worker_id": "d0af427397d54a6097939c2019f78515-shard-0",
-        "claimed_at": "2026-12-14T08:59:18.413440+00:00",
-        "lease_expires_at": "2026-12-14T14:59:18.413440+00:00",
-        "run_id": "49220069283"
       }
     },
     "21822": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:59:19.565595+00:00"
+  "updated_at": "2026-12-14T08:59:24.809419+00:00"
 }
