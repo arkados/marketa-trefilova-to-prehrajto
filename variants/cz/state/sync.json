@@ -68007,13 +68007,6 @@
           "source_id": "34237868",
           "reason": "Source detail has no authenticated download link; source_id=34237868",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:11:59.938231+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34237868",
-          "reason": "Source detail has no authenticated download link; source_id=34237868",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:54:33.264075+00:00"
         },
         {
@@ -68022,16 +68015,23 @@
           "reason": "Request failed for https://sdilej.cz/34237868/menu-2022-the-menu-dualdub-cz-gb-01.47.07-fsx.mkw.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:34:52.381215+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34237868",
+          "reason": "Request failed for https://sdilej.cz/34237868/menu-2022-the-menu-dualdub-cz-gb-01.47.07-fsx.mkw.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:51:07.509537+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34237868",
         "display_name": "The Menu 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:50:56.741381+00:00"
+        "planned_at": "2026-12-14T08:51:05.456024+00:00"
       },
       "source_repair_requested": {
         "source_id": "34237868",
-        "requested_at": "2026-12-13T03:34:52.381193+00:00"
+        "requested_at": "2026-12-14T08:51:07.509514+00:00"
       }
     },
     "2085": {
@@ -68339,7 +68339,7 @@
       "last_plan": {
         "source_id": "34854442",
         "display_name": "Jumanji 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:34:46.673189+00:00"
+        "planned_at": "2026-12-14T08:51:05.961600+00:00"
       },
       "source_repair_requested": {
         "source_id": "34854442",
@@ -147546,7 +147546,7 @@
       "last_plan": {
         "source_id": "27786470",
         "display_name": "The Seamstress (Švadlenka) SD CZ Dabing",
-        "planned_at": "2026-12-12T14:19:24.395768+00:00"
+        "planned_at": "2026-12-14T08:51:04.896879+00:00"
       },
       "previous_target_id": "30987288",
       "prepared": {
@@ -147554,6 +147554,12 @@
         "size_bytes": 765100000,
         "prepared_at": "2026-11-11T04:11:03.930354+00:00",
         "relay_source_id": "27786470"
+      },
+      "claim": {
+        "worker_id": "e756a22917e446f991e558a47761e24a-shard-0",
+        "claimed_at": "2026-12-14T08:51:07.008674+00:00",
+        "lease_expires_at": "2026-12-14T14:51:07.008674+00:00",
+        "run_id": "49220069283"
       }
     },
     "13149": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:51:00.762028+00:00"
+  "updated_at": "2026-12-14T08:51:07.509545+00:00"
 }
