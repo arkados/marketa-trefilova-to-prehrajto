@@ -132031,6 +132031,12 @@
         "size_bytes": 3300000000,
         "prepared_at": "2026-11-10T17:53:32.936855+00:00",
         "relay_source_id": "33849773"
+      },
+      "claim": {
+        "worker_id": "e103eefe429f414d9a5d5054eac04a54-shard-0",
+        "claimed_at": "2026-12-14T08:17:45.696677+00:00",
+        "lease_expires_at": "2026-12-14T14:17:45.696677+00:00",
+        "run_id": "49220069283"
       }
     },
     "2970": {
@@ -157720,7 +157726,7 @@
       "last_plan": {
         "source_id": "35265394",
         "display_name": "Stereo Girls 720p CZ Dabing",
-        "planned_at": "2026-12-12T13:56:04.895722+00:00"
+        "planned_at": "2026-12-14T08:17:46.367670+00:00"
       },
       "previous_target_id": "30988645",
       "prepared": {
@@ -512008,16 +512014,23 @@
           "reason": "Request failed for https://sdilej.cz/26985764/stin.shadow.webrip.cz.2018.1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:19:31.715955+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "26985764",
+          "reason": "Request failed for https://sdilej.cz/26985764/stin.shadow.webrip.cz.2018.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:17:48.420902+00:00"
         }
       ],
       "last_plan": {
         "source_id": "26985764",
         "display_name": "Shadow (2018) [ID 30733] 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:17:41.737577+00:00"
+        "planned_at": "2026-12-14T08:17:46.943476+00:00"
       },
       "source_repair_requested": {
         "source_id": "26985764",
-        "requested_at": "2026-12-13T03:19:31.715935+00:00"
+        "requested_at": "2026-12-14T08:17:48.420885+00:00"
       }
     },
     "32128": {
@@ -512308,5 +512321,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:17:41.737592+00:00"
+  "updated_at": "2026-12-14T08:17:48.420906+00:00"
 }
