@@ -121424,7 +121424,7 @@
       "last_plan": {
         "source_id": "30612511",
         "display_name": "Čest a sláva SD CZ Dabing",
-        "planned_at": "2026-12-12T13:51:52.886615+00:00"
+        "planned_at": "2026-12-14T08:11:06.534948+00:00"
       },
       "previous_target_id": "30983498",
       "prepared": {
@@ -138608,6 +138608,12 @@
         "size_bytes": 5600000000,
         "prepared_at": "2026-11-10T21:40:44.759168+00:00",
         "relay_source_id": "34256336"
+      },
+      "claim": {
+        "worker_id": "faa0fbefe4354d1c856aebd681462157-shard-0",
+        "claimed_at": "2026-12-14T08:11:05.842631+00:00",
+        "lease_expires_at": "2026-12-14T14:11:05.842631+00:00",
+        "run_id": "49220069283"
       }
     },
     "14458": {
@@ -511405,16 +511411,23 @@
           "reason": "Request failed for https://sdilej.cz/29159241/moje-superbejvalka.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:16:35.654320+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29159241",
+          "reason": "Request failed for https://sdilej.cz/29159241/moje-superbejvalka.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:11:08.661635+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29159241",
         "display_name": "My Super Ex-Girlfriend 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:11:01.923598+00:00"
+        "planned_at": "2026-12-14T08:11:07.124147+00:00"
       },
       "source_repair_requested": {
         "source_id": "29159241",
-        "requested_at": "2026-12-13T03:16:35.654301+00:00"
+        "requested_at": "2026-12-14T08:11:08.661614+00:00"
       }
     },
     "8788": {
@@ -512154,5 +512167,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:11:01.923614+00:00"
+  "updated_at": "2026-12-14T08:11:08.661642+00:00"
 }
