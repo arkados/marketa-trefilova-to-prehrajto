@@ -11208,13 +11208,6 @@
           "source_id": "29009742",
           "reason": "Source detail has no authenticated download link; source_id=29009742",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:30:54.528149+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "29009742",
-          "reason": "Source detail has no authenticated download link; source_id=29009742",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:46:10.632190+00:00"
         },
         {
@@ -11223,16 +11216,23 @@
           "reason": "Request failed for https://sdilej.cz/29009742/kocour-v-botach-posledni-prani-puss-in-boots-the-last-wish-2022-4k-2160p-en-cz-sk-dabing-r.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:29:21.230578+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "29009742",
+          "reason": "Request failed for https://sdilej.cz/29009742/kocour-v-botach-posledni-prani-puss-in-boots-the-last-wish-2022-4k-2160p-en-cz-sk-dabing-r.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:39:51.415221+00:00"
         }
       ],
       "last_plan": {
         "source_id": "29009742",
         "display_name": "Puss in Boots: The Last Wish 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:39:44.536596+00:00"
+        "planned_at": "2026-12-14T08:39:50.006467+00:00"
       },
       "source_repair_requested": {
         "source_id": "29009742",
-        "requested_at": "2026-12-13T03:29:21.230565+00:00"
+        "requested_at": "2026-12-14T08:39:51.415203+00:00"
       }
     },
     "362": {
@@ -132105,6 +132105,12 @@
         "size_bytes": 4800000000,
         "prepared_at": "2026-11-10T17:55:40.093714+00:00",
         "relay_source_id": "34529199"
+      },
+      "claim": {
+        "worker_id": "97d9fbf3ee5d48e1b3d8234624500304-shard-0",
+        "claimed_at": "2026-12-14T08:39:48.531051+00:00",
+        "lease_expires_at": "2026-12-14T14:39:48.531051+00:00",
+        "run_id": "49220069283"
       }
     },
     "25139": {
@@ -456157,7 +456163,7 @@
       "last_plan": {
         "source_id": "11862620",
         "display_name": "Code Name: The Cleaner SD CZ Dabing",
-        "planned_at": "2026-12-12T14:10:34.535109+00:00"
+        "planned_at": "2026-12-14T08:39:49.179396+00:00"
       },
       "previous_target_id": "31740060",
       "prepared": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:39:44.536619+00:00"
+  "updated_at": "2026-12-14T08:39:51.415226+00:00"
 }
