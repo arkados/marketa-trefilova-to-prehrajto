@@ -142174,13 +142174,6 @@
           "source_id": "33886529",
           "reason": "Source detail has no authenticated download link; source_id=33886529",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:43:38.685827+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33886529",
-          "reason": "Source detail has no authenticated download link; source_id=33886529",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:08:20.821859+00:00"
         },
         {
@@ -142189,16 +142182,23 @@
           "reason": "Request failed for https://sdilej.cz/33886529/bracha-2022-cz-dab-1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:40:56.202449+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33886529",
+          "reason": "Request failed for https://sdilej.cz/33886529/bracha-2022-cz-dab-1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:06:28.373516+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33886529",
         "display_name": "Brother (2022) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:06:17.590079+00:00"
+        "planned_at": "2026-12-14T09:06:25.422011+00:00"
       },
       "source_repair_requested": {
         "source_id": "33886529",
-        "requested_at": "2026-12-13T03:40:56.202427+00:00"
+        "requested_at": "2026-12-14T09:06:28.373496+00:00"
       }
     },
     "30446": {
@@ -143256,7 +143256,7 @@
       "last_plan": {
         "source_id": "35139939",
         "display_name": "Angel of the Lord (Anděl Páně) SD CZ Dabing",
-        "planned_at": "2026-12-13T03:40:55.788024+00:00"
+        "planned_at": "2026-12-14T09:06:25.963285+00:00"
       },
       "source_repair_requested": {
         "source_id": "35139939",
@@ -154003,13 +154003,6 @@
           "source_id": "15665884",
           "target_video_id": "30988003",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:56:06.326973+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "15665884",
-          "target_video_id": "30988003",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:55:22.848719+00:00"
         },
         {
@@ -154018,6 +154011,13 @@
           "target_video_id": "30988003",
           "permanent": false,
           "attempted_at": "2026-12-12T14:34:41.034087+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "15665884",
+          "target_video_id": "30988003",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:06:27.881919+00:00"
         }
       ],
       "last_plan": {
@@ -169472,7 +169472,7 @@
       "last_plan": {
         "source_id": "31963280",
         "display_name": "Terezín (Le Terme di Terezín) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:34:34.436601+00:00"
+        "planned_at": "2026-12-14T09:06:24.804901+00:00"
       },
       "previous_target_id": "31052044",
       "prepared": {
@@ -169480,6 +169480,12 @@
         "size_bytes": 2600000000,
         "prepared_at": "2026-11-15T07:16:11.092952+00:00",
         "relay_source_id": "31963280"
+      },
+      "claim": {
+        "worker_id": "6561a6b17e3a4ae88b7171f8f6f09a59-shard-0",
+        "claimed_at": "2026-12-14T09:06:26.494838+00:00",
+        "lease_expires_at": "2026-12-14T15:06:26.494838+00:00",
+        "run_id": "49220069283"
       }
     },
     "12345": {
@@ -512418,5 +512424,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:06:17.590096+00:00"
+  "updated_at": "2026-12-14T09:06:28.373523+00:00"
 }
