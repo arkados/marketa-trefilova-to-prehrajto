@@ -127101,13 +127101,6 @@
           "source_id": "23220418",
           "target_video_id": "30984063",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:57:15.608454+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "23220418",
-          "target_video_id": "30984063",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:56:20.319536+00:00"
         },
         {
@@ -127116,6 +127109,13 @@
           "target_video_id": "30984063",
           "permanent": false,
           "attempted_at": "2026-12-12T14:35:47.881335+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "23220418",
+          "target_video_id": "30984063",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:07:39.089813+00:00"
         }
       ],
       "last_plan": {
@@ -127129,12 +127129,6 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-10T15:22:31.052844+00:00",
         "relay_source_id": "23220418"
-      },
-      "claim": {
-        "worker_id": "761579d9ca004035a68199a669984dec-shard-0",
-        "claimed_at": "2026-12-14T09:07:33.014444+00:00",
-        "lease_expires_at": "2026-12-14T15:07:33.014444+00:00",
-        "run_id": "49220069283"
       }
     },
     "3100": {
@@ -141511,7 +141505,7 @@
       "last_plan": {
         "source_id": "30676301",
         "display_name": "The Thief of Paris SD CZ Dabing",
-        "planned_at": "2026-12-14T09:07:34.507836+00:00"
+        "planned_at": "2026-12-14T09:07:40.231601+00:00"
       },
       "previous_target_id": "30986424",
       "prepared": {
@@ -165422,13 +165416,6 @@
           "source_id": "32756165",
           "reason": "Source detail has no authenticated download link; source_id=32756165",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:46:32.899616+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "32756165",
-          "reason": "Source detail has no authenticated download link; source_id=32756165",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:09:36.607375+00:00"
         },
         {
@@ -165437,6 +165424,13 @@
           "reason": "Request failed for https://sdilej.cz/32756165/o-lecive-vode-pohadka.sr.cr.2020.tvrop.cz.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:41:24.832862+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "32756165",
+          "reason": "Request failed for https://sdilej.cz/32756165/o-lecive-vode-pohadka.sr.cr.2020.tvrop.cz.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:07:40.724531+00:00"
         }
       ],
       "last_plan": {
@@ -165446,7 +165440,7 @@
       },
       "source_repair_requested": {
         "source_id": "32756165",
-        "requested_at": "2026-12-13T03:41:24.832840+00:00"
+        "requested_at": "2026-12-14T09:07:40.724507+00:00"
       }
     },
     "12118": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:07:35.028397+00:00"
+  "updated_at": "2026-12-14T09:07:40.724540+00:00"
 }
