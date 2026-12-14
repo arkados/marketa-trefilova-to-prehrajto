@@ -125032,7 +125032,7 @@
       "last_plan": {
         "source_id": "34714367",
         "display_name": "Svědek umírajícího času 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:37:49.791227+00:00"
+        "planned_at": "2026-12-14T09:09:48.277639+00:00"
       },
       "previous_target_id": "30983810",
       "prepared": {
@@ -125040,6 +125040,12 @@
         "size_bytes": 2400000000,
         "prepared_at": "2026-11-10T14:52:05.549486+00:00",
         "relay_source_id": "34714367"
+      },
+      "claim": {
+        "worker_id": "22df941dd84a4012a7b027858c0913f9-shard-0",
+        "claimed_at": "2026-12-14T09:09:50.504566+00:00",
+        "lease_expires_at": "2026-12-14T15:09:50.504566+00:00",
+        "run_id": "49220069283"
       }
     },
     "33917": {
@@ -183764,13 +183770,6 @@
           "source_id": "33846398",
           "reason": "Source detail has no authenticated download link; source_id=33846398",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:51:20.604606+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33846398",
-          "reason": "Source detail has no authenticated download link; source_id=33846398",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:11:39.177900+00:00"
         },
         {
@@ -183779,16 +183778,23 @@
           "reason": "Request failed for https://sdilej.cz/33846398/2023-klic-svateho-petra-pohadka-57-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:42:10.251434+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33846398",
+          "reason": "Request failed for https://sdilej.cz/33846398/2023-klic-svateho-petra-pohadka-57-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:09:51.044218+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33846398",
         "display_name": "St. Peter's Key (Klíč svatého Petra) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:09:38.812965+00:00"
+        "planned_at": "2026-12-14T09:09:48.949089+00:00"
       },
       "source_repair_requested": {
         "source_id": "33846398",
-        "requested_at": "2026-12-13T03:42:10.251411+00:00"
+        "requested_at": "2026-12-14T09:09:51.044195+00:00"
       }
     },
     "23234": {
@@ -186495,7 +186501,7 @@
       "last_plan": {
         "source_id": "33856169",
         "display_name": "Dirty Soul (Duše jako kaviár) 4K CZ Dabing",
-        "planned_at": "2026-12-13T03:42:09.454799+00:00"
+        "planned_at": "2026-12-14T09:09:49.485447+00:00"
       },
       "source_repair_requested": {
         "source_id": "33856169",
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:09:42.560726+00:00"
+  "updated_at": "2026-12-14T09:09:51.044227+00:00"
 }
