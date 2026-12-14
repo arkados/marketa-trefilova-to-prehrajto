@@ -121731,6 +121731,12 @@
         "size_bytes": 2700000000,
         "prepared_at": "2026-11-10T14:16:24.113543+00:00",
         "relay_source_id": "33299236"
+      },
+      "claim": {
+        "worker_id": "302e9137e6b747a7bfd3ad3be7a5b3cd-shard-0",
+        "claimed_at": "2026-12-14T08:24:09.242083+00:00",
+        "lease_expires_at": "2026-12-14T14:24:09.242083+00:00",
+        "run_id": "49220069283"
       }
     },
     "34309": {
@@ -121763,7 +121769,7 @@
       "last_plan": {
         "source_id": "34908320",
         "display_name": "Pražská 5 1080p CZ Dabing",
-        "planned_at": "2026-12-12T13:59:56.852198+00:00"
+        "planned_at": "2026-12-14T08:24:09.868911+00:00"
       },
       "previous_target_id": "30983539",
       "prepared": {
@@ -410330,13 +410336,6 @@
           "source_id": "34338678",
           "reason": "Source detail has no authenticated download link; source_id=34338678",
           "permanent": false,
-          "attempted_at": "2026-12-09T19:19:05.612656+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34338678",
-          "reason": "Source detail has no authenticated download link; source_id=34338678",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:31:46.006336+00:00"
         },
         {
@@ -410345,16 +410344,23 @@
           "reason": "Request failed for https://sdilej.cz/34338678/nevesta-2026-cz-dabing-2160p-ultra-hd-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:22:16.817700+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34338678",
+          "reason": "Request failed for https://sdilej.cz/34338678/nevesta-2026-cz-dabing-2160p-ultra-hd-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:24:11.955526+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34338678",
         "display_name": "The Bride! (2026) 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:24:05.114857+00:00"
+        "planned_at": "2026-12-14T08:24:10.485096+00:00"
       },
       "source_repair_requested": {
         "source_id": "34338678",
-        "requested_at": "2026-12-13T03:22:16.817682+00:00"
+        "requested_at": "2026-12-14T08:24:11.955508+00:00"
       }
     },
     "12474": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:24:05.114878+00:00"
+  "updated_at": "2026-12-14T08:24:11.955531+00:00"
 }
