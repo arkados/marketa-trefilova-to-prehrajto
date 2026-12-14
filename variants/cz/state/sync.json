@@ -54243,13 +54243,6 @@
           "source_id": "33424861",
           "reason": "Source detail has no authenticated download link; source_id=33424861",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:09:41.752142+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33424861",
-          "reason": "Source detail has no authenticated download link; source_id=33424861",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:51:39.474533+00:00"
         },
         {
@@ -54258,6 +54251,13 @@
           "reason": "Request failed for https://sdilej.cz/33424861/na-titulni-strane-1974-3xcze-eng-fullhd-h264-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:33:22.838427+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33424861",
+          "reason": "Request failed for https://sdilej.cz/33424861/na-titulni-strane-1974-3xcze-eng-fullhd-h264-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:47:53.284874+00:00"
         }
       ],
       "last_plan": {
@@ -54267,7 +54267,7 @@
       },
       "source_repair_requested": {
         "source_id": "33424861",
-        "requested_at": "2026-12-13T03:33:22.838409+00:00"
+        "requested_at": "2026-12-14T08:47:53.284848+00:00"
       }
     },
     "10745": {
@@ -132373,13 +132373,6 @@
           "source_id": "34651094",
           "target_video_id": "30984866",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:41:19.221632+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34651094",
-          "target_video_id": "30984866",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:43:46.312905+00:00"
         },
         {
@@ -132388,6 +132381,13 @@
           "target_video_id": "30984866",
           "permanent": false,
           "attempted_at": "2026-12-12T14:16:38.517902+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34651094",
+          "target_video_id": "30984866",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:47:52.780567+00:00"
         }
       ],
       "last_plan": {
@@ -132401,12 +132401,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T17:58:19.721107+00:00",
         "relay_source_id": "34651094"
-      },
-      "claim": {
-        "worker_id": "314f6aaa5c34478eb7e13d52e7e942ce-shard-0",
-        "claimed_at": "2026-12-14T08:47:46.382284+00:00",
-        "lease_expires_at": "2026-12-14T14:47:46.382284+00:00",
-        "run_id": "49220069283"
       }
     },
     "11942": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:47:47.593484+00:00"
+  "updated_at": "2026-12-14T08:47:53.284882+00:00"
 }
