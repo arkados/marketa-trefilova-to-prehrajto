@@ -124281,7 +124281,7 @@
       "last_plan": {
         "source_id": "35067260",
         "display_name": "Ezop (Aesop) SD CZ Dabing",
-        "planned_at": "2026-12-12T13:56:12.483931+00:00"
+        "planned_at": "2026-12-14T08:18:03.787480+00:00"
       },
       "previous_target_id": "30983776",
       "prepared": {
@@ -157728,6 +157728,12 @@
         "size_bytes": 2500000000,
         "prepared_at": "2026-11-11T09:02:35.308931+00:00",
         "relay_source_id": "35265394"
+      },
+      "claim": {
+        "worker_id": "c2efb805ff434496a55f41d0920e5a67-shard-0",
+        "claimed_at": "2026-12-14T08:18:03.067340+00:00",
+        "lease_expires_at": "2026-12-14T14:18:03.067340+00:00",
+        "run_id": "49220069283"
       }
     },
     "12766": {
@@ -512035,16 +512041,23 @@
           "reason": "Request failed for https://sdilej.cz/34714887/tiger-woods-return-of-the-roar-2018-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:19:41.092114+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34714887",
+          "reason": "Request failed for https://sdilej.cz/34714887/tiger-woods-return-of-the-roar-2018-cz-dabing.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:18:05.956390+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34714887",
         "display_name": "Tiger Woods: Return of the Roar 720p CZ Dabing",
-        "planned_at": "2026-12-14T08:17:59.013249+00:00"
+        "planned_at": "2026-12-14T08:18:04.450259+00:00"
       },
       "source_repair_requested": {
         "source_id": "34714887",
-        "requested_at": "2026-12-13T03:19:41.092098+00:00"
+        "requested_at": "2026-12-14T08:18:05.956372+00:00"
       }
     },
     "31290": {
@@ -512315,5 +512328,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:17:59.013264+00:00"
+  "updated_at": "2026-12-14T08:18:05.956395+00:00"
 }
