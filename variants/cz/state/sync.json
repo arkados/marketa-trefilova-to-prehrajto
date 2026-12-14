@@ -135699,13 +135699,6 @@
           "source_id": "34650910",
           "target_video_id": "30985403",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:14:22.849718+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34650910",
-          "target_video_id": "30985403",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:12:44.372394+00:00"
         },
         {
@@ -135714,6 +135707,13 @@
           "target_video_id": "30985403",
           "permanent": false,
           "attempted_at": "2026-12-12T15:17:06.335359+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34650910",
+          "target_video_id": "30985403",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:27:19.441231+00:00"
         }
       ],
       "last_plan": {
@@ -135727,12 +135727,6 @@
         "size_bytes": 2000000000,
         "prepared_at": "2026-11-10T19:08:19.690238+00:00",
         "relay_source_id": "34650910"
-      },
-      "claim": {
-        "worker_id": "9f82ae18e434410a978450c192ef865e-shard-0",
-        "claimed_at": "2026-12-14T09:27:11.956474+00:00",
-        "lease_expires_at": "2026-12-14T15:27:11.956474+00:00",
-        "run_id": "49220069283"
       }
     },
     "2927": {
@@ -142114,7 +142108,7 @@
       "last_plan": {
         "source_id": "14705539",
         "display_name": "Valan: Valley of Angels (Valan - Az angyalok völgye) 720p CZ Dabing",
-        "planned_at": "2026-12-14T09:27:14.937153+00:00"
+        "planned_at": "2026-12-14T09:27:20.569667+00:00"
       },
       "previous_target_id": "30986601",
       "prepared": {
@@ -252402,13 +252396,6 @@
           "source_id": "34776094",
           "reason": "Source detail has no authenticated download link; source_id=34776094",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:18:57.545166+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34776094",
-          "reason": "Source detail has no authenticated download link; source_id=34776094",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:26:39.232788+00:00"
         },
         {
@@ -252417,6 +252404,13 @@
           "reason": "Request failed for https://sdilej.cz/34776094/babovresky-3-2015-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:50:09.686323+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34776094",
+          "reason": "Request failed for https://sdilej.cz/34776094/babovresky-3-2015-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:27:21.069351+00:00"
         }
       ],
       "last_plan": {
@@ -252426,7 +252420,7 @@
       },
       "source_repair_requested": {
         "source_id": "34776094",
-        "requested_at": "2026-12-13T03:50:09.686292+00:00"
+        "requested_at": "2026-12-14T09:27:21.069326+00:00"
       }
     },
     "14063": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:27:15.507178+00:00"
+  "updated_at": "2026-12-14T09:27:21.069360+00:00"
 }
