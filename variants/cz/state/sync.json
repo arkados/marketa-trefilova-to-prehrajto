@@ -505552,33 +505552,32 @@
           "attempted_at": "2026-12-13T02:55:52.918137+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "33063825",
-        "display_name": "Švábi 1080p CZ Dabing",
-        "planned_at": "2026-12-14T03:15:58.362256+00:00"
-      },
       "source_repair_requested": {
         "source_id": "33063825",
         "requested_at": "2026-12-13T02:55:52.918111+00:00"
       },
-      "claim": {
-        "worker_id": "4e5bf3a345264b38a00939dd2ac8f024-shard-0",
-        "claimed_at": "2026-12-14T03:15:58.890236+00:00",
-        "lease_expires_at": "2026-12-14T09:15:58.890236+00:00",
-        "run_id": "49188431330"
-      },
       "previous_target_id": "32066481",
-      "prepared": {
+      "upload": {
         "target_video_id": "32066481",
+        "display_name": "Švábi 1080p CZ Dabing",
+        "source_id": "33063825",
+        "source_url": "https://sdilej.cz/33063825/svabi-2025-cz-dab.1080p.mkv",
+        "source_filename": "Švábi 2025 CZ dab.1080p.mkv",
         "size_bytes": 4103608138,
-        "prepared_at": "2026-12-14T03:16:08.310280+00:00",
-        "relay_source_id": "33063825",
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9714198708534241,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
         "transfer_receipt": {
           "target_video_id": "32066481",
           "size_bytes": 4103608138,
           "source_bytes_read": 4103608138,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-14T03:23:00.517797+00:00"
       }
     },
     "15684": {
@@ -509627,5 +509626,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T03:22:55.933953+00:00"
+  "updated_at": "2026-12-14T03:23:00.517816+00:00"
 }
