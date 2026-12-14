@@ -120682,13 +120682,6 @@
           "source_id": "34751129",
           "target_video_id": "30983121",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:07:19.592096+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34751129",
-          "target_video_id": "30983121",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:05:19.746757+00:00"
         },
         {
@@ -120697,6 +120690,13 @@
           "target_video_id": "30983121",
           "permanent": false,
           "attempted_at": "2026-12-12T15:05:12.262633+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34751129",
+          "target_video_id": "30983121",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:15:32.609673+00:00"
         }
       ],
       "last_plan": {
@@ -120710,12 +120710,6 @@
         "size_bytes": 2800000000,
         "prepared_at": "2026-11-10T13:52:32.786540+00:00",
         "relay_source_id": "34751129"
-      },
-      "claim": {
-        "worker_id": "2d133ffca2d74db28dfc1f580ced2079-shard-0",
-        "claimed_at": "2026-12-14T09:15:23.169890+00:00",
-        "lease_expires_at": "2026-12-14T15:15:23.169890+00:00",
-        "run_id": "49220069283"
       }
     },
     "21739": {
@@ -156034,7 +156028,7 @@
       "last_plan": {
         "source_id": "22069348",
         "display_name": "Prípad pro rybáre (Případ pro rybáře) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T15:05:09.087805+00:00"
+        "planned_at": "2026-12-14T09:15:29.510927+00:00"
       },
       "previous_target_id": "30988344",
       "prepared": {
@@ -218635,13 +218629,6 @@
           "source_id": "31950649",
           "reason": "Source detail has no authenticated download link; source_id=31950649",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:05:21.698188+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31950649",
-          "reason": "Source detail has no authenticated download link; source_id=31950649",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:16:56.828836+00:00"
         },
         {
@@ -218650,16 +218637,23 @@
           "reason": "Request failed for https://sdilej.cz/31950649/prezidentka-2022-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:44:51.288105+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31950649",
+          "reason": "Request failed for https://sdilej.cz/31950649/prezidentka-2022-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:15:33.205181+00:00"
         }
       ],
       "last_plan": {
         "source_id": "31950649",
         "display_name": "Madam President SD CZ Dabing",
-        "planned_at": "2026-12-14T09:15:21.599725+00:00"
+        "planned_at": "2026-12-14T09:15:30.709325+00:00"
       },
       "source_repair_requested": {
         "source_id": "31950649",
-        "requested_at": "2026-12-13T03:44:51.288083+00:00"
+        "requested_at": "2026-12-14T09:15:33.205162+00:00"
       }
     },
     "7557": {
@@ -220301,7 +220295,7 @@
       "last_plan": {
         "source_id": "30135136",
         "display_name": "The Christmas Heart 720p CZ Dabing",
-        "planned_at": "2026-12-13T03:44:56.633542+00:00"
+        "planned_at": "2026-12-14T09:15:31.220477+00:00"
       },
       "source_repair_requested": {
         "source_id": "30135136",
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:15:24.429648+00:00"
+  "updated_at": "2026-12-14T09:15:33.205188+00:00"
 }
