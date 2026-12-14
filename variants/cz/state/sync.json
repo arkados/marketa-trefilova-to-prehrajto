@@ -94000,13 +94000,6 @@
           "source_id": "30311485",
           "reason": "Source detail has no authenticated download link; source_id=30311485",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:18:52.836896+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "30311485",
-          "reason": "Source detail has no authenticated download link; source_id=30311485",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:58:59.344228+00:00"
         },
         {
@@ -94015,6 +94008,13 @@
           "reason": "Request failed for https://sdilej.cz/30311485/poslusne-hlasim.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:36:38.407679+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "30311485",
+          "reason": "Request failed for https://sdilej.cz/30311485/poslusne-hlasim.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:55:44.182601+00:00"
         }
       ],
       "last_plan": {
@@ -94024,7 +94024,7 @@
       },
       "source_repair_requested": {
         "source_id": "30311485",
-        "requested_at": "2026-12-13T03:36:38.407652+00:00"
+        "requested_at": "2026-12-14T08:55:44.182575+00:00"
       }
     },
     "27387": {
@@ -134100,13 +134100,6 @@
           "source_id": "11263337",
           "target_video_id": "30985002",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:46:59.687130+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "11263337",
-          "target_video_id": "30985002",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:48:59.000137+00:00"
         },
         {
@@ -134115,6 +134108,13 @@
           "target_video_id": "30985002",
           "permanent": false,
           "attempted_at": "2026-12-12T14:24:12.305437+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "11263337",
+          "target_video_id": "30985002",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:55:41.757041+00:00"
         }
       ],
       "last_plan": {
@@ -134128,12 +134128,6 @@
         "size_bytes": 1400000000,
         "prepared_at": "2026-11-10T18:30:17.466007+00:00",
         "relay_source_id": "11263337"
-      },
-      "claim": {
-        "worker_id": "47983051eab44e7c8360cfc1a79c9da4-shard-0",
-        "claimed_at": "2026-12-14T08:55:34.566467+00:00",
-        "lease_expires_at": "2026-12-14T14:55:34.566467+00:00",
-        "run_id": "49220069283"
       }
     },
     "3022": {
@@ -135423,7 +135417,7 @@
       "last_plan": {
         "source_id": "33746515",
         "display_name": "Taps 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:55:36.200071+00:00"
+        "planned_at": "2026-12-14T08:55:43.581393+00:00"
       },
       "previous_target_id": "30985386",
       "prepared": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:55:36.989421+00:00"
+  "updated_at": "2026-12-14T08:55:44.182609+00:00"
 }
