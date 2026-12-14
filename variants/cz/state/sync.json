@@ -122094,6 +122094,12 @@
         "size_bytes": 838700000,
         "prepared_at": "2026-11-10T14:18:41.862697+00:00",
         "relay_source_id": "33992687"
+      },
+      "claim": {
+        "worker_id": "3eee80e3d6014aae8f9f5864e487a934-shard-0",
+        "claimed_at": "2026-12-14T08:32:20.827379+00:00",
+        "lease_expires_at": "2026-12-14T14:32:20.827379+00:00",
+        "run_id": "49220069283"
       }
     },
     "12694": {
@@ -189821,7 +189827,7 @@
       "last_plan": {
         "source_id": "31596102",
         "display_name": "Husband to Rent (Hodinový manžel) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:05:41.419945+00:00"
+        "planned_at": "2026-12-14T08:32:21.539688+00:00"
       },
       "previous_target_id": "31155358",
       "prepared": {
@@ -440269,13 +440275,6 @@
           "source_id": "34059383",
           "reason": "Source detail has no authenticated download link; source_id=34059383",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:11:05.856243+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34059383",
-          "reason": "Source detail has no authenticated download link; source_id=34059383",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:39:16.928672+00:00"
         },
         {
@@ -440284,16 +440283,23 @@
           "reason": "Request failed for https://sdilej.cz/34059383/predator-4-evoluce-2018-uhdr-cz-en.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:26:03.925054+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34059383",
+          "reason": "Request failed for https://sdilej.cz/34059383/predator-4-evoluce-2018-uhdr-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:32:23.669650+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34059383",
         "display_name": "The Predator 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:32:16.767098+00:00"
+        "planned_at": "2026-12-14T08:32:22.112749+00:00"
       },
       "source_repair_requested": {
         "source_id": "34059383",
-        "requested_at": "2026-12-13T03:26:03.925031+00:00"
+        "requested_at": "2026-12-14T08:32:23.669633+00:00"
       }
     },
     "23739": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:32:16.767114+00:00"
+  "updated_at": "2026-12-14T08:32:23.669655+00:00"
 }
