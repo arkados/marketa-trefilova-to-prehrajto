@@ -26,3 +26,11 @@ Zdroje FastShare mají ID `fastshare:<číslo>`. Řádky manifestu z neaktivníh
 hostitele se nenahrávají, ale dál blokují duplicity: identita filmu a jazykové
 varianty, nahrané cíle, všechna známá ID zdrojů i živá kontrola názvu na
 Přehraj.to platí pro oba hostitele.
+
+## Kde běží
+
+Produkce běží na serveru FORPSI `uploaders-2` jako služby
+`marketa-trefilova-to-prehrajto@prepare`, `@continuous` a `@repair`
+(viz `deploy/forpsi/README.md`). Workflow v GitHub Actions jsou vypnutá a
+`AUTOMATION_ENABLED` je `false`; nikdy nepouštěj obě místa najednou proti
+stejnému účtu Přehraj.to. Stav a body obnovy zůstávají v `main` na GitHubu.

@@ -1,0 +1,30 @@
+[Unit]
+Description=Marketa Trefilova: FastShare to Prehraj.to (%i)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=marketa-sync
+Group=marketa-sync
+StateDirectory=marketa-trefilova-to-prehrajto
+StateDirectoryMode=0750
+WorkingDirectory=/var/lib/marketa-trefilova-to-prehrajto/%i
+EnvironmentFile=/etc/marketa-trefilova-to-prehrajto/runtime.env
+Environment=HF_HOME=/var/lib/marketa-trefilova-to-prehrajto/huggingface
+Environment=HF_HUB_DISABLE_XET=1
+Environment=FASTSHARE_SESSION_CACHE_DIR=/var/lib/marketa-trefilova-to-prehrajto/fastshare-sessions
+Environment=WHISPER_CPU_THREADS=2 WHISPER_NUM_WORKERS=1
+Environment="GIT_SSH_COMMAND=ssh -o BatchMode=yes -o StrictHostKeyChecking=yes"
+ExecStart=/opt/marketa-trefilova-to-prehrajto/run %i
+Restart=always
+RestartSec=60
+# The host also runs the FastShare films uploader; it keeps CPU priority.
+Nice=5
+CPUWeight=50
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
