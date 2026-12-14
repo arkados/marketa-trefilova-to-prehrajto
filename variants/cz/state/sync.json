@@ -124800,6 +124800,12 @@
         "size_bytes": 2100000000,
         "prepared_at": "2026-11-10T14:49:56.897260+00:00",
         "relay_source_id": "34470304"
+      },
+      "claim": {
+        "worker_id": "9a9ff0caaf78463f80b9105dc8b014ef-shard-0",
+        "claimed_at": "2026-12-14T08:43:15.163964+00:00",
+        "lease_expires_at": "2026-12-14T14:43:15.163964+00:00",
+        "run_id": "49220069283"
       }
     },
     "12710": {
@@ -124835,7 +124841,7 @@
       "last_plan": {
         "source_id": "34710916",
         "display_name": "The Great Nothing 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:12:40.321018+00:00"
+        "planned_at": "2026-12-14T08:43:15.786056+00:00"
       },
       "previous_target_id": "30983802",
       "prepared": {
@@ -465325,13 +465331,6 @@
           "source_id": "34063786",
           "reason": "Source detail has no authenticated download link; source_id=34063786",
           "permanent": false,
-          "attempted_at": "2026-12-09T20:46:15.996544+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34063786",
-          "reason": "Source detail has no authenticated download link; source_id=34063786",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:48:11.057978+00:00"
         },
         {
@@ -465340,16 +465339,23 @@
           "reason": "Request failed for https://sdilej.cz/34063786/zakladni-instinkt-2-2006-up-uhdr-cz-en.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:31:21.342281+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34063786",
+          "reason": "Request failed for https://sdilej.cz/34063786/zakladni-instinkt-2-2006-up-uhdr-cz-en.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:43:17.821119+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34063786",
         "display_name": "Basic Instinct 2 4K CZ Dabing",
-        "planned_at": "2026-12-14T08:43:11.090742+00:00"
+        "planned_at": "2026-12-14T08:43:16.352761+00:00"
       },
       "source_repair_requested": {
         "source_id": "34063786",
-        "requested_at": "2026-12-13T03:31:21.342265+00:00"
+        "requested_at": "2026-12-14T08:43:17.821102+00:00"
       }
     },
     "11975": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:43:11.090757+00:00"
+  "updated_at": "2026-12-14T08:43:17.821124+00:00"
 }
