@@ -131397,13 +131397,6 @@
           "source_id": "34884217",
           "reason": "Source detail has no authenticated download link; source_id=34884217",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:37:03.152031+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34884217",
-          "reason": "Source detail has no authenticated download link; source_id=34884217",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:06:19.154664+00:00"
         },
         {
@@ -131412,16 +131405,23 @@
           "reason": "Request failed for https://sdilej.cz/34884217/velky-draft-2014-cz-dabing-1080p-fhd.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:40:06.942592+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "34884217",
+          "reason": "Request failed for https://sdilej.cz/34884217/velky-draft-2014-cz-dabing-1080p-fhd.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:04:11.017189+00:00"
         }
       ],
       "last_plan": {
         "source_id": "34884217",
         "display_name": "Draft Day 1080p CZ Dabing",
-        "planned_at": "2026-12-14T09:03:57.944141+00:00"
+        "planned_at": "2026-12-14T09:04:08.921341+00:00"
       },
       "source_repair_requested": {
         "source_id": "34884217",
-        "requested_at": "2026-12-13T03:40:06.942576+00:00"
+        "requested_at": "2026-12-14T09:04:11.017170+00:00"
       }
     },
     "20634": {
@@ -132890,7 +132890,7 @@
       "last_plan": {
         "source_id": "34883792",
         "display_name": "Escape from Pretoria 1080p CZ Dabing",
-        "planned_at": "2026-12-13T03:40:12.874704+00:00"
+        "planned_at": "2026-12-14T09:04:09.423157+00:00"
       },
       "source_repair_requested": {
         "source_id": "34883792",
@@ -150340,7 +150340,7 @@
       "last_plan": {
         "source_id": "34528200",
         "display_name": "Stín smrtihlava 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:32:08.887183+00:00"
+        "planned_at": "2026-12-14T09:04:08.369822+00:00"
       },
       "previous_target_id": "30987645",
       "prepared": {
@@ -150348,6 +150348,12 @@
         "size_bytes": 3200000000,
         "prepared_at": "2026-11-11T05:33:32.582515+00:00",
         "relay_source_id": "34528200"
+      },
+      "claim": {
+        "worker_id": "bdc613ba73654411b6989d7bc7bd7db5-shard-0",
+        "claimed_at": "2026-12-14T09:04:10.481758+00:00",
+        "lease_expires_at": "2026-12-14T15:04:10.481758+00:00",
+        "run_id": "49220069283"
       }
     },
     "13978": {
@@ -512424,5 +512430,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:04:02.234463+00:00"
+  "updated_at": "2026-12-14T09:04:11.017194+00:00"
 }
