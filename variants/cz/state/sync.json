@@ -124407,7 +124407,7 @@
       "last_plan": {
         "source_id": "8555407",
         "display_name": "Podnájemníci SD CZ Dabing",
-        "planned_at": "2026-12-12T13:57:43.265622+00:00"
+        "planned_at": "2026-12-14T08:20:34.713075+00:00"
       },
       "previous_target_id": "30983781",
       "prepared": {
@@ -189059,6 +189059,12 @@
         "size_bytes": 2200000000,
         "prepared_at": "2026-11-18T14:40:10.825054+00:00",
         "relay_source_id": "34898015"
+      },
+      "claim": {
+        "worker_id": "55eb762497cf42308870e3588af2891e-shard-0",
+        "claimed_at": "2026-12-14T08:20:34.039001+00:00",
+        "lease_expires_at": "2026-12-14T14:20:34.039001+00:00",
+        "run_id": "49220069283"
       }
     },
     "3384": {
@@ -512281,16 +512287,23 @@
           "reason": "Request failed for https://sdilej.cz/27693129/mandragora-1971-.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:20:38.936497+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "27693129",
+          "reason": "Request failed for https://sdilej.cz/27693129/mandragora-1971-.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:20:36.828763+00:00"
         }
       ],
       "last_plan": {
         "source_id": "27693129",
         "display_name": "Mandragora (1971) SD CZ Dabing",
-        "planned_at": "2026-12-14T08:20:29.802605+00:00"
+        "planned_at": "2026-12-14T08:20:35.302800+00:00"
       },
       "source_repair_requested": {
         "source_id": "27693129",
-        "requested_at": "2026-12-13T03:20:38.936481+00:00"
+        "requested_at": "2026-12-14T08:20:36.828746+00:00"
       }
     },
     "31286": {
@@ -512378,5 +512391,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:20:29.802620+00:00"
+  "updated_at": "2026-12-14T08:20:36.828768+00:00"
 }
