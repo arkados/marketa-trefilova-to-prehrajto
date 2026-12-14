@@ -135736,13 +135736,6 @@
           "source_id": "15358349",
           "target_video_id": "30985402",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:14:54.863855+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "15358349",
-          "target_video_id": "30985402",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:13:24.896537+00:00"
         },
         {
@@ -135751,6 +135744,13 @@
           "target_video_id": "30985402",
           "permanent": false,
           "attempted_at": "2026-12-12T15:17:46.912821+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "15358349",
+          "target_video_id": "30985402",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:28:15.188865+00:00"
         }
       ],
       "last_plan": {
@@ -135764,12 +135764,6 @@
         "size_bytes": 2300000000,
         "prepared_at": "2026-11-10T19:08:18.210220+00:00",
         "relay_source_id": "15358349"
-      },
-      "claim": {
-        "worker_id": "d21f93b8729c4e24b1e92ce3f68af150-shard-0",
-        "claimed_at": "2026-12-14T09:28:09.108543+00:00",
-        "lease_expires_at": "2026-12-14T15:28:09.108543+00:00",
-        "run_id": "49220069283"
       }
     },
     "26901": {
@@ -259018,13 +259012,6 @@
           "source_id": "31296729",
           "reason": "Source detail has no authenticated download link; source_id=31296729",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:20:17.167224+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "31296729",
-          "reason": "Source detail has no authenticated download link; source_id=31296729",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:27:51.728577+00:00"
         },
         {
@@ -259033,6 +259020,13 @@
           "reason": "Request failed for https://sdilej.cz/31296729/mizerove-na-zivot-a-na-smrt-2024-2160p-eac3-ces-eng-.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:50:38.176094+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "31296729",
+          "reason": "Request failed for https://sdilej.cz/31296729/mizerove-na-zivot-a-na-smrt-2024-2160p-eac3-ces-eng-.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:28:15.700697+00:00"
         }
       ],
       "last_plan": {
@@ -259042,7 +259036,7 @@
       },
       "source_repair_requested": {
         "source_id": "31296729",
-        "requested_at": "2026-12-13T03:50:38.176069+00:00"
+        "requested_at": "2026-12-14T09:28:15.700671+00:00"
       }
     },
     "25010": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:28:10.278792+00:00"
+  "updated_at": "2026-12-14T09:28:15.700704+00:00"
 }
