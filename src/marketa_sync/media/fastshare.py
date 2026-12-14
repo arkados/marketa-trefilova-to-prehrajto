@@ -41,6 +41,8 @@ COOKIE_DOMAINS = ("fastshare.cz", "fastshare.cloud")
 ID_PREFIX = "fastshare:"
 PAGE_SIZE = 200
 MAX_PAGES = 50
+# A lookup searches the file's own name, so its file is on the first pages.
+LOOKUP_PAGES = 5
 TOKEN_RE = re.compile(r"^[A-Za-z0-9]{16,128}$")
 DOWNLOAD_RE = re.compile(
     r"https://((?:data\d{0,3}|s\d{1,3})\.fastshare\.cloud)/download\.php\?id=(\d+)"
@@ -190,6 +192,48 @@ def parse_detail_page(html_text: str, candidate: Candidate) -> Candidate:
     )
 
 
+def lookup_term(candidate: Candidate) -> str:
+    name = candidate.filename or candidate.title or ""
+    stem, _, extension = name.rpartition(".")
+    return search_term(stem if stem and extension.lower() in VIDEO_EXTENSIONS else name)
+
+
+def resolve_download(get, candidate: Candidate) -> Candidate:
+    """Find the current download link of one file.
+
+    The detail page shows a deleted-file notice instead of the link to
+    clients outside Czechia and Slovakia, such as GitHub runners, although
+    the data hosts serve them. The search API lists the link everywhere, so
+    the file is looked up there by its own name; the page is only a fallback.
+    """
+    if not stable_detail_url(candidate.url, candidate.source_id):
+        raise FastShareError("Unexpected FastShare detail address")
+    term = lookup_term(candidate)
+    for page in range(1, LOOKUP_PAGES + 1 if term else 1):
+        try:
+            rows, total = parse_search_json(get(search_url(term, page)).json(), term)
+        except ValueError:
+            raise FastShareError("Unrecognized FastShare search response") from None
+        found = next((row for row in rows if row.source_id == candidate.source_id and row.download_url), None)
+        if found:
+            return replace(
+                candidate,
+                title=found.filename,
+                filename=found.filename,
+                mime_type=found.mime_type,
+                video_codec=found.video_codec or candidate.video_codec,
+                download_url=found.download_url,
+                sample_url=found.download_url,
+            )
+        if page * PAGE_SIZE >= total:
+            break
+    response = get(candidate.url)
+    final = urllib.parse.urlsplit(str(getattr(response, "url", "") or candidate.url))
+    if final.hostname != DETAIL_HOST or final.path.split("/")[1:2] != [file_id(candidate.source_id)]:
+        raise FastShareError("FastShare detail address changed")
+    return parse_detail_page(response.text, candidate)
+
+
 def session_token(session: requests.Session) -> str | None:
     cookies = getattr(session, "cookies", None)
     if not isinstance(cookies, requests.cookies.RequestsCookieJar):
@@ -324,13 +368,8 @@ class FastShareSource:
         return "", self.refresh_approved(candidate, session=session)
 
     def refresh_approved(self, candidate: Candidate, *, session: requests.Session | None = None) -> Candidate:
-        if not stable_detail_url(candidate.url, candidate.source_id):
-            raise FastShareError("Unexpected FastShare detail address")
-        response = self._get(candidate.url, session=session) if session is not None else self._get(candidate.url)
-        final = urllib.parse.urlsplit(str(getattr(response, "url", "") or candidate.url))
-        if final.hostname != DETAIL_HOST or final.path.split("/")[1:2] != [file_id(candidate.source_id)]:
-            raise FastShareError("FastShare detail address changed")
-        detail = parse_detail_page(response.text, candidate)
+        detail = resolve_download(
+            (lambda url: self._get(url, session=session)) if session is not None else self._get, candidate)
         if session is not None:
             # Upload workers stream the file next. Never relay an error page.
             verify_download(session, detail)

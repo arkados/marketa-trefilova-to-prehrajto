@@ -34,6 +34,9 @@ SECRET = "fixture-password-never-logged"
 DETAIL = """<html><head><title>The.Film.2000.1080p.CZ.titulky.mkv online ke zhlédnutí a stažení| FastShare.cloud</title></head>
 <body><a href="https://data7.fastshare.cloud/download.php?id=4242&the.film.2000.1080p.mkv">Stáhnout</a></body></html>"""
 REMOVED = "<html><head><title>FastShare.cloud</title></head><body><p>Tento soubor již není dostupný</p></body></html>"
+# What FastShare serves a logged-in GitHub runner (US address) for every file.
+GEO_BLOCKED = ("<html><head><title>The.Film.2000.1080p.CZ.titulky.mkv online ke zhlédnutí a stažení| FastShare.cloud"
+               "</title></head><body><a href='/odhlasit'>Odhlásit se</a><p>Soubor byl smazán.</p></body></html>")
 ACCOUNT = "<html><body><a href='/odhlasit'>Odhlásit se</a><p>Neomezené stahování: Aktivní</p></body></html>"
 
 
@@ -87,6 +90,12 @@ def api_file(number, filename, *, download_id=None, resolution="1080p"):
 
 def search_payload(files, total):
     return {"search": {"total": str(total), "file": files}}
+
+
+def lookup_reply(number=4242, filename="The.Film.2000.1080p.CZ.titulky.mkv", host="data7"):
+    row = api_file(number, filename)
+    row["download_url"] = f"https://{host}.fastshare.cloud/download.php?id={number}"
+    return Reply(payload=search_payload([row], 1))
 
 
 def fs_candidate(number="4242", **changes):
@@ -184,9 +193,7 @@ def test_removed_file_is_unavailable_and_a_page_without_its_link_is_an_error():
 
 
 def test_discovery_claims_no_page_subtitles_for_fastshare(monkeypatch):
-    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL + '<video><track srclang="cs" src="x"></video>',
-                                                    url="https://fastshare.cloud/4242/x")],
-                                cls=FastShareEnglishProvider)
+    provider, _ = provider_with(monkeypatch, [lookup_reply()], cls=FastShareEnglishProvider)
     html, detail = provider.detail_page(fs_candidate())
     assert html == "" and detail.download_url.endswith("id=4242")
 
@@ -201,7 +208,7 @@ def test_upload_refresh_proves_media_with_a_one_byte_range(monkeypatch):
     media = Reply(206, headers={"Content-Type": "application/force-download",
                                 "Content-Range": "bytes 0-0/1989632275"})
     session = download_session(media)
-    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL, url="https://fastshare.cloud/4242/x")])
+    provider, _ = provider_with(monkeypatch, [lookup_reply()])
     detail = provider.refresh_approved(fs_candidate(), session=session)
     assert detail.download_url == "https://data7.fastshare.cloud/download.php?id=4242"
     assert session.get.call_args.kwargs["headers"]["Range"] == "bytes=0-0"
@@ -213,16 +220,86 @@ def test_upload_refresh_proves_media_with_a_one_byte_range(monkeypatch):
     (Reply(200, headers={"Content-Type": "video/x-matroska"}), fastshare.FastShareError),
 ])
 def test_upload_refresh_refuses_a_page_or_missing_file(monkeypatch, reply, error):
-    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL, url="https://fastshare.cloud/4242/x")])
+    provider, _ = provider_with(monkeypatch, [lookup_reply()])
     with pytest.raises(error):
         provider.refresh_approved(fs_candidate(), session=download_session(reply))
 
 
 @pytest.mark.parametrize("url", ["https://fastshare.cloud/9999/x", "https://evil.example/4242/x"])
 def test_upload_refresh_refuses_a_redirect_to_another_file(monkeypatch, url):
-    provider, _ = provider_with(monkeypatch, [Reply(text=DETAIL, url=url)])
+    provider, _ = provider_with(monkeypatch, [Reply(payload=search_payload([], 0)), Reply(text=DETAIL, url=url)])
     with pytest.raises(fastshare.FastShareError):
         provider.refresh_approved(fs_candidate(), session=download_session(Reply(206)))
+
+
+def test_runner_outside_czechia_takes_the_link_from_the_api_not_the_page(monkeypatch):
+    # Regression: the detail page shows GitHub runners "Soubor byl smazán."
+    # without a link, so every FastShare candidate failed and no film passed.
+    provider, calls = provider_with(monkeypatch, [lookup_reply(host="data3"), Reply(text=GEO_BLOCKED)],
+                                    cls=FastShareEnglishProvider)
+    html, detail = provider.detail_page(fs_candidate(filename="The.Film.2000.1080p.CZ.titulky.mkv"))
+    assert html == ""
+    assert detail.download_url == detail.sample_url == "https://data3.fastshare.cloud/download.php?id=4242"
+    assert detail.filename == "The.Film.2000.1080p.CZ.titulky.mkv"
+    assert len(calls) == 1 and parse_qs(urlsplit(calls[0]).query)["term"] == ["The Film 2000 1080p CZ titulky"]
+
+
+def test_lookup_skips_other_files_and_pages_on_to_the_one_asked_for(monkeypatch):
+    first = Reply(payload=search_payload([api_file(n, f"The.Film.{n}.mkv") for n in range(1, 200)], 250))
+    second = Reply(payload=search_payload([api_file(4242, "The.Film.2000.1080p.mkv")], 250))
+    provider, calls = provider_with(monkeypatch, [first, second])
+    detail = provider.refresh_approved(fs_candidate())
+    assert detail.download_url == "https://data7.fastshare.cloud/download.php?id=4242"
+    assert [parse_qs(urlsplit(url).query)["page"] for url in calls] == [["1"], ["2"]]
+
+
+def test_a_file_the_api_does_not_list_falls_back_to_its_detail_page(monkeypatch):
+    provider, calls = provider_with(monkeypatch, [Reply(payload=search_payload([api_file(1, "Other.mkv")], 1)),
+                                                  Reply(text=DETAIL, url="https://fastshare.cloud/4242/x")])
+    detail = provider.refresh_approved(fs_candidate())
+    assert detail.download_url == "https://data7.fastshare.cloud/download.php?id=4242"
+    assert calls[1] == fs_candidate().url
+
+
+def test_a_blocked_page_is_a_retryable_error_never_a_removed_source(monkeypatch):
+    # Outside Czechia the page claims every file is deleted. That must not
+    # drop a source as removed; the film is only retried.
+    provider, _ = provider_with(monkeypatch, [Reply(payload=search_payload([], 0)),
+                                              Reply(text=GEO_BLOCKED, url="https://fastshare.cloud/4242/x")])
+    with pytest.raises(fastshare.FastShareError) as raised:
+        provider.refresh_approved(fs_candidate())
+    assert not isinstance(raised.value, SourceUnavailable)
+
+
+def test_an_unrecognized_lookup_reply_is_an_error(monkeypatch):
+    provider, _ = provider_with(monkeypatch, [Reply(text="<html>challenge</html>")])
+    with pytest.raises(fastshare.FastShareError):
+        provider.refresh_approved(fs_candidate())
+
+
+def test_lookup_term_is_the_filename_without_its_extension():
+    assert fastshare.lookup_term(fs_candidate(filename="Mazací hlava (1977).mkv")) == "Mazaci hlava 1977"
+    assert fastshare.lookup_term(fs_candidate(filename=None, title="Film 2000 mkv")) == "Film 2000 mkv"
+
+
+def test_fastshare_subtitles_work_where_the_detail_page_is_blocked(monkeypatch):
+    session = requests.Session()
+    fastshare.activate(session, TOKEN)
+    replies = [lookup_reply(host="data3"),
+               Reply(206, headers={"Content-Type": "application/force-download", "Content-Range": "bytes 0-0/10"})]
+    requested = []
+
+    def get(url, *a, **k):
+        requested.append(url)
+        return replies.pop(0)
+    session.get = get
+    seen = []
+    monkeypatch.setattr("marketa_sync.media.subtitle_media._extract_embedded",
+                        lambda resolved, source_id, *, deadline: seen.append(resolved) or (b"1", {}))
+    extract_original(session, {"source_id": "fastshare:4242", "source_url": "https://fastshare.cloud/4242/x",
+                               "source_filename": "The.Film.2000.1080p.CZ.titulky.mkv"})
+    assert seen == ["https://data3.fastshare.cloud/download.php?id=4242"]
+    assert not any(url.startswith("https://fastshare.cloud/") for url in requested)
 
 
 def test_unstable_fastshare_rows_are_not_sources():
@@ -583,7 +660,7 @@ def test_subtitles_never_contact_the_inactive_host():
 def test_fastshare_subtitles_read_the_embedded_track(monkeypatch):
     session = requests.Session()
     fastshare.activate(session, TOKEN)
-    replies = [Reply(text=DETAIL, url="https://fastshare.cloud/4242/x"),
+    replies = [lookup_reply(),
                Reply(206, headers={"Content-Type": "application/force-download",
                                    "Content-Range": "bytes 0-0/10"})]
     session.get = lambda *a, **k: replies.pop(0)
