@@ -26,7 +26,11 @@ RELEASE_NOISE_RE = re.compile(
 
 def normalize_title(value: str) -> str:
     value = unicodedata.normalize("NFKD", value or "")
-    value = "".join(char for char in value if not unicodedata.combining(char))
+    # Zero-width characters inside a word ("Tatí\u200bnka") are no break.
+    value = "".join(
+        char for char in value
+        if not unicodedata.combining(char) and unicodedata.category(char) != "Cf"
+    )
     value = value.lower().replace("&", " a ")
     value = YEAR_RE.sub(" ", value)
     value = RELEASE_NOISE_RE.sub(" ", value)
@@ -35,10 +39,17 @@ def normalize_title(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+def compact_title(value: str) -> str:
+    """The normalized title without spaces, for names split inside words."""
+    return normalize_title(value).replace(" ", "")
+
+
 def similarity(first: str, second: str) -> float:
-    return difflib.SequenceMatcher(
-        None, normalize_title(first), normalize_title(second)
-    ).ratio()
+    return max(
+        difflib.SequenceMatcher(None, normalize_title(first), normalize_title(second)).ratio(),
+        # "Tati nka do poleps ovny" is "Tatinka do polepsovny" broken apart.
+        difflib.SequenceMatcher(None, compact_title(first), compact_title(second)).ratio(),
+    )
 
 
 @dataclass(frozen=True)
@@ -61,9 +72,15 @@ def classify_candidate(
     aliases = [alias for alias in (film.title, film.original_title) if alias]
     normalized_candidate = normalize_title(candidate_title)
     scores = [similarity(candidate_title, alias) for alias in aliases]
+    compact_candidate = compact_title(candidate_title)
     contains = any(
         len(normalize_title(alias)) >= 4
-        and normalize_title(alias) in normalized_candidate
+        and (
+            normalize_title(alias) in normalized_candidate
+            # Only multi-word titles: their words must all appear in order.
+            or (len(normalize_title(alias).split()) > 1
+                and compact_title(alias) in compact_candidate)
+        )
         for alias in aliases
     )
     score = max(scores or [0.0])
