@@ -50909,13 +50909,6 @@
           "source_id": "33854170",
           "reason": "Source detail has no authenticated download link; source_id=33854170",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:08:57.259285+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33854170",
-          "reason": "Source detail has no authenticated download link; source_id=33854170",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:51:08.748378+00:00"
         },
         {
@@ -50924,6 +50917,13 @@
           "reason": "Request failed for https://sdilej.cz/33854170/bohove-musi-byt-sileni-1980-1080p-en-cz.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:33:08.549828+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33854170",
+          "reason": "Request failed for https://sdilej.cz/33854170/bohove-musi-byt-sileni-1980-1080p-en-cz.mp4 (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:47:16.465643+00:00"
         }
       ],
       "last_plan": {
@@ -50933,7 +50933,7 @@
       },
       "source_repair_requested": {
         "source_id": "33854170",
-        "requested_at": "2026-12-13T03:33:08.549805+00:00"
+        "requested_at": "2026-12-14T08:47:16.465620+00:00"
       }
     },
     "22282": {
@@ -150123,13 +150123,6 @@
           "source_id": "34720493",
           "target_video_id": "30987629",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:40:44.911566+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "34720493",
-          "target_video_id": "30987629",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:43:16.739854+00:00"
         },
         {
@@ -150138,6 +150131,13 @@
           "target_video_id": "30987629",
           "permanent": false,
           "attempted_at": "2026-12-12T14:15:59.828059+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "34720493",
+          "target_video_id": "30987629",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:47:15.939455+00:00"
         }
       ],
       "last_plan": {
@@ -150151,12 +150151,6 @@
         "size_bytes": 2900000000,
         "prepared_at": "2026-11-11T05:29:45.860849+00:00",
         "relay_source_id": "34720493"
-      },
-      "claim": {
-        "worker_id": "9b221f1b5a334776a3570d00d1bf3c21-shard-0",
-        "claimed_at": "2026-12-14T08:47:08.756830+00:00",
-        "lease_expires_at": "2026-12-14T14:47:08.756830+00:00",
-        "run_id": "49220069283"
       }
     },
     "28541": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:47:09.880327+00:00"
+  "updated_at": "2026-12-14T08:47:16.465651+00:00"
 }
