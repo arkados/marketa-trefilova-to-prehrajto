@@ -163295,13 +163295,6 @@
           "source_id": "25693555",
           "target_video_id": "31018952",
           "permanent": false,
-          "attempted_at": "2026-12-11T09:09:51.583731+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "25693555",
-          "target_video_id": "31018952",
-          "permanent": false,
           "attempted_at": "2026-12-11T13:08:18.379546+00:00"
         },
         {
@@ -163310,6 +163303,13 @@
           "target_video_id": "31018952",
           "permanent": false,
           "attempted_at": "2026-12-12T15:09:11.406223+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "25693555",
+          "target_video_id": "31018952",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:19:43.962257+00:00"
         }
       ],
       "last_plan": {
@@ -163323,12 +163323,6 @@
         "size_bytes": 3500000000,
         "prepared_at": "2026-11-13T21:20:19.359119+00:00",
         "relay_source_id": "25693555"
-      },
-      "claim": {
-        "worker_id": "90c8634f87ae42d3a99d8499fbbc835a-shard-0",
-        "claimed_at": "2026-12-14T09:19:35.967494+00:00",
-        "lease_expires_at": "2026-12-14T15:19:35.967494+00:00",
-        "run_id": "49220069283"
       }
     },
     "28247": {
@@ -228954,13 +228948,6 @@
           "source_id": "33040464",
           "reason": "Source detail has no authenticated download link; source_id=33040464",
           "permanent": false,
-          "attempted_at": "2026-12-09T22:09:29.919807+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33040464",
-          "reason": "Source detail has no authenticated download link; source_id=33040464",
-          "permanent": false,
           "attempted_at": "2026-12-11T00:19:54.216217+00:00"
         },
         {
@@ -228969,6 +228956,13 @@
           "reason": "Request failed for https://sdilej.cz/33040464/carodejka-druha-cast-2025-fantasy-usa-ariana-grande-czdab-uhdr.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:46:43.650776+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33040464",
+          "reason": "Request failed for https://sdilej.cz/33040464/carodejka-druha-cast-2025-fantasy-usa-ariana-grande-czdab-uhdr.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T09:19:44.469354+00:00"
         }
       ],
       "last_plan": {
@@ -228978,7 +228972,7 @@
       },
       "source_repair_requested": {
         "source_id": "33040464",
-        "requested_at": "2026-12-13T03:46:43.650753+00:00"
+        "requested_at": "2026-12-14T09:19:44.469328+00:00"
       }
     },
     "25569": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:19:39.509691+00:00"
+  "updated_at": "2026-12-14T09:19:44.469362+00:00"
 }
