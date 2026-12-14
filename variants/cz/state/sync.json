@@ -41525,13 +41525,6 @@
           "source_id": "33911744",
           "reason": "Source detail has no authenticated download link; source_id=33911744",
           "permanent": false,
-          "attempted_at": "2026-12-09T21:06:26.761209+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33911744",
-          "reason": "Source detail has no authenticated download link; source_id=33911744",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:49:43.544557+00:00"
         },
         {
@@ -41540,6 +41533,13 @@
           "reason": "Request failed for https://sdilej.cz/33911744/gallipoli-1981-valec.drama-australie-mark-lee-mel-gibson-czdab.1080p.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:32:09.492943+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33911744",
+          "reason": "Request failed for https://sdilej.cz/33911744/gallipoli-1981-valec.drama-australie-mark-lee-mel-gibson-czdab.1080p.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:45:22.068016+00:00"
         }
       ],
       "last_plan": {
@@ -41549,7 +41549,7 @@
       },
       "source_repair_requested": {
         "source_id": "33911744",
-        "requested_at": "2026-12-13T03:32:09.492926+00:00"
+        "requested_at": "2026-12-14T08:45:22.067975+00:00"
       }
     },
     "32302": {
@@ -133786,13 +133786,6 @@
           "source_id": "15342199",
           "target_video_id": "30984988",
           "permanent": false,
-          "attempted_at": "2026-12-11T08:39:32.149669+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "15342199",
-          "target_video_id": "30984988",
-          "permanent": false,
           "attempted_at": "2026-12-11T12:42:02.155974+00:00"
         },
         {
@@ -133801,6 +133794,13 @@
           "target_video_id": "30984988",
           "permanent": false,
           "attempted_at": "2026-12-12T14:14:26.549296+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "15342199",
+          "target_video_id": "30984988",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:45:19.735078+00:00"
         }
       ],
       "last_plan": {
@@ -133814,12 +133814,6 @@
         "size_bytes": 4600000000,
         "prepared_at": "2026-11-10T18:27:44.097179+00:00",
         "relay_source_id": "15342199"
-      },
-      "claim": {
-        "worker_id": "c853b8d238fb4df6b881c76e7ada8ef9-shard-0",
-        "claimed_at": "2026-12-14T08:45:13.896784+00:00",
-        "lease_expires_at": "2026-12-14T14:45:13.896784+00:00",
-        "run_id": "49220069283"
       }
     },
     "22451": {
@@ -141373,7 +141367,7 @@
       "last_plan": {
         "source_id": "6308804",
         "display_name": "The Ogre (Der Unhold) SD CZ Dabing",
-        "planned_at": "2026-12-14T08:45:14.548874+00:00"
+        "planned_at": "2026-12-14T08:45:21.550322+00:00"
       },
       "previous_target_id": "30986400",
       "prepared": {
@@ -512424,5 +512418,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:45:15.231309+00:00"
+  "updated_at": "2026-12-14T08:45:22.068024+00:00"
 }
