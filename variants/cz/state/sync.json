@@ -124458,6 +124458,12 @@
         "size_bytes": 902500000,
         "prepared_at": "2026-11-10T14:46:43.705888+00:00",
         "relay_source_id": "35066715"
+      },
+      "claim": {
+        "worker_id": "f57b70b819b2460d9cbc9ce5a44fbc42-shard-0",
+        "claimed_at": "2026-12-14T08:24:45.969307+00:00",
+        "lease_expires_at": "2026-12-14T14:24:45.969307+00:00",
+        "run_id": "49220069283"
       }
     },
     "24140": {
@@ -130327,7 +130333,7 @@
       "last_plan": {
         "source_id": "34190531",
         "display_name": "Christine (1983) 1080p CZ Dabing",
-        "planned_at": "2026-12-12T14:00:20.443905+00:00"
+        "planned_at": "2026-12-14T08:24:46.704420+00:00"
       },
       "previous_target_id": "30984720",
       "prepared": {
@@ -413195,13 +413201,6 @@
           "source_id": "33224203",
           "reason": "Source detail has no authenticated download link; source_id=33224203",
           "permanent": false,
-          "attempted_at": "2026-12-09T19:20:35.993828+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "33224203",
-          "reason": "Source detail has no authenticated download link; source_id=33224203",
-          "permanent": false,
           "attempted_at": "2026-12-10T23:32:12.190693+00:00"
         },
         {
@@ -413210,16 +413209,23 @@
           "reason": "Request failed for https://sdilej.cz/33224203/rekni-mi-to-tise-dimelo-bajito-2025-1080p-cz-drama.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T03:22:30.299705+00:00"
+        },
+        {
+          "status": "source_refresh_failed",
+          "source_id": "33224203",
+          "reason": "Request failed for https://sdilej.cz/33224203/rekni-mi-to-tise-dimelo-bajito-2025-1080p-cz-drama.mkv (HTTP 429)",
+          "permanent": false,
+          "attempted_at": "2026-12-14T08:24:49.419631+00:00"
         }
       ],
       "last_plan": {
         "source_id": "33224203",
         "display_name": "Tell Me Softly (Dímelo bajito) 1080p CZ Dabing",
-        "planned_at": "2026-12-14T08:24:41.714243+00:00"
+        "planned_at": "2026-12-14T08:24:47.314740+00:00"
       },
       "source_repair_requested": {
         "source_id": "33224203",
-        "requested_at": "2026-12-13T03:22:30.299686+00:00"
+        "requested_at": "2026-12-14T08:24:49.419615+00:00"
       }
     },
     "34097": {
@@ -512413,5 +512419,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:24:41.714258+00:00"
+  "updated_at": "2026-12-14T08:24:49.419635+00:00"
 }
