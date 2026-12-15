@@ -777,3 +777,4 @@ Attach subtitles only after target processing has finished.
 | The Babadook SD CZ titulky | 32106127 | https://fastshare.cloud/32925155/the-babadook-480p-bdrip-ac3-5.1-eng-cz-tit-2014.mkv | Extract Czech track from exact source after processing |
 | The Lost Bus 1080p CZ titulky | 32106848 | https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4 | Extract Czech track from exact source after processing |
 | Jackass Forever 1080p CZ titulky | 32106791 | https://fastshare.cloud/35010518/jackass-forever-czt-2022-.mkv | Extract Czech track from exact source after processing |
+| To Wong Foo, Thanks for Everything! Julie Newmar 1080p CZ titulky | 32107010 | https://fastshare.cloud/35180933/to.wong.foo.thanks.for.everything.julie.newmar.1995.1080p.bluray.dl.ac3.x264-majo.mkv | Extract Czech track from exact source after processing |
