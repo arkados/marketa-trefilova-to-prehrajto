@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T13:09:05.013822+00:00
+Poslední aktualizace (UTC): 2026-12-15T13:09:22.062874+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 635, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `pending`: 1, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 87, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 635, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 88, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -112,6 +112,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Lunacy (Šílení) 1080p CZ Titulky](https://prehraj.to/lunacy-sileni-1080p-cz-titulky-mkv/822aea77a1ef13bd) (ID 30984494) | [Sdílej 32997472](https://sdilej.cz/32997472/sileni-2005-fhd-cz.mkv) | target_unavailable | 2026-12-15T04:18:20.073358+00:00 |
 | [Monsters, Inc. 1080p CZ Titulky](https://prehraj.to/monsters-inc-1080p-cz-titulky-mkv/e9cb96c4f3275984) (ID 30614354) | [Sdílej 27782789](https://sdilej.cz/27782789/monsters-inc.-priserky.s.r.o.-.mkv) | target_unavailable | 2026-12-15T04:17:14.566402+00:00 |
 | [Naked Lunch 1080p CZ titulky](https://prehraj.to/naked-lunch-1080p-cz-titulky-mkv/b8785e4c379cee29) (ID 32095766) | [Sdílej fastshare:30754838](https://fastshare.cloud/30754838/naked.lunch.1991.remastered.1080p.mkv) | target_unavailable | 2026-12-15T04:39:18.512323+00:00 |
+| [Nine Days 720p CZ titulky](https://prehraj.to/nine-days-720p-cz-titulky-mkv/9cf1f0d38ec14ead) (ID 32112731) | [Sdílej fastshare:18833871](https://fastshare.cloud/18833871/nine.days.2020.720p.bluray.x264.dts-titulky-cz.mkv) | target_unavailable | 2026-12-15T13:09:12.353748+00:00 |
 | [Ninja in the Dragon's Den 1080p CZ Titulky](https://prehraj.to/ninja-in-the-dragon-s-den-1080p-cz-titulky-mkv/82c83f21529e1287) (ID 30983315) | [Sdílej 30986611](https://sdilej.cz/30986611/ninja.in.the.dragon-s.den.ninja.komando1982.eridanus.1080.bluray.cz.eng.ru.chin.mkv) | target_unavailable | 2026-12-15T04:17:59.296087+00:00 |
 | [Nothing to Hide (Le Jeu) 720p CZ titulky](https://prehraj.to/nothing-to-hide-le-jeu-720p-cz-titulky-mkv/50d0aa55bc1ac337) (ID 32112383) | [Sdílej fastshare:14458593](https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv) | target_unavailable | 2026-12-15T12:48:21.585578+00:00 |
 | [Officer Black Belt (무도실무관) 1080p CZ Titulky](https://prehraj.to/officer-black-belt-1080p-cz-titulky-mkv/0a508ab3d7fb78fb) (ID 31015032) | [Sdílej 29683351](https://sdilej.cz/29683351/officer.black.belt.2024.1080p.web.h264-edith.mkv) | source_unavailable | 2026-12-15T03:57:39.025810+00:00 |
