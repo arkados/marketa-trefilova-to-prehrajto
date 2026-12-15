@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T15:40:22.663803+00:00
+Poslední aktualizace (UTC): 2026-12-15T15:40:27.966416+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 635, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 88, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 636, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 87, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -139,7 +139,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 23. Důvo
 | [Swiss Army Man 720p CZ Titulky](https://prehraj.to/swiss-army-man-720p-cz-titulky-mkv/10671e3af2c0c0f9) (ID 31006278) | [Sdílej 6507377](https://sdilej.cz/6507377/swiss-army-man-2016-720p-bluray-dts-x264-ceske-titulky.mkv) | upload_unconfirmed | 2026-12-15T15:39:21.400394+00:00 |
 | [Tenebrae (Tenebre) 1080p CZ Titulky](https://prehraj.to/tenebrae-tenebre-1080p-cz-titulky-mkv/621ba6916f09d5d0) (ID 30985350) | [Sdílej 11416033](https://sdilej.cz/11416033/tenebre-tenebrae-1982-titulky.cz.1080p.mkv) | target_unavailable | 2026-12-15T15:29:09.878734+00:00 |
 | [The 33 720p CZ titulky](https://prehraj.to/the-33-720p-cz-titulky-mkv/5becb0838f958235) (ID 31009004) | [Sdílej 33551012](https://sdilej.cz/33551012/33-zivotu-2015-cz-dab-720p.mkv) | target_unavailable | 2026-12-15T15:39:31.233189+00:00 |
-| [The Babadook SD CZ titulky](https://prehraj.to/the-babadook-sd-cz-titulky-mkv/a11156967e7f32dd) (ID 32106127) | [Sdílej fastshare:32925155](https://fastshare.cloud/32925155/the-babadook-480p-bdrip-ac3-5.1-eng-cz-tit-2014.mkv) | target_unavailable | 2026-12-15T08:47:30.446532+00:00 |
 | [The Exception 1080p CZ titulky](https://prehraj.to/the-exception-1080p-cz-titulky-mkv/9fe6509616d616a0) (ID 32112521) | [Sdílej fastshare:9905359](https://fastshare.cloud/9905359/the.exception.2016.1080p.bdrip.x264.cz.titulky.mkv) | target_unavailable | 2026-12-15T12:58:28.215134+00:00 |
 | [The Fighter 1080p CZ Titulky](https://prehraj.to/the-fighter-1080p-cz-titulky-mkv/d534f89e529377c9) (ID 30705917) | [Sdílej 34732235](https://sdilej.cz/34732235/the-fighter-2010-bdrip-1080p-cz-en.mkv) | upload_unconfirmed | 2026-12-15T15:02:50.522232+00:00 |
 | [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-12-15T15:20:41.688065+00:00 |
