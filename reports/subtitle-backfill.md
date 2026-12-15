@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T15:29:42.518158+00:00
+Poslední aktualizace (UTC): 2026-12-15T15:29:46.947682+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
@@ -159,7 +159,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 43. Důvo
 | [The Thing from Another World SD CZ titulky](https://prehraj.to/the-thing-from-another-world-sd-cz-titulky-mkv/8b211c1b291dfc65) (ID 30984580) | [Sdílej 13368212](https://sdilej.cz/13368212/vec-the-thing-from-another-world-1951--cz-tit.-.mkv) | target_unavailable | 2026-12-15T15:20:35.851342+00:00 |
 | [To Wong Foo, Thanks for Everything! Julie Newmar 1080p CZ titulky](https://prehraj.to/to-wong-foo-thanks-for-everything-julie-newmar-1080p-cz-titulky-mkv/fc5a32d9ec4f7ffb) (ID 32107010) | [Sdílej fastshare:35180933](https://fastshare.cloud/35180933/to.wong.foo.thanks.for.everything.julie.newmar.1995.1080p.bluray.dl.ac3.x264-majo.mkv) | target_unavailable | 2026-12-15T09:18:56.365509+00:00 |
 | [Truth & Treason 4K CZ titulky](https://prehraj.to/truth-treason-4k-cz-titulky-mkv/fa8a5eacff079076) (ID 30986247) | [Sdílej 34285530](https://sdilej.cz/34285530/truth-and-treason-2025-2160p.4k-cz.tit.mkv) | target_unavailable | 2026-12-15T15:29:25.730781+00:00 |
-| [Two Brothers 1080p CZ titulky](https://prehraj.to/two-brothers-1080p-cz-titulky-mkv/6140579d9ab70609) (ID 30987615) | [Sdílej 10716193](https://sdilej.cz/10716193/sorry-to-bother-you-cz-titulky-fullhd-1080p.mkv) | target_unavailable | 2026-12-15T04:27:22.063751+00:00 |
+| [Two Brothers 1080p CZ titulky](https://prehraj.to/two-brothers-1080p-cz-titulky-mkv/6140579d9ab70609) (ID 30987615) | [Sdílej 10716193](https://sdilej.cz/10716193/sorry-to-bother-you-cz-titulky-fullhd-1080p.mkv) | target_unavailable | 2026-12-15T15:29:46.947599+00:00 |
 | [Two Distant Strangers 1080p CZ titulky](https://prehraj.to/two-distant-strangers-1080p-cz-titulky-mkv/b41dc0ec450e73f5) (ID 32112065) | [Sdílej fastshare:26588347](https://fastshare.cloud/26588347/vzdalene-svety-two-distant-strangers-2020-cz-titulky-1080p.mkv) | target_unavailable | 2026-12-15T12:38:39.831361+00:00 |
 | [V for Vendetta 4K CZ Titulky](https://prehraj.to/v-for-vendetta-4k-cz-titulky-mkv/2f60c4c7b2427a19) (ID 30613867) | [Sdílej 32858384](https://sdilej.cz/32858384/v-jako-vendeta-v-for-vendetta-2005-2160p-hdr-cz-dabing-en-truehd-atmos.mkv) | target_unavailable | 2026-12-15T15:19:18.233784+00:00 |
 | [Volhynia (Wołyń) 720p CZ titulky](https://prehraj.to/volhynia-wolyn-720p-cz-titulky-mkv/a7372a0be8306f2c) (ID 30745166) | [Sdílej 13881903](https://sdilej.cz/13881903/volyn-2016-polsky-cz-tit.mkv) | target_unavailable | 2026-12-15T15:10:27.897350+00:00 |
