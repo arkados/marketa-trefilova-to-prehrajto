@@ -781,3 +781,5 @@ Attach subtitles only after target processing has finished.
 | Don't Worry, He Won't Get Far on Foot 720p CZ titulky | 32111943 | https://fastshare.cloud/11582653/don-t-worry-he-won-t-get-far-on-foot-2018-cz-titulky-bluray-720p-.mkv | Extract Czech track from exact source after processing |
 | Two Distant Strangers 1080p CZ titulky | 32112065 | https://fastshare.cloud/26588347/vzdalene-svety-two-distant-strangers-2020-cz-titulky-1080p.mkv | Extract Czech track from exact source after processing |
 | Swan Song (2021) SD CZ titulky | 32112271 | https://fastshare.cloud/32383635/swan.song-2021-cztit-v-obraze.mkv | Extract Czech track from exact source after processing |
+| Jules 1080p CZ titulky | 32112359 | https://fastshare.cloud/27042525/jules-2023-sktit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
+| Nothing to Hide (Le Jeu) 720p CZ titulky | 32112383 | https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv | Extract Czech track from exact source after processing |
