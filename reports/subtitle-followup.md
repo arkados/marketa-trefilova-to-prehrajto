@@ -778,3 +778,4 @@ Attach subtitles only after target processing has finished.
 | The Lost Bus 1080p CZ titulky | 32106848 | https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4 | Extract Czech track from exact source after processing |
 | Jackass Forever 1080p CZ titulky | 32106791 | https://fastshare.cloud/35010518/jackass-forever-czt-2022-.mkv | Extract Czech track from exact source after processing |
 | To Wong Foo, Thanks for Everything! Julie Newmar 1080p CZ titulky | 32107010 | https://fastshare.cloud/35180933/to.wong.foo.thanks.for.everything.julie.newmar.1995.1080p.bluray.dl.ac3.x264-majo.mkv | Extract Czech track from exact source after processing |
+| Don't Worry, He Won't Get Far on Foot 720p CZ titulky | 32111943 | https://fastshare.cloud/11582653/don-t-worry-he-won-t-get-far-on-foot-2018-cz-titulky-bluray-720p-.mkv | Extract Czech track from exact source after processing |
