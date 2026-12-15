@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T15:28:54.524584+00:00
+Poslední aktualizace (UTC): 2026-12-15T15:29:11.969739+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
@@ -137,7 +137,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 43. Důvo
 | [Super 8 720p CZ Titulky](https://prehraj.to/super-8-720p-cz-titulky-mkv/d5cd79cf2c765ab9) (ID 30970243) | [Sdílej 16310205](https://sdilej.cz/16310205/super-8-2011-sci-fi-cz-dab-720p-hd.mkv) | target_unavailable | 2026-12-15T15:19:50.481444+00:00 |
 | [Swan Song (2021) SD CZ titulky](https://prehraj.to/swan-song-2021-sd-cz-titulky-mkv/4c6330a8a2fee16e) (ID 32112271) | [Sdílej fastshare:32383635](https://fastshare.cloud/32383635/swan.song-2021-cztit-v-obraze.mkv) | target_unavailable | 2026-12-15T12:48:11.666335+00:00 |
 | [Swiss Army Man 720p CZ Titulky](https://prehraj.to/swiss-army-man-720p-cz-titulky-mkv/10671e3af2c0c0f9) (ID 31006278) | [Sdílej 6507377](https://sdilej.cz/6507377/swiss-army-man-2016-720p-bluray-dts-x264-ceske-titulky.mkv) | upload_unconfirmed | 2026-12-15T04:37:30.292506+00:00 |
-| [Tenebrae (Tenebre) 1080p CZ Titulky](https://prehraj.to/tenebrae-tenebre-1080p-cz-titulky-mkv/621ba6916f09d5d0) (ID 30985350) | [Sdílej 11416033](https://sdilej.cz/11416033/tenebre-tenebrae-1982-titulky.cz.1080p.mkv) | target_unavailable | 2026-12-15T04:26:52.640761+00:00 |
+| [Tenebrae (Tenebre) 1080p CZ Titulky](https://prehraj.to/tenebrae-tenebre-1080p-cz-titulky-mkv/621ba6916f09d5d0) (ID 30985350) | [Sdílej 11416033](https://sdilej.cz/11416033/tenebre-tenebrae-1982-titulky.cz.1080p.mkv) | target_unavailable | 2026-12-15T15:29:09.878734+00:00 |
 | [The 33 720p CZ titulky](https://prehraj.to/the-33-720p-cz-titulky-mkv/5becb0838f958235) (ID 31009004) | [Sdílej 33551012](https://sdilej.cz/33551012/33-zivotu-2015-cz-dab-720p.mkv) | target_unavailable | 2026-12-15T04:37:39.633351+00:00 |
 | [The Babadook SD CZ titulky](https://prehraj.to/the-babadook-sd-cz-titulky-mkv/a11156967e7f32dd) (ID 32106127) | [Sdílej fastshare:32925155](https://fastshare.cloud/32925155/the-babadook-480p-bdrip-ac3-5.1-eng-cz-tit-2014.mkv) | target_unavailable | 2026-12-15T08:47:30.446532+00:00 |
 | [The Exception 1080p CZ titulky](https://prehraj.to/the-exception-1080p-cz-titulky-mkv/9fe6509616d616a0) (ID 32112521) | [Sdílej fastshare:9905359](https://fastshare.cloud/9905359/the.exception.2016.1080p.bdrip.x264.cz.titulky.mkv) | target_unavailable | 2026-12-15T12:58:28.215134+00:00 |
