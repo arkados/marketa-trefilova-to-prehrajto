@@ -774,16 +774,16 @@ Attach subtitles only after target processing has finished.
 | Jawan (jvan) 1080p CZ titulky | 32094967 | https://fastshare.cloud/27430320/jawan.extended.cut-2023-cztit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
 | Naked Lunch 1080p CZ titulky | 32095766 | https://fastshare.cloud/30754838/naked.lunch.1991.remastered.1080p.mkv | Extract Czech track from exact source after processing |
 | The Dude in Me (Naean-ui geunom) 1080p CZ titulky | 32100805 | https://fastshare.cloud/14539541/the.dude.in.me.2019.1080p.web-dl.h.264.cz.tit.mkv | Complete: Czech subtitles verified |
-| The Babadook SD CZ titulky | 32106127 | https://fastshare.cloud/32925155/the-babadook-480p-bdrip-ac3-5.1-eng-cz-tit-2014.mkv | Extract Czech track from exact source after processing |
-| The Lost Bus 1080p CZ titulky | 32106848 | https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4 | Extract Czech track from exact source after processing |
-| Jackass Forever 1080p CZ titulky | 32106791 | https://fastshare.cloud/35010518/jackass-forever-czt-2022-.mkv | Extract Czech track from exact source after processing |
-| To Wong Foo, Thanks for Everything! Julie Newmar 1080p CZ titulky | 32107010 | https://fastshare.cloud/35180933/to.wong.foo.thanks.for.everything.julie.newmar.1995.1080p.bluray.dl.ac3.x264-majo.mkv | Extract Czech track from exact source after processing |
-| Don't Worry, He Won't Get Far on Foot 720p CZ titulky | 32111943 | https://fastshare.cloud/11582653/don-t-worry-he-won-t-get-far-on-foot-2018-cz-titulky-bluray-720p-.mkv | Extract Czech track from exact source after processing |
-| Two Distant Strangers 1080p CZ titulky | 32112065 | https://fastshare.cloud/26588347/vzdalene-svety-two-distant-strangers-2020-cz-titulky-1080p.mkv | Extract Czech track from exact source after processing |
-| Swan Song (2021) SD CZ titulky | 32112271 | https://fastshare.cloud/32383635/swan.song-2021-cztit-v-obraze.mkv | Extract Czech track from exact source after processing |
-| Jules 1080p CZ titulky | 32112359 | https://fastshare.cloud/27042525/jules-2023-sktit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
-| Nothing to Hide (Le Jeu) 720p CZ titulky | 32112383 | https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv | Extract Czech track from exact source after processing |
+| The Babadook SD CZ titulky | 32106127 | https://fastshare.cloud/32925155/the-babadook-480p-bdrip-ac3-5.1-eng-cz-tit-2014.mkv | Complete: Czech subtitles verified |
+| The Lost Bus 1080p CZ titulky | 32106848 | https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4 | Complete: Czech subtitles verified |
+| Jackass Forever 1080p CZ titulky | 32106791 | https://fastshare.cloud/35010518/jackass-forever-czt-2022-.mkv | Complete: Czech subtitles verified |
+| To Wong Foo, Thanks for Everything! Julie Newmar 1080p CZ titulky | 32107010 | https://fastshare.cloud/35180933/to.wong.foo.thanks.for.everything.julie.newmar.1995.1080p.bluray.dl.ac3.x264-majo.mkv | Complete: Czech subtitles verified |
+| Don't Worry, He Won't Get Far on Foot 720p CZ titulky | 32111943 | https://fastshare.cloud/11582653/don-t-worry-he-won-t-get-far-on-foot-2018-cz-titulky-bluray-720p-.mkv | Complete: Czech subtitles verified |
+| Two Distant Strangers 1080p CZ titulky | 32112065 | https://fastshare.cloud/26588347/vzdalene-svety-two-distant-strangers-2020-cz-titulky-1080p.mkv | Complete: Czech subtitles verified |
+| Swan Song (2021) SD CZ titulky | 32112271 | https://fastshare.cloud/32383635/swan.song-2021-cztit-v-obraze.mkv | Complete: Czech subtitles verified |
+| Jules 1080p CZ titulky | 32112359 | https://fastshare.cloud/27042525/jules-2023-sktit-v-obraze-1080p.mkv | Complete: Czech subtitles verified |
+| Nothing to Hide (Le Jeu) 720p CZ titulky | 32112383 | https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv | Complete: Czech subtitles verified |
 | The Exception 1080p CZ titulky | 32112521 | https://fastshare.cloud/9905359/the.exception.2016.1080p.bdrip.x264.cz.titulky.mkv | Extract Czech track from exact source after processing |
-| The Life Ahead (La vita davanti a sé) 1080p CZ titulky | 32112518 | https://fastshare.cloud/14637767/zivot-pred-sebou-it-vlozene-titulky-2020-drama-1080p.mkv | Extract Czech track from exact source after processing |
+| The Life Ahead (La vita davanti a sé) 1080p CZ titulky | 32112518 | https://fastshare.cloud/14637767/zivot-pred-sebou-it-vlozene-titulky-2020-drama-1080p.mkv | Complete: Czech subtitles verified |
 | Good Boy (2026) 1080p CZ titulky | 32112582 | https://fastshare.cloud/34136791/the-good-boy-2026-1080p-cz.tit.mkv | Extract Czech track from exact source after processing |
 | Nine Days 720p CZ titulky | 32112731 | https://fastshare.cloud/18833871/nine.days.2020.720p.bluray.x264.dts-titulky-cz.mkv | Extract Czech track from exact source after processing |
