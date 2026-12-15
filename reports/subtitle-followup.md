@@ -788,3 +788,4 @@ Attach subtitles only after target processing has finished.
 | Good Boy (2026) 1080p CZ titulky | 32112582 | https://fastshare.cloud/34136791/the-good-boy-2026-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
 | Nine Days 720p CZ titulky | 32112731 | https://fastshare.cloud/18833871/nine.days.2020.720p.bluray.x264.dts-titulky-cz.mkv | Complete: Czech subtitles verified |
 | The Swordsman (2020) 1080p CZ titulky | 32120945 | https://fastshare.cloud/15257476/the-swordsman.2020.1080p.fhdrip.h264.aac.cz.titulky.mkv | Extract Czech track from exact source after processing |
+| Born a Champion 1080p CZ titulky | 32120949 | https://fastshare.cloud/18320160/born-a-champion-2021-titulky-cz.mkv | Extract Czech track from exact source after processing |
