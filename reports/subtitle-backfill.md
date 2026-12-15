@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T17:03:00.788232+00:00
+Poslední aktualizace (UTC): 2026-12-15T17:03:07.065935+00:00
 
 Zkontrolováno videí: 811. Další stránka kontroly: 0.
 
@@ -64,7 +64,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 52. Důvo
 
 | Film | Původní zdroj | Důvod | Poslední ověření (UTC) |
 | --- | --- | --- | --- |
-| [12 Years a Slave SD](https://prehraj.to/12-years-a-slave-sd-mkv/6a887f8343b9c0e0) (ID 30616683) | [Sdílej 31885004](https://sdilej.cz/31885004/12-let-v-retezech-twelve-years-a-slave-2013-cz-dabing.mkv) | target_unavailable | 2026-12-15T15:19:13.513168+00:00 |
+| [12 Years a Slave SD](https://prehraj.to/12-years-a-slave-sd-mkv/6a887f8343b9c0e0) (ID 30616683) | [Sdílej 31885004](https://sdilej.cz/31885004/12-let-v-retezech-twelve-years-a-slave-2013-cz-dabing.mkv) | target_unavailable | 2026-12-15T17:03:05.348848+00:00 |
 | [28 Years Later: The Bone Temple 4K CZ Titulky](https://prehraj.to/28-years-later-the-bone-temple-4k-cz-titulky-mkv/3ae858459f11bfe9) (ID 30869550) | [Sdílej 33601012](https://sdilej.cz/33601012/28-let-pote-chram-z-kosti-4k-2026-cz-tit-rebelant.mkv) | target_unavailable | 2026-12-15T15:19:30.804854+00:00 |
 | [A Hard Day's Night 1080p CZ titulky](https://prehraj.to/a-hard-day-s-night-1080p-cz-titulky-mkv/5ee085f36b73998f) (ID 30735890) | [Sdílej 33222569](https://sdilej.cz/33222569/the-beatles-a-hard-day-s-night-1964-fhd-en-cz-tit.mkv) | target_unavailable | 2026-12-15T17:02:27.503083+00:00 |
 | [A Jazzman's Blues 1080p CZ titulky](https://prehraj.to/a-jazzman-s-blues-1080p-cz-titulky-mkv/e44635b98e499752) (ID 32121356) | [Sdílej fastshare:22990951](https://fastshare.cloud/22990951/jazzmanovo-blues-webrip-en-tit-cz-2022.mkv) | target_unavailable | 2026-12-15T17:02:17.803889+00:00 |
