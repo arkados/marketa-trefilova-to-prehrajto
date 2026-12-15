@@ -783,7 +783,7 @@ Attach subtitles only after target processing has finished.
 | Swan Song (2021) SD CZ titulky | 32112271 | https://fastshare.cloud/32383635/swan.song-2021-cztit-v-obraze.mkv | Complete: Czech subtitles verified |
 | Jules 1080p CZ titulky | 32112359 | https://fastshare.cloud/27042525/jules-2023-sktit-v-obraze-1080p.mkv | Complete: Czech subtitles verified |
 | Nothing to Hide (Le Jeu) 720p CZ titulky | 32112383 | https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv | Complete: Czech subtitles verified |
-| The Exception 1080p CZ titulky | 32112521 | https://fastshare.cloud/9905359/the.exception.2016.1080p.bdrip.x264.cz.titulky.mkv | Extract Czech track from exact source after processing |
+| The Exception 1080p CZ titulky | 32112521 | https://fastshare.cloud/9905359/the.exception.2016.1080p.bdrip.x264.cz.titulky.mkv | Complete: Czech subtitles verified |
 | The Life Ahead (La vita davanti a sé) 1080p CZ titulky | 32112518 | https://fastshare.cloud/14637767/zivot-pred-sebou-it-vlozene-titulky-2020-drama-1080p.mkv | Complete: Czech subtitles verified |
-| Good Boy (2026) 1080p CZ titulky | 32112582 | https://fastshare.cloud/34136791/the-good-boy-2026-1080p-cz.tit.mkv | Extract Czech track from exact source after processing |
-| Nine Days 720p CZ titulky | 32112731 | https://fastshare.cloud/18833871/nine.days.2020.720p.bluray.x264.dts-titulky-cz.mkv | Extract Czech track from exact source after processing |
+| Good Boy (2026) 1080p CZ titulky | 32112582 | https://fastshare.cloud/34136791/the-good-boy-2026-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
+| Nine Days 720p CZ titulky | 32112731 | https://fastshare.cloud/18833871/nine.days.2020.720p.bluray.x264.dts-titulky-cz.mkv | Complete: Czech subtitles verified |
