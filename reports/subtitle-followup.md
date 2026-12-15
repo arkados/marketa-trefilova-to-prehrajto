@@ -790,4 +790,4 @@ Attach subtitles only after target processing has finished.
 | The Swordsman (2020) 1080p CZ titulky | 32120945 | https://fastshare.cloud/15257476/the-swordsman.2020.1080p.fhdrip.h264.aac.cz.titulky.mkv | Complete: Czech subtitles verified |
 | Born a Champion 1080p CZ titulky | 32120949 | https://fastshare.cloud/18320160/born-a-champion-2021-titulky-cz.mkv | Complete: Czech subtitles verified |
 | Skate Kitchen 720p CZ titulky | 32121372 | https://fastshare.cloud/11456866/skate-kitchen-2018-cz-titulky-720p.bluray.x264.mkv | Complete: Czech subtitles verified |
-| A Jazzman's Blues 1080p CZ titulky | 32121356 | https://fastshare.cloud/22990951/jazzmanovo-blues-webrip-en-tit-cz-2022.mkv | Extract Czech track from exact source after processing |
+| A Jazzman's Blues 1080p CZ titulky | 32121356 | https://fastshare.cloud/22990951/jazzmanovo-blues-webrip-en-tit-cz-2022.mkv | Complete: Czech subtitles verified |
