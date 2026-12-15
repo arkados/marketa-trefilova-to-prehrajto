@@ -775,4 +775,5 @@ Attach subtitles only after target processing has finished.
 | Naked Lunch 1080p CZ titulky | 32095766 | https://fastshare.cloud/30754838/naked.lunch.1991.remastered.1080p.mkv | Extract Czech track from exact source after processing |
 | The Dude in Me (Naean-ui geunom) 1080p CZ titulky | 32100805 | https://fastshare.cloud/14539541/the.dude.in.me.2019.1080p.web-dl.h.264.cz.tit.mkv | Complete: Czech subtitles verified |
 | The Babadook SD CZ titulky | 32106127 | https://fastshare.cloud/32925155/the-babadook-480p-bdrip-ac3-5.1-eng-cz-tit-2014.mkv | Extract Czech track from exact source after processing |
+| The Lost Bus 1080p CZ titulky | 32106848 | https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4 | Extract Czech track from exact source after processing |
 | Jackass Forever 1080p CZ titulky | 32106791 | https://fastshare.cloud/35010518/jackass-forever-czt-2022-.mkv | Extract Czech track from exact source after processing |
