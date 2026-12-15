@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T15:09:09.668284+00:00
+Poslední aktualizace (UTC): 2026-12-15T15:09:18.463682+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
@@ -143,7 +143,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 83. Důvo
 | [The Exception 1080p CZ titulky](https://prehraj.to/the-exception-1080p-cz-titulky-mkv/9fe6509616d616a0) (ID 32112521) | [Sdílej fastshare:9905359](https://fastshare.cloud/9905359/the.exception.2016.1080p.bdrip.x264.cz.titulky.mkv) | target_unavailable | 2026-12-15T12:58:28.215134+00:00 |
 | [The Fighter 1080p CZ Titulky](https://prehraj.to/the-fighter-1080p-cz-titulky-mkv/d534f89e529377c9) (ID 30705917) | [Sdílej 34732235](https://sdilej.cz/34732235/the-fighter-2010-bdrip-1080p-cz-en.mkv) | upload_unconfirmed | 2026-12-15T15:02:50.522232+00:00 |
 | [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-12-15T04:18:29.143267+00:00 |
-| [The Godfather 1080p CZ Titulky](https://prehraj.to/the-godfather-cz-titulky-mp4/5a0860210a302e5d) (ID 30594653) | [Sdílej 32106032](https://sdilej.cz/32106032/kmotr-i-czdab-fullhd-the-godfather-i-krimi-usa-1972-audio-cz-en-tit.-cz-1080p-.mp4) | upload_unconfirmed | 2026-12-15T04:07:17.116093+00:00 |
+| [The Godfather 1080p CZ Titulky](https://prehraj.to/the-godfather-cz-titulky-mp4/5a0860210a302e5d) (ID 30594653) | [Sdílej 32106032](https://sdilej.cz/32106032/kmotr-i-czdab-fullhd-the-godfather-i-krimi-usa-1972-audio-cz-en-tit.-cz-1080p-.mp4) | upload_unconfirmed | 2026-12-15T15:09:18.463433+00:00 |
 | [The Great Hack 1080p CZ titulky](https://prehraj.to/the-great-hack-1080p-cz-titulky-mkv/876cecaca50e47a3) (ID 30986211) | [Sdílej 35468703](https://sdilej.cz/35468703/the.great.hack.2019.1080p.nf.web-dl.ddp5.1.x264-ntg.mkv) | target_unavailable | 2026-12-15T04:27:01.594175+00:00 |
 | [The Life Ahead (La vita davanti a sé) 1080p CZ titulky](https://prehraj.to/the-life-ahead-la-vita-davanti-a-se-1080p-cz-titulky-mkv/71eb9c04f47295ab) (ID 32112518) | [Sdílej fastshare:14637767](https://fastshare.cloud/14637767/zivot-pred-sebou-it-vlozene-titulky-2020-drama-1080p.mkv) | target_unavailable | 2026-12-15T12:58:23.586964+00:00 |
 | [The Lord of the Rings: The Fellowship of the Ring 1080p CZ titulky](https://prehraj.to/the-lord-of-the-rings-the-fellowship-of-the-ring-cz-titulky-mkv/cb53362d96bdd8d4) (ID 30582771) | [Sdílej 26227362](https://sdilej.cz/26227362/the-lord-of-the-rings-the-fellowship-of-the-ring-2001-pan-prstenov-spolecenstvo-prstena-brip-cz-eng-titulky.mkv) | target_unavailable | 2026-12-15T15:08:59.103754+00:00 |
