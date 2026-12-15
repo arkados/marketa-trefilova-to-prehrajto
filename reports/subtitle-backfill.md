@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T22:12:52.244039+00:00
+Poslední aktualizace (UTC): 2026-12-15T22:13:01.411451+00:00
 
 Zkontrolováno videí: 814. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 652, `attached_verified`: 26, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 653, `attached_verified`: 26, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 76, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -84,7 +84,6 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Caught Stealing 4K CZ Titulky](https://prehraj.to/caught-stealing-4k-cz-titulky-mkv/ef892ac61c48f6bc) (ID 31093102) | [Sdílej 31933757](https://sdilej.cz/31933757/caught.stealing.2025.2160p.web.h265-ethel.mkv) | target_unavailable | 2026-12-15T21:40:08.928150+00:00 |
 | [Chocolat (2000) 1080p CZ titulky](https://prehraj.to/chocolat-2000-1080p-cz-titulky-mkv/8143f0612377d3e9) (ID 30859204) | [Sdílej 34220031](https://sdilej.cz/34220031/cokolada-2000-romant.drama-johnny-depp-czdab.bluray.1080p.mkv) | target_unavailable | 2026-12-15T21:58:54.081774+00:00 |
 | [Disturbia 1080p CZ Titulky](https://prehraj.to/disturbia-1080p-cz-titulky-mkv/44d408b374b25828) (ID 31083451) | [Sdílej 34714560](https://sdilej.cz/34714560/disturbia-2007-cz-en.mkv) | target_unavailable | 2026-12-15T21:39:59.700775+00:00 |
-| [Emergency Declaration (BiSangSeonEon) 1080p CZ titulky](https://prehraj.to/emergency-declaration-bisangseoneon-1080p-cz-titulky-mkv/866538bc15bfa0ba) (ID 32128147) | [Sdílej fastshare:23748431](https://fastshare.cloud/23748431/emergency-declaration-bisangseongeon-1080p-2022-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-15T21:05:22.459638+00:00 |
 | [Empties (Vratné lahve) 1080p CZ Titulky](https://prehraj.to/empties-vratne-lahve-1080p-cz-titulky-mkv/2fa38051e9b275cf) (ID 30938020) | [Sdílej 32453722](https://sdilej.cz/32453722/vratne-lahve-2007-fhd-cz.mkv) | target_unavailable | 2026-12-15T21:48:47.676643+00:00 |
 | [Erin Brockovich 1080p CZ titulky](https://prehraj.to/erin-brockovich-1080p-cz-titulky-mkv/894daecd9c168ca1) (ID 30715404) | [Sdílej 19346570](https://sdilej.cz/19346570/erin.brockovich.2000.1080p.bluray.cz-en.5.1.mkv) | target_unavailable | 2026-12-15T21:49:38.497919+00:00 |
 | [Ferry 720p CZ titulky](https://prehraj.to/ferry-720p-cz-titulky-mkv/30f5b91e1b85ee37) (ID 30987911) | [Sdílej 32154189](https://sdilej.cz/32154189/ferry-2021-cz-tit-1080p.mkv) | target_unavailable | 2026-12-15T21:06:27.820291+00:00 |
