@@ -783,3 +783,5 @@ Attach subtitles only after target processing has finished.
 | Swan Song (2021) SD CZ titulky | 32112271 | https://fastshare.cloud/32383635/swan.song-2021-cztit-v-obraze.mkv | Extract Czech track from exact source after processing |
 | Jules 1080p CZ titulky | 32112359 | https://fastshare.cloud/27042525/jules-2023-sktit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
 | Nothing to Hide (Le Jeu) 720p CZ titulky | 32112383 | https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv | Extract Czech track from exact source after processing |
+| The Exception 1080p CZ titulky | 32112521 | https://fastshare.cloud/9905359/the.exception.2016.1080p.bdrip.x264.cz.titulky.mkv | Extract Czech track from exact source after processing |
+| The Life Ahead (La vita davanti a sé) 1080p CZ titulky | 32112518 | https://fastshare.cloud/14637767/zivot-pred-sebou-it-vlozene-titulky-2020-drama-1080p.mkv | Extract Czech track from exact source after processing |
