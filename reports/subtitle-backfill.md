@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T15:41:47.863445+00:00
+Poslední aktualizace (UTC): 2026-12-15T15:41:52.605993+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 642, `attached_verified`: 26, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 80, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 643, `attached_verified`: 26, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 79, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -111,7 +111,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 23. Důvo
 | [Naked Lunch 1080p CZ titulky](https://prehraj.to/naked-lunch-1080p-cz-titulky-mkv/b8785e4c379cee29) (ID 32095766) | [Sdílej fastshare:30754838](https://fastshare.cloud/30754838/naked.lunch.1991.remastered.1080p.mkv) | target_unavailable | 2026-12-15T15:40:21.873440+00:00 |
 | [Nine Days 720p CZ titulky](https://prehraj.to/nine-days-720p-cz-titulky-mkv/9cf1f0d38ec14ead) (ID 32112731) | [Sdílej fastshare:18833871](https://fastshare.cloud/18833871/nine.days.2020.720p.bluray.x264.dts-titulky-cz.mkv) | target_unavailable | 2026-12-15T13:09:12.353748+00:00 |
 | [Ninja in the Dragon's Den 1080p CZ Titulky](https://prehraj.to/ninja-in-the-dragon-s-den-1080p-cz-titulky-mkv/82c83f21529e1287) (ID 30983315) | [Sdílej 30986611](https://sdilej.cz/30986611/ninja.in.the.dragon-s.den.ninja.komando1982.eridanus.1080.bluray.cz.eng.ru.chin.mkv) | target_unavailable | 2026-12-15T15:20:02.360481+00:00 |
-| [Nothing to Hide (Le Jeu) 720p CZ titulky](https://prehraj.to/nothing-to-hide-le-jeu-720p-cz-titulky-mkv/50d0aa55bc1ac337) (ID 32112383) | [Sdílej fastshare:14458593](https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv) | target_unavailable | 2026-12-15T12:48:21.585578+00:00 |
 | [Officer Black Belt (무도실무관) 1080p CZ Titulky](https://prehraj.to/officer-black-belt-1080p-cz-titulky-mkv/0a508ab3d7fb78fb) (ID 31015032) | [Sdílej 29683351](https://sdilej.cz/29683351/officer.black.belt.2024.1080p.web.h264-edith.mkv) | source_unavailable | 2026-12-15T15:00:09.688347+00:00 |
 | [One Battle After Another 4K CZ titulky](https://prehraj.to/one-battle-after-another-4k-cz-titulky-mkv/1be8829cd8a60408) (ID 30681595) | [Sdílej 32388547](https://sdilej.cz/32388547/jedna-bitva-za-druhou-2025-cztitle.mkv) | target_unavailable | 2026-12-15T15:09:49.443028+00:00 |
 | [Oppenheimer 4K CZ Titulky](https://prehraj.to/oppenheimer-cz-titulky-mkv/9ee165ff5b204326) (ID 30606867) | [Sdílej 32915178](https://sdilej.cz/32915178/oppenheimer-2023-cz-sk-radecek.mkv) | target_unavailable | 2026-12-15T15:18:53.185082+00:00 |
