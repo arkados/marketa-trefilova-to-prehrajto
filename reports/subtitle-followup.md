@@ -774,3 +774,4 @@ Attach subtitles only after target processing has finished.
 | Jawan (jvan) 1080p CZ titulky | 32094967 | https://fastshare.cloud/27430320/jawan.extended.cut-2023-cztit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
 | Naked Lunch 1080p CZ titulky | 32095766 | https://fastshare.cloud/30754838/naked.lunch.1991.remastered.1080p.mkv | Extract Czech track from exact source after processing |
 | The Dude in Me (Naean-ui geunom) 1080p CZ titulky | 32100805 | https://fastshare.cloud/14539541/the.dude.in.me.2019.1080p.web-dl.h.264.cz.tit.mkv | Complete: Czech subtitles verified |
+| The Babadook SD CZ titulky | 32106127 | https://fastshare.cloud/32925155/the-babadook-480p-bdrip-ac3-5.1-eng-cz-tit-2014.mkv | Extract Czech track from exact source after processing |
