@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T09:18:51.786896+00:00
+Poslední aktualizace (UTC): 2026-12-15T09:18:59.241813+00:00
 
 Zkontrolováno videí: 798. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 635, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `pending`: 1, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 78, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 635, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 79, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -149,6 +149,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [The Roundup (BeomJoeDoSi 2) (2022) 1080p CZ titulky](https://prehraj.to/the-roundup-2-1080p-cz-titulky-mkv/b9c8c250819b6d7f) (ID 30987709) | [Sdílej 22321220](https://sdilej.cz/22321220/the.roundup.2022.cz.titulky.1080p.mkv) | target_unavailable | 2026-12-15T04:27:26.739196+00:00 |
 | [The Seven Year Itch 1080p CZ titulky](https://prehraj.to/the-seven-year-itch-1080p-cz-titulky-mkv/b29d39d2b9b4ca46) (ID 30983632) | [Sdílej 6563156](https://sdilej.cz/6563156/slameny-vdovec-the-seven-year-itch-1955-cz-1080phd-.mkv) | target_unavailable | 2026-12-15T04:18:04.302323+00:00 |
 | [The Thing from Another World SD CZ titulky](https://prehraj.to/the-thing-from-another-world-sd-cz-titulky-mkv/8b211c1b291dfc65) (ID 30984580) | [Sdílej 13368212](https://sdilej.cz/13368212/vec-the-thing-from-another-world-1951--cz-tit.-.mkv) | target_unavailable | 2026-12-15T04:18:24.673801+00:00 |
+| [To Wong Foo, Thanks for Everything! Julie Newmar 1080p CZ titulky](https://prehraj.to/to-wong-foo-thanks-for-everything-julie-newmar-1080p-cz-titulky-mkv/fc5a32d9ec4f7ffb) (ID 32107010) | [Sdílej fastshare:35180933](https://fastshare.cloud/35180933/to.wong.foo.thanks.for.everything.julie.newmar.1995.1080p.bluray.dl.ac3.x264-majo.mkv) | target_unavailable | 2026-12-15T09:18:56.365509+00:00 |
 | [Truth & Treason 4K CZ titulky](https://prehraj.to/truth-treason-4k-cz-titulky-mkv/fa8a5eacff079076) (ID 30986247) | [Sdílej 34285530](https://sdilej.cz/34285530/truth-and-treason-2025-2160p.4k-cz.tit.mkv) | target_unavailable | 2026-12-15T04:27:06.110225+00:00 |
 | [Two Brothers 1080p CZ titulky](https://prehraj.to/two-brothers-1080p-cz-titulky-mkv/6140579d9ab70609) (ID 30987615) | [Sdílej 10716193](https://sdilej.cz/10716193/sorry-to-bother-you-cz-titulky-fullhd-1080p.mkv) | target_unavailable | 2026-12-15T04:27:22.063751+00:00 |
 | [V for Vendetta 4K CZ Titulky](https://prehraj.to/v-for-vendetta-4k-cz-titulky-mkv/2f60c4c7b2427a19) (ID 30613867) | [Sdílej 32858384](https://sdilej.cz/32858384/v-jako-vendeta-v-for-vendetta-2005-2160p-hdr-cz-dabing-en-truehd-atmos.mkv) | target_unavailable | 2026-12-15T04:17:27.688755+00:00 |
