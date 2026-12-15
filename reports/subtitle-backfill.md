@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T15:18:47.478425+00:00
+Poslední aktualizace (UTC): 2026-12-15T15:18:53.185136+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
@@ -117,7 +117,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 63. Důvo
 | [Nothing to Hide (Le Jeu) 720p CZ titulky](https://prehraj.to/nothing-to-hide-le-jeu-720p-cz-titulky-mkv/50d0aa55bc1ac337) (ID 32112383) | [Sdílej fastshare:14458593](https://fastshare.cloud/14458593/le.jeu.2018.french.720p.bluray.dts.x264.cz.tit.mkv) | target_unavailable | 2026-12-15T12:48:21.585578+00:00 |
 | [Officer Black Belt (무도실무관) 1080p CZ Titulky](https://prehraj.to/officer-black-belt-1080p-cz-titulky-mkv/0a508ab3d7fb78fb) (ID 31015032) | [Sdílej 29683351](https://sdilej.cz/29683351/officer.black.belt.2024.1080p.web.h264-edith.mkv) | source_unavailable | 2026-12-15T15:00:09.688347+00:00 |
 | [One Battle After Another 4K CZ titulky](https://prehraj.to/one-battle-after-another-4k-cz-titulky-mkv/1be8829cd8a60408) (ID 30681595) | [Sdílej 32388547](https://sdilej.cz/32388547/jedna-bitva-za-druhou-2025-cztitle.mkv) | target_unavailable | 2026-12-15T15:09:49.443028+00:00 |
-| [Oppenheimer 4K CZ Titulky](https://prehraj.to/oppenheimer-cz-titulky-mkv/9ee165ff5b204326) (ID 30606867) | [Sdílej 32915178](https://sdilej.cz/32915178/oppenheimer-2023-cz-sk-radecek.mkv) | target_unavailable | 2026-12-15T04:16:57.775972+00:00 |
+| [Oppenheimer 4K CZ Titulky](https://prehraj.to/oppenheimer-cz-titulky-mkv/9ee165ff5b204326) (ID 30606867) | [Sdílej 32915178](https://sdilej.cz/32915178/oppenheimer-2023-cz-sk-radecek.mkv) | target_unavailable | 2026-12-15T15:18:53.185082+00:00 |
 | [Paris, 13th District (Les Olympiades, Paris 13e) 1080p CZ titulky](https://prehraj.to/paris-13th-district-les-olympiades-paris-13e-1080p-cz-titulky-mkv/6e441a58f8608b99) (ID 30988745) | [Sdílej 23240065](https://sdilej.cz/23240065/pariz-13.-obvod-les-olympiades-1080p-2021-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-15T04:28:25.622717+00:00 |
 | [Pillion 1080p CZ Titulky](https://prehraj.to/pillion-1080p-cz-titulky-mkv/62a244197da04bbf) (ID 31013758) | [Sdílej 34465941](https://sdilej.cz/34465941/pillion-2025-.mkv) | upload_unconfirmed | 2026-12-15T04:37:48.692170+00:00 |
 | [Poor Things 1080p CZ titulky](https://prehraj.to/poor-things-1080p-cz-titulky-mkv/de58b83d9d75655d) (ID 30664033) | [Sdílej 28240998](https://sdilej.cz/28240998/poor.things-2023-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-15T15:09:33.773768+00:00 |
