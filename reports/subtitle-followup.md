@@ -772,3 +772,4 @@ Attach subtitles only after target processing has finished.
 | Strange Darling 1080p CZ titulky | 32011647 | https://sdilej.cz/30703700/strange.darling-2023-sktit-v-obraze-1080p.mkv | Complete: Czech subtitles verified |
 | Dating Amber 1080p CZ titulky | 32033445 | https://sdilej.cz/15647495/dating.amber.2020.1080p.amzn.web-dl.ddp5.1.h.264.cz.tit.mkv | Complete: Czech subtitles verified |
 | Jawan (jvan) 1080p CZ titulky | 32094967 | https://fastshare.cloud/27430320/jawan.extended.cut-2023-cztit-v-obraze-1080p.mkv | Extract Czech track from exact source after processing |
+| Naked Lunch 1080p CZ titulky | 32095766 | https://fastshare.cloud/30754838/naked.lunch.1991.remastered.1080p.mkv | Extract Czech track from exact source after processing |
