@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T19:44:09.212514+00:00
+Poslední aktualizace (UTC): 2026-12-15T19:44:11.764287+00:00
 
 Zkontrolováno videí: 811. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 649, `attached_verified`: 26, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 650, `attached_verified`: 26, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 76, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -146,7 +146,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 72. Důvo
 | [The Place SD CZ titulky](https://prehraj.to/the-place-sd-cz-titulky-mkv/89bc7215d78c8de2) (ID 30988255) | [Sdílej 9657833](https://sdilej.cz/9657833/misto-splnenych-prani-the-place-2017-cz-titulky.mkv) | target_unavailable | 2026-12-15T18:22:40.700009+00:00 |
 | [The Roundup (BeomJoeDoSi 2) (2022) 1080p CZ titulky](https://prehraj.to/the-roundup-2-1080p-cz-titulky-mkv/b9c8c250819b6d7f) (ID 30987709) | [Sdílej 22321220](https://sdilej.cz/22321220/the.roundup.2022.cz.titulky.1080p.mkv) | target_unavailable | 2026-12-15T18:22:06.735995+00:00 |
 | [The Seven Year Itch 1080p CZ titulky](https://prehraj.to/the-seven-year-itch-1080p-cz-titulky-mkv/b29d39d2b9b4ca46) (ID 30983632) | [Sdílej 6563156](https://sdilej.cz/6563156/slameny-vdovec-the-seven-year-itch-1955-cz-1080phd-.mkv) | target_unavailable | 2026-12-15T18:12:43.475148+00:00 |
-| [The Swordsman (2020) 1080p CZ titulky](https://prehraj.to/the-swordsman-2020-1080p-cz-titulky-mkv/3f592af1e2650671) (ID 32120945) | [Sdílej fastshare:15257476](https://fastshare.cloud/15257476/the-swordsman.2020.1080p.fhdrip.h264.aac.cz.titulky.mkv) | target_unavailable | 2026-12-15T18:02:39.540597+00:00 |
 | [The Thing from Another World SD CZ titulky](https://prehraj.to/the-thing-from-another-world-sd-cz-titulky-mkv/8b211c1b291dfc65) (ID 30984580) | [Sdílej 13368212](https://sdilej.cz/13368212/vec-the-thing-from-another-world-1951--cz-tit.-.mkv) | target_unavailable | 2026-12-15T18:21:03.318718+00:00 |
 | [Truth & Treason 4K CZ titulky](https://prehraj.to/truth-treason-4k-cz-titulky-mkv/fa8a5eacff079076) (ID 30986247) | [Sdílej 34285530](https://sdilej.cz/34285530/truth-and-treason-2025-2160p.4k-cz.tit.mkv) | target_unavailable | 2026-12-15T18:21:38.142099+00:00 |
 | [Two Brothers 1080p CZ titulky](https://prehraj.to/two-brothers-1080p-cz-titulky-mkv/6140579d9ab70609) (ID 30987615) | [Sdílej 10716193](https://sdilej.cz/10716193/sorry-to-bother-you-cz-titulky-fullhd-1080p.mkv) | target_unavailable | 2026-12-15T18:22:01.086486+00:00 |
