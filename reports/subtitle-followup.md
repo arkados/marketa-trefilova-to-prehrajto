@@ -787,3 +787,4 @@ Attach subtitles only after target processing has finished.
 | The Life Ahead (La vita davanti a sé) 1080p CZ titulky | 32112518 | https://fastshare.cloud/14637767/zivot-pred-sebou-it-vlozene-titulky-2020-drama-1080p.mkv | Complete: Czech subtitles verified |
 | Good Boy (2026) 1080p CZ titulky | 32112582 | https://fastshare.cloud/34136791/the-good-boy-2026-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
 | Nine Days 720p CZ titulky | 32112731 | https://fastshare.cloud/18833871/nine.days.2020.720p.bluray.x264.dts-titulky-cz.mkv | Complete: Czech subtitles verified |
+| The Swordsman (2020) 1080p CZ titulky | 32120945 | https://fastshare.cloud/15257476/the-swordsman.2020.1080p.fhdrip.h264.aac.cz.titulky.mkv | Extract Czech track from exact source after processing |
