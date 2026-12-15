@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-15T15:40:33.344795+00:00
+Poslední aktualizace (UTC): 2026-12-15T15:41:09.809059+00:00
 
 Zkontrolováno videí: 807. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 637, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 86, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 637, `attached_verified`: 25, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 12, `source_czech_full_text_unsupported`: 16, `source_czech_text_missing`: 12, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 85, `upload_unconfirmed`: 11
 
 ## Poslední dávka
 
@@ -147,7 +147,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 23. Důvo
 | [The Lord of the Rings: The Fellowship of the Ring 1080p CZ titulky](https://prehraj.to/the-lord-of-the-rings-the-fellowship-of-the-ring-cz-titulky-mkv/cb53362d96bdd8d4) (ID 30582771) | [Sdílej 26227362](https://sdilej.cz/26227362/the-lord-of-the-rings-the-fellowship-of-the-ring-2001-pan-prstenov-spolecenstvo-prstena-brip-cz-eng-titulky.mkv) | target_unavailable | 2026-12-15T15:08:59.103754+00:00 |
 | [The Lord of the Rings: The Return of the King 1080p CZ Titulky](https://prehraj.to/the-lord-of-the-rings-the-return-of-the-king-1080p-cz-titulky-mkv/ce0a30cc0395a983) (ID 30675719) | [Sdílej 14676847](https://sdilej.cz/14676847/the-lord-of-the-rings-the-return-of-the-king-pan-prstenov-navrat-krala-brip-cz-eng-titulky.mkv) | target_unavailable | 2026-12-15T15:19:45.745648+00:00 |
 | [The Lord of the Rings: The Two Towers 4K CZ Titulky](https://prehraj.to/the-lord-of-the-rings-the-two-towers-cz-titulky-mkv/6eac0a68b244fbe3) (ID 30583875) | [Sdílej 23272546](https://sdilej.cz/23272546/the-lord-of-the-rings-the-two-towers-2002-extended-2160p-bluray-x265-10bit-hdr-tigole-.mkv) | target_unavailable | 2026-12-15T15:40:07.211805+00:00 |
-| [The Lost Bus 1080p CZ titulky](https://prehraj.to/the-lost-bus-1080p-cz-titulky-mp4/ae2e4aeeb8cec389) (ID 32106848) | [Sdílej fastshare:32024302](https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4) | target_unavailable | 2026-12-15T09:18:49.299787+00:00 |
+| [The Lost Bus 1080p CZ titulky](https://prehraj.to/the-lost-bus-1080p-cz-titulky-mp4/ae2e4aeeb8cec389) (ID 32106848) | [Sdílej fastshare:32024302](https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4) | upload_unconfirmed | 2026-12-15T15:41:09.809005+00:00 |
 | [The Most Dangerous Game 1080p CZ titulky](https://prehraj.to/the-most-dangerous-game-1080p-cz-titulky-mkv/cea26b2b85836981) (ID 30987757) | [Sdílej 27648883](https://sdilej.cz/27648883/nejnebezpecnejsi-hra-1932-.mkv) | target_unavailable | 2026-12-15T15:29:56.012937+00:00 |
 | [The Night of the 12th (La Nuit du 12) 1080p CZ titulky](https://prehraj.to/the-night-of-the-12th-la-nuit-du-12-1080p-cz-titulky-mkv/63f9f49f4c10fbe7) (ID 30988430) | [Sdílej 26365359](https://sdilej.cz/26365359/la-nuit-du-12-the-night-of-the-12th-2022-sktit-v-obraze-bluray-1080p.mkv) | target_unavailable | 2026-12-15T15:30:33.981452+00:00 |
 | [The Outrun 1080p CZ titulky](https://prehraj.to/the-outrun-1080p-cz-titulky-mkv/8f43c6e22bfac52c) (ID 31013953) | [Sdílej 30078440](https://sdilej.cz/30078440/the.outrun-2024-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-15T15:39:51.387789+00:00 |
