@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-16T15:44:39.545555+00:00
+Poslední aktualizace (UTC): 2026-12-16T15:44:47.122487+00:00
 
 Zkontrolováno videí: 819. Další stránka kontroly: 0.
 
@@ -124,7 +124,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Rye Lane 1080p CZ titulky](https://prehraj.to/rye-lane-1080p-cz-titulky-mkv/fd377405243130a1) (ID 30893092) | [Sdílej 25662574](https://sdilej.cz/25662574/vzplanuti-na-rye-lane-rye.lane.2023.proper.1080p.webrip.x264-rarbg-cz-titulky-.mkv) | target_unavailable | 2026-12-15T23:04:35.488463+00:00 |
 | [Réveillon (A máme, čo sme chceli) 1080p CZ titulky](https://prehraj.to/reveillon-a-mame-co-sme-chceli-1080p-cz-titulky-mkv/c4a0b3ca8199d287) (ID 32156428) | [Sdílej fastshare:29821584](https://fastshare.cloud/29821584/a-mame-co-sme-chceli-2023-1080p.mkv) | target_unavailable | 2026-12-16T15:41:54.503916+00:00 |
 | [Sanctuary (Freistatt) 720p CZ titulky](https://prehraj.to/sanctuary-freistatt-720p-cz-titulky-mkv/23e2e67faa47d345) (ID 30986677) | [Sdílej 6556256](https://sdilej.cz/6556256/freistatt-sanctuary-2015-.720p.brrip.xvid.ac3.2.0-ceske-titulky.mkv) | target_unavailable | 2026-12-15T23:15:03.812562+00:00 |
-| [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-12-15T22:46:17.818113+00:00 |
+| [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-12-16T15:44:44.389036+00:00 |
 | [She Grazed Horses on Concrete (Pásla kone na betóne) 1080p CZ titulky](https://prehraj.to/she-grazed-horses-on-concrete-pasla-kone-na-betone-1080p-cz-titulky-mkv/c24f424c9d6e3d99) (ID 32134231) | [Sdílej fastshare:31030622](https://fastshare.cloud/31030622/pasla-kone-na-betone.mkv) | target_unavailable | 2026-12-16T00:15:38.001201+00:00 |
 | [Show Me the Father 1080p CZ Titulky](https://prehraj.to/show-me-the-father-1080p-cz-titulky-mkv/bd2f22a6b772b8e8) (ID 31024476) | [Sdílej 19837193](https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv) | target_unavailable | 2026-12-16T15:43:56.201559+00:00 |
 | [Singin' in the Rain SD](https://prehraj.to/singin-in-the-rain-sd-mp4/2de17edf2d52a7eb) (ID 30677056) | [Sdílej 15908236](https://sdilej.cz/15908236/zpivani-v-desti-czdab.mp4) | target_unavailable | 2026-12-16T15:44:34.752881+00:00 |
