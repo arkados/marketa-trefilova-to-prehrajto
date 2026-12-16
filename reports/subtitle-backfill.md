@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-16T20:27:50.110215+00:00
+Poslední aktualizace (UTC): 2026-12-16T20:27:56.619117+00:00
 
 Zkontrolováno videí: 819. Další stránka kontroly: 0.
 
@@ -71,7 +71,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Aquaman 1080p CZ Titulky](https://prehraj.to/aquaman-1080p-cz-titulky-mkv/f64913e4467b40bc) (ID 31076066) | [Sdílej 11321745](https://sdilej.cz/11321745/aquaman-aquaman-2018-1080p-cztit.mkv) | target_unavailable | 2026-12-16T19:07:20.857782+00:00 |
 | [Arthur the King 1080p CZ titulky](https://prehraj.to/arthur-the-king-1080p-cz-titulky-mkv/81358047462d64ac) (ID 30984204) | [Sdílej 28930526](https://sdilej.cz/28930526/arthur-the-king-2024-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-16T19:25:14.139268+00:00 |
 | [Baramulla (baramula) 1080p CZ titulky](https://prehraj.to/baramulla-1080p-cz-titulky-mkv/6e86eb68d3269eed) (ID 30988608) | [Sdílej 32361142](https://sdilej.cz/32361142/baramulla-2025-horor-cztit.mkv) | target_unavailable | 2026-12-16T19:34:09.227538+00:00 |
-| [Barbie 4K CZ Titulky](https://prehraj.to/barbie-4k-cz-titulky-mkv/24a106665f1096ca) (ID 31075505) | [Sdílej 27439387](https://sdilej.cz/27439387/barbie-2023-2160p-.mkv) | target_unavailable | 2026-12-16T19:07:06.366838+00:00 |
+| [Barbie 4K CZ Titulky](https://prehraj.to/barbie-4k-cz-titulky-mkv/24a106665f1096ca) (ID 31075505) | [Sdílej 27439387](https://sdilej.cz/27439387/barbie-2023-2160p-.mkv) | target_unavailable | 2026-12-16T20:27:54.922865+00:00 |
 | [Battle for Sevastopol (Битва за Севастополь) 1080p CZ Titulky](https://prehraj.to/battle-for-sevastopol-1080p-cz-titulky-mkv/6e49c046f24775f4) (ID 30987870) | [Sdílej 12196905](https://sdilej.cz/12196905/bitva-o-sevastopol-battle-for-sevastopol-2015-titulky.cz-1080p-dts.mkv) | target_unavailable | 2026-12-16T19:33:33.033735+00:00 |
 | [Beavis and Butt-Head Do the Universe 1080p CZ titulky](https://prehraj.to/beavis-and-butt-head-do-the-universe-1080p-cz-titulky-mkv/c2aab892b0bc65e3) (ID 30987932) | [Sdílej 23076909](https://sdilej.cz/23076909/beavis-and-butt-head-do-the-universe-2022-1080p.mkv) | target_unavailable | 2026-12-16T19:33:49.062584+00:00 |
 | [Blue Jasmine 1080p CZ Titulky](https://prehraj.to/blue-jasmine-1080p-cz-titulky-mp4/128065231f04a621) (ID 30790802) | [Sdílej 22631501](https://sdilej.cz/22631501/jasmininy-slzy-1080p-hd-.mp4) | upload_unconfirmed | 2026-12-16T19:09:35.217344+00:00 |
