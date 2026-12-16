@@ -796,6 +796,6 @@ Attach subtitles only after target processing has finished.
 | Lady J (Mademoiselle de Joncquières) 1080p CZ titulky | 32128306 | https://fastshare.cloud/15796427/lady.j.2018.1080p.web-dl.dd5.1.h264.cz.tit.mkv | Complete: Czech subtitles verified |
 | Spellbound (OSsagHan YeonAe) (2011) 1080p CZ titulky | 32128423 | https://fastshare.cloud/34939302/spellbound.2011.1080p.bluray.korean.dts.x264-majo.mkv | Complete: Czech subtitles verified |
 | The Birdcatcher's Son (Fågelfångarens son) 720p CZ titulky | 32134172 | https://fastshare.cloud/15714549/ptacnikuv-syn-the.birdcatchers.son.2019.720p.hdtv.swe-cz.sub.mkv | Complete: Czech subtitles verified |
-| She Grazed Horses on Concrete (Pásla kone na betóne) 1080p CZ titulky | 32134231 | https://fastshare.cloud/31030622/pasla-kone-na-betone.mkv | Extract Czech track from exact source after processing |
-| March to May (Od marca do mája) 1080p CZ titulky | 32142480 | https://fastshare.cloud/30793929/od-marca-do-maja-march.to.may.web-dl.sk.2024.1080p.mkv | Extract Czech track from exact source after processing |
-| Réveillon (A máme, čo sme chceli) 1080p CZ titulky | 32156428 | https://fastshare.cloud/29821584/a-mame-co-sme-chceli-2023-1080p.mkv | Extract Czech track from exact source after processing |
+| She Grazed Horses on Concrete (Pásla kone na betóne) 1080p CZ titulky | 32134231 | https://fastshare.cloud/31030622/pasla-kone-na-betone.mkv | Complete: Czech subtitles verified |
+| March to May (Od marca do mája) 1080p CZ titulky | 32142480 | https://fastshare.cloud/30793929/od-marca-do-maja-march.to.may.web-dl.sk.2024.1080p.mkv | Complete: Czech subtitles verified |
+| Réveillon (A máme, čo sme chceli) 1080p CZ titulky | 32156428 | https://fastshare.cloud/29821584/a-mame-co-sme-chceli-2023-1080p.mkv | Complete: Czech subtitles verified |
