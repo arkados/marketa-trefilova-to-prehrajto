@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-16T16:14:04.348417+00:00
+Poslední aktualizace (UTC): 2026-12-16T16:14:09.082428+00:00
 
 Zkontrolováno videí: 819. Další stránka kontroly: 0.
 
@@ -128,7 +128,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 34. Důvo
 | [She Grazed Horses on Concrete (Pásla kone na betóne) 1080p CZ titulky](https://prehraj.to/she-grazed-horses-on-concrete-pasla-kone-na-betone-1080p-cz-titulky-mkv/c24f424c9d6e3d99) (ID 32134231) | [Sdílej fastshare:31030622](https://fastshare.cloud/31030622/pasla-kone-na-betone.mkv) | target_unavailable | 2026-12-16T00:15:38.001201+00:00 |
 | [Show Me the Father 1080p CZ Titulky](https://prehraj.to/show-me-the-father-1080p-cz-titulky-mkv/bd2f22a6b772b8e8) (ID 31024476) | [Sdílej 19837193](https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv) | target_unavailable | 2026-12-16T15:43:56.201559+00:00 |
 | [Singin' in the Rain SD](https://prehraj.to/singin-in-the-rain-sd-mp4/2de17edf2d52a7eb) (ID 30677056) | [Sdílej 15908236](https://sdilej.cz/15908236/zpivani-v-desti-czdab.mp4) | target_unavailable | 2026-12-16T15:44:34.752881+00:00 |
-| [Skyking (#SKYKING) 1080p CZ titulky](https://prehraj.to/skyking-skyking-1080p-cz-titulky-mkv/f146a58059f0f6dc) (ID 30987918) | [Sdílej 34014919](https://sdilej.cz/34014919/skyking.2026.sk.titulky.1080p.mkv) | target_unavailable | 2026-12-15T23:15:38.566147+00:00 |
+| [Skyking (#SKYKING) 1080p CZ titulky](https://prehraj.to/skyking-skyking-1080p-cz-titulky-mkv/f146a58059f0f6dc) (ID 30987918) | [Sdílej 34014919](https://sdilej.cz/34014919/skyking.2026.sk.titulky.1080p.mkv) | target_unavailable | 2026-12-16T16:14:09.082345+00:00 |
 | [Stagecoach (1939) 1080p CZ Titulky](https://prehraj.to/stagecoach-1939-1080p-cz-titulky-mkv/363183867fb1c642) (ID 30656542) | [Sdílej 34968556](https://sdilej.cz/34968556/prepadeni-western-usa-claire-trevor-john-wayne-1939-cztit.1080p.mkv) | upload_unconfirmed | 2026-12-16T15:52:54.557242+00:00 |
 | [Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky](https://prehraj.to/star-wars-episode-iii-revenge-of-the-sith-star-wars-episode-iii-revenge-of-the-sith-1080p-cz-titulky-mkv/1b5123c808358112) (ID 30661597) | [Sdílej 29667772](https://sdilej.cz/29667772/star-wars-epizoda-iii-pomsta-sithu-cz-1080p.mkv) | target_unavailable | 2026-12-16T15:53:08.064739+00:00 |
 | [Super 8 720p CZ Titulky](https://prehraj.to/super-8-720p-cz-titulky-mkv/d5cd79cf2c765ab9) (ID 30970243) | [Sdílej 16310205](https://sdilej.cz/16310205/super-8-2011-sci-fi-cz-dab-720p-hd.mkv) | target_unavailable | 2026-12-16T16:03:13.227893+00:00 |
