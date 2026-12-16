@@ -778,7 +778,7 @@ Attach subtitles only after target processing has finished.
 | The Lost Bus 1080p CZ titulky | 32106848 | https://fastshare.cloud/32024302/the-lost-bus-2025-cz-titulky.mp4 | Complete: Czech subtitles verified |
 | Jackass Forever 1080p CZ titulky | 32106791 | https://fastshare.cloud/35010518/jackass-forever-czt-2022-.mkv | Complete: Czech subtitles verified |
 | To Wong Foo, Thanks for Everything! Julie Newmar 1080p CZ titulky | 32107010 | https://fastshare.cloud/35180933/to.wong.foo.thanks.for.everything.julie.newmar.1995.1080p.bluray.dl.ac3.x264-majo.mkv | Complete: Czech subtitles verified |
-| The Greatest Beer Run Ever 4K CZ titulky | 32133646 | https://fastshare.cloud/34623718/the-greatest-beer-run-ever-2022-.mkv | Extract Czech track from exact source after processing |
+| The Greatest Beer Run Ever 4K CZ titulky | 32133646 | https://fastshare.cloud/34623718/the-greatest-beer-run-ever-2022-.mkv | Complete: Czech subtitles verified |
 | Don't Worry, He Won't Get Far on Foot 720p CZ titulky | 32111943 | https://fastshare.cloud/11582653/don-t-worry-he-won-t-get-far-on-foot-2018-cz-titulky-bluray-720p-.mkv | Complete: Czech subtitles verified |
 | Two Distant Strangers 1080p CZ titulky | 32112065 | https://fastshare.cloud/26588347/vzdalene-svety-two-distant-strangers-2020-cz-titulky-1080p.mkv | Complete: Czech subtitles verified |
 | Swan Song (2021) SD CZ titulky | 32112271 | https://fastshare.cloud/32383635/swan.song-2021-cztit-v-obraze.mkv | Complete: Czech subtitles verified |
