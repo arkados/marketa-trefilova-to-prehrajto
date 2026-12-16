@@ -79,6 +79,8 @@ def test_429_cooldown_survives_a_fresh_runner(tmp_path, monkeypatch, retry_after
 
 
 def test_continuous_uses_one_source_login_with_private_worker_sessions(tmp_path, monkeypatch):
+    # The production cap is one; lift it to keep covering private sessions per worker.
+    monkeypatch.setattr(cli, "MAX_UPLOAD_WORKERS", 3)
     monkeypatch.setattr("sys.argv", ["marketa-sync", "continuous", "--root", str(tmp_path), "--workers", "3"])
     monkeypatch.setattr(cli, "audit_history", lambda _: {})
     monkeypatch.setattr(cli, "read_rows", lambda _: [])

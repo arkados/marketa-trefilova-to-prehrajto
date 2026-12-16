@@ -40,7 +40,7 @@ while true; do
             sync prepare --limit 0 --runtime-minutes "${PREPARE_MINUTES:-210}"
             ;;
         continuous)
-            sync continuous --limit "${BATCH_LIMIT:-3}" --workers "${UPLOAD_WORKERS:-3}" --runtime-minutes 240
+            sync continuous --limit "${BATCH_LIMIT:-3}" --workers "${UPLOAD_WORKERS:-1}" --runtime-minutes 240
             ;;
         repair)
             sync repair-sources --limit 100 --runtime-minutes 210
