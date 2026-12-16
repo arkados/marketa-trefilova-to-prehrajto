@@ -18,7 +18,7 @@ on:
         default: 210
       workers:
         type: number
-        default: 3
+        default: 1
   workflow_dispatch:
     inputs:
       mode:
@@ -31,9 +31,9 @@ on:
         type: number
         default: 2
       workers:
-        description: "Simultaneous film transfers (1 to 6)"
+        description: "Simultaneous film transfers (always 1)"
         type: number
-        default: 3
+        default: 1
 
 concurrency:
   group: ${{ inputs.mode == 'prepare' && 'marketa-source-preparation' || inputs.mode == 'plan' && 'marketa-read-only-plans' || 'marketa-target-and-state' }}
@@ -54,7 +54,7 @@ jobs:
       MODE: ${{ inputs.mode }}
       BATCH_LIMIT: ${{ inputs.limit }}
       PREPARE_MINUTES: ${{ inputs.prepare_minutes || 210 }}
-      UPLOAD_WORKERS: ${{ inputs.workers || '3' }}
+      UPLOAD_WORKERS: ${{ inputs.workers || '1' }}
       # sdilej (default) or fastshare: the host that supplies new sources.
       SOURCE_PROVIDER: ${{ vars.SOURCE_PROVIDER || 'sdilej' }}
       HF_HOME: /tmp/huggingface

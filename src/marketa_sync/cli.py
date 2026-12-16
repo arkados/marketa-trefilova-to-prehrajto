@@ -418,19 +418,29 @@ def drain_queue(root, pipelines, films, *, limit, runtime_minutes, persist=None,
     return counts
 
 
-def main():
+# Prehraj.to account Markéta Trefilová uploads one file at a time, summed over
+# every source that uploads to it.
+MAX_UPLOAD_WORKERS = 1
+
+
+def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["import", "catalog", "audit-processing", "titles", "plan", "prepare", "upload", "continuous", "subtitles", "repair-sources"])
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--upstream", type=Path)
     parser.add_argument("--limit", type=int, default=2)
     parser.add_argument("--runtime-minutes", type=int, default=45)
-    parser.add_argument("--workers", type=int, default=int(os.environ.get("UPLOAD_WORKERS", "3")))
+    parser.add_argument("--workers", type=int, default=int(os.environ.get("UPLOAD_WORKERS", str(MAX_UPLOAD_WORKERS))))
     parser.add_argument("--persist-git-state", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     minimum_limit = 0 if args.mode == "prepare" else 1
-    if not minimum_limit <= args.limit <= 200 or not 1 <= args.runtime_minutes <= 330 or not 1 <= args.workers <= 6:
-        parser.error(f"limit must be {minimum_limit}..200; runtime-minutes must be 1..330; workers must be 1..6")
+    if not minimum_limit <= args.limit <= 200 or not 1 <= args.runtime_minutes <= 330 or not 1 <= args.workers <= MAX_UPLOAD_WORKERS:
+        parser.error(f"limit must be {minimum_limit}..200; runtime-minutes must be 1..330; workers must be 1..{MAX_UPLOAD_WORKERS}")
+    return args
+
+
+def main():
+    args = parse_args()
     root = args.root.resolve()
     print(json.dumps({"history": audit_history(root)}), flush=True)
     extra = checkpoint_paths(root, args.mode)

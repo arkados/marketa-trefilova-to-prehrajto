@@ -46,7 +46,7 @@ def test_every_continuous_pass_starts_from_the_newest_github_checkpoint(server):
     assert result.returncode == 0, result.stderr
     syncs = [call for call in calls if "marketa_sync.cli" in call]
     assert [call.split()[1] for call in syncs] == ["run=forpsi-abc-1", "run=forpsi-abc-2"]
-    assert all("continuous --limit 3 --workers 3" in call and call.endswith("--persist-git-state")
+    assert all("continuous --limit 3 --workers 1" in call and call.endswith("--persist-git-state")
                for call in syncs)
     # Each pass resets the clone to the remote state before the history audit and the transfer.
     first_pass = calls[:calls.index(syncs[0]) + 1]
