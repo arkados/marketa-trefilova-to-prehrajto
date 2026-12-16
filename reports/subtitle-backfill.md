@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-16T16:56:11.208542+00:00
+Poslední aktualizace (UTC): 2026-12-16T16:56:13.736438+00:00
 
 Zkontrolováno videí: 819. Další stránka kontroly: 0.
 
@@ -10,7 +10,7 @@ Stavy: `already_has_czech`: 658, `attached_verified`: 26, `burned_in_czech_verif
 
 ## Poslední dávka
 
-Kontrol: 20; odesláno: 1; potvrzeno: 0; zbývá k prověření nyní: 3. Důvod ukončení: `source_limit`.
+Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 3. Důvod ukončení: `source_limit`.
 
 ## K ručnímu doplnění nebo ověření
 
