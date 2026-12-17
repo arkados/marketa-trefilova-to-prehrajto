@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-17T19:48:22.487863+00:00
+Poslední aktualizace (UTC): 2026-12-17T19:48:26.902466+00:00
 
 Zkontrolováno videí: 829. Další stránka kontroly: 0.
 
@@ -125,7 +125,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Rye Lane 1080p CZ titulky](https://prehraj.to/rye-lane-1080p-cz-titulky-mkv/fd377405243130a1) (ID 30893092) | [Sdílej 25662574](https://sdilej.cz/25662574/vzplanuti-na-rye-lane-rye.lane.2023.proper.1080p.webrip.x264-rarbg-cz-titulky-.mkv) | target_unavailable | 2026-12-17T19:05:53.754336+00:00 |
 | [Sanctuary (Freistatt) 720p CZ titulky](https://prehraj.to/sanctuary-freistatt-720p-cz-titulky-mkv/23e2e67faa47d345) (ID 30986677) | [Sdílej 6556256](https://sdilej.cz/6556256/freistatt-sanctuary-2015-.720p.brrip.xvid.ac3.2.0-ceske-titulky.mkv) | target_unavailable | 2026-12-17T19:17:13.870776+00:00 |
 | [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-12-17T18:48:11.814646+00:00 |
-| [Show Me the Father 1080p CZ Titulky](https://prehraj.to/show-me-the-father-1080p-cz-titulky-mkv/bd2f22a6b772b8e8) (ID 31024476) | [Sdílej 19837193](https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv) | target_unavailable | 2026-12-17T18:47:35.239791+00:00 |
+| [Show Me the Father 1080p CZ Titulky](https://prehraj.to/show-me-the-father-1080p-cz-titulky-mkv/bd2f22a6b772b8e8) (ID 31024476) | [Sdílej 19837193](https://sdilej.cz/19837193/show-me-the-father-1080p-2021-vlozene-sk-titulky-kst.mkv) | target_unavailable | 2026-12-17T19:48:26.902411+00:00 |
 | [Singin' in the Rain SD](https://prehraj.to/singin-in-the-rain-sd-mp4/2de17edf2d52a7eb) (ID 30677056) | [Sdílej 15908236](https://sdilej.cz/15908236/zpivani-v-desti-czdab.mp4) | target_unavailable | 2026-12-17T18:48:07.324322+00:00 |
 | [Skyking (#SKYKING) 1080p CZ titulky](https://prehraj.to/skyking-skyking-1080p-cz-titulky-mkv/f146a58059f0f6dc) (ID 30987918) | [Sdílej 34014919](https://sdilej.cz/34014919/skyking.2026.sk.titulky.1080p.mkv) | target_unavailable | 2026-12-17T19:17:50.275002+00:00 |
 | [Soaked in Bleach 1080p CZ titulky](https://prehraj.to/soaked-in-bleach-1080p-cz-titulky-mkv/da2d51298101f7b5) (ID 32206826) | [Sdílej fastshare:23663489](https://fastshare.cloud/23663489/soaked-in-bleach-kurt-cobain-tod-einer-ikone-document.2015-cz.tit-.mkv) | target_unavailable | 2026-12-17T19:16:49.551002+00:00 |
