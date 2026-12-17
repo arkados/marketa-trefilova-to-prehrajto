@@ -55,6 +55,20 @@ def test_queue_respects_active_leases_closed_cases_and_existing_decisions(db):
     assert film_ids(review["batch"](db, 10_000, 10_001)) == [4, 5, 6]
 
 
+def test_reopened_films_retain_their_place_in_the_rotation(db):
+    add_case(db, 1, "not_found", lease=9000, state="suggested", decision='{"answer":42}')
+    add_case(db, 1, "suggestion_rejected", seq=2)
+    for film in range(2, 12):
+        add_case(db, film, "not_found")
+
+    start = 10_000
+    claim = review["claim"]
+    assert film_ids(claim(db, start)) == list(range(2, 12))
+
+    rotated = claim(db, start + review["LEASE"])
+    assert (rotated[0]["film_id"], rotated[0]["seq"]) == (1, 2)
+
+
 def test_keep_records_evidence_without_closing_the_case(db):
     add_case(db, 1, "not_found")
     case = review["claim"](db, 10_000)[0]
