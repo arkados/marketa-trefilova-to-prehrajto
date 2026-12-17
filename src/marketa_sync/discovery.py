@@ -13,9 +13,10 @@ from bs4 import BeautifulSoup
 import requests
 
 from marketa_sync.media.language import LanguageDetectionError
-from marketa_sync.media.fastshare import FastShareSource
+from marketa_sync.media.fastshare import FastShareSource, detail_url, file_id
 from marketa_sync.media.media_auth import input_options
-from marketa_sync.media.matching import classify_candidate, normalize_title
+from marketa_sync.media.matching import MatchResult, classify_candidate, normalize_title
+from marketa_sync.film_review import near_miss_row, runtime_plausible
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.media.ranking import quality_acceptable, resolution_rank
 from marketa_sync.media.sdilej import SdilejProvider, SdilejError, PremiumRequiredError, SourceUnavailable, parse_detail_html, slugify
@@ -87,6 +88,9 @@ def probe_original(url: str) -> dict:
 
 
 class EnglishProvider(SdilejProvider):
+    # FilmReview of the manual lookup queue; None keeps the plain matcher.
+    review = None
+
     def __init__(self, *args, english_titles: dict[int, str], probe=probe_original, cache_path=None,
                  visual_inspector=None, visual_report_path=None, czech_audio=False, **kwargs):
         super().__init__(*args, **kwargs)
@@ -150,6 +154,13 @@ class EnglishProvider(SdilejProvider):
         detail.duration_sec = int(float(payload.get("format", {}).get("duration") or detail.duration_sec or 0))
         detail.size_bytes = int(payload.get("format", {}).get("size") or detail.size_bytes or 0)
         match = self._match(film, detail.title, detail.duration_sec)
+        if candidate.match_evidence.get("manual_review"):
+            # A reviewer identified exactly this file. Only the title identity is
+            # lifted; the length bound, audio and quality are still checked here.
+            if not runtime_plausible(film.runtime_min, detail.duration_sec):
+                return None
+            match = MatchResult(MatchTier.SOLID, max(match.score, 0.9),
+                                {**match.evidence, "manual_review": True})
         detail.match_tier, detail.match_evidence = match.tier, match.evidence
         if match.tier not in {MatchTier.STRONG, MatchTier.SOLID} or not quality_acceptable(detail):
             return None
@@ -224,6 +235,7 @@ class EnglishProvider(SdilejProvider):
         if slugify(english_title):
             queries.extend(f"{english_title} {suffix}" for suffix in ("en", "eng", "cz titulky", "cz tit"))
         seen_queries = set()
+        near_misses = []
         for query in queries:
             slug = slugify(query)
             if slug in seen_queries:
@@ -237,6 +249,23 @@ class EnglishProvider(SdilejProvider):
                 match = self._match(film, candidate.title, candidate.duration_sec)
                 if match.tier in {MatchTier.STRONG, MatchTier.SOLID}:
                     candidates[candidate.source_id] = (candidate, match)
+                elif match.tier is MatchTier.REJECT:
+                    near_misses.append(near_miss_row(candidate, match))
+        suggestion = self.review.suggestion(film.cr_film_id) if self.review is not None else None
+        if suggestion:
+            source, query = suggestion
+            if source not in self.excluded_sources:
+                # The reviewed file is taken by its exact ID: from the query that
+                # lists it, else from its own detail page. The public index finds
+                # some files the search API does not list.
+                found = next((c for c in self.search_by_quality(query) if c.source_id == source), None)
+                if found is None:
+                    found = Candidate(source_id=source, url=detail_url(file_id(source), slugify(query)),
+                                      title=query, filename=query, query=query)
+                candidates[source] = (found, MatchResult(
+                    MatchTier.SOLID, 0.9, {"manual_review": True, "review_query": query}))
+        if self.review is not None:
+            self.review.note_near_misses(film.cr_film_id, near_misses)
         return [replace(candidate, match_tier=match.tier, match_evidence={
             **candidate.match_evidence, **match.evidence,
         }) for candidate, match in candidates.values()]
@@ -276,6 +305,8 @@ class EnglishProvider(SdilejProvider):
             if current and record.get("error") and record.get("retry_after", "") > datetime.now(timezone.utc).isoformat():
                 incomplete = True
                 continue
+            if current and candidate.match_evidence.get("manual_review") and not record.get("candidate"):
+                current = False
             if current and "candidate" in record:
                 verified = Candidate.from_dict(record["candidate"]) if record.get("candidate") else None
             else:
@@ -371,7 +402,7 @@ def search_for_lanes(film, wanted, searcher, deadline, *, single_lane=None, cloc
         print(f"source_search film={film.cr_film_id} unique_matches={len(candidates)}", flush=True)
         if not candidates:
             return result
-        if len(candidates) == 1:
+        if len(candidates) == 1 and not candidates[0].match_evidence.get("manual_review"):
             if single_lane in wanted:
                 # The results list strips punctuation. The original filename is in the detail heading.
                 phase = "source_details"
