@@ -1,0 +1,14 @@
+# Marketa review queue on the PC
+
+The PC services `marketa-collect.service` and `marketa-review.service` run
+`~/.local/lib/marketa-review/review.py`. Install the checked-out version of
+`review.py` at that path. The collector adds the local findings table on first
+use and keeps existing leases and decisions.
+
+An unassigned case is picked before an expired lease. Expired cases rotate by
+lease age, and ties retain the existing priorities. A reported finding leaves
+the case eligible for future review without publishing a server decision.
+
+Use `review.py keep BATCH` with a JSON array on standard input. Each entry
+contains the assigned `film_id`, `seq` and a nonempty `finding`. The usual
+`review.py report` displays findings for current pending cases.
