@@ -27,6 +27,18 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(1176, "big-bad-fox", "Velký zlý lišák", "Le Grand Méchant Renard et autres contes", 2017, 83, "fr"),
+     "Velký.zlý.lišák.2017.720p.WEBRip-Gogoll.mkv", 4648),
+    (Film(1576, "the-brutalist", "Brutalista", "The Brutalist", 2024, 215, "en"),
+     "Brutalista - The Brutalist 2024 CZ JRK.mkv", 12064),
+    (Film(12919, "quidam", "Cirque du Soleil: Quidam", None, 1996, 90, "fr"),
+     "Cirque du Soleil: Quidam (1999) CS subtitles (1080p).mp4", 5430),
+    (Film(22912, "escape-from-sobibor", "Útěk ze Sobiboru", "Escape from Sobibor", 1987, 169, "en"),
+     "Útěk ze Sobiboru (1987) CZ-Dabing 1080p.mkv", 8562),
+    (Film(24920, "kitchen-stories", "Povídky z kuchyně", "Kitchen Stories", 2003, 95, "no"),
+     "Povidky z kuchyne-2003,NOR,SWE-drama,komedie.avi", 5360),
+    (Film(28681, "soaked-in-bleach", "Soaked in Bleach", None, 2015, 100, "en"),
+     "Soaked in Bleach (2015).mp4", 5366),
     (Film(1330, "the-bombardment", "Bombardování", "Skyggen i mit øje", 2021, 107, "da"),
      "Bombardovani.2021.1080p.mkv", 6053),
     (Film(21361, "the-cruel-sea", "Kruté moře", "The Cruel Sea", 1953, 131, "en"),
@@ -110,6 +122,18 @@ def test_documented_edition_with_two_titles_still_rejects_unrelated_releases(tit
 def test_documented_edition_with_hyphen_requires_two_matching_aliases(title, duration):
     film = Film(21361, "the-cruel-sea", "Kruté moře", "The Cruel Sea", 1953, 131, "en")
     provider = EnglishProvider(None, None, english_titles={21361: "The Cruel Sea"},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Cirque du Soleil: Quidam (1998) CS subtitles.mp4", 5430),
+    ("Cirque du Soleil: Quidam (1999) trailer.mp4", 180),
+    ("Cirque du Soleil: Full Circle: The Making of Quidam (1999).mp4", 5430),
+])
+def test_documented_recording_rejects_confusable_quidam_releases(title, duration):
+    film = Film(12919, "quidam", "Cirque du Soleil: Quidam", None, 1996, 90, "fr")
+    provider = EnglishProvider(None, None, english_titles={12919: film.title},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
