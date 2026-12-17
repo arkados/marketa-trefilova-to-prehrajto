@@ -766,6 +766,7 @@ Attach subtitles only after target processing has finished.
 | The Hour-Glass Sanatorium (The Hourglass Sanatorium) 720p CZ titulky | 31760833 | https://sdilej.cz/35489595/sanatorium-pod-klepsydr-1973-720p-cz.tit.mkv | Complete: Czech subtitles verified |
 | Loft (2008) 1080p CZ titulky | 31787710 | https://sdilej.cz/34973571/loft.2008.1080p.bluray.dutch.dts.x264-majo.mkv | Complete: Czech subtitles verified |
 | Sector 36 1080p CZ titulky | 32009559 | https://sdilej.cz/29664307/sector.36.2024.1080p.nf.web-dl.ddp5.1.atmos.h.264-.mkv | Complete: Czech subtitles verified |
+| Metallica Through the Never (Metallica: Through the Never) 1080p CZ titulky | 32202900 | https://fastshare.cloud/12117723/metallica-through.the.never.2013.1080p.bd.x264.dts.mkv | Extract Czech track from exact source after processing |
 | The Last Viking (Den sidste viking) 1080p CZ titulky | 32009794 | https://sdilej.cz/35402874/the-last-viking-2025-comedy-aac-5.1-h265-1080p.cz.sub.mkv | Complete: Czech subtitles verified |
 | The Connection (La French) 1080p CZ titulky | 31830454 | https://sdilej.cz/35495274/la-french-2014-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
 | Late Night with the Devil 1080p CZ titulky | 32010721 | https://sdilej.cz/28842320/late.night.with.the.devil-2023-cztit-v-obraze-1080p.mkv | Complete: Czech subtitles verified |
