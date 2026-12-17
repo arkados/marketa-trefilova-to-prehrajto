@@ -103,12 +103,17 @@ def claim(db, now):
         last = db.execute("SELECT last_run FROM schedule").fetchone()[0]
         if last is not None and now - last < 300:
             return []
-        # A lease of zero marks an unassigned case. Once it expires, the lease
-        # also records recency so open cases cannot crowd out the rest.
+        # A rejected answer reopens the film under a new case with a zero
+        # lease. Keep the older lease in the ordering so it cannot jump ahead
+        # of films that have never been handed to a reviewer.
         rows = db.execute("""
-            SELECT payload FROM current_cases
+            SELECT payload FROM current_cases AS current
             WHERE state='review' AND lease<=? AND decision IS NULL
-            ORDER BY lease, reason='suggestion_rejected' DESC,
+            ORDER BY max(lease, coalesce((
+                SELECT max(previous.lease) FROM events AS previous
+                WHERE previous.film=current.film AND previous.seq<current.seq
+            ), 0)),
+                     reason='suggestion_rejected' DESC,
                      count(*) OVER (PARTITION BY reason) DESC,
                      coalesce(json_extract(payload,'$.priority_rank'), 1e9), seq
             LIMIT ?
