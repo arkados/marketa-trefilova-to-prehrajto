@@ -139,9 +139,17 @@ class EnglishProvider(SdilejProvider):
                 continue
             title_prefix = title[:release_year.start()]
             public_titles = {compact_title(title_prefix), compact_title(re.sub(r"\([^)]*\)", "", title_prefix))}
-            # FastShare can show two complete aliases separated by an escaped slash.
+            # FastShare can show multiple complete aliases separated by an escaped slash.
             alias_pieces = {compact_title(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
             paired_aliases = len(alias_pieces) > 1 and alias_pieces <= known_titles
+            if not paired_aliases:
+                # Check one separator at a time, retaining hyphens inside either alias.
+                for separator in re.finditer(r"[-_–—]", title_prefix):
+                    pair = {compact_title(title_prefix[:separator.start()]),
+                            compact_title(title_prefix[separator.end():])}
+                    if len(pair) == 2 and pair <= known_titles:
+                        alias_pieces, paired_aliases = pair, True
+                        break
             for alias in aliases:
                 alias_key = compact_title(alias)
                 if alias_key not in public_titles and not (paired_aliases and alias_key in alias_pieces):
