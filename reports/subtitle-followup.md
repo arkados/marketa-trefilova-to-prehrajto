@@ -800,8 +800,8 @@ Attach subtitles only after target processing has finished.
 | She Grazed Horses on Concrete (Pásla kone na betóne) 1080p CZ titulky | 32134231 | https://fastshare.cloud/31030622/pasla-kone-na-betone.mkv | Complete: Czech subtitles verified |
 | March to May (Od marca do mája) 1080p CZ titulky | 32142480 | https://fastshare.cloud/30793929/od-marca-do-maja-march.to.may.web-dl.sk.2024.1080p.mkv | Complete: Czech subtitles verified |
 | Réveillon (A máme, čo sme chceli) 1080p CZ titulky | 32156428 | https://fastshare.cloud/29821584/a-mame-co-sme-chceli-2023-1080p.mkv | Complete: Czech subtitles verified |
-| Hell Dogs (Heru doggusu) 1080p CZ titulky | 32180850 | https://fastshare.cloud/24375843/hell.dogs.2022.1080p-ja.5.1.cz.sub.miki.mkv | Extract Czech track from exact source after processing |
-| Collector (Kollektor) 720p CZ titulky | 32181050 | https://fastshare.cloud/34591004/vymahac-konstantin-chabenskij-polina-agurejeva-jevgenij-styckin-2016-drama-thriller-bdrip.-1080p.-ru-dabing-cz-titulky.mkv | Extract Czech track from exact source after processing |
-| The Goddess of Fortune (La dea fortuna) 1080p CZ titulky | 32180991 | https://fastshare.cloud/16986400/la-dea-fortuna-2019-webrip-1080p-h264.cz.tit.mkv | Extract Czech track from exact source after processing |
-| Führer and Seducer (Führer und Verführer) 1080p CZ titulky | 32187195 | https://fastshare.cloud/35494444/goebbels.and.the.fuhrer.2024.1080p.web-dl.ddp5.1.h.264-cz-tit.mkv | Extract Czech track from exact source after processing |
+| Hell Dogs (Heru doggusu) 1080p CZ titulky | 32180850 | https://fastshare.cloud/24375843/hell.dogs.2022.1080p-ja.5.1.cz.sub.miki.mkv | Complete: Czech subtitles verified |
+| Collector (Kollektor) 720p CZ titulky | 32181050 | https://fastshare.cloud/34591004/vymahac-konstantin-chabenskij-polina-agurejeva-jevgenij-styckin-2016-drama-thriller-bdrip.-1080p.-ru-dabing-cz-titulky.mkv | Complete: Czech subtitles verified |
+| The Goddess of Fortune (La dea fortuna) 1080p CZ titulky | 32180991 | https://fastshare.cloud/16986400/la-dea-fortuna-2019-webrip-1080p-h264.cz.tit.mkv | Complete: Czech subtitles verified |
+| Führer and Seducer (Führer und Verführer) 1080p CZ titulky | 32187195 | https://fastshare.cloud/35494444/goebbels.and.the.fuhrer.2024.1080p.web-dl.ddp5.1.h.264-cz-tit.mkv | Complete: Czech subtitles verified |
 | South Park The Streaming Wars Part 2 1080p CZ titulky | 32187837 | https://fastshare.cloud/22651622/south-park-the-streaming-wars-part-2-2022-cz-titulky-nicole.mkv | Complete: Czech subtitles verified |
