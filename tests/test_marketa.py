@@ -97,6 +97,16 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Gádžo dilo %2F Gadjo dilo 1997, RO - F - CZ tit.avi", 5794),
     (Film(35663, "westward-the-women", "Westward the Women", None, 1951, 118, "en"),
      "Westward the Women (1951) CZ.mp4", 6701),
+    (Film(1736, "spacewalker", "Čas dobyvatelů", "Время первых", 2017, 140, "ru"),
+     "Čas dobyvatelů (2017).mkv", 7888),
+    (Film(21242, "in-which-we-serve", "Moře – náš osud", "In Which We Serve", 1942, 122, "en"),
+     "Moře – náš osud (1942) CZ.mp4", 6575),
+    (Film(24319, "king-of-comedy", "Cesta na trůn komedie", "喜劇之王", 1999, 89, "zh"),
+     "Cesta na trůn komedie (1999) Hongkong, Romantický - Komedie - SkTonline.mp4", 5038),
+    (Film(29138, "being-17", "V sedmnácti", "Quand on a 17 ans", 2016, 116, "fr"),
+     "V sedmnácti (2016) CZ.mp4", 6556),
+    (Film(34252, "agony-and-the-ecstasy", "Ve službách papeže", "The Agony and the Ecstasy", 1965, 138, "en"),
+     "Ve službách papeže (1965) CZ Dabing.mp4", 7686),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
@@ -118,6 +128,18 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
 def test_documented_film_edition_keeps_title_year_and_runtime_checks(title, duration):
     film = Film(22267, "deep-red", "Tmavě červená", "Deep Red", 1975, 126, "it")
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Cesta na trůn komedie (1999) CZ.mp4", 4583),
+    ("Cesta na trůn komedie 2 (1999).mp4", 5038),
+    ("Cesta na trůn komedie (2019).mp4", 5038),
+])
+def test_documented_hong_kong_cut_still_rejects_short_copy_sequel_and_remake(title, duration):
+    film = Film(24319, "king-of-comedy", "Cesta na trůn komedie", "喜劇之王", 1999, 89, "zh")
+    provider = EnglishProvider(None, None, english_titles={24319: "King of Comedy"},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
