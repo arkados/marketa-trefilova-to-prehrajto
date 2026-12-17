@@ -33,6 +33,14 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Dio Dreamers Never Die 2022 1080p WEB h264 CZ tit", 6950),
     (Film(34513, "touch-of-zen", "Dotek zenu", "A Touch of Zen", 1970, 179, "zh"),
      "A Touch of Zen 1971 1080p BluRay CZ tit", 10779),
+    (Film(19017, "rammstein-in-amerika", "Rammstein in Amerika", None, 2015, 143, "de"),
+     "Rammstein in Amerika (2015) CZ Dabing.mp4", 7345),
+    (Film(29669, "cyborgs", "Kyborgové", "Cyborgs", 2017, 112, "uk"),
+     "Kyborgové (2017) cz.titl.avi", 5428),
+    (Film(32819, "one-hundred-steps", "Sto kroků", "I cento passi", 2000, 114, "it"),
+     "Sto kroků (2000) CZ Dabing.mp4", 6415),
+    (Film(35663, "westward-the-women", "Westward the Women", None, 1951, 118, "en"),
+     "Westward the Women (1951) CZ.mp4", 6701),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
@@ -56,6 +64,14 @@ def test_documented_film_edition_keeps_title_year_and_runtime_checks(title, dura
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+def test_documentary_edition_does_not_match_the_concert_from_the_same_release():
+    film = Film(19017, "rammstein-in-amerika", "Rammstein in Amerika", None, 2015, 143, "de")
+    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    concert = "Rammstein In Amerika 2015 Live from Madison Square Garden 2010.mkv"
+    assert provider._match(film, concert, 6116).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize("subtitles,width,expected", [(True,1280,"sub"),(False,1280,"4k"),(True,3840,"sub")])
