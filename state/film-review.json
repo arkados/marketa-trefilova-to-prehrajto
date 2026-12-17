@@ -19982,13 +19982,6 @@
    "film_id": 23673,
    "near_misses": [
     {
-     "minutes": 82,
-     "name": "Bernie (1996).mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.059,
-     "source_id": "fastshare:34784842"
-    },
-    {
      "minutes": 60,
      "name": "Tornádo (Bruce Campbell,Shannon Sturges,Ernie Hudson-1996 Drama-Akční-Katastrofický-Dvdrip.1080p.) Cz dabing.mkv",
      "reason": "wrong_runtime",
@@ -20045,6 +20038,13 @@
      "source_id": "fastshare:7360354"
     },
     {
+     "candidate_year": 2023,
+     "minutes": 115,
+     "name": "BARBIE CZ  2023.mkv",
+     "reason": "wrong_year",
+     "source_id": "fastshare:30674754"
+    },
+    {
      "minutes": 60,
      "name": "Barbie.mkv",
      "reason": "wrong_runtime",
@@ -20087,22 +20087,29 @@
      "source_id": "fastshare:23682605"
     }
    ],
-   "opened_at": "2026-12-17T17:03:00.951969+00:00",
+   "opened_at": "2026-12-17T23:11:47.155585+00:00",
    "original_language": "fr",
    "original_title": "Bernie",
    "priority_rank": 4366,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34784842",
+    "query": "bernie 1996",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 87,
-   "seq": 198,
-   "state": "suggested",
+   "seq": 782,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T23:10:17.800767+00:00",
    "title": "Bernie",
-   "tried": true,
    "year": 1996
   },
   "23703": {
@@ -33658,13 +33665,15 @@
    "reason": "not_found",
    "runtime_min": 103,
    "seq": 131,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T23:11:47.155836+00:00",
    "title": "Suite Française",
+   "tried": true,
    "year": 2015
   },
   "31736": {
@@ -46929,5 +46938,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 781
+ "seq": 782
 }
