@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-17T19:26:33.090788+00:00
+Poslední aktualizace (UTC): 2026-12-17T19:26:42.782540+00:00
 
 Zkontrolováno videí: 829. Další stránka kontroly: 0.
 
@@ -99,7 +99,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 13. Důvo
 | [It’s Never Over, Jeff Buckley (It's Never Over, Jeff Buckley) 1080p CZ titulky](https://prehraj.to/it-s-never-over-jeff-buckley-it-s-never-over-jeff-buckley-1080p-cz-titulky-mkv/efdd7fa537ecd30a) (ID 32206732) | [Sdílej fastshare:35328658](https://fastshare.cloud/35328658/its-never-over-jeff-buckley-2025-1080p-cz.tit.mkv) | target_unavailable | 2026-12-17T19:16:42.298929+00:00 |
 | [Jawan (jvan) 1080p CZ titulky](https://prehraj.to/jawan-jvan-1080p-cz-titulky-mkv/cda50ce66d45c600) (ID 32094967) | [Sdílej fastshare:27430320](https://fastshare.cloud/27430320/jawan.extended.cut-2023-cztit-v-obraze-1080p.mkv) | upload_unconfirmed | 2026-12-17T16:33:14.554687+00:00 |
 | [John Wick: Chapter 4 1440p CZ titulky](https://prehraj.to/john-wick-chapter-4-1440p-cz-titulky-mkv/f4d1e18a53df6591) (ID 30682158) | [Sdílej 26167173](https://sdilej.cz/26167173/john.wick.chapter.4.2023.2160p.web-dl.ddp5.1.atmos.dv.hdr10-.h.265-cmrg.cztit.mkv) | target_unavailable | 2026-12-17T18:57:46.171839+00:00 |
-| [Journey to the Beginning of Time (Cesta do pravěku) 1080p CZ Titulky](https://prehraj.to/journey-to-the-beginning-of-time-cesta-do-praveku-1080p-cz-titulky-mkv/bcad1ddfb754d1f0) (ID 30988776) | [Sdílej 34670411](https://sdilej.cz/34670411/cesta-do-praveku-sci-fi-dobrodruzny-1955-cz.1080p.mkv) | target_unavailable | 2026-12-17T16:22:49.347132+00:00 |
+| [Journey to the Beginning of Time (Cesta do pravěku) 1080p CZ Titulky](https://prehraj.to/journey-to-the-beginning-of-time-cesta-do-praveku-1080p-cz-titulky-mkv/bcad1ddfb754d1f0) (ID 30988776) | [Sdílej 34670411](https://sdilej.cz/34670411/cesta-do-praveku-sci-fi-dobrodruzny-1955-cz.1080p.mkv) | target_unavailable | 2026-12-17T19:26:40.608290+00:00 |
 | [Juno 1080p CZ titulky](https://prehraj.to/juno-1080p-cz-titulky-mkv/087c1b745f58cf79) (ID 30747251) | [Sdílej 33537783](https://sdilej.cz/33537783/juno-2007-komedie-usa-elliot-page-michael-cera-jennifer-garner-czdab-fhd.mkv) | target_unavailable | 2026-12-17T18:58:06.239527+00:00 |
 | [King Richard SD](https://prehraj.to/king-richard-sd-mp4/99fdf9d28d271972) (ID 30720567) | [Sdílej 18887803](https://sdilej.cz/18887803/king-richard-2021-hdcam.mp4) | target_unavailable | 2026-12-17T18:48:58.207097+00:00 |
 | [Kingdom: Ashin of the North (킹덤: 아신전) 1080p CZ Titulky](https://prehraj.to/kingdom-ashin-of-the-north-1080p-cz-titulky-mkv/0bbed16b5497b18a) (ID 31014339) | [Sdílej 17566638](https://sdilej.cz/17566638/kingdom.ashin.of.the.north.2021.korean.1080p.nf.webrip.ddp5.1.atmos.x264.cz.tit.mkv) | source_unavailable | 2026-12-17T18:46:26.863230+00:00 |
