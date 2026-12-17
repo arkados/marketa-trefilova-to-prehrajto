@@ -16,6 +16,23 @@ class LanguageDetectionError(RuntimeError):
     pass
 
 
+class NoSpeechInSample(LanguageDetectionError):
+    """The voice filter kept no speech, so Whisper's language is a constant guess."""
+
+
+# Whisper's voice filter can drop a whole sample (music, silence, a title card).
+# Language detection then runs on nothing and always answers "en" with the same
+# low probability, which is no evidence about the film's audio at all.
+MIN_SPEECH_SECONDS = 1.0
+CONSENSUS_FRACTIONS = (0.25, 0.5, 0.75)
+FALLBACK_FRACTIONS = (0.1, 0.4, 0.6, 0.9)
+
+
+def _has_speech(info) -> bool:
+    speech = getattr(info, "duration_after_vad", None)
+    return speech is None or float(speech) >= MIN_SPEECH_SECONDS
+
+
 def _whisper_worker(connection: Connection, settings: dict[str, object]) -> None:
     """Keep Whisper isolated so a stuck native inference can be terminated."""
     try:
@@ -31,6 +48,9 @@ def _whisper_worker(connection: Connection, settings: dict[str, object]) -> None
                 _segments, info = model.transcribe(
                     sample, beam_size=1, vad_filter=True
                 )
+                if not _has_speech(info):
+                    connection.send(("no_speech",))
+                    continue
                 connection.send(
                     (
                         "result",
@@ -147,6 +167,8 @@ class WhisperLanguageDetector:
             _segments, info = self._model.transcribe(
                 str(sample), beam_size=1, vad_filter=True
             )
+            if not _has_speech(info):
+                raise NoSpeechInSample("No speech in the audio sample")
             return (info.language or "").lower(), float(
                 info.language_probability or 0.0
             )
@@ -163,6 +185,8 @@ class WhisperLanguageDetector:
                     "Whisper inference worker is unavailable"
                 ) from error
             message = self._receive_worker_message("Whisper inference")
+            if message[0] == "no_speech":
+                raise NoSpeechInSample("No speech in the audio sample")
             if message[0] == "error":
                 self._stop_worker()
                 raise LanguageDetectionError(
@@ -238,12 +262,26 @@ class WhisperLanguageDetector:
         initial: tuple[str, float] | None = None,
         preferred_language: str | None = None,
     ) -> tuple[str, float]:
-        """Resolve a filename/Whisper conflict from dispersed movie samples."""
+        """Resolve the audio language from dispersed movie samples.
+
+        Samples without speech are skipped and replaced from further offsets.
+        When no audible sample is in the preferred language, the confident
+        majority language rejects the file instead of a diluted average that
+        would leave it "uncertain" forever.
+        """
         duration = max(int(duration_sec or 0), 900)
-        offsets = [int(duration * fraction) for fraction in (0.25, 0.5, 0.75)]
-        samples = ([initial] if initial else []) + [
-            self._detect_at(media_url, offset) for offset in offsets
-        ]
+        samples = [initial] if initial else []
+        audible = len(samples)
+        for fraction in (*CONSENSUS_FRACTIONS, *FALLBACK_FRACTIONS):
+            if audible >= len(CONSENSUS_FRACTIONS) + (1 if initial else 0):
+                break
+            try:
+                samples.append(self._detect_at(media_url, int(duration * fraction)))
+                audible += 1
+            except NoSpeechInSample:
+                continue
+        if not samples:
+            raise NoSpeechInSample("No speech in any sampled audio")
         grouped: dict[str, list[float]] = defaultdict(list)
         for language, probability in samples:
             grouped[language.lower()].append(float(probability))
@@ -255,4 +293,8 @@ class WhisperLanguageDetector:
             grouped.items(),
             key=lambda item: (len(item[1]), sum(item[1]), item[0]),
         )
+        if preferred and preferred not in grouped and len(probabilities) * 2 > len(samples):
+            # The wanted language was never heard: the majority language's
+            # clearest sample decides, so a wrong-language file is rejected.
+            return winner, max(probabilities)
         return winner, sum(probabilities) / len(probabilities)

@@ -5,7 +5,7 @@ import tempfile
 import wave
 from pathlib import Path
 
-from marketa_sync.media.language import WhisperLanguageDetector
+from marketa_sync.media.language import NoSpeechInSample, WhisperLanguageDetector
 
 
 def main():
@@ -21,7 +21,12 @@ def main():
             ))
         detector = WhisperLanguageDetector()
         try:
-            language, probability = detector._transcribe(sample)
+            try:
+                language, probability = detector._transcribe(sample)
+            except NoSpeechInSample:
+                # A pure tone has no speech: the voice filter and the isolated
+                # worker answered correctly, so the runtime works end to end.
+                language, probability = "none", 0.0
             if not language or not 0 <= probability <= 1:
                 raise RuntimeError("Whisper runtime returned invalid language output")
             print("whisper_runtime_check=passed", flush=True)
