@@ -15564,13 +15564,6 @@
    "film_id": 21402,
    "near_misses": [
     {
-     "minutes": 60,
-     "name": "Marcelino pan y vino (1955) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.341,
-     "source_id": "fastshare:34699672"
-    },
-    {
      "candidate_year": 1991,
      "minutes": 93,
      "name": "Marcelino, chléb a víno (Marcelino, pan y vino, 1991, český dabing).mp4",
@@ -15585,22 +15578,29 @@
      "source_id": "fastshare:28575019"
     }
    ],
-   "opened_at": "2026-12-17T16:53:41.655808+00:00",
+   "opened_at": "2026-12-17T22:24:46.575097+00:00",
    "original_language": "es",
    "original_title": "The Miracle of Marcelino",
    "priority_rank": 4025,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34699672",
+    "query": "marcelino pan y vino 1955",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 91,
-   "seq": 176,
-   "state": "suggested",
+   "seq": 767,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T22:23:48.511013+00:00",
    "title": "Marcelino pan y vino",
-   "tried": true,
    "year": 1955
   },
   "21416": {
@@ -42668,13 +42668,15 @@
    "reason": "not_found",
    "runtime_min": 108,
    "seq": 183,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T22:24:46.575299+00:00",
    "title": "Opiová válka",
+   "tried": true,
    "year": 1995
   },
   "35513": {
@@ -46467,5 +46469,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 766
+ "seq": 767
 }
