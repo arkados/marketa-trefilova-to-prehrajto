@@ -27,6 +27,16 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(1330, "the-bombardment", "Bombardování", "Skyggen i mit øje", 2021, 107, "da"),
+     "Bombardovani.2021.1080p.mkv", 6053),
+    (Film(21361, "the-cruel-sea", "Kruté moře", "The Cruel Sea", 1953, 131, "en"),
+     "Kruté moře-The Cruel Sea (1953) CZ,EN dabing-CZ titulky.mkv", 7273),
+    (Film(21361, "the-cruel-sea", "Kruté moře", "The Cruel Sea", 1953, 131, "en"),
+     "Kruté moře_The Cruel Sea (1953) CZE.eng.DVDRip.x264.aac-JrK.mkv", 7273),
+    (Film(21945, "the-things-of-life", "Věci života", "Les choses de la vie", 1970, 89, "fr"),
+     "Věci života (1970) CZ.mp4", 4870),
+    (Film(30035, "the-big-gundown", "Velká přestřelka", "The Big Gundown", 1967, 111, "it"),
+     "Velká přestřelka (1966) Western CZ 480p.mkv", 6352),
     (Film(22267, "deep-red", "Tmavě červená", "Deep Red", 1975, 126, "it"),
      "Tmavě červená (Profondo rosso) (1975) CZ dabing", 6289),
     (Film(19680, "dio", "Dio: Dreamers Never Die", None, 2022, 127, "en"),
@@ -88,6 +98,20 @@ def test_documented_edition_with_two_titles_still_rejects_unrelated_releases(tit
     provider = EnglishProvider(None, None, english_titles={32977: "The Crazy Stranger"},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, 5794).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Kruté moře-The Cruel Sea (2021) CZ.mkv", 7273),
+    ("Kruté moře_The Cruel Sea (1953) S01E01 CZ.mkv", 7273),
+    ("Kruté moře-The Cruel Sea 2 (1953) CZ.mkv", 7273),
+    ("Kruté moře-Mediterráneo (1953) CZ.mkv", 7273),
+    ("Kruté moře-The Cruel Sea (1953) CZ.mkv", 3600),
+])
+def test_documented_edition_with_hyphen_requires_two_matching_aliases(title, duration):
+    film = Film(21361, "the-cruel-sea", "Kruté moře", "The Cruel Sea", 1953, 131, "en")
+    provider = EnglishProvider(None, None, english_titles={21361: "The Cruel Sea"},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize("subtitles,width,expected", [(True,1280,"sub"),(False,1280,"4k"),(True,3840,"sub")])
