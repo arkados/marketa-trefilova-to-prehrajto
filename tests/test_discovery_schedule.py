@@ -54,6 +54,11 @@ def test_preparation_fills_empty_films_before_more_versions_and_batches_negative
     assert set(json.loads((tmp_path / "state/film-discovery.json").read_text())["2"]["variants"].values()) == {"not_found"}
     assert persist.reads == 2
     assert persist.published == [1, *range(21, 202, 20), 203]
+    # Every film without any source is kept for a manual lookup; the film with
+    # a Czech upload is not, although its other versions were not found either.
+    cases = json.loads((tmp_path / "state/film-review.json").read_text())["cases"]
+    assert set(cases) == {str(i) for i in range(2, 204)}
+    assert {case["reason"] for case in cases.values()} == {"not_found"}
 
 
 @pytest.mark.parametrize(("attempted", "elapsed", "expected"), [(2, 60, "true"), (2, 20, "false"), (0, 60, "false")])

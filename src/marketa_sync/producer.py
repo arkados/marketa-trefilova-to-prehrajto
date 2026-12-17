@@ -12,6 +12,7 @@ import time
 
 from .catalog import EnglishTitles
 from . import source_provider
+from .film_review import RULES_PATH, FilmReview
 from .discovery import EnglishProvider, FastShareEnglishProvider, search_for_lanes, verify_for_lanes, display_name
 from .history import VARIANTS, owns_target, source_owners
 from .media.language import WhisperLanguageDetector
@@ -86,6 +87,11 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                       for v in VARIANTS)
         return covered, progress.get(key, {}).get("checked_at", ""), film.priority_rank or 10**9
 
+    review = FilmReview(root)
+    by_id = {film.cr_film_id: film for film in films}
+    for provider in providers.values():
+        provider.review = review
+
     checkpoint_lock = threading.RLock()
     # Search and verification own their deadlines. Both use the same throttled
     # _get, whose lock also serializes all access to the authenticated session.
@@ -96,6 +102,8 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
     def publish_progress():
         nonlocal pending, last_checkpoint
         with checkpoint_lock:
+            # The review queue is a checkpoint path, so it rides on this commit.
+            review.publish()
             atomic_write(progress_path, json.dumps(progress, sort_keys=True) + "\n")
             if persist:
                 persist(progress_path, "flush")
@@ -108,6 +116,23 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
             histories = upload_histories(root, persist)
             known_ids = set(source_owners(pipelines, histories))
             next_refresh = clock() + 120
+            refresh_review()
+
+    def refresh_review():
+        # Reviewer decisions land on main while a long pass runs; verify a
+        # suggested file within minutes instead of at the next pass.
+        try:
+            text = persist.read_remote_files([RULES_PATH])[RULES_PATH]
+        except Exception:
+            return
+        with checkpoint_lock:
+            fresh_suggestions = review.load_decisions(text)
+        busy = {film.cr_film_id for film, _ in active} | {film.cr_film_id for film in waiting}
+        for film_id in fresh_suggestions:
+            if film_id in by_id and film_id not in busy:
+                for film in [f for f in fresh if f.cr_film_id == film_id]:
+                    fresh.remove(film)
+                fresh.appendleft(by_id[film_id])
 
     def wanted_lanes(film):
         return [v for v in pipelines
@@ -140,19 +165,27 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
         if "verified" in statuses.values() or pending >= 20 or clock() - last_checkpoint >= 120:
             publish_progress()
         print(f"film_discovery film={key} variants={json.dumps(statuses, sort_keys=True)}", flush=True)
+        with checkpoint_lock:
+            state = review.observe(film, names.get(film.cr_film_id), statuses,
+                                   covered=len(wanted) < len(pipelines))
+        if state:
+            print(f"film_review film={key} state={state}", flush=True)
 
     def pending_since(film):
         return progress.get(str(film.cr_film_id), {}).get("verification_pending_at", "")
 
     now = datetime.now(timezone.utc).isoformat()
-    eligible = [f for f in films if progress.get(str(f.cr_film_id), {}).get("retry_after", "") <= now]
+    suggested = {f.cr_film_id for f in films if review.suggestion(f.cr_film_id)}
+    eligible = [f for f in films if progress.get(str(f.cr_film_id), {}).get("retry_after", "") <= now
+                or f.cr_film_id in suggested]
     waiting = deque(sorted((f for f in eligible if pending_since(f)), key=pending_since))
-    fresh = deque(sorted((f for f in eligible if not pending_since(f)), key=priority))
+    fresh = deque(sorted((f for f in eligible if not pending_since(f)),
+                         key=lambda f: (f.cr_film_id not in suggested, priority(f))))
+    active = []
     attempted = 0
     # Language verification (ffprobe + Whisper) dominated the cycle while a single
     # verifier ran; a few run side by side, bounded by the runner's CPU.
     workers = max(1, int(os.environ.get("VERIFY_WORKERS", "2")))
-    active = []
     with TemporaryDirectory(prefix="marketa-candidates-") as directory, ThreadPoolExecutor(max_workers=workers) as verifier:
         while active or waiting or fresh:
             for item in [item for item in active if item[1].done()]:
@@ -182,6 +215,8 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                 spool.unlink()
             else:
                 attempted += 1
+                with checkpoint_lock:
+                    review.start(film.cr_film_id)
                 single_lane = "en_plain" if len(wanted) == len(VARIANTS) else None
                 result = search_for_lanes(film, wanted, searchers["cz" if "cz" in wanted else "original"],
                                           deadline, single_lane=single_lane, clock=clock)
@@ -206,6 +241,6 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                 waiting.append(film)
         for film, future in active:
             record_result(film, *future.result())
-    if pending:
+    if pending or review.dirty:
         publish_progress()
     return attempted

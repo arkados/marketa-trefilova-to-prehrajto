@@ -246,7 +246,7 @@ def checkpoint_paths(root: Path, mode: str) -> tuple[Path, ...]:
         relative = [f"variants/{lane}/manifests/selected-sources.jsonl" for lane in VARIANTS]
         relative += ["backlog/films.jsonl.gz", "state/english-titles.json", "state/film-discovery.json",
                      "state/czech-candidate-scans.json", "variants/en/state/candidate-scans.json",
-                     "variants/en/state/visual-subtitles.json"]
+                     "variants/en/state/visual-subtitles.json", "state/film-review.json"]
     else:
         relative = [f"variants/{lane}/state/sync.json" for lane in VARIANTS]
         relative += ["variants/en/plans/subtitle-followup.jsonl", "reports/subtitle-followup.md",
