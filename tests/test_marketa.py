@@ -27,6 +27,18 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(1440, "hasta-la-vista", "Hasta la vista!", "Hasta la Vista", 2011, 115, "nl"),
+     "Hasta-la-vista!.CZ.2011.avi", 6552),
+    (Film(21810, "dacii", "Dákové", "The Dacians", 1967, 110, "ro"),
+     "Dakove 1967.HD.RO.DE.CZ.mkv", 6099),
+    (Film(24993, "iron-jawed-angels", "Andělé s ocelovým hlasem", "Iron Jawed Angels", 2004, 125, "en"),
+     "Andělé s ocelovým hlasem (2004 Dráma-1080p.) Cz dabing.mp4", 7095),
+    (Film(25383, "the-secret-life-of-bees", "Tajný život včel", "The Secret Life of Bees", 2008, 114, "en"),
+     "Tajný život včel (2008) CZ.mp4", 6319),
+    (Film(29363, "what-the-health", "What the Health", None, 2017, 97, "en"),
+     "What the Health (2017).mp4", 5521),
+    (Film(29813, "woodstock-2019", "Woodstock", "Woodstock: Three Days That Defined a Generation", 2019, 106, "en"),
+     "Woodstock.2019.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTG.mkv", 5846),
     (Film(1176, "big-bad-fox", "Velký zlý lišák", "Le Grand Méchant Renard et autres contes", 2017, 83, "fr"),
      "Velký.zlý.lišák.2017.720p.WEBRip-Gogoll.mkv", 4648),
     (Film(1576, "the-brutalist", "Brutalista", "The Brutalist", 2024, 215, "en"),
@@ -134,6 +146,19 @@ def test_documented_edition_with_hyphen_requires_two_matching_aliases(title, dur
 def test_documented_recording_rejects_confusable_quidam_releases(title, duration):
     film = Film(12919, "quidam", "Cirque du Soleil: Quidam", None, 1996, 90, "fr")
     provider = EnglishProvider(None, None, english_titles={12919: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Woodstock (1970).mp4", 5846),
+    ("Woodstock (2019) CZ Dabing.mp4", 4703),
+    ("Woodstock (2019) Trailer.mp4", 120),
+])
+def test_documented_woodstock_edition_rejects_other_year_and_shorter_files(title, duration):
+    film = Film(29813, "woodstock-2019", "Woodstock",
+                "Woodstock: Three Days That Defined a Generation", 2019, 106, "en")
+    provider = EnglishProvider(None, None, english_titles={29813: film.title},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
