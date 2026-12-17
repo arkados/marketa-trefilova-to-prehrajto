@@ -280,11 +280,16 @@ class WhisperLanguageDetector:
         for fraction in (*CONSENSUS_FRACTIONS, *FALLBACK_FRACTIONS):
             if len(samples) >= required_samples:
                 break
+            offset = int(duration * fraction)
             try:
-                samples.append(self._detect_at(media_url, int(duration * fraction)))
+                samples.append(self._detect_at(media_url, offset))
+                print(f"audio_sample offset={offset} language={samples[-1][0]} "
+                      f"probability={float(samples[-1][1]):.2f}", flush=True)
             except NoSpeechInSample:
+                print(f"audio_sample offset={offset} result=no_speech", flush=True)
                 continue
             except AudioSampleTimeout as error:
+                print(f"audio_sample offset={offset} result=timeout", flush=True)
                 # Bound network retries and keep the usual amount of evidence.
                 if sample_timeout is not None:
                     raise
@@ -299,14 +304,20 @@ class WhisperLanguageDetector:
         for language, probability in samples:
             grouped[language.lower()].append(float(probability))
         preferred = (preferred_language or "").lower()
+        result = self._consensus_result(grouped, preferred, len(samples))
+        print(f"audio_consensus preferred={preferred or '-'} samples={len(samples)} "
+              f"language={result[0]} probability={result[1]:.2f}", flush=True)
+        return result
+
+    @staticmethod
+    def _consensus_result(grouped, preferred, sample_count):
         if preferred in grouped and max(grouped[preferred]) >= 0.55:
-            probabilities = grouped[preferred]
-            return preferred, max(probabilities)
+            return preferred, max(grouped[preferred])
         winner, probabilities = max(
             grouped.items(),
             key=lambda item: (len(item[1]), sum(item[1]), item[0]),
         )
-        if preferred and preferred not in grouped and len(probabilities) * 2 > len(samples):
+        if preferred and preferred not in grouped and len(probabilities) * 2 > sample_count:
             # The wanted language was never heard: the majority language's
             # clearest sample decides, so a wrong-language file is rejected.
             return winner, max(probabilities)
