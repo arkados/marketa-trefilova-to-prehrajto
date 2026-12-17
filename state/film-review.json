@@ -20708,20 +20708,7 @@
    "film_id": 24024,
    "near_misses": [
     {
-     "minutes": 75,
-     "name": "Království křivých zrcadel 1963.mkv",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.063,
-     "source_id": "fastshare:29783858"
-    },
-    {
-     "minutes": 75,
-     "name": "Království křivých zrcadel (1963) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.063,
-     "source_id": "fastshare:34705236"
-    },
-    {
+     "candidate_year": 1963,
      "minutes": 75,
      "name": "Kralovstvo krivych zrkadiel (1963).mkv",
      "reason": "wrong_runtime",
@@ -20729,6 +20716,7 @@
      "source_id": "fastshare:24612998"
     },
     {
+     "candidate_year": 1963,
      "minutes": 75,
      "name": "Království křivých zrcadel-pohádka (1963) cz.dabing (Laco).avi",
      "reason": "wrong_runtime",
@@ -20736,13 +20724,7 @@
      "source_id": "fastshare:29154118"
     },
     {
-     "minutes": 60,
-     "name": "Království křivých zrcadel--CZ-dabing,Rodinný,Fantasy,Pohádka,1963.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.25,
-     "source_id": "fastshare:29698372"
-    },
-    {
+     "candidate_year": 1963,
      "minutes": 75,
      "name": "Kralovstvo krivých zrkadiel (1963) 1080p h264 RU SK.mkv",
      "reason": "wrong_runtime",
@@ -20750,6 +20732,7 @@
      "source_id": "fastshare:30194567"
     },
     {
+     "candidate_year": null,
      "minutes": 75,
      "name": "Království křivých zrcadel_144p.mp4",
      "reason": "wrong_runtime",
@@ -20757,6 +20740,7 @@
      "source_id": "fastshare:30759677"
     },
     {
+     "candidate_year": null,
      "minutes": 75,
      "name": "Království křivých zrcadel.avi",
      "reason": "wrong_runtime",
@@ -20764,6 +20748,7 @@
      "source_id": "fastshare:30676593"
     },
     {
+     "candidate_year": null,
      "minutes": 75,
      "name": "království krivich zrcadlel.mp4",
      "reason": "wrong_runtime",
@@ -20771,22 +20756,29 @@
      "source_id": "fastshare:30725252"
     }
    ],
-   "opened_at": "2026-12-17T17:12:53.240974+00:00",
+   "opened_at": "2026-12-17T23:21:41.031479+00:00",
    "original_language": "ru",
    "original_title": "Kingdom of Crooked Mirrors",
    "priority_rank": 4685,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34705236",
+    "query": "kralovstvi krivych zrcadel 1963",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 80,
-   "seq": 219,
-   "state": "suggested",
+   "seq": 792,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T23:20:31.217578+00:00",
    "title": "Království křivých zrcadel",
-   "tried": true,
    "year": 1963
   },
   "24058": {
@@ -37613,13 +37605,15 @@
    "reason": "not_found",
    "runtime_min": 112,
    "seq": 225,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T23:21:41.031614+00:00",
    "title": "Ulee's Gold",
+   "tried": true,
    "year": 1997
   },
   "33217": {
@@ -47158,5 +47152,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 791
+ "seq": 792
 }
