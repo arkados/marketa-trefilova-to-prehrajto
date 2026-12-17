@@ -15101,13 +15101,6 @@
    "film_id": 21045,
    "near_misses": [
     {
-     "minutes": 89,
-     "name": "Příběh plastu (2019) CZ Dabing.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.059,
-     "source_id": "fastshare:34699223"
-    },
-    {
      "minutes": 8,
      "name": "O klukovi z plakátu - 19. Jak kluk ke psu přišel.mkv",
      "reason": "wrong_runtime",
@@ -15129,22 +15122,29 @@
      "source_id": "fastshare:29219665"
     }
    ],
-   "opened_at": "2026-12-17T17:17:55.147008+00:00",
+   "opened_at": "2026-12-17T23:20:31.217394+00:00",
    "original_language": "en",
    "original_title": "The Story of Plastic",
    "priority_rank": 4743,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34699223",
+    "query": "pribeh plastu 2019",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 95,
-   "seq": 224,
-   "state": "suggested",
+   "seq": 791,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T23:19:33.292476+00:00",
    "title": "Příběh plastu",
-   "tried": true,
    "year": 2019
   },
   "21051": {
@@ -20778,13 +20778,15 @@
    "reason": "not_found",
    "runtime_min": 80,
    "seq": 219,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T23:20:31.217578+00:00",
    "title": "Království křivých zrcadel",
+   "tried": true,
    "year": 1963
   },
   "24058": {
@@ -47156,5 +47158,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 790
+ "seq": 791
 }
