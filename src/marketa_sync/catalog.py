@@ -24,6 +24,7 @@ from .media.models import SINGLE_SOURCE_POLICY
 from .media.fastshare import is_source_id as is_fastshare_id, stable_detail_url
 
 USER_AGENT = "MarketaFilmCatalog/0.1 (https://github.com/arkados/marketa-trefilova-to-prehrajto)"
+FILM_EDITIONS_PATH = "config/film-editions.json"
 
 
 def read_rows(path: Path) -> list[dict]:
@@ -33,7 +34,7 @@ def read_rows(path: Path) -> list[dict]:
 
 
 def film_editions(root: Path) -> dict:
-    path = root / "config/film-editions.json"
+    path = root / FILM_EDITIONS_PATH
     return json.loads(path.read_text()) if path.exists() else {}
 
 

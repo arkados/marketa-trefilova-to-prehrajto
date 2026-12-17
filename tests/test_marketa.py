@@ -35,10 +35,14 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "A Touch of Zen 1971 1080p BluRay CZ tit", 10779),
     (Film(19017, "rammstein-in-amerika", "Rammstein in Amerika", None, 2015, 143, "de"),
      "Rammstein in Amerika (2015) CZ Dabing.mp4", 7345),
+    (Film(21035, "coldplay", "Coldplay: A Head Full of Dreams", None, 2018, 115, "en"),
+     "Coldplay A Head Full Of Dreams (2018) - CZ titulky.mkv", 6276),
     (Film(29669, "cyborgs", "Kyborgové", "Cyborgs", 2017, 112, "uk"),
      "Kyborgové (2017) cz.titl.avi", 5428),
     (Film(32819, "one-hundred-steps", "Sto kroků", "I cento passi", 2000, 114, "it"),
      "Sto kroků (2000) CZ Dabing.mp4", 6415),
+    (Film(32977, "gadjo-dilo", "Gádžo dilo", "Gadjo Dilo", 1998, 102, "fr"),
+     "Gádžo dilo %2F Gadjo dilo 1997, RO - F - CZ tit.avi", 5794),
     (Film(35663, "westward-the-women", "Westward the Women", None, 1951, 118, "en"),
      "Westward the Women (1951) CZ.mp4", 6701),
 ])
@@ -72,6 +76,18 @@ def test_documentary_edition_does_not_match_the_concert_from_the_same_release():
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     concert = "Rammstein In Amerika 2015 Live from Madison Square Garden 2010.mkv"
     assert provider._match(film, concert, 6116).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize("title", [
+    "Gádžo dilo %2F Aferim 1997 CZ tit.avi",
+    "Gádžo dilo %2F Gadjo dilo 1997 S01E01 CZ tit.avi",
+    "Gádžo dilo %2F Gadjo dilo 1996 CZ tit.avi",
+])
+def test_documented_edition_with_two_titles_still_rejects_unrelated_releases(title):
+    film = Film(32977, "gadjo-dilo", "Gádžo dilo", "Gadjo Dilo", 1998, 102, "fr")
+    provider = EnglishProvider(None, None, english_titles={32977: "The Crazy Stranger"},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, 5794).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize("subtitles,width,expected", [(True,1280,"sub"),(False,1280,"4k"),(True,3840,"sub")])

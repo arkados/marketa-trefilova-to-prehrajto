@@ -10,7 +10,7 @@ import json
 import os
 import time
 
-from .catalog import EnglishTitles, film_editions
+from .catalog import EnglishTitles, FILM_EDITIONS_PATH, film_editions
 from . import source_provider
 from .film_review import RULES_PATH, FilmReview
 from .discovery import EnglishProvider, FastShareEnglishProvider, search_for_lanes, verify_for_lanes, display_name
@@ -121,14 +121,17 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
             refresh_review()
 
     def refresh_review():
-        # Reviewer decisions land on main while a long pass runs; verify a
-        # suggested file within minutes instead of at the next pass.
+        # A long pass can receive a suggestion and its documented release
+        # together. Keep the two inputs on the same revision.
         try:
-            text = persist.read_remote_files([RULES_PATH])[RULES_PATH]
+            snapshot = persist.read_remote_files([RULES_PATH, FILM_EDITIONS_PATH])
+            editions = json.loads(snapshot[FILM_EDITIONS_PATH])
         except Exception:
             return
         with checkpoint_lock:
-            fresh_suggestions = review.load_decisions(text)
+            fresh_suggestions = review.load_decisions(snapshot[RULES_PATH])
+            for provider in (*providers.values(), *searchers.values()):
+                provider.editions = editions
         busy = {film.cr_film_id for film, _ in active}
         busy.update(film.cr_film_id for film in review_waiting)
         for film_id in fresh_suggestions:

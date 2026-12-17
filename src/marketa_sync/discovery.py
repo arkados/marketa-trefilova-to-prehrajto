@@ -128,6 +128,7 @@ class EnglishProvider(SdilejProvider):
         best = max(matches, key=lambda match: (tiers[match.tier], match.score))
         if best.reason not in {"wrong_runtime", "wrong_year"} or not duration_sec:
             return best
+        known_titles = {compact_title(alias) for alias in aliases}
         for edition in self.editions.get(str(film.cr_film_id), []):
             minutes = edition["runtime_min"]
             year = edition["release_year"]
@@ -138,12 +139,17 @@ class EnglishProvider(SdilejProvider):
                 continue
             title_prefix = title[:release_year.start()]
             public_titles = {compact_title(title_prefix), compact_title(re.sub(r"\([^)]*\)", "", title_prefix))}
+            # FastShare can show two complete aliases separated by an escaped slash.
+            alias_pieces = {compact_title(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
+            paired_aliases = len(alias_pieces) > 1 and alias_pieces <= known_titles
             for alias in aliases:
-                if compact_title(alias) not in public_titles:
+                alias_key = compact_title(alias)
+                if alias_key not in public_titles and not (paired_aliases and alias_key in alias_pieces):
                     continue
                 documented = replace(film, title=alias, original_title=None,
                                      year=year, runtime_min=minutes)
-                match = classify_candidate(documented, title, duration_sec=duration_sec)
+                edition_title = f"{alias} {title[release_year.start():]}" if paired_aliases else title
+                match = classify_candidate(documented, edition_title, duration_sec=duration_sec)
                 if match.tier is MatchTier.STRONG and match.evidence["title_contains_alias"]:
                     return replace(match, evidence={**match.evidence, "edition_reference": edition["reference"]})
         return best
