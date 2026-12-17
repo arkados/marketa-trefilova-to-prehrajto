@@ -130,7 +130,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
-    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+    undocumented = provider._match(film, title, duration)
+    # Without a documented edition only a 5-10 % shorter file passes, as SOLID.
+    assert undocumented.tier is MatchTier.REJECT or (
+        undocumented.tier is MatchTier.SOLID and undocumented.evidence.get("short_cut"))
     provider.editions = film_editions(Path(__file__).resolve().parents[1])
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG

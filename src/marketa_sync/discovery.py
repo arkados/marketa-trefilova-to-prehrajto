@@ -123,10 +123,13 @@ class EnglishProvider(SdilejProvider):
         if not aliases:
             raise SdilejError("No searchable database title")
         matches = [classify_candidate(replace(film, title=alias, original_title=None),
-                                      title, duration_sec=duration_sec) for alias in aliases]
+                                      title, duration_sec=duration_sec,
+                                      known_aliases=tuple(aliases)) for alias in aliases]
         tiers = {MatchTier.REJECT: 0, MatchTier.AMBIGUOUS: 1, MatchTier.SOLID: 2, MatchTier.STRONG: 3}
         best = max(matches, key=lambda match: (tiers[match.tier], match.score))
-        if best.reason not in {"wrong_runtime", "wrong_year"} or not duration_sec:
+        # A 5-10 % shorter file passes as SOLID, but a documented edition still wins.
+        if (best.reason not in {"wrong_runtime", "wrong_year"}
+                and not best.evidence.get("short_cut")) or not duration_sec:
             return best
         known_titles = {compact_title(alias) for alias in aliases}
         for edition in self.editions.get(str(film.cr_film_id), []):

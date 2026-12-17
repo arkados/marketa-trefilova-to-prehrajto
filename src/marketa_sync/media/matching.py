@@ -10,9 +10,13 @@ from .models import Film, MatchTier
 
 YEAR_TOLERANCE = 0
 RUNTIME_TOLERANCE = 0.05
-RUNTIME_SHORTFALL_REJECT = 0.05
+# A file shorter than the catalogue runtime by up to this share is a normal
+# release (catalogue runtimes are often longer than the real film). It is
+# accepted only with the exact year and a clear title match.
+RUNTIME_SHORTFALL_REJECT = 0.10
 RUNTIME_HARD_REJECT = 0.40
 SIMILARITY_GATE = 0.58
+SHORT_CUT_TITLE_SCORE = 0.85
 EPISODE_RE = re.compile(r"\bS\d{1,2}E\d{1,3}\b|\b\d{1,2}x\d{1,3}\b", re.I)
 YEAR_RE = re.compile(r"(?<!\d)(19\d{2}|20\d{2})(?!\d)")
 RELEASE_NOISE_RE = re.compile(
@@ -52,6 +56,27 @@ def similarity(first: str, second: str) -> float:
     )
 
 
+EXTRA_FILE_WORDS = {"tvrip", "hd", "sd", "film", "movie", "video", "full", "complete", "color",
+                    "cesky", "czech", "original"}
+
+
+def unexplained_tokens(candidate_title: str, aliases: list[str]) -> list[str]:
+    """Words of a file name that neither a known title nor release noise explains.
+
+    A sequel number ("Cruel Sea 2") or a different subtitle shows up here; only a
+    file whose name is just a known title (plus year and noise) has none.
+    """
+    # Only the name before the release year matters; what follows is release noise.
+    year_at = next((m.start() for m in YEAR_RE.finditer(candidate_title)), None)
+    text = candidate_title[:year_at] if year_at else candidate_title
+    text = re.sub(r"[(\[][^)\]]*[)\]]", " ", text)
+    normalized = f" {normalize_title(text)} "
+    for alias in sorted((normalize_title(a) for a in aliases), key=len, reverse=True):
+        if alias and f" {alias} " in normalized:
+            normalized = normalized.replace(f" {alias} ", " ", 1)
+    return [t for t in normalized.split() if t not in EXTRA_FILE_WORDS]
+
+
 @dataclass(frozen=True)
 class MatchResult:
     tier: MatchTier
@@ -65,6 +90,7 @@ def classify_candidate(
     candidate_title: str,
     *,
     duration_sec: int | None = None,
+    known_aliases: tuple[str, ...] = (),
 ) -> MatchResult:
     if EPISODE_RE.search(candidate_title):
         return MatchResult(MatchTier.REJECT, 0.0, {}, "tv_episode")
@@ -134,9 +160,11 @@ def classify_candidate(
                 )
 
     runtime_delta = None
+    short_cut = False
     if film.runtime_min and duration_sec:
         runtime_ratio = duration_sec / 60 / film.runtime_min
         runtime_delta = abs(runtime_ratio - 1)
+        short_cut = 1 - runtime_ratio > RUNTIME_TOLERANCE
         if (
             runtime_ratio <= 1 - RUNTIME_SHORTFALL_REJECT
             or runtime_delta >= RUNTIME_HARD_REJECT
@@ -166,6 +194,12 @@ def classify_candidate(
         return MatchResult(MatchTier.REJECT, score, evidence, "title_mismatch")
 
     year_match = evidence["year_match"]
+    if short_cut:
+        # 5-10 % shorter than the catalogue: only when year and title are certain.
+        if (not year_match or not (contains or score >= SHORT_CUT_TITLE_SCORE)
+                or unexplained_tokens(candidate_title, [*aliases, *known_aliases])):
+            return MatchResult(MatchTier.REJECT, score, evidence, "wrong_runtime")
+        evidence["short_cut"] = True
     runtime_match = runtime_delta is not None and runtime_delta <= RUNTIME_TOLERANCE
     if year_match and runtime_match:
         return MatchResult(MatchTier.STRONG, score, evidence)
