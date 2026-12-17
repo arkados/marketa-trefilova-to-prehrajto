@@ -107,6 +107,16 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "V sedmnácti (2016) CZ.mp4", 6556),
     (Film(34252, "agony-and-the-ecstasy", "Ve službách papeže", "The Agony and the Ecstasy", 1965, 138, "en"),
      "Ve službách papeže (1965) CZ Dabing.mp4", 7686),
+    (Film(2062, "miracles-from-heaven", "Zázraky z nebe", "Miracles from Heaven", 2016, 119, "en"),
+     "Zázraky z nebe (2016) CZ.mkv", 6542),
+    (Film(21379, "therese-raquin", "Tereza Raquinová", "Thérèse Raquin", 1953, 113, "fr"),
+     "Tereza Raquinová (1953) CZ Titulky.mp4", 6146),
+    (Film(21493, "les-miserables", "Bídníci", "Les Misérables", 1958, 217, "fr"),
+     "Bídníci - 1958 - czdab.avi", 10632),
+    (Film(22058, "nicholas-and-alexandra", "Mikuláš a Alexandra", "Nicholas and Alexandra", 1971, 189, "en"),
+     "Mikuláš a Alexandra (1971) CZ.mp4", 10014),
+    (Film(24922, "shattered-glass", "Jak nezískat Pulitzera", "Shattered Glass", 2003, 94, "en"),
+     "Jak nezískat Pulitzera (2003) CZ.mp4", 5178),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
@@ -140,6 +150,18 @@ def test_documented_film_edition_keeps_title_year_and_runtime_checks(title, dura
 def test_documented_hong_kong_cut_still_rejects_short_copy_sequel_and_remake(title, duration):
     film = Film(24319, "king-of-comedy", "Cesta na trůn komedie", "喜劇之王", 1999, 89, "zh")
     provider = EnglishProvider(None, None, english_titles={24319: "King of Comedy"},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Bídníci part 2 - Les Misérables - 1958 DVDrip CZdabing.avi", 5400),
+    ("Bídníci - 1958 - část 2.avi", 5490),
+    ("Bídníci (2012) CZ.mp4", 10632),
+])
+def test_documented_les_miserables_edition_excludes_parts_and_other_adaptations(title, duration):
+    film = Film(21493, "les-miserables", "Bídníci", "Les Misérables", 1958, 217, "fr")
+    provider = EnglishProvider(None, None, english_titles={21493: "Les Misérables"},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
