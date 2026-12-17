@@ -1585,13 +1585,15 @@
    "reason": "not_found",
    "runtime_min": 107,
    "seq": 34,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T15:43:01.650575+00:00",
    "title": "Přineste mi hlavu Alfreda Garcii",
+   "tried": true,
    "year": 1974
   },
   "22211": {
@@ -4734,31 +4736,29 @@
   "35602": {
    "english_title": "The Soft Skin (La Peau douce)",
    "film_id": 35602,
-   "near_misses": [
-    {
-     "minutes": 113,
-     "name": "La Peau douce (1964) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.051,
-     "source_id": "fastshare:34720615"
-    }
-   ],
-   "opened_at": "2026-12-17T14:40:22.139652+00:00",
+   "opened_at": "2026-12-17T15:43:01.645129+00:00",
    "original_language": "fr",
    "original_title": "La Peau douce",
    "priority_rank": 2041,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34720615",
+    "query": "la peau douce 1964",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 119,
-   "seq": 31,
-   "state": "suggested",
+   "seq": 86,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T15:03:40.025167+00:00",
    "title": "La Peau douce",
-   "tried": true,
    "year": 1964
   },
   "35622": {
@@ -4839,5 +4839,5 @@
   "27015": 1,
   "29998": 1
  },
- "seq": 85
+ "seq": 86
 }
