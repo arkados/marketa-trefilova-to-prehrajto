@@ -16601,6 +16601,7 @@
    "year": 1958
   },
   "21533": {
+   "closed_at": "2026-12-17T23:57:07.336436+00:00",
    "english_title": "Neither Seen Nor Recognized",
    "film_id": 21533,
    "near_misses": [
@@ -16689,7 +16690,7 @@
    "reason": "not_found",
    "runtime_min": 95,
    "seq": 232,
-   "state": "suggested",
+   "state": "selected",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
@@ -17657,20 +17658,6 @@
      "source_id": "fastshare:32250406"
     },
     {
-     "minutes": 82,
-     "name": "Oslí kůže (1970) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.086,
-     "source_id": "fastshare:34700611"
-    },
-    {
-     "minutes": 60,
-     "name": "Oslí kůže 1970.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.333,
-     "source_id": "fastshare:28833760"
-    },
-    {
      "candidate_year": 1982,
      "minutes": 80,
      "name": "Oslí kůže 1982 CZ.mp4",
@@ -17697,24 +17684,38 @@
      "name": "pohádka = Oslí kůže (1982).mp4",
      "reason": "wrong_year",
      "source_id": "fastshare:35553040"
+    },
+    {
+     "candidate_year": 1982,
+     "minutes": 80,
+     "name": "Oslí kůže (1982) Cz -pohádka.avi",
+     "reason": "wrong_year",
+     "source_id": "fastshare:8282186"
     }
    ],
-   "opened_at": "2026-12-17T17:21:07.912225+00:00",
+   "opened_at": "2026-12-17T23:57:11.075974+00:00",
    "original_language": "fr",
    "original_title": "Donkey Skin",
    "priority_rank": 4762,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34700611",
+    "query": "osli kuze 1970",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 90,
-   "seq": 226,
-   "state": "suggested",
+   "seq": 822,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T23:55:05.238720+00:00",
    "title": "Oslí kůže",
-   "tried": true,
    "year": 1970
   },
   "22050": {
@@ -18461,13 +18462,15 @@
    "reason": "not_found",
    "runtime_min": 120,
    "seq": 231,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T23:57:11.076292+00:00",
    "title": "Mám strach",
+   "tried": true,
    "year": 1977
   },
   "22375": {
@@ -49042,5 +49045,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 821
+ "seq": 822
 }
