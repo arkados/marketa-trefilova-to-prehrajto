@@ -16414,13 +16414,6 @@
    "film_id": 21608,
    "near_misses": [
     {
-     "minutes": 88,
-     "name": "Taxi do Tobruku (1961).mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.073,
-     "source_id": "fastshare:34788630"
-    },
-    {
      "candidate_year": 1960,
      "minutes": 88,
      "name": "Taxi do Tobruku_Un Taxi pour Tobrouk (1960) CZ dabing.avi",
@@ -16428,22 +16421,29 @@
      "source_id": "fastshare:30801930"
     }
    ],
-   "opened_at": "2026-12-17T17:00:41.093259+00:00",
+   "opened_at": "2026-12-17T23:07:17.624292+00:00",
    "original_language": "fr",
    "original_title": "Taxi for Tobruk",
    "priority_rank": 4329,
-   "reason": "not_found",
-   "runtime_min": 95,
-   "seq": 193,
-   "state": "suggested",
-   "statuses": {
-    "cz": "not_found",
-    "en": "not_found",
-    "en_plain": "not_found"
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "30801930",
+    "query": "taxi do tobruku",
+    "statuses": {
+     "cz": "SdilejError",
+     "en": "SdilejError",
+     "en_plain": "SdilejError"
+    }
    },
-   "suggested_at": "2026-12-17T22:26:53.824579+00:00",
+   "runtime_min": 95,
+   "seq": 779,
+   "state": "review",
+   "statuses": {
+    "cz": "SdilejError",
+    "en": "SdilejError",
+    "en_plain": "SdilejError"
+   },
    "title": "Taxi do Tobruku",
-   "tried": true,
    "year": 1961
   },
   "21633": {
@@ -21272,13 +21272,15 @@
    "reason": "not_found",
    "runtime_min": 112,
    "seq": 194,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T23:07:17.624428+00:00",
    "title": "Surfařka",
+   "tried": true,
    "year": 2011
   },
   "24148": {
@@ -46854,5 +46856,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 778
+ "seq": 779
 }
