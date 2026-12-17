@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-17T09:31:21.899114+00:00
+Poslední aktualizace (UTC): 2026-12-17T09:31:49.399545+00:00
 
 Zkontrolováno videí: 825. Další stránka kontroly: 0.
 
@@ -93,7 +93,7 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Führer and Seducer (Führer und Verführer) 1080p CZ titulky](https://prehraj.to/fuehrer-and-seducer-fuehrer-und-verfuehrer-1080p-cz-titulky-mkv/79c35ab80167beaf) (ID 32187195) | [Sdílej fastshare:35494444](https://fastshare.cloud/35494444/goebbels.and.the.fuhrer.2024.1080p.web-dl.ddp5.1.h.264-cz-tit.mkv) | target_unavailable | 2026-12-17T07:13:27.702537+00:00 |
 | [Gladiator (2000) 4K CZ Titulky](https://prehraj.to/gladiator-2000-cz-titulky-mkv/5ab06a3385e9b8ad) (ID 30589321) | [Sdílej 32959336](https://sdilej.cz/32959336/gladiator-2000-2160p-cz-dabing-en-dts-hd-radecek.mkv) | target_unavailable | 2026-12-17T01:38:19.815771+00:00 |
 | [Glass Onion: A Knives Out Mystery 1080p CZ titulky](https://prehraj.to/glass-onion-a-knives-out-mystery-1080p-cz-titulky-mkv/45cd3b6034a03d85) (ID 30903877) | [Sdílej 25583722](https://sdilej.cz/25583722/glass-onion-a-knives-out-mystery-2022-webrip-nf-1080p-dts-ac3-dd-5.1-atmos-x264-mgb.mkv) | target_unavailable | 2026-12-17T01:18:46.563660+00:00 |
-| [Godzilla vs. Destoroyah (ゴジラvsデストロイア) 1080p CZ Titulky](https://prehraj.to/godzilla-vs-destoroyah-vs-1080p-cz-titulky-mkv/0a7f439da8b16d44) (ID 31017298) | [Sdílej 35320512](https://sdilej.cz/35320512/godzilla-vs-destroyah-r.1995.1080p-jap-engdab-cz-engtit-.mkv) | source_unavailable | 2026-12-17T01:01:19.085566+00:00 |
+| [Godzilla vs. Destoroyah (ゴジラvsデストロイア) 1080p CZ Titulky](https://prehraj.to/godzilla-vs-destoroyah-vs-1080p-cz-titulky-mkv/0a7f439da8b16d44) (ID 31017298) | [Sdílej 35320512](https://sdilej.cz/35320512/godzilla-vs-destroyah-r.1995.1080p-jap-engdab-cz-engtit-.mkv) | source_unavailable | 2026-12-17T09:31:46.628200+00:00 |
 | [Green Book 1080p](https://prehraj.to/green-book-mp4/2e88bec948b595b6) (ID 30609217) | [Sdílej 31912774](https://sdilej.cz/31912774/green.book.2018.1080p.bluray.h264.aac-rarbg.mp4) | target_unavailable | 2026-12-17T01:17:58.645972+00:00 |
 | [Hell Dogs (Heru doggusu) 1080p CZ titulky](https://prehraj.to/hell-dogs-heru-doggusu-1080p-cz-titulky-mkv/ffbe6038b5d0e18e) (ID 32180850) | [Sdílej fastshare:24375843](https://fastshare.cloud/24375843/hell.dogs.2022.1080p-ja.5.1.cz.sub.miki.mkv) | target_unavailable | 2026-12-17T03:52:36.285397+00:00 |
 | [Holding the Man SD CZ titulky](https://prehraj.to/holding-the-man-sd-cz-titulky-mkv/6e058f9b3970f1cb) (ID 31509486) | [Sdílej 12963268](https://sdilej.cz/12963268/holding-the-man-v-muzskem-objeti-2015-70-ceske-titulky.mkv) | upload_unconfirmed | 2026-12-17T01:39:05.918436+00:00 |
