@@ -4,6 +4,8 @@ from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
 
+import pytest
+
 from marketa_sync.discovery import EnglishProvider, POLICY
 from marketa_sync.film_review import ERROR_STREAK, RULES_PATH, STATE_PATH, FilmReview, parse_decisions
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
@@ -158,7 +160,9 @@ def test_the_media_of_a_reviewed_file_is_still_verified(monkeypatch):
     assert wrong.verify_english(FILM, reviewed) is None
 
 
-def test_preparation_verifies_a_reviewed_file_at_once_and_closes_the_case(tmp_path, monkeypatch):
+@pytest.mark.parametrize("reviewed_file_already_pending", [False, True])
+def test_preparation_verifies_a_reviewed_file_before_the_backlog(
+        tmp_path, monkeypatch, reviewed_file_already_pending):
     film, _pipelines = setup(tmp_path)
     films = [replace(film, cr_film_id=i, priority_rank=i) for i in (1, 2)]
     names = {f.cr_film_id: f.title for f in films}
@@ -173,6 +177,12 @@ def test_preparation_verifies_a_reviewed_file_at_once_and_closes_the_case(tmp_pa
     state = json.loads((tmp_path / STATE_PATH).read_text())
     assert {k: c["state"] for k, c in state["cases"].items()} == {"1": "review", "2": "review"}
     decide(tmp_path, 2, state["cases"]["2"]["seq"], "9", query="the film 2000")
+    progress_path = tmp_path / "state/film-discovery.json"
+    older_pending = {"verification_pending_at": "2020-01-01T00:00:00+00:00"}
+    backlog = {"1": older_pending}
+    if reviewed_file_already_pending:
+        backlog["2"] = {"verification_pending_at": "2020-01-02T00:00:00+00:00"}
+    progress_path.write_text(json.dumps(backlog))
 
     def verify(self, movie, source):
         assert source.match_evidence["manual_review"]
@@ -180,12 +190,12 @@ def test_preparation_verifies_a_reviewed_file_at_once_and_closes_the_case(tmp_pa
                        language_probability=0.99, match_evidence={**source.match_evidence, "marketa": {
                            "policy": POLICY, "original_language": movie.original_language}})
     monkeypatch.setattr(EnglishProvider, "verify_english", verify)
-    # Film 2 waits six hours after its not_found result; the answer is verified now.
-    assert prepare_films(tmp_path, films, names, None, 0, 1, persist, providers, clock=lambda: now) == 1
+    assert prepare_films(tmp_path, films, names, None, 1, 1, persist, providers, clock=lambda: now) == 1
     state = json.loads((tmp_path / STATE_PATH).read_text())
     assert state["cases"]["2"]["state"] == "selected"
     assert state["cases"]["1"]["state"] == "review"
-    progress = json.loads((tmp_path / "state/film-discovery.json").read_text())
+    progress = json.loads(progress_path.read_text())
+    assert progress["1"] == older_pending
     assert "verified" in progress["2"]["variants"].values()
 
 

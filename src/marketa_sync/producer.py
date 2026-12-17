@@ -129,12 +129,17 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
             return
         with checkpoint_lock:
             fresh_suggestions = review.load_decisions(text)
-        busy = {film.cr_film_id for film, _ in active} | {film.cr_film_id for film in waiting}
+        busy = {film.cr_film_id for film, _ in active}
+        busy.update(film.cr_film_id for film in review_waiting)
         for film_id in fresh_suggestions:
             if film_id in by_id and film_id not in busy:
-                for film in [f for f in fresh if f.cr_film_id == film_id]:
-                    fresh.remove(film)
-                fresh.appendleft(by_id[film_id])
+                film = by_id[film_id]
+                for queue in (fresh, waiting):
+                    if film in queue:
+                        queue.remove(film)
+                # The previous search did not have the reviewer's exact ID.
+                (Path(directory) / str(film_id)).unlink(missing_ok=True)
+                review_waiting.append(film)
 
     def wanted_lanes(film):
         return [v for v in pipelines
@@ -180,22 +185,26 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
     suggested = {f.cr_film_id for f in films if review.suggestion(f.cr_film_id)}
     eligible = [f for f in films if progress.get(str(f.cr_film_id), {}).get("retry_after", "") <= now
                 or f.cr_film_id in suggested]
-    waiting = deque(sorted((f for f in eligible if pending_since(f)), key=pending_since))
-    fresh = deque(sorted((f for f in eligible if not pending_since(f)),
-                         key=lambda f: (f.cr_film_id not in suggested, priority(f))))
+    review_waiting = deque(f for f in eligible if f.cr_film_id in suggested)
+    automatic = [f for f in eligible if f.cr_film_id not in suggested]
+    waiting = deque(sorted((f for f in automatic if pending_since(f)), key=pending_since))
+    fresh = deque(sorted((f for f in automatic if not pending_since(f)), key=priority))
     active = []
     attempted = 0
     # Language verification (ffprobe + Whisper) dominated the cycle while a single
     # verifier ran; a few run side by side, bounded by the runner's CPU.
     workers = max(1, int(os.environ.get("VERIFY_WORKERS", "2")))
     with TemporaryDirectory(prefix="marketa-candidates-") as directory, ThreadPoolExecutor(max_workers=workers) as verifier:
-        while active or waiting or fresh:
+        while active or review_waiting or waiting or fresh:
             for item in [item for item in active if item[1].done()]:
-                active.remove(item)
                 record_result(item[0], *item[1].result())
+                active.remove(item)
             if clock() >= deadline or (limit and attempted >= limit):
                 break
-            if waiting and len(active) < workers:
+            refresh_histories()
+            if review_waiting and len(active) < workers:
+                film = review_waiting.popleft()
+            elif waiting and len(active) < workers:
                 film = waiting.popleft()
             elif fresh:
                 film = fresh.popleft()
@@ -204,7 +213,6 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                 continue
             else:
                 break
-            refresh_histories()
             wanted = wanted_lanes(film)
             if not wanted:
                 if pending_since(film):
