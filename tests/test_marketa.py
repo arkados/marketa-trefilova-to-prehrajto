@@ -117,6 +117,16 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Mikuláš a Alexandra (1971) CZ.mp4", 10014),
     (Film(24922, "shattered-glass", "Jak nezískat Pulitzera", "Shattered Glass", 2003, 94, "en"),
      "Jak nezískat Pulitzera (2003) CZ.mp4", 5178),
+    (Film(10898, "pharaoh", "Faraon", None, 1966, 180, "pl"),
+     "Faraon 1965 CZ dab 1080p.mkv", 8775),
+    (Film(10898, "pharaoh", "Faraon", None, 1966, 180, "pl"),
+     "Faraon (1966) Cz.avi", 8709),
+    (Film(12909, "code-unknown", "Code inconnu", None, 2000, 118, "fr"),
+     "Code inconnu (2000) CZ Titulky.mp4", 6725),
+    (Film(21193, "triumph-of-the-will", "Triumf vůle", "Triumph of the Will", 1935, 114, "de"),
+     "Triumf vůle (1935) CZ Titulky.mp4", 6359),
+    (Film(33687, "vlad-tepes", "Kníže zvaný Dracula", "Vlad Tepes", 1979, 134, "ro"),
+     "Kníže zvaný Dracula (1979) CZ Titulky.mp4", 6154),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
@@ -125,6 +135,22 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG
     assert match.evidence["edition_reference"].startswith("https://")
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Faraon (1966).mp4", 4380),
+    ("Faraon 1965 Part 2.mp4", 8775),
+    ("Faraon-1966-cz-Part2.avi", 8709),
+    ("Faraon (1966) část II.mp4", 8709),
+    ("Země faraonů - Land of the Pharaohs (1955) Cz.avi", 8709),
+    ("Faraon (2004) CZ.avi", 8709),
+])
+def test_documented_pharaoh_editions_still_reject_partial_or_unrelated_sources(title, duration):
+    film = Film(10898, "pharaoh", "Faraon", None, 1966, 180, "pl")
+    provider = EnglishProvider(None, None, english_titles={10898: "Pharaoh"})
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+    provider.editions = film_editions(Path(__file__).resolve().parents[1])
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize(("title", "duration"), [

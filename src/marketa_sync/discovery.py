@@ -137,6 +137,10 @@ class EnglishProvider(SdilejProvider):
             release_year = re.search(rf"(?<!\d){year}(?!\d)", title)
             if not release_year:
                 continue
+            # A numbered part after the year identifies a split file.
+            release_suffix = normalize_title(title[release_year.end():])
+            if re.match(r"^(?:part|cast|dil)\s*(?:\d+|i{1,3}|iv|v)\b", release_suffix):
+                continue
             title_prefix = title[:release_year.start()]
             public_titles = {compact_title(title_prefix), compact_title(re.sub(r"\([^)]*\)", "", title_prefix))}
             # FastShare can show multiple complete aliases separated by an escaped slash.
