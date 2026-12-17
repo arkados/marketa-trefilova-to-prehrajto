@@ -27,6 +27,12 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(13748, "getting-home", "Getting Home", "落叶归根", 2007, 110, "zh"),
+     "Getting Home (2007) CZ Dabing.mp4", 5958),
+    (Film(28604, "maries-story", "Příběh Marie", "Marie's Story", 2014, 95, "fr"),
+     "Příběh Marie 2014 CZ tit.mkv", 5398),
+    (Film(31807, "far-from-men", "Daleko od lidí", "Loin des hommes", 2015, 110, "fr"),
+     "Daleko.od.lidi.2014.1080p.BRRip.x264.CZ.dabing.mkv", 6092),
     (Film(11068, "trinity-is-still-my-name", "Malý unavený Joe", "...continuavano a chiamarlo Trinità", 1971, 117, "it"),
      "Malý unavený Joe (1972) FHD cz it.mkv", 7565),
     (Film(11068, "trinity-is-still-my-name", "Malý unavený Joe", "...continuavano a chiamarlo Trinità", 1971, 117, "it"),
@@ -124,6 +130,18 @@ def test_documented_film_edition_keeps_title_year_and_runtime_checks(title, dura
 def test_documented_shorter_edition_still_rejects_other_films_and_trailers(title, duration):
     film = Film(33775, "another-woman", "Jiná žena", "Another Woman", 1988, 84, "en")
     provider = EnglishProvider(None, None, english_titles={33775: "Another Woman"},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Daleko od lidí (2014) trailer.mp4", 120),
+    ("Daleko od lidí (2013) CZ dabing.mkv", 6092),
+    ("Daleko od lidí 2 (2014) CZ dabing.mkv", 6092),
+])
+def test_documented_festival_release_still_rejects_trailers_wrong_years_and_sequels(title, duration):
+    film = Film(31807, "far-from-men", "Daleko od lidí", "Loin des hommes", 2015, 110, "fr")
+    provider = EnglishProvider(None, None, english_titles={31807: "Far from Men"},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
