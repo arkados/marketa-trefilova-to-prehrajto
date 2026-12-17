@@ -53,7 +53,7 @@ def test_rejects_incomplete_release_shorter_by_more_than_quarter() -> None:
     assert result.reason == "wrong_runtime"
 
 
-def test_rejects_shorter_cut_even_when_difference_is_under_twenty_percent() -> None:
+def test_rejects_shorter_cut_over_ten_percent() -> None:
     result = classify_candidate(
         film(),
         "Angelika 3 Angelika a král (1966) 1080p.mkv",
@@ -125,3 +125,60 @@ def test_year_inside_the_film_title_is_not_the_files_release_year():
                               duration_sec=8932).tier is MatchTier.STRONG
     assert classify_candidate(film, "2001 Vesmírná odysea.mkv", duration_sec=8932).reason != "wrong_year"
     assert classify_candidate(film, "2001 A Space Odyssey 1999.mkv", duration_sec=8932).reason == "wrong_year"
+
+
+import pytest
+
+
+@pytest.mark.parametrize("minutes", [94, 92, 90.5])
+def test_accepts_five_to_ten_percent_shorter_file_with_exact_year(minutes) -> None:
+    result = classify_candidate(
+        film(), "Angelika a král (1966) CZ Dabing.mp4", duration_sec=int(minutes * 60))
+    assert result.tier == MatchTier.SOLID
+    assert result.evidence["short_cut"] is True
+
+
+def test_short_cut_without_file_year_stays_rejected() -> None:
+    result = classify_candidate(film(), "Angelika a král CZ.mp4", duration_sec=92 * 60)
+    assert result.tier == MatchTier.REJECT
+    assert result.reason == "wrong_runtime"
+
+
+def test_short_cut_of_remake_with_different_year_stays_rejected() -> None:
+    result = classify_candidate(film(), "Angelika a král (2024) CZ.mp4", duration_sec=92 * 60)
+    assert result.tier == MatchTier.REJECT
+    assert result.reason == "wrong_year"
+
+
+def test_short_cut_of_sequel_or_other_subtitle_stays_rejected() -> None:
+    for name in ("Angelika a král 2 (1966) CZ.mp4", "Angelika a král - Mediterráneo (1966) CZ.mp4"):
+        result = classify_candidate(film(), name, duration_sec=92 * 60)
+        assert result.tier == MatchTier.REJECT, name
+        assert result.reason == "wrong_runtime"
+
+
+def test_short_cut_accepts_bracketed_alias_and_release_noise() -> None:
+    result = classify_candidate(
+        film(), "Angelika a král (Angélique et le Roy) (1966) 1080p TVRip CZ.mkv", duration_sec=92 * 60)
+    assert result.tier == MatchTier.SOLID
+
+
+@pytest.mark.parametrize("minutes", [89, 85, 75])
+def test_shorter_cut_over_ten_percent_stays_rejected(minutes) -> None:
+    result = classify_candidate(
+        film(), "Angelika a král (1966) CZ Dabing.mp4", duration_sec=minutes * 60)
+    assert result.tier == MatchTier.REJECT
+    assert result.reason == "wrong_runtime"
+
+
+def test_five_percent_shorter_boundary_is_strong() -> None:
+    result = classify_candidate(
+        film(), "Angelika a král (1966) CZ Dabing.mp4", duration_sec=int(95.5 * 60))
+    assert result.tier == MatchTier.STRONG
+
+
+def test_much_longer_file_stays_rejected() -> None:
+    result = classify_candidate(
+        film(), "Angelika a král (1966) CZ.mp4", duration_sec=145 * 60)
+    assert result.tier == MatchTier.REJECT
+    assert result.reason == "wrong_runtime"
