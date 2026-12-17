@@ -10,7 +10,7 @@ import json
 import os
 import time
 
-from .catalog import EnglishTitles
+from .catalog import EnglishTitles, film_editions
 from . import source_provider
 from .film_review import RULES_PATH, FilmReview
 from .discovery import EnglishProvider, FastShareEnglishProvider, search_for_lanes, verify_for_lanes, display_name
@@ -35,10 +35,12 @@ def providers_for(root, films, session, *, repair=False):
     names = {film.cr_film_id: titles.name_title(film.to_dict()) for film in films}
     throttle = DiscoveryThrottle()
     provider_type = english_provider_type()
+    editions = film_editions(root)
     providers = {
-        "cz": provider_type(session, detector, english_titles=names, czech_audio=True, discovery_throttle=throttle,
+        "cz": provider_type(session, detector, english_titles=names, editions=editions,
+                            czech_audio=True, discovery_throttle=throttle,
                             cache_path=root / "state/czech-candidate-scans.json"),
-        "original": provider_type(session, detector, english_titles=names, discovery_throttle=throttle,
+        "original": provider_type(session, detector, english_titles=names, editions=editions, discovery_throttle=throttle,
                                   cache_path=root / "variants/en/state/candidate-scans.json",
                                   visual_report_path=root / "variants/en/state/visual-subtitles.json")}
     if repair:

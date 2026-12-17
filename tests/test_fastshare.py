@@ -239,6 +239,23 @@ def test_discovery_finds_the_split_word_upload_for_the_film(monkeypatch):
     assert "Jak dostat tati nka do poleps ovny 1978" in terms
 
 
+@pytest.mark.parametrize(("title", "term", "filename", "year"), [
+    ("Juste une question d’amour", "Juste une question damour 2000",
+     "Juste une question damour (2000) CZ titulky.mp4", 2000),
+    ("The Pervert's Guide to Ideology", "The Perverts Guide to Ideology 2012",
+     "The Perverts Guide to Ideology (2012).mp4", 2012),
+])
+def test_discovery_finds_files_indexed_with_an_elided_apostrophe(monkeypatch, title, term, filename, year):
+    film = Film(1, "film", title, title, year, 120, "en")
+    provider = FastShareEnglishProvider(None, None, english_titles={1: title})
+    terms = routed(monkeypatch, provider, {
+        term: [api_file(123, filename), api_file(456, filename.replace(str(year), "1999"))],
+    })
+    found = provider.search_candidates(film, time.monotonic() + 60)
+    assert [candidate.source_id for candidate in found] == ["fastshare:123"]
+    assert term in terms
+
+
 def test_transfer_lookup_finds_a_split_word_upload_again(monkeypatch):
     provider, _ = provider_with(monkeypatch, [])
     row = api_file(35773650, SPLIT_NAME)

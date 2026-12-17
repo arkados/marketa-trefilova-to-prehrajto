@@ -7,7 +7,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from marketa_sync.catalog import EnglishTitles, VariantSourceStore, combined_title, import_sources, named_films
+from marketa_sync.catalog import EnglishTitles, VariantSourceStore, combined_title, film_editions, import_sources, named_films
 from marketa_sync.cli import make_pipeline, ordered_plans, followup_report, drain_queue, checkpoint_paths, prepare, run_subtitles
 from marketa_sync.discovery import choose_english, display_name, POLICY, LEGACY_POLICY, EnglishProvider
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
@@ -24,6 +24,38 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
                      language_tier=LanguageTier.CZECH_AUDIO if language == "cs" else LanguageTier.FOREIGN_AUDIO,
                      match_tier=MatchTier.STRONG, match_evidence={"marketa": {
                          "policy": POLICY, "czech_subtitles": subtitles}})
+
+
+@pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(22267, "deep-red", "Tmavě červená", "Deep Red", 1975, 126, "it"),
+     "Tmavě červená (Profondo rosso) (1975) CZ dabing", 6289),
+    (Film(19680, "dio", "Dio: Dreamers Never Die", None, 2022, 127, "en"),
+     "Dio Dreamers Never Die 2022 1080p WEB h264 CZ tit", 6950),
+    (Film(34513, "touch-of-zen", "Dotek zenu", "A Touch of Zen", 1970, 179, "zh"),
+     "A Touch of Zen 1971 1080p BluRay CZ tit", 10779),
+])
+def test_documented_film_edition_passes_discovery_match(film, title, duration):
+    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+    provider.editions = film_editions(Path(__file__).resolve().parents[1])
+    match = provider._match(film, title, duration)
+    assert match.tier is MatchTier.STRONG
+    assert match.evidence["edition_reference"].startswith("https://")
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Tmavě červená (1975) CZ dabing", 5600),
+    ("Tmavě červená (1974) CZ dabing", 6289),
+    ("Tmavě červená 2 (1975) CZ dabing", 6289),
+    ("Canyon Aerie 4K Deep Red (1975)", 6289),
+    ("Tmavě červená S01E01 (1975)", 6289),
+    ("Tmavě červená CZ dabing", 6289),
+])
+def test_documented_film_edition_keeps_title_year_and_runtime_checks(title, duration):
+    film = Film(22267, "deep-red", "Tmavě červená", "Deep Red", 1975, 126, "it")
+    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize("subtitles,width,expected", [(True,1280,"sub"),(False,1280,"4k"),(True,3840,"sub")])

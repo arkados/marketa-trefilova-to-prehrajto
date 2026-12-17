@@ -15,7 +15,7 @@ import requests
 from marketa_sync.media.language import LanguageDetectionError
 from marketa_sync.media.fastshare import FastShareSource, detail_url, file_id
 from marketa_sync.media.media_auth import input_options
-from marketa_sync.media.matching import MatchResult, classify_candidate, normalize_title
+from marketa_sync.media.matching import RUNTIME_TOLERANCE, MatchResult, classify_candidate, compact_title, normalize_title
 from marketa_sync.film_review import near_miss_row, runtime_plausible
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.media.ranking import quality_acceptable, resolution_rank
@@ -92,9 +92,10 @@ class EnglishProvider(SdilejProvider):
     review = None
 
     def __init__(self, *args, english_titles: dict[int, str], probe=probe_original, cache_path=None,
-                 visual_inspector=None, visual_report_path=None, czech_audio=False, **kwargs):
+                 visual_inspector=None, visual_report_path=None, czech_audio=False, editions=None, **kwargs):
         super().__init__(*args, **kwargs)
         self.english_titles = english_titles
+        self.editions = editions or {}
         self.probe_original = probe
         self.visual_inspector = visual_inspector or inspect_burned_in
         self.visual_report_path = visual_report_path
@@ -124,7 +125,28 @@ class EnglishProvider(SdilejProvider):
         matches = [classify_candidate(replace(film, title=alias, original_title=None),
                                       title, duration_sec=duration_sec) for alias in aliases]
         tiers = {MatchTier.REJECT: 0, MatchTier.AMBIGUOUS: 1, MatchTier.SOLID: 2, MatchTier.STRONG: 3}
-        return max(matches, key=lambda match: (tiers[match.tier], match.score))
+        best = max(matches, key=lambda match: (tiers[match.tier], match.score))
+        if best.reason not in {"wrong_runtime", "wrong_year"} or not duration_sec:
+            return best
+        for edition in self.editions.get(str(film.cr_film_id), []):
+            minutes = edition["runtime_min"]
+            year = edition["release_year"]
+            if edition["catalog_year"] != film.year or abs(duration_sec / 60 - minutes) > minutes * RUNTIME_TOLERANCE:
+                continue
+            release_year = re.search(rf"(?<!\d){year}(?!\d)", title)
+            if not release_year:
+                continue
+            title_prefix = title[:release_year.start()]
+            public_titles = {compact_title(title_prefix), compact_title(re.sub(r"\([^)]*\)", "", title_prefix))}
+            for alias in aliases:
+                if compact_title(alias) not in public_titles:
+                    continue
+                documented = replace(film, title=alias, original_title=None,
+                                     year=year, runtime_min=minutes)
+                match = classify_candidate(documented, title, duration_sec=duration_sec)
+                if match.tier is MatchTier.STRONG and match.evidence["title_contains_alias"]:
+                    return replace(match, evidence={**match.evidence, "edition_reference": edition["reference"]})
+        return best
 
     def detail_page(self, candidate: Candidate, *, session=None):
         """Sdílej detail HTML (for page tracks) and its download details."""
