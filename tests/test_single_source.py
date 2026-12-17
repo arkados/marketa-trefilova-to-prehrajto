@@ -6,7 +6,7 @@ import time
 import pytest
 
 from marketa_sync.cli import make_pipeline, ordered_plans
-from marketa_sync.discovery import EnglishProvider, discover_for_lanes
+from marketa_sync.discovery import EnglishProvider, FastShareEnglishProvider, discover_for_lanes
 from marketa_sync.history import VARIANTS
 from marketa_sync.media.prehrajto import relay_upload, uploaded_video_id_by_name
 from marketa_sync.media.sdilej import SdilejError
@@ -61,6 +61,55 @@ def test_failed_or_untrusted_next_page_cannot_promote_a_lone_hit(tmp_path, monke
     choices, statuses = discover_for_lanes(film, ["en_plain"], {"original": p}, time.monotonic() + 60,
                                             single_lane="en_plain")
     assert choices == {} and statuses == {"en_plain": "SdilejError"}
+
+
+@pytest.mark.parametrize(("title", "indexed", "actual", "probe_expected", "status"), [
+    ("The Film (2000).mkv", 3600, 7200, True, "verified"),
+    ("The Film (2000).mkv", 3600, 3600, True, "not_found"),
+    ("The Film (2000).mkv", 3599, 7200, False, "not_found"),
+    ("The Film (1994).mkv", 3600, 7200, False, "not_found"),
+    ("The Film S01E01 (2000).mkv", 3600, 7200, False, "not_found"),
+    ("An Unrelated Film (2000).mkv", 3600, 7200, False, "not_found"),
+])
+def test_fastshare_one_hour_search_runtime_requires_original_file_check(
+    tmp_path, monkeypatch, title, indexed, actual, probe_expected, status
+):
+    film, _ = setup(tmp_path)
+    source = replace(candidate("fastshare:123"), title=title, duration_sec=indexed)
+    language = SimpleNamespace(detect_consensus=lambda *args, **kwargs: ("cs", 0.99))
+    probes = []
+
+    def probe(url):
+        probes.append(url)
+        return {
+            "streams": [
+                {"codec_type": "audio", "tags": {"language": "ces"}},
+                {"codec_type": "video", "width": 1920, "height": 1080, "codec_name": "h264"},
+            ],
+            "format": {"duration": actual, "size": 5_000_000_000},
+        }
+
+    provider = FastShareEnglishProvider(
+        None, language, english_titles={1: "The Film"}, czech_audio=True, probe=probe,
+    )
+    monkeypatch.setattr(provider, "search_by_quality", lambda _: [source])
+    monkeypatch.setattr(
+        provider, "detail_page",
+        lambda candidate: ("", replace(candidate, download_url="https://example.test/film.mkv")),
+    )
+    monkeypatch.setattr(provider, "refresh_approved", lambda _: pytest.fail("Must check media before selection"))
+
+    selected, statuses = discover_for_lanes(
+        film, ["cz"], {"cz": provider}, time.monotonic() + 60, single_lane="cz",
+    )
+
+    assert statuses == {"cz": status}
+    assert bool(probes) == probe_expected
+    if status == "verified":
+        assert selected["cz"].duration_sec == actual
+        assert selected["cz"].audio_language == "cs"
+    else:
+        assert selected == {}
 
 
 def test_single_source_repair_keeps_one_original_filename_on_transfer_and_restart(tmp_path, monkeypatch):

@@ -181,6 +181,9 @@ class EnglishProvider(SdilejProvider):
         detail.video_codec = {"hevc": "h265", "avc": "h264"}.get(video.get("codec_name"), video.get("codec_name"))
         detail.duration_sec = int(float(payload.get("format", {}).get("duration") or detail.duration_sec or 0))
         detail.size_bytes = int(payload.get("format", {}).get("size") or detail.size_bytes or 0)
+        if candidate.match_evidence.get("verify_search_runtime"):
+            print(f"source_search_duration_checked film={film.cr_film_id} source={candidate.source_id} "
+                  f"indexed_seconds={candidate.duration_sec} original_seconds={detail.duration_sec}", flush=True)
         match = self._match(film, detail.title, detail.duration_sec)
         if candidate.match_evidence.get("manual_review"):
             # A reviewer identified exactly this file. Only the title identity is
@@ -251,6 +254,9 @@ class EnglishProvider(SdilejProvider):
         }
         return detail
 
+    def _match_search_candidate(self, film: Film, candidate: Candidate) -> MatchResult:
+        return self._match(film, candidate.title, candidate.duration_sec)
+
     def search_candidates(self, film: Film, deadline: float) -> list[Candidate]:
         self.discovery_deadline = deadline
         english_title = self.english_titles[film.cr_film_id]
@@ -274,7 +280,7 @@ class EnglishProvider(SdilejProvider):
             for candidate in self.search_by_quality(query):
                 if candidate.source_id in self.excluded_sources:
                     continue
-                match = self._match(film, candidate.title, candidate.duration_sec)
+                match = self._match_search_candidate(film, candidate)
                 if match.tier in {MatchTier.STRONG, MatchTier.SOLID}:
                     candidates[candidate.source_id] = (candidate, match)
                 elif match.tier is MatchTier.REJECT:
@@ -412,6 +418,17 @@ class EnglishProvider(SdilejProvider):
 class FastShareEnglishProvider(FastShareSource, EnglishProvider):
     """The same identity, audio and subtitle checks over FastShare files."""
 
+    def _match_search_candidate(self, film: Film, candidate: Candidate) -> MatchResult:
+        match = super()._match_search_candidate(film, candidate)
+        # FastShare can report exactly one hour in search for longer videos.
+        # Admit a title and year match to the original-file check, which
+        # independently establishes the duration before any selection.
+        if match.reason == "wrong_runtime" and candidate.duration_sec == 3600 and (film.runtime_min or 0) > 60:
+            identity = self._match(film, candidate.title, None)
+            if identity.evidence.get("year_match") and identity.evidence.get("title_contains_alias"):
+                return replace(identity, evidence={**identity.evidence, "verify_search_runtime": True})
+        return match
+
 
 @dataclass
 class SearchResult:
@@ -430,7 +447,9 @@ def search_for_lanes(film, wanted, searcher, deadline, *, single_lane=None, cloc
         print(f"source_search film={film.cr_film_id} unique_matches={len(candidates)}", flush=True)
         if not candidates:
             return result
-        if len(candidates) == 1 and not candidates[0].match_evidence.get("manual_review"):
+        if len(candidates) == 1 and not any(
+            candidates[0].match_evidence.get(key) for key in ("manual_review", "verify_search_runtime")
+        ):
             if single_lane in wanted:
                 # The results list strips punctuation. The original filename is in the detail heading.
                 phase = "source_details"
