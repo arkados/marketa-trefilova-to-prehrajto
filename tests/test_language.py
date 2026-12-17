@@ -239,3 +239,22 @@ def test_worker_reports_a_speechless_sample(tmp_path):
     with pytest.raises(NoSpeechInSample):
         detector._transcribe(sample)
     assert detector._worker_process is not None  # the worker is kept for the next sample
+
+
+def test_each_audio_sample_and_the_decision_are_logged(capsys):
+    detector, _ = consensus_detector({2500: ("fr", 0.62), 5000: ("en", 0.41),
+                                      7500: ("fr", 0.58)})
+    detector.detect_consensus("https://secret.example/video?token=abc", 10000,
+                              preferred_language="en")
+    out = capsys.readouterr().out
+    assert "audio_sample offset=2500 language=fr probability=0.62" in out
+    assert "audio_sample offset=5000 language=en probability=0.41" in out
+    assert "audio_consensus preferred=en samples=3 language=fr probability=0.60" in out
+    assert "secret.example" not in out and "token" not in out
+
+
+def test_speechless_sample_is_logged_without_a_language(capsys):
+    detector, _ = consensus_detector({2500: ("en", 0.9), 5000: ("en", 0.9),
+                                      4000: ("en", 0.9)})
+    detector.detect_consensus("u", 10000, preferred_language="en")
+    assert "audio_sample offset=7500 result=no_speech" in capsys.readouterr().out
