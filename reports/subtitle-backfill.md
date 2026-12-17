@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-17T20:44:02.086366+00:00
+Poslední aktualizace (UTC): 2026-12-17T20:54:08.575592+00:00
 
-Zkontrolováno videí: 830. Další stránka kontroly: 0.
+Zkontrolováno videí: 831. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 667, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 13, `source_czech_full_text_unsupported`: 13, `source_czech_text_missing`: 9, `source_provider_inactive`: 6, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 76, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 667, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 13, `pending`: 1, `source_czech_full_text_unsupported`: 13, `source_czech_text_missing`: 9, `source_provider_inactive`: 6, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 76, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
