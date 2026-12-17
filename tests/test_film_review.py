@@ -6,7 +6,8 @@ from types import SimpleNamespace
 
 import pytest
 
-from marketa_sync.discovery import EnglishProvider, POLICY
+from marketa_sync.catalog import FILM_EDITIONS_PATH
+from marketa_sync.discovery import EnglishProvider, POLICY, SearchResult
 from marketa_sync.film_review import ERROR_STREAK, RULES_PATH, STATE_PATH, FilmReview, parse_decisions
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.producer import prepare_films
@@ -210,3 +211,37 @@ def test_a_reviewed_file_that_fails_verification_returns_to_the_reviewer_with_a_
     assert case["rejected_suggestion"]["answer"] == "6"
     # The old answer belongs to the closed sequence and is not tried again.
     assert review.suggestion(1) is None
+
+
+def test_running_preparation_refreshes_release_data_for_search_and_verification(tmp_path, monkeypatch):
+    film, _ = setup(tmp_path)
+    names = {film.cr_film_id: film.title}
+    providers = {kind: EnglishProvider(None, None, english_titles=names, czech_audio=kind == "cz")
+                 for kind in ("cz", "original")}
+    source = row("fastshare:9", "The Film (2000) CZ Dabing.mp4", minutes=105)
+    assert providers["cz"]._match(film, source.title, source.duration_sec).tier is MatchTier.REJECT
+    config = tmp_path / FILM_EDITIONS_PATH
+    config.parent.mkdir()
+    config.write_text(json.dumps({"1": [{
+        "catalog_year": 2000, "release_year": 2000, "runtime_min": 105,
+        "reference": "https://example.com/film",
+    }]}))
+    decide(tmp_path, 1, 1, "9", query="the film 2000")
+    searched, verified = [], []
+
+    def search(movie, wanted, searcher, *_args, **_kwargs):
+        searched.append(searcher._match(movie, source.title, source.duration_sec).tier)
+        return SearchResult(dict.fromkeys(wanted, "not_found"), to_verify=[source])
+
+    def verify(movie, wanted, workers, *_args, **_kwargs):
+        verified.extend(worker._match(movie, source.title, source.duration_sec).tier
+                        for worker in workers.values())
+        return {}, dict.fromkeys(wanted, "not_found")
+
+    monkeypatch.setattr("marketa_sync.producer.search_for_lanes", search)
+    monkeypatch.setattr("marketa_sync.producer.verify_for_lanes", verify)
+    times = iter((0, 0))
+    prepare_films(tmp_path, [film], names, None, 0, 3, Checkpoints(tmp_path),
+                  providers, clock=lambda: next(times, 121))
+    assert searched == [MatchTier.STRONG]
+    assert verified == [MatchTier.STRONG, MatchTier.STRONG]
