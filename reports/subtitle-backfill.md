@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-17T20:22:47.177912+00:00
+Poslední aktualizace (UTC): 2026-12-17T20:22:51.705917+00:00
 
 Zkontrolováno videí: 830. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 665, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 13, `source_czech_full_text_unsupported`: 13, `source_czech_text_missing`: 9, `source_provider_inactive`: 6, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 78, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 666, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 13, `source_czech_full_text_unsupported`: 13, `source_czech_text_missing`: 9, `source_provider_inactive`: 6, `source_unavailable`: 4, `subtitle_empty`: 1, `subtitle_invalid_timing`: 1, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -90,7 +90,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 1. Důvod
 | [Holding the Man SD CZ titulky](https://prehraj.to/holding-the-man-sd-cz-titulky-mkv/6e058f9b3970f1cb) (ID 31509486) | [Sdílej 12963268](https://sdilej.cz/12963268/holding-the-man-v-muzskem-objeti-2015-70-ceske-titulky.mkv) | upload_unconfirmed | 2026-12-17T19:27:36.986877+00:00 |
 | [I Am Bolt SD CZ titulky](https://prehraj.to/i-am-bolt-sd-cz-titulky-mkv/150f3b94081bd3d1) (ID 30984744) | [Sdílej 7004752](https://sdilej.cz/7004752/i-am-bolt-2016-titulky.cz.mkv) | target_unavailable | 2026-12-17T20:22:47.177324+00:00 |
 | [Icahn: The Restless Billionaire 1080p CZ Titulky](https://prehraj.to/icahn-the-restless-billionaire-1080p-cz-titulky-mkv/cc800dc5fe12cc55) (ID 31024287) | [Sdílej 32831706](https://sdilej.cz/32831706/icahn.the.restless.billionaire.2022.1080p.web.h264-cz-tit.mkv) | target_unavailable | 2026-12-17T19:48:22.487813+00:00 |
-| [It’s Never Over, Jeff Buckley (It's Never Over, Jeff Buckley) 1080p CZ titulky](https://prehraj.to/it-s-never-over-jeff-buckley-it-s-never-over-jeff-buckley-1080p-cz-titulky-mkv/efdd7fa537ecd30a) (ID 32206732) | [Sdílej fastshare:35328658](https://fastshare.cloud/35328658/its-never-over-jeff-buckley-2025-1080p-cz.tit.mkv) | target_unavailable | 2026-12-17T19:16:42.298929+00:00 |
 | [Jawan (jvan) 1080p CZ titulky](https://prehraj.to/jawan-jvan-1080p-cz-titulky-mkv/cda50ce66d45c600) (ID 32094967) | [Sdílej fastshare:27430320](https://fastshare.cloud/27430320/jawan.extended.cut-2023-cztit-v-obraze-1080p.mkv) | upload_unconfirmed | 2026-12-17T19:27:53.090287+00:00 |
 | [John Wick: Chapter 4 1440p CZ titulky](https://prehraj.to/john-wick-chapter-4-1440p-cz-titulky-mkv/f4d1e18a53df6591) (ID 30682158) | [Sdílej 26167173](https://sdilej.cz/26167173/john.wick.chapter.4.2023.2160p.web-dl.ddp5.1.atmos.dv.hdr10-.h.265-cmrg.cztit.mkv) | target_unavailable | 2026-12-17T19:59:08.913756+00:00 |
 | [Journey to the Beginning of Time (Cesta do pravěku) 1080p CZ Titulky](https://prehraj.to/journey-to-the-beginning-of-time-cesta-do-praveku-1080p-cz-titulky-mkv/bcad1ddfb754d1f0) (ID 30988776) | [Sdílej 34670411](https://sdilej.cz/34670411/cesta-do-praveku-sci-fi-dobrodruzny-1955-cz.1080p.mkv) | target_unavailable | 2026-12-17T19:26:40.608290+00:00 |
