@@ -116,3 +116,12 @@ def test_year_between_filename_underscores_is_recognized() -> None:
     )
 
     assert result.tier == MatchTier.STRONG
+
+
+def test_year_inside_the_film_title_is_not_the_files_release_year():
+    from marketa_sync.media.models import Film, MatchTier
+    film = Film(116, "2001", "2001: Vesmírná Odysea", "2001: A Space Odyssey", 1968, 149, "en")
+    assert classify_candidate(film, "2001 Vesmírná odysea - 2001 A Space Odyssey (1968).mkv",
+                              duration_sec=8932).tier is MatchTier.STRONG
+    assert classify_candidate(film, "2001 Vesmírná odysea.mkv", duration_sec=8932).reason != "wrong_year"
+    assert classify_candidate(film, "2001 A Space Odyssey 1999.mkv", duration_sec=8932).reason == "wrong_year"
