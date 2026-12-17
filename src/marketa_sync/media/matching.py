@@ -87,8 +87,15 @@ def classify_candidate(
     if contains:
         score = max(score, 0.9)
 
-    embedded_year = YEAR_RE.search(candidate_title)
-    candidate_year = int(embedded_year.group(1)) if embedded_year else None
+    # A year inside the film's own title ("2001: A Space Odyssey") is no
+    # release year of the file; the real one, when present, is another number.
+    years = [int(y) for y in YEAR_RE.findall(candidate_title)]
+    title_years = {int(y) for alias in aliases for y in YEAR_RE.findall(alias)}
+    if film.year in years:
+        candidate_year = film.year
+    else:
+        others = [y for y in years if y not in title_years]
+        candidate_year = others[0] if others else None
     if film.year and candidate_year and abs(film.year - candidate_year) > YEAR_TOLERANCE:
         return MatchResult(
             MatchTier.REJECT,
