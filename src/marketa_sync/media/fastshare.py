@@ -119,8 +119,9 @@ def split_search_term(query: str) -> str:
 
 def search_terms(query: str) -> list[str]:
     """Every distinct query form of one title, the plain form first."""
+    joined = re.sub(r"(?<=[^\W\d_])['’](?=[^\W\d_])", "", query or "")
     terms: list[str] = []
-    for term in (search_term(query), split_search_term(query)):
+    for term in (search_term(query), search_term(joined), split_search_term(query), split_search_term(joined)):
         if term and term.casefold() not in {item.casefold() for item in terms}:
             terms.append(term)
     return terms
@@ -376,8 +377,7 @@ class FastShareSource:
         if not terms:
             raise FastShareError("No searchable FastShare term")
         candidates: dict[str, Candidate] = {}
-        # A title with accents is also sent split at each accent: uploads
-        # whose names carry invisible breaks are indexed only in that form.
+        # Try the other index spellings for apostrophes and invisible breaks.
         for index, term in enumerate(terms):
             page = 1
             while True:
