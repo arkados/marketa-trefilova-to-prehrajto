@@ -100,6 +100,46 @@ def test_ffmpeg_timeout_is_recoverable_and_does_not_expose_session(monkeypatch):
     assert not sample_paths[0].parent.exists()
 
 
+@pytest.mark.parametrize(
+    ("timeouts", "spoken_offsets", "expected_offsets"),
+    [
+        ({2500}, {5000, 7500, 1000}, [2500, 5000, 7500, 1000]),
+        ({7500}, {2500, 5000, 1000}, [2500, 5000, 7500, 1000]),
+        ({2500, 1000}, {5000, 7500}, [2500, 5000, 7500, 1000]),
+        ({2500}, {5000}, [2500, 5000, 7500, 1000, 4000, 6000, 9000]),
+    ],
+)
+def test_audio_consensus_can_replace_one_timed_out_seek(
+        monkeypatch, timeouts, spoken_offsets, expected_offsets):
+    seen = []
+
+    def run(command, **kwargs):
+        offset = int(command[command.index("-ss") + 1])
+        seen.append(offset)
+        if offset in timeouts:
+            raise subprocess.TimeoutExpired(command, kwargs["timeout"])
+        Path(command[-1]).write_text(str(offset))
+        return SimpleNamespace(returncode=0)
+
+    def transcribe(sample):
+        if int(sample.read_text()) not in spoken_offsets:
+            from marketa_sync.media.language import NoSpeechInSample
+            raise NoSpeechInSample("No speech in the audio sample")
+        return "fr", 0.92
+
+    monkeypatch.setattr("subprocess.run", run)
+    detector = WhisperLanguageDetector()
+    monkeypatch.setattr(detector, "_transcribe", transcribe)
+    if len(spoken_offsets) == 3:
+        assert detector.detect_consensus("https://source.example/video", 10000,
+                                         preferred_language="fr") == ("fr", 0.92)
+    else:
+        with pytest.raises(LanguageDetectionError, match="audio sampling timed out"):
+            detector.detect_consensus("https://source.example/video", 10000,
+                                      preferred_language="fr")
+    assert seen == expected_offsets
+
+
 SILENT_GUESS = ("en", 0.33390650153160095)
 
 
