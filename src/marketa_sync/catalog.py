@@ -32,6 +32,11 @@ def read_rows(path: Path) -> list[dict]:
         return [json.loads(line) for line in handle if line.strip()]
 
 
+def film_editions(root: Path) -> dict:
+    path = root / "config/film-editions.json"
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
 def by_priority(rows: list[dict]) -> list[dict]:
     """Catalog rows best-ranked first. Films the site added later are appended to the
     file, and the planners scan in file order, so without this they wait behind the

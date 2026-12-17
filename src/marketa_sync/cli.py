@@ -25,7 +25,7 @@ from marketa_sync.media.subtitle_target import SubtitleTarget, trusted_detail
 from marketa_sync.media.subtitle_media import SubtitleUnavailable
 from marketa_sync.media.subtitles import SubtitleQueue
 
-from .catalog import EnglishTitles, VariantSourceStore, import_sources, named_films, read_rows, by_priority
+from .catalog import EnglishTitles, VariantSourceStore, film_editions, import_sources, named_films, read_rows, by_priority
 from .discovery import EnglishProvider, display_name, has_subtitles, bitmap_subtitles
 from .subtitle_visual import VISUAL_POLICY
 from .naming import MarketaPipeline, with_resolution, reconcile_resolution_names
@@ -136,6 +136,7 @@ def prepare(root, films, names, limit, persist, runtime_minutes):
     title_catalog = EnglishTitles(root)
     search_titles = {film.cr_film_id: title_catalog.name_title(film.to_dict()) for film in films}
     provider = english_provider_type()(session, detector, english_titles=search_titles,
+                               editions=film_editions(root),
                                cache_path=root / "variants/en/state/candidate-scans.json",
                                visual_report_path=root / "variants/en/state/visual-subtitles.json",
                                discovery_timeout_seconds=900, max_candidates=None)
