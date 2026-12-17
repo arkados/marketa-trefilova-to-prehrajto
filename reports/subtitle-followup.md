@@ -800,3 +800,4 @@ Attach subtitles only after target processing has finished.
 | March to May (Od marca do mája) 1080p CZ titulky | 32142480 | https://fastshare.cloud/30793929/od-marca-do-maja-march.to.may.web-dl.sk.2024.1080p.mkv | Complete: Czech subtitles verified |
 | Réveillon (A máme, čo sme chceli) 1080p CZ titulky | 32156428 | https://fastshare.cloud/29821584/a-mame-co-sme-chceli-2023-1080p.mkv | Complete: Czech subtitles verified |
 | Hell Dogs (Heru doggusu) 1080p CZ titulky | 32180850 | https://fastshare.cloud/24375843/hell.dogs.2022.1080p-ja.5.1.cz.sub.miki.mkv | Extract Czech track from exact source after processing |
+| The Goddess of Fortune (La dea fortuna) 1080p CZ titulky | 32180991 | https://fastshare.cloud/16986400/la-dea-fortuna-2019-webrip-1080p-h264.cz.tit.mkv | Extract Czech track from exact source after processing |
