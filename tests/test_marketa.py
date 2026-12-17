@@ -27,6 +27,18 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(11068, "trinity-is-still-my-name", "Malý unavený Joe", "...continuavano a chiamarlo Trinità", 1971, 117, "it"),
+     "Malý unavený Joe (1972) FHD cz it.mkv", 7565),
+    (Film(11068, "trinity-is-still-my-name", "Malý unavený Joe", "...continuavano a chiamarlo Trinità", 1971, 117, "it"),
+     "Malý unavený Joe (1971) CZ Dabing.mp4", 6420),
+    (Film(11267, "interiors", "Interiéry", "Interiors", 1978, 93, "en"),
+     "Interiéry (1978).mp4", 5282),
+    (Film(29243, "the-cakemaker", "Cukrář", "The Cakemaker", 2017, 113, "he"),
+     "Cukrář (2017) DE CS subtitles (1080p).mp4", 6275),
+    (Film(33775, "another-woman", "Jiná žena", "Another Woman", 1988, 84, "en"),
+     "Jiná žena (1988) CZ.mp4", 4664),
+    (Film(34427, "s4", "S4: The Bob Lazar Story", "S4: The Bob Lazar Story", 2026, 154, "en"),
+     "S4 The Bob Lazar Story (2026).mkv", 6841),
     (Film(1440, "hasta-la-vista", "Hasta la vista!", "Hasta la Vista", 2011, 115, "nl"),
      "Hasta-la-vista!.CZ.2011.avi", 6552),
     (Film(21810, "dacii", "Dákové", "The Dacians", 1967, 110, "ro"),
@@ -100,6 +112,18 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
 def test_documented_film_edition_keeps_title_year_and_runtime_checks(title, duration):
     film = Film(22267, "deep-red", "Tmavě červená", "Deep Red", 1975, 126, "it")
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("title", "duration"), [
+    ("Jiná žena (1994)..avi", 4664),
+    ("Jiná žena (2023) CZ Dabing.mp4", 4664),
+    ("Jiná žena (1988) trailer.mp4", 120),
+])
+def test_documented_shorter_edition_still_rejects_other_films_and_trailers(title, duration):
+    film = Film(33775, "another-woman", "Jiná žena", "Another Woman", 1988, 84, "en")
+    provider = EnglishProvider(None, None, english_titles={33775: "Another Woman"},
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
