@@ -20,6 +20,10 @@ class NoSpeechInSample(LanguageDetectionError):
     """The voice filter kept no speech, so Whisper's language is a constant guess."""
 
 
+class AudioSampleTimeout(LanguageDetectionError):
+    """FFmpeg timed out reading one audio position."""
+
+
 # Whisper's voice filter can drop a whole sample (music, silence, a title card).
 # Language detection then runs on nothing and always answers "en" with the same
 # low probability, which is no evidence about the film's audio at all.
@@ -239,7 +243,7 @@ class WhisperLanguageDetector:
             except subprocess.TimeoutExpired:
                 # Discovery handles this as a failed candidate. Suppress the
                 # original exception, whose command contains a session URL.
-                raise LanguageDetectionError(
+                raise AudioSampleTimeout(
                     f"ffmpeg audio sampling timed out after {ffmpeg_timeout} seconds"
                 ) from None
             if result.returncode != 0 or not sample.exists() or sample.stat().st_size == 0:
@@ -264,22 +268,31 @@ class WhisperLanguageDetector:
     ) -> tuple[str, float]:
         """Resolve the audio language from dispersed movie samples.
 
-        Samples without speech are skipped and replaced from further offsets.
+        Samples without speech and one timed-out seek can be replaced from further offsets.
         When no audible sample is in the preferred language, the confident
         majority language rejects the file instead of a diluted average that
         would leave it "uncertain" forever.
         """
         duration = max(int(duration_sec or 0), 900)
         samples = [initial] if initial else []
-        audible = len(samples)
+        required_samples = len(CONSENSUS_FRACTIONS) + bool(initial)
+        sample_timeout = None
         for fraction in (*CONSENSUS_FRACTIONS, *FALLBACK_FRACTIONS):
-            if audible >= len(CONSENSUS_FRACTIONS) + (1 if initial else 0):
+            if len(samples) >= required_samples:
                 break
             try:
                 samples.append(self._detect_at(media_url, int(duration * fraction)))
-                audible += 1
             except NoSpeechInSample:
                 continue
+            except AudioSampleTimeout as error:
+                # Bound network retries and keep the usual amount of evidence.
+                if sample_timeout is not None:
+                    raise
+                sample_timeout = error
+        if sample_timeout is not None:
+            if len(samples) < required_samples:
+                raise sample_timeout
+            print("audio_sampling_recovered reason=seek_timeout", flush=True)
         if not samples:
             raise NoSpeechInSample("No speech in any sampled audio")
         grouped: dict[str, list[float]] = defaultdict(list)
