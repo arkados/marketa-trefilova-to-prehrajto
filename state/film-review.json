@@ -15136,13 +15136,15 @@
    "reason": "not_found",
    "runtime_min": 95,
    "seq": 224,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T23:19:33.292476+00:00",
    "title": "Příběh plastu",
+   "tried": true,
    "year": 2019
   },
   "21051": {
@@ -24529,20 +24531,7 @@
    "film_id": 25396,
    "near_misses": [
     {
-     "minutes": 108,
-     "name": "Tygr a sníh (2005) CZ Dabing.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.081,
-     "source_id": "fastshare:34707264"
-    },
-    {
-     "minutes": 109,
-     "name": "Tygr a snih-2005,IT-komedie,drama,romanticky,valecny.avi",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.078,
-     "source_id": "fastshare:25844281"
-    },
-    {
+     "candidate_year": null,
      "minutes": 108,
      "name": "Tygr a sníh  .mkv",
      "reason": "wrong_runtime",
@@ -24557,22 +24546,29 @@
      "source_id": "fastshare:29781609"
     }
    ],
-   "opened_at": "2026-12-17T17:09:51.780959+00:00",
+   "opened_at": "2026-12-17T23:19:33.292311+00:00",
    "original_language": "it",
    "original_title": "The Tiger and the Snow",
    "priority_rank": 4599,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34707264",
+    "query": "tygr a snih 2005",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 118,
-   "seq": 214,
-   "state": "suggested",
+   "seq": 790,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T23:16:07.822069+00:00",
    "title": "Tygr a sníh",
-   "tried": true,
    "year": 2005
   },
   "25406": {
@@ -47160,5 +47156,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 789
+ "seq": 790
 }
