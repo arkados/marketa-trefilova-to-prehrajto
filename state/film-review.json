@@ -1263,6 +1263,7 @@
    "year": 1968
   },
   "11068": {
+   "closed_at": "2026-12-17T19:53:51.409156+00:00",
    "english_title": "Trinity Is Still My Name (...continuavano a chiamarlo Trinità)",
    "film_id": 11068,
    "near_misses": [
@@ -1379,7 +1380,7 @@
    "reason": "not_found",
    "runtime_min": 117,
    "seq": 118,
-   "state": "suggested",
+   "state": "selected",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
@@ -1698,13 +1699,6 @@
    "film_id": 11267,
    "near_misses": [
     {
-     "minutes": 88,
-     "name": "Interiéry (1978).mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.053,
-     "source_id": "fastshare:34787344"
-    },
-    {
      "candidate_year": 1980,
      "minutes": 101,
      "name": "Desideria la vita interiore 1980_Title_01_01.mp4",
@@ -1733,22 +1727,29 @@
      "source_id": "fastshare:13607230"
     }
    ],
-   "opened_at": "2026-12-17T15:59:55.948647+00:00",
+   "opened_at": "2026-12-17T19:53:51.409364+00:00",
    "original_language": "en",
    "original_title": "Interiors",
    "priority_rank": 3114,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34787344",
+    "query": "interiery 1978",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 93,
-   "seq": 115,
-   "state": "suggested",
+   "seq": 516,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-17T19:52:43.653918+00:00",
    "title": "Interiéry",
-   "tried": true,
    "year": 1978
   },
   "11375": {
@@ -18124,13 +18125,15 @@
    "reason": "not_found",
    "runtime_min": 77,
    "seq": 149,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-17T19:53:51.409548+00:00",
    "title": "Polytechnika",
+   "tried": true,
    "year": 2009
   },
   "26686": {
@@ -31271,5 +31274,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 515
+ "seq": 516
 }
