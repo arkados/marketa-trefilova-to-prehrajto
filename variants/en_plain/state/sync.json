@@ -209226,22 +209226,25 @@
       "allocation_intent": "2026-12-18T07:45:03.404264+00:00"
     },
     "13035": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "upload_failed",
+          "source_id": "fastshare:34678643",
+          "reason": "HTTPError",
+          "permanent": false,
+          "target_video_id": null,
+          "attempted_at": "2026-12-18T07:51:39.849784+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "fastshare:34678643",
         "display_name": "První políbení (1935) CZ.mp4",
         "planned_at": "2026-12-18T07:51:30.357927+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "1566da9ff5cd46cbbbeb8c7f9bacd367-shard-0",
-        "claimed_at": "2026-12-18T07:51:30.568874+00:00",
-        "lease_expires_at": "2026-12-18T13:51:30.568874+00:00",
-        "run_id": "forpsi-7939cad93b344e3bb23e97afe7a1b554-1"
-      },
       "allocation_intent": "2026-12-18T07:51:31.602515+00:00"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:51:31.602533+00:00"
+  "updated_at": "2026-12-18T07:51:39.849797+00:00"
 }
