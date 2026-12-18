@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-18T17:50:44.281298+00:00
+Poslední aktualizace (UTC): 2026-12-18T17:50:48.827059+00:00
 
 Zkontrolováno videí: 837. Další stránka kontroly: 0.
 
@@ -49,7 +49,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 1. Důvod
 | [Blue Jasmine 1080p CZ Titulky](https://prehraj.to/blue-jasmine-1080p-cz-titulky-mp4/128065231f04a621) (ID 30790802) | [Sdílej 22631501](https://sdilej.cz/22631501/jasmininy-slzy-1080p-hd-.mp4) | upload_unconfirmed | 2026-12-18T17:50:25.581101+00:00 |
 | [Bones and All 1080p CZ titulky](https://prehraj.to/bones-and-all-1080p-cz-titulky-mkv/17296e4677218474) (ID 31093982) | [Sdílej 24332922](https://sdilej.cz/24332922/bones-and-all-1080p-2022-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-18T17:42:55.702075+00:00 |
 | [Border (Gräns) 1080p CZ titulky](https://prehraj.to/border-graens-1080p-cz-titulky-mkv/d88637eb60db39ce) (ID 30984466) | [Sdílej 11267704](https://sdilej.cz/11267704/apvral-border.1080p-1-.mkv) | target_unavailable | 2026-12-18T17:01:48.658689+00:00 |
-| [Braveheart 4K CZ titulky](https://prehraj.to/braveheart-cz-titulky-mkv/10f7acffe0116d49) (ID 30597835) | [Sdílej 33013175](https://sdilej.cz/33013175/braveheart-1995-2160p-en-truehd-radecek.mkv) | target_unavailable | 2026-12-18T16:50:28.400825+00:00 |
+| [Braveheart 4K CZ titulky](https://prehraj.to/braveheart-cz-titulky-mkv/10f7acffe0116d49) (ID 30597835) | [Sdílej 33013175](https://sdilej.cz/33013175/braveheart-1995-2160p-en-truehd-radecek.mkv) | target_unavailable | 2026-12-18T17:50:48.826973+00:00 |
 | [Buko 1080p CZ Titulky](https://prehraj.to/buko-1080p-cz-titulky-mkv/51db92178e47233d) (ID 31070846) | [Sdílej 29318297](https://sdilej.cz/29318297/buko-2022.mkv) | target_unavailable | 2026-12-18T17:42:23.963981+00:00 |
 | [Bullitt 720p CZ titulky](https://prehraj.to/bullitt-720p-cz-titulky-mkv/9f2c24fd0bd707e1) (ID 30763383) | [Sdílej 7674339](https://sdilej.cz/7674339/bullittuv-pripad-bullitt-1968-cz-eng-pl-dab-cz-eng-pl-tit.-ok-kvalitka-.mkv) | target_unavailable | 2026-12-18T16:59:39.222402+00:00 |
 | [C'est la vie! (Le Sens de la fête) 1080p CZ Titulky](https://prehraj.to/c-est-la-vie-le-sens-de-la-fete-1080p-cz-titulky-mkv/595d5ada0a880100) (ID 31014523) | [Sdílej 34972763](https://sdilej.cz/34972763/le.sens.de.la.fete.2017.1080p.bluray.dl.dts.x264-majo.mkv) | target_unavailable | 2026-12-18T17:40:33.973350+00:00 |
