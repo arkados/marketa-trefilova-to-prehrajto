@@ -47832,13 +47832,6 @@
     "2472": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "fastshare:33653276",
-          "target_video_id": "32222383",
-          "permanent": false,
-          "attempted_at": "2026-12-18T07:33:45.427581+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "fastshare:33653276",
@@ -47853,12 +47846,20 @@
           "target_video_id": "32222383",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-18T08:09:19.421730+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:33653276",
+          "target_video_id": "32222383",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-18T08:17:51.032845+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:33653276",
         "display_name": "The Altar Boys (Ministranci) 1080p CZ titulky",
-        "planned_at": "2026-12-18T08:17:44.579387+00:00"
+        "planned_at": "2026-12-18T08:17:50.743343+00:00"
       },
       "previous_target_id": "32222383",
       "prepared": {
@@ -102404,5 +102405,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:17:44.579408+00:00"
+  "updated_at": "2026-12-18T08:17:51.032861+00:00"
 }
