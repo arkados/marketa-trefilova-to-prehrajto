@@ -209187,22 +209187,25 @@
       "allocation_intent": "2026-12-18T07:42:41.802872+00:00"
     },
     "13222": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "upload_failed",
+          "source_id": "fastshare:34680640",
+          "reason": "HTTPError",
+          "permanent": false,
+          "target_video_id": null,
+          "attempted_at": "2026-12-18T07:43:28.895987+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "fastshare:34680640",
         "display_name": "Silnější než já (1991) CZ Dabing.mp4",
         "planned_at": "2026-12-18T07:43:21.959802+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "d5f3f0ea1384402bb23bb9ae12a02b0a-shard-0",
-        "claimed_at": "2026-12-18T07:43:22.174666+00:00",
-        "lease_expires_at": "2026-12-18T13:43:22.174666+00:00",
-        "run_id": "forpsi-7939cad93b344e3bb23e97afe7a1b554-1"
-      },
       "allocation_intent": "2026-12-18T07:43:23.254185+00:00"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:43:23.254249+00:00"
+  "updated_at": "2026-12-18T07:43:28.896013+00:00"
 }
