@@ -208544,13 +208544,6 @@
           "source_id": "fastshare:34781583",
           "target_video_id": "32222203",
           "permanent": false,
-          "attempted_at": "2026-12-18T10:35:02.740239+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "fastshare:34781583",
-          "target_video_id": "32222203",
-          "permanent": false,
           "attempted_at": "2026-12-18T11:05:31.581917+00:00"
         },
         {
@@ -208560,12 +208553,20 @@
           "target_video_id": "32222203",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-18T11:37:06.462372+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:34781583",
+          "target_video_id": "32222203",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-18T11:44:41.658860+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34781583",
         "display_name": "Jethro Tull: Live At Montreux 2003 (2007).mp4",
-        "planned_at": "2026-12-18T11:42:16.695022+00:00",
+        "planned_at": "2026-12-18T11:43:05.860274+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "32222203",
@@ -211057,9 +211058,15 @@
       }
     },
     "26846759": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "fastshare:35494741",
+        "display_name": "Under the Stars (2025).mkv",
+        "planned_at": "2026-12-18T11:43:06.078419+00:00",
+        "preserve_source_name": true
+      }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:42:46.229121+00:00"
+  "updated_at": "2026-12-18T11:44:41.658877+00:00"
 }
