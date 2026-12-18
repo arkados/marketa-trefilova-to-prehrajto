@@ -41997,13 +41997,7 @@
    "film_id": 34081,
    "near_misses": [
     {
-     "minutes": 80,
-     "name": "Krásna Varvara (1970).mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.054,
-     "source_id": "fastshare:34788089"
-    },
-    {
+     "candidate_year": null,
      "minutes": 80,
      "name": "Krásná Varvara cz dabing.mkv",
      "reason": "wrong_runtime",
@@ -42060,6 +42054,7 @@
      "source_id": "fastshare:8880214"
     },
     {
+     "candidate_year": null,
      "minutes": 80,
      "name": "Krasna Varvara - Movie 1 (1).mkv",
      "reason": "wrong_runtime",
@@ -42067,22 +42062,29 @@
      "source_id": "fastshare:25631068"
     }
    ],
-   "opened_at": "2026-12-17T17:28:15.102670+00:00",
+   "opened_at": "2026-12-18T00:32:24.512929+00:00",
    "original_language": "ru",
    "original_title": "Варвара-краса, длинная коса",
    "priority_rank": 4909,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34788089",
+    "query": "krasna varvara 1970",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 85,
-   "seq": 240,
-   "state": "suggested",
+   "seq": 858,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T00:31:33.030179+00:00",
    "title": "Krásna Varvara",
-   "tried": true,
    "year": 1970
   },
   "34099": {
@@ -42532,14 +42534,44 @@
    "reason": "not_found",
    "runtime_min": 175,
    "seq": 242,
+   "state": "suggested",
+   "statuses": {
+    "cz": "not_found",
+    "en": "not_found",
+    "en_plain": "not_found"
+   },
+   "suggested_at": "2026-12-18T00:32:24.513031+00:00",
+   "title": "Bitva na Neretvě",
+   "tried": true,
+   "year": 1969
+  },
+  "34581": {
+   "english_title": "Late for Dinner",
+   "film_id": 34581,
+   "near_misses": [
+    {
+     "minutes": 89,
+     "name": "Pozdě k večeři (1991) CZ.mp4",
+     "reason": "wrong_runtime",
+     "runtime_delta": 0.106,
+     "source_id": "fastshare:34719758"
+    }
+   ],
+   "opened_at": "2026-12-18T00:32:24.512848+00:00",
+   "original_language": "en",
+   "original_title": "Late for Dinner",
+   "priority_rank": 12776,
+   "reason": "not_found",
+   "runtime_min": 99,
+   "seq": 857,
    "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "title": "Bitva na Neretvě",
-   "year": 1969
+   "title": "Pozdě k večeři",
+   "year": 1991
   },
   "34600": {
    "english_title": "The Courageous Heart of Irena Sendler",
@@ -50769,5 +50801,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 856
+ "seq": 858
 }
