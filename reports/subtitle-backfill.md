@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-18T12:37:34.582940+00:00
+Poslední aktualizace (UTC): 2026-12-18T12:37:39.207827+00:00
 
 Zkontrolováno videí: 836. Další stránka kontroly: 0.
 
@@ -92,7 +92,7 @@ Kontrol: 1; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [Requiem for a Dream 1080p CZ titulky](https://prehraj.to/requiem-for-a-dream-1080p-cz-titulky-mkv/c63b14022d43238e) (ID 30676098) | [Sdílej 22817696](https://sdilej.cz/22817696/requiem-for-a-dream-2000-bdrip-1080p-hevc-en-cz-commentary.mkv) | target_unavailable | 2026-12-18T12:07:53.867313+00:00 |
 | [Rose Island (L'incredibile storia dell'Isola delle Rose) 1080p CZ Titulky](https://prehraj.to/rose-island-l-incredibile-storia-dell-isola-delle-rose-1080p-cz-titulky-mkv/1a02e2a380215670) (ID 30985967) | [Sdílej 14916136](https://sdilej.cz/14916136/rose.island.2020.1080p.nf.web-dl.dd5.1.x264.en.ita.cz.tit.mkv) | target_unavailable | 2026-12-18T11:37:34.582908+00:00 |
 | [Rosemary's Baby 4K CZ Titulky](https://prehraj.to/rosemary-s-baby-4k-cz-titulky-mkv/67d2334180307cd7) (ID 30629227) | [Sdílej 32726297](https://sdilej.cz/32726297/rosemary-s.baby-1968-2160p-cz-en.mkv) | target_unavailable | 2026-12-18T12:00:33.164500+00:00 |
-| [Rye Lane 1080p CZ titulky](https://prehraj.to/rye-lane-1080p-cz-titulky-mkv/fd377405243130a1) (ID 30893092) | [Sdílej 25662574](https://sdilej.cz/25662574/vzplanuti-na-rye-lane-rye.lane.2023.proper.1080p.webrip.x264-rarbg-cz-titulky-.mkv) | target_unavailable | 2026-12-18T11:27:09.138020+00:00 |
+| [Rye Lane 1080p CZ titulky](https://prehraj.to/rye-lane-1080p-cz-titulky-mkv/fd377405243130a1) (ID 30893092) | [Sdílej 25662574](https://sdilej.cz/25662574/vzplanuti-na-rye-lane-rye.lane.2023.proper.1080p.webrip.x264-rarbg-cz-titulky-.mkv) | target_unavailable | 2026-12-18T12:37:39.204513+00:00 |
 | [S4: The Bob Lazar Story 1080p CZ titulky](https://prehraj.to/s4-the-bob-lazar-story-1080p-cz-titulky-mkv/3ea701aa148baf9c) (ID 32208001) | [Sdílej fastshare:34022249](https://fastshare.cloud/34022249/s4-pribeh-boba-lazara-s4-the-bob-lazar-story-2026-cz-sk-titulky.mkv) | target_unavailable | 2026-12-18T12:08:26.729683+00:00 |
 | [Sanctuary (Freistatt) 720p CZ titulky](https://prehraj.to/sanctuary-freistatt-720p-cz-titulky-mkv/23e2e67faa47d345) (ID 30986677) | [Sdílej 6556256](https://sdilej.cz/6556256/freistatt-sanctuary-2015-.720p.brrip.xvid.ac3.2.0-ceske-titulky.mkv) | target_unavailable | 2026-12-18T11:37:53.340641+00:00 |
 | [Shadow Country (Krajina ve stínu) 1080p CZ Titulky](https://prehraj.to/shadow-country-krajina-ve-stinu-1080p-cz-titulky-mkv/81d9eba21ba781dd) (ID 31054944) | [Sdílej 31983035](https://sdilej.cz/31983035/krajina-ve-stinu-2020-.mkv) | target_unavailable | 2026-12-18T11:59:19.099538+00:00 |
