@@ -30176,18 +30176,12 @@
    "film_id": 20858,
    "near_misses": [
     {
+     "candidate_year": 2016,
      "minutes": 110,
      "name": "Jestem morderc?.Jsem vrah.2016.CZ titulky.BRRip.avi",
      "reason": "wrong_runtime",
      "runtime_delta": 0.059,
      "source_id": "fastshare:13380122"
-    },
-    {
-     "minutes": 110,
-     "name": "Jsem vrah (2016) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.059,
-     "source_id": "fastshare:34699153"
     },
     {
      "candidate_year": 1987,
@@ -30211,22 +30205,29 @@
      "source_id": "fastshare:6839367"
     }
    ],
-   "opened_at": "2026-12-17T17:56:37.434185+00:00",
+   "opened_at": "2026-12-18T14:13:48.605754+00:00",
    "original_language": "pl",
    "original_title": "Jestem morderca",
    "priority_rank": 5803,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34699153",
+    "query": "jsem vrah 2016",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 117,
-   "seq": 304,
-   "state": "suggested",
+   "seq": 1886,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T14:12:32.234627+00:00",
    "title": "Jsem vrah",
-   "tried": true,
    "year": 2016
   },
   "20892": {
@@ -66893,13 +66894,15 @@
    "reason": "not_found",
    "runtime_min": 76,
    "seq": 300,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-18T14:13:48.606325+00:00",
    "title": "Zakletá nevěsta",
+   "tried": true,
    "year": 1940
   },
   "32310": {
@@ -104806,5 +104809,5 @@
   "34302": 5,
   "9848": 1
  },
- "seq": 1885
+ "seq": 1886
 }
