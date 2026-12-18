@@ -208466,13 +208466,6 @@
           "source_id": "fastshare:34905399",
           "target_video_id": "32221950",
           "permanent": false,
-          "attempted_at": "2026-12-18T10:10:01.568293+00:00"
-        },
-        {
-          "status": "target_processing",
-          "source_id": "fastshare:34905399",
-          "target_video_id": "32221950",
-          "permanent": false,
           "attempted_at": "2026-12-18T10:40:23.531574+00:00"
         },
         {
@@ -208481,12 +208474,20 @@
           "target_video_id": "32221950",
           "permanent": false,
           "attempted_at": "2026-12-18T11:10:27.644810+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:34905399",
+          "target_video_id": "32221950",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-18T11:42:07.379587+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34905399",
         "display_name": "Arsenal - Arsènes Eleven (2007) CZ.mp4",
-        "planned_at": "2026-12-18T11:10:24.112234+00:00",
+        "planned_at": "2026-12-18T11:40:34.893008+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "32221950",
@@ -211029,12 +211030,18 @@
       }
     },
     "15087": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "fastshare:34689204",
+        "display_name": "Born of War (2013) CZ.mp4",
+        "planned_at": "2026-12-18T11:40:35.107052+00:00",
+        "preserve_source_name": true
+      }
     },
     "26846759": {
       "attempts": []
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:40:15.098087+00:00"
+  "updated_at": "2026-12-18T11:42:07.379673+00:00"
 }
