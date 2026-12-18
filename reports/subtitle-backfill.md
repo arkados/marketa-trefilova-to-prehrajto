@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-18T10:15:50.754549+00:00
+Poslední aktualizace (UTC): 2026-12-18T10:15:55.254516+00:00
 
 Zkontrolováno videí: 835. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 670, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `source_czech_full_text_unsupported`: 5, `source_czech_text_missing`: 9, `source_provider_inactive`: 16, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 670, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `source_czech_full_text_unsupported`: 4, `source_czech_text_missing`: 9, `source_provider_inactive`: 17, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -16,7 +16,6 @@ Kontrol: 0; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 
 | Film | Původní zdroj | Důvod | Poslední ověření (UTC) |
 | --- | --- | --- | --- |
-| [A Clockwork Orange 4K CZ Titulky](https://prehraj.to/a-clockwork-orange-cz-titulky-mkv/4aea1f812e06a3cb) (ID 30608273) | [Sdílej 21028004](https://sdilej.cz/21028004/mechanicky-pomeranc-1971-en.mkv) | Česká stopa je obrazová, pouze vynucená nebo v nepodporovaném formátu. | 2026-12-11T10:08:15.066926+00:00 |
 | [Amélie (Le Fabuleux Destin d'Amélie Poulain) SD](https://prehraj.to/amelie-le-fabuleux-destin-d-amelie-poulain-mkv/93ae4a0a11e0d602) (ID 30608820) | [Sdílej 33203988](https://sdilej.cz/33203988/amelie-amelie-poulain-.2001.brrip.x264.aac-5.1-vlis.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-29T22:13:34.022856+00:00 |
 | [Bugonia 1080p CZ Titulky](https://prehraj.to/profil/nahrana-videa) (ID 30755358) | [Sdílej 32837902](https://sdilej.cz/32837902/bugonia-2025-1080p-10bit-bluray-8ch-x265-hevc-psa.mkv) | Chybí přímý odkaz; doplní jej postupná obnova indexu bez hledání názvu. | 2026-12-18T09:57:42.367792+00:00 |
 | [Casino 1080p CZ Titulky](https://prehraj.to/casino-cz-titulky-mkv/697522ecf4146513) (ID 30609486) | [Sdílej 34395592](https://sdilej.cz/34395592/casino-1995-fhd.mkv) | Česká stopa je obrazová, pouze vynucená nebo v nepodporovaném formátu. | 2026-12-11T10:19:16.198760+00:00 |
