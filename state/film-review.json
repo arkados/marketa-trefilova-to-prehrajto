@@ -36045,13 +36045,6 @@
    "film_id": 23881,
    "near_misses": [
     {
-     "minutes": 112,
-     "name": "Oscar Wilde (1997).mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.052,
-     "source_id": "fastshare:34784432"
-    },
-    {
      "candidate_year": 1999,
      "minutes": 106,
      "name": "Western - Wild Wild West (1999) - 1920x1080.mkv",
@@ -36064,13 +36057,6 @@
      "name": "Wild Wild West - Wild Wild West(1999) czdabing.avi",
      "reason": "wrong_year",
      "source_id": "fastshare:3024550"
-    },
-    {
-     "candidate_year": 1999,
-     "minutes": 102,
-     "name": "Wild Wild West 1999 CZ dab 1080p.mkv",
-     "reason": "wrong_year",
-     "source_id": "fastshare:32744639"
     },
     {
      "candidate_year": 1999,
@@ -36148,24 +36134,45 @@
      "name": "Wild Wild West (1999) CZ Dabing.mp4",
      "reason": "wrong_year",
      "source_id": "fastshare:34705126"
+    },
+    {
+     "candidate_year": 1996,
+     "minutes": 102,
+     "name": "Wild Wild West - 1996 CZ - SkTonline.mp4",
+     "reason": "wrong_year",
+     "source_id": "fastshare:34843960"
+    },
+    {
+     "candidate_year": 1999,
+     "minutes": 106,
+     "name": "(BS)-1999-Wild.Wild.West.1080p.CZdab.mkv",
+     "reason": "wrong_year",
+     "source_id": "fastshare:29214739"
     }
    ],
-   "opened_at": "2026-12-17T17:39:33.364134+00:00",
+   "opened_at": "2026-12-18T11:57:11.499330+00:00",
    "original_language": "en",
    "original_title": "Wilde",
    "priority_rank": 5423,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34784432",
+    "query": "oscar wilde 1997",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 118,
-   "seq": 266,
-   "state": "suggested",
+   "seq": 1705,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T11:56:33.959939+00:00",
    "title": "Oscar Wilde",
-   "tried": true,
    "year": 1997
   },
   "23935": {
@@ -48249,13 +48256,15 @@
    "reason": "not_found",
    "runtime_min": 70,
    "seq": 269,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-18T11:57:11.499455+00:00",
    "title": "Život kočky",
+   "tried": true,
    "year": 2010
   },
   "27521": {
@@ -94918,6 +94927,25 @@
    "title": "Vojcek",
    "year": 1979
   },
+  "93063176": {
+   "english_title": "Sabrina Goes to Rome",
+   "film_id": 93063176,
+   "opened_at": "2026-12-18T11:57:11.499252+00:00",
+   "original_language": "en",
+   "original_title": "Sabrina Goes to Rome",
+   "priority_rank": 20953,
+   "reason": "not_found",
+   "runtime_min": 84,
+   "seq": 1704,
+   "state": "review",
+   "statuses": {
+    "cz": "not_found",
+    "en": "not_found",
+    "en_plain": "not_found"
+   },
+   "title": "Sabrina Goes to Rome",
+   "year": 1998
+  },
   "93796172": {
    "english_title": "Parachute",
    "film_id": 93796172,
@@ -96401,5 +96429,5 @@
   "34302": 4,
   "9848": 1
  },
- "seq": 1703
+ "seq": 1705
 }
