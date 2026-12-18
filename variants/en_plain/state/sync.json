@@ -209385,22 +209385,25 @@
       "allocation_intent": "2026-12-18T08:06:45.258330+00:00"
     },
     "27234": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "upload_failed",
+          "source_id": "fastshare:34899847",
+          "reason": "HTTPError",
+          "permanent": false,
+          "target_video_id": null,
+          "attempted_at": "2026-12-18T08:09:14.235098+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "fastshare:34899847",
         "display_name": "A Patriots Day (2021).mp4",
         "planned_at": "2026-12-18T08:09:08.907671+00:00",
         "preserve_source_name": true
       },
-      "claim": {
-        "worker_id": "afc0f6f71684428dafc734d6c2276543-shard-0",
-        "claimed_at": "2026-12-18T08:09:09.128422+00:00",
-        "lease_expires_at": "2026-12-18T14:09:09.128422+00:00",
-        "run_id": "forpsi-7939cad93b344e3bb23e97afe7a1b554-1"
-      },
       "allocation_intent": "2026-12-18T08:09:10.408807+00:00"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:09:10.408826+00:00"
+  "updated_at": "2026-12-18T08:09:14.235115+00:00"
 }
