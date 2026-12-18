@@ -208462,13 +208462,6 @@
     "33113": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "fastshare:34905399",
-          "target_video_id": "32221950",
-          "permanent": false,
-          "attempted_at": "2026-12-18T09:07:25.002779+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "fastshare:34905399",
@@ -208483,12 +208476,20 @@
           "target_video_id": "32221950",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-18T09:48:56.669530+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:34905399",
+          "target_video_id": "32221950",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-18T09:55:47.724963+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34905399",
         "display_name": "Arsenal - Arsènes Eleven (2007) CZ.mp4",
-        "planned_at": "2026-12-18T09:47:16.371330+00:00",
+        "planned_at": "2026-12-18T09:54:14.521346+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "32221950",
@@ -210225,5 +210226,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:53:59.254029+00:00"
+  "updated_at": "2026-12-18T09:55:47.724983+00:00"
 }
