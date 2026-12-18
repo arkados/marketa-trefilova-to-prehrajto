@@ -28814,13 +28814,6 @@
    "film_id": 21190,
    "near_misses": [
     {
-     "minutes": 90,
-     "name": "Čapajev (1934) CZ Titulky.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.064,
-     "source_id": "fastshare:34756223"
-    },
-    {
      "candidate_year": 2019,
      "minutes": 94,
      "name": "Jak jsem se stal Rusem (Vitalij Chajev,Jelizaveta Kononova,Hrant Tochaťan-2019 Komedie-Bdrip.-1080p.) Sk dabing.mp4",
@@ -28833,6 +28826,13 @@
      "name": "Tak už konečně chcípni, táto (Alexandr Kuzněcov, Vitalij Chajev, Jevgenija Kregžde-2018 Komedie-Dráma-Thriller-Bdrip.-1080p.) Cz dabing.mkv",
      "reason": "wrong_year",
      "source_id": "fastshare:33092549"
+    },
+    {
+     "candidate_year": 2023,
+     "minutes": 169,
+     "name": "John.Wick.Chapter.4.2023.BDRip.CZ.EN.1080p.mkv",
+     "reason": "wrong_year",
+     "source_id": "fastshare:26316907"
     },
     {
      "candidate_year": 2024,
@@ -28868,13 +28868,6 @@
      "name": "John Wick Chapter 2 2017 CZ+EN radecek.mkv",
      "reason": "wrong_year",
      "source_id": "fastshare:32919266"
-    },
-    {
-     "candidate_year": 2023,
-     "minutes": 169,
-     "name": "John.Wick.Chapter.4.2023.BDRip.CZ.EN.1080p.mkv",
-     "reason": "wrong_year",
-     "source_id": "fastshare:26316907"
     },
     {
      "candidate_year": 2017,
@@ -28917,24 +28910,38 @@
      "name": "One.Mile.Chapter.Two.WEB-DL.CZ.EN.2026.1080p.mkv",
      "reason": "wrong_year",
      "source_id": "fastshare:34508692"
+    },
+    {
+     "candidate_year": 2023,
+     "minutes": 120,
+     "name": "John Wick Chapter 4 2023 V2 1080p HDTS x264 AAC EN.mkv",
+     "reason": "wrong_year",
+     "source_id": "fastshare:25593697"
     }
    ],
-   "opened_at": "2026-12-17T17:43:27.203085+00:00",
+   "opened_at": "2026-12-18T12:30:32.875319+00:00",
    "original_language": "ru",
    "original_title": "Chapayev",
    "priority_rank": 5539,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34756223",
+    "query": "capajev 1934",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 96,
-   "seq": 275,
-   "state": "suggested",
+   "seq": 1763,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T12:28:15.606671+00:00",
    "title": "Čapajev",
-   "tried": true,
    "year": 1934
   },
   "21193": {
@@ -40022,13 +40029,15 @@
    "reason": "not_found",
    "runtime_min": 74,
    "seq": 274,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-18T12:30:32.875575+00:00",
    "title": "Scooby-Doo a invaze vetřelců",
+   "tried": true,
    "year": 2000
   },
   "24615": {
@@ -99300,5 +99309,5 @@
   "34302": 5,
   "9848": 1
  },
- "seq": 1762
+ "seq": 1763
 }
