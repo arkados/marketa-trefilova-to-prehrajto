@@ -24880,20 +24880,7 @@
    "film_id": 24864,
    "near_misses": [
     {
-     "minutes": 86,
-     "name": "Čínská odysea (2002) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.051,
-     "source_id": "fastshare:34706454"
-    },
-    {
-     "minutes": 86,
-     "name": "Čínská odysea (2002) - cz.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.051,
-     "source_id": "fastshare:34840696"
-    },
-    {
+     "candidate_year": null,
      "minutes": 86,
      "name": "Čínská odysea - Tian xia wu shuang.mkv",
      "reason": "wrong_runtime",
@@ -24915,22 +24902,29 @@
      "source_id": "fastshare:32093330"
     }
    ],
-   "opened_at": "2026-12-17T17:33:11.746083+00:00",
+   "opened_at": "2026-12-18T00:52:06.354308+00:00",
    "original_language": "cn",
    "original_title": "Chinese Odyssey 2002",
    "priority_rank": 5063,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34706454",
+    "query": "cinska odysea 2002",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 91,
-   "seq": 251,
-   "state": "suggested",
+   "seq": 884,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T00:50:58.857553+00:00",
    "title": "Čínská odysea",
-   "tried": true,
    "year": 2002
   },
   "24898": {
@@ -27581,13 +27575,15 @@
    "reason": "not_found",
    "runtime_min": 116,
    "seq": 248,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-18T00:52:06.354456+00:00",
    "title": "Oddělené světy",
+   "tried": true,
    "year": 2008
   },
   "2636": {
@@ -51878,5 +51874,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 883
+ "seq": 884
 }
