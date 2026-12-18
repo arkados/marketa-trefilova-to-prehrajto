@@ -814,3 +814,4 @@ Attach subtitles only after target processing has finished.
 | The Goddess of Fortune (La dea fortuna) 1080p CZ titulky | 32180991 | https://fastshare.cloud/16986400/la-dea-fortuna-2019-webrip-1080p-h264.cz.tit.mkv | Complete: Czech subtitles verified |
 | Führer and Seducer (Führer und Verführer) 1080p CZ titulky | 32187195 | https://fastshare.cloud/35494444/goebbels.and.the.fuhrer.2024.1080p.web-dl.ddp5.1.h.264-cz-tit.mkv | Complete: Czech subtitles verified |
 | South Park The Streaming Wars Part 2 1080p CZ titulky | 32187837 | https://fastshare.cloud/22651622/south-park-the-streaming-wars-part-2-2022-cz-titulky-nicole.mkv | Complete: Czech subtitles verified |
+| How I Unleashed World War II (Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka) 1080p CZ titulky | 32225725 | https://fastshare.cloud/27682463/jak-jsem-rozpoutal-druhou-svetovou-valku-1-cztit-1970-.mkv | Extract Czech track from exact source after processing |
