@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-18T18:18:56.538814+00:00
+Poslední aktualizace (UTC): 2026-12-18T18:19:07.516686+00:00
 
 Zkontrolováno videí: 838. Další stránka kontroly: 0.
 
@@ -109,7 +109,7 @@ Kontrol: 2; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod 
 | [The Altar Boys (Ministranci) 1080p CZ titulky](https://prehraj.to/the-altar-boys-ministranci-1080p-cz-titulky-mkv/5da6c7a33d711296) (ID 32222383) | [Sdílej fastshare:33653276](https://fastshare.cloud/33653276/ministranci-2025-1080p-cz.tit.mkv) | target_unavailable | 2026-12-18T17:40:38.547526+00:00 |
 | [The Earth Is a Sinful Song (Maa on syntinen laulu) 1080p CZ titulky](https://prehraj.to/the-earth-is-a-sinful-song-maa-on-syntinen-laulu-1080p-cz-titulky-mkv/3b79326a1e6a180d) (ID 32242937) | [Sdílej fastshare:33589776](https://fastshare.cloud/33589776/zeme-je-hrisna-pisen-the-earth-is-a-sinful-song-1973-bdremux-1080p.mkv) | target_unavailable | 2026-12-18T17:39:58.882208+00:00 |
 | [The Fighter 1080p CZ Titulky](https://prehraj.to/the-fighter-1080p-cz-titulky-mkv/d534f89e529377c9) (ID 30705917) | [Sdílej 34732235](https://sdilej.cz/34732235/the-fighter-2010-bdrip-1080p-cz-en.mkv) | upload_unconfirmed | 2026-12-18T17:50:16.671659+00:00 |
-| [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-12-18T17:10:26.078627+00:00 |
+| [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-12-18T18:19:05.020344+00:00 |
 | [The Godfather 1080p CZ Titulky](https://prehraj.to/the-godfather-cz-titulky-mp4/5a0860210a302e5d) (ID 30594653) | [Sdílej 32106032](https://sdilej.cz/32106032/kmotr-i-czdab-fullhd-the-godfather-i-krimi-usa-1972-audio-cz-en-tit.-cz-1080p-.mp4) | upload_unconfirmed | 2026-12-18T17:51:13.417349+00:00 |
 | [The Great Hack 1080p CZ titulky](https://prehraj.to/the-great-hack-1080p-cz-titulky-mkv/876cecaca50e47a3) (ID 30986211) | [Sdílej 35468703](https://sdilej.cz/35468703/the.great.hack.2019.1080p.nf.web-dl.ddp5.1.x264-ntg.mkv) | target_unavailable | 2026-12-18T17:10:46.545032+00:00 |
 | [The Lord of the Rings: The Fellowship of the Ring 1080p CZ titulky](https://prehraj.to/the-lord-of-the-rings-the-fellowship-of-the-ring-cz-titulky-mkv/cb53362d96bdd8d4) (ID 30582771) | [Sdílej 26227362](https://sdilej.cz/26227362/the-lord-of-the-rings-the-fellowship-of-the-ring-2001-pan-prstenov-spolecenstvo-prstena-brip-cz-eng-titulky.mkv) | target_unavailable | 2026-12-18T17:50:53.336954+00:00 |
