@@ -768,6 +768,7 @@ Attach subtitles only after target processing has finished.
 | Soaked in Bleach 1080p CZ titulky | 32206826 | https://fastshare.cloud/23663489/soaked-in-bleach-kurt-cobain-tod-einer-ikone-document.2015-cz.tit-.mkv | Complete: Czech subtitles verified |
 | Loft (2008) 1080p CZ titulky | 31787710 | https://sdilej.cz/34973571/loft.2008.1080p.bluray.dutch.dts.x264-majo.mkv | Complete: Czech subtitles verified |
 | S4: The Bob Lazar Story 1080p CZ titulky | 32208001 | https://fastshare.cloud/34022249/s4-pribeh-boba-lazara-s4-the-bob-lazar-story-2026-cz-sk-titulky.mkv | Extract Czech track from exact source after processing |
+| Midsommar 1080p CZ titulky | 32243924 | https://fastshare.cloud/33460279/midsommar-2019-1080p-cz.tit.mkv | Extract Czech track from exact source after processing |
 | The Invisible Man (2020) 1080p CZ titulky | 32209094 | https://fastshare.cloud/13154358/the.invisible.man.2020.1080p.amzn.web-dl.ddp5.1.h.264-ntg.cz.tit.mkv | Extract Czech track from exact source after processing |
 | Sector 36 1080p CZ titulky | 32009559 | https://sdilej.cz/29664307/sector.36.2024.1080p.nf.web-dl.ddp5.1.atmos.h.264-.mkv | Complete: Czech subtitles verified |
 | Metallica Through the Never (Metallica: Through the Never) 1080p CZ titulky | 32202900 | https://fastshare.cloud/12117723/metallica-through.the.never.2013.1080p.bd.x264.dts.mkv | Complete: Czech subtitles verified |
