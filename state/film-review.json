@@ -9659,6 +9659,7 @@
    "film_id": 13892,
    "near_misses": [
     {
+     "candidate_year": 2008,
      "minutes": 99,
      "name": "Bez konca  Nije kraj (2008)(CHO)[TvRip].mp4",
      "reason": "wrong_runtime",
@@ -9692,13 +9693,6 @@
      "reason": "wrong_runtime",
      "runtime_delta": 0.929,
      "source_id": "fastshare:35160697"
-    },
-    {
-     "minutes": 99,
-     "name": "Bez konce (2008) CZ Titulky.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.096,
-     "source_id": "fastshare:34751186"
     },
     {
      "candidate_year": 1985,
@@ -9762,24 +9756,38 @@
      "name": "O království z nudlí a štěstí bez konce (2009) (720p).mp4",
      "reason": "wrong_year",
      "source_id": "fastshare:29566745"
+    },
+    {
+     "candidate_year": 1975,
+     "minutes": 317,
+     "name": "My z konce světa 1975 (komplet,bez znělek,16-9).mp4",
+     "reason": "wrong_year",
+     "source_id": "fastshare:28063918"
     }
    ],
-   "opened_at": "2026-12-17T17:31:00.694831+00:00",
+   "opened_at": "2026-12-18T00:29:44.020530+00:00",
    "original_language": "hr",
    "original_title": "Nije kraj",
    "priority_rank": 4971,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34751186",
+    "query": "bez konce 2008",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 109,
-   "seq": 246,
-   "state": "suggested",
+   "seq": 853,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T00:28:48.344268+00:00",
    "title": "Bez konce",
-   "tried": true,
    "year": 2008
   },
   "13913": {
@@ -27356,13 +27364,15 @@
    "reason": "not_found",
    "runtime_min": 90,
    "seq": 243,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-18T00:29:44.020653+00:00",
    "title": "Smutky slečny Austenové",
+   "tried": true,
    "year": 2008
   },
   "26375": {
@@ -40566,6 +40576,25 @@
    "title": "劇場版“文学少女”",
    "year": 2010
   },
+  "33576": {
+   "english_title": "The Butcher, the Whore and the One-Eyed Man (A hentes, a kurva és a félszemű)",
+   "film_id": 33576,
+   "opened_at": "2026-12-18T00:29:44.020446+00:00",
+   "original_language": "hu",
+   "original_title": "A hentes, a kurva és a félszemű",
+   "priority_rank": 12729,
+   "reason": "not_found",
+   "runtime_min": 103,
+   "seq": 852,
+   "state": "review",
+   "statuses": {
+    "cz": "not_found",
+    "en": "not_found",
+    "en_plain": "not_found"
+   },
+   "title": "Řezník, kurva a jednooký muž",
+   "year": 2018
+  },
   "33604": {
    "closed_at": "2026-12-17T19:32:12.231848+00:00",
    "english_title": "The Anthem of the Heart (kokoro ga sakebi tagatterunda .)",
@@ -50646,5 +50675,5 @@
   "34023": 1,
   "34302": 1
  },
- "seq": 851
+ "seq": 853
 }
