@@ -433,13 +433,15 @@
    "reason": "not_found",
    "runtime_min": 110,
    "seq": 350,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-18T17:53:57.476779+00:00",
    "title": "Hej-Rup!",
+   "tried": true,
    "year": 1934
   },
   "10681": {
@@ -64664,31 +64666,29 @@
   "30346": {
    "english_title": "Admiral Ushakov",
    "film_id": 30346,
-   "near_misses": [
-    {
-     "minutes": 101,
-     "name": "Hrdina Černého moře (1953) CZ Dabing.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.062,
-     "source_id": "fastshare:34713419"
-    }
-   ],
-   "opened_at": "2026-12-17T18:13:28.485954+00:00",
+   "opened_at": "2026-12-18T17:53:57.476617+00:00",
    "original_language": "ru",
    "original_title": "Admiral Ushakov",
    "priority_rank": 6099,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34713419",
+    "query": "hrdina cerneho more 1953",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 108,
-   "seq": 344,
-   "state": "suggested",
+   "seq": 2043,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T17:53:04.304672+00:00",
    "title": "Hrdina Černého moře",
-   "tried": true,
    "year": 1953
   },
   "30366": {
@@ -114446,5 +114446,5 @@
   "6713": 1,
   "9848": 1
  },
- "seq": 2042
+ "seq": 2043
 }
