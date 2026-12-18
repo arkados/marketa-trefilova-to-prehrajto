@@ -208544,13 +208544,6 @@
     "30199": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "fastshare:34781583",
-          "target_video_id": "32222203",
-          "permanent": false,
-          "attempted_at": "2026-12-18T07:32:50.995387+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "fastshare:34781583",
@@ -208565,12 +208558,20 @@
           "target_video_id": "32222203",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-18T08:08:26.755139+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:34781583",
+          "target_video_id": "32222203",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-18T08:15:39.595013+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34781583",
         "display_name": "Jethro Tull: Live At Montreux 2003 (2007).mp4",
-        "planned_at": "2026-12-18T08:08:26.281001+00:00",
+        "planned_at": "2026-12-18T08:13:38.727221+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "32222203",
@@ -209443,5 +209444,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:12:38.226497+00:00"
+  "updated_at": "2026-12-18T08:15:39.595042+00:00"
 }
