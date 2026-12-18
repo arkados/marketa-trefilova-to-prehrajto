@@ -17325,40 +17325,34 @@
           "attempted_at": "2026-12-14T08:43:00.951897+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "fastshare:34700401",
-        "display_name": "Lev v zimě (1968) CZ.mp4",
-        "planned_at": "2026-12-18T00:21:52.969106+00:00",
-        "preserve_source_name": true,
-        "selected": {
-          "source_id": "fastshare:34700401",
-          "url": "https://fastshare.cloud/34700401/lev-v-zime-1968-cz.mp4",
-          "title": "Lev v zimě (1968) CZ.mp4"
-        }
-      },
       "source_repair": {
         "checksum": "abc323ddec1d7fc4c0411a18a2ff57378fe62efa66086ddd6bf9c80a34ddbb41",
         "base_source_id": "34061066",
         "replacement_source_id": "fastshare:34700401"
       },
-      "claim": {
-        "worker_id": "5292a4f1fd4842a2b08012cb73c3386e-shard-0",
-        "claimed_at": "2026-12-18T00:21:53.775640+00:00",
-        "lease_expires_at": "2026-12-18T06:21:53.775640+00:00",
-        "run_id": "forpsi-22ee3643e281481cb2290f9a92edd5bd-8"
-      },
       "previous_target_id": "32213938",
-      "prepared": {
+      "upload": {
         "target_video_id": "32213938",
+        "display_name": "Lev v zimě (1968) CZ.mp4",
+        "source_id": "fastshare:34700401",
+        "source_url": "https://fastshare.cloud/34700401/lev-v-zime-1968-cz.mp4",
+        "source_filename": "Lev v zimě (1968) CZ.mp4",
         "size_bytes": 1750900055,
-        "prepared_at": "2026-12-18T00:22:01.916400+00:00",
-        "relay_source_id": "fastshare:34700401",
+        "width": 1278,
+        "height": 720,
+        "audio_language": null,
+        "language_probability": null,
+        "language_tier": "unknown",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
+        "preserve_source_name": true,
         "transfer_receipt": {
           "target_video_id": "32213938",
           "size_bytes": 1750900055,
           "source_bytes_read": 1750900055,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-18T00:22:28.816410+00:00"
       }
     },
     "35484": {
@@ -514693,5 +514687,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:22:24.009864+00:00"
+  "updated_at": "2026-12-18T00:22:28.816428+00:00"
 }
