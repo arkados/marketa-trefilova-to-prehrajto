@@ -27672,13 +27672,7 @@
    "film_id": 18812,
    "near_misses": [
     {
-     "minutes": 114,
-     "name": "Hlavu vzhůru! (2015) CZ Dabing.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.05,
-     "source_id": "fastshare:34697677"
-    },
-    {
+     "candidate_year": 2015,
      "minutes": 114,
      "name": "Hlavu-vzhuru-cz-dabing.csfd-63--drama-2015.avi",
      "reason": "wrong_runtime",
@@ -27686,22 +27680,29 @@
      "source_id": "fastshare:6770996"
     }
    ],
-   "opened_at": "2026-12-17T17:54:10.281930+00:00",
+   "opened_at": "2026-12-18T14:13:19.758507+00:00",
    "original_language": "fr",
    "original_title": "La tête haute",
    "priority_rank": 5755,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34697677",
+    "query": "hlavu vzhuru 2015",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 120,
-   "seq": 299,
-   "state": "suggested",
+   "seq": 1885,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-18T14:11:45.217603+00:00",
    "title": "Hlavu vzhůru!",
-   "tried": true,
    "year": 2015
   },
   "18830": {
@@ -40532,13 +40533,15 @@
    "reason": "not_found",
    "runtime_min": 150,
    "seq": 301,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-18T14:13:19.758826+00:00",
    "title": "Ruslan a Ludmila",
+   "tried": true,
    "year": 1972
   },
   "24222": {
@@ -104803,5 +104806,5 @@
   "34302": 5,
   "9848": 1
  },
- "seq": 1884
+ "seq": 1885
 }
