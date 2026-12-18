@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-18T08:07:39.448997+00:00
+Poslední aktualizace (UTC): 2026-12-18T08:07:58.867666+00:00
 
 Zkontrolováno videí: 834. Další stránka kontroly: 0.
 
@@ -123,7 +123,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 53. Důvo
 | [Soul Surfer 1080p CZ titulky](https://prehraj.to/soul-surfer-1080p-cz-titulky-mkv/c1a2b4838c496eeb) (ID 32212325) | [Sdílej fastshare:34837334](https://fastshare.cloud/34837334/soul.surfer.2011.1080p.open.matte.bluray.multi.x264-majo.mkv) | target_unavailable | 2026-12-18T07:44:36.875466+00:00 |
 | [Stagecoach (1939) 1080p CZ Titulky](https://prehraj.to/stagecoach-1939-1080p-cz-titulky-mkv/363183867fb1c642) (ID 30656542) | [Sdílej 34968556](https://sdilej.cz/34968556/prepadeni-western-usa-claire-trevor-john-wayne-1939-cztit.1080p.mkv) | upload_unconfirmed | 2026-12-18T07:53:32.681160+00:00 |
 | [Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky](https://prehraj.to/star-wars-episode-iii-revenge-of-the-sith-star-wars-episode-iii-revenge-of-the-sith-1080p-cz-titulky-mkv/1b5123c808358112) (ID 30661597) | [Sdílej 29667772](https://sdilej.cz/29667772/star-wars-epizoda-iii-pomsta-sithu-cz-1080p.mkv) | target_unavailable | 2026-12-18T07:53:41.258008+00:00 |
-| [Super 8 720p CZ Titulky](https://prehraj.to/super-8-720p-cz-titulky-mkv/d5cd79cf2c765ab9) (ID 30970243) | [Sdílej 16310205](https://sdilej.cz/16310205/super-8-2011-sci-fi-cz-dab-720p-hd.mkv) | target_unavailable | 2026-12-17T23:28:05.305082+00:00 |
+| [Super 8 720p CZ Titulky](https://prehraj.to/super-8-720p-cz-titulky-mkv/d5cd79cf2c765ab9) (ID 30970243) | [Sdílej 16310205](https://sdilej.cz/16310205/super-8-2011-sci-fi-cz-dab-720p-hd.mkv) | target_unavailable | 2026-12-18T08:07:58.867616+00:00 |
 | [Swiss Army Man 720p CZ Titulky](https://prehraj.to/swiss-army-man-720p-cz-titulky-mkv/10671e3af2c0c0f9) (ID 31006278) | [Sdílej 6507377](https://sdilej.cz/6507377/swiss-army-man-2016-720p-bluray-dts-x264-ceske-titulky.mkv) | upload_unconfirmed | 2026-12-17T23:49:12.941538+00:00 |
 | [Tenebrae (Tenebre) 1080p CZ Titulky](https://prehraj.to/tenebrae-tenebre-1080p-cz-titulky-mkv/621ba6916f09d5d0) (ID 30985350) | [Sdílej 11416033](https://sdilej.cz/11416033/tenebre-tenebrae-1982-titulky.cz.1080p.mkv) | target_unavailable | 2026-12-17T23:37:13.919106+00:00 |
 | [The 33 720p CZ titulky](https://prehraj.to/the-33-720p-cz-titulky-mkv/5becb0838f958235) (ID 31009004) | [Sdílej 33551012](https://sdilej.cz/33551012/33-zivotu-2015-cz-dab-720p.mkv) | target_unavailable | 2026-12-17T23:49:22.156299+00:00 |
