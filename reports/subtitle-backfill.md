@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-18T10:25:53.296189+00:00
+Poslední aktualizace (UTC): 2026-12-18T10:25:58.434242+00:00
 
 Zkontrolováno videí: 836. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 671, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `source_czech_full_text_unsupported`: 1, `source_czech_text_missing`: 6, `source_provider_inactive`: 23, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 671, `attached_verified`: 27, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `source_czech_full_text_unsupported`: 1, `source_czech_text_missing`: 5, `source_provider_inactive`: 24, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 77, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -25,7 +25,6 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 2. Důvod
 | [Inception 1080p CZ Titulky](https://prehraj.to/inception-cz-titulky-mkv/cd15cbc3a2cf875e) (ID 30582836) | [Sdílej 34401564](https://sdilej.cz/34401564/inception.2010.blu-ray.remux.1080p.vc-1.dts-hd.ma.5.1-eng-ac3-5.1-cze.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-29T02:43:24.015291+00:00 |
 | [My Neighbor Totoro (となりのトトロ) 1080p](https://prehraj.to/my-neighbor-totoro-1080p-mkv/39fb70e4a11a0914) (ID 30620967) | [Sdílej 32534147](https://sdilej.cz/32534147/-animerg-my-neighbor-totoro-1988-multi-audio-1080p-x265-pseudo-.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-30T19:52:18.519868+00:00 |
 | [Outlaw King 1080p CZ titulky](https://prehraj.to/outlaw-king-1080p-cz-titulky-mkv/0bb6081a62682f03) (ID 32190558) | [Sdílej fastshare:25080455](https://fastshare.cloud/25080455/kral-psanec-2018-akcni-drama-historicky-valecny-zivotopisny-1080p.-cz-dabing.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-12-17T09:09:58.533193+00:00 |
-| [PK (पीके) SD](https://prehraj.to/pk-sd-mp4/9e12e2312e1b1970) (ID 30622086) | [Sdílej 34714281](https://sdilej.cz/34714281/pk-2014-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-11T10:18:26.774594+00:00 |
 | [Panna a netvor 1080p CZ Titulky](https://prehraj.to/panna-a-netvor-1080p-cz-titulky-mkv/bf16da0097735594) (ID 30901163) | [Sdílej 33576531](https://sdilej.cz/33576531/panna-a-netvor-1978-fhd-cz-de.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-11-08T11:43:10.735460+00:00 |
 | [Ran (乱) SD](https://prehraj.to/ran-mp4/57f166396045cde6) (ID 30612365) | [Sdílej 33590630](https://sdilej.cz/33590630/ran-1985-tit.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-11T10:19:06.108319+00:00 |
 | [Searching for Sugar Man 720p](https://prehraj.to/searching-for-sugar-man-mkv/2f5ae32aac297bc1) (ID 30612744) | [Sdílej 28991356](https://sdilej.cz/28991356/searching.for.sugar.man.2012.720p.brrip.x264.ac3-jyk.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-11T10:19:34.267973+00:00 |
