@@ -815,4 +815,4 @@ Attach subtitles only after target processing has finished.
 | Führer and Seducer (Führer und Verführer) 1080p CZ titulky | 32187195 | https://fastshare.cloud/35494444/goebbels.and.the.fuhrer.2024.1080p.web-dl.ddp5.1.h.264-cz-tit.mkv | Complete: Czech subtitles verified |
 | South Park The Streaming Wars Part 2 1080p CZ titulky | 32187837 | https://fastshare.cloud/22651622/south-park-the-streaming-wars-part-2-2022-cz-titulky-nicole.mkv | Complete: Czech subtitles verified |
 | How I Unleashed World War II (Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka) 1080p CZ titulky | 32225725 | https://fastshare.cloud/27682463/jak-jsem-rozpoutal-druhou-svetovou-valku-1-cztit-1970-.mkv | Complete: Czech subtitles verified |
-| The Master and Margarita (Master i Margarita) 1080p CZ titulky | 32228426 | https://fastshare.cloud/32329877/the-master-and-margarita-2023-1080p-cz.tit.mkv | Extract Czech track from exact source after processing |
+| The Master and Margarita (Master i Margarita) 1080p CZ titulky | 32228426 | https://fastshare.cloud/32329877/the-master-and-margarita-2023-1080p-cz.tit.mkv | Complete: Czech subtitles verified |
