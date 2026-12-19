@@ -42749,13 +42749,15 @@
    "reason": "not_found",
    "runtime_min": 105,
    "seq": 1406,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T16:19:53.732165+00:00",
    "title": "Hana Korea",
+   "tried": true,
    "year": 2026
   },
   "22556": {
@@ -113091,34 +113093,7 @@
    "film_id": 4290,
    "near_misses": [
     {
-     "minutes": 82,
-     "name": "Piata loď - Pátá loď 2017 SK Dabing 1080p.mkv",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.092,
-     "source_id": "fastshare:26539195"
-    },
-    {
-     "minutes": 85,
-     "name": "Piata loď 2017 Sk film.avi",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.058,
-     "source_id": "fastshare:8908393"
-    },
-    {
-     "minutes": 85,
-     "name": "Pátá loď (2017) SK Dabing.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.052,
-     "source_id": "fastshare:34756854"
-    },
-    {
-     "minutes": 85,
-     "name": "Piata lod 2017 XviD DD5.1 SK.avi",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.052,
-     "source_id": "fastshare:7757183"
-    },
-    {
+     "candidate_year": null,
      "minutes": 82,
      "name": "Piata loď.mkv",
      "reason": "wrong_runtime",
@@ -113161,22 +113136,29 @@
      "source_id": "fastshare:29024610"
     }
    ],
-   "opened_at": "2026-12-17T21:10:27.120830+00:00",
+   "opened_at": "2026-12-19T16:19:53.732046+00:00",
    "original_language": "sk",
    "original_title": "Piata lod'",
    "priority_rank": 9886,
-   "reason": "not_found",
-   "runtime_min": 90,
-   "seq": 638,
-   "state": "suggested",
-   "statuses": {
-    "cz": "not_found",
-    "en": "not_found",
-    "en_plain": "not_found"
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34756854",
+    "query": "Pata lod 2017",
+    "statuses": {
+     "cz": "SdilejError",
+     "en": "SdilejError",
+     "en_plain": "SdilejError"
+    }
    },
-   "suggested_at": "2026-12-19T16:13:46.816893+00:00",
+   "runtime_min": 90,
+   "seq": 2442,
+   "state": "review",
+   "statuses": {
+    "cz": "SdilejError",
+    "en": "SdilejError",
+    "en_plain": "SdilejError"
+   },
    "title": "Pátá loď",
-   "tried": true,
    "year": 2017
   },
   "43201705": {
@@ -132565,5 +132547,5 @@
   "9228": 1,
   "9848": 2
  },
- "seq": 2441
+ "seq": 2442
 }
