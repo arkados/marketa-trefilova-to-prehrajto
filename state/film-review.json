@@ -47639,27 +47639,7 @@
    "film_id": 24167,
    "near_misses": [
     {
-     "minutes": 90,
-     "name": "1933 - U Snědeného Krámu.avi",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.087,
-     "source_id": "fastshare:27484153"
-    },
-    {
-     "minutes": 90,
-     "name": "U snědeného krámu (1933) CZ Dabing.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.087,
-     "source_id": "fastshare:34705451"
-    },
-    {
-     "minutes": 91,
-     "name": "U snedeneho kramu [1933 Cz] (cz 1080p).mkv",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.084,
-     "source_id": "fastshare:34421949"
-    },
-    {
+     "candidate_year": 1933,
      "minutes": 90,
      "name": "1933 - U snědeného krámu - Drama  Psychologický - 70% - Vlasta Burian - NEO.mp4",
      "reason": "wrong_runtime",
@@ -47667,6 +47647,7 @@
      "source_id": "fastshare:33924726"
     },
     {
+     "candidate_year": null,
      "minutes": 90,
      "name": "U snedeneho kramu.avi",
      "reason": "wrong_runtime",
@@ -47674,6 +47655,7 @@
      "source_id": "fastshare:30221396"
     },
     {
+     "candidate_year": null,
      "minutes": 90,
      "name": "U snědeného krámu.mp4",
      "reason": "wrong_runtime",
@@ -47681,13 +47663,7 @@
      "source_id": "fastshare:34998500"
     },
     {
-     "minutes": 90,
-     "name": "U snědeného krámu.mkv",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.087,
-     "source_id": "fastshare:35072544"
-    },
-    {
+     "candidate_year": null,
      "minutes": 91,
      "name": "U snědeného krámu.mp4",
      "reason": "wrong_runtime",
@@ -47695,6 +47671,15 @@
      "source_id": "fastshare:32939727"
     },
     {
+     "candidate_year": null,
+     "minutes": 90,
+     "name": "U snědeného krámu.mkv",
+     "reason": "wrong_runtime",
+     "runtime_delta": 0.087,
+     "source_id": "fastshare:35072544"
+    },
+    {
+     "candidate_year": null,
      "minutes": 90,
      "name": "U snědeného krámu   celý film   Česká filmová klasika.mp4",
      "reason": "wrong_runtime",
@@ -47702,22 +47687,29 @@
      "source_id": "fastshare:30436839"
     }
    ],
-   "opened_at": "2026-12-17T19:55:19.168505+00:00",
+   "opened_at": "2026-12-19T14:08:56.939289+00:00",
    "original_language": "cs",
    "original_title": "Eaten Out of House and Home",
    "priority_rank": 8373,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34705451",
+    "query": "U snedeneho kramu",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 99,
-   "seq": 517,
-   "state": "suggested",
+   "seq": 2418,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-19T14:06:15.365914+00:00",
    "title": "U snědeného krámu",
-   "tried": true,
    "year": 1933
   },
   "24168": {
@@ -117617,13 +117609,15 @@
    "reason": "not_found",
    "runtime_min": 53,
    "seq": 1326,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T14:08:56.939429+00:00",
    "title": "Kosti ukřižovaných",
+   "tried": true,
    "year": 2024
   },
   "54091224": {
@@ -132307,5 +132301,5 @@
   "9228": 1,
   "9848": 2
  },
- "seq": 2417
+ "seq": 2418
 }
