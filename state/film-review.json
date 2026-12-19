@@ -39630,6 +39630,7 @@
    "film_id": 22050,
    "near_misses": [
     {
+     "candidate_year": 1969,
      "minutes": 150,
      "name": "Červený stan (r.1969).mkv",
      "reason": "wrong_runtime",
@@ -39644,6 +39645,7 @@
      "source_id": "fastshare:34700647"
     },
     {
+     "candidate_year": null,
      "minutes": 150,
      "name": "Červený stan.avi",
      "reason": "wrong_runtime",
@@ -39651,6 +39653,7 @@
      "source_id": "fastshare:30325955"
     },
     {
+     "candidate_year": null,
      "minutes": 150,
      "name": "Červený stan_High.mp4",
      "reason": "wrong_runtime",
@@ -39735,22 +39738,29 @@
      "source_id": "fastshare:35026942"
     }
    ],
-   "opened_at": "2026-12-17T19:16:33.712788+00:00",
+   "opened_at": "2026-12-19T08:56:20.557876+00:00",
    "original_language": "ru",
    "original_title": "The Red Tent",
    "priority_rank": 7475,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "28527147",
+    "query": "cerveny stan 1969",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 158,
-   "seq": 439,
-   "state": "suggested",
+   "seq": 2245,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-19T08:55:02.202768+00:00",
    "title": "Červený stan",
-   "tried": true,
    "year": 1969
   },
   "22058": {
@@ -55824,13 +55834,15 @@
    "reason": "not_found",
    "runtime_min": 108,
    "seq": 440,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T08:56:20.557993+00:00",
    "title": "Domov šedých motýlů",
+   "tried": true,
    "year": 2008
   },
   "26195": {
@@ -125796,5 +125808,5 @@
   "9228": 1,
   "9848": 2
  },
- "seq": 2244
+ "seq": 2245
 }
