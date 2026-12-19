@@ -135,6 +135,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Triumf vůle (1935) CZ Titulky.mp4", 6359),
     (Film(33687, "vlad-tepes", "Kníže zvaný Dracula", "Vlad Tepes", 1979, 134, "ro"),
      "Kníže zvaný Dracula (1979) CZ Titulky.mp4", 6154),
+    (Film(14706, "popieluszko", "Popiełuszko. Wolność jest w nas", None, 2009, 180, "pl"),
+     "Popiełuszko. Wolność jest w nas (2009) CZ Dabing.mp4", 8922),
+    (Film(17668, "los-minutos-negros", "Temné chvíle", "Los minutos negros", 2021, 96, "es"),
+     "Temné chvíle 2021 CZ dab 1080p.mkv", 5130),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
@@ -157,6 +161,12 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
      "Kauza CIA (2006) CZ Dabing.mp4", 6800),
     (Film(95207282, "lilys-ritual", "El ritual de Lily", "Lily's Ritual", 2026, 105, "es"),
      "El ritual de Lily (2024) 1080p SK titulky.mkv", 6113),
+    (Film(14706, "popieluszko", "Popiełuszko. Wolność jest w nas", None, 2009, 180, "pl"),
+     "Popiełuszko. Wolność jest w nas (2009) část II.mp4", 8922),
+    (Film(17668, "los-minutos-negros", "Temné chvíle", "Los minutos negros", 2021, 96, "es"),
+     "Temné dítě_The Hollow Child_2017_titulky.CZ_720p.HD.mkv", 5280),
+    (Film(17668, "los-minutos-negros", "Temné chvíle", "Los minutos negros", 2021, 96, "es"),
+     "Temné chvíle 2021 CZ dab 1080p.mkv", 4500),
 ])
 def test_review_batch_editions_reject_other_films_parts_and_runtimes(film, title, duration):
     provider = EnglishProvider(
