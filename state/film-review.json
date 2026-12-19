@@ -15839,20 +15839,7 @@
    "film_id": 13940,
    "near_misses": [
     {
-     "minutes": 110,
-     "name": "Tři dny a jeden život (2019) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.083,
-     "source_id": "fastshare:34684561"
-    },
-    {
-     "minutes": 110,
-     "name": "Tři dny a jeden život (2019) thriller FRA.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.083,
-     "source_id": "fastshare:32677437"
-    },
-    {
+     "candidate_year": null,
      "minutes": 110,
      "name": "tri.dny.a.jeden.zivot.mkv",
      "reason": "wrong_runtime",
@@ -15867,22 +15854,29 @@
      "source_id": "fastshare:32615425"
     }
    ],
-   "opened_at": "2026-12-17T21:30:24.510193+00:00",
+   "opened_at": "2026-12-19T16:35:19.267503+00:00",
    "original_language": "fr",
    "original_title": "Trois jours et une vie",
    "priority_rank": 10243,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34684561",
+    "query": "Tri dny a jeden zivot",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 120,
-   "seq": 676,
-   "state": "suggested",
+   "seq": 2444,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-19T16:34:11.738728+00:00",
    "title": "Tři dny a jeden život",
-   "tried": true,
    "year": 2019
   },
   "13951": {
@@ -54370,13 +54364,15 @@
    "reason": "not_found",
    "runtime_min": 95,
    "seq": 1413,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T16:35:19.267622+00:00",
    "title": "Katarina Wittová: Volba, která zůstává",
+   "tried": true,
    "year": 2024
   },
   "25473": {
@@ -132595,5 +132591,5 @@
   "9228": 2,
   "9848": 2
  },
- "seq": 2443
+ "seq": 2444
 }
