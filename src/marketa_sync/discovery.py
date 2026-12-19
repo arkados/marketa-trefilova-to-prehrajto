@@ -15,7 +15,9 @@ import requests
 from marketa_sync.media.language import LanguageDetectionError
 from marketa_sync.media.fastshare import FastShareSource, detail_url, file_id
 from marketa_sync.media.media_auth import input_options
-from marketa_sync.media.matching import RUNTIME_TOLERANCE, MatchResult, classify_candidate, compact_title, normalize_title
+from marketa_sync.media.matching import (RUNTIME_TOLERANCE, MatchResult, classify_candidate, compact_title,
+                                         normalize_title, unexplained_tokens)
+from marketa_sync.runtime_reference import RuntimeReference
 from marketa_sync.film_review import near_miss_row, runtime_plausible
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.media.ranking import quality_acceptable, resolution_rank
@@ -92,8 +94,9 @@ class EnglishProvider(SdilejProvider):
     review = None
 
     def __init__(self, *args, english_titles: dict[int, str], probe=probe_original, cache_path=None,
-                 visual_inspector=None, visual_report_path=None, czech_audio=False, editions=None, **kwargs):
+                 visual_inspector=None, visual_report_path=None, czech_audio=False, editions=None, runtime_reference=None, **kwargs):
         super().__init__(*args, **kwargs)
+        self.runtime_reference = runtime_reference or RuntimeReference()
         self.english_titles = english_titles
         self.editions = editions or {}
         self.probe_original = probe
@@ -131,6 +134,19 @@ class EnglishProvider(SdilejProvider):
         if (best.reason not in {"wrong_runtime", "wrong_year"}
                 and not best.evidence.get("short_cut")) or not duration_sec:
             return best
+        # A wrong catalogue length must not hide the right film: compare with an
+        # independent length (TMDB / Wikidata) when the catalogue one fails.
+        if best.reason == "wrong_runtime" and film.runtime_min:
+            reference = self.runtime_reference(film)
+            if reference and reference != film.runtime_min:
+                checked = max((classify_candidate(replace(film, title=alias, original_title=None, runtime_min=reference),
+                                                  title, duration_sec=duration_sec, known_aliases=tuple(aliases))
+                               for alias in aliases), key=lambda m: (tiers[m.tier], m.score))
+                # Only a file that is just the film's name (no sequel number, no subtitle).
+                if (checked.tier in {MatchTier.STRONG, MatchTier.SOLID}
+                        and not unexplained_tokens(title, list(aliases))):
+                    return replace(checked, evidence={**checked.evidence, "runtime_reference_min": reference,
+                                                      "catalogue_runtime_min": film.runtime_min})
         known_titles = {compact_title(alias) for alias in aliases}
         for edition in self.editions.get(str(film.cr_film_id), []):
             minutes = edition["runtime_min"]
@@ -440,8 +456,15 @@ class FastShareEnglishProvider(FastShareSource, EnglishProvider):
         # independently establishes the duration before any selection.
         if match.reason == "wrong_runtime" and candidate.duration_sec == 3600 and (film.runtime_min or 0) > 60:
             identity = self._match(film, candidate.title, None)
-            if identity.evidence.get("year_match") and identity.evidence.get("title_contains_alias"):
-                return replace(identity, evidence={**identity.evidence, "verify_search_runtime": True})
+            aliases = [a for a in (film.title, film.original_title, self.english_titles[film.cr_film_id]) if a]
+            # A file name without any year is admitted only when it is just the title.
+            clean = (identity.evidence.get("candidate_year") is None
+                     and not unexplained_tokens(candidate.title, aliases))
+            if (identity.evidence.get("title_contains_alias")
+                    and (identity.evidence.get("year_match") or clean)):
+                # Admitted to the original-file check only; the measured length decides there.
+                return replace(identity, tier=MatchTier.SOLID,
+                               evidence={**identity.evidence, "verify_search_runtime": True})
         return match
 
 
