@@ -1,3 +1,5 @@
+import gzip
+import json
 import runpy
 from pathlib import Path
 
@@ -103,3 +105,53 @@ def test_decision_accepts_path_like_title_queries(query):
 @pytest.mark.parametrize("query", ["", "   ", "x" * 201, "http://x.cz/a", "a\nb"])
 def test_decision_rejects_unusable_queries(query):
     assert review["validate"]({"seq": 7, "answer": 12345678, "query": query}) is None
+
+
+def test_collector_adds_current_lookup_metadata_without_replacing_a_case(db, monkeypatch):
+    case = {"film_id": 1, "seq": 7, "state": "review", "title": "Local name",
+            "english_title": "Romanized title", "year": 2014, "reason": "not_found",
+            "original_title": None, "original_language": None}
+    film = {"cr_film_id": 1, "title": case["title"], "year": 2014, "tmdb_id": 123}
+    metadata = {"title": "English name", "language": "en", "original_title": "Original",
+                "original_language": "ko", "original_source": "https://www.themoviedb.org/movie/123"}
+    add_case(db, 1, "not_found", seq=7, lease=11800)
+    revision = "a" * 40
+    files = {"state/film-review.json": json.dumps({"cases": {"1": case}}).encode(),
+             "state/english-titles.json": json.dumps({"1": metadata}).encode(),
+             "backlog/films.jsonl.gz": gzip.compress(json.dumps(film).encode())}
+    collect = review["collect"]
+    monkeypatch.setitem(collect.__globals__, "fetch", lambda: None)
+    monkeypatch.setitem(collect.__globals__, "git", lambda *args: revision)
+    monkeypatch.setitem(collect.__globals__, "remote_file", lambda path, rev=revision: files[path] if rev == revision else None)
+    collect(db, 10001)
+    assert review["batch"](db, 10000, 10002) == [
+        dict(case, original_language="ko", original_title="Original", search_titles=["English name"])]
+    assert db.execute("SELECT seq, lease, decision FROM events").fetchall() == [(7, 11800, None)]
+
+
+@pytest.mark.parametrize("case_change,film_change,cache_change", [
+    ({"state": "selected"}, {}, {}),
+    ({"state": "suggested"}, {}, {}),
+    ({"state": "missing"}, {}, {}),
+    ({"year": 2015}, {}, {}),
+    ({"title": "Another film"}, {}, {}),
+    ({}, {"cr_film_id": 2}, {}),
+    ({}, {"tmdb_id": 124}, {}),
+    ({}, {}, {"original_language": "invalid"}),
+    ({"original_title": "Other original"}, {}, {}),
+    ({"original_language": "fr"}, {}, {}),
+])
+def test_lookup_metadata_skips_other_films_conflicts_and_closed_cases(case_change, film_change, cache_change):
+    case = {"film_id": 1, "state": "review", "title": "Film", "year": 2014, **case_change}
+    film = {"cr_film_id": 1, "title": "Film", "year": 2014, "tmdb_id": 123, **film_change}
+    metadata = {"title": "English name", "language": "en", "original_title": "Original",
+                "original_language": "ko", "original_source": "https://www.themoviedb.org/movie/123",
+                **cache_change}
+    assert review["lookup_case"](case, film, metadata) == case
+
+
+def test_unavailable_catalog_keeps_the_server_snapshot(monkeypatch):
+    catalog = review["lookup_catalog"]
+    files = {"state/english-titles.json": b'{"1": {}}', "backlog/films.jsonl.gz": b"partial"}
+    monkeypatch.setitem(catalog.__globals__, "remote_file", lambda path, rev: files[path])
+    assert catalog("revision") == ({}, {})
