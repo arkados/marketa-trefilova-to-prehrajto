@@ -176,6 +176,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Letní mráz (2023) CZ titulky.mp4", 6434),
     (Film(5466, "mistletoe-magic", "Nejkrásnější vánoční polibek", "Mistletoe Magic", 2020, 85, "en"),
      "Nejkrásnější vánoční polibek (2019) CZ Dabing.mp4", 4763),
+    (Film(29899, "scharf-wie-chili", "90 dní bez sexu", "Scharf wie Chili", 2005, 107, "de"),
+     "90 dní bez sexu (2005).mp4", 5502),
+    (Film(35364, "sketch", "Sketch", "Sketch", 2025, 93, "en"),
+     "Sketch (2024).mkv", 5579),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -188,6 +192,56 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG
     assert match.evidence["edition_reference"].startswith("https://")
+
+
+def test_discovery_uses_the_documented_local_release_title(monkeypatch):
+    film = Film(31550, "passion-in-the-desert", "Passion in the Desert",
+                "Passion in the Desert", 1997, 91, "en")
+    provider = EnglishProvider(None, None, english_titles={31550: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+    queries = []
+    filenames = (
+        "Vasen.v.Pousti.1997.cz.avi",
+        "Vasen.v.Pousti.2007.cz.avi",
+        "Vasen.v.Pousti.1997.Part.1.avi",
+        "Vasen.v.Pousti.2.1997.cz.avi",
+        "Vasen.v.Pousti.cz.avi",
+    )
+
+    def search(query):
+        queries.append(query)
+        if query != "Vášeň v poušti 1997":
+            return []
+        found = [replace(candidate(str(number)), title=filename, duration_sec=5496)
+                 for number, filename in enumerate(filenames, start=1)]
+        return [*found, replace(found[0], source_id="6", duration_sec=4200)]
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["1"]
+    assert accepted[0].match_evidence["edition_reference"].startswith("https://")
+    assert "Vášeň v poušti" in queries
+    queries.clear()
+    assert provider.search_candidates(replace(film, year=2007), float("inf")) == []
+    assert all("Vášeň" not in query for query in queries)
+
+
+def test_discovery_searches_the_documented_festival_year(monkeypatch):
+    film = Film(35364, "sketch", "Sketch", "Sketch", 2025, 93, "en")
+    provider = EnglishProvider(None, None, english_titles={35364: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+
+    def search(query):
+        if query != "Sketch 2024":
+            return []
+        return [replace(candidate("1"), title="Sketch (2024).mkv", duration_sec=5579),
+                replace(candidate("2"), title="Sketch 2 (2024).mkv", duration_sec=5579),
+                replace(candidate("3"), title="Sketch S01E01 (2024).mkv", duration_sec=5579)]
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["1"]
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [

@@ -125,6 +125,10 @@ class EnglishProvider(SdilejProvider):
             with self.checkpoint_lock:
                 atomic_write(self.visual_report_path, json.dumps(self.visual_results, sort_keys=True, indent=2) + "\n")
 
+    def _documented_editions(self, film: Film) -> list[dict]:
+        return [edition for edition in self.editions.get(str(film.cr_film_id), [])
+                if edition["catalog_year"] == film.year]
+
     def _match(self, film: Film, title: str, duration_sec: int | None):
         aliases = dict.fromkeys(alias for alias in (
             self.english_titles[film.cr_film_id], film.original_title, film.title,
@@ -137,8 +141,8 @@ class EnglishProvider(SdilejProvider):
         tiers = {MatchTier.REJECT: 0, MatchTier.AMBIGUOUS: 1, MatchTier.SOLID: 2, MatchTier.STRONG: 3}
         best = max(matches, key=lambda match: (tiers[match.tier], match.score))
         # A 5-10 % shorter file passes as SOLID, but a documented edition still wins.
-        if (best.reason not in {"wrong_runtime", "wrong_year"}
-                and not best.evidence.get("short_cut")) or not duration_sec:
+        if not duration_sec or (best.tier in {MatchTier.STRONG, MatchTier.SOLID}
+                                and not best.evidence.get("short_cut")):
             return best
         # A wrong catalogue length must not hide the right film: compare with an
         # independent length (TMDB / Wikidata) when the catalogue one fails.
@@ -153,11 +157,13 @@ class EnglishProvider(SdilejProvider):
                         and not unexplained_tokens(title, list(aliases))):
                     return replace(checked, evidence={**checked.evidence, "runtime_reference_min": reference,
                                                       "catalogue_runtime_min": film.runtime_min})
-        known_titles = {compact_title(alias) for alias in aliases}
-        for edition in self.editions.get(str(film.cr_film_id), []):
+        needs_edition = best.reason in {"wrong_runtime", "wrong_year"} or best.evidence.get("short_cut")
+        for edition in self._documented_editions(film):
+            release_aliases = edition.get("search_titles", ())
+            match_aliases = (*aliases, *release_aliases) if needs_edition else release_aliases
             minutes = edition["runtime_min"]
             year = edition["release_year"]
-            if edition["catalog_year"] != film.year or abs(duration_sec / 60 - minutes) > minutes * RUNTIME_TOLERANCE:
+            if not match_aliases or abs(duration_sec / 60 - minutes) > minutes * RUNTIME_TOLERANCE:
                 continue
             release_year = re.search(rf"(?<!\d){year}(?!\d)", title)
             if not release_year:
@@ -172,6 +178,7 @@ class EnglishProvider(SdilejProvider):
             if label and len(YEAR_RE.findall(title)) == 1:
                 public_titles.add(compact_title(title_prefix[:label.start()]))
             # FastShare can show multiple complete aliases separated by an escaped slash.
+            known_titles = {compact_title(alias) for alias in (*aliases, *release_aliases)}
             alias_pieces = {compact_title(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
             paired_aliases = len(alias_pieces) > 1 and alias_pieces <= known_titles
             if not paired_aliases:
@@ -182,7 +189,7 @@ class EnglishProvider(SdilejProvider):
                     if len(pair) == 2 and pair <= known_titles:
                         alias_pieces, paired_aliases = pair, True
                         break
-            for alias in aliases:
+            for alias in match_aliases:
                 alias_key = compact_title(alias)
                 if alias_key not in public_titles and not (paired_aliases and alias_key in alias_pieces):
                     continue
@@ -305,10 +312,16 @@ class EnglishProvider(SdilejProvider):
         english_title = self.english_titles[film.cr_film_id]
         candidates = {}
         queries = []
-        for title in dict.fromkeys([english_title, film.original_title, film.title]):
-            if not title or not slugify(title):
-                continue
+        titles = dict.fromkeys(title for title in (english_title, film.original_title, film.title)
+                               if title and slugify(title))
+        for title in titles:
             queries.extend([f"{title} {film.year}" if film.year else title, title])
+        for edition in self._documented_editions(film):
+            release_year = edition["release_year"]
+            if release_year != film.year:
+                queries.extend(f"{title} {release_year}" for title in titles)
+            for title in edition.get("search_titles", ()):
+                queries.extend((f"{title} {release_year}", title))
         if slugify(english_title):
             queries.extend(f"{english_title} {suffix}" for suffix in ("en", "eng", "cz titulky", "cz tit"))
         seen_queries = set()
