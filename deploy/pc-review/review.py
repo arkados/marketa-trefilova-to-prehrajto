@@ -6,6 +6,7 @@ rules/film-review.json there. This script mirrors the cases into a local
 queue, hands batches to the PC inbox and publishes validated answers.
 """
 import fcntl
+import gzip
 import json
 import os
 from pathlib import Path
@@ -77,21 +78,63 @@ def fetch():
     git("fetch", "-q", "--depth", "1", "origin", "main")
 
 
-def remote_file(path):
-    result = subprocess.run(["git", "-C", str(REPO), "show", f"origin/main:{path}"],
-                            capture_output=True, text=True, timeout=120)
+def remote_file(path, revision):
+    result = subprocess.run(["git", "-C", str(REPO), "show", f"{revision}:{path}"],
+                            capture_output=True, timeout=120)
     return result.stdout if result.returncode == 0 else None
+
+
+def lookup_case(case, film, metadata):
+    """Enrich an open lookup without changing the server's display name or decision."""
+    if (case.get("state") != "review" or case.get("original_language")
+            or not isinstance(film, dict) or not isinstance(metadata, dict)):
+        return case
+    tmdb = str(film.get("tmdb_id") or "")
+    language = metadata.get("original_language")
+    original = metadata.get("original_title")
+    if (case["film_id"] != film.get("cr_film_id") or not case.get("year")
+            or case["year"] != film.get("year") or not case.get("title") or case["title"] != film.get("title")
+            or not tmdb.isdigit() or metadata.get("original_source") != f"https://www.themoviedb.org/movie/{tmdb}"
+            or not isinstance(language, str) or not re.fullmatch("[a-z]{2}", language)
+            or not isinstance(original, str) or not original.strip()):
+        return case
+    for row in (case, film):
+        if ((row.get("original_title") and row["original_title"] != original)
+                or (row.get("original_language") and row["original_language"] != language)):
+            return case
+    result = dict(case, original_title=original, original_language=language)
+    title = metadata.get("title")
+    if (metadata.get("language") == "en" and isinstance(title, str) and valid_query(title)
+            and title not in (case.get("title"), original, case.get("english_title"))):
+        result["search_titles"] = list(dict.fromkeys([*case.get("search_titles", []), title]))
+    return result
+
+
+def lookup_catalog(revision):
+    # A missing optional snapshot must not block collection of server decisions.
+    try:
+        titles = json.loads(remote_file("state/english-titles.json", revision) or "{}")
+        backlog = remote_file("backlog/films.jsonl.gz", revision)
+        if isinstance(titles, dict) and titles and backlog:
+            rows = (json.loads(line) for line in gzip.decompress(backlog).splitlines() if line.strip())
+            return {str(row["cr_film_id"]): row for row in rows}, titles
+    except (ValueError, KeyError, TypeError, OSError, EOFError, subprocess.TimeoutExpired):
+        pass
+    return {}, {}
 
 
 def collect(db, now):
     fetch()
-    data = json.loads(remote_file(CASES) or "{}")
+    revision = git("rev-parse", "origin/main").strip()
+    data = json.loads(remote_file(CASES, revision) or "{}")
     cases = data.get("cases", {})
+    catalog, titles = lookup_catalog(revision)
     with db:
         for key, case in cases.items():
             film, seq = number(int(key)), number(case["seq"])
             if case["film_id"] != film:
                 raise ValueError("Inconsistent case")
+            case = lookup_case(case, catalog.get(key), titles.get(key))
             db.execute("""INSERT OR IGNORE INTO events(film,seq,state,reason,payload,arrived)
                           VALUES (?,?,?,?,?,?)""",
                        (film, seq, case["state"], str(case.get("reason")), json.dumps(case, ensure_ascii=False), now))
