@@ -182,3 +182,14 @@ def test_much_longer_file_stays_rejected() -> None:
         film(), "Angelika a král (1966) CZ.mp4", duration_sec=145 * 60)
     assert result.tier == MatchTier.REJECT
     assert result.reason == "wrong_runtime"
+
+
+def test_unclosed_bracket_before_year_does_not_explain_a_foreign_word() -> None:
+    movie = Film(cr_film_id=3, slug="dudak", title="Strakonický dudák", original_title=None,
+                 year=1955, runtime_min=112, original_language="cs")
+    result = classify_candidate(movie, "Strakonický dudák (ČSR, 1955).mp4", duration_sec=106 * 60)
+    assert result.tier == MatchTier.SOLID and result.evidence.get("short_cut") is True
+    sequel = classify_candidate(movie, "Strakonický dudák 2 (1955).mp4", duration_sec=106 * 60)
+    assert sequel.tier == MatchTier.REJECT
+    one_year_off = classify_candidate(movie, "Strakonický dudák (ČSR, 1956).mp4", duration_sec=112 * 60)
+    assert one_year_off.reason == "wrong_year"
