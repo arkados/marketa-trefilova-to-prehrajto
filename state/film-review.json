@@ -4188,20 +4188,7 @@
    "film_id": 11573,
    "near_misses": [
     {
-     "minutes": 119,
-     "name": "Gulag (1985) CZ Dabing.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.082,
-     "source_id": "fastshare:34897820"
-    },
-    {
-     "minutes": 119,
-     "name": "Gulag-(Keith)-(1985)--cz-dabing.avi",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.082,
-     "source_id": "fastshare:34970857"
-    },
-    {
+     "candidate_year": null,
      "minutes": 119,
      "name": "Gulag.avi",
      "reason": "wrong_runtime",
@@ -4291,15 +4278,38 @@
      "name": "V tieni gulagu (1995) SK.mp4",
      "reason": "wrong_year",
      "source_id": "fastshare:34972901"
+    },
+    {
+     "candidate_year": 1934,
+     "minutes": 57,
+     "name": "Gulag, sovetska historie 02.Rozmach 1934–1945 (2019) 720p Cz.mkv",
+     "reason": "wrong_year",
+     "source_id": "fastshare:30066274"
+    },
+    {
+     "candidate_year": 2024,
+     "minutes": 55,
+     "name": "Step A Mráz. Steppe And Frost. . 2560P. Gulag (2024)_new.mp4",
+     "reason": "wrong_year",
+     "source_id": "fastshare:34716488"
     }
    ],
-   "opened_at": "2026-12-17T21:33:00.375009+00:00",
+   "opened_at": "2026-12-19T16:39:17.338170+00:00",
    "original_language": "en",
    "original_title": "Gulag",
    "priority_rank": 10290,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34897820",
+    "query": "Gulag 1985",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 130,
-   "seq": 681,
+   "seq": 2445,
    "state": "review",
    "statuses": {
     "cz": "not_found",
@@ -10638,13 +10648,15 @@
    "reason": "not_found",
    "runtime_min": 80,
    "seq": 683,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T16:39:17.338430+00:00",
    "title": "Dovolená s Andělem",
+   "tried": true,
    "year": 1953
   },
   "12980": {
@@ -73237,6 +73249,7 @@
    "year": 1969
   },
   "30342297": {
+   "closed_at": "2026-12-19T16:40:47.622961+00:00",
    "english_title": "Maju Serem Mundur Horor",
    "film_id": 30342297,
    "opened_at": "2026-12-19T10:29:15.819307+00:00",
@@ -73246,13 +73259,14 @@
    "reason": "not_found",
    "runtime_min": 91,
    "seq": 2301,
-   "state": "review",
+   "state": "missing",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
    "title": "Maju Serem Mundur Horor",
+   "until": "2027-01-18T16:40:47.622942+00:00",
    "year": 2025
   },
   "30346": {
@@ -111609,6 +111623,7 @@
    "year": 2025
   },
   "3761": {
+   "closed_at": "2026-12-19T16:38:44.578650+00:00",
    "english_title": "Our Mothers (Nuestras madres)",
    "film_id": 3761,
    "near_misses": [
@@ -111725,7 +111740,7 @@
    "reason": "not_found",
    "runtime_min": 78,
    "seq": 674,
-   "state": "suggested",
+   "state": "selected",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
@@ -127504,6 +127519,7 @@
    "year": 2015
   },
   "86342873": {
+   "closed_at": "2026-12-19T16:40:47.623180+00:00",
    "english_title": "Fear not and Start Robbing (Nebát se a nakrást)",
    "film_id": 86342873,
    "opened_at": "2026-12-18T08:12:37.347505+00:00",
@@ -127513,13 +127529,14 @@
    "reason": "not_found",
    "runtime_min": 110,
    "seq": 1415,
-   "state": "review",
+   "state": "missing",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
    "title": "Nebát se a nakrást",
+   "until": "2027-01-18T16:40:47.623176+00:00",
    "year": 1999
   },
   "86406777": {
@@ -132609,5 +132626,5 @@
   "9228": 2,
   "9848": 2
  },
- "seq": 2444
+ "seq": 2445
 }
