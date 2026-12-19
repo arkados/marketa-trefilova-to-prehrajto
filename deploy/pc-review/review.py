@@ -24,7 +24,12 @@ RULES = "rules/film-review.json"
 MARKER = "Markéta, interní kontrola"
 LEASE = 1800
 BATCH = 10
-QUERY = re.compile(r"[\w .,'&!?:()-]{1,200}")
+QUERY_MAX = 200
+
+
+def valid_query(query):
+    """Same rule as the server (film_review.py): printable, bounded, no URL."""
+    return 0 < len(query) <= QUERY_MAX and query.isprintable() and "://" not in query
 
 
 def database(path):
@@ -192,7 +197,7 @@ def validate(result):
         return {"seq": result["seq"], "answer": "missing"}
     if type(answer) is int and answer > 0:
         query = str(result.get("query", "")).strip()
-        if QUERY.fullmatch(query) and "//" not in query:
+        if valid_query(query):
             return {"seq": result["seq"], "answer": str(answer), "query": query}
     return None
 

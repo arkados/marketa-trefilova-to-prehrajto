@@ -88,3 +88,18 @@ def test_keep_rejects_stale_cases_without_recording_partial_findings(db):
         )
 
     assert db.execute("SELECT finding FROM findings").fetchall() == []
+
+
+@pytest.mark.parametrize("query", [
+    "9/11 State of Emergency", "AC/DC 2010", "Face/Off 1997", "Jak se #1 vaří? [HD]",
+    "state of emergency 2010",
+])
+def test_decision_accepts_path_like_title_queries(query):
+    row = review["validate"]({"seq": 7, "answer": 12345678, "query": query})
+
+    assert row == {"seq": 7, "answer": "12345678", "query": query}
+
+
+@pytest.mark.parametrize("query", ["", "   ", "x" * 201, "http://x.cz/a", "a\nb"])
+def test_decision_rejects_unusable_queries(query):
+    assert review["validate"]({"seq": 7, "answer": 12345678, "query": query}) is None
