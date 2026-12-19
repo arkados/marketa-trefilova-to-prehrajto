@@ -42997,14 +42997,6 @@
           "source_id": "fastshare:34650999",
           "target_video_id": "32279921",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-19T21:44:12.296224+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "fastshare:34650999",
-          "target_video_id": "32279921",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-19T21:54:35.301690+00:00"
         },
         {
@@ -43013,12 +43005,20 @@
           "target_video_id": "32279921",
           "permanent": false,
           "attempted_at": "2026-12-19T22:04:11.219214+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:34650999",
+          "target_video_id": "32279921",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-19T22:36:55.799249+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34650999",
         "display_name": "Tove (2020) CZ Dabing.mp4",
-        "planned_at": "2026-12-19T22:04:07.458852+00:00",
+        "planned_at": "2026-12-19T22:35:22.316367+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "32279921",
@@ -73114,7 +73114,13 @@
       "attempts": []
     },
     "34581": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "fastshare:34719758",
+        "display_name": "Pozdě k večeři (1991) CZ.mp4",
+        "planned_at": "2026-12-19T22:35:22.535936+00:00",
+        "preserve_source_name": true
+      }
     },
     "17641": {
       "attempts": [],
@@ -222810,5 +222816,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:35:01.357754+00:00"
+  "updated_at": "2026-12-19T22:36:55.799268+00:00"
 }
