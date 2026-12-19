@@ -15,7 +15,7 @@ import requests
 from marketa_sync.media.language import LanguageDetectionError
 from marketa_sync.media.fastshare import FastShareSource, detail_url, file_id
 from marketa_sync.media.media_auth import input_options
-from marketa_sync.media.matching import (RUNTIME_TOLERANCE, MatchResult, classify_candidate, compact_title,
+from marketa_sync.media.matching import (RUNTIME_TOLERANCE, YEAR_RE, MatchResult, classify_candidate, compact_title,
                                          normalize_title, unexplained_tokens)
 from marketa_sync.runtime_reference import RuntimeReference
 from marketa_sync.film_review import near_miss_row, runtime_plausible
@@ -30,6 +30,12 @@ from .media.models import SINGLE_SOURCE_POLICY
 
 LEGACY_POLICY = "english-subtitles-first-v1"
 POLICY = "original-subtitles-first-v2"
+
+# TV releases sometimes insert a dotted genre and country list before the year.
+EDITION_LABEL = re.compile(
+    r"\s*[-–—]\s*(?:(?:drama|thriller|krimi|komedie|horor)\.){1,3}"
+    r"(?:(?:us|usa|gb|uk|fr|it|de|ca)\.){1,3}$", re.I,
+)
 
 LANGUAGE_CODES = {
     "eng": "en", "english": "en", "ces": "cs", "cze": "cs", "cz": "cs",
@@ -162,6 +168,9 @@ class EnglishProvider(SdilejProvider):
                 continue
             title_prefix = title[:release_year.start()]
             public_titles = {compact_title(title_prefix), compact_title(re.sub(r"\([^)]*\)", "", title_prefix))}
+            label = EDITION_LABEL.search(title_prefix)
+            if label and len(YEAR_RE.findall(title)) == 1:
+                public_titles.add(compact_title(title_prefix[:label.start()]))
             # FastShare can show multiple complete aliases separated by an escaped slash.
             alias_pieces = {compact_title(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
             paired_aliases = len(alias_pieces) > 1 and alias_pieces <= known_titles
@@ -182,7 +191,10 @@ class EnglishProvider(SdilejProvider):
                 edition_title = f"{alias} {title[release_year.start():]}" if paired_aliases else title
                 match = classify_candidate(documented, edition_title, duration_sec=duration_sec)
                 if match.tier is MatchTier.STRONG and match.evidence["title_contains_alias"]:
-                    return replace(match, evidence={**match.evidence, "edition_reference": edition["reference"]})
+                    evidence = {**match.evidence, "edition_reference": edition["reference"]}
+                    if label:
+                        evidence["edition_label"] = True
+                    return replace(match, evidence=evidence)
         return best
 
     def detail_page(self, candidate: Candidate, *, session=None):
@@ -486,7 +498,7 @@ def search_for_lanes(film, wanted, searcher, deadline, *, single_lane=None, cloc
         if not candidates:
             return result
         if len(candidates) == 1 and not any(
-            candidates[0].match_evidence.get(key) for key in ("manual_review", "verify_search_runtime")
+            candidates[0].match_evidence.get(key) for key in ("manual_review", "verify_search_runtime", "edition_label")
         ):
             if single_lane in wanted:
                 # The results list strips punctuation. The original filename is in the detail heading.
