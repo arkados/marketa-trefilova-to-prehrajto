@@ -68,6 +68,9 @@ def test_failed_or_untrusted_next_page_cannot_promote_a_lone_hit(tmp_path, monke
     ("The Film (2000).mkv", 3600, 3600, True, "not_found"),
     ("The Film (2000).mkv", 3599, 7200, False, "not_found"),
     ("The Film (1994).mkv", 3600, 7200, False, "not_found"),
+    # No year in the name: a bare title is still checked against the real file.
+    ("The Film.mp4", 3600, 7200, True, "verified"),
+    ("The Film Part Two.mp4", 3600, 7200, False, "not_found"),
     ("The Film S01E01 (2000).mkv", 3600, 7200, False, "not_found"),
     ("An Unrelated Film (2000).mkv", 3600, 7200, False, "not_found"),
 ])

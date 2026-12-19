@@ -34,6 +34,8 @@ class Film:
     description: str = ""
     priority_rank: int | None = None
     priority_score: float = 0.0
+    tmdb_id: int | None = None
+    imdb_id: str | None = None
 
     @classmethod
     def from_dict(cls, row: dict[str, Any]) -> Film:
@@ -48,6 +50,8 @@ class Film:
             description=row.get("description") or "",
             priority_rank=row.get("priority_rank"),
             priority_score=float(row.get("priority_score") or 0.0),
+            tmdb_id=int(row["tmdb_id"]) if str(row.get("tmdb_id") or "").isdigit() else None,
+            imdb_id=row.get("imdb_id") or None,
         )
 
     def to_dict(self) -> dict[str, Any]:
