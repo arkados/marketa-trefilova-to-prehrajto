@@ -27,6 +27,14 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(3497, "the-new-world", "Nový svět", "The New World", 2005, 151, "en"),
+     "Nový svět - The New World (2005) USA dobrod Cz dab DvdRip.mkv", 7795),
+    (Film(4193, "the-humorist", "Humorista", "The Humorist", 2018, 100, "ru"),
+     "Humorista (2019) CZ Dabing.mp4", 6121),
+    (Film(25023, "the-good-shepherd", "Kauza CIA", "The Good Shepherd", 2006, 167, "en"),
+     "Kauza CIA (2006) CZ Dabing.mp4", 7998),
+    (Film(95207282, "lilys-ritual", "El ritual de Lily", "Lily's Ritual", 2026, 105, "es"),
+     "El ritual de Lily (2025) 1080p SK titulky.mkv", 6113),
     (Film(13748, "getting-home", "Getting Home", "落叶归根", 2007, 110, "zh"),
      "Getting Home (2007) CZ Dabing.mp4", 5958),
     (Film(28604, "maries-story", "Příběh Marie", "Marie's Story", 2014, 95, "fr"),
@@ -138,6 +146,25 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG
     assert match.evidence["edition_reference"].startswith("https://")
+
+
+@pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(3497, "the-new-world", "Nový svět", "The New World", 2005, 151, "en"),
+     "Captain America - Nový svět (2025) CZ.mkv", 7795),
+    (Film(4193, "the-humorist", "Humorista", "The Humorist", 2018, 100, "ru"),
+     "Humorista (2019) část II.mp4", 6121),
+    (Film(25023, "the-good-shepherd", "Kauza CIA", "The Good Shepherd", 2006, 167, "en"),
+     "Kauza CIA (2006) CZ Dabing.mp4", 6800),
+    (Film(95207282, "lilys-ritual", "El ritual de Lily", "Lily's Ritual", 2026, 105, "es"),
+     "El ritual de Lily (2024) 1080p SK titulky.mkv", 6113),
+])
+def test_review_batch_editions_reject_other_films_parts_and_runtimes(film, title, duration):
+    provider = EnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.title},
+        editions=film_editions(Path(__file__).resolve().parents[1]),
+        runtime_reference=lambda _: None,
+    )
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize(("title", "duration"), [
