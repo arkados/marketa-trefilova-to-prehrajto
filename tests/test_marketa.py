@@ -158,6 +158,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Hledá se chůva (2009) CZ.mp4", 5431),
     (Film(14222, "youre-bacon-me-crazy", "You're Bacon Me Crazy", None, 2020, 88, None),
      "Youre Bacon Me Crazy (2020) CZ Dabing.mp4", 4692),
+    (Film(12638, "secret-ninja", "Secret Ninja, Roaring Tiger", "인자문살수", 1982, 95, "ko"),
+     "Secret Ninja, Roaring Tiger (1982) CZ Dabing.mp4", 4805),
+    (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
+     "Jizva na duši (2020) CZ Dabing.mp4", 4948),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -185,6 +189,14 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
      "Melissa a Joey 01x01 Hledá se chůva (2009).avi", 5431),
     (Film(14222, "youre-bacon-me-crazy", "You're Bacon Me Crazy", None, 2020, 88, None),
      "Youre Bacon Me Crazy (2020) CZ Dabing.mp4", 3600),
+    (Film(12638, "secret-ninja", "Secret Ninja, Roaring Tiger", "인자문살수", 1982, 95, "ko"),
+     "Secret Ninja, Roaring Tiger 2 (1982) CZ Dabing.mp4", 4805),
+    (Film(12638, "secret-ninja", "Secret Ninja, Roaring Tiger", "인자문살수", 1982, 95, "ko"),
+     "Secret Ninja, Roaring Tiger (1982) Part 1.mkv", 4805),
+    (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
+     "Jizva na duši (2010) CZ Dabing.mp4", 4948),
+    (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
+     "Jizva na duši (2020) CZ Dabing.mp4", 4200),
 ])
 def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
