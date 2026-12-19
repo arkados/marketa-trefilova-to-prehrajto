@@ -163075,14 +163075,6 @@
     "31660": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "fastshare:31586039",
-          "target_video_id": "32278357",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-19T19:03:12.159393+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "fastshare:31586039",
           "target_video_id": "32278357",
@@ -163096,12 +163088,20 @@
           "target_video_id": "32278357",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-19T20:46:15.233292+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:31586039",
+          "target_video_id": "32278357",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-19T20:54:07.689606+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:31586039",
         "display_name": "Le Rouge et le Noir 720p CZ Dabing",
-        "planned_at": "2026-12-19T20:44:18.130660+00:00"
+        "planned_at": "2026-12-19T20:52:12.882618+00:00"
       },
       "previous_target_id": "32278357",
       "prepared": {
@@ -173552,7 +173552,12 @@
       }
     },
     "14098": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "fastshare:11841670",
+        "display_name": "Gagarin's Grandson (Vnuk kosmonavta) SD CZ Dabing",
+        "planned_at": "2026-12-19T20:52:13.458211+00:00"
+      }
     },
     "16171": {
       "attempts": []
@@ -516828,5 +516833,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-19T20:51:50.556999+00:00"
+  "updated_at": "2026-12-19T20:54:07.689624+00:00"
 }
