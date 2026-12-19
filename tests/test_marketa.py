@@ -148,6 +148,16 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Činy a sláva 3: Rozdělení (2006).mp4", 5322),
     (Film(26842, "ice-dreams", "Ledové snění", "Ice Dreams", 2009, 120, "en"),
      "Ledové snění (2009).mp4", 5122),
+    (Film(15475, "marinette", "Marinette", None, 2023, 104, "fr"),
+     "Marinette 2023 HD 5.1 CZ Dabing.mkv", 5525),
+    (Film(8142, "juniors", "Junioři", "Juniors", 2023, 95, "fr"),
+     "Junioři 2022 CZ dabing 1080p.mp4", 5526),
+    (Film(32260, "klondike-fever", "Zlatá horečka na Klondiku", "Klondike Fever", 1980, 119, "en"),
+     "Zlatá horečka na Klondiku - Klondike Fever (1980) 1080p cz dabing.mkv", 6011),
+    (Film(33261, "the-nanny-express", "Hledá se chůva", "The Nanny Express", 2009, 120, "en"),
+     "Hledá se chůva (2009) CZ.mp4", 5431),
+    (Film(14222, "youre-bacon-me-crazy", "You're Bacon Me Crazy", None, 2020, 88, None),
+     "Youre Bacon Me Crazy (2020) CZ Dabing.mp4", 4692),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -160,6 +170,27 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG
     assert match.evidence["edition_reference"].startswith("https://")
+
+
+@pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(15475, "marinette", "Marinette", None, 2023, 104, "fr"),
+     "Marionette (2020) CZ Titulky.mp4", 6468),
+    (Film(8142, "juniors", "Junioři", "Juniors", 2023, 95, "fr"),
+     "Junioři 2 (2022) CZ Dabing.mp4", 5526),
+    (Film(32260, "klondike-fever", "Zlatá horečka na Klondiku", "Klondike Fever", 1980, 119, "en"),
+     "Klondike Fever (1980) Part 1.mkv", 6011),
+    (Film(33261, "the-nanny-express", "Hledá se chůva", "The Nanny Express", 2009, 120, "en"),
+     "Hledá se chůva (2018) CZ.mp4", 5431),
+    (Film(33261, "the-nanny-express", "Hledá se chůva", "The Nanny Express", 2009, 120, "en"),
+     "Melissa a Joey 01x01 Hledá se chůva (2009).avi", 5431),
+    (Film(14222, "youre-bacon-me-crazy", "You're Bacon Me Crazy", None, 2020, 88, None),
+     "Youre Bacon Me Crazy (2020) CZ Dabing.mp4", 3600),
+])
+def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
+    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               runtime_reference=lambda _: None,
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
