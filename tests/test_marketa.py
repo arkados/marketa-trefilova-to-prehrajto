@@ -180,6 +180,14 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "90 dní bez sexu (2005).mp4", 5502),
     (Film(35364, "sketch", "Sketch", "Sketch", 2025, 93, "en"),
      "Sketch (2024).mkv", 5579),
+    (Film(15895, "best-century", "Nejlepších sto let mého života", "Il più bel secolo della mia vita", 2023, 90, "it"),
+     "Nejlepších sto let mého života (2023) WEBRip CZ IT 720p.mkv", 4844),
+    (Film(23535, "a-perfect-stranger", "Danielle Steel: Srdce si nedá poroučet", "A Perfect Stranger", 1994, 105, "en"),
+     "Danielle Steel: Srdce si nedá poroučet (1994) CZ.mp4", 5255),
+    (Film(33798, "mission-of-the-shark", "Operace Žralok", "Mission of the Shark: The Saga of the U.S.S. Indianapolis", 1991, 100, "en"),
+     "Operace Žralok - Mission of the Shark: The Saga of the U.S.S. Indianapolis 1991 CZ SK WEBRip HEVC 576p.mkv", 5397),
+    (Film(77073375, "babette-goes-to-war", "Babeta jde do války", "Babette s'en va-t-en guerre", 1959, 106, "fr"),
+     "Babeta jde do války_ Babette s'en va-t-en guerre (1959) CZT válečný_x1.avi", 5934),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -225,6 +233,52 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     queries.clear()
     assert provider.search_candidates(replace(film, year=2007), float("inf")) == []
     assert all("Vášeň" not in query for query in queries)
+
+
+def test_discovery_uses_the_czech_release_title_of_premiere_affaire(monkeypatch):
+    film = Film(15846, "premiere-affaire", "Première affaire", "Première affaire", 2023, 98, "fr")
+    provider = EnglishProvider(None, None, english_titles={15846: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+
+    def search(query):
+        if query != "První případ 2023":
+            return []
+        return [replace(candidate("1"), title="První.případ.WEB-DL.CZ.FR.2023.1080p.mkv", duration_sec=5870),
+                replace(candidate("2"), title="Maigretův první případ (1991) CZ Dabing.mp4", duration_sec=5870),
+                replace(candidate("3"), title="První případ S05E16 (2023).mkv", duration_sec=5870),
+                replace(candidate("4"), title="První případ 2.WEB-DL.CZ.FR.2023.mkv", duration_sec=5870),
+                replace(candidate("5"), title="První případ.WEB-DL.CZ.FR.2023.Part.1.mkv", duration_sec=5870),
+                replace(candidate("6"), title="První případ.FR (2023).mkv", duration_sec=5870),
+                replace(candidate("7"), title="První případ WEB-DL.CZ.FR (2023).mkv", duration_sec=5870)]
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["1", "7"]
+
+
+@pytest.mark.parametrize(("title", "expected"), [
+    ("1941 Krylya Nad Berlinom (2022).mkv", MatchTier.STRONG),
+    ("(1941) Krylya Nad Berlinom (2022).mkv", MatchTier.STRONG),
+    ("1942 Krylya Nad Berlinom (2022).mkv", MatchTier.REJECT),
+    ("(1942) Krylya Nad Berlinom (2022).mkv", MatchTier.REJECT),
+    ("1941 Krylya Nad Berlinom (2022) Part 1.mkv", MatchTier.REJECT),
+    ("1941 Krylya Nad Berlinom (2023).mkv", MatchTier.REJECT),
+])
+def test_documented_edition_distinguishes_the_year_in_the_title(title, expected):
+    film = Film(31228, "wings-over-berlin", "Krylya nad Berlinom", "Wings Above Berlin", 2022, 120, "ru")
+    provider = EnglishProvider(None, None, english_titles={31228: film.original_title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+    assert provider._match(film, title, 6006).tier is expected
+
+
+def test_documented_thai_title_preserves_the_year_at_the_end():
+    film = Film(34597, "necromancer-2020", "Nekromant 2020", "จอมขมังเวทย์ 2020", 2019, 119, "th")
+    provider = EnglishProvider(None, None, english_titles={34597: "Cho Mok Mang Wet 2020"},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+    assert provider._match(film, "Necromancer 2020 (2019).mkv", 6833).tier is MatchTier.STRONG
+    assert provider._match(film, "Necromancer 2021 (2019).mkv", 6833).tier is MatchTier.REJECT
 
 
 def test_discovery_searches_the_documented_festival_year(monkeypatch):
@@ -285,6 +339,8 @@ def test_discovery_searches_the_documented_festival_year(monkeypatch):
      "Vánoční polibek (2019) CZ Dabing.mp4", 4763),
     (Film(5466, "mistletoe-magic", "Nejkrásnější vánoční polibek", "Mistletoe Magic", 2020, 85, "en"),
      "Nejkrásnější vánoční polibek (2019) CZ Dabing.mp4", 3600),
+    (Film(77073375, "babette-goes-to-war", "Babeta jde do války", "Babette s'en va-t-en guerre", 1959, 106, "fr"),
+     "Babeta jde do války_ Babette s'en va-t-en guerre (1959) Part 1.avi", 5934),
 ])
 def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},

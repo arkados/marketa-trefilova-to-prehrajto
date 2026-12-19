@@ -36,6 +36,11 @@ EDITION_LABEL = re.compile(
     r"\s*[-–—]\s*(?:(?:drama|thriller|krimi|komedie|horor)\.){1,3}"
     r"(?:(?:us|usa|gb|uk|fr|it|de|ca)\.){1,3}$", re.I,
 )
+EDITION_TRACK_SUFFIX = re.compile(
+    r"[ ._-]+(?:web[ ._-]?dl|webrip|bluray|bdrip|dvdrip|hdtv)"
+    r"(?:[ ._-]+(?:cs|cz|sk|en|eng|fr|fra|fre|de|ger|it|ita|ru|rus|pl|pol)){1,3}[ ._-]*$", re.I,
+)
+EDITION_PART = re.compile(r"^(?:part|cast|dil)\s*(?:\d+|i{1,3}|iv|v)\b")
 
 LANGUAGE_CODES = {
     "eng": "en", "english": "en", "ces": "cs", "cze": "cs", "cz": "cs",
@@ -45,6 +50,23 @@ LANGUAGE_CODES = {
     "nld": "nl", "dut": "nl", "pol": "pl", "swe": "sv", "dan": "da",
     "nor": "no", "fin": "fi", "tur": "tr", "slk": "sk", "slo": "sk",
 }
+
+
+def edition_title_key(title: str) -> tuple[str, tuple[str, ...]]:
+    # The release year is outside this prefix. Any years here belong to the title.
+    return compact_title(title), tuple(YEAR_RE.findall(title))
+
+
+def conflicting_edition_title_year(title: str, aliases, edition: dict) -> bool:
+    release_year = re.search(rf"(?<!\d){edition['release_year']}(?!\d)", title)
+    if not release_year:
+        return False
+    name, title_years = edition_title_key(title[:release_year.start()])
+    if not title_years:
+        return False
+    keys = map(edition_title_key, (*aliases, *edition.get("search_titles", ())))
+    expected = {years for alias, years in keys if alias == name and years}
+    return bool(expected and title_years not in expected)
 
 
 def audio_language(value: str | None) -> str:
@@ -140,9 +162,18 @@ class EnglishProvider(SdilejProvider):
                                       known_aliases=tuple(aliases)) for alias in aliases]
         tiers = {MatchTier.REJECT: 0, MatchTier.AMBIGUOUS: 1, MatchTier.SOLID: 2, MatchTier.STRONG: 3}
         best = max(matches, key=lambda match: (tiers[match.tier], match.score))
+        editions = self._documented_editions(film)
+        if editions:
+            years = {edition["release_year"] for edition in editions}
+            if any(int(year[0]) in years and EDITION_PART.match(normalize_title(title[year.end():]))
+                   for year in YEAR_RE.finditer(title)):
+                return replace(best, tier=MatchTier.REJECT, reason="partial_release")
         # A 5-10 % shorter file passes as SOLID, but a documented edition still wins.
         if not duration_sec or (best.tier in {MatchTier.STRONG, MatchTier.SOLID}
                                 and not best.evidence.get("short_cut")):
+            if best.tier in {MatchTier.STRONG, MatchTier.SOLID} and any(
+                    conflicting_edition_title_year(title, aliases, edition) for edition in editions):
+                return replace(best, tier=MatchTier.REJECT, reason="wrong_title_year")
             return best
         # A wrong catalogue length must not hide the right film: compare with an
         # independent length (TMDB / Wikidata) when the catalogue one fails.
@@ -158,7 +189,7 @@ class EnglishProvider(SdilejProvider):
                     return replace(checked, evidence={**checked.evidence, "runtime_reference_min": reference,
                                                       "catalogue_runtime_min": film.runtime_min})
         needs_edition = best.reason in {"wrong_runtime", "wrong_year"} or best.evidence.get("short_cut")
-        for edition in self._documented_editions(film):
+        for edition in editions:
             release_aliases = edition.get("search_titles", ())
             match_aliases = (*aliases, *release_aliases) if needs_edition else release_aliases
             minutes = edition["runtime_min"]
@@ -168,29 +199,28 @@ class EnglishProvider(SdilejProvider):
             release_year = re.search(rf"(?<!\d){year}(?!\d)", title)
             if not release_year:
                 continue
-            # A numbered part after the year identifies a split file.
-            release_suffix = normalize_title(title[release_year.end():])
-            if re.match(r"^(?:part|cast|dil)\s*(?:\d+|i{1,3}|iv|v)\b", release_suffix):
-                continue
             title_prefix = title[:release_year.start()]
-            public_titles = {compact_title(title_prefix), compact_title(re.sub(r"\([^)]*\)", "", title_prefix))}
+            unbracketed = re.sub(r"\([^)]*\)", lambda group: group[0] if YEAR_RE.search(group[0]) else "",
+                                 title_prefix)
+            without_tracks = EDITION_TRACK_SUFFIX.sub("", unbracketed.rstrip(" (["))
+            public_titles = {edition_title_key(prefix) for prefix in (title_prefix, unbracketed, without_tracks)}
             label = EDITION_LABEL.search(title_prefix)
             if label and len(YEAR_RE.findall(title)) == 1:
-                public_titles.add(compact_title(title_prefix[:label.start()]))
+                public_titles.add(edition_title_key(title_prefix[:label.start()]))
             # FastShare can show multiple complete aliases separated by an escaped slash.
-            known_titles = {compact_title(alias) for alias in (*aliases, *release_aliases)}
-            alias_pieces = {compact_title(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
+            known_titles = {edition_title_key(alias) for alias in (*aliases, *release_aliases)}
+            alias_pieces = {edition_title_key(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
             paired_aliases = len(alias_pieces) > 1 and alias_pieces <= known_titles
             if not paired_aliases:
                 # Check one separator at a time, retaining hyphens inside either alias.
                 for separator in re.finditer(r"[-_–—]", title_prefix):
-                    pair = {compact_title(title_prefix[:separator.start()]),
-                            compact_title(title_prefix[separator.end():])}
+                    pair = {edition_title_key(title_prefix[:separator.start()]),
+                            edition_title_key(title_prefix[separator.end():])}
                     if len(pair) == 2 and pair <= known_titles:
                         alias_pieces, paired_aliases = pair, True
                         break
             for alias in match_aliases:
-                alias_key = compact_title(alias)
+                alias_key = edition_title_key(alias)
                 if alias_key not in public_titles and not (paired_aliases and alias_key in alias_pieces):
                     continue
                 documented = replace(film, title=alias, original_title=None,
