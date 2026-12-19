@@ -14943,13 +14943,15 @@
    "reason": "not_found",
    "runtime_min": 96,
    "seq": 597,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T16:04:24.759012+00:00",
    "title": "Hrdina jedné noci",
+   "tried": true,
    "year": 1935
   },
   "13691": {
@@ -73563,13 +73565,15 @@
    "reason": "not_found",
    "runtime_min": 120,
    "seq": 604,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T16:04:37.204876+00:00",
    "title": "Požehnaná jistota",
+   "tried": true,
    "year": 1997
   },
   "30423447": {
@@ -78211,6 +78215,7 @@
    "year": null
   },
   "31660": {
+   "closed_at": "2026-12-19T16:04:24.758595+00:00",
    "english_title": "Le Rouge et le Noir",
    "film_id": 31660,
    "near_misses": [
@@ -78327,7 +78332,7 @@
    "reason": "not_found",
    "runtime_min": 193,
    "seq": 590,
-   "state": "suggested",
+   "state": "selected",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
@@ -86231,11 +86236,11 @@
    "film_id": 32905,
    "near_misses": [
     {
-     "minutes": 18,
-     "name": "Angels.of.Death.01.Blood.and.Duty.WEBRip.1080p.x264.AAC.mkv",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.805,
-     "source_id": "fastshare:19229339"
+     "candidate_year": 2024,
+     "minutes": 86,
+     "name": "Azrael.Angel.of.Death.2024.1080p.AMZN.WEB-DL.DDP5.1.H.264-FLUX.mp4",
+     "reason": "wrong_year",
+     "source_id": "fastshare:29813471"
     },
     {
      "minutes": 19,
@@ -86243,6 +86248,13 @@
      "reason": "wrong_runtime",
      "runtime_delta": 0.802,
      "source_id": "fastshare:19229466"
+    },
+    {
+     "minutes": 18,
+     "name": "Angels.of.Death.01.Blood.and.Duty.WEBRip.1080p.x264.AAC.mkv",
+     "reason": "wrong_runtime",
+     "runtime_delta": 0.805,
+     "source_id": "fastshare:19229339"
     },
     {
      "minutes": 17,
@@ -86280,6 +86292,13 @@
      "source_id": "fastshare:19229375"
     },
     {
+     "candidate_year": 1987,
+     "minutes": 92,
+     "name": "Commando Mengele (1987)-Angels of death-sk tit.mkv",
+     "reason": "wrong_year",
+     "source_id": "fastshare:34860085"
+    },
+    {
      "minutes": 17,
      "name": "Angels.of.Death.06.Against.the.Horde.WEBRip.1080p.x264.AAC.mkv",
      "reason": "wrong_runtime",
@@ -86301,13 +86320,6 @@
      "source_id": "fastshare:19229356"
     },
     {
-     "candidate_year": 1987,
-     "minutes": 92,
-     "name": "Commando Mengele (1987)-Angels of death-sk tit.mkv",
-     "reason": "wrong_year",
-     "source_id": "fastshare:34860085"
-    },
-    {
      "candidate_year": 2024,
      "minutes": 86,
      "name": "Azrael Angel of Death (2024) CZ Titulky 1080p.mkv",
@@ -86327,31 +86339,31 @@
      "name": "Angel.Of.Death.1987.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
      "reason": "wrong_year",
      "source_id": "fastshare:35399951"
-    },
-    {
-     "candidate_year": 1987,
-     "minutes": 92,
-     "name": "Angel.Of.Death.1987.720p.WEBRip.x264.AAC-[YTS.MX].mkv",
-     "reason": "wrong_year",
-     "source_id": "fastshare:34859970"
     }
    ],
-   "opened_at": "2026-12-17T20:49:21.075190+00:00",
+   "opened_at": "2026-12-19T16:04:24.758811+00:00",
    "original_language": "ru",
    "original_title": "Ангелы смерти",
    "priority_rank": 9405,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34810192",
+    "query": "Andele smrti 1993",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 94,
-   "seq": 594,
-   "state": "suggested",
+   "seq": 2437,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-19T16:03:36.003386+00:00",
    "title": "Ангелы смерти",
-   "tried": true,
    "year": 1993
   },
   "32911": {
@@ -132508,5 +132520,5 @@
   "9228": 1,
   "9848": 2
  },
- "seq": 2436
+ "seq": 2437
 }
