@@ -163080,14 +163080,6 @@
           "source_id": "fastshare:31586039",
           "target_video_id": "32278357",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-19T20:46:15.233292+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "fastshare:31586039",
-          "target_video_id": "32278357",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-19T20:54:07.689606+00:00"
         },
         {
@@ -163097,12 +163089,19 @@
           "target_video_id": "32278357",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-19T21:01:09.757897+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:31586039",
+          "target_video_id": "32278357",
+          "permanent": false,
+          "attempted_at": "2026-12-19T21:08:57.781763+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:31586039",
         "display_name": "Le Rouge et le Noir 720p CZ Dabing",
-        "planned_at": "2026-12-19T20:59:21.532662+00:00"
+        "planned_at": "2026-12-19T21:08:52.072197+00:00"
       },
       "previous_target_id": "32278357",
       "prepared": {
@@ -174351,7 +174350,12 @@
       "attempts": []
     },
     "26699": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "fastshare:29910797",
+        "display_name": "Reykjavík-Rotterdam (Reykjavik-Rotterdam) SD CZ Dabing",
+        "planned_at": "2026-12-19T21:08:52.620121+00:00"
+      }
     },
     "30864": {
       "attempts": [
@@ -516921,5 +516925,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:08:41.034392+00:00"
+  "updated_at": "2026-12-19T21:08:57.781781+00:00"
 }
