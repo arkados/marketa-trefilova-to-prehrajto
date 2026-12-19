@@ -115,6 +115,32 @@ def test_fastshare_one_hour_search_runtime_requires_original_file_check(
         assert selected == {}
 
 
+@pytest.mark.parametrize("size,expected", [(800_000_000, "verified"), (250_000_000, "not_found")])
+def test_lone_edition_with_genre_and_country_still_checks_media(tmp_path, monkeypatch, size, expected):
+    film, _ = setup(tmp_path)
+    title = "The Film - komedie.Fr.It.US.2000.TVRip.CZ.mkv"
+    source = replace(candidate("fastshare:123"), title=title, duration_sec=4920)
+    provider = FastShareEnglishProvider(
+        None, SimpleNamespace(detect_consensus=lambda *args, **kwargs: ("cs", 0.99)),
+        english_titles={1: film.title}, czech_audio=True, runtime_reference=lambda _: None,
+        editions={"1": [{"catalog_year": 2000, "release_year": 2000, "runtime_min": 82,
+                         "reference": "https://example.test/edition"}]},
+        probe=lambda _: {
+            "streams": [{"codec_type": "audio", "tags": {"language": "ces"}},
+                        {"codec_type": "video", "width": 960, "height": 540, "codec_name": "hevc"}],
+            "format": {"duration": 4920, "size": size},
+        },
+    )
+    monkeypatch.setattr(provider, "search_by_quality", lambda _: [source])
+    monkeypatch.setattr(provider, "detail_page", lambda c: ("", replace(c, download_url="https://example.test/video")))
+    monkeypatch.setattr(provider, "refresh_approved", lambda _: pytest.fail("Must check media"))
+    selected, statuses = discover_for_lanes(
+        film, ["cz"], {"cz": provider}, time.monotonic() + 60, single_lane="cz",
+    )
+    assert statuses["cz"] == expected
+    assert bool(selected) == (expected == "verified")
+
+
 def test_single_source_repair_keeps_one_original_filename_on_transfer_and_restart(tmp_path, monkeypatch):
     film, pipelines = failed(tmp_path)
     source = candidate("456")

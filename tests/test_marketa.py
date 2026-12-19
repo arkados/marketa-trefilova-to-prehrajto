@@ -162,6 +162,8 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Secret Ninja, Roaring Tiger (1982) CZ Dabing.mp4", 4805),
     (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
      "Jizva na duši (2020) CZ Dabing.mp4", 4948),
+    (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
+     "Jizva na duši-drama.thriller.US.2020.TVRip.CZ.mkv", 4879),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -203,6 +205,24 @@ def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title
                                runtime_reference=lambda _: None,
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize("title", [
+    "Jizva na duši 2-drama.thriller.US.2020.TVRip.CZ.mkv",
+    "Jizva na duši-S01E01-drama.thriller.US.2020.TVRip.CZ.mkv",
+    "Jizva na duši-drama.thriller.US.2020.Part.1.TVRip.CZ.mkv",
+    "Jizva na duši-drama.thriller.US.2018.TVRip.CZ.mkv",
+    "Jizva na duši - Another Story.drama.US.2020.TVRip.CZ.mkv",
+    "Jizva na duši-drama.II.2020.TVRip.CZ.mkv",
+    "Jizva na duši (2010)-drama.US.2020.TVRip.CZ.mkv",
+    "Jizva na duši-drama.US.2020.2010.TVRip.CZ.mkv",
+])
+def test_edition_release_labels_do_not_hide_another_title_part_or_year(title):
+    film = Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None)
+    provider = EnglishProvider(None, None, english_titles={14347: "His Fatal Fixation"},
+                               runtime_reference=lambda _: None,
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, 4879).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
