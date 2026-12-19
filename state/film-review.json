@@ -13131,20 +13131,7 @@
    "film_id": 13275,
    "near_misses": [
     {
-     "minutes": 98,
-     "name": "Strýček Nino - Uncle Nino (2003) 1080p HDTV CZ dabing.mkv",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.058,
-     "source_id": "fastshare:17224733"
-    },
-    {
-     "minutes": 98,
-     "name": "Strýček Nino (2003) CZ.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.058,
-     "source_id": "fastshare:34680884"
-    },
-    {
+     "candidate_year": 2003,
      "minutes": 98,
      "name": "Strycek Nino CZdabing 2003 Komedia 1080p.mkv",
      "reason": "wrong_runtime",
@@ -13159,13 +13146,22 @@
      "source_id": "fastshare:33444358"
     }
    ],
-   "opened_at": "2026-12-17T22:25:36.706910+00:00",
+   "opened_at": "2026-12-19T18:10:46.109858+00:00",
    "original_language": "en",
    "original_title": "Uncle Nino",
    "priority_rank": 11267,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "17224733",
+    "query": "Strycek Nino 2003",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 104,
-   "seq": 768,
+   "seq": 2463,
    "state": "review",
    "statuses": {
     "cz": "not_found",
@@ -19148,13 +19144,15 @@
    "reason": "not_found",
    "runtime_min": 90,
    "seq": 770,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T18:10:11.194890+00:00",
    "title": "Milosrdná noc",
+   "tried": true,
    "year": 2020
   },
   "14583": {
@@ -64538,13 +64536,15 @@
    "reason": "not_found",
    "runtime_min": 98,
    "seq": 765,
-   "state": "review",
+   "state": "suggested",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
+   "suggested_at": "2026-12-19T18:10:46.110471+00:00",
    "title": "Ztráta panenství Evy van End",
+   "tried": true,
    "year": 2012
   },
   "28243": {
@@ -82910,6 +82910,7 @@
    "year": 1978
   },
   "32242": {
+   "closed_at": "2026-12-19T18:08:55.800078+00:00",
    "english_title": "Famine-33 (movie) (Golod-33)",
    "film_id": 32242,
    "near_misses": [
@@ -83026,7 +83027,7 @@
    "reason": "not_found",
    "runtime_min": 115,
    "seq": 250,
-   "state": "review",
+   "state": "found",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
@@ -132912,12 +132913,12 @@
   "20327": 13,
   "20388": 12,
   "20684": 15,
-  "20688": 13,
+  "20688": 14,
   "20921": 15,
   "21051": 15,
   "21438": 9,
   "21482": 13,
-  "2161": 13,
+  "2161": 14,
   "21633": 1,
   "21650": 11,
   "21737288": 2,
@@ -132977,5 +132978,5 @@
   "9228": 2,
   "9848": 2
  },
- "seq": 2462
+ "seq": 2463
 }
