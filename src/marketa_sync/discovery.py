@@ -167,7 +167,8 @@ class EnglishProvider(SdilejProvider):
             years = {edition["release_year"] for edition in editions}
             if any(int(year[0]) in years and EDITION_PART.match(normalize_title(title[year.end():]))
                    for year in YEAR_RE.finditer(title)):
-                return replace(best, tier=MatchTier.REJECT, reason="partial_release")
+                reason = best.reason if best.tier is MatchTier.REJECT else "partial_release"
+                return replace(best, tier=MatchTier.REJECT, reason=reason)
         # A 5-10 % shorter file passes as SOLID, but a documented edition still wins.
         if not duration_sec or (best.tier in {MatchTier.STRONG, MatchTier.SOLID}
                                 and not best.evidence.get("short_cut")):
