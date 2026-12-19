@@ -86471,13 +86471,6 @@
    "film_id": 32974,
    "near_misses": [
     {
-     "minutes": 122,
-     "name": "Don Giovanni (2009) CZ Titulky.mp4",
-     "reason": "wrong_runtime",
-     "runtime_delta": 0.321,
-     "source_id": "fastshare:34751106"
-    },
-    {
      "minutes": 54,
      "name": "3 Don Giovanni.mp4",
      "reason": "wrong_runtime",
@@ -86485,6 +86478,7 @@
      "source_id": "fastshare:34236765"
     },
     {
+     "candidate_year": null,
      "minutes": 169,
      "name": "W  A  Mozart  Don Giovanni  Velké operní hlasy.mkv",
      "reason": "wrong_runtime",
@@ -86506,22 +86500,29 @@
      "source_id": "fastshare:30010020"
     }
    ],
-   "opened_at": "2026-12-17T19:27:30.811032+00:00",
+   "opened_at": "2026-12-19T12:09:10.066686+00:00",
    "original_language": "it",
    "original_title": "Io, Don Giovanni",
    "priority_rank": 7620,
-   "reason": "not_found",
+   "reason": "suggestion_rejected",
+   "rejected_suggestion": {
+    "answer": "34751106",
+    "query": "don giovanni 2009",
+    "statuses": {
+     "cz": "not_found",
+     "en": "not_found",
+     "en_plain": "not_found"
+    }
+   },
    "runtime_min": 179,
-   "seq": 460,
-   "state": "suggested",
+   "seq": 2397,
+   "state": "review",
    "statuses": {
     "cz": "not_found",
     "en": "not_found",
     "en_plain": "not_found"
    },
-   "suggested_at": "2026-12-19T12:08:32.241599+00:00",
    "title": "Don Giovanni",
-   "tried": true,
    "year": 2009
   },
   "32977": {
@@ -130556,6 +130557,25 @@
    "title": "Timber - Lovec pokladů",
    "year": 2016
   },
+  "97281775": {
+   "english_title": "Iron Doors",
+   "film_id": 97281775,
+   "opened_at": "2026-12-19T12:09:10.066597+00:00",
+   "original_language": null,
+   "original_title": null,
+   "priority_rank": 25649,
+   "reason": "not_found",
+   "runtime_min": 80,
+   "seq": 2396,
+   "state": "review",
+   "statuses": {
+    "cz": "not_found",
+    "en": "not_found",
+    "en_plain": "not_found"
+   },
+   "title": "Iron Doors",
+   "year": 2010
+  },
   "97396793": {
    "english_title": "Pins and Needles",
    "film_id": 97396793,
@@ -131688,5 +131708,5 @@
   "9228": 1,
   "9848": 2
  },
- "seq": 2395
+ "seq": 2397
 }
