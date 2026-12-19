@@ -139,9 +139,19 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Popiełuszko. Wolność jest w nas (2009) CZ Dabing.mp4", 8922),
     (Film(17668, "los-minutos-negros", "Temné chvíle", "Los minutos negros", 2021, 96, "es"),
      "Temné chvíle 2021 CZ dab 1080p.mkv", 5130),
+    (Film(13998, "cest-magnifique", "Je to nádhera", "C'est magnifique !", 2022, 107, "fr"),
+     "Je to nádhera (2022) CZ Dabing.mp4", 5631),
+    (Film(13998, "cest-magnifique", "Je to nádhera", "C'est magnifique !", 2022, 107, "fr"),
+     "Je to nádhera! 2021 CZ dabing 1080p FHD.mkv", 5630),
+    (Film(13636, "a-house-divided", "Činy a sláva 3: Rozdělení",
+          "The Work and the Glory III: A House Divided", 2006, 100, None),
+     "Činy a sláva 3: Rozdělení (2006).mp4", 5322),
+    (Film(26842, "ice-dreams", "Ledové snění", "Ice Dreams", 2009, 120, "en"),
+     "Ledové snění (2009).mp4", 5122),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
-    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
+    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               runtime_reference=lambda _: None)
     undocumented = provider._match(film, title, duration)
     # Without a documented edition only a 5-10 % shorter file passes, as SOLID.
     assert undocumented.tier is MatchTier.REJECT or (
@@ -167,6 +177,17 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
      "Temné dítě_The Hollow Child_2017_titulky.CZ_720p.HD.mkv", 5280),
     (Film(17668, "los-minutos-negros", "Temné chvíle", "Los minutos negros", 2021, 96, "es"),
      "Temné chvíle 2021 CZ dab 1080p.mkv", 4500),
+    (Film(13998, "cest-magnifique", "Je to nádhera", "C'est magnifique !", 2022, 107, "fr"),
+     "Je to nádhera (2022) část II.mp4", 5631),
+    (Film(13998, "cest-magnifique", "Je to nádhera", "C'est magnifique !", 2022, 107, "fr"),
+     "Je to nádhera! 2020 CZ dabing 1080p FHD.mkv", 5630),
+    (Film(13636, "a-house-divided", "Činy a sláva 3: Rozdělení",
+          "The Work and the Glory III: A House Divided", 2006, 100, None),
+     "Činy a sláva 2: Rozdělení (2006).mp4", 5322),
+    (Film(26842, "ice-dreams", "Ledové snění", "Ice Dreams", 2009, 120, "en"),
+     "Ledové snění (2019).mp4", 5122),
+    (Film(26842, "ice-dreams", "Ledové snění", "Ice Dreams", 2009, 120, "en"),
+     "Ice Cream Man (2026) CZ titulky.mkv", 5220),
 ])
 def test_review_batch_editions_reject_other_films_parts_and_runtimes(film, title, duration):
     provider = EnglishProvider(
