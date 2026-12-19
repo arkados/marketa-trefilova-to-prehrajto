@@ -164,6 +164,14 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Jizva na duši (2020) CZ Dabing.mp4", 4948),
     (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
      "Jizva na duši-drama.thriller.US.2020.TVRip.CZ.mkv", 4879),
+    (Film(12548, "war-of-the-ewings", "Dallas: Válka Ewingů", "Dallas: War of The Ewings", 1998, 120, "en"),
+     "Dallas: Válka Ewingů (1998) CZ Dabing.mp4", 5162),
+    (Film(30274, "salt-in-the-wound", "Otevřená rána", "Salt in the Wound", 1969, 98, "it"),
+     "Otevřená rána (1969) válečný czdab.avi", 5267),
+    (Film(37270, "too-late-the-hero", "Příliš pozdní hrdina", "Too Late the Hero", 1970, 145, "en"),
+     "Příliš pozdní hrdina - (Hrají Michael Caine)(1970) CZ dab Leg.mkv", 7692),
+    (Film(37270, "too-late-the-hero", "Příliš pozdní hrdina", "Too Late the Hero", 1970, 145, "en"),
+     "Příliš pozdní hrdina (1970).mp4", 7692),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -199,6 +207,18 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
      "Jizva na duši (2010) CZ Dabing.mp4", 4948),
     (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
      "Jizva na duši (2020) CZ Dabing.mp4", 4200),
+    (Film(12548, "war-of-the-ewings", "Dallas: Válka Ewingů", "Dallas: War of The Ewings", 1998, 120, "en"),
+     "Dallas: Válka Ewingů S01E01 (1998) CZ.mp4", 5162),
+    (Film(12548, "war-of-the-ewings", "Dallas: Válka Ewingů", "Dallas: War of The Ewings", 1998, 120, "en"),
+     "Dallas: Válka Ewingů (1998) Part 1.mp4", 5162),
+    (Film(30274, "salt-in-the-wound", "Otevřená rána", "Salt in the Wound", 1969, 98, "it"),
+     "Otevřená rána (2019) CZ.mp4", 5267),
+    (Film(30274, "salt-in-the-wound", "Otevřená rána", "Salt in the Wound", 1969, 98, "it"),
+     "Otevřená rána.MPG", 5267),
+    (Film(37270, "too-late-the-hero", "Příliš pozdní hrdina", "Too Late the Hero", 1970, 145, "en"),
+     "Příliš pozdní hrdina 2 (1970) CZ.mkv", 7692),
+    (Film(37270, "too-late-the-hero", "Příliš pozdní hrdina", "Too Late the Hero", 1970, 145, "en"),
+     "Příliš pozdní hrdina (1970) CZ.mkv", 6800),
 ])
 def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
