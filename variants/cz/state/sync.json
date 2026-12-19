@@ -163075,13 +163075,6 @@
     "31660": {
       "attempts": [
         {
-          "status": "target_processing",
-          "source_id": "fastshare:31586039",
-          "target_video_id": "32278357",
-          "permanent": false,
-          "attempted_at": "2026-12-19T19:09:23.693253+00:00"
-        },
-        {
           "status": "target_lookup_failed",
           "permanent": false,
           "source_id": "fastshare:31586039",
@@ -163096,12 +163089,20 @@
           "target_video_id": "32278357",
           "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-19T20:54:07.689606+00:00"
+        },
+        {
+          "status": "target_lookup_failed",
+          "permanent": false,
+          "source_id": "fastshare:31586039",
+          "target_video_id": "32278357",
+          "reason": "Target reconciliation unavailable; retry deferred",
+          "attempted_at": "2026-12-19T21:01:09.757897+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:31586039",
         "display_name": "Le Rouge et le Noir 720p CZ Dabing",
-        "planned_at": "2026-12-19T20:52:12.882618+00:00"
+        "planned_at": "2026-12-19T20:59:21.532662+00:00"
       },
       "previous_target_id": "32278357",
       "prepared": {
@@ -174039,7 +174040,12 @@
       "attempts": []
     },
     "3761": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "fastshare:14943738",
+        "display_name": "Our Mothers (Nuestras madres) 1080p CZ Dabing",
+        "planned_at": "2026-12-19T20:59:22.412246+00:00"
+      }
     },
     "12515": {
       "attempts": []
@@ -516874,5 +516880,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-19T20:58:57.200893+00:00"
+  "updated_at": "2026-12-19T21:01:09.757923+00:00"
 }
