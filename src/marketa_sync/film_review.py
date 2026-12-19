@@ -156,6 +156,20 @@ class FilmReview:
                 self.dirty = True
             return True
 
+    def verification_queued(self, film_id) -> bool:
+        """A file passed matching and waits for verification: no reviewer needed.
+
+        A case opened before a matching rule changed would otherwise stay in the
+        review queue, with its old near misses, next to a file the automat has
+        already accepted. A failed verification opens a fresh case.
+        """
+        with self.lock:
+            case = self.cases.get(str(film_id))
+            if case and case["state"] == "review":
+                self._close(case, "found", via="verification_queued")
+                return True
+        return False
+
     def _close(self, case, state, **extra):
         case.update(state=state, closed_at=self.clock().isoformat(), **extra)
         self.dirty = True

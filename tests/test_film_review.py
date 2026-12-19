@@ -245,3 +245,14 @@ def test_running_preparation_refreshes_release_data_for_search_and_verification(
                   providers, clock=lambda: next(times, 121))
     assert searched == [MatchTier.STRONG]
     assert verified == [MatchTier.STRONG, MatchTier.STRONG]
+
+
+def test_a_file_queued_for_verification_closes_a_stale_review_case(tmp_path):
+    review = FilmReview(tmp_path)
+    review.observe(FILM, "x", NOT_FOUND, covered=False)
+    assert review.verification_queued(1) is True
+    assert review.cases["1"]["state"] == "found"
+    assert review.verification_queued(1) is False and review.verification_queued(99) is False
+    # When the verification then fails, the reviewer gets a fresh case.
+    assert review.observe(FILM, "x", NOT_FOUND, covered=False) == "review"
+    assert review.cases["1"]["seq"] == 2

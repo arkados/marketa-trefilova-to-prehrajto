@@ -240,6 +240,8 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                 if not pending_since(film):
                     now = datetime.now(timezone.utc).isoformat()
                     progress[key] = {"checked_at": now, "verification_pending_at": now}
+                    with checkpoint_lock:
+                        review.verification_queued(film.cr_film_id)
                     publish_progress()
                     print(f"verification_queued film={key}", flush=True)
             if clock() >= deadline:

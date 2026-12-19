@@ -69,6 +69,10 @@ def unexplained_tokens(candidate_title: str, aliases: list[str]) -> list[str]:
     # Only the name before the release year matters; what follows is release noise.
     year_at = next((m.start() for m in YEAR_RE.finditer(candidate_title)), None)
     text = candidate_title[:year_at] if year_at else candidate_title
+    # "Title (CSR, 1955)": the year closes a bracket the cut left open.
+    opener = max(text.rfind("("), text.rfind("["))
+    if opener >= 0 and not re.search(r"[)\]]", text[opener:]):
+        text = text[:opener]
     text = re.sub(r"[(\[][^)\]]*[)\]]", " ", text)
     normalized = f" {normalize_title(text)} "
     for alias in sorted((normalize_title(a) for a in aliases), key=len, reverse=True):
