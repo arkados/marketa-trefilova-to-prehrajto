@@ -172,6 +172,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Příliš pozdní hrdina - (Hrají Michael Caine)(1970) CZ dab Leg.mkv", 7692),
     (Film(37270, "too-late-the-hero", "Příliš pozdní hrdina", "Too Late the Hero", 1970, 145, "en"),
      "Příliš pozdní hrdina (1970).mp4", 7692),
+    (Film(15621, "summer-frost", "Letní mráz", "Un Hiver en été", 2022, 112, "fr"),
+     "Letní mráz (2023) CZ titulky.mp4", 6434),
+    (Film(5466, "mistletoe-magic", "Nejkrásnější vánoční polibek", "Mistletoe Magic", 2020, 85, "en"),
+     "Nejkrásnější vánoční polibek (2019) CZ Dabing.mp4", 4763),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -219,6 +223,14 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
      "Příliš pozdní hrdina 2 (1970) CZ.mkv", 7692),
     (Film(37270, "too-late-the-hero", "Příliš pozdní hrdina", "Too Late the Hero", 1970, 145, "en"),
      "Příliš pozdní hrdina (1970) CZ.mkv", 6800),
+    (Film(15621, "summer-frost", "Letní mráz", "Un Hiver en été", 2022, 112, "fr"),
+     "Letní mráz (2023) Part 1.mp4", 6434),
+    (Film(15621, "summer-frost", "Letní mráz", "Un Hiver en été", 2022, 112, "fr"),
+     "Letní mráz (2021) CZ titulky.mp4", 6434),
+    (Film(5466, "mistletoe-magic", "Nejkrásnější vánoční polibek", "Mistletoe Magic", 2020, 85, "en"),
+     "Vánoční polibek (2019) CZ Dabing.mp4", 4763),
+    (Film(5466, "mistletoe-magic", "Nejkrásnější vánoční polibek", "Mistletoe Magic", 2020, 85, "en"),
+     "Nejkrásnější vánoční polibek (2019) CZ Dabing.mp4", 3600),
 ])
 def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
