@@ -254,6 +254,14 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Hříchy minulosti (2006) CZ.mp4", 5463),
     (Film(32197, "the-winning-season", "The Winning Season", None, 2009, 119, "en"),
      "The Winning Season (2009) CZ Titulky.mp4", 6178),
+    (Film(9078, "obsessed-with-the-babysitter", "Zlověstné tajemství", "Obsessed With the Babysitter", 2021, 123, None),
+     "Zlovestne.tajemstvi.WEBRip.CZ.2021.1080p.mkv", 5360),
+    (Film(25572, "falling-in-love-next-door", "Zamilovaní sousedé", "Falling in Love with the Girl Next Door", 2006, 92, "en"),
+     "Zamilovaní sousedé (2006) CZ Dabing.mp4", 5040),
+    (Film(33367, "spring-1941", "Jaro 1941", "Spring 1941", 2007, 120, "en"),
+     "Jaro 1941 - Spring 1941 (2008)(CZ).mp4", 5781),
+    (Film(34250, "satin-panties", "Die liebestollen Apothekerstöchter", None, 1972, 90, "de"),
+     "Die liebestollen Apothekerstöchter (1972).mp4", 4643),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -665,6 +673,16 @@ def test_local_country_abbreviation_preserves_title_year_and_part_checks(title):
      "Kurýr S01E11 - Závod se smrtí (1984).mp4", 6856),
     (Film(22666, "champions", "Závod se smrtí", "Champions", 1984, 106, "en"),
      "Závod se smrtí (1984) Part 1.mp4", 6856),
+    (Film(9078, "obsessed-with-the-babysitter", "Zlověstné tajemství", "Obsessed With the Babysitter", 2021, 123, None),
+     "Zlověstné tajemství (2021) CZ Dabing.avi", 5204),
+    (Film(9078, "obsessed-with-the-babysitter", "Zlověstné tajemství", "Obsessed With the Babysitter", 2021, 123, None),
+     "Zlovestne.tajemstvi.WEBRip.CZ.2021.Part.1.mkv", 5360),
+    (Film(25572, "falling-in-love-next-door", "Zamilovaní sousedé", "Falling in Love with the Girl Next Door", 2006, 92, "en"),
+     "Zamilovaní sousedé (2006) CZ Dabing.mp4", 4783),
+    (Film(33367, "spring-1941", "Jaro 1941", "Spring 1941", 2007, 120, "en"),
+     "Jaro 1941 - Spring 1941 (2006)(CZ).mp4", 5781),
+    (Film(34250, "satin-panties", "Die liebestollen Apothekerstöchter", None, 1972, 90, "de"),
+     "Die liebestollen Apothekerstöchter (1972) Part 1.mp4", 4643),
 ])
 def test_review_batch_editions_reject_other_films_parts_and_runtimes(film, title, duration):
     provider = EnglishProvider(
