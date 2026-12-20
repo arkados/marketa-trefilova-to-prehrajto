@@ -390,6 +390,9 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
      "Sir Gawain a Zelený rytíř", 1973, "Sir Gawain a Zelený rytíř 1973.mp4", 5343),
     (Film(31648, "napoleon-and-me", "N - Io e Napoleone", "Napoleon and Me", 2006, 110, "it"),
      "Napoleon a já", 2006, "Napoleon a já (2006) CZdab DVD Rip.mkv", 6252),
+    (Film(36850, "bad-luck-banging", "Smolný pich aneb Pitomý porno",
+          "Babardeala cu bucluc sau porno balamuc", 2021, 106, "ro"),
+     "Bad Luck Banging or Loony Porn", 2021, "Bad Luck Banging or Loony Porn (2021).mkv", 6364),
 ])
 def test_documented_release_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -864,6 +867,22 @@ def test_documented_woodstock_edition_rejects_other_year_and_shorter_files(title
          "Parachute 2 (2023) CZ dabing.mkv", 6491, False),
         (Film(93796172, "parachute", "Parachute", "Parachute", 2024, 108, "en"),
          "Parachute (2025) CZ dabing.mkv", 6491, False),
+        (Film(25473, "land-of-the-blind", "Země slepých", "Land of the Blind", 2006, 110, "en"),
+         "Země slepých Británie 2006.mp4", 5659, True),
+        (Film(25473, "land-of-the-blind", "Země slepých", "Land of the Blind", 2006, 110, "en"),
+         "Země slepých 2 Británie 2006.mp4", 5659, False),
+        (Film(25473, "land-of-the-blind", "Země slepých", "Land of the Blind", 2006, 110, "en"),
+         "Země slepých Británie 2005.mp4", 5659, False),
+        (Film(25473, "land-of-the-blind", "Země slepých", "Land of the Blind", 2006, 110, "en"),
+         "Země slepých Británie 2006.mp4", 4200, False),
+        (Film(25473, "land-of-the-blind", "Země slepých", "Land of the Blind", 2006, 110, "en"),
+         "Země slepých Británie 2006 část 1.mp4", 5659, False),
+        (Film(28581165, "frozen-silence", "Silencio en la nieve", "Silencio en la nieve", 2012, 106, "es"),
+         "Silencio en la nieve (2011) CZtitulky -.mkv", 6335, True),
+        (Film(28581165, "frozen-silence", "Silencio en la nieve", "Silencio en la nieve", 2012, 106, "es"),
+         "Silencio en la nieve (2011) Part 2.mkv", 6335, False),
+        (Film(28581165, "frozen-silence", "Silencio en la nieve", "Silencio en la nieve", 2012, 106, "es"),
+         "Silencio en la nieve (2010).mkv", 6335, False),
     ],
 )
 def test_documented_short_and_festival_editions_keep_identity_checks(film, title, duration, accepted):
