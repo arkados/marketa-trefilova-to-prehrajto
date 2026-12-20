@@ -188,6 +188,11 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Operace Žralok - Mission of the Shark: The Saga of the U.S.S. Indianapolis 1991 CZ SK WEBRip HEVC 576p.mkv", 5397),
     (Film(77073375, "babette-goes-to-war", "Babeta jde do války", "Babette s'en va-t-en guerre", 1959, 106, "fr"),
      "Babeta jde do války_ Babette s'en va-t-en guerre (1959) CZT válečný_x1.avi", 5934),
+    (Film(24101, "recipe-for-revenge", "Harlequin 12 - Návod k pomstě", "Recipe for Revenge", 1998, 120, "en"),
+     "Harlequin 12 - Návod k pomstě (1998) CZ.mp4", 5247),
+    (Film(81243925, "sinbad-and-the-caliph", "Sindibád a kalif z Bagdádu",
+          "Simbad e il califfo di Bagdad", 1973, 101, "it"),
+     "Simbad e il califfo di Bagdad (1973).mkv", 5266),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},

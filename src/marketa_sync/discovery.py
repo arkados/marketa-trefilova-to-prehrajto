@@ -542,7 +542,8 @@ def search_for_lanes(film, wanted, searcher, deadline, *, single_lane=None, cloc
         if not candidates:
             return result
         if len(candidates) == 1 and not any(
-            candidates[0].match_evidence.get(key) for key in ("manual_review", "verify_search_runtime", "edition_label")
+            candidates[0].match_evidence.get(key)
+            for key in ("manual_review", "verify_search_runtime", "edition_reference", "runtime_reference_min")
         ):
             if single_lane in wanted:
                 # The results list strips punctuation. The original filename is in the detail heading.
