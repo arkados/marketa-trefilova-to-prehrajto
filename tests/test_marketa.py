@@ -225,6 +225,12 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Cvokové (1968) CZ Titulky.mp4", 5768),
     (Film(35173, "sturmtruppen", "Sturmtruppen", "Sturmtruppen", 1976, 110, "it"),
      "Sturmtruppen (1976) CZ Dabing.mp4", 5741),
+    (Film(23547, "sister-my-sister", "Sesterská láska", "Sister My Sister", 1994, 104, "en"),
+     "Sister My Sister -1994 [ENG1080p].mp4", 5378),
+    (Film(23565, "yankee-zulu", "Yankee Zulu", "Yankee Zulu", 1993, 100, "en"),
+     "Yankee.Zulu.1993.1080p.WEB-DL.x264.mkv", 5381),
+    (Film(17349, "a-womans-nightmare", "Soumrak letní lásky", "A Woman's Nightmare", 2018, 83, None),
+     "Soumrak letní lásky (2019) CZ Dabing.mp4", 5059),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -297,6 +303,8 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
      "Jednou zlodějem", 1965, "Jednou zlodějem (1965) cz dabing.mkv", 6130),
     (Film(59674710, "hostile-guns", "Hostile Guns", "Hostile Guns", 1967, 91, "en"),
      "Nepřátelské pušky", 1967, "Nepratelske pusky (1967).avi", 5460),
+    (Film(17631646, "the-slap", "La Gifle", "La Gifle", 1974, 99, "fr"),
+     "Facka", 1974, "Facka 1974 Isabelle Adjani Cz Fr dabong Zdeno791.mkv", 6236),
 ])
 def test_documented_czech_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -435,6 +443,12 @@ def test_discovery_searches_the_documented_festival_year(monkeypatch):
      "Once A Thief - Zloději (1991).avi", 6130),
     (Film(59674710, "hostile-guns", "Hostile Guns", "Hostile Guns", 1967, 91, "en"),
      "Nepratelske pusky (1967).avi", 5181),
+    (Film(23547, "sister-my-sister", "Sesterská láska", "Sister My Sister", 1994, 104, "en"),
+     "S08E17_My Sister, My Sitter.mkv", 1368),
+    (Film(23565, "yankee-zulu", "Yankee Zulu", "Yankee Zulu", 1993, 100, "en"),
+     "Yankee Zulu (1993) Part 1.mkv", 5381),
+    (Film(17349, "a-womans-nightmare", "Soumrak letní lásky", "A Woman's Nightmare", 2018, 83, None),
+     "Soumrak letní lásky (2019) Part 1.mp4", 5059),
 ])
 def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
