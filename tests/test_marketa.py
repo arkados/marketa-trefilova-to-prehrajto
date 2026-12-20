@@ -262,6 +262,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Jaro 1941 - Spring 1941 (2008)(CZ).mp4", 5781),
     (Film(34250, "satin-panties", "Die liebestollen Apothekerstöchter", None, 1972, 90, "de"),
      "Die liebestollen Apothekerstöchter (1972).mp4", 4643),
+    (Film(30503, "the-soul-of-a-spy", "Duše špióna", "The Soul of a Spy", 2015, 125, "ru"),
+     "Duse spiona (2015) 1080p x264 CZ.mkv", 6279),
+    (Film(94921617, "into-the-badlands", "Into the Badlands", None, 1991, 89, "en"),
+     "Volání pustiny - Into the Badlands - (1991) - Cz Dabing.avi", 4961),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -683,6 +687,16 @@ def test_local_country_abbreviation_preserves_title_year_and_part_checks(title):
      "Jaro 1941 - Spring 1941 (2006)(CZ).mp4", 5781),
     (Film(34250, "satin-panties", "Die liebestollen Apothekerstöchter", None, 1972, 90, "de"),
      "Die liebestollen Apothekerstöchter (1972) Part 1.mp4", 4643),
+    (Film(30503, "the-soul-of-a-spy", "Duše špióna", "The Soul of a Spy", 2015, 125, "ru"),
+     "Duse spiona (2015) Part 1.mkv", 6279),
+    (Film(30503, "the-soul-of-a-spy", "Duše špióna", "The Soul of a Spy", 2015, 125, "ru"),
+     "Duse spiona (2012).mkv", 6279),
+    (Film(30503, "the-soul-of-a-spy", "Duše špióna", "The Soul of a Spy", 2015, 125, "ru"),
+     "Duse spiona (2015).mkv", 6000),
+    (Film(94921617, "into-the-badlands", "Into the Badlands", None, 1991, 89, "en"),
+     "Into the Badlands (2015) S01E03.avi", 4961),
+    (Film(94921617, "into-the-badlands", "Into the Badlands", None, 1991, 89, "en"),
+     "Volání pustiny (1991) Part 2.avi", 4961),
 ])
 def test_review_batch_editions_reject_other_films_parts_and_runtimes(film, title, duration):
     provider = EnglishProvider(
