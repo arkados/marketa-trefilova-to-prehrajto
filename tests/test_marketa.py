@@ -221,6 +221,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Golem (1980) CZ Dabing.mp4", 5210),
     (Film(22666, "champions", "Závod se smrtí", "Champions", 1984, 106, "en"),
      "Závod se smrtí (1984) CZ Titulky.mp4", 6856),
+    (Film(21894, "les-cracks", "Cvokové", "The Hotshots", 1968, 110, "fr"),
+     "Cvokové (1968) CZ Titulky.mp4", 5768),
+    (Film(35173, "sturmtruppen", "Sturmtruppen", "Sturmtruppen", 1976, 110, "it"),
+     "Sturmtruppen (1976) CZ Dabing.mp4", 5741),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -289,6 +293,10 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     (Film(39588256, "where-the-red-fern-grows", "Where the Red Fern Grows",
           "Where the Red Fern Grows", 2003, 86, "en"),
      "Kde roste červené kapradí", 2003, "Kde roste červené kapradí (2003) USA Drama.mp4", 4903),
+    (Film(29058381, "once-a-thief", "Once a Thief", None, 1965, 107, None),
+     "Jednou zlodějem", 1965, "Jednou zlodějem (1965) cz dabing.mkv", 6130),
+    (Film(59674710, "hostile-guns", "Hostile Guns", "Hostile Guns", 1967, 91, "en"),
+     "Nepřátelské pušky", 1967, "Nepratelske pusky (1967).avi", 5460),
 ])
 def test_documented_czech_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -419,6 +427,14 @@ def test_discovery_searches_the_documented_festival_year(monkeypatch):
      "Nejkrásnější vánoční polibek (2019) CZ Dabing.mp4", 3600),
     (Film(77073375, "babette-goes-to-war", "Babeta jde do války", "Babette s'en va-t-en guerre", 1959, 106, "fr"),
      "Babeta jde do války_ Babette s'en va-t-en guerre (1959) Part 1.avi", 5934),
+    (Film(21894, "les-cracks", "Cvokové", "The Hotshots", 1968, 110, "fr"),
+     "Cvokové (1968) Part 1.mp4", 5768),
+    (Film(35173, "sturmtruppen", "Sturmtruppen", "Sturmtruppen", 1976, 110, "it"),
+     "Sturmtruppen 2 (1982).mp4", 5741),
+    (Film(29058381, "once-a-thief", "Once a Thief", None, 1965, 107, None),
+     "Once A Thief - Zloději (1991).avi", 6130),
+    (Film(59674710, "hostile-guns", "Hostile Guns", "Hostile Guns", 1967, 91, "en"),
+     "Nepratelske pusky (1967).avi", 5181),
 ])
 def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
