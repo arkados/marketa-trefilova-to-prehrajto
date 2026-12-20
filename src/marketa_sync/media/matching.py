@@ -81,6 +81,20 @@ def unexplained_tokens(candidate_title: str, aliases: list[str]) -> list[str]:
     return [t for t in normalized.split() if t not in EXTRA_FILE_WORDS]
 
 
+def conflicting_subtitle(alias: str, normalized_candidate: str) -> bool:
+    series, separator, subtitle = alias.partition(":")
+    series = normalize_title(series)
+    if not separator or len(series.split()) < 2:
+        return False
+    candidate_subtitle = normalized_candidate.removeprefix(series + " ")
+    if candidate_subtitle == normalized_candidate:
+        return False
+    # Series words can recur in every installment's subtitle.
+    distinctive = {word for word in normalize_title(subtitle).split() if len(word) >= 3}
+    distinctive.difference_update(series.split())
+    return bool(distinctive and distinctive.isdisjoint(candidate_subtitle.split()))
+
+
 @dataclass(frozen=True)
 class MatchResult:
     tier: MatchTier
@@ -196,6 +210,8 @@ def classify_candidate(
     }
     if score < SIMILARITY_GATE and not contains:
         return MatchResult(MatchTier.REJECT, score, evidence, "title_mismatch")
+    if not contains and any(conflicting_subtitle(alias, normalized_candidate) for alias in aliases):
+        return MatchResult(MatchTier.REJECT, score, evidence, "wrong_title_subtitle")
 
     year_match = evidence["year_match"]
     if short_cut:
