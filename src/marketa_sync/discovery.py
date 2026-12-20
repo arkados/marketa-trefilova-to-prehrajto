@@ -169,12 +169,16 @@ class EnglishProvider(SdilejProvider):
                    for year in YEAR_RE.finditer(title)):
                 reason = best.reason if best.tier is MatchTier.REJECT else "partial_release"
                 return replace(best, tier=MatchTier.REJECT, reason=reason)
-        # A 5-10 % shorter file passes as SOLID, but a documented edition still wins.
-        if not duration_sec or (best.tier in {MatchTier.STRONG, MatchTier.SOLID}
-                                and not best.evidence.get("short_cut")):
-            if best.tier in {MatchTier.STRONG, MatchTier.SOLID} and any(
-                    conflicting_edition_title_year(title, aliases, edition) for edition in editions):
-                return replace(best, tier=MatchTier.REJECT, reason="wrong_title_year")
+        catalog_seconds = (film.runtime_min or 0) * 60
+        different_runtime = (duration_sec and catalog_seconds
+                             and abs(duration_sec - catalog_seconds) > catalog_seconds * RUNTIME_TOLERANCE)
+        needs_edition = (best.reason in {"wrong_runtime", "wrong_year"}
+                         or best.evidence.get("short_cut")
+                         or (best.tier is MatchTier.SOLID and different_runtime))
+        if (best.tier in {MatchTier.STRONG, MatchTier.SOLID} and not best.evidence.get("short_cut")
+                and any(conflicting_edition_title_year(title, aliases, edition) for edition in editions)):
+            return replace(best, tier=MatchTier.REJECT, reason="wrong_title_year")
+        if not duration_sec or (best.tier in {MatchTier.STRONG, MatchTier.SOLID} and not needs_edition):
             return best
         # A wrong catalogue length must not hide the right film: compare with an
         # independent length (TMDB / Wikidata) when the catalogue one fails.
@@ -189,7 +193,6 @@ class EnglishProvider(SdilejProvider):
                         and not unexplained_tokens(title, list(aliases))):
                     return replace(checked, evidence={**checked.evidence, "runtime_reference_min": reference,
                                                       "catalogue_runtime_min": film.runtime_min})
-        needs_edition = best.reason in {"wrong_runtime", "wrong_year"} or best.evidence.get("short_cut")
         for edition in editions:
             release_aliases = edition.get("search_titles", ())
             match_aliases = (*aliases, *release_aliases) if needs_edition else release_aliases
