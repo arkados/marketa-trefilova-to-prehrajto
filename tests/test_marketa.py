@@ -252,6 +252,8 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Podivné vraždy (2010) CZ Dabing.mp4", 5268),
     (Film(25874, "past-sins", "Hříchy minulosti", "Past Sins", 2006, 120, "en"),
      "Hříchy minulosti (2006) CZ.mp4", 5463),
+    (Film(32197, "the-winning-season", "The Winning Season", None, 2009, 119, "en"),
+     "The Winning Season (2009) CZ Titulky.mp4", 6178),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -294,6 +296,10 @@ def test_documented_miracle_dogs_edition_preserves_identity_and_quality_checks()
      "Oheň (2002) Část 2.mp4", 10395),
     (Film(25874, "past-sins", "Hříchy minulosti", "Past Sins", 2006, 120, "en"),
      "Fatal Seduction S01E11 - Sins of the Past.mkv", 5463),
+    (Film(32197, "the-winning-season", "The Winning Season", None, 2009, 119, "en"),
+     "The Winning Season (2009) Part 1.mp4", 6178),
+    (Film(32197, "the-winning-season", "The Winning Season", None, 2009, 119, "en"),
+     "The Winning Season (2004).mp4", 6178),
 ])
 def test_documented_shorter_editions_reject_other_films_parts_and_episodes(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -370,8 +376,10 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     (Film(58512775, "gawain-and-the-green-knight", "Gawain and the Green Knight",
           "Gawain and the Green Knight", 1973, 93, "en"),
      "Sir Gawain a Zelený rytíř", 1973, "Sir Gawain a Zelený rytíř 1973.mp4", 5343),
+    (Film(31648, "napoleon-and-me", "N - Io e Napoleone", "Napoleon and Me", 2006, 110, "it"),
+     "Napoleon a já", 2006, "Napoleon a já (2006) CZdab DVD Rip.mkv", 6252),
 ])
-def test_documented_czech_title_finds_the_complete_edition(
+def test_documented_release_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
                                editions=film_editions(Path(__file__).resolve().parents[1]),
@@ -387,6 +395,29 @@ def test_documented_czech_title_finds_the_complete_edition(
                 replace(base, source_id="4", title=f"{local_title}.mkv"),
                 replace(base, source_id="5", duration_sec=duration // 2),
                 replace(base, source_id="6", title=f"{local_title} ({release_year - 29}).mkv")]
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["1"]
+    assert accepted[0].match_evidence["edition_reference"].startswith("https://")
+
+
+def test_discovery_finds_the_documented_alternate_release_year(monkeypatch):
+    film = Film(35497, "3615-code-pere-noel", "36.15 code Père Noël", "36.15 code Père Noël",
+                1990, 88, "fr")
+    provider = EnglishProvider(
+        None, None, english_titles={35497: "3615 code Père Noël (36.15 code Père Noël)"},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+
+    def search(query):
+        if query != "3615 Code Père Noël 1989":
+            return []
+        base = replace(candidate("1"), title="3615 code Père Noël (1989).mkv", duration_sec=5484)
+        return [base,
+                replace(base, source_id="2", title="3615 Code Père Noël (2004).mkv"),
+                replace(base, source_id="3", title="3615 Code Père Noël (1989) Part 1.mkv"),
+                replace(base, source_id="4", duration_sec=2742)]
 
     monkeypatch.setattr(provider, "search_by_quality", search)
     accepted = provider.search_candidates(film, float("inf"))
