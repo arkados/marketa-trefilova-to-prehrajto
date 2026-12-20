@@ -195,6 +195,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Simbad e il califfo di Bagdad (1973).mkv", 5266),
     (Film(35531, "gruppenbild-mit-dame", "Gruppenbild mit Dame", None, 1977, 100, "de"),
      "Gruppenbild mit Dame (1977) CZ Titulky.mp4", 5307),
+    (Film(14255, "joey-and-ella", "Příběh klokanice Joey", "Joey and Ella", 2021, 99, "en"),
+     "Pribeh klokanice Joey Joey and Ella A Kangaroo Tail 2021 HD 5.1 CZ dabing.mkv", 5337),
+    (Film(14255, "joey-and-ella", "Příběh klokanice Joey", "Joey and Ella", 2021, 99, "en"),
+     "Příběh klokanice Joey (2021) CZ dabing.mkv", 5124),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -207,6 +211,20 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG
     assert match.evidence["edition_reference"].startswith("https://")
+
+
+@pytest.mark.parametrize("filename", [
+    "Pribeh klokanice Joey Joey and Ella A Kangaroo Tail 2 2021 CZ.mkv",
+    "Pribeh klokanice Joey Joey and Ella A Kangaroo Tail 2021 Part 1.mkv",
+    "Pribeh klokanice Joey Joey and Ella A Kangaroo Tail 2019 CZ.mkv",
+    "Pribeh klokanice Joey Unrelated A Kangaroo Tail 2021 CZ.mkv",
+])
+def test_documented_adjacent_release_titles_keep_identity_checks(filename):
+    film = Film(14255, "joey-and-ella", "Příběh klokanice Joey", "Joey and Ella", 2021, 99, "en")
+    provider = EnglishProvider(None, None, english_titles={14255: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+    assert provider._match(film, filename, 5337).tier is MatchTier.REJECT
 
 
 def test_discovery_uses_the_documented_local_release_title(monkeypatch):
@@ -247,6 +265,9 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
      "Ach, milý Harry!", 1980, "Ach, milý Harry (1980) CZ Dabing.avi", 4812),
     (Film(14250, "grandma-dearest", "Grandma Dearest", None, 2020, 87, "en"),
      "Vražedná péče", 2020, "Vražedná péče (2020) thriller USA CZdab 1080p.mkv", 5002),
+    (Film(39588256, "where-the-red-fern-grows", "Where the Red Fern Grows",
+          "Where the Red Fern Grows", 2003, 86, "en"),
+     "Kde roste červené kapradí", 2003, "Kde roste červené kapradí (2003) USA Drama.mp4", 4903),
 ])
 def test_documented_czech_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -262,7 +283,8 @@ def test_documented_czech_title_finds_the_complete_edition(
                 replace(base, source_id="2", title=f"{local_title} ({release_year + 3}).mkv"),
                 replace(base, source_id="3", title=f"{local_title} ({release_year}) Part 1.mkv"),
                 replace(base, source_id="4", title=f"{local_title}.mkv"),
-                replace(base, source_id="5", duration_sec=duration // 2)]
+                replace(base, source_id="5", duration_sec=duration // 2),
+                replace(base, source_id="6", title=f"{local_title} ({release_year - 29}).mkv")]
 
     monkeypatch.setattr(provider, "search_by_quality", search)
     accepted = provider.search_candidates(film, float("inf"))
