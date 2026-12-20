@@ -591,6 +591,10 @@ def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title
     "Jizva na duši-drama.II.2020.TVRip.CZ.mkv",
     "Jizva na duši (2010)-drama.US.2020.TVRip.CZ.mkv",
     "Jizva na duši-drama.US.2020.2010.TVRip.CZ.mkv",
+    "Jizva na duši 2 drama.US.2020.TVRip.CZ.mkv",
+    "Jizva na duši romant.US.2020.Part.1.TVRip.CZ.mkv",
+    "Jizva na duši romant.US.2020.2010.TVRip.CZ.mkv",
+    "Jizva na duši romant.Kane.2020.TVRip.CZ.mkv",
 ])
 def test_edition_release_labels_do_not_hide_another_title_part_or_year(title):
     film = Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None)
@@ -1034,6 +1038,47 @@ def test_documented_distribution_editions_match_complete_films(film, title, dura
 def test_documented_festival_year_and_runtime_preserve_film_identity(title, duration, accepted):
     film = Film(34172, "the-dead-dont-hurt", "Až na konec světa", "The Dead Don't Hurt",
                 2024, 130, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    match = provider._match(film, title, duration)
+    if accepted:
+        assert match.tier is MatchTier.STRONG
+        assert match.evidence.get("edition_reference")
+    else:
+        assert match.tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "title", "duration", "accepted"), [
+    (Film(21161, "final-descent", "Katastrofa letu č.19", "Final Descent", 1997, 100, "en"),
+     "Katastrofa letu č. 19 =1997-TV-CZ.avi", 5213, True),
+    (Film(21161, "final-descent", "Katastrofa letu č.19", "Final Descent", 1997, 100, "en"),
+     "Katastrofa letu č. 19 (1997) 2.díl.avi", 5213, False),
+    (Film(21161, "final-descent", "Katastrofa letu č.19", "Final Descent", 1997, 100, "en"),
+     "Katastrofa letu č. 19 (1997).avi", 4480, False),
+    (Film(21500, "raintree-county", "Zlatý kraj", "Raintree County", 1957, 188, "en"),
+     "Zlatý kraj romant.US.1957.TVRiPCZ.mkv", 9570, True),
+    (Film(21500, "raintree-county", "Zlatý kraj", "Raintree County", 1957, 188, "en"),
+     "Zlatý kraj (1957).mp4", 9579, True),
+    (Film(21500, "raintree-county", "Zlatý kraj", "Raintree County", 1957, 188, "en"),
+     "Zlatý kraj (1957) část 1.mp4", 9579, False),
+    (Film(21500, "raintree-county", "Zlatý kraj", "Raintree County", 1957, 188, "en"),
+     "Zlatý kraj (1967).mp4", 9579, False),
+    (Film(14347, "his-fatal-fixation", "Jizva na duši", "His Fatal Fixation", 2020, 119, None),
+     "Jizva na duši drama.thriller.US.2020.TVRip.CZ.mkv", 4879, True),
+    (Film(52345381, "a-costa-rican-wedding", "Svatba v Kostarice",
+          "A Costa Rican Wedding", 2025, 84, None),
+     "Svatba v Kostarice CZ dabing (2024).mkv", 4831, True),
+    (Film(52345381, "a-costa-rican-wedding", "Svatba v Kostarice",
+          "A Costa Rican Wedding", 2025, 84, None),
+     "A.Costa.Rican.Wedding.WEB-DL.CZ.2024.1080p.mkv", 4831, True),
+    (Film(52345381, "a-costa-rican-wedding", "Svatba v Kostarice",
+          "A Costa Rican Wedding", 2025, 84, None),
+     "A Costa Rican Wedding (2024) Trailer.mkv", 120, False),
+])
+def test_documented_broadcast_and_streaming_editions_match_complete_films(
+        film, title, duration, accepted):
     provider = FastShareEnglishProvider(
         None, None, english_titles={film.cr_film_id: film.original_title},
         runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
