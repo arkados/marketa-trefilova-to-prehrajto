@@ -396,6 +396,9 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     (Film(36850, "bad-luck-banging", "Smolný pich aneb Pitomý porno",
           "Babardeala cu bucluc sau porno balamuc", 2021, 106, "ro"),
      "Bad Luck Banging", 2021, "Bad Luck Banging... (2021) 1080p_cz.tit.mkv", 6364),
+    (Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
+          None, 2009, 96, None),
+     "Mickeyho velká koupačka", 2009, "Mickeyho velka koupacka (2009).mp4", 5510),
 ])
 def test_documented_release_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -957,6 +960,18 @@ def test_documented_short_and_festival_editions_keep_identity_checks(film, title
      "Květinářka (2009) část 2.mp4", 5012, False),
     (Film(26885, "flower-girl", "Květinářka", "Flower Girl", 2009, 120, "en"),
      "Flower Girl (2013).mp4", 5012, False),
+    (Film(30278, "styx-the-grand-illusion", "Styx - The Grand Illusion - Pieces of Eight Live",
+          None, 2012, 131, "en"),
+     "Styx - The Grand Illusion - Pieces of Eight Live (2012).mp4", 6091, True),
+    (Film(30278, "styx-the-grand-illusion", "Styx - The Grand Illusion - Pieces of Eight Live",
+          None, 2012, 131, "en"),
+     "Styx - The Grand Illusion - Pieces of Eight Live (2012) Part 1.mp4", 6091, False),
+    (Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
+          None, 2009, 96, None),
+     "Mickey Mouse Clubhouse: Mickeys Adventures in Wonderland (2009).mp4", 5537, False),
+    (Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
+          None, 2009, 96, None),
+     "Mickey Mouse Clubhouse Mickeys Big Splash (2009) S01E01.mp4", 5537, False),
 ])
 def test_documented_distribution_editions_match_complete_films(film, title, duration, accepted):
     provider = FastShareEnglishProvider(
@@ -969,6 +984,17 @@ def test_documented_distribution_editions_match_complete_films(film, title, dura
         assert match.evidence.get("edition_reference")
     else:
         assert match.tier is MatchTier.REJECT
+
+
+def test_same_series_runtime_and_year_still_require_the_right_subtitle():
+    film = Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
+                None, 2009, 96, None)
+    provider = FastShareEnglishProvider(None, None, english_titles={film.cr_film_id: film.title})
+    correct = provider._match(film, "Mickey Mouse Clubhouse Mickeys Big Splash (2009).mp4", 5537)
+    wrong = provider._match(film, "Mickey Mouse Clubhouse Mickeys Adventures in Wonderland (2009).mp4", 5537)
+    assert correct.tier is MatchTier.STRONG
+    assert wrong.tier is MatchTier.REJECT
+    assert wrong.reason == "wrong_title_subtitle"
 
 
 @pytest.mark.parametrize("subtitles,width,expected", [(True,1280,"sub"),(False,1280,"4k"),(True,3840,"sub")])
