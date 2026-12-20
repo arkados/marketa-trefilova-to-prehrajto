@@ -945,6 +945,18 @@ def test_documented_short_and_festival_editions_keep_identity_checks(film, title
     (Film(86851523, "the-rivals-of-amziah-king", "Rivalové z Oklahomy",
           "The Rivals of Amziah King", 2026, 131, "en"),
      "Rivalové z Oklahomy (2026).mp4", 32, False),
+    (Film(13661, "diggers", "Lovci mušlí", "Diggers", 2006, 96, "en"),
+     "Lovci musli - Diggers.2006.1080p.HDTV.CZ.dabing.mkv", 5139, True),
+    (Film(13661, "diggers", "Lovci mušlí", "Diggers", 2006, 96, "en"),
+     "Lovci musli - Diggers (2006) Part 1.mkv", 5139, False),
+    (Film(13661, "diggers", "Lovci mušlí", "Diggers", 2006, 96, "en"),
+     "The Diggers (2017).mkv", 5139, False),
+    (Film(26885, "flower-girl", "Květinářka", "Flower Girl", 2009, 120, "en"),
+     "Květinářka (2009) CZ.mp4", 5012, True),
+    (Film(26885, "flower-girl", "Květinářka", "Flower Girl", 2009, 120, "en"),
+     "Květinářka (2009) část 2.mp4", 5012, False),
+    (Film(26885, "flower-girl", "Květinářka", "Flower Girl", 2009, 120, "en"),
+     "Flower Girl (2013).mp4", 5012, False),
 ])
 def test_documented_distribution_editions_match_complete_films(film, title, duration, accepted):
     provider = FastShareEnglishProvider(
