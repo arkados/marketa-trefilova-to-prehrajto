@@ -393,6 +393,9 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     (Film(36850, "bad-luck-banging", "Smolný pich aneb Pitomý porno",
           "Babardeala cu bucluc sau porno balamuc", 2021, 106, "ro"),
      "Bad Luck Banging or Loony Porn", 2021, "Bad Luck Banging or Loony Porn (2021).mkv", 6364),
+    (Film(36850, "bad-luck-banging", "Smolný pich aneb Pitomý porno",
+          "Babardeala cu bucluc sau porno balamuc", 2021, 106, "ro"),
+     "Bad Luck Banging", 2021, "Bad Luck Banging... (2021) 1080p_cz.tit.mkv", 6364),
 ])
 def test_documented_release_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
