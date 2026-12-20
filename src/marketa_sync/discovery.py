@@ -12,7 +12,7 @@ import threading
 from bs4 import BeautifulSoup
 import requests
 
-from marketa_sync.media.language import LanguageDetectionError
+from marketa_sync.media.language import AudioSampleTimeout, LanguageDetectionError
 from marketa_sync.media.fastshare import FastShareSource, detail_url, file_id
 from marketa_sync.media.media_auth import input_options
 from marketa_sync.media.matching import (RUNTIME_TOLERANCE, YEAR_RE, MatchResult, classify_candidate, compact_title,
@@ -53,6 +53,25 @@ LANGUAGE_CODES = {
     "nor": "no", "fin": "fi", "tur": "tr", "slk": "sk", "slo": "sk",
 }
 
+
+
+# A source that cannot be verified is not retried every hour: a single prepare
+# worker spent most of its day re-sampling the same ~200 files (up to 12 times
+# a day each) while verified sources, one or two an hour, starved the uploader.
+# The delay doubles with every consecutive failure of the same source; a
+# transient fault (timeout, network, source error) stays shorter than a verdict
+# about the file itself (no speech, undecidable audio).
+TRANSIENT_RETRY = (timedelta(hours=1), timedelta(hours=12))
+VERDICT_RETRY = (timedelta(hours=6), timedelta(hours=48))
+
+
+def failed_verification_record(previous: dict | None, original_language, error: Exception) -> dict:
+    failures = int((previous or {}).get("failures") or bool((previous or {}).get("error"))) + 1
+    transient = not isinstance(error, LanguageDetectionError) or isinstance(error, AudioSampleTimeout)
+    base, cap = TRANSIENT_RETRY if transient else VERDICT_RETRY
+    delay = min(base * 2 ** min(failures - 1, 6), cap)
+    return {"policy": POLICY, "original_language": original_language, "error": type(error).__name__,
+            "failures": failures, "retry_after": (datetime.now(timezone.utc) + delay).isoformat()}
 
 def edition_title_key(title: str) -> tuple[str, tuple[str, ...]]:
     # The release year is outside this prefix. Any years here belong to the title.
@@ -454,11 +473,8 @@ class EnglishProvider(SdilejProvider):
                         continue
                     incomplete = True
                     print(f"source_verification_failed source={candidate.source_id} error=SubtitleUnavailable: {str(error)[:200]}", flush=True)
-                    cached[candidate.source_id] = {
-                        "policy": POLICY, "original_language": film.original_language,
-                        "error": type(error).__name__,
-                        "retry_after": (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat(),
-                    }
+                    cached[candidate.source_id] = failed_verification_record(
+                        cached.get(candidate.source_id), film.original_language, error)
                     self.save_cache()
                     continue
                 except (SdilejError, LanguageDetectionError, requests.RequestException, TimeoutError) as error:
@@ -466,11 +482,8 @@ class EnglishProvider(SdilejProvider):
                     print(f"source_verification_failed source={candidate.source_id} "
                           f"error={type(error).__name__}: "
                           f"{'' if isinstance(error, requests.RequestException) else str(error)[:200]}", flush=True)
-                    cached[candidate.source_id] = {
-                        "policy": POLICY, "original_language": film.original_language,
-                        "error": type(error).__name__,
-                        "retry_after": (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat(),
-                    }
+                    cached[candidate.source_id] = failed_verification_record(
+                        cached.get(candidate.source_id), film.original_language, error)
                     self.save_cache()
                     continue
                 cached[candidate.source_id] = {"policy": POLICY, "original_language": film.original_language,

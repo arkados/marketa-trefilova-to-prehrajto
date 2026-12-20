@@ -1522,6 +1522,31 @@ def test_broken_candidate_does_not_prevent_verifying_and_resuming_later_candidat
     assert provider.discover(film)[0].source_id == "good"
 
 
+def test_repeatedly_unverifiable_source_backs_off_instead_of_retrying_hourly():
+    from datetime import datetime, timezone
+    from marketa_sync.discovery import failed_verification_record
+    from marketa_sync.media.language import AudioSampleTimeout, NoSpeechInSample
+    from marketa_sync.media.sdilej import SdilejError
+    def delay_hours(record):
+        return round((datetime.fromisoformat(record["retry_after"]) - datetime.now(timezone.utc)).total_seconds() / 3600, 1)
+    record = None
+    hours = []
+    for _ in range(6):
+        record = failed_verification_record(record, "en", AudioSampleTimeout("timed out"))
+        hours.append(delay_hours(record))
+    # Transient faults double from one hour and stop at half a day, never hourly forever.
+    assert hours == [1.0, 2.0, 4.0, 8.0, 12.0, 12.0] and record["failures"] == 6
+    verdict = None
+    hours = []
+    for _ in range(5):
+        verdict = failed_verification_record(verdict, "en", NoSpeechInSample("none"))
+        hours.append(delay_hours(verdict))
+    # A verdict about the file itself waits longer and is capped at two days.
+    assert hours == [6.0, 12.0, 24.0, 48.0, 48.0]
+    # A legacy record without a counter still counts as one earlier failure.
+    assert failed_verification_record({"error": "SdilejError"}, "en", SdilejError("x"))["failures"] == 2
+
+
 def test_unresolved_higher_quality_defers_subtitled_selection(monkeypatch):
     from marketa_sync.media.sdilej import SdilejError
     film = Film(1, "film", "The Film", "The Film", 2000, 120, "en")
