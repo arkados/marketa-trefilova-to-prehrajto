@@ -845,6 +845,40 @@ def test_documented_woodstock_edition_rejects_other_year_and_shorter_files(title
     assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
+@pytest.mark.parametrize(
+    ("film", "title", "duration", "accepted"),
+    [
+        (Film(15269, "taped", "Nahranej", "Taped", 2012, 90, "nl"),
+         "Nahranej (2012) CZ Dabing.mp4", 4851, True),
+        (Film(15269, "taped", "Nahranej", "Taped", 2012, 90, "nl"),
+         "Greystone Park - The Asylum Tapes (2012) cz.tit.avi", 4740, False),
+        (Film(35508, "flight-of-black-angel", "Let černého anděla", "Flight of Black Angel", 1991, 115, "en"),
+         "Let.cierneho.anjela.1991.cz.avi", 5865, True),
+        (Film(35508, "flight-of-black-angel", "Let černého anděla", "Flight of Black Angel", 1991, 115, "en"),
+         "Let černého anděla (1991) Part 1.mp4", 5865, False),
+        (Film(35508, "flight-of-black-angel", "Let černého anděla", "Flight of Black Angel", 1991, 115, "en"),
+         "Flight of Black Angel (1991).mp4", 5100, False),
+        (Film(93796172, "parachute", "Parachute", "Parachute", 2024, 108, "en"),
+         "Parachute 2023 CZ dabing 1080p FHD.mkv", 6491, True),
+        (Film(93796172, "parachute", "Parachute", "Parachute", 2024, 108, "en"),
+         "Parachute 2 (2023) CZ dabing.mkv", 6491, False),
+        (Film(93796172, "parachute", "Parachute", "Parachute", 2024, 108, "en"),
+         "Parachute (2025) CZ dabing.mkv", 6491, False),
+    ],
+)
+def test_documented_short_and_festival_editions_keep_identity_checks(film, title, duration, accepted):
+    provider = EnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    match = provider._match(film, title, duration)
+    if accepted:
+        assert match.tier is MatchTier.STRONG
+        assert match.evidence.get("edition_reference")
+    else:
+        assert match.tier is MatchTier.REJECT
+
+
 @pytest.mark.parametrize("subtitles,width,expected", [(True,1280,"sub"),(False,1280,"4k"),(True,3840,"sub")])
 def test_subtitles_outrank_resolution(subtitles, width, expected):
     high = candidate("4k",width=3840)
