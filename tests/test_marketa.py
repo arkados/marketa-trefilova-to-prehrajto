@@ -227,6 +227,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Sturmtruppen (1976) CZ Dabing.mp4", 5741),
     (Film(23547, "sister-my-sister", "Sesterská láska", "Sister My Sister", 1994, 104, "en"),
      "Sister My Sister -1994 [ENG1080p].mp4", 5378),
+    (Film(14025, "topside", "Topside", "Topside", 2020, 85, "en"),
+     "Topside (2022) CZ Dabing.mp4", 5194),
+    (Film(35322, "in-your-dreams", "In Your Dreams", None, 2009, 100, "en"),
+     "In Your Dreams (2009).mp4", 5256),
     (Film(23565, "yankee-zulu", "Yankee Zulu", "Yankee Zulu", 1993, 100, "en"),
      "Yankee.Zulu.1993.1080p.WEB-DL.x264.mkv", 5381),
     (Film(17349, "a-womans-nightmare", "Soumrak letní lásky", "A Woman's Nightmare", 2018, 83, None),
@@ -305,6 +309,8 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
      "Nepřátelské pušky", 1967, "Nepratelske pusky (1967).avi", 5460),
     (Film(17631646, "the-slap", "La Gifle", "La Gifle", 1974, 99, "fr"),
      "Facka", 1974, "Facka 1974 Isabelle Adjani Cz Fr dabong Zdeno791.mkv", 6236),
+    (Film(97442683, "children-of-the-century", "Děti století", "Les Enfants du Siècle", 1999, 135, "fr"),
+     "Děti svého věku", 1999, "Děti svého věku (1999) CS FR (1080p).mp4", 7861),
 ])
 def test_documented_czech_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -449,6 +455,14 @@ def test_discovery_searches_the_documented_festival_year(monkeypatch):
      "Yankee Zulu (1993) Part 1.mkv", 5381),
     (Film(17349, "a-womans-nightmare", "Soumrak letní lásky", "A Woman's Nightmare", 2018, 83, None),
      "Soumrak letní lásky (2019) Part 1.mp4", 5059),
+    (Film(14025, "topside", "Topside", "Topside", 2020, 85, "en"),
+     "Topside (2022) Part 1.mp4", 5194),
+    (Film(14025, "topside", "Topside", "Topside", 2020, 85, "en"),
+     "Topside (2024).mp4", 5194),
+    (Film(35322, "in-your-dreams", "In Your Dreams", None, 2009, 100, "en"),
+     "In Your Dreams (2025).mp4", 5473),
+    (Film(35322, "in-your-dreams", "In Your Dreams", None, 2009, 100, "en"),
+     "In Your Dreams S01E01 (2009).mp4", 5256),
 ])
 def test_documented_releases_exclude_lookalikes_and_incomplete_films(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
