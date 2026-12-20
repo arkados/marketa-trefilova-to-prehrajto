@@ -980,10 +980,26 @@ def test_documented_short_and_festival_editions_keep_identity_checks(film, title
      "The Merry Gentlemen (2024).mp4", 5802, False),
     (Film(13881, "vanocni-vrah", "Vánoční vrah", "The Merry Gentleman", 2008, 110, "en"),
      "Vánoční vrah (2008) Part 1.mp4", 5802, False),
+    (Film(17998, "devyataev", "Děvjatajev", "Devyataev", 2021, 118, "ru"),
+     "Devyatayev (2021).mkv", 6357, True),
+    (Film(17998, "devyataev", "Děvjatajev", "Devyataev", 2021, 118, "ru"),
+     "Devyatayev (2021) Part 1.mkv", 6357, False),
+    (Film(25200, "dc-sniper", "DC Sniper - 23 dní strachu", "D.C. Sniper: 23 Days of Fear", 2003, 120, "en"),
+     "D.C. Sniper - 23 dní strachu - D.C. Sniper 23 Days of Fear (2003) USA Krimi Cz dab.avi", 5138, True),
+    (Film(25200, "dc-sniper", "DC Sniper - 23 dní strachu", "D.C. Sniper: 23 Days of Fear", 2003, 120, "en"),
+     "D.C. Sniper: 23 Days of Fear (2003) S01E01.mp4", 5138, False),
+    (Film(17600, "evil-of-the-rat", "Evil of the Rat", "鼠王", 2025, 129, None),
+     "Evil of the Rat (2025) CZ titulky.mp4", 5548, True),
+    (Film(17600, "evil-of-the-rat", "Evil of the Rat", "鼠王", 2025, 129, None),
+     "Evil of the Rat (2025) Part 2.mp4", 5548, False),
+    (Film(31501, "the-omro-heist", "The Omro Heist", None, 2025, 120, "en"),
+     "The Omro Heist (2025) CZ Titulky.mp4", 5815, True),
+    (Film(31501, "the-omro-heist", "The Omro Heist", None, 2025, 120, "en"),
+     "The Omro Heist (2025) CZ Titulky.mp4", 4920, False),
 ])
 def test_documented_distribution_editions_match_complete_films(film, title, duration, accepted):
     provider = FastShareEnglishProvider(
-        None, None, english_titles={film.cr_film_id: film.original_title},
+        None, None, english_titles={film.cr_film_id: film.original_title or film.title},
         runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
     )
     match = provider._match(film, title, duration)
