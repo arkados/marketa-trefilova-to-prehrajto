@@ -1614,6 +1614,53 @@ def test_unresolved_higher_quality_defers_subtitled_selection(monkeypatch):
         provider.discover(film)
 
 
+def czech_lane_selection(monkeypatch, candidates, failing):
+    from marketa_sync.media.sdilej import SdilejError
+    film = Film(1, "film", "The Film", "The Film", 2000, 120, "en")
+    provider = EnglishProvider(None, None, english_titles={1: "The Film"}, czech_audio=True)
+    monkeypatch.setattr(provider, "search_by_quality", lambda _: candidates)
+    checked = []
+    def verify(_film, item):
+        checked.append(item.source_id)
+        if item.source_id in failing:
+            raise SdilejError("unavailable")
+        return item
+    monkeypatch.setattr(provider, "verify_english", verify)
+    return provider, film, checked
+
+
+def test_czech_lane_does_not_wait_for_files_it_could_never_choose(monkeypatch):
+    # A broken lower-resolution file used to defer a film whose best source was
+    # already verified, so the film stayed out of the upload queue.
+    full, hd, sd = (replace(candidate(name, width=width), height=height)
+                    for name, width, height in (("full", 1920, 1080), ("hd", 1280, 720), ("sd", 720, 480)))
+    provider, film, checked = czech_lane_selection(monkeypatch, [sd, hd, full], failing={"sd", "hd"})
+    assert [c.source_id for c in provider.discover(film)] == ["full"]
+    # The files advertised below the verified class are not even downloaded.
+    assert checked == ["full"]
+
+
+def test_czech_lane_verifies_files_that_advertise_no_resolution(monkeypatch):
+    full = candidate("full", width=1920)
+    unknown = replace(candidate("unknown", width=0), height=0)
+    provider, film, checked = czech_lane_selection(monkeypatch, [full, unknown], failing=set())
+    provider.discover(film)
+    assert sorted(checked) == ["full", "unknown"]
+
+
+def test_czech_lane_still_defers_for_an_unresolved_file_that_could_win(monkeypatch):
+    from marketa_sync.media.sdilej import SdilejError
+    broken, good = replace(candidate("broken", width=3840), height=2160), candidate("good", width=1920)
+    provider, film, _ = czech_lane_selection(monkeypatch, [broken, good], failing={"broken"})
+    with pytest.raises(SdilejError):
+        provider.discover(film)
+    # Equal class is a tie decided by size, so it also keeps deferring.
+    twin, good = candidate("twin", width=1920), candidate("good", width=1920)
+    provider, film, _ = czech_lane_selection(monkeypatch, [twin, good], failing={"twin"})
+    with pytest.raises(SdilejError):
+        provider.discover(film)
+
+
 def test_cached_subtitles_cannot_prove_best_quality_after_deadline(monkeypatch):
     from marketa_sync.media.sdilej import SdilejError
     clock = FakeClock()

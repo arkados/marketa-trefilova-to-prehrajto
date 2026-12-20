@@ -438,6 +438,8 @@ class EnglishProvider(SdilejProvider):
             candidates = self.search_candidates(film, deadline)
         resolved = []
         incomplete = False
+        # Candidates that stayed unverified (failed, backed off or out of time).
+        unresolved = []
         cached = self.cache.setdefault(str(film.cr_film_id), {})
         # Visit unchecked candidates before retrying failures from a previous
         # run. A broken high-resolution file must not hide all later sources.
@@ -447,9 +449,12 @@ class EnglishProvider(SdilejProvider):
                 not bool(cached.get(c.source_id, {}).get("candidate")),
                 bool(cached.get(c.source_id, {}).get("error")),
                 -resolution_rank(c.width, c.height), c.size_bytes or 0, c.source_id))
-        for candidate in ordered:
+        for position, candidate in enumerate(ordered):
+            if self.beaten(candidate, resolved):
+                continue
             if time.monotonic() >= deadline:
                 incomplete = True
+                unresolved.extend(ordered[position:])
                 break
             # Any unresolved candidate can contain Czech subtitles. Never treat a
             # timeout as evidence that the subtitle-free fallback is the best option.
@@ -465,6 +470,7 @@ class EnglishProvider(SdilejProvider):
                     current = False
             if current and record.get("error") and record.get("retry_after", "") > datetime.now(timezone.utc).isoformat():
                 incomplete = True
+                unresolved.append(candidate)
                 continue
             if current and candidate.match_evidence.get("manual_review") and not record.get("candidate"):
                 current = False
@@ -488,6 +494,7 @@ class EnglishProvider(SdilejProvider):
                         self.save_cache()
                         continue
                     incomplete = True
+                    unresolved.append(candidate)
                     print(f"source_verification_failed source={candidate.source_id} error=SubtitleUnavailable: {str(error)[:200]}", flush=True)
                     cached[candidate.source_id] = failed_verification_record(
                         cached.get(candidate.source_id), film.original_language, error)
@@ -495,6 +502,7 @@ class EnglishProvider(SdilejProvider):
                     continue
                 except (SdilejError, LanguageDetectionError, requests.RequestException, TimeoutError) as error:
                     incomplete = True
+                    unresolved.append(candidate)
                     print(f"source_verification_failed source={candidate.source_id} "
                           f"error={type(error).__name__}: "
                           f"{'' if isinstance(error, requests.RequestException) else str(error)[:200]}", flush=True)
@@ -509,9 +517,23 @@ class EnglishProvider(SdilejProvider):
                 resolved.append(verified)
         # Each lane ranks quality independently. An unresolved candidate may
         # still beat its selected file; a removed source is excluded above.
-        if incomplete:
+        if incomplete and any(not self.beaten(item, resolved) for item in unresolved):
             raise SdilejError("Original source verification incomplete; selection deferred")
         return resolved
+
+    def beaten(self, candidate: Candidate, resolved: list[Candidate]) -> bool:
+        """True when a Czech-audio file cannot be chosen over a verified one.
+
+        The Czech lane takes the highest resolution class and, within it, the
+        smallest file. A candidate advertised in a strictly lower class than a
+        verified file never wins, so it neither needs verification nor may
+        defer the film when its own check fails. A file that does not advertise a
+        resolution is unknown, not low, and is always verified.
+        """
+        if not (candidate.width or candidate.height):
+            return False
+        rank = resolution_rank(candidate.width, candidate.height)
+        return self.czech_audio and any(resolution_rank(item.width, item.height) > rank for item in resolved)
 
     def save_cache(self):
         if self.cache_path:
