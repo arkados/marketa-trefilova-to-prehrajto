@@ -244,6 +244,14 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Eiðurinn (2016) SK Dabing.mp4", 6233),
     (Film(9767, "deadly-ex-next-door", "Eskalace smrti", "Deadly Ex Next Door", 2022, 90, "en"),
      "Eskalace smrti-thriller.Kan.2022.TVRip.CZ.mkv", 4734),
+    (Film(13215, "superfire", "Oheň", "Superfire", 2002, 210, "en"),
+     "Oheň (2002) cz.mp4", 10395),
+    (Film(14480, "alors-on-danse", "Alors on danse", "Alors on danse", 2021, 105, "fr"),
+     "Alors on danse (2021).mp4", 5267),
+    (Film(14921, "christopher-roth", "Podivné vraždy", "Christopher Roth", 2010, 100, "en"),
+     "Podivné vraždy (2010) CZ Dabing.mp4", 5268),
+    (Film(25874, "past-sins", "Hříchy minulosti", "Past Sins", 2006, 120, "en"),
+     "Hříchy minulosti (2006) CZ.mp4", 5463),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -282,6 +290,10 @@ def test_documented_miracle_dogs_edition_preserves_identity_and_quality_checks()
      "Poutníkova cesta (1978) Part 1.mp4", 3884),
     (Film(4737, "the-oath", "Eiðurinn", "The Oath", 2016, 110, "is"),
      "The Oath S01E01 (2018).mkv", 6238),
+    (Film(13215, "superfire", "Oheň", "Superfire", 2002, 210, "en"),
+     "Oheň (2002) Část 2.mp4", 10395),
+    (Film(25874, "past-sins", "Hříchy minulosti", "Past Sins", 2006, 120, "en"),
+     "Fatal Seduction S01E11 - Sins of the Past.mkv", 5463),
 ])
 def test_documented_shorter_editions_reject_other_films_parts_and_episodes(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -355,6 +367,9 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
      "Děti svého věku", 1999, "Děti svého věku (1999) CS FR (1080p).mp4", 7861),
     (Film(35216, "hunt-for-the-i-5-killer", "The Hunt for the I-5 Killer", None, 2011, 89, "en"),
      "Zabiják z dálnice I-5", 2011, "Zabiják z dálnice I-5 - 2011 - czdab.avi", 5121),
+    (Film(58512775, "gawain-and-the-green-knight", "Gawain and the Green Knight",
+          "Gawain and the Green Knight", 1973, 93, "en"),
+     "Sir Gawain a Zelený rytíř", 1973, "Sir Gawain a Zelený rytíř 1973.mp4", 5343),
 ])
 def test_documented_czech_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
