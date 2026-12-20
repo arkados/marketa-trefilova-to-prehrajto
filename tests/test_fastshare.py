@@ -787,3 +787,31 @@ def test_workflows_switch_the_source_host_by_repository_variable():
         assert "fastshare-password: ${{ secrets.FASTSHARE_PASSWORD }}" in workflow
         assert workflow.count("FASTSHARE_PASSWORD: ${{ secrets.FASTSHARE_PASSWORD }}") == workflow.count(
             "SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}")
+
+
+def test_title_the_source_does_not_list_is_not_searched_again_with_extra_words(monkeypatch):
+    film = Film(7, "film", "Unlisted Film", "Unlisted Film", 2001, 100, "en")
+    provider = FastShareEnglishProvider(None, None, english_titles={7: "Unlisted Film"})
+    terms = routed(monkeypatch, provider, {})
+    assert provider.search_candidates(film, time.monotonic() + 60) == []
+    # The year query and the plain title cannot be skipped; the suffix queries
+    # only narrow the plain title, which already lists nothing.
+    assert terms == ["Unlisted Film 2001", "Unlisted Film"]
+
+
+def test_listed_title_still_runs_every_narrowing_query(monkeypatch):
+    film = Film(8, "film", "Listed Film", "Listed Film", 2001, 100, "en")
+    provider = FastShareEnglishProvider(None, None, english_titles={8: "Listed Film"})
+    terms = routed(monkeypatch, provider, {"Listed Film": [api_file(5, "Listed Film (2001).mp4")]})
+    provider.search_candidates(film, time.monotonic() + 60)
+    assert terms == ["Listed Film 2001", "Listed Film", "Listed Film en", "Listed Film eng",
+                     "Listed Film cz titulky", "Listed Film cz tit"]
+
+
+def test_non_conjunctive_source_keeps_the_full_query_list(monkeypatch):
+    film = Film(9, "film", "Unlisted Film", "Unlisted Film", 2001, 100, "en")
+    provider = EnglishProvider(None, None, english_titles={9: "Unlisted Film"})
+    queried = []
+    monkeypatch.setattr(provider, "search_by_quality", lambda query: queried.append(query) or [])
+    provider.search_candidates(film, time.monotonic() + 60)
+    assert len(queried) == 6
