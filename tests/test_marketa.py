@@ -972,6 +972,14 @@ def test_documented_short_and_festival_editions_keep_identity_checks(film, title
     (Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
           None, 2009, 96, None),
      "Mickey Mouse Clubhouse Mickeys Big Splash (2009) S01E01.mp4", 5537, False),
+    (Film(13881, "vanocni-vrah", "Vánoční vrah", "The Merry Gentleman", 2008, 110, "en"),
+     "Vánoční vrah (2008) CZ Dabing.mp4", 5802, True),
+    (Film(13881, "vanocni-vrah", "Vánoční vrah", "The Merry Gentleman", 2008, 110, "en"),
+     "Vánoční vrah - The.Merry.Gentleman.2008.720p.BluRay.CZ.dabing.mkv", 5802, True),
+    (Film(13881, "vanocni-vrah", "Vánoční vrah", "The Merry Gentleman", 2008, 110, "en"),
+     "The Merry Gentlemen (2024).mp4", 5802, False),
+    (Film(13881, "vanocni-vrah", "Vánoční vrah", "The Merry Gentleman", 2008, 110, "en"),
+     "Vánoční vrah (2008) Part 1.mp4", 5802, False),
 ])
 def test_documented_distribution_editions_match_complete_films(film, title, duration, accepted):
     provider = FastShareEnglishProvider(
