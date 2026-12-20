@@ -193,6 +193,8 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
     (Film(81243925, "sinbad-and-the-caliph", "Sindibád a kalif z Bagdádu",
           "Simbad e il califfo di Bagdad", 1973, 101, "it"),
      "Simbad e il califfo di Bagdad (1973).mkv", 5266),
+    (Film(35531, "gruppenbild-mit-dame", "Gruppenbild mit Dame", None, 1977, 100, "de"),
+     "Gruppenbild mit Dame (1977) CZ Titulky.mp4", 5307),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -238,6 +240,34 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     queries.clear()
     assert provider.search_candidates(replace(film, year=2007), float("inf")) == []
     assert all("Vášeň" not in query for query in queries)
+
+
+@pytest.mark.parametrize(("film", "local_title", "release_year", "filename", "duration"), [
+    (Film(34620, "ach-du-lieber-harry", "Ach du lieber Harry", None, 1981, 85, "de"),
+     "Ach, milý Harry!", 1980, "Ach, milý Harry (1980) CZ Dabing.avi", 4812),
+    (Film(14250, "grandma-dearest", "Grandma Dearest", None, 2020, 87, "en"),
+     "Vražedná péče", 2020, "Vražedná péče (2020) thriller USA CZdab 1080p.mkv", 5002),
+])
+def test_documented_czech_title_finds_the_complete_edition(
+        monkeypatch, film, local_title, release_year, filename, duration):
+    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+
+    def search(query):
+        if query != f"{local_title} {release_year}":
+            return []
+        base = replace(candidate("1"), title=filename, duration_sec=duration)
+        return [base,
+                replace(base, source_id="2", title=f"{local_title} ({release_year + 3}).mkv"),
+                replace(base, source_id="3", title=f"{local_title} ({release_year}) Part 1.mkv"),
+                replace(base, source_id="4", title=f"{local_title}.mkv"),
+                replace(base, source_id="5", duration_sec=duration // 2)]
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["1"]
+    assert accepted[0].match_evidence["edition_reference"].startswith("https://")
 
 
 def test_discovery_uses_the_czech_release_title_of_premiere_affaire(monkeypatch):
