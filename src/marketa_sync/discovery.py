@@ -141,6 +141,9 @@ def probe_original(url: str) -> dict:
 class EnglishProvider(SdilejProvider):
     # FilmReview of the manual lookup queue; None keeps the plain matcher.
     review = None
+    # True when every word of a query must occur in a listed file name, so the
+    # files of "Title 2010" or "Title eng" are a subset of those of "Title".
+    conjunctive_search = False
 
     def __init__(self, *args, english_titles: dict[int, str], probe=probe_original, cache_path=None,
                  visual_inspector=None, visual_report_path=None, czech_audio=False, editions=None, runtime_reference=None, **kwargs):
@@ -369,26 +372,39 @@ class EnglishProvider(SdilejProvider):
         queries = []
         titles = dict.fromkeys(title for title in (english_title, film.original_title, film.title)
                                if title and slugify(title))
+        # Each query carries the title it extends, so that a title the source
+        # does not list at all is not searched again with extra words.
+        queries = []
         for title in titles:
-            queries.extend([f"{title} {film.year}" if film.year else title, title])
+            queries.extend([(f"{title} {film.year}" if film.year else title, title), (title, title)])
         for edition in self._documented_editions(film):
             release_year = edition["release_year"]
             if release_year != film.year:
-                queries.extend(f"{title} {release_year}" for title in titles)
+                queries.extend((f"{title} {release_year}", title) for title in titles)
             for title in edition.get("search_titles", ()):
-                queries.extend((f"{title} {release_year}", title))
+                queries.extend(((f"{title} {release_year}", title), (title, title)))
         if slugify(english_title):
-            queries.extend(f"{english_title} {suffix}" for suffix in ("en", "eng", "cz titulky", "cz tit"))
+            queries.extend((f"{english_title} {suffix}", english_title)
+                           for suffix in ("en", "eng", "cz titulky", "cz tit"))
         seen_queries = set()
+        unlisted_titles = set()
+        listed_titles = set()
         near_misses = []
-        for query in queries:
+        for query, base in queries:
             slug = slugify(query)
             if slug in seen_queries:
                 continue
             seen_queries.add(slug)
+            if self.conjunctive_search and slugify(base) in unlisted_titles and slug != slugify(base):
+                continue
             if time.monotonic() >= deadline:
                 raise SdilejError("English search incomplete; fallback deferred")
-            for candidate in self.search_by_quality(query):
+            found = self.search_by_quality(query)
+            if found:
+                listed_titles.add(slugify(base))
+            elif slug == slugify(base) and slug not in listed_titles:
+                unlisted_titles.add(slug)
+            for candidate in found:
                 if candidate.source_id in self.excluded_sources:
                     continue
                 match = self._match_search_candidate(film, candidate)
@@ -522,6 +538,10 @@ class EnglishProvider(SdilejProvider):
 
 class FastShareEnglishProvider(FastShareSource, EnglishProvider):
     """The same identity, audio and subtitle checks over FastShare files."""
+
+    # The FastShare API ANDs the words of a query (inception: 211 files,
+    # inception 2010: 66, inception eng: 3, inception xyzzyq: 0).
+    conjunctive_search = True
 
     def _match_search_candidate(self, film: Film, candidate: Candidate) -> MatchResult:
         match = super()._match_search_candidate(film, candidate)
