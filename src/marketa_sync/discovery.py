@@ -31,10 +31,10 @@ from .media.models import SINGLE_SOURCE_POLICY
 LEGACY_POLICY = "english-subtitles-first-v1"
 POLICY = "original-subtitles-first-v2"
 
-# TV releases sometimes insert a dotted genre and country list before the year.
+# TV releases sometimes insert a dotted genre and country list or a country name before the year.
 EDITION_LABEL = re.compile(
-    r"\s*[-–—]\s*(?:(?:drama|thriller|krimi|komedie|horor)\.){1,3}"
-    r"(?:(?:us|usa|gb|uk|fr|it|de|ca|kan)\.){1,3}$", re.I,
+    r"(?:\s*[-–—]\s*(?:(?:drama|thriller|krimi|komedie|horor)\.){1,3}"
+    r"(?:(?:us|usa|gb|uk|fr|it|de|ca|kan)\.){1,3}|\s+(?:velk[áa]\s+)?brit[áa]nie)\s*$", re.I,
 )
 EDITION_TRACK_SUFFIX = re.compile(
     r"[ ._-]+(?:web[ ._-]?dl|webrip|bluray|bdrip|dvdrip|hdtv)"
