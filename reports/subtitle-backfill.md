@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-20T23:39:15.372550+00:00
+Poslední aktualizace (UTC): 2026-12-20T23:39:24.156288+00:00
 
 Zkontrolováno videí: 842. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 674, `attached_verified`: 28, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `pending`: 1, `source_provider_inactive`: 30, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 78, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 674, `attached_verified`: 28, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `source_provider_inactive`: 30, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 79, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -106,6 +106,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 3. Důvod
 | [Tenebrae (Tenebre) 1080p CZ Titulky](https://prehraj.to/tenebrae-tenebre-1080p-cz-titulky-mkv/621ba6916f09d5d0) (ID 30985350) | [Sdílej 11416033](https://sdilej.cz/11416033/tenebre-tenebrae-1982-titulky.cz.1080p.mkv) | target_unavailable | 2026-12-20T23:19:42.613137+00:00 |
 | [The 33 720p CZ titulky](https://prehraj.to/the-33-720p-cz-titulky-mkv/5becb0838f958235) (ID 31009004) | [Sdílej 33551012](https://sdilej.cz/33551012/33-zivotu-2015-cz-dab-720p.mkv) | target_unavailable | 2026-12-20T23:30:40.988240+00:00 |
 | [The Altar Boys (Ministranci) 1080p CZ titulky](https://prehraj.to/the-altar-boys-ministranci-1080p-cz-titulky-mkv/5da6c7a33d711296) (ID 32222383) | [Sdílej fastshare:33653276](https://fastshare.cloud/33653276/ministranci-2025-1080p-cz.tit.mkv) | target_unavailable | 2026-12-20T22:39:12.952399+00:00 |
+| [The Dead Don't Hurt 1080p CZ titulky](https://prehraj.to/the-dead-don-t-hurt-1080p-cz-titulky-mkv/ad1255c649367ee5) (ID 32313936) | [Sdílej fastshare:29443018](https://fastshare.cloud/29443018/the.dead.dont.hurt.2023.1080p.webrip.ddp5.1.x265.10bit-leon.-en-subs-cz-en-.mkv) | target_unavailable | 2026-12-20T23:39:24.156145+00:00 |
 | [The Earth Is a Sinful Song (Maa on syntinen laulu) 1080p CZ titulky](https://prehraj.to/the-earth-is-a-sinful-song-maa-on-syntinen-laulu-1080p-cz-titulky-mkv/3b79326a1e6a180d) (ID 32242937) | [Sdílej fastshare:33589776](https://fastshare.cloud/33589776/zeme-je-hrisna-pisen-the-earth-is-a-sinful-song-1973-bdremux-1080p.mkv) | target_unavailable | 2026-12-20T22:18:06.466076+00:00 |
 | [The Fighter 1080p CZ Titulky](https://prehraj.to/the-fighter-1080p-cz-titulky-mkv/d534f89e529377c9) (ID 30705917) | [Sdílej 34732235](https://sdilej.cz/34732235/the-fighter-2010-bdrip-1080p-cz-en.mkv) | upload_unconfirmed | 2026-12-20T22:59:32.097955+00:00 |
 | [The Gangster, the Cop, the Devil (AgInJeon) 1080p CZ titulky](https://prehraj.to/the-gangster-the-cop-the-devil-1080p-cz-titulky-mkv/5b70f3475e836bb0) (ID 30984719) | [Sdílej 11947495](https://sdilej.cz/11947495/the-gangster-the-cop-the-devil-2019.hd1080p-cz-titulky.mkv) | target_unavailable | 2026-12-20T23:19:33.552555+00:00 |
