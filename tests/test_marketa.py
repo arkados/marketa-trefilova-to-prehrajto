@@ -12,6 +12,7 @@ from marketa_sync.cli import make_pipeline, ordered_plans, followup_report, drai
 from marketa_sync.discovery import choose_english, display_name, POLICY, LEGACY_POLICY, EnglishProvider
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.media.prehrajto import _uploaded_video_id_from_html, login, PrehrajtoError
+from marketa_sync.media.ranking import quality_acceptable
 from marketa_sync.media.state import StateStore
 from marketa_sync.media.subtitle_backfill import Backfill, source_map
 from marketa_sync.media.subtitle_media import SubtitleUnavailable
@@ -235,6 +236,8 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Yankee.Zulu.1993.1080p.WEB-DL.x264.mkv", 5381),
     (Film(17349, "a-womans-nightmare", "Soumrak letní lásky", "A Woman's Nightmare", 2018, 83, None),
      "Soumrak letní lásky (2019) CZ Dabing.mp4", 5059),
+    (Film(24911, "miracle-dogs", "Zázrační pejsci", "Miracle Dogs", 2003, 120, "en"),
+     "Zázrační pejsci (2003) CZ Dabing.mp4", 5407),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -246,6 +249,24 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG
     assert match.evidence["edition_reference"].startswith("https://")
+
+
+def test_documented_miracle_dogs_edition_preserves_identity_and_quality_checks():
+    film = Film(24911, "miracle-dogs", "Zázrační pejsci", "Miracle Dogs", 2003, 120, "en")
+    provider = EnglishProvider(None, None, english_titles={24911: "Miracle Dogs"},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+    for title in (
+        "Zázrační pejsci 2 (2006) CZ Dabing.mp4",
+        "Zázrační pejsci (2013) CZ Dabing.mp4",
+        "Zázrační pejsci (2003) Part 1.mp4",
+    ):
+        assert provider._match(film, title, 5407).tier is MatchTier.REJECT
+
+    low_quality_copy = replace(candidate(), title="Zázrační pejsci (2003) CZ Dabing.mp4",
+                               duration_sec=5407, size_bytes=541_000_000, width=512, height=384,
+                               video_codec="h264")
+    assert not quality_acceptable(low_quality_copy)
 
 
 @pytest.mark.parametrize("filename", [
