@@ -848,6 +848,10 @@ def test_documented_woodstock_edition_rejects_other_year_and_shorter_files(title
 @pytest.mark.parametrize(
     ("film", "title", "duration", "accepted"),
     [
+        (Film(15269, "taped", "Nahranej", "Taped", 2012, 90, "nl"),
+         "Nahranej (2012) CZ Dabing.mp4", 4851, True),
+        (Film(15269, "taped", "Nahranej", "Taped", 2012, 90, "nl"),
+         "Greystone Park - The Asylum Tapes (2012) cz.tit.avi", 4740, False),
         (Film(35508, "flight-of-black-angel", "Let černého anděla", "Flight of Black Angel", 1991, 115, "en"),
          "Let.cierneho.anjela.1991.cz.avi", 5865, True),
         (Film(35508, "flight-of-black-angel", "Let černého anděla", "Flight of Black Angel", 1991, 115, "en"),
