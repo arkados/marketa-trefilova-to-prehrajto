@@ -996,6 +996,18 @@ def test_documented_short_and_festival_editions_keep_identity_checks(film, title
      "The Omro Heist (2025) CZ Titulky.mp4", 5815, True),
     (Film(31501, "the-omro-heist", "The Omro Heist", None, 2025, 120, "en"),
      "The Omro Heist (2025) CZ Titulky.mp4", 4920, False),
+    (Film(14468, "doc-west", "Nejlepší vyhrává", "Doc West", 2009, 180, "en"),
+     "Nejlepší vyhrává (2009) (Hrají Terence Hill,Ornella Muti) Full HD CZ dab.mkv", 5992, True),
+    (Film(14468, "doc-west", "Nejlepší vyhrává", "Doc West", 2009, 180, "en"),
+     "Doc West 2 (2009).mkv", 5992, False),
+    (Film(14468, "doc-west", "Nejlepší vyhrává", "Doc West", 2009, 180, "en"),
+     "Doc (1971) West CZ.avi", 6090, False),
+    (Film(28563, "learning-to-drive", "Řidičský průkaz", "Learning to Drive", 2014, 105, "en"),
+     "Řidičský průkaz (2014) CZ.mkv", 5412, True),
+    (Film(28563, "learning-to-drive", "Řidičský průkaz", "Learning to Drive", 2014, 105, "en"),
+     "Řidičský průkaz (2014) Part 1.mkv", 5412, False),
+    (Film(28563, "learning-to-drive", "Řidičský průkaz", "Learning to Drive", 2014, 105, "en"),
+     "Řidičský průkaz (2014) CZ.mkv", 4200, False),
 ])
 def test_documented_distribution_editions_match_complete_films(film, title, duration, accepted):
     provider = FastShareEnglishProvider(
