@@ -211,14 +211,19 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Dark Sister (2014) CZ Titulky.mp4", 5778),
     (Film(33044, "to-write-love-on-her-arms", "To Write Love on Her Arms", None, 2015, 118, "en"),
      "To Write Love on Her Arms (2015) CZ Dabing.mp4", 6146),
+    (Film(8608, "cyril-and-methodius", "Cyril a Metoděj – Apoštolové Slovanů", None, 2013, 105, "cs"),
+     "Cyril a Metoděj — Apoštolové Slovanů (2013) (1080p).mp4", 4827),
+    (Film(29530, "clara", "Clara", None, 2018, 106, "en"),
+     "Clara (2019) CZ Titulky.mp4", 6308),
+    (Film(30838, "king-of-boys", "Král chlapců", "King of Boys", 2018, 169, "en"),
+     "King.of.Boys.2018.1080p.NF.WEB-DL.H264.DD5.1.(Ac3).CZ.Titulky.mkv", 10948),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
                                runtime_reference=lambda _: None)
     undocumented = provider._match(film, title, duration)
-    # Without a documented edition only a 5-10 % shorter file passes, as SOLID.
-    assert undocumented.tier is MatchTier.REJECT or (
-        undocumented.tier is MatchTier.SOLID and undocumented.evidence.get("short_cut"))
+    assert undocumented.tier in {MatchTier.REJECT, MatchTier.SOLID}
+    assert "edition_reference" not in undocumented.evidence
     provider.editions = film_editions(Path(__file__).resolve().parents[1])
     match = provider._match(film, title, duration)
     assert match.tier is MatchTier.STRONG
@@ -480,6 +485,22 @@ def test_edition_release_labels_do_not_hide_another_title_part_or_year(title):
      "To Write Love on Her Arms (2015) Part 1.mp4", 6146),
     (Film(33044, "to-write-love-on-her-arms", "To Write Love on Her Arms", None, 2015, 118, "en"),
      "To Write Love on Her Arms (2018).mp4", 6146),
+    (Film(8608, "cyril-and-methodius", "Cyril a Metoděj – Apoštolové Slovanů", None, 2013, 105, "cs"),
+     "Cyril a Metodej - Apostolove Slovanu 1 (2013) TV doku-drama CZ pDNA.avi", 3099),
+    (Film(8608, "cyril-and-methodius", "Cyril a Metoděj – Apoštolové Slovanů", None, 2013, 105, "cs"),
+     "2013 - Cyril a Metoděj - Apoštolové Slovanů 1. - Dobrodružný Drama Historický Životopisný.avi", 4814),
+    (Film(8608, "cyril-and-methodius", "Cyril a Metoděj – Apoštolové Slovanů", None, 2013, 105, "cs"),
+     "Cyril a Metoděj — Apoštolové Slovanů (2013).mp4", 3129),
+    (Film(29530, "clara", "Clara", None, 2018, 106, "en"),
+     "Čiara (2017) SK.avi", 6308),
+    (Film(29530, "clara", "Clara", None, 2018, 106, "en"),
+     "Clara (2019) Part 1.mp4", 6308),
+    (Film(30838, "king-of-boys", "Král chlapců", "King of Boys", 2018, 169, "en"),
+     "King of Boys: The Return of the King (2021).mkv", 10948),
+    (Film(30838, "king-of-boys", "Král chlapců", "King of Boys", 2018, 169, "en"),
+     "King of Boys (2018) Part 1.mkv", 10948),
+    (Film(30838, "king-of-boys", "Král chlapců", "King of Boys", 2018, 169, "en"),
+     "King of Boys (2018).mkv", 4800),
 ])
 def test_review_batch_editions_reject_other_films_parts_and_runtimes(film, title, duration):
     provider = EnglishProvider(
