@@ -180772,14 +180772,6 @@
           "source_id": "fastshare:32222386",
           "target_video_id": "32281789",
           "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-19T21:36:14.139361+00:00"
-        },
-        {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "fastshare:32222386",
-          "target_video_id": "32281789",
-          "reason": "Target reconciliation unavailable; retry deferred",
           "attempted_at": "2026-12-19T22:00:23.643634+00:00"
         },
         {
@@ -180788,12 +180780,19 @@
           "target_video_id": "32281789",
           "permanent": false,
           "attempted_at": "2026-12-19T22:12:42.040280+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:32222386",
+          "target_video_id": "32281789",
+          "permanent": false,
+          "attempted_at": "2026-12-20T04:47:52.977661+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:32222386",
         "display_name": "Music from Mars (Hudba z Marsu) SD CZ Dabing",
-        "planned_at": "2026-12-20T03:59:36.124310+00:00"
+        "planned_at": "2026-12-20T04:47:48.044149+00:00"
       },
       "previous_target_id": "32281789",
       "prepared": {
@@ -214982,7 +214981,12 @@
       "attempts": []
     },
     "31550": {
-      "attempts": []
+      "attempts": [],
+      "last_plan": {
+        "source_id": "fastshare:31726371",
+        "display_name": "Passion in the Desert SD CZ Dabing",
+        "planned_at": "2026-12-20T04:47:48.605162+00:00"
+      }
     },
     "27781": {
       "attempts": []
@@ -517734,5 +517738,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:47:37.679365+00:00"
+  "updated_at": "2026-12-20T04:47:52.977676+00:00"
 }
