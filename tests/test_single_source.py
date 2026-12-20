@@ -116,15 +116,21 @@ def test_fastshare_one_hour_search_runtime_requires_original_file_check(
 
 
 @pytest.mark.parametrize("size,expected", [(800_000_000, "verified"), (250_000_000, "not_found")])
-def test_lone_edition_with_genre_and_country_still_checks_media(tmp_path, monkeypatch, size, expected):
+@pytest.mark.parametrize("title,edition", [
+    ("The Film - komedie.Fr.It.US.2000.TVRip.CZ.mkv", True),
+    ("The Film (2000) CZ.mkv", True),
+    ("The Film (2000) CZ.mkv", False),
+])
+def test_lone_source_with_alternative_runtime_still_checks_media(
+    tmp_path, monkeypatch, size, expected, title, edition
+):
     film, _ = setup(tmp_path)
-    title = "The Film - komedie.Fr.It.US.2000.TVRip.CZ.mkv"
     source = replace(candidate("fastshare:123"), title=title, duration_sec=4920)
     provider = FastShareEnglishProvider(
         None, SimpleNamespace(detect_consensus=lambda *args, **kwargs: ("cs", 0.99)),
-        english_titles={1: film.title}, czech_audio=True, runtime_reference=lambda _: None,
+        english_titles={1: film.title}, czech_audio=True, runtime_reference=lambda _: None if edition else 82,
         editions={"1": [{"catalog_year": 2000, "release_year": 2000, "runtime_min": 82,
-                         "reference": "https://example.test/edition"}]},
+                         "reference": "https://example.test/edition"}]} if edition else None,
         probe=lambda _: {
             "streams": [{"codec_type": "audio", "tags": {"language": "ces"}},
                         {"codec_type": "video", "width": 960, "height": 540, "codec_name": "hevc"}],
