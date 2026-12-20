@@ -238,6 +238,12 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Soumrak letní lásky (2019) CZ Dabing.mp4", 5059),
     (Film(24911, "miracle-dogs", "Zázrační pejsci", "Miracle Dogs", 2003, 120, "en"),
      "Zázrační pejsci (2003) CZ Dabing.mp4", 5407),
+    (Film(32262, "pilgrims-progress", "Poutníkova cesta", "Pilgrim's Progress", 1978, 72, "en"),
+     "Poutníkova cesta (1978).mp4", 3884),
+    (Film(4737, "the-oath", "Eiðurinn", "The Oath", 2016, 110, "is"),
+     "Eiðurinn (2016) SK Dabing.mp4", 6233),
+    (Film(9767, "deadly-ex-next-door", "Eskalace smrti", "Deadly Ex Next Door", 2022, 90, "en"),
+     "Eskalace smrti-thriller.Kan.2022.TVRip.CZ.mkv", 4734),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -267,6 +273,21 @@ def test_documented_miracle_dogs_edition_preserves_identity_and_quality_checks()
                                duration_sec=5407, size_bytes=541_000_000, width=512, height=384,
                                video_codec="h264")
     assert not quality_acceptable(low_quality_copy)
+
+
+@pytest.mark.parametrize(("film", "title", "duration"), [
+    (Film(32262, "pilgrims-progress", "Poutníkova cesta", "Pilgrim's Progress", 1978, 72, "en"),
+     "The Pilgrims Progress (2019).mp4", 6520),
+    (Film(32262, "pilgrims-progress", "Poutníkova cesta", "Pilgrim's Progress", 1978, 72, "en"),
+     "Poutníkova cesta (1978) Part 1.mp4", 3884),
+    (Film(4737, "the-oath", "Eiðurinn", "The Oath", 2016, 110, "is"),
+     "The Oath S01E01 (2018).mkv", 6238),
+])
+def test_documented_shorter_editions_reject_other_films_parts_and_episodes(film, title, duration):
+    provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
+                               editions=film_editions(Path(__file__).resolve().parents[1]),
+                               runtime_reference=lambda _: None)
+    assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize("filename", [
@@ -332,6 +353,8 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
      "Facka", 1974, "Facka 1974 Isabelle Adjani Cz Fr dabong Zdeno791.mkv", 6236),
     (Film(97442683, "children-of-the-century", "Děti století", "Les Enfants du Siècle", 1999, 135, "fr"),
      "Děti svého věku", 1999, "Děti svého věku (1999) CS FR (1080p).mp4", 7861),
+    (Film(35216, "hunt-for-the-i-5-killer", "The Hunt for the I-5 Killer", None, 2011, 89, "en"),
+     "Zabiják z dálnice I-5", 2011, "Zabiják z dálnice I-5 - 2011 - czdab.avi", 5121),
 ])
 def test_documented_czech_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -508,6 +531,20 @@ def test_edition_release_labels_do_not_hide_another_title_part_or_year(title):
                                runtime_reference=lambda _: None,
                                editions=film_editions(Path(__file__).resolve().parents[1]))
     assert provider._match(film, title, 4879).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize("title", [
+    "Eskalace smrti 2-thriller.Kan.2022.TVRip.CZ.mkv",
+    "Eskalace smrti-thriller.Kan.2019.TVRip.CZ.mkv",
+    "Eskalace smrti-thriller.Kan.2022.Part.1.TVRip.CZ.mkv",
+    "Eskalace smrti-thriller.Kane.2022.TVRip.CZ.mkv",
+])
+def test_local_country_abbreviation_preserves_title_year_and_part_checks(title):
+    film = Film(9767, "deadly-ex-next-door", "Eskalace smrti", "Deadly Ex Next Door", 2022, 90, "en")
+    provider = EnglishProvider(None, None, english_titles={9767: "Deadly Ex Next Door"},
+                               runtime_reference=lambda _: None,
+                               editions=film_editions(Path(__file__).resolve().parents[1]))
+    assert provider._match(film, title, 4734).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize(("film", "title", "duration"), [
