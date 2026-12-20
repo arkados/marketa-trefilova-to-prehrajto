@@ -1022,6 +1022,30 @@ def test_documented_distribution_editions_match_complete_films(film, title, dura
         assert match.tier is MatchTier.REJECT
 
 
+@pytest.mark.parametrize(("title", "duration", "accepted"), [
+    ("Až na konec světa CZ dabing (2023).mkv", 7429, True),
+    ("The Dead Don't Hurt (2023) CZ dabing.mkv", 7429, True),
+    ("The Dead Dont Hurt (2023) CZtit V OBRAZE 1080p.mkv", 7772, True),
+    ("Až na konec světa (1991) scifi czdab.avi", 9060, False),
+    ("Až na konec světa (2005) CZ.avi", 7772, False),
+    ("Až na konec světa (2023) Part 1.mkv", 7429, False),
+    ("The Dead Don't Hurt (2023) CZ dabing.mkv", 5400, False),
+])
+def test_documented_festival_year_and_runtime_preserve_film_identity(title, duration, accepted):
+    film = Film(34172, "the-dead-dont-hurt", "Až na konec světa", "The Dead Don't Hurt",
+                2024, 130, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    match = provider._match(film, title, duration)
+    if accepted:
+        assert match.tier is MatchTier.STRONG
+        assert match.evidence.get("edition_reference")
+    else:
+        assert match.tier is MatchTier.REJECT
+
+
 def test_same_series_runtime_and_year_still_require_the_right_subtitle():
     film = Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
                 None, 2009, 96, None)
