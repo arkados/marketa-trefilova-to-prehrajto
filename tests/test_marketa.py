@@ -9,7 +9,7 @@ import pytest
 
 from marketa_sync.catalog import EnglishTitles, VariantSourceStore, combined_title, film_editions, import_sources, named_films
 from marketa_sync.cli import make_pipeline, ordered_plans, followup_report, drain_queue, checkpoint_paths, prepare, run_subtitles
-from marketa_sync.discovery import choose_english, display_name, POLICY, LEGACY_POLICY, EnglishProvider
+from marketa_sync.discovery import choose_english, display_name, POLICY, LEGACY_POLICY, EnglishProvider, FastShareEnglishProvider
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.media.prehrajto import _uploaded_video_id_from_html, login, PrehrajtoError
 from marketa_sync.media.ranking import quality_acceptable
@@ -890,6 +890,39 @@ def test_documented_woodstock_edition_rejects_other_year_and_shorter_files(title
 )
 def test_documented_short_and_festival_editions_keep_identity_checks(film, title, duration, accepted):
     provider = EnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    match = provider._match(film, title, duration)
+    if accepted:
+        assert match.tier is MatchTier.STRONG
+        assert match.evidence.get("edition_reference")
+    else:
+        assert match.tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "title", "duration", "accepted"), [
+    (Film(16824, "eternal-beauty", "Věčná krása", "Eternal Beauty", 2019, 94, "en"),
+     "Věčná krása (2020) CZ Dabing.mp4", 5646, True),
+    (Film(16824, "eternal-beauty", "Věčná krása", "Eternal Beauty", 2019, 94, "en"),
+     "Komisařka Florence S07E01 Věčná krása (2020).mp4", 5646, False),
+    (Film(16824, "eternal-beauty", "Věčná krása", "Eternal Beauty", 2019, 94, "en"),
+     "Věčná krása (2020) část 1.mp4", 5646, False),
+    (Film(32267, "the-last-challenge", "The Last Challenge", "The Last Challenge", 1967, 105, "en"),
+     "The Last Challenge (1967).mp4", 5508, True),
+    (Film(32267, "the-last-challenge", "The Last Challenge", "The Last Challenge", 1967, 105, "en"),
+     "The Last Challenge (1967).mp4", 5200, False),
+    (Film(32267, "the-last-challenge", "The Last Challenge", "The Last Challenge", 1967, 105, "en"),
+     "The Last Challenge (1967) Part 2.mp4", 5508, False),
+    (Film(32873, "catherine-the-great", "Kateřina Veliká", "Catherine the Great", 1996, 180, "en"),
+     "Kateřina Veliká (1996) CZ.mp4", 6139, True),
+    (Film(32873, "catherine-the-great", "Kateřina Veliká", "Catherine the Great", 1996, 180, "en"),
+     "Kateřina Veliká (1996) 2.díl.mp4", 6139, False),
+    (Film(32873, "catherine-the-great", "Kateřina Veliká", "Catherine the Great", 1996, 180, "en"),
+     "Catherine the Great (2019).mp4", 6139, False),
+])
+def test_documented_distribution_editions_match_complete_films(film, title, duration, accepted):
+    provider = FastShareEnglishProvider(
         None, None, english_titles={film.cr_film_id: film.original_title},
         runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
     )

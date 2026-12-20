@@ -40,7 +40,9 @@ EDITION_TRACK_SUFFIX = re.compile(
     r"[ ._-]+(?:web[ ._-]?dl|webrip|bluray|bdrip|dvdrip|hdtv)"
     r"(?:[ ._-]+(?:cs|cz|sk|en|eng|fr|fra|fre|de|ger|it|ita|ru|rus|pl|pol)){1,3}[ ._-]*$", re.I,
 )
-EDITION_PART = re.compile(r"^(?:part|cast|dil)\s*(?:\d+|i{1,3}|iv|v)\b")
+EDITION_PART = re.compile(
+    r"^(?:(?:part|cast|dil)\s*(?:\d+|i{1,3}|iv|v)|\d+\s*(?:cast|dil))\b"
+)
 
 LANGUAGE_CODES = {
     "eng": "en", "english": "en", "ces": "cs", "cze": "cs", "cz": "cs",
