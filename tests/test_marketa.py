@@ -217,6 +217,10 @@ def candidate(source_id="123", language="en", width=1920, subtitles=False):
      "Clara (2019) CZ Titulky.mp4", 6308),
     (Film(30838, "king-of-boys", "Král chlapců", "King of Boys", 2018, 169, "en"),
      "King.of.Boys.2018.1080p.NF.WEB-DL.H264.DD5.1.(Ac3).CZ.Titulky.mkv", 10948),
+    (Film(11340, "golem", "Golem", "Golem", 1980, 93, "pl"),
+     "Golem (1980) CZ Dabing.mp4", 5210),
+    (Film(22666, "champions", "Závod se smrtí", "Champions", 1984, 106, "en"),
+     "Závod se smrtí (1984) CZ Titulky.mp4", 6856),
 ])
 def test_documented_film_edition_passes_discovery_match(film, title, duration):
     provider = EnglishProvider(None, None, english_titles={film.cr_film_id: film.title},
@@ -501,6 +505,18 @@ def test_edition_release_labels_do_not_hide_another_title_part_or_year(title):
      "King of Boys (2018) Part 1.mkv", 10948),
     (Film(30838, "king-of-boys", "Král chlapců", "King of Boys", 2018, 169, "en"),
      "King of Boys (2018).mkv", 4800),
+    (Film(11340, "golem", "Golem", "Golem", 1980, 93, "pl"),
+     "Golem (1936).mp4", 5210),
+    (Film(11340, "golem", "Golem", "Golem", 1980, 93, "pl"),
+     "The Golem (2018).mp4", 5210),
+    (Film(11340, "golem", "Golem", "Golem", 1980, 93, "pl"),
+     "Golem (1980) Part 1.mp4", 5210),
+    (Film(22666, "champions", "Závod se smrtí", "Champions", 1984, 106, "en"),
+     "Champions (2023) CZ Titulky.mp4", 6856),
+    (Film(22666, "champions", "Závod se smrtí", "Champions", 1984, 106, "en"),
+     "Kurýr S01E11 - Závod se smrtí (1984).mp4", 6856),
+    (Film(22666, "champions", "Závod se smrtí", "Champions", 1984, 106, "en"),
+     "Závod se smrtí (1984) Part 1.mp4", 6856),
 ])
 def test_review_batch_editions_reject_other_films_parts_and_runtimes(film, title, duration):
     provider = EnglishProvider(
