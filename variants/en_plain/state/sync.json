@@ -217488,14 +217488,6 @@
     "31236": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "fastshare:34713795",
-          "target_video_id": "32222060",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-18T11:55:11.626612+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "fastshare:34713795",
           "target_video_id": "32222060",
@@ -217508,12 +217500,19 @@
           "target_video_id": "32222060",
           "permanent": false,
           "attempted_at": "2026-12-19T12:21:44.952025+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:34713795",
+          "target_video_id": "32222060",
+          "permanent": false,
+          "attempted_at": "2026-12-20T12:22:13.957325+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34713795",
         "display_name": "The Last Letter (2020) CZ Dabing.mp4",
-        "planned_at": "2026-12-19T12:21:41.444250+00:00",
+        "planned_at": "2026-12-20T12:22:09.772292+00:00",
         "preserve_source_name": true
       },
       "previous_target_id": "32222060",
@@ -223177,5 +223176,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-20T09:38:23.841681+00:00"
+  "updated_at": "2026-12-20T12:22:13.957341+00:00"
 }
