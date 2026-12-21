@@ -1051,6 +1051,34 @@ def test_documented_festival_year_and_runtime_preserve_film_identity(title, dura
 
 
 @pytest.mark.parametrize(("film", "title", "duration", "accepted"), [
+    (Film(11289, "", "To já ne, to on", "C'est pas moi, c'est lui", 1980, 105, "fr"),
+     "To já ne, to on (1980) CS (1080p).mp4", 5416, True),
+    (Film(11289, "", "To já ne, to on", "C'est pas moi, c'est lui", 1980, 105, "fr"),
+     "To já ne, to on (1980) část 1.mp4", 5416, False),
+    (Film(11289, "", "To já ne, to on", "C'est pas moi, c'est lui", 1980, 105, "fr"),
+     "C'est pas moi (2024).mkv", 5416, False),
+    (Film(31953, "", "Rodina policajtů III", "Family of Cops III", 1999, 120, "en"),
+     "Rodina policajtů 3 - Podezření (1999) [juraison+].avi", 5208, True),
+    (Film(31953, "", "Rodina policajtů III", "Family of Cops III", 1999, 120, "en"),
+     "Rodina policajtů II (1997) CZ.mp4", 5208, False),
+    (Film(31953, "", "Rodina policajtů III", "Family of Cops III", 1999, 120, "en"),
+     "Rodina policajtů 3 - Podezření (1999) 2.díl.avi", 5208, False),
+])
+def test_documented_distributor_and_tv_editions_keep_full_film_identity(
+        film, title, duration, accepted):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    match = provider._match(film, title, duration)
+    if accepted:
+        assert match.tier is MatchTier.STRONG
+        assert match.evidence.get("edition_reference")
+    else:
+        assert match.tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "title", "duration", "accepted"), [
     (Film(21161, "final-descent", "Katastrofa letu č.19", "Final Descent", 1997, 100, "en"),
      "Katastrofa letu č. 19 =1997-TV-CZ.avi", 5213, True),
     (Film(21161, "final-descent", "Katastrofa letu č.19", "Final Descent", 1997, 100, "en"),
