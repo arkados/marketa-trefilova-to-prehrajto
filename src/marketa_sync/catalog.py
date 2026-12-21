@@ -146,11 +146,8 @@ class EnglishTitles:
         self.session.headers.update({"User-Agent": USER_AGENT})
 
     def get(self, film: dict) -> str | None:
-        override = self.overrides.get(str(film["cr_film_id"]))
-        if override:
-            return override["title"]
-        cached = self.rows.get(str(film["cr_film_id"]), {})
-        return cached.get("title")
+        key = str(film["cr_film_id"])
+        return self.overrides.get(key, {}).get("title") or self.rows.get(key, {}).get("title")
 
     def fallback_title(self, film: dict) -> str | None:
         """Name for films without a resolved English title: the original title
@@ -181,7 +178,10 @@ class EnglishTitles:
         return None
 
     def original_language(self, film: dict) -> str | None:
-        for language in (film.get("original_language"), self.rows.get(str(film["cr_film_id"]), {}).get("original_language")):
+        key = str(film["cr_film_id"])
+        for language in (film.get("original_language"),
+                         self.overrides.get(key, {}).get("original_language"),
+                         self.rows.get(key, {}).get("original_language")):
             if isinstance(language, str) and re.fullmatch(r"[a-z]{2}", language):
                 return language
         return None

@@ -399,6 +399,8 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     (Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
           None, 2009, 96, None),
      "Mickeyho velká koupačka", 2009, "Mickeyho velka koupacka (2009).mp4", 5510),
+    (Film(16507, "gold-rush-gang", "Zlato na kolejích", "เขาชุมทอง คะนองชุมโจร", 2025, 120, None),
+     "Gold Rush Gang", 2025, "Gold Rush Gang 2025 1080p cz tit by PEFTO⭐⭐⭐.mkv", 7222),
 ])
 def test_documented_release_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -1104,6 +1106,12 @@ def test_documented_distributor_and_tv_editions_keep_full_film_identity(
     (Film(52345381, "a-costa-rican-wedding", "Svatba v Kostarice",
           "A Costa Rican Wedding", 2025, 84, None),
      "A Costa Rican Wedding (2024) Trailer.mkv", 120, False),
+    (Film(38158207, "alien-contact", "V říši manty obrovské", "Alien Contact", 2024, 51, None),
+     "V risi manty obrovske (2023)(CZ)[TvRip][1080p].mkv", 3039, True),
+    (Film(38158207, "alien-contact", "V říši manty obrovské", "Alien Contact", 2024, 51, None),
+     "V risi manty obrovske (2023) 2.díl.mkv", 3039, False),
+    (Film(38158207, "alien-contact", "V říši manty obrovské", "Alien Contact", 2024, 51, None),
+     "Alien Contact (2018).mkv", 3039, False),
 ])
 def test_documented_broadcast_and_streaming_editions_match_complete_films(
         film, title, duration, accepted):
@@ -1223,6 +1231,49 @@ def test_original_title_is_not_assumed_to_be_english(tmp_path):
     titles=EnglishTitles(tmp_path)
     row={"cr_film_id":1,"title":"Amélie","original_title":"Le Fabuleux Destin d'Amélie Poulain"}
     assert titles.get(row) is None
+
+
+@pytest.mark.parametrize(("tag", "detected_language", "accepted"), [
+    ("tha", "th", True),
+    ("eng", "en", False),
+    ("und", "en", False),
+])
+def test_documented_original_language_checks_default_audio(
+        monkeypatch, tag, detected_language, accepted):
+    root = Path(__file__).resolve().parents[1]
+    film_id = 16507
+    title = "Gold Rush Gang 2025 1080p cz tit by PEFTO.mkv"
+    row = {"cr_film_id": film_id, "title": "Zlato na kolejích",
+           "original_title": "เขาชุมทอง คะนองชุมโจร", "year": 2025, "runtime_min": 120}
+    titles = EnglishTitles(root)
+    titles.rows = {}
+    films, _ = named_films([row], titles)
+    assert titles.get(row) is None
+    assert films[0].original_language == "th"
+
+    source = replace(candidate(), title=title, duration_sec=7222)
+    preferred = []
+
+    def detect(_url, _seconds, *, preferred_language):
+        preferred.append(preferred_language)
+        return detected_language, 0.99
+
+    detector = SimpleNamespace(detect_consensus=detect)
+    probe = lambda _: {"streams": [
+        {"codec_type": "video", "width": 1920, "height": 1080, "codec_name": "h264"},
+        {"codec_type": "audio", "tags": {"language": tag}, "disposition": {"default": 1}},
+        {"codec_type": "subtitle", "codec_name": "subrip", "index": 2, "tags": {"language": "ces"}},
+    ]}
+    provider = EnglishProvider(None, detector, english_titles={film_id: titles.name_title(row)},
+                               editions=film_editions(root), probe=probe)
+    monkeypatch.setattr(provider, "detail_page", lambda item: ("", replace(item, download_url="local-fixture")))
+    result = provider.verify_english(films[0], source)
+    if accepted:
+        assert result.audio_language == "th"
+        assert result.match_evidence["marketa"]["czech_subtitles"] is True
+    else:
+        assert result is None
+    assert preferred == ([] if tag == "eng" else ["th"])
 
 
 def test_film_without_english_title_is_named_by_original_then_czech_title(tmp_path):

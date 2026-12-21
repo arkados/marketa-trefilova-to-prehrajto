@@ -48,7 +48,7 @@ LANGUAGE_CODES = {
     "eng": "en", "english": "en", "ces": "cs", "cze": "cs", "cz": "cs",
     "jpn": "ja", "kor": "ko", "zho": "zh", "chi": "zh", "cmn": "zh",
     "deu": "de", "ger": "de", "fra": "fr", "fre": "fr", "ita": "it",
-    "spa": "es", "rus": "ru", "por": "pt", "hin": "hi", "ara": "ar",
+    "spa": "es", "rus": "ru", "por": "pt", "hin": "hi", "ara": "ar", "tha": "th",
     "nld": "nl", "dut": "nl", "pol": "pl", "swe": "sv", "dan": "da",
     "nor": "no", "fin": "fi", "tur": "tr", "slk": "sk", "slo": "sk",
 }
