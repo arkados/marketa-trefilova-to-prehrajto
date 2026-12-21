@@ -517,9 +517,33 @@ class EnglishProvider(SdilejProvider):
                 resolved.append(verified)
         # Each lane ranks quality independently. An unresolved candidate may
         # still beat its selected file; a removed source is excluded above.
-        if incomplete and any(not self.beaten(item, resolved) for item in unresolved):
+        if incomplete and any(not self.beaten(item, resolved) and not self.failed_without_upside(item, resolved, cached)
+                              for item in unresolved):
             raise SdilejError("Original source verification incomplete; selection deferred")
         return resolved
+
+    def failed_without_upside(self, candidate: Candidate, resolved: list[Candidate], cached: dict) -> bool:
+        """True when a Czech-audio file that failed its own check may be passed over.
+
+        Within one resolution class the Czech lane only prefers the smaller file,
+        so a file whose download or audio sample already failed cannot improve on
+        a verified Czech source of the same or a higher class. Waiting for it kept
+        verified films out of the upload queue for days, because the same broken
+        file fails again after every backoff. A file advertising a higher class
+        still defers the film, and one advertising no resolution does so until
+        it has failed twice. Candidates that were never checked always defer.
+        """
+        record = cached.get(candidate.source_id) or {}
+        if not (self.czech_audio and record.get("error")):
+            return False
+        verified = [item for item in resolved if item.audio_language == "cs"]
+        if not verified:
+            return False
+        best = max(resolution_rank(item.width, item.height) for item in verified)
+        rank = resolution_rank(candidate.width, candidate.height)
+        if rank == 0:
+            return int(record.get("failures") or 1) >= 2
+        return rank <= best
 
     def beaten(self, candidate: Candidate, resolved: list[Candidate]) -> bool:
         """True when a Czech-audio file cannot be chosen over a verified one.

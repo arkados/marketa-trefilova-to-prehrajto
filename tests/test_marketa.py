@@ -1817,13 +1817,56 @@ def test_czech_lane_verifies_files_that_advertise_no_resolution(monkeypatch):
 
 def test_czech_lane_still_defers_for_an_unresolved_file_that_could_win(monkeypatch):
     from marketa_sync.media.sdilej import SdilejError
-    broken, good = replace(candidate("broken", width=3840), height=2160), candidate("good", width=1920)
+    broken = replace(candidate("broken", "cs", width=3840), height=2160)
+    good = candidate("good", "cs", width=1920)
     provider, film, _ = czech_lane_selection(monkeypatch, [broken, good], failing={"broken"})
     with pytest.raises(SdilejError):
         provider.discover(film)
-    # Equal class is a tie decided by size, so it also keeps deferring.
-    twin, good = candidate("twin", width=1920), candidate("good", width=1920)
-    provider, film, _ = czech_lane_selection(monkeypatch, [twin, good], failing={"twin"})
+    # A file that advertises no resolution could be 4K; one failure is not enough.
+    unknown = replace(candidate("unknown", "cs", width=0), height=0)
+    provider, film, _ = czech_lane_selection(monkeypatch, [unknown, good], failing={"unknown"})
+    with pytest.raises(SdilejError):
+        provider.discover(film)
+    # Without a verified Czech source nothing may be passed over.
+    twin, foreign = candidate("twin", "cs", width=1920), candidate("foreign", "sk", width=1920)
+    provider, film, _ = czech_lane_selection(monkeypatch, [twin, foreign], failing={"twin"})
+    with pytest.raises(SdilejError):
+        provider.discover(film)
+
+
+def test_czech_lane_selects_verified_source_beside_a_repeatedly_failing_twin(monkeypatch):
+    # Production 21 Dec 2026: 14 of 94 deferred films already had a verified
+    # Czech source, e.g. 1080p Czech audio at 0.98 beside one 1080p file whose
+    # audio sample timed out. The broken file failed again after every backoff,
+    # so the film never reached the upload queue.
+    from datetime import datetime, timedelta, timezone
+    from marketa_sync.media.sdilej import SdilejError
+    twin, good = candidate("twin", "cs", width=1920), candidate("good", "cs", width=1920)
+    provider, film, checked = czech_lane_selection(monkeypatch, [twin, good], failing={"twin"})
+    assert [c.source_id for c in provider.discover(film)] == ["good"]
+    assert sorted(checked) == ["good", "twin"]
+    # While the failed file waits for its retry it is not downloaded again and
+    # the verified source is still selected.
+    assert provider.cache["1"]["twin"]["retry_after"] > datetime.now(timezone.utc).isoformat()
+    checked.clear()
+    assert [c.source_id for c in provider.discover(film)] == ["good"]
+    assert checked == []
+    # A lower class that failed changes nothing either.
+    low = replace(candidate("low", "cs", width=1280), height=720)
+    provider, film, _ = czech_lane_selection(monkeypatch, [low, good], failing={"low"})
+    assert [c.source_id for c in provider.discover(film)] == ["good"]
+    # A file without an advertised resolution is passed over after its second failure.
+    unknown = replace(candidate("unknown", "cs", width=0), height=0)
+    provider, film, _ = czech_lane_selection(monkeypatch, [unknown, good], failing={"unknown"})
+    with pytest.raises(SdilejError):
+        provider.discover(film)
+    provider.cache["1"]["unknown"]["retry_after"] = (datetime.now(timezone.utc) - timedelta(seconds=1)).isoformat()
+    assert [c.source_id for c in provider.discover(film)] == ["good"]
+    assert provider.cache["1"]["unknown"]["failures"] == 2
+    # A candidate that was never checked (deadline) still defers the film.
+    provider, film, _ = czech_lane_selection(monkeypatch, [twin, good], failing=set())
+    provider.cache = {"1": {"good": {"policy": POLICY, "original_language": "en", "candidate": good.to_dict()}}}
+    provider.discovery_timeout_seconds = 0
     with pytest.raises(SdilejError):
         provider.discover(film)
 

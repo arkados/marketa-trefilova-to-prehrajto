@@ -71,6 +71,25 @@ def requests_for(histories, manifests, feed, progress, at=None):
             yield lane, int(film_id), source
 
 
+RECENT_FAILURE = timedelta(hours=24)
+
+
+def queue_key(request, histories, progress, film_map, at=None):
+    """Fresh transfer failures first, then the rest of the backlog by priority.
+
+    A pass checks at most 100 films in priority order and failed searches come
+    back after an hour, so with a backlog of about a thousand week-old failures
+    a film whose verified source failed during a transfer was never reached.
+    """
+    lane, film_id, _ = request
+    attempt = (histories[lane]["films"].get(str(film_id), {}).get("attempts") or [{}])[-1]
+    failed_at = attempt.get("attempted_at", "")
+    now = at or datetime.now(timezone.utc)
+    recent = failed_at > (now - RECENT_FAILURE).isoformat()
+    rank = film_map[film_id].priority_rank or 10**9 if film_id in film_map else 10**9
+    return (f"{lane}:{film_id}" in progress, not recent, rank)
+
+
 def apply_replacements(pipelines, feed):
     """The uploader alone accepts a replacement, under its checkpoint lock."""
     if not feed:
@@ -148,8 +167,7 @@ def repair_sources(root, films, names, providers, limit, runtime_minutes, persis
                         payloads[f"variants/{v}/manifests/selected-sources.jsonl"].splitlines()
                         if line.strip() and (r := json.loads(line))} for v in VARIANTS}
         pending = sorted(requests_for(histories, manifests, feed, progress),
-                         key=lambda r: film_map[r[1]].priority_rank or 10**9
-                         if r[1] in film_map else 10**9)
+                         key=lambda r: queue_key(r, histories, progress, film_map))
         if not pending:
             if not persist:
                 break
