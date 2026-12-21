@@ -235,6 +235,7 @@ def test_preparation_retries_the_same_reviewed_file_after_a_search_error(
     persist = Checkpoints(tmp_path)
     key = str(film.cr_film_id)
     progress_path = tmp_path / "state/film-discovery.json"
+    progress_path.write_text(json.dumps({key: {"retry_after": "2099-01-01T00:00:00+00:00"}}))
     assert prepare_films(tmp_path, [film], names, None, 1, 1, persist, providers) == 1
     pending = FilmReview(tmp_path)
     assert (pending.cases[key]["seq"], pending.cases[key]["state"]) == (1, "suggested")
