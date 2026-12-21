@@ -1173,6 +1173,16 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Klub hráčů", 1998, "Klub hracu-1998,USA-drama,komedie.avi", 6185),
     (Film(26477, "", "Desátý kruh", "The Tenth Circle", 2008, 120, "en"),
      "Desátý kruh", 2008, "Desátý kruh (2008) CZ.mp4", 5130),
+    (Film(12384, "", "Tví přátelé a sousedé", "Your Friends & Neighbors", 1998, 107, "en"),
+     "Tví přátelé a sousedé", 1998, "Tví přátelé a sousedé (1998) CZ.mp4", 5744),
+    (Film(13677, "", "Sluha Jeho Veličenstva", "Слуга Государев", 2007, 131, "ru"),
+     "Sluha Jeho Veličenstva", 2007, "Sluha Jeho Velicenstva (2007) Cz.avi", 7017),
+    (Film(24325, "", "Pokémon: První film", "Pokémon: The First Movie", 1998, 96, "ja"),
+     "Pokémon: První film", 1998, "pokemon-prvni-film-1998-CZ.avi", 4318),
+    (Film(51582489, "", "Rosamunde Pilcher: Liebe ist unberechenbar",
+          "Rosamunde Pilcher: Liebe ist unberechenbar", 2022, 89, "de"),
+     "Rosamunde Pilcher: Algoritmus lásky", 2022,
+     "Rosamunde Pilcher-Algoritmus lásky-romant.SRN.2022.TVRip.CZ.mkv", 5318),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1202,6 +1212,8 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     ("Skřivánčí Ticho, Film (1989).mp4", 5495, 195, 490, 360, "h264"),
     ("Jak se zbavit Helenky 1967.mkv", 4086, 549, 640, 480, "mpeg4"),
     ("Desátý kruh (2008) CZ.mp4", 5130, 414, 610, 368, "h264"),
+    ("Tví přátelé a sousedé (1998) CZ.mp4", 5744, 751, 1280, 720, "h264"),
+    ("Pokémon - První film (1998).mkv", 4466, 278, 1920, 1040, "hevc"),
 ])
 def test_documented_historical_releases_still_require_acceptable_quality(
         filename, duration, size, width, height, codec):
