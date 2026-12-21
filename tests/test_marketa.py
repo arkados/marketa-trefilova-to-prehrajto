@@ -1161,6 +1161,12 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Byl jednou jeden policajt", 1971, "Byl jednou jeden policajt-1971 cz dab..mkv", 5764),
     (Film(96699681, "", "Kaktus Hotel", "Cactus Hotel", 2023, None, "de"),
      "Hotel Kaktus", 2023, "Hotel Kaktus 2023 CZ dabing 1080p FHD.mkv", 3000),
+    (Film(22167415, "", "Skřivánčí ticho", None, 1990, 98, None),
+     "Skřivánčí ticho", 1989, "Skřivánčí ticho (1989).mp4", 5880),
+    (Film(23603663, "", "Erupcja", "Erupcja", 2026, 71, "en"),
+     "Erupcja", 2025, "Erupcja (2025) 1080p WEB-DL HEVC ⁺ odkaz na ƈƶ titulky.mkv", 4280),
+    (Film(84265469, "", "Jak se zbavit Helenky", "Jak se zbavit Helenky", 1968, 74, "cs"),
+     "Jak se zbavit Helenky", 1967, "Jak se zbavit Helenky 1967.mkv", 4086),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1184,6 +1190,17 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["1"]
     assert accepted[0].match_evidence.get("edition_reference")
+
+
+@pytest.mark.parametrize(("filename", "duration", "size", "width", "height", "codec"), [
+    ("Skřivánčí Ticho, Film (1989).mp4", 5495, 195, 490, 360, "h264"),
+    ("Jak se zbavit Helenky 1967.mkv", 4086, 549, 640, 480, "mpeg4"),
+])
+def test_documented_historical_releases_still_require_acceptable_quality(
+        filename, duration, size, width, height, codec):
+    source = replace(candidate(), title=filename, duration_sec=duration, size_bytes=size * 1024**2,
+                     width=width, height=height, video_codec=codec)
+    assert not quality_acceptable(source)
 
 
 def test_documented_shorter_release_keeps_original_runtime_and_rejects_an_excerpt():
