@@ -645,6 +645,7 @@ class SearchResult:
     statuses: dict[str, str]
     selected: dict[str, Candidate] = field(default_factory=dict)
     to_verify: list[Candidate] = field(default_factory=list)
+    search_failed: bool = False
 
 
 def search_for_lanes(film, wanted, searcher, deadline, *, single_lane=None, clock=time.monotonic):
@@ -678,7 +679,7 @@ def search_for_lanes(film, wanted, searcher, deadline, *, single_lane=None, cloc
         raise
     except (SdilejError, requests.RequestException, TimeoutError) as error:
         print(f"source_discovery_error phase={phase} error={type(error).__name__}", flush=True)
-        return SearchResult(dict.fromkeys(wanted, type(error).__name__))
+        return SearchResult(dict.fromkeys(wanted, type(error).__name__), search_failed=phase == "search")
     result.to_verify = candidates
     return result
 

@@ -125,13 +125,13 @@ class FilmReview:
                     fresh.append(int(key))
         return fresh
 
-    def suggestion(self, film_id) -> tuple[str, str] | None:
+    def suggestion(self, film_id, *, untried_only=False) -> tuple[str, str] | None:
         """The reviewed ``(source_id, query)`` still waiting for this film."""
         key = str(film_id)
         with self.lock:
             case, decision = self.cases.get(key), self.decisions.get(key)
             if (case and decision and case["state"] in OPEN and case["seq"] == decision["seq"]
-                    and decision["answer"] != "missing"):
+                    and decision["answer"] != "missing" and (not untried_only or not case.get("tried"))):
                 return "fastshare:" + decision["answer"], decision["query"]
         return None
 
@@ -192,7 +192,8 @@ class FilmReview:
         self.cases[str(film.cr_film_id)] = case
         self.dirty = True
 
-    def observe(self, film, english_title, statuses: dict[str, str], *, covered: bool) -> str | None:
+    def observe(self, film, english_title, statuses: dict[str, str], *, covered: bool,
+                search_failed=False) -> str | None:
         """Record one finished film; return the state of its case, if any."""
         key = str(film.cr_film_id)
         with self.lock:
@@ -205,6 +206,8 @@ class FilmReview:
                     self._close(case, "selected" if case["state"] == "suggested" else "found")
                 return case["state"] if case else None
             if case and case["state"] == "suggested":
+                if search_failed:
+                    return "suggested"
                 # The reviewed file did not pass verification: tell the reviewer why.
                 self.data["errors"].pop(key, None)
                 self._open(film, english_title, "suggestion_rejected", statuses, case)
