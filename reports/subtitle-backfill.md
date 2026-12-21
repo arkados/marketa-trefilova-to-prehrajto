@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-21T07:05:09.859731+00:00
+Poslední aktualizace (UTC): 2026-12-21T07:05:15.442534+00:00
 
 Zkontrolováno videí: 848. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 679, `attached_verified`: 28, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `pending`: 1, `source_provider_inactive`: 30, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 79, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 679, `attached_verified`: 28, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `source_provider_inactive`: 30, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 80, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -85,6 +85,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 3. Důvod
 | [One Battle After Another 4K CZ titulky](https://prehraj.to/one-battle-after-another-4k-cz-titulky-mkv/1be8829cd8a60408) (ID 30681595) | [Sdílej 32388547](https://sdilej.cz/32388547/jedna-bitva-za-druhou-2025-cztitle.mkv) | target_unavailable | 2026-12-20T23:08:30.276347+00:00 |
 | [Oppenheimer 4K CZ Titulky](https://prehraj.to/oppenheimer-cz-titulky-mkv/9ee165ff5b204326) (ID 30606867) | [Sdílej 32915178](https://sdilej.cz/32915178/oppenheimer-2023-cz-sk-radecek.mkv) | target_unavailable | 2026-12-20T23:09:29.157229+00:00 |
 | [Paris, 13th District (Les Olympiades, Paris 13e) 1080p CZ titulky](https://prehraj.to/paris-13th-district-les-olympiades-paris-13e-1080p-cz-titulky-mkv/6e441a58f8608b99) (ID 30988745) | [Sdílej 23240065](https://sdilej.cz/23240065/pariz-13.-obvod-les-olympiades-1080p-2021-vlozene-cz-titulky-malasorte.mkv) | target_unavailable | 2026-12-20T23:29:55.580935+00:00 |
+| [Phenomena (1985) 1080p CZ titulky](https://prehraj.to/phenomena-1985-1080p-cz-titulky-mkv/6b0940993e7a71ae) (ID 32324363) | [Sdílej fastshare:31386120](https://fastshare.cloud/31386120/phenomena-1985-.mkv) | target_unavailable | 2026-12-21T07:05:15.442421+00:00 |
 | [Pillion 1080p CZ Titulky](https://prehraj.to/pillion-1080p-cz-titulky-mkv/62a244197da04bbf) (ID 31013758) | [Sdílej 34465941](https://sdilej.cz/34465941/pillion-2025-.mkv) | upload_unconfirmed | 2026-12-20T23:30:49.848058+00:00 |
 | [Poor Things 1080p CZ titulky](https://prehraj.to/poor-things-1080p-cz-titulky-mkv/de58b83d9d75655d) (ID 30664033) | [Sdílej 28240998](https://sdilej.cz/28240998/poor.things-2023-cztit-v-obraze-1080p.mkv) | target_unavailable | 2026-12-20T23:01:13.320520+00:00 |
 | [Queen of Hearts (Dronningen) 1080p CZ titulky](https://prehraj.to/queen-of-hearts-dronningen-1080p-cz-titulky-mkv/add428a7f119488e) (ID 30987463) | [Sdílej 16607977](https://sdilej.cz/16607977/srdcova-kralovna-1080p-5.1dan-cz-titulky-2019.mkv) | target_unavailable | 2026-12-20T23:20:09.974303+00:00 |
