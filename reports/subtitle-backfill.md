@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-21T07:35:57.789052+00:00
+Poslední aktualizace (UTC): 2026-12-21T07:36:00.824501+00:00
 
 Zkontrolováno videí: 850. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 680, `attached_verified`: 28, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `pending`: 1, `source_provider_inactive`: 30, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 80, `upload_unconfirmed`: 10
+Stavy: `already_has_czech`: 680, `attached_verified`: 28, `burned_in_czech_verified`: 2, `existing_tracks_uncertain`: 14, `source_provider_inactive`: 30, `source_unavailable`: 4, `target_detail_url_missing`: 1, `target_unavailable`: 81, `upload_unconfirmed`: 10
 
 ## Poslední dávka
 
@@ -102,6 +102,7 @@ Kontrol: 20; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 3. Důvod
 | [Skyking (#SKYKING) 1080p CZ titulky](https://prehraj.to/skyking-skyking-1080p-cz-titulky-mkv/f146a58059f0f6dc) (ID 30987918) | [Sdílej 34014919](https://sdilej.cz/34014919/skyking.2026.sk.titulky.1080p.mkv) | target_unavailable | 2026-12-20T23:29:25.158346+00:00 |
 | [Stagecoach (1939) 1080p CZ Titulky](https://prehraj.to/stagecoach-1939-1080p-cz-titulky-mkv/363183867fb1c642) (ID 30656542) | [Sdílej 34968556](https://sdilej.cz/34968556/prepadeni-western-usa-claire-trevor-john-wayne-1939-cztit.1080p.mkv) | upload_unconfirmed | 2026-12-20T23:00:49.050986+00:00 |
 | [Star Wars: Episode III – Revenge of the Sith (Star Wars: Episode III - Revenge of the Sith) 1080p CZ titulky](https://prehraj.to/star-wars-episode-iii-revenge-of-the-sith-star-wars-episode-iii-revenge-of-the-sith-1080p-cz-titulky-mkv/1b5123c808358112) (ID 30661597) | [Sdílej 29667772](https://sdilej.cz/29667772/star-wars-epizoda-iii-pomsta-sithu-cz-1080p.mkv) | target_unavailable | 2026-12-20T23:01:08.216097+00:00 |
+| [Strangers in the Park (Parque Lezama) 1080p CZ titulky](https://prehraj.to/strangers-in-the-park-parque-lezama-1080p-cz-titulky-mkv/4ec353062ef35704) (ID 32324998) | [Sdílej fastshare:33622225](https://fastshare.cloud/33622225/2026-dva-neznami-z-parku-komedie-drama-argentina-cztit-1080p.mkv) | target_unavailable | 2026-12-21T07:36:00.823880+00:00 |
 | [Super 8 720p CZ Titulky](https://prehraj.to/super-8-720p-cz-titulky-mkv/d5cd79cf2c765ab9) (ID 30970243) | [Sdílej 16310205](https://sdilej.cz/16310205/super-8-2011-sci-fi-cz-dab-720p-hd.mkv) | target_unavailable | 2026-12-20T23:18:55.702645+00:00 |
 | [Swiss Army Man 720p CZ Titulky](https://prehraj.to/swiss-army-man-720p-cz-titulky-mkv/10671e3af2c0c0f9) (ID 31006278) | [Sdílej 6507377](https://sdilej.cz/6507377/swiss-army-man-2016-720p-bluray-dts-x264-ceske-titulky.mkv) | upload_unconfirmed | 2026-12-20T23:30:31.700178+00:00 |
 | [Tenebrae (Tenebre) 1080p CZ Titulky](https://prehraj.to/tenebrae-tenebre-1080p-cz-titulky-mkv/621ba6916f09d5d0) (ID 30985350) | [Sdílej 11416033](https://sdilej.cz/11416033/tenebre-tenebrae-1982-titulky.cz.1080p.mkv) | target_unavailable | 2026-12-20T23:19:42.613137+00:00 |
