@@ -41,7 +41,7 @@ EDITION_TRACK_SUFFIX = re.compile(
     r"(?:[ ._-]+(?:cs|cz|sk|en|eng|fr|fra|fre|de|ger|it|ita|ru|rus|pl|pol)){1,3}[ ._-]*$", re.I,
 )
 EDITION_SUBTITLE_SUFFIX = re.compile(
-    r"[ ._-]+(?:en|eng)\s*\(\s*vlo[zž]en[ée]\s+(?:(?:cs|cz|sk)\s+)?titulky\s*\)\s*$",
+    r"[ ._-]+(?:en|eng|ru|rus)\s*\(\s*vlo[zž]en[ée]\s+(?:(?:cs|cz|sk)\s+)?titulky\s*\)\s*$",
     re.I,
 )
 EDITION_GENRES = r"komedie|drama|thriller|krimi|horor"

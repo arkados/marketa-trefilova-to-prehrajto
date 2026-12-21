@@ -1260,6 +1260,18 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Čelisti strachu", 2018, "Čelisti strachu.2018.WEBRip.1080p.CZ..mkv", 5083),
     (Film(10365, "", "Čelisti strachu", "Nightmare Shark", 2018, 120, "en"),
      "Curse of the Dream Witch", 2018, "Curse.Of.The.Dream.Witch.WEBRip.CZ.2018.1080p.mkv", 5083),
+    (Film(56040992, "", "Už vidím světlo", "I'm Beginning To See the Light", 2024, 104, "en"),
+     "Už vidím světlo", 2025, "Už vidím světlo 2025 CZ dabing 1080p FHD.mkv", 5845),
+    (Film(30996, "", "The Islands", "The Islands", 2019, 124, "en"),
+     "The Islands", 2019, "The Islands (2019) SK Titulky.mp4", 5352),
+    (Film(30299, "", "Barbie - Princezna a zpěvačka", "Barbie: The Princess & the Popstar", 2012, 86, "en"),
+     "Barbie The Princess and the Popstar", 2012,
+     "Barbie The Princess and the Popstar (2012) [imdbid-tt2396690] - [WEBDL-1080p][EAC3 5.1][h264]-GPRS.mkv",
+     4558),
+    (Film(33568, "", "Девятая", "The Ninth (Devyataya)", 2019, 99, "ru"),
+     "Devjataja", 2019, "Devjataja RUS (vložene titulky) 2019 Thriller 720p.mkv", 5498),
+    (Film(29013, "", "S tímto prstenem", "With This Ring", 2015, 105, "en"),
+     "With This Ring", 2015, "S tímto prstenem [With This Ring] (2015) HD 720p CZ dabing.avi", 5283),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
