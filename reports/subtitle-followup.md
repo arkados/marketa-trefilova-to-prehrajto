@@ -820,6 +820,7 @@ Attach subtitles only after target processing has finished.
 | South Park The Streaming Wars Part 2 1080p CZ titulky | 32187837 | https://fastshare.cloud/22651622/south-park-the-streaming-wars-part-2-2022-cz-titulky-nicole.mkv | Complete: Czech subtitles verified |
 | The Divine Move 2: The Wrathful (SinUi Han Su: GwiSuPyeon) 1080p CZ titulky | 32319201 | https://fastshare.cloud/13977900/the-divine-move-2-the-wrathful.2019.1080p.fhdrip.h264.aac.cz.tit.mkv | Complete: Czech subtitles verified |
 | Bang Rajan SD CZ titulky | 32320794 | https://fastshare.cloud/33493362/bang-rajan-krvava-legenda-2000-cztitulky.mkv | Complete: Czech subtitles verified |
+| Turbo Kid SD CZ titulky | 32324210 | https://fastshare.cloud/35774574/turbo-kid-2015-.mkv | Extract Czech track from exact source after processing |
 | Krylya nad Berlinom (Wings Above Berlin) 1080p CZ titulky | 32288900 | https://fastshare.cloud/34899320/1941-krylya-nad-berlinom-2022-.mkv | Complete: Czech subtitles verified |
 | The Dead Don't Hurt 1080p CZ titulky | 32313936 | https://fastshare.cloud/29443018/the.dead.dont.hurt.2023.1080p.webrip.ddp5.1.x265.10bit-leon.-en-subs-cz-en-.mkv | Extract Czech track from exact source after processing |
 | How I Unleashed World War II (Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka) 1080p CZ titulky | 32225725 | https://fastshare.cloud/27682463/jak-jsem-rozpoutal-druhou-svetovou-valku-1-cztit-1970-.mkv | Complete: Czech subtitles verified |
