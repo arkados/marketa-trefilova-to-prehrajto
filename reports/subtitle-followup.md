@@ -824,6 +824,7 @@ Attach subtitles only after target processing has finished.
 | Notes for My Son (El cuaderno de Tomy) 1080p CZ titulky | 32324245 | https://fastshare.cloud/26972470/tomyho-zapisnik-el-cuaderno-de-tomy-2020-nf-1080p-web-dl-x264-dd-5-1-sp-en-kdc.mkv | Complete: Czech subtitles verified |
 | Cypher 1080p CZ titulky | 32324304 | https://fastshare.cloud/34086556/cypher.2002.1080p.bluray.dts.x264-majo.mkv | Complete: Czech subtitles verified |
 | Phenomena (1985) 1080p CZ titulky | 32324363 | https://fastshare.cloud/31386120/phenomena-1985-.mkv | Extract Czech track from exact source after processing |
+| Spring 1080p CZ titulky | 32324609 | https://fastshare.cloud/27489863/spring.2014.1080p.bluray.dts.x264-majo.mkv | Extract Czech track from exact source after processing |
 | Krylya nad Berlinom (Wings Above Berlin) 1080p CZ titulky | 32288900 | https://fastshare.cloud/34899320/1941-krylya-nad-berlinom-2022-.mkv | Complete: Czech subtitles verified |
 | The Dead Don't Hurt 1080p CZ titulky | 32313936 | https://fastshare.cloud/29443018/the.dead.dont.hurt.2023.1080p.webrip.ddp5.1.x265.10bit-leon.-en-subs-cz-en-.mkv | Extract Czech track from exact source after processing |
 | How I Unleashed World War II (Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka) 1080p CZ titulky | 32225725 | https://fastshare.cloud/27682463/jak-jsem-rozpoutal-druhou-svetovou-valku-1-cztit-1970-.mkv | Complete: Czech subtitles verified |
