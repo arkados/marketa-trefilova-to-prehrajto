@@ -805,7 +805,17 @@ def test_listed_title_still_runs_every_narrowing_query(monkeypatch):
     terms = routed(monkeypatch, provider, {"Listed Film": [api_file(5, "Listed Film (2001).mp4")]})
     provider.search_candidates(film, time.monotonic() + 60)
     assert terms == ["Listed Film 2001", "Listed Film", "Listed Film en", "Listed Film eng",
-                     "Listed Film cz titulky", "Listed Film cz tit"]
+                     "Listed Film cz titulky", "Listed Film cz tit", "Listed Film cz dabing",
+                     "Listed Film cz dab", "Listed Film dabing", "Listed Film cz"]
+
+
+def test_czech_title_is_also_searched_for_czech_dubbing(monkeypatch):
+    film = Film(10, "film", "Cesky Nazev", "Original Name", 2001, 100, "en")
+    provider = FastShareEnglishProvider(None, None, english_titles={10: "Original Name"})
+    terms = routed(monkeypatch, provider, {"Cesky Nazev": [api_file(6, "Cesky Nazev (2001) CZ dabing.mp4")]})
+    provider.search_candidates(film, time.monotonic() + 60)
+    assert {"Cesky Nazev cz dabing", "Cesky Nazev dabing", "Cesky Nazev cz"} <= set(terms)
+    assert not any(term.startswith("Original Name ") and "dabing" in term for term in terms)
 
 
 def test_non_conjunctive_source_keeps_the_full_query_list(monkeypatch):

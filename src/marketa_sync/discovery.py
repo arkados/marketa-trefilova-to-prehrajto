@@ -138,6 +138,9 @@ def probe_original(url: str) -> dict:
     return payload
 
 
+DUBBING_SUFFIXES = ("cz dabing", "cz dab", "dabing", "cz")
+
+
 class EnglishProvider(SdilejProvider):
     # FilmReview of the manual lookup queue; None keeps the plain matcher.
     review = None
@@ -386,6 +389,11 @@ class EnglishProvider(SdilejProvider):
         if slugify(english_title):
             queries.extend((f"{english_title} {suffix}", english_title)
                            for suffix in ("en", "eng", "cz titulky", "cz tit"))
+        if self.conjunctive_search:
+            # A conjunctive index lists a Czech-dubbed file only for the words
+            # its name carries; a popular title hides it behind the result cap.
+            for title in dict.fromkeys(t for t in (english_title, film.title) if t and slugify(t)):
+                queries.extend((f"{title} {suffix}", title) for suffix in DUBBING_SUFFIXES)
         seen_queries = set()
         unlisted_titles = set()
         listed_titles = set()
