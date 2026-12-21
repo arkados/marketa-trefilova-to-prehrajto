@@ -1223,6 +1223,11 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Mexický kartel", 2008, "Mexický Kartel (2008) CZ Dabing -.mp4", 6573),
     (Film(45539507, "", "Jsi pro mě vším", "All of You", 2025, 98, "en"),
      "Jsi pro mě vším", 2024, "Jsi pro mě vším.All of You.2024.CZ.TITULKY.1080p.mkv", 5898),
+    (Film(45714302, "", "Mārama", "Mārama", 2026, 89, "en"),
+     "Mārama", 2025, "Marama (2025) 1080p WEB-DL x264.mkv", 5346),
+    (Film(25064421, "", "Il signor Robinson - Mostruosa storia d'amore e d'avventure",
+          "Il signor Robinson - Mostruosa storia d'amore e d'avventure", 1976, 107, "it"),
+     "Il signor Robinson", 1976, "Il-Signor-Robinson-1976)-cz dab.avi", 6146),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
