@@ -1233,6 +1233,49 @@ def test_original_title_is_not_assumed_to_be_english(tmp_path):
     assert titles.get(row) is None
 
 
+@pytest.mark.parametrize(("tag", "detected_language", "accepted"), [
+    ("tha", "th", True),
+    ("eng", "en", False),
+    ("und", "en", False),
+])
+def test_documented_original_language_checks_default_audio(
+        monkeypatch, tag, detected_language, accepted):
+    root = Path(__file__).resolve().parents[1]
+    film_id = 16507
+    title = "Gold Rush Gang 2025 1080p cz tit by PEFTO.mkv"
+    row = {"cr_film_id": film_id, "title": "Zlato na kolejích",
+           "original_title": "เขาชุมทอง คะนองชุมโจร", "year": 2025, "runtime_min": 120}
+    titles = EnglishTitles(root)
+    titles.rows = {}
+    films, _ = named_films([row], titles)
+    assert titles.get(row) is None
+    assert films[0].original_language == "th"
+
+    source = replace(candidate(), title=title, duration_sec=7222)
+    preferred = []
+
+    def detect(_url, _seconds, *, preferred_language):
+        preferred.append(preferred_language)
+        return detected_language, 0.99
+
+    detector = SimpleNamespace(detect_consensus=detect)
+    probe = lambda _: {"streams": [
+        {"codec_type": "video", "width": 1920, "height": 1080, "codec_name": "h264"},
+        {"codec_type": "audio", "tags": {"language": tag}, "disposition": {"default": 1}},
+        {"codec_type": "subtitle", "codec_name": "subrip", "index": 2, "tags": {"language": "ces"}},
+    ]}
+    provider = EnglishProvider(None, detector, english_titles={film_id: titles.name_title(row)},
+                               editions=film_editions(root), probe=probe)
+    monkeypatch.setattr(provider, "detail_page", lambda item: ("", replace(item, download_url="local-fixture")))
+    result = provider.verify_english(films[0], source)
+    if accepted:
+        assert result.audio_language == "th"
+        assert result.match_evidence["marketa"]["czech_subtitles"] is True
+    else:
+        assert result is None
+    assert preferred == ([] if tag == "eng" else ["th"])
+
+
 def test_film_without_english_title_is_named_by_original_then_czech_title(tmp_path):
     (tmp_path/"config").mkdir()
     (tmp_path/"config/english-titles.json").write_text('{"4":{"title":"Known English"}}')
