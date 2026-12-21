@@ -491614,39 +491614,33 @@
           "attempted_at": "2026-12-13T04:30:11.585361+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "fastshare:35181763",
-        "display_name": "Jestřábí věž 1080p CZ Dabing",
-        "planned_at": "2026-12-21T07:44:20.844382+00:00",
-        "selected": {
-          "source_id": "fastshare:35181763",
-          "url": "https://fastshare.cloud/35181763/jestrabi-vez-1984-cz-dabing-1080p-fhd.mkv",
-          "title": "Jestřábí věž 1984 CZ dabing 1080p FHD.mkv"
-        }
-      },
       "source_repair": {
         "checksum": "0b9bbf7d0ff84e3cac9e2677ed56568370882f86154b1805bc975b417fe6b97d",
         "base_source_id": "33927026",
         "replacement_source_id": "fastshare:35181763"
       },
-      "claim": {
-        "worker_id": "05c96ad144a6436d872ae9c95ca2dfb8-shard-0",
-        "claimed_at": "2026-12-21T07:44:22.025956+00:00",
-        "lease_expires_at": "2026-12-21T13:44:22.025956+00:00",
-        "run_id": "forpsi-1074a461898349c4b1f5dd8481b34785-3"
-      },
       "previous_target_id": "32325453",
-      "prepared": {
+      "upload": {
         "target_video_id": "32325453",
+        "display_name": "Jestřábí věž 1080p CZ Dabing",
+        "source_id": "fastshare:35181763",
+        "source_url": "https://fastshare.cloud/35181763/jestrabi-vez-1984-cz-dabing-1080p-fhd.mkv",
+        "source_filename": "Jestřábí věž 1984 CZ dabing 1080p FHD.mkv",
         "size_bytes": 3690878168,
-        "prepared_at": "2026-12-21T07:44:37.176128+00:00",
-        "relay_source_id": "fastshare:35181763",
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.960420548915863,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
         "transfer_receipt": {
           "target_video_id": "32325453",
           "size_bytes": 3690878168,
           "source_bytes_read": 3690878168,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-21T07:45:44.566415+00:00"
       }
     },
     "15862": {
@@ -521701,5 +521695,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:45:38.999796+00:00"
+  "updated_at": "2026-12-21T07:45:44.566432+00:00"
 }
