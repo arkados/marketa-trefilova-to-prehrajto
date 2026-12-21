@@ -485237,13 +485237,6 @@
     "29795": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34881052",
-          "reason": "Request failed for https://sdilej.cz/34881052/nerodic-2017-cz-dabing-1080p-fhd.mkv (HTTP 429)",
-          "permanent": false,
-          "attempted_at": "2026-12-13T04:10:52.040390+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "fastshare:35143448",
           "target_video_id": "32319900",
@@ -485256,12 +485249,19 @@
           "target_video_id": "32319900",
           "permanent": false,
           "attempted_at": "2026-12-21T04:40:17.134513+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:35143448",
+          "target_video_id": "32319900",
+          "permanent": false,
+          "attempted_at": "2026-12-21T05:12:54.060228+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:35143448",
         "display_name": "Nerodič 1080p CZ Dabing",
-        "planned_at": "2026-12-21T05:11:36.594691+00:00",
+        "planned_at": "2026-12-21T05:12:49.082752+00:00",
         "selected": {
           "source_id": "fastshare:35143448",
           "url": "https://fastshare.cloud/35143448/nerodic-2017-cz-dabing-1080p-fhd.mkv",
@@ -487241,9 +487241,14 @@
         }
       ],
       "last_plan": {
-        "source_id": "30678791",
+        "source_id": "fastshare:30678791",
         "display_name": "O ševci Matějovi SD CZ Dabing",
-        "planned_at": "2026-12-13T04:17:07.321249+00:00"
+        "planned_at": "2026-12-21T05:12:49.629349+00:00",
+        "selected": {
+          "source_id": "fastshare:30678791",
+          "url": "https://fastshare.cloud/30678791/o-sevci-matejovi.avi",
+          "title": "O ševci Matějovi.avi"
+        }
       },
       "source_repair": {
         "checksum": "d62d93e66cb2755ca6af59047dfd612dee7b9a3d6dd9a6152ad4ec7900550ec6",
@@ -520023,5 +520028,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:12:43.262267+00:00"
+  "updated_at": "2026-12-21T05:12:54.060246+00:00"
 }
