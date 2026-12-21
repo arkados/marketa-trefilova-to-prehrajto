@@ -59,6 +59,7 @@ LANGUAGE_CODES = {
     "spa": "es", "rus": "ru", "por": "pt", "hin": "hi", "ara": "ar", "tha": "th",
     "nld": "nl", "dut": "nl", "pol": "pl", "swe": "sv", "dan": "da",
     "nor": "no", "fin": "fi", "tur": "tr", "slk": "sk", "slo": "sk",
+    "ind": "id", "indonesian": "id",
 }
 
 

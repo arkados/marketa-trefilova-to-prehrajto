@@ -1167,6 +1167,12 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Erupcja", 2025, "Erupcja (2025) 1080p WEB-DL HEVC ⁺ odkaz na ƈƶ titulky.mkv", 4280),
     (Film(84265469, "", "Jak se zbavit Helenky", "Jak se zbavit Helenky", 1968, 74, "cs"),
      "Jak se zbavit Helenky", 1967, "Jak se zbavit Helenky 1967.mkv", 4086),
+    (Film(71999888, "", "Pemukiman Setan", None, 2024, 95, None),
+     "The Devils Lair", 2023, "The Devils Lair (2023).mp4", 5785),
+    (Film(77630786, "", "The Players Club", "The Players Club", 1998, 104, "en"),
+     "Klub hráčů", 1998, "Klub hracu-1998,USA-drama,komedie.avi", 6185),
+    (Film(26477, "", "Desátý kruh", "The Tenth Circle", 2008, 120, "en"),
+     "Desátý kruh", 2008, "Desátý kruh (2008) CZ.mp4", 5130),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1195,6 +1201,7 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
 @pytest.mark.parametrize(("filename", "duration", "size", "width", "height", "codec"), [
     ("Skřivánčí Ticho, Film (1989).mp4", 5495, 195, 490, 360, "h264"),
     ("Jak se zbavit Helenky 1967.mkv", 4086, 549, 640, 480, "mpeg4"),
+    ("Desátý kruh (2008) CZ.mp4", 5130, 414, 610, 368, "h264"),
 ])
 def test_documented_historical_releases_still_require_acceptable_quality(
         filename, duration, size, width, height, codec):
@@ -1364,25 +1371,31 @@ def test_original_title_is_not_assumed_to_be_english(tmp_path):
     assert titles.get(row) is None
 
 
-@pytest.mark.parametrize(("tag", "detected_language", "accepted"), [
-    ("tha", "th", True),
-    ("eng", "en", False),
-    ("und", "en", False),
+@pytest.mark.parametrize(("film", "title", "duration", "language", "language_tag"), [
+    (Film(16507, "", "Zlato na kolejích", "เขาชุมทอง คะนองชุมโจร", 2025, 120, None),
+     "Gold Rush Gang 2025 1080p cz tit by PEFTO.mkv", 7222, "th", "tha"),
+    (Film(71999888, "", "Pemukiman Setan", None, 2024, 95, None),
+     "The Devils Lair (2023).mp4", 5785, "id", "ind"),
+])
+@pytest.mark.parametrize(("track", "accepted"), [
+    ("original", True),
+    ("eng", False),
+    ("und", False),
 ])
 def test_documented_original_language_checks_default_audio(
-        monkeypatch, tag, detected_language, accepted):
+        monkeypatch, film, title, duration, language, language_tag, track, accepted):
     root = Path(__file__).resolve().parents[1]
-    film_id = 16507
-    title = "Gold Rush Gang 2025 1080p cz tit by PEFTO.mkv"
-    row = {"cr_film_id": film_id, "title": "Zlato na kolejích",
-           "original_title": "เขาชุมทอง คะนองชุมโจร", "year": 2025, "runtime_min": 120}
+    film_id = film.cr_film_id
+    row = vars(film)
     titles = EnglishTitles(root)
     titles.rows = {}
     films, _ = named_films([row], titles)
     assert titles.get(row) is None
-    assert films[0].original_language == "th"
+    assert films[0].original_language == language
 
-    source = replace(candidate(), title=title, duration_sec=7222)
+    source = replace(candidate(), title=title, duration_sec=duration)
+    tag = language_tag if accepted else track
+    detected_language = language if accepted else "en"
     preferred = []
 
     def detect(_url, _seconds, *, preferred_language):
@@ -1400,11 +1413,11 @@ def test_documented_original_language_checks_default_audio(
     monkeypatch.setattr(provider, "detail_page", lambda item: ("", replace(item, download_url="local-fixture")))
     result = provider.verify_english(films[0], source)
     if accepted:
-        assert result.audio_language == "th"
+        assert result.audio_language == language
         assert result.match_evidence["marketa"]["czech_subtitles"] is True
     else:
         assert result is None
-    assert preferred == ([] if tag == "eng" else ["th"])
+    assert preferred == ([] if tag == "eng" else [language])
 
 
 def test_film_without_english_title_is_named_by_original_then_czech_title(tmp_path):
