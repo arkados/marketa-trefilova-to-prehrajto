@@ -1272,6 +1272,15 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Devjataja", 2019, "Devjataja RUS (vložene titulky) 2019 Thriller 720p.mkv", 5498),
     (Film(29013, "", "S tímto prstenem", "With This Ring", 2015, 105, "en"),
      "With This Ring", 2015, "S tímto prstenem [With This Ring] (2015) HD 720p CZ dabing.avi", 5283),
+    (Film(14731217, "", "Daň za svědomí", "Felony", 2014, 105, "en"),
+     "Daň za svědomí", 2013,
+     "Daň za svědomí (Melissa George,Joel Edgerton,Jai Courtney-2013 Drama-Thriller) Cz dabing.mp4", 6077),
+    (Film(19968, "", "Co dál, Bene?", "Any Questions for Ben?", 2012, 114, "en"),
+     "Co dál, Bene?", 2012, "Co dál, Bene? (2012) CZ Dabing.mp4", 5915),
+    (Film(32382, "", "Bermudský trojúhelník", "Bermuda Triangle", 1996, 96, "en"),
+     "Bermudský trojúhelník", 1996, "Bermudský trojúhelník =1996-CZ.avi", 5066),
+    (Film(33265, "", "Podlomená vůle", "Psych-Out", 1968, 101, "en"),
+     "Podlomená vůle", 1968, "Podlomená vůle (1968) CZ.mp4", 5148),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1296,6 +1305,21 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["1"]
     assert accepted[0].match_evidence.get("edition_reference")
+
+
+@pytest.mark.parametrize("filename", [
+    "Daň za svědomí 2 (Melissa George,Joel Edgerton,Jai Courtney-2013 Drama-Thriller).mp4",
+    "Daň za svědomí (Melissa George,Joel Edgerton,Jai Courtney-2016 Drama-Thriller).mp4",
+    "Daň za svědomí (Melissa George,Joel Edgerton,Jai Courtney-2013 Drama-Thriller) 2.díl.mp4",
+])
+def test_documented_edition_cast_group_preserves_title_checks(filename):
+    film = Film(14731217, "", "Daň za svědomí", "Felony", 2014, 105, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+
+    assert provider._match(film, filename, 6077).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize("filename", [

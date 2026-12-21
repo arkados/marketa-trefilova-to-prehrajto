@@ -46,6 +46,12 @@ EDITION_SUBTITLE_SUFFIX = re.compile(
 )
 EDITION_GENRES = r"komedie|drama|thriller|krimi|horor"
 EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
+# Some filenames put a comma-separated cast list and the release year in the same parentheses.
+EDITION_CAST_GROUP = re.compile(
+    rf"\s*\(\s*(?:[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*,\s*){{2,5}}"
+    rf"[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*[-–—]\s*(?P<year>\d{{4}})"
+    rf"(?:[ ._-]+(?:{EDITION_GENRES})){{1,3}}\s*\)", re.I,
+)
 YEAR_FIRST_EDITION_TITLE = re.compile(rf"^\s*[-–—]\s*(.+?)\s+[-–—]\s+(?:{EDITION_GENRES})\b", re.I)
 UNDATED_DISC_SUFFIX = re.compile(
     r"[ ._-]+\d{5,8}[ ._-]+vost[a-z]{2}[ ._-]+dvdrip"
@@ -265,6 +271,14 @@ class EnglishProvider(SdilejProvider):
             public_titles = {edition_title_key(prefix) for prefix in
                              (title_prefix, without_genre, unbracketed, without_tracks,
                               without_subtitle_label)}
+            cast_group = EDITION_CAST_GROUP.search(title)
+            cast_title = None
+            if (cast_group and cast_group.start("year") == release_year.start()
+                    and len(YEAR_RE.findall(title)) == 1):
+                if EDITION_PART.search(normalize_title(title[cast_group.end():])):
+                    return replace(best, tier=MatchTier.REJECT, reason="partial_release")
+                cast_title = edition_title_key(title[:cast_group.start()])
+                public_titles.add(cast_title)
             if year_first:
                 public_titles.add(edition_title_key(year_first[1]))
             label = EDITION_LABEL.search(title_prefix)
@@ -290,6 +304,8 @@ class EnglishProvider(SdilejProvider):
                                      year=year, runtime_min=minutes)
                 if year_first:
                     edition_title = f"{alias} ({year})"
+                elif alias_key == cast_title:
+                    edition_title = f"{alias} ({year})" + title[cast_group.end():]
                 else:
                     edition_prefix = f"{alias} " if paired_aliases else without_genre
                     edition_title = edition_prefix + title[release_year.start():]
