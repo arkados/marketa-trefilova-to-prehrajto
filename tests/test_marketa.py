@@ -1149,6 +1149,12 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "13. znamení", 2000, "13 Znameni-2000,GB-horor.avi", 4728),
     (Film(92635389, "", "Reckless", "Reckless", 1984, 94, "en"),
      "Lehkomyslní", 1984, "Lehkomyslní (1984) 1080p, cz.mp4", 5607),
+    (Film(13771, "", "Modrý slon", "ก้านกล้วย", 2006, 95, "th"),
+     "Modrý slon", 2006, "Modrý slon 2006 CZ dabing 1080p FHD.mkv", 4413),
+    (Film(13771, "", "Modrý slon", "ก้านกล้วย", 2006, 95, "th"),
+     "Modrý slon", 2008, "modry slon (2008 cz) [the blue elephant].mkv", 4424),
+    (Film(58693194, "", "Barron's Cove", "Barron's Cove", 2025, 116, "en"),
+     "Barron's Cove", 2024, "Barrons Cove (2024) CZ tit.mkv", 7005),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
