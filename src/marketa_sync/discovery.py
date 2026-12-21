@@ -269,8 +269,8 @@ class EnglishProvider(SdilejProvider):
             alias_pieces = {edition_title_key(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
             paired_aliases = len(alias_pieces) > 1 and alias_pieces <= known_titles
             if not paired_aliases:
-                # Two complete aliases may also be joined by just whitespace.
-                for separator in re.finditer(r"[-_–—]|\s+", title_prefix):
+                # Release filenames can join two complete aliases with dots or whitespace.
+                for separator in re.finditer(r"[-_.–—]|\s+", title_prefix):
                     pair = {edition_title_key(title_prefix[:separator.start()]),
                             edition_title_key(title_prefix[separator.end():])}
                     if len(pair) == 2 and pair <= known_titles:

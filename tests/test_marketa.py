@@ -1211,6 +1211,18 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Přestřelka v Palermu", 2008, "Přestřelka v Palermu (2008)CZdab.avi", 6212),
     (Film(35521, "", "Hush Little Baby", "Hush Little Baby", 2007, 89, "en"),
      "Spi, holčičko, spi", 2007, "Spi, holčičko, spi (2007) cz dabing.avi", 5013),
+    (Film(30616, "", "Mountain Fever", "Mountain Fever", 2017, 92, "en"),
+     "Mountain Fever", 2017, "Mountain Fever (2017) CZ Titulky.mp4", 4666),
+    (Film(35688, "", "惊天大营救", "JingTianDaYingJiu", 2024, 111, None),
+     "Striking Rescue", 2024, "Striking.Rescue.2024.1080p.CHN+CZ.EN.Titulky.mkv", 6649),
+    (Film(35002, "", "Vaincre ou mourir", "Vanquish or Die", 2023, 115, "fr"),
+     "Vaincre ou mourir", 2022, "Vaincre ou mourir 2022 CZ Titulky 1080p.mp4", 5958),
+    (Film(35002, "", "Vaincre ou mourir", "Vanquish or Die", 2023, 115, "fr"),
+     "Vaincre ou mourir", 2023, "Vaincre ou mourir (2023) CZ Titulky.mp4", 5958),
+    (Film(26369, "", "Mexický kartel", "Walking Vengeance", 2008, 129, "es"),
+     "Mexický kartel", 2008, "Mexický Kartel (2008) CZ Dabing -.mp4", 6573),
+    (Film(45539507, "", "Jsi pro mě vším", "All of You", 2025, 98, "en"),
+     "Jsi pro mě vším", 2024, "Jsi pro mě vším.All of You.2024.CZ.TITULKY.1080p.mkv", 5898),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1228,6 +1240,7 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
             replace(complete, source_id="2", title=f"{release_title} ({release_year + 3}).mkv"),
             replace(complete, source_id="3", title=f"{release_title} ({release_year}) 2.díl.mkv"),
             replace(complete, source_id="4", duration_sec=duration // 2),
+            replace(complete, source_id="5", title=f"{release_title}.Unrelated Film.{release_year}.mkv"),
         ]
 
     monkeypatch.setattr(provider, "search_by_quality", search)
