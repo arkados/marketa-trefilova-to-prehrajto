@@ -1215,6 +1215,12 @@ def test_documented_shorter_release_keeps_original_runtime_and_rejects_an_excerp
      "1972 - Doživotní renta - Komedie - 2.díl - CZ titulky.mp4", 6120, False),
     (Film(23342284, "", "Le Viager", "Le Viager", 1972, 100, "fr"),
      "1999 - Doživotní renta - Komedie - CZ titulky.mp4", 6120, False),
+    (Film(23342284, "", "Le Viager", "Le Viager", 1972, 100, "fr"),
+     "1972 - Doživotní renta - Komedie - S01E02 - CZ titulky.mp4", 6120, False),
+    (Film(25023, "", "Kauza CIA", "The Good Shepherd", 2006, 167, "en"),
+     "2006 - Kauza CIA - Thriller - 65% - Matt Damon.mp4", 7980, True),
+    (Film(4193, "", "Humorista", "The Humorist", 2018, 100, "ru"),
+     "2019 - Humorista - Drama Životopisný - 72%.avi", 6120, True),
 ])
 def test_documented_disc_editions_validate_release_labels(film, title, duration, accepted):
     provider = FastShareEnglishProvider(
