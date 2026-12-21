@@ -1230,6 +1230,10 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Il signor Robinson", 1976, "Il-Signor-Robinson-1976)-cz dab.avi", 6146),
     (Film(29409, "", "S terčem na zádech", "The Archer", 2017, 86, "en"),
      "S terčem na zádech", 2016, "S tercem na zadech -The.Archer.2016.1080p.HDTV.CZ.dabing.mkv", 4762),
+    (Film(29137, "", "Love Jacked", "Love Jacked", 2018, 100, "en"),
+     "Love Jacked", 2018, "Love Jacked EN (vložene titulky) 2018 Komedie 1080p.mkv", 5625),
+    (Film(31857, "", "Asistentka", "The Assistant", 2020, 124, "en"),
+     "Asistentka", 2019, "Asistentka - The Assistant (2019) CZ Dabing.avi", 5271),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1254,6 +1258,21 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["1"]
     assert accepted[0].match_evidence.get("edition_reference")
+
+
+@pytest.mark.parametrize("filename", [
+    "Love Jacked 2 EN (vložené titulky) (2018).mkv",
+    "Love Jacked EN (Jiný film) (2018).mkv",
+    "Love Jacked EN (vložené titulky) (2018) 2.díl.mkv",
+])
+def test_documented_edition_subtitle_label_preserves_title_checks(filename):
+    film = Film(29137, "", "Love Jacked", "Love Jacked", 2018, 100, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+
+    assert provider._match(film, filename, 5625).tier is MatchTier.REJECT
 
 
 def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(monkeypatch):

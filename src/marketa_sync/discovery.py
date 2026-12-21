@@ -40,6 +40,10 @@ EDITION_TRACK_SUFFIX = re.compile(
     r"[ ._-]+(?:web[ ._-]?dl|webrip|bluray|bdrip|dvdrip|hdtv)"
     r"(?:[ ._-]+(?:cs|cz|sk|en|eng|fr|fra|fre|de|ger|it|ita|ru|rus|pl|pol)){1,3}[ ._-]*$", re.I,
 )
+EDITION_SUBTITLE_SUFFIX = re.compile(
+    r"[ ._-]+(?:en|eng)\s*\(\s*vlo[zž]en[ée]\s+(?:(?:cs|cz|sk)\s+)?titulky\s*\)\s*$",
+    re.I,
+)
 EDITION_GENRES = r"komedie|drama|thriller|krimi|horor"
 EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
 YEAR_FIRST_EDITION_TITLE = re.compile(rf"^\s*[-–—]\s*(.+?)\s+[-–—]\s+(?:{EDITION_GENRES})\b", re.I)
@@ -257,8 +261,10 @@ class EnglishProvider(SdilejProvider):
             unbracketed = re.sub(r"\([^)]*\)", lambda group: group[0] if YEAR_RE.search(group[0]) else "",
                                  without_genre)
             without_tracks = EDITION_TRACK_SUFFIX.sub("", unbracketed.rstrip(" (["))
+            without_subtitle_label = EDITION_SUBTITLE_SUFFIX.sub("", without_genre)
             public_titles = {edition_title_key(prefix) for prefix in
-                             (title_prefix, without_genre, unbracketed, without_tracks)}
+                             (title_prefix, without_genre, unbracketed, without_tracks,
+                              without_subtitle_label)}
             if year_first:
                 public_titles.add(edition_title_key(year_first[1]))
             label = EDITION_LABEL.search(title_prefix)
