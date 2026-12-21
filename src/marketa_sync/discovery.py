@@ -623,10 +623,22 @@ class FastShareEnglishProvider(FastShareSource, EnglishProvider):
 
     def _match_search_candidate(self, film: Film, candidate: Candidate) -> MatchResult:
         match = super()._match_search_candidate(film, candidate)
+        if candidate.duration_sec != 3600 or (film.runtime_min or 0) <= 60:
+            return match
         # FastShare can report exactly one hour in search for longer videos.
+        # A different year still needs a documented release with a matching title.
+        if match.reason == "wrong_year":
+            for edition in self._documented_editions(film):
+                if edition["runtime_min"] <= 60:
+                    continue
+                identity = self._match(film, candidate.title, edition["runtime_min"] * 60)
+                if (identity.tier in {MatchTier.STRONG, MatchTier.SOLID}
+                        and identity.evidence.get("edition_reference") == edition["reference"]):
+                    return replace(identity, tier=MatchTier.SOLID,
+                                   evidence={**identity.evidence, "verify_search_runtime": True})
         # Admit a title and year match to the original-file check, which
         # independently establishes the duration before any selection.
-        if match.reason == "wrong_runtime" and candidate.duration_sec == 3600 and (film.runtime_min or 0) > 60:
+        if match.reason == "wrong_runtime":
             identity = self._match(film, candidate.title, None)
             aliases = [a for a in (film.title, film.original_title, self.english_titles[film.cr_film_id]) if a]
             # A file name without any year is admitted only when it is just the title.

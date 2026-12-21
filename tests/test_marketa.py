@@ -1155,6 +1155,9 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Modrý slon", 2008, "modry slon (2008 cz) [the blue elephant].mkv", 4424),
     (Film(58693194, "", "Barron's Cove", "Barron's Cove", 2025, 116, "en"),
      "Barron's Cove", 2024, "Barrons Cove (2024) CZ tit.mkv", 7005),
+    (Film(11500, "", "Bláznivá mise 2: Esa to dotáhnou daleko", "最佳拍檔大顯神通", 1983, 102, "cn"),
+     "Bláznivá mise 2", 1983,
+     "Bláznivá mise 2 (Samuel Hui,Karl Maka,Sylvia Chang-1983 Akční Komedie Bdrip.-1080p.) Cz dabing.mkv", 6106),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1178,6 +1181,28 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["1"]
     assert accepted[0].match_evidence.get("edition_reference")
+
+
+def test_fastshare_capped_runtime_for_documented_release_requires_original_length():
+    film = Film(23452, "", "Tenkrát v Číně 3", "黃飛鴻之三：獅王爭霸", 1992, 112, "cn")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: "Once Upon a Time in China III"},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    title = "Tenkrát v Číně 3 - (Hrají Jet Li, Xinxin Xiong, Rosamund Kwan)(1993) CZ dab Leg.mkv"
+    capped = replace(candidate("1"), title=title, duration_sec=3600)
+    admitted = provider._match_search_candidate(film, capped)
+    assert admitted.tier in {MatchTier.STRONG, MatchTier.SOLID}
+    assert admitted.evidence["verify_search_runtime"] is True
+    assert admitted.evidence["edition_reference"]
+    assert provider._match(film, title, 6675).tier is MatchTier.STRONG
+    assert provider._match(film, title, 3600).tier is MatchTier.REJECT
+    for wrong_title in (
+        title.replace("1993", "1996"),
+        title.replace("Číně 3", "Číně 4"),
+        "Tenkrát v Číně 3 (1993) 2.díl.mkv",
+    ):
+        assert provider._match_search_candidate(film, replace(capped, title=wrong_title)).tier is MatchTier.REJECT
 
 
 def test_documented_shorter_release_keeps_original_runtime_and_rejects_an_excerpt():
