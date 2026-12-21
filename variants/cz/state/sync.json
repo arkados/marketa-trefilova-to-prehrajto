@@ -485212,13 +485212,6 @@
         {
           "status": "source_refresh_failed",
           "source_id": "34881052",
-          "reason": "Request failed for https://sdilej.cz/34881052/nerodic-2017-cz-dabing-1080p-fhd.mkv (HTTP 403)",
-          "permanent": false,
-          "attempted_at": "2026-12-12T09:29:21.835099+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34881052",
           "reason": "Request failed for https://sdilej.cz/34881052/nerodic-2017-cz-dabing-1080p-fhd.mkv (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T04:10:52.040390+00:00"
@@ -485229,12 +485222,19 @@
           "target_video_id": "32319900",
           "permanent": false,
           "attempted_at": "2026-12-21T04:07:37.507494+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:35143448",
+          "target_video_id": "32319900",
+          "permanent": false,
+          "attempted_at": "2026-12-21T04:40:17.134513+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:35143448",
         "display_name": "Nerodič 1080p CZ Dabing",
-        "planned_at": "2026-12-21T04:39:17.760246+00:00",
+        "planned_at": "2026-12-21T04:40:11.748689+00:00",
         "selected": {
           "source_id": "fastshare:35143448",
           "url": "https://fastshare.cloud/35143448/nerodic-2017-cz-dabing-1080p-fhd.mkv",
@@ -485957,9 +485957,14 @@
         }
       ],
       "last_plan": {
-        "source_id": "24423727",
+        "source_id": "fastshare:24423727",
         "display_name": "Bílá vrána SD CZ Dabing",
-        "planned_at": "2026-12-13T04:13:13.776871+00:00"
+        "planned_at": "2026-12-21T04:40:12.372213+00:00",
+        "selected": {
+          "source_id": "fastshare:24423727",
+          "url": "https://fastshare.cloud/24423727/bila-vrana-1938-.mkv",
+          "title": "Bílá vrána (1938).mkv"
+        }
       },
       "source_repair": {
         "checksum": "f8d17960ef74d727930ec24394f94a4690780534891ac1135761e53c648ba2a0",
@@ -519579,5 +519584,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:40:00.689938+00:00"
+  "updated_at": "2026-12-21T04:40:17.134528+00:00"
 }
