@@ -1228,6 +1228,8 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
     (Film(25064421, "", "Il signor Robinson - Mostruosa storia d'amore e d'avventure",
           "Il signor Robinson - Mostruosa storia d'amore e d'avventure", 1976, 107, "it"),
      "Il signor Robinson", 1976, "Il-Signor-Robinson-1976)-cz dab.avi", 6146),
+    (Film(29409, "", "S terčem na zádech", "The Archer", 2017, 86, "en"),
+     "S terčem na zádech", 2016, "S tercem na zadech -The.Archer.2016.1080p.HDTV.CZ.dabing.mkv", 4762),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
