@@ -1155,6 +1155,8 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Modrý slon", 2008, "modry slon (2008 cz) [the blue elephant].mkv", 4424),
     (Film(58693194, "", "Barron's Cove", "Barron's Cove", 2025, 116, "en"),
      "Barron's Cove", 2024, "Barrons Cove (2024) CZ tit.mkv", 7005),
+    (Film(42584035, "", "Kubrick o Kubrickovi", "Kubrick by Kubrick", 2020, 74, "en"),
+     "Kubrick o Kubrickovi", 2020, "Kubrick o Kubrickovi (2020).mkv", 3650),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
