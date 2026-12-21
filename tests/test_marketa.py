@@ -1205,6 +1205,12 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Zločin a trest", 2002, "Zločin a trest - Crime and Punishment (2002).mkv", 7049),
     (Film(26862, "", "Natalee Hollowayová", "Natalee Holloway", 2009, 96, "en"),
      "Natalee Hollowayová", 2009, "Natalee Hollowayová =2009-HBO-CZ.avi", 5011),
+    (Film(15467, "", "Adopce smrti", "Possessing Piper Rose", 2011, 120, "en"),
+     "Adopce smrti", 2011, "Adopce smrti - Possessing.Piper.Rose.2011.WEBRip.CZ.dabing.mkv", 5355),
+    (Film(17897, "", "Přestřelka v Palermu", "Palermo Shooting", 2008, 124, "de"),
+     "Přestřelka v Palermu", 2008, "Přestřelka v Palermu (2008)CZdab.avi", 6212),
+    (Film(35521, "", "Hush Little Baby", "Hush Little Baby", 2007, 89, "en"),
+     "Spi, holčičko, spi", 2007, "Spi, holčičko, spi (2007) cz dabing.avi", 5013),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1228,6 +1234,29 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["1"]
     assert accepted[0].match_evidence.get("edition_reference")
+
+
+def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(monkeypatch):
+    film = Film(23264422, "", "Sex a smrt v kempu Miasma", "Teenage Sex and Death at Camp Miasma",
+                2026, 112, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    complete = replace(candidate("1"), title="Camp Miasma (2026).mkv", duration_sec=6747)
+
+    def search(query):
+        if query in {"Camp Miasma", "Camp Miasma 2026"}:
+            return [
+                complete,
+                replace(complete, source_id="2", title="Camp Miasma (2019).mkv"),
+                replace(complete, source_id="3", title="Camp Miasma (2026) Trailer.mkv", duration_sec=95),
+                replace(complete, source_id="4", title="Camp Miasma (2026) S01E01.mkv"),
+            ]
+        return []
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["1"]
 
 
 @pytest.mark.parametrize(("filename", "duration", "size", "width", "height", "codec"), [
