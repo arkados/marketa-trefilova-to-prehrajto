@@ -11,7 +11,7 @@ from marketa_sync.media.models import Film
 from marketa_sync.media.sdilej import SourceUnavailable
 from marketa_sync.producer import prepare_films, providers_for
 from marketa_sync.source_repair import (
-    FEED_PATH, SEARCH_PATH, POLICY, apply_replacements, repair_sources, requests_for,
+    FEED_PATH, SEARCH_PATH, POLICY, apply_replacements, queue_key, repair_sources, requests_for,
 )
 from test_marketa import candidate
 
@@ -193,3 +193,25 @@ def test_japanese_original_title_uses_japanese_romanization():
     from marketa_sync.catalog import combined_title
     title = combined_title("Princess Mononoke", "もののけ姫", "ja")
     assert title == "Princess Mononoke (mononoke hime)"
+
+
+def test_fresh_transfer_failure_is_repaired_before_the_old_backlog():
+    # Production 21 Dec 2026: film 38158207 lost its verified source during a
+    # transfer and was the last of 1,075 repair requests, behind 1,073
+    # failures from a week earlier. Passes check 100 films and retry failures
+    # hourly, so the film would never be reached.
+    from datetime import datetime, timezone
+    from types import SimpleNamespace as NS
+    now = datetime(2026, 12, 21, 1, 0, tzinfo=timezone.utc)
+    films = lambda when: {"attempts": [{"status": "source_refresh_failed", "attempted_at": when}]}
+    histories = {"cz": {"films": {"1": films("2026-12-13T02:00:00+00:00"),
+                                  "2": films("2026-12-14T02:00:00+00:00"),
+                                  "38158207": films("2026-12-21T00:29:40+00:00"),
+                                  "3": films("2026-12-13T05:00:00+00:00")}}}
+    film_map = {1: NS(priority_rank=1), 2: NS(priority_rank=2), 3: NS(priority_rank=3),
+                38158207: NS(priority_rank=None)}
+    progress = {"cz:1": {"status": "SdilejError"}}
+    requests = [("cz", f, {}) for f in (1, 2, 38158207, 3)]
+    ordered = sorted(requests, key=lambda r: queue_key(r, histories, progress, film_map, at=now))
+    # The fresh failure first, then untried backlog by priority, then retries.
+    assert [f for _, f, _ in ordered] == [38158207, 2, 3, 1]
