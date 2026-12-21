@@ -1234,6 +1234,14 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Love Jacked", 2018, "Love Jacked EN (vložene titulky) 2018 Komedie 1080p.mkv", 5625),
     (Film(31857, "", "Asistentka", "The Assistant", 2020, 124, "en"),
      "Asistentka", 2019, "Asistentka - The Assistant (2019) CZ Dabing.avi", 5271),
+    (Film(60617321, "", "The Glenarma Tapes", None, 2024, 96, None),
+     "The Glenarma Tapes", 2023, "The Glenarma Tapes 2023 CZ titulky 1080p.mkv", 4684),
+    (Film(11572, "", "Dostanu tě!", "Gotcha!", 1985, 1, "en"),
+     "Dostanu tě!", 1985, "Dostanu tě! (1985) 1080p, cz.mp4", 6037),
+    (Film(19001, "", "Go North", "Go North", 2017, 105, "en"),
+     "Go North", 2017, "Go North (2017).mp4", 5650),
+    (Film(21102, "", "Hi-Lo Country", "The Hi-Lo Country", 1998, 114, "en"),
+     "Poslední kovboj", 1998, "Poslední kovboj 1998 CZ.mkv", 6594),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1302,6 +1310,7 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
     ("Skřivánčí Ticho, Film (1989).mp4", 5495, 195, 490, 360, "h264"),
     ("Jak se zbavit Helenky 1967.mkv", 4086, 549, 640, 480, "mpeg4"),
     ("Desátý kruh (2008) CZ.mp4", 5130, 414, 610, 368, "h264"),
+    ("Poslední kovboj 1998 CZ.mkv", 6594, 928, 716, 432, "h264"),
     ("Tví přátelé a sousedé (1998) CZ.mp4", 5744, 751, 1280, 720, "h264"),
     ("Pokémon - První film (1998).mkv", 4466, 278, 1920, 1040, "hevc"),
     ("Vánoční vesnička (2018) CZ Dabing.mp4", 4849, 972, 1280, 720, "h264"),
