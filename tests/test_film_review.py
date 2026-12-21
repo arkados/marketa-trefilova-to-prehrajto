@@ -10,6 +10,7 @@ from marketa_sync.catalog import FILM_EDITIONS_PATH
 from marketa_sync.discovery import EnglishProvider, POLICY, SearchResult
 from marketa_sync.film_review import ERROR_STREAK, RULES_PATH, STATE_PATH, FilmReview, parse_decisions
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
+from marketa_sync.media.sdilej import SdilejError
 from marketa_sync.producer import prepare_films
 from test_discovery_schedule import Checkpoints
 from test_source_repair import setup
@@ -198,6 +199,62 @@ def test_preparation_verifies_a_reviewed_file_before_the_backlog(
     progress = json.loads(progress_path.read_text())
     assert progress["1"] == older_pending
     assert "verified" in progress["2"]["variants"].values()
+
+
+@pytest.mark.parametrize("valid_media", [True, False])
+def test_preparation_retries_the_same_reviewed_file_after_a_search_error(
+        tmp_path, monkeypatch, valid_media):
+    film, _ = setup(tmp_path)
+    names = {film.cr_film_id: film.title}
+    providers = {kind: EnglishProvider(None, None, english_titles=names, czech_audio=kind == "cz")
+                 for kind in ("cz", "original")}
+    review = FilmReview(tmp_path)
+    review.observe(film, film.title, NOT_FOUND, covered=False)
+    review.publish()
+    decide(tmp_path, film.cr_film_id, 1, "9", query="the film 2000")
+    media_checks = []
+    search_fails = True
+
+    def search(query):
+        if search_fails:
+            raise SdilejError("Search temporarily unavailable")
+        return []
+
+    def verify(self, movie, source):
+        media_checks.append(source.source_id)
+        assert source.match_evidence["manual_review"]
+        if not valid_media:
+            return None
+        return replace(source, language_tier=LanguageTier.CZECH_AUDIO, audio_language="cs",
+                       language_probability=0.99, match_evidence={**source.match_evidence, "marketa": {
+                           "policy": POLICY, "original_language": movie.original_language}})
+
+    for provider in providers.values():
+        monkeypatch.setattr(provider, "search_by_quality", search)
+    monkeypatch.setattr(EnglishProvider, "verify_english", verify)
+    persist = Checkpoints(tmp_path)
+    key = str(film.cr_film_id)
+    progress_path = tmp_path / "state/film-discovery.json"
+    progress_path.write_text(json.dumps({key: {"retry_after": "2099-01-01T00:00:00+00:00"}}))
+    assert prepare_films(tmp_path, [film], names, None, 1, 1, persist, providers) == 1
+    pending = FilmReview(tmp_path)
+    assert (pending.cases[key]["seq"], pending.cases[key]["state"]) == (1, "suggested")
+    assert pending.suggestion(film.cr_film_id) == ("fastshare:9", "the film 2000")
+    assert media_checks == []
+
+    search_fails = False
+    assert prepare_films(tmp_path, [film], names, None, 1, 1, persist, providers) == 0
+    assert media_checks == []
+    progress = json.loads(progress_path.read_text())
+    progress[key]["retry_after"] = "2020-01-01T00:00:00+00:00"
+    progress_path.write_text(json.dumps(progress))
+    assert prepare_films(tmp_path, [film], names, None, 1, 1, persist, providers) == 1
+    assert media_checks and set(media_checks) == {"fastshare:9"}
+    case = FilmReview(tmp_path).cases[key]
+    if valid_media:
+        assert (case["seq"], case["state"]) == (1, "selected")
+    else:
+        assert (case["seq"], case["state"], case["reason"]) == (2, "review", "suggestion_rejected")
 
 
 def test_a_reviewed_file_that_fails_verification_returns_to_the_reviewer_with_a_reason(tmp_path):

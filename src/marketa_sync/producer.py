@@ -149,7 +149,7 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                 if not owns_target(histories[v].get(str(film.cr_film_id), {}))
                 and not queued(v, film)]
 
-    def record_result(film, selected, statuses):
+    def record_result(film, selected, statuses, *, search_failed=False):
         nonlocal pending
         refresh_histories()
         wanted = wanted_lanes(film)
@@ -177,7 +177,7 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
         print(f"film_discovery film={key} variants={json.dumps(statuses, sort_keys=True)}", flush=True)
         with checkpoint_lock:
             state = review.observe(film, names.get(film.cr_film_id), statuses,
-                                   covered=len(wanted) < len(pipelines))
+                                   covered=len(wanted) < len(pipelines), search_failed=search_failed)
         if state:
             print(f"film_review film={key} state={state}", flush=True)
 
@@ -186,8 +186,10 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
 
     now = datetime.now(timezone.utc).isoformat()
     suggested = {f.cr_film_id for f in films if review.suggestion(f.cr_film_id)}
+    # A new reviewer decision skips stale discovery backoff. Once tried, a
+    # suggestion deferred by a search failure waits for the normal retry.
     eligible = [f for f in films if progress.get(str(f.cr_film_id), {}).get("retry_after", "") <= now
-                or f.cr_film_id in suggested]
+                or review.suggestion(f.cr_film_id, untried_only=True)]
     review_waiting = deque(f for f in eligible if f.cr_film_id in suggested)
     automatic = [f for f in eligible if f.cr_film_id not in suggested]
     waiting = deque(sorted((f for f in automatic if pending_since(f)), key=pending_since))
@@ -234,7 +236,7 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                 result = search_for_lanes(film, wanted, searchers["cz" if "cz" in wanted else "original"],
                                           deadline, single_lane=single_lane, clock=clock)
                 if not result.to_verify:
-                    record_result(film, result.selected, result.statuses)
+                    record_result(film, result.selected, result.statuses, search_failed=result.search_failed)
                     continue
                 candidates = result.to_verify
                 if not pending_since(film):
