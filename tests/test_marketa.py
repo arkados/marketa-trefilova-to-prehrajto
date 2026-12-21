@@ -1183,6 +1183,18 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
           "Rosamunde Pilcher: Liebe ist unberechenbar", 2022, 89, "de"),
      "Rosamunde Pilcher: Algoritmus lásky", 2022,
      "Rosamunde Pilcher-Algoritmus lásky-romant.SRN.2022.TVRip.CZ.mkv", 5318),
+    (Film(15771, "", "Zip & Zap a kuličkový gang", "Zipi y Zape y el club de la canica",
+          2013, 97, "es"),
+     "Zip & Zap a kuličkový gang", 2013, "Zip & Zap a kuličkový gang 2013 CZdab..mkv", 5526),
+    (Film(16114, "", "Ztracený v horách", "Lost on a Mountain in Maine", 2024, 115, "en"),
+     "Ztracený v horách", 2024, "Ztracený v horách (2024)(CZ).mp4", 5650),
+    (Film(29794, "", "Vánoční vesnička", "A Christmas Village", 2018, 90, "en"),
+     "Vánoční vesnička", 2018, "Vánoční vesnička (2018) CZ Dabing.mp4", 4849),
+    (Film(26504648, "", "Earthquake Underground", "Earthquake Underground", 2025, 82, "en"),
+     "Earthquake Underground", 2024, "Earthquake Underground 2024 720p WEB-DL x264 BONE-sk tit.mkv",
+     4962),
+    (Film(65540956, "", "Evil Nun", "Evil Nun", 2025, 101, "en"),
+     "Evil Nun", 2025, "Evil.Nun.2025.720p.WEBRip.x264.AAC-[YTS.BZ].cstit.mkv", 4920),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1214,6 +1226,8 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     ("Desátý kruh (2008) CZ.mp4", 5130, 414, 610, 368, "h264"),
     ("Tví přátelé a sousedé (1998) CZ.mp4", 5744, 751, 1280, 720, "h264"),
     ("Pokémon - První film (1998).mkv", 4466, 278, 1920, 1040, "hevc"),
+    ("Vánoční vesnička (2018) CZ Dabing.mp4", 4849, 972, 1280, 720, "h264"),
+    ("Earthquake Underground 2024 720p WEB-DL x264 BONE-sk tit.mkv", 4962, 701, 1280, 536, "h264"),
 ])
 def test_documented_historical_releases_still_require_acceptable_quality(
         filename, duration, size, width, height, codec):
