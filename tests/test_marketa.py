@@ -1195,6 +1195,12 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      4962),
     (Film(65540956, "", "Evil Nun", "Evil Nun", 2025, 101, "en"),
      "Evil Nun", 2025, "Evil.Nun.2025.720p.WEBRip.x264.AAC-[YTS.BZ].cstit.mkv", 4920),
+    (Film(16242, "", "Nejlepší kámošky", "Adult Best Friends", 2024, 90, "en"),
+     "Nejlepší kámošky", 2024, "Nejlepší kámošky (2024) CZ Dabing.mp4", 4795),
+    (Film(19462, "", "Sexy párty", "National Lampoon's Van Wilder", 2002, 92, "en"),
+     "Van Wilder", 2002, "Van Wilder (2002).mkv", 5633),
+    (Film(48447367, "", "A Royal Christmas on Ice", "A Royal Christmas on Ice", 2022, 85, "en"),
+     "Královské Vánoce na ledě", 2022, "Královské Vánoce na ledě (2022) cz dabing.mkv", 4703),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
