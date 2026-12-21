@@ -486142,39 +486142,33 @@
           "attempted_at": "2026-12-13T04:13:50.542416+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "fastshare:34786579",
-        "display_name": "Šahrazád 1080p CZ Dabing",
-        "planned_at": "2026-12-21T04:46:06.065045+00:00",
-        "selected": {
-          "source_id": "fastshare:34786579",
-          "url": "https://fastshare.cloud/34786579/sahrazad-1985-.mp4",
-          "title": "Šahrazád (1985).mp4"
-        }
-      },
       "source_repair": {
         "checksum": "2f6c9b317c829c11dfb4762c59224cc86b1b2cb120158d6c0a06e6ce100d02a2",
         "base_source_id": "34786579",
         "replacement_source_id": "fastshare:34786579"
       },
-      "claim": {
-        "worker_id": "2609cf7fdca64c4fbac41fed364c9aa8-shard-0",
-        "claimed_at": "2026-12-21T04:46:07.103648+00:00",
-        "lease_expires_at": "2026-12-21T10:46:07.103648+00:00",
-        "run_id": "forpsi-1074a461898349c4b1f5dd8481b34785-2"
-      },
       "previous_target_id": "32321040",
-      "prepared": {
+      "upload": {
         "target_video_id": "32321040",
+        "display_name": "Šahrazád 1080p CZ Dabing",
+        "source_id": "fastshare:34786579",
+        "source_url": "https://fastshare.cloud/34786579/sahrazad-1985-.mp4",
+        "source_filename": "Šahrazád (1985).mp4",
         "size_bytes": 1103470728,
-        "prepared_at": "2026-12-21T04:46:18.060147+00:00",
-        "relay_source_id": "fastshare:34786579",
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9908567667007446,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
         "transfer_receipt": {
           "target_video_id": "32321040",
           "size_bytes": 1103470728,
           "source_bytes_read": 1103470728,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-21T04:46:40.858908+00:00"
       }
     },
     "12765": {
@@ -519679,5 +519673,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:46:35.666449+00:00"
+  "updated_at": "2026-12-21T04:46:40.858935+00:00"
 }
