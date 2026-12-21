@@ -1281,6 +1281,13 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Bermudský trojúhelník", 1996, "Bermudský trojúhelník =1996-CZ.avi", 5066),
     (Film(33265, "", "Podlomená vůle", "Psych-Out", 1968, 101, "en"),
      "Podlomená vůle", 1968, "Podlomená vůle (1968) CZ.mp4", 5148),
+    (Film(56495729, "", "Beaten to Death", "Beaten to Death", 2023, 92, "en"),
+     "Beaten to Death", 2022, "Beaten.to.Death.2022.1080p.WEB-DL.DD+5.1.H264-BobDobbs.mkv", 5567),
+    (Film(31378, "", "Aha, já rostu!", "Oei, ik groei!", 2023, 110, "nl"),
+     "Aha, já rostu!", 2023, "Aha, já rostu! (2023) CZ Titulky.mp4", 5463),
+    (Film(20106396, "", "Toxický mstitel 4: Masakr ve městě", "Citizen Toxie: The Toxic Avenger IV",
+          2001, 109, "en"),
+     "Toxický mstitel 4", 2000, "Toxický mstitel 4 2000 CZ dab°.mp4", 6271),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
