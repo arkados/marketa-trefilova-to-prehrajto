@@ -1127,6 +1127,49 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
         assert match.tier is MatchTier.REJECT
 
 
+@pytest.mark.parametrize(("film", "release_title", "release_year", "filename", "duration"), [
+    (Film(12507, "", "The Lake", "The Lake", 1998, 95, "en"),
+     "The Lake", 1998, "The Lake (1998).mp4", 4929),
+    (Film(32853, "", "Kapitán Kronos - lovec úpírů", "Captain Kronos: Vampire Hunter",
+          1973, 91, "en"),
+     "Captain Kronos: Vampire Hunter", 1974,
+     "Captain Kronos - Vampire Hunter 1974_BRRip_Audio.Eng_Tit.Cz,Eng_by.serzent.mkv", 5473),
+    (Film(8929, "", "Leo Da Vinci: Mise Mona Lisa", "Leo Da Vinci: Mission Mona Lisa",
+          2018, 85, "it"),
+     "Leo Da Vinci: Misia Mona Líza", 2018,
+     "Leo Da Vinci - Misia Mona Líza 2018 novinka CZ dabing Full HD 1080p Pucci film.mp4", 4724),
+    (Film(50663901, "", "I Believe in Unicorns", "I Believe in Unicorns", 2015, 80, "en"),
+     "I Believe in Unicorns", 2014,
+     "I.Believe.in.Unicorns.2014.1080p.AMZN.WEB-DL.DD+5.1.x264 - sk tit.mkv", 4690),
+    (Film(88028434, "", "Rumový bulvár", "Boulevard du Rhum", 1971, 135, "fr"),
+     "Rumový bulvár", 1971, "rumovy.bulvar.1971.tvrip.xvid.cz.avi", 7185),
+    (Film(99031635, "", "Twisted Marriage Therapist", None, 2023, 90, None),
+     "Ve spárech terapeutky", 2023, "Ve spárech terapeutky CZ dabing (2023).mkv", 4903),
+])
+def test_documented_release_metadata_recovers_complete_review_candidates(
+        monkeypatch, film, release_title, release_year, filename, duration):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title or film.title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+
+    def search(query):
+        if query not in {release_title, f"{release_title} {release_year}"}:
+            return []
+        complete = replace(candidate("1"), title=filename, duration_sec=duration)
+        return [
+            complete,
+            replace(complete, source_id="2", title=f"{release_title} ({release_year + 3}).mkv"),
+            replace(complete, source_id="3", title=f"{release_title} ({release_year}) 2.díl.mkv"),
+            replace(complete, source_id="4", duration_sec=duration // 2),
+        ]
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["1"]
+    assert accepted[0].match_evidence.get("edition_reference")
+
+
 def test_same_series_runtime_and_year_still_require_the_right_subtitle():
     film = Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
                 None, 2009, 96, None)
