@@ -181099,14 +181099,6 @@
     "10725": {
       "attempts": [
         {
-          "status": "target_lookup_failed",
-          "permanent": false,
-          "source_id": "fastshare:32222386",
-          "target_video_id": "32281789",
-          "reason": "Target reconciliation unavailable; retry deferred",
-          "attempted_at": "2026-12-19T22:00:23.643634+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "fastshare:32222386",
           "target_video_id": "32281789",
@@ -181119,12 +181111,19 @@
           "target_video_id": "32281789",
           "permanent": false,
           "attempted_at": "2026-12-20T04:47:52.977661+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:32222386",
+          "target_video_id": "32281789",
+          "permanent": false,
+          "attempted_at": "2026-12-21T04:48:52.409029+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:32222386",
         "display_name": "Music from Mars (Hudba z Marsu) SD CZ Dabing",
-        "planned_at": "2026-12-21T04:48:02.442810+00:00"
+        "planned_at": "2026-12-21T04:48:47.429835+00:00"
       },
       "previous_target_id": "32281789",
       "prepared": {
@@ -486288,9 +486287,14 @@
         }
       ],
       "last_plan": {
-        "source_id": "30664743",
+        "source_id": "fastshare:30678713",
         "display_name": "O princezně, která pořád vařila SD CZ Dabing",
-        "planned_at": "2026-12-13T04:14:05.986042+00:00"
+        "planned_at": "2026-12-21T04:48:47.997614+00:00",
+        "selected": {
+          "source_id": "fastshare:30678713",
+          "url": "https://fastshare.cloud/30678713/o-princezne-ktera-porad-varila-1967-.avi",
+          "title": "O princezně která pořád vařila (1967).avi"
+        }
       },
       "source_repair": {
         "checksum": "fabcf430ac62dfddb9fc0daa0bd86e8babe29daef46f401e702bd3142f5f8388",
@@ -519716,5 +519720,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:48:36.240425+00:00"
+  "updated_at": "2026-12-21T04:48:52.409044+00:00"
 }
