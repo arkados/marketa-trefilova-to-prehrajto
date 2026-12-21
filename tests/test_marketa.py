@@ -1250,6 +1250,16 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Pomsta ze záhrobí", 2008, "Pomsta ze zahrobi-2008,GER-horor,mysteriozny,thriller.avi", 5660),
     (Film(25626544, "", "Prasátko a jeho velký příběh", "Piglet's Big Movie", 2003, 79, "en"),
      "Prasátko a jeho velký příběh", 2003, "Prasátko a jeho velký příběh (2003).avi", 4318),
+    (Film(30288110, "", "If a Tree Falls", None, 2010, 84, None),
+     "If a Tree Falls", 2010, "If a Tree Falls (2010).mp4", 4680),
+    (Film(22475, "", "Laura, les ombres de l'été", "Laura", 1979, 95, "fr"),
+     "Laura, les ombres de l'été", 1979, "Laura, les ombres de lété (1979) CZ titulky.mp4", 5172),
+    (Film(26342, "", "Snowglobe", "Snowglobe", 2007, 120, "en"),
+     "Snowglobe", 2007, "Snowglobe (2007).mp4", 5157),
+    (Film(10365, "", "Čelisti strachu", "Nightmare Shark", 2018, 120, "en"),
+     "Čelisti strachu", 2018, "Čelisti strachu.2018.WEBRip.1080p.CZ..mkv", 5083),
+    (Film(10365, "", "Čelisti strachu", "Nightmare Shark", 2018, 120, "en"),
+     "Curse of the Dream Witch", 2018, "Curse.Of.The.Dream.Witch.WEBRip.CZ.2018.1080p.mkv", 5083),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
