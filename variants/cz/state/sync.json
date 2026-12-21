@@ -485165,13 +485165,6 @@
         {
           "status": "source_refresh_failed",
           "source_id": "34714110",
-          "reason": "Request failed for https://sdilej.cz/34714110/silvestrovsky-trapas-1970-cz-dabing.mp4 (HTTP 403)",
-          "permanent": false,
-          "attempted_at": "2026-12-12T09:29:03.263656+00:00"
-        },
-        {
-          "status": "source_refresh_failed",
-          "source_id": "34714110",
           "reason": "Request failed for https://sdilej.cz/34714110/silvestrovsky-trapas-1970-cz-dabing.mp4 (HTTP 429)",
           "permanent": false,
           "attempted_at": "2026-12-13T04:10:44.531926+00:00"
@@ -485182,12 +485175,19 @@
           "target_video_id": "32319801",
           "permanent": false,
           "attempted_at": "2026-12-21T04:02:33.234883+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:34714110",
+          "target_video_id": "32319801",
+          "permanent": false,
+          "attempted_at": "2026-12-21T04:38:01.444040+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34714110",
         "display_name": "Silvestrovský trapas 1080p CZ Dabing",
-        "planned_at": "2026-12-21T04:36:40.643339+00:00",
+        "planned_at": "2026-12-21T04:37:55.918947+00:00",
         "selected": {
           "source_id": "fastshare:34714110",
           "url": "https://fastshare.cloud/34714110/silvestrovsky-trapas-1970-cz-dabing.mp4",
@@ -485838,9 +485838,14 @@
         }
       ],
       "last_plan": {
-        "source_id": "34679815",
+        "source_id": "fastshare:34679815",
         "display_name": "Anita v ráji SD CZ Dabing",
-        "planned_at": "2026-12-13T04:12:50.484131+00:00"
+        "planned_at": "2026-12-21T04:37:56.518266+00:00",
+        "selected": {
+          "source_id": "fastshare:34679815",
+          "url": "https://fastshare.cloud/34679815/anita-v-raji-1934-cz.mp4",
+          "title": "Anita v ráji (1934) CZ.mp4"
+        }
       },
       "source_repair": {
         "checksum": "48eb79092a25a47883de2a389cec6d297a2dcbf2fd860b894406f7aec34e8876",
@@ -519543,5 +519548,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:37:44.810624+00:00"
+  "updated_at": "2026-12-21T04:38:01.444056+00:00"
 }
