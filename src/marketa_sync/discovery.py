@@ -40,8 +40,16 @@ EDITION_TRACK_SUFFIX = re.compile(
     r"[ ._-]+(?:web[ ._-]?dl|webrip|bluray|bdrip|dvdrip|hdtv)"
     r"(?:[ ._-]+(?:cs|cz|sk|en|eng|fr|fra|fre|de|ger|it|ita|ru|rus|pl|pol)){1,3}[ ._-]*$", re.I,
 )
+EDITION_GENRES = r"komedie|drama|thriller|krimi|horor"
+EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
+YEAR_FIRST_EDITION_TITLE = re.compile(rf"^\s*[-–—]\s*(.+?)\s+[-–—]\s+(?:{EDITION_GENRES})\b", re.I)
+UNDATED_DISC_SUFFIX = re.compile(
+    r"[ ._-]+\d{5,8}[ ._-]+vost[a-z]{2}[ ._-]+dvdrip"
+    r"(?:[ ._-]+[a-z][a-z-]+\.(?:com|net|org|ws))?"
+    r"[ ._-]+(?:xvid|x264|x265)\.(?:avi|mkv|mp4)$", re.I,
+)
 EDITION_PART = re.compile(
-    r"^(?:(?:part|cast|dil)\s*(?:\d+|i{1,3}|iv|v)|\d+\s*(?:cast|dil))\b"
+    r"\b(?:(?:part|cast|dil)\s*(?:\d+|i{1,3}|iv|v)|\d+\s*(?:cast|dil))\b"
 )
 
 LANGUAGE_CODES = {
@@ -186,6 +194,8 @@ class EnglishProvider(SdilejProvider):
                                       known_aliases=tuple(aliases)) for alias in aliases]
         tiers = {MatchTier.REJECT: 0, MatchTier.AMBIGUOUS: 1, MatchTier.SOLID: 2, MatchTier.STRONG: 3}
         best = max(matches, key=lambda match: (tiers[match.tier], match.score))
+        if best.reason == "tv_episode":
+            return best
         editions = self._documented_editions(film)
         if editions:
             years = {edition["release_year"] for edition in editions}
@@ -226,12 +236,30 @@ class EnglishProvider(SdilejProvider):
                 continue
             release_year = re.search(rf"(?<!\d){year}(?!\d)", title)
             if not release_year:
+                # Only a documented edition with a recognizable disc-release
+                # suffix can supply the duration for a filename without a year.
+                if edition.get("allow_undated_disc") and not YEAR_RE.search(title):
+                    disc_title = UNDATED_DISC_SUFFIX.sub("", title)
+                    for alias in match_aliases:
+                        if disc_title != title and edition_title_key(alias) == edition_title_key(disc_title):
+                            documented = replace(film, title=alias, original_title=None, year=year, runtime_min=minutes)
+                            match = classify_candidate(documented, disc_title, duration_sec=duration_sec)
+                            if match.tier is MatchTier.SOLID:
+                                return replace(match, evidence={**match.evidence,
+                                                                "edition_reference": edition["reference"]})
                 continue
             title_prefix = title[:release_year.start()]
+            year_first = YEAR_FIRST_EDITION_TITLE.match(title[release_year.end():]) if not title_prefix.strip() else None
+            if year_first and EDITION_PART.search(normalize_title(title[release_year.end():])):
+                return replace(best, tier=MatchTier.REJECT, reason="partial_release")
+            without_genre = EDITION_GENRE_PREFIX.sub("", title_prefix)
             unbracketed = re.sub(r"\([^)]*\)", lambda group: group[0] if YEAR_RE.search(group[0]) else "",
-                                 title_prefix)
+                                 without_genre)
             without_tracks = EDITION_TRACK_SUFFIX.sub("", unbracketed.rstrip(" (["))
-            public_titles = {edition_title_key(prefix) for prefix in (title_prefix, unbracketed, without_tracks)}
+            public_titles = {edition_title_key(prefix) for prefix in
+                             (title_prefix, without_genre, unbracketed, without_tracks)}
+            if year_first:
+                public_titles.add(edition_title_key(year_first[1]))
             label = EDITION_LABEL.search(title_prefix)
             if label and len(YEAR_RE.findall(title)) == 1:
                 public_titles.add(edition_title_key(title_prefix[:label.start()]))
@@ -253,7 +281,11 @@ class EnglishProvider(SdilejProvider):
                     continue
                 documented = replace(film, title=alias, original_title=None,
                                      year=year, runtime_min=minutes)
-                edition_title = f"{alias} {title[release_year.start():]}" if paired_aliases else title
+                if year_first:
+                    edition_title = f"{alias} ({year})"
+                else:
+                    edition_prefix = f"{alias} " if paired_aliases else without_genre
+                    edition_title = edition_prefix + title[release_year.start():]
                 match = classify_candidate(documented, edition_title, duration_sec=duration_sec)
                 if match.tier is MatchTier.STRONG and match.evidence["title_contains_alias"]:
                     evidence = {**match.evidence, "edition_reference": edition["reference"]}
