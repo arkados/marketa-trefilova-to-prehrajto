@@ -223793,12 +223793,24 @@
       }
     },
     "40325193": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "source_refresh_failed",
+          "source_id": "fastshare:34923572",
+          "reason": "FastShare download check failed",
+          "permanent": false,
+          "attempted_at": "2026-12-21T03:27:47.025463+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "fastshare:34923572",
         "display_name": "sedm.muzu.a.jedna.potvora.mkv",
-        "planned_at": "2026-12-21T03:27:19.837190+00:00",
+        "planned_at": "2026-12-21T03:27:38.304665+00:00",
         "preserve_source_name": true
+      },
+      "source_repair_requested": {
+        "source_id": "fastshare:34923572",
+        "requested_at": "2026-12-21T03:27:47.025448+00:00"
       }
     },
     "28040238": {
@@ -223848,5 +223860,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:27:19.837205+00:00"
+  "updated_at": "2026-12-21T03:27:47.025470+00:00"
 }
