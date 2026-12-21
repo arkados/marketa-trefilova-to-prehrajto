@@ -1242,6 +1242,14 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Go North", 2017, "Go North (2017).mp4", 5650),
     (Film(21102, "", "Hi-Lo Country", "The Hi-Lo Country", 1998, 114, "en"),
      "Poslední kovboj", 1998, "Poslední kovboj 1998 CZ.mkv", 6594),
+    (Film(21759, "", "Lady L", "Lady L", 1965, 117, "en"),
+     "Lady L", 1965, "Lady L - komedie.Fr.It.US.1965.TVRip.CZ.mkv", 6238),
+    (Film(25018, "", "Zamilovaný kněz", "Miffo", 2003, 105, "sv"),
+     "Zamilovaný kněz", 2003, "Zamilovaný kněz (2003).mp4", 5613),
+    (Film(30212, "", "Pomsta ze záhrobí", "Gonger", 2009, 115, "de"),
+     "Pomsta ze záhrobí", 2008, "Pomsta ze zahrobi-2008,GER-horor,mysteriozny,thriller.avi", 5660),
+    (Film(25626544, "", "Prasátko a jeho velký příběh", "Piglet's Big Movie", 2003, 79, "en"),
+     "Prasátko a jeho velký příběh", 2003, "Prasátko a jeho velký příběh (2003).avi", 4318),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
