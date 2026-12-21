@@ -1201,6 +1201,10 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Van Wilder", 2002, "Van Wilder (2002).mkv", 5633),
     (Film(48447367, "", "A Royal Christmas on Ice", "A Royal Christmas on Ice", 2022, 85, "en"),
      "Královské Vánoce na ledě", 2022, "Královské Vánoce na ledě (2022) cz dabing.mkv", 4703),
+    (Film(12318574, "", "Crime and Punishment", "Crime and Punishment", 2002, 126, "en"),
+     "Zločin a trest", 2002, "Zločin a trest - Crime and Punishment (2002).mkv", 7049),
+    (Film(26862, "", "Natalee Hollowayová", "Natalee Holloway", 2009, 96, "en"),
+     "Natalee Hollowayová", 2009, "Natalee Hollowayová =2009-HBO-CZ.avi", 5011),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
