@@ -1155,6 +1155,12 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Modrý slon", 2008, "modry slon (2008 cz) [the blue elephant].mkv", 4424),
     (Film(58693194, "", "Barron's Cove", "Barron's Cove", 2025, 116, "en"),
      "Barron's Cove", 2024, "Barrons Cove (2024) CZ tit.mkv", 7005),
+    (Film(12724312, "", "Křiváci", "I crudeli", 1967, 90, "it"),
+     "Křiváci", 1966, "Křiváci-1966 (western) ita+cz dab., cz ttl..mkv", 5276),
+    (Film(33151701, "", "Byl jednou jeden policajt", "Il était une fois un flic...", 1972, 95, "fr"),
+     "Byl jednou jeden policajt", 1971, "Byl jednou jeden policajt-1971 cz dab..mkv", 5764),
+    (Film(96699681, "", "Kaktus Hotel", "Cactus Hotel", 2023, None, "de"),
+     "Hotel Kaktus", 2023, "Hotel Kaktus 2023 CZ dabing 1080p FHD.mkv", 3000),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
