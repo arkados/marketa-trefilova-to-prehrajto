@@ -1190,6 +1190,51 @@ def test_documented_shorter_release_keeps_original_runtime_and_rejects_an_excerp
     assert provider._match(film, "13 Znameni-2000.avi", 4020).tier is MatchTier.REJECT
 
 
+@pytest.mark.parametrize(("film", "title", "duration", "accepted"), [
+    (Film(18527030, "", "Stepfordské paničky", "The Stepford Wives", 1975, 117, "en"),
+     "- Komedie Stepfordské paničky(1975)DvDRip.XviD.CZ.by DeeJay Snoopy77.avi", 6605, True),
+    (Film(18527030, "", "Stepfordské paničky", "The Stepford Wives", 1975, 117, "en"),
+     "- Komedie Stepfordské paničky(2004)DvDRip.XviD.CZ.avi", 6605, False),
+    (Film(18527030, "", "Stepfordské paničky", "The Stepford Wives", 1975, 117, "en"),
+     "- Komedie Stepfordské paničky(1975)2.díl.DvDRip.XviD.CZ.avi", 6605, False),
+    (Film(99954783, "", "The Big Trail", "The Big Trail", 1930, 122, "en"),
+     "the big trail 25265.vostfr.Dvdrip-zone-telechargement.ws.Xvid.avi", 6234, True),
+    (Film(99954783, "", "The Big Trail", "The Big Trail", 1930, 122, "en"),
+     "the big trail 2 25265.vostfr.Dvdrip-zone-telechargement.ws.Xvid.avi", 6234, False),
+    (Film(99954783, "", "The Big Trail", "The Big Trail", 1930, 122, "en"),
+     "the big trail 25265.vostfr.Dvdrip-zone-telechargement.ws.Xvid.avi", 3600, False),
+    (Film(99954783, "", "The Big Trail", "The Big Trail", 1930, 122, "en"),
+     "the big trail 1980 25265.vostfr.Dvdrip-zone-telechargement.ws.Xvid.avi", 6234, False),
+    (Film(99954783, "", "The Big Trail", "The Big Trail", 1930, 122, "en"),
+     "the big trail 25265.vostfr.Dvdrip-zone-telechargement.ws.Xvid.part2.avi", 6234, False),
+    (Film(23342284, "", "Le Viager", "Le Viager", 1972, 100, "fr"),
+     "1972 - Doživotní renta - Komedie - 79% - Michel Serrault - CZ titulky.mp4", 6120, True),
+    (Film(23342284, "", "Le Viager", "Le Viager", 1972, 100, "fr"),
+     "1972 - Doživotní renta 2 - Komedie - CZ titulky.mp4", 6120, False),
+    (Film(23342284, "", "Le Viager", "Le Viager", 1972, 100, "fr"),
+     "1972 - Doživotní renta - Komedie - 2.díl - CZ titulky.mp4", 6120, False),
+    (Film(23342284, "", "Le Viager", "Le Viager", 1972, 100, "fr"),
+     "1999 - Doživotní renta - Komedie - CZ titulky.mp4", 6120, False),
+    (Film(23342284, "", "Le Viager", "Le Viager", 1972, 100, "fr"),
+     "1972 - Doživotní renta - Komedie - S01E02 - CZ titulky.mp4", 6120, False),
+    (Film(25023, "", "Kauza CIA", "The Good Shepherd", 2006, 167, "en"),
+     "2006 - Kauza CIA - Thriller - 65% - Matt Damon.mp4", 7980, True),
+    (Film(4193, "", "Humorista", "The Humorist", 2018, 100, "ru"),
+     "2019 - Humorista - Drama Životopisný - 72%.avi", 6120, True),
+])
+def test_documented_disc_editions_validate_release_labels(film, title, duration, accepted):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    match = provider._match(film, title, duration)
+    if accepted:
+        assert match.tier in {MatchTier.STRONG, MatchTier.SOLID}
+        assert match.evidence.get("edition_reference")
+    else:
+        assert match.tier is MatchTier.REJECT
+
+
 def test_same_series_runtime_and_year_still_require_the_right_subtitle():
     film = Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
                 None, 2009, 96, None)
