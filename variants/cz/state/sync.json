@@ -487121,39 +487121,33 @@
           "attempted_at": "2026-12-13T04:16:55.192290+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "fastshare:34676662",
-        "display_name": "Modrý závoj 1080p CZ Dabing",
-        "planned_at": "2026-12-21T05:10:03.907174+00:00",
-        "selected": {
-          "source_id": "fastshare:34676662",
-          "url": "https://fastshare.cloud/34676662/modry-zavoj-1941-cz.mp4",
-          "title": "Modrý závoj (1941) CZ.mp4"
-        }
-      },
       "source_repair": {
         "checksum": "b72d9fd70f5cfd9e0145bb03c5071d539c3b397ae0edd78514a10fe9737048d4",
         "base_source_id": "34752824",
         "replacement_source_id": "fastshare:34676662"
       },
-      "claim": {
-        "worker_id": "aa987498a7e141989712e349b1b062a6-shard-0",
-        "claimed_at": "2026-12-21T05:10:04.712454+00:00",
-        "lease_expires_at": "2026-12-21T11:10:04.712454+00:00",
-        "run_id": "forpsi-1074a461898349c4b1f5dd8481b34785-2"
-      },
       "previous_target_id": "32321649",
-      "prepared": {
+      "upload": {
         "target_video_id": "32321649",
+        "display_name": "Modrý závoj 1080p CZ Dabing",
+        "source_id": "fastshare:34676662",
+        "source_url": "https://fastshare.cloud/34676662/modry-zavoj-1941-cz.mp4",
+        "source_filename": "Modrý závoj (1941) CZ.mp4",
         "size_bytes": 2375538591,
-        "prepared_at": "2026-12-21T05:10:15.802808+00:00",
-        "relay_source_id": "fastshare:34676662",
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9976697564125061,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
         "transfer_receipt": {
           "target_video_id": "32321649",
           "size_bytes": 2375538591,
           "source_bytes_read": 2375538591,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-21T05:10:57.075900+00:00"
       }
     },
     "26302": {
@@ -520009,5 +520003,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:10:45.282353+00:00"
+  "updated_at": "2026-12-21T05:10:57.075919+00:00"
 }
