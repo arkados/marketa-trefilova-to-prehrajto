@@ -399,6 +399,8 @@ def test_discovery_uses_the_documented_local_release_title(monkeypatch):
     (Film(35685, "mickeys-big-splash", "Mickey Mouse Clubhouse: Mickey's Big Splash",
           None, 2009, 96, None),
      "Mickeyho velká koupačka", 2009, "Mickeyho velka koupacka (2009).mp4", 5510),
+    (Film(16507, "gold-rush-gang", "Zlato na kolejích", "เขาชุมทอง คะนองชุมโจร", 2025, 120, None),
+     "Gold Rush Gang", 2025, "Gold Rush Gang 2025 1080p cz tit by PEFTO⭐⭐⭐.mkv", 7222),
 ])
 def test_documented_release_title_finds_the_complete_edition(
         monkeypatch, film, local_title, release_year, filename, duration):
@@ -1104,6 +1106,12 @@ def test_documented_distributor_and_tv_editions_keep_full_film_identity(
     (Film(52345381, "a-costa-rican-wedding", "Svatba v Kostarice",
           "A Costa Rican Wedding", 2025, 84, None),
      "A Costa Rican Wedding (2024) Trailer.mkv", 120, False),
+    (Film(38158207, "alien-contact", "V říši manty obrovské", "Alien Contact", 2024, 51, None),
+     "V risi manty obrovske (2023)(CZ)[TvRip][1080p].mkv", 3039, True),
+    (Film(38158207, "alien-contact", "V říši manty obrovské", "Alien Contact", 2024, 51, None),
+     "V risi manty obrovske (2023) 2.díl.mkv", 3039, False),
+    (Film(38158207, "alien-contact", "V říši manty obrovské", "Alien Contact", 2024, 51, None),
+     "Alien Contact (2018).mkv", 3039, False),
 ])
 def test_documented_broadcast_and_streaming_editions_match_complete_films(
         film, title, duration, accepted):
