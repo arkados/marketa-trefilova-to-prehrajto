@@ -485143,13 +485143,6 @@
     "28451": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "29718672",
-          "reason": "Request failed for https://sdilej.cz/29718672/strasidlo-cantervillske.mkv (HTTP 429)",
-          "permanent": false,
-          "attempted_at": "2026-12-13T04:10:36.341473+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "fastshare:35225489",
           "target_video_id": "32319600",
@@ -485162,12 +485155,19 @@
           "target_video_id": "32319600",
           "permanent": false,
           "attempted_at": "2026-12-21T04:34:54.916836+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:35225489",
+          "target_video_id": "32319600",
+          "permanent": false,
+          "attempted_at": "2026-12-21T05:06:27.573958+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:35225489",
         "display_name": "The Canterville Ghost (1989) 1080p CZ Dabing",
-        "planned_at": "2026-12-21T05:05:07.932500+00:00",
+        "planned_at": "2026-12-21T05:06:21.614567+00:00",
         "selected": {
           "source_id": "fastshare:35225489",
           "url": "https://fastshare.cloud/35225489/strasidlo-cantervillske.mkv",
@@ -486949,9 +486949,14 @@
         }
       ],
       "last_plan": {
-        "source_id": "35066482",
+        "source_id": "fastshare:35066482",
         "display_name": "Pan Pickwick SD CZ Dabing",
-        "planned_at": "2026-12-13T04:16:12.143641+00:00"
+        "planned_at": "2026-12-21T05:06:22.154915+00:00",
+        "selected": {
+          "source_id": "fastshare:35066482",
+          "url": "https://fastshare.cloud/35066482/pan-pickwick.avi",
+          "title": "Pan Pickwick.avi"
+        }
       },
       "source_repair": {
         "checksum": "7976226e6ba4bde45e9ec0979349284a105439cb9ee490b166bb7abd529fd8e3",
@@ -519946,5 +519951,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:06:11.123860+00:00"
+  "updated_at": "2026-12-21T05:06:27.573975+00:00"
 }
