@@ -55,11 +55,50 @@ def test_invalid_ocr_output_is_not_treated_as_a_video_without_text(payload):
         readable_lines(payload)
 
 
-def test_inspection_errors_never_expose_signed_source_urls(monkeypatch):
-    monkeypatch.setattr(subprocess, "run", Mock(side_effect=subprocess.TimeoutExpired(
-        ["ffmpeg", "https://private.example/file?token=secret"], 1)))
-    with pytest.raises(SubtitleUnavailable, match="^visual_subtitle_runtime_unavailable$"):
+@pytest.mark.parametrize(("error", "reason"), [
+    (subprocess.TimeoutExpired(["ffmpeg", "https://private.example/file?token=secret"], 1),
+     "visual_subtitle_sample_timeout"),
+    (FileNotFoundError("https://private.example/file?token=secret"), "visual_subtitle_runtime_unavailable"),
+])
+def test_inspection_errors_never_expose_signed_source_urls(monkeypatch, error, reason):
+    monkeypatch.setattr(subprocess, "run", Mock(side_effect=error))
+    with pytest.raises(SubtitleUnavailable, match=f"^{reason}$"):
         run_private(["ffmpeg"], 1)
+
+
+@pytest.mark.parametrize(("positive", "expected"), [
+    (True, "czech_burned_in_verified"),
+    (False, "uncertain"),
+])
+def test_one_timed_out_frame_does_not_discard_independent_evidence(monkeypatch, positive, expected):
+    class CzechLanguage:
+        iso_code_639_1 = SimpleNamespace(name="CS")
+
+    detector = SimpleNamespace(compute_language_confidence_values=lambda _: [
+        SimpleNamespace(value=0.99, language=CzechLanguage()), SimpleNamespace(value=0.01),
+    ])
+    monkeypatch.setattr("marketa_sync.subtitle_visual.language_detector", lambda: detector)
+    sample_count = 0
+    header = "level\tpage_num\tblock_num\tpar_num\tline_num\tconf\ttext\n"
+
+    def run(arguments, **kwargs):
+        nonlocal sample_count
+        if arguments[0] == "ffmpeg":
+            sample_count += 1
+            if sample_count == 1:
+                raise subprocess.TimeoutExpired(arguments, kwargs["timeout"])
+            Path(arguments[-1]).write_bytes(f"test frame {sample_count}".encode())
+            return SimpleNamespace(returncode=0, stdout=b"")
+        words = CZECH_LINES[sample_count - 2].split() if positive and sample_count <= 4 else []
+        tsv = header + "".join(f"5\t1\t1\t1\t1\t95\t{word}\n" for word in words)
+        return SimpleNamespace(returncode=0, stdout=tsv.encode())
+
+    monkeypatch.setattr(subprocess, "run", run)
+    evidence = inspect_burned_in("https://private.example/source?token=secret", 9190)
+    assert evidence["visual_status"] == expected
+    assert evidence["visual_samples"] == len(evidence["visual_frame_sha256"]) == 5
+    assert evidence["visual_timeout_samples"] == 1
+    assert sample_count == 6
 
 
 @pytest.mark.parametrize("readings,expected", [

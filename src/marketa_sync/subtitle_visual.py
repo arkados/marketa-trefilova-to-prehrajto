@@ -23,10 +23,16 @@ SAMPLE_FRACTIONS = (0.12, 0.26, 0.40, 0.54, 0.68, 0.82)
 CZECH_WORDS = frozenset("jsem jsi jsme jste tady teď ještě proč něco někdo nikdo řekl říká můžu můžeš můžeme chci nechci přece všechno vůbec opravdu dobře protože kdyby který která třeba vědět přijde měl měla musíš potřebuju".split())
 
 
+class VisualSampleTimeout(SubtitleUnavailable):
+    pass
+
+
 def run_private(arguments, timeout):
     try:
         result = subprocess.run(arguments, capture_output=True, timeout=timeout)
-    except (subprocess.TimeoutExpired, FileNotFoundError):
+    except subprocess.TimeoutExpired:
+        raise VisualSampleTimeout("visual_subtitle_sample_timeout") from None
+    except FileNotFoundError:
         raise SubtitleUnavailable("visual_subtitle_runtime_unavailable") from None
     if result.returncode:
         raise SubtitleUnavailable("visual_subtitle_inspection_failed")
@@ -99,24 +105,29 @@ def inspect_burned_in(url: str, duration_sec: int, *, deadline=None) -> dict:
         raise SubtitleUnavailable("visual_subtitle_duration_unknown")
     if deadline is None:
         deadline = time.monotonic() + 180
-    samples, hashes, positions, uncertain_samples = [], [], [], 0
+    samples, hashes, positions = [], [], []
+    uncertain_samples = timeout_samples = 0
     with tempfile.TemporaryDirectory(prefix="subtitle-visual-") as directory:
-        for fraction in SAMPLE_FRACTIONS:
+        for index, fraction in enumerate(SAMPLE_FRACTIONS):
             position = round(duration_sec * fraction, 3)
-            image = Path(directory) / "frame.png"
+            image = Path(directory) / f"frame-{index}.png"
             # Decode video pixels only. Never overlay embedded text/PGS tracks:
             # a positive observation must prove that subtitles are burned in.
-            run_private([
-                "ffmpeg", "-nostdin", "-v", "error", "-rw_timeout", "20000000",
-                "-ss", str(position), *input_options(url), "-i", url, "-an", "-sn", "-dn",
-                "-frames:v", "1", "-vf", "crop=iw:ih*0.45:0:ih*0.55,scale=1920:-2",
-                "-threads", "1", "-update", "1", "-y", str(image),
-            ], extraction_timeout(30, deadline))
-            if not image.is_file():
-                raise SubtitleUnavailable("visual_subtitle_inspection_failed")
+            try:
+                run_private([
+                    "ffmpeg", "-nostdin", "-v", "error", "-rw_timeout", "20000000",
+                    "-ss", str(position), *input_options(url), "-i", url, "-an", "-sn", "-dn",
+                    "-frames:v", "1", "-vf", "crop=iw:ih*0.45:0:ih*0.55,scale=1920:-2",
+                    "-threads", "1", "-update", "1", "-y", str(image),
+                ], extraction_timeout(30, deadline))
+                if not image.is_file():
+                    raise SubtitleUnavailable("visual_subtitle_inspection_failed")
+                tsv = run_private(["tesseract", str(image), "stdout", "-l", "ces+eng",
+                                   "--oem", "1", "--psm", "6", "tsv"], extraction_timeout(15, deadline))
+            except VisualSampleTimeout:
+                timeout_samples += 1
+                continue
             hashes.append(hashlib.sha256(image.read_bytes()).hexdigest())
-            tsv = run_private(["tesseract", str(image), "stdout", "-l", "ces+eng",
-                               "--oem", "1", "--psm", "6", "tsv"], extraction_timeout(15, deadline))
             try:
                 samples.append(readable_lines(tsv.decode("utf-8")))
             except SubtitleUnavailable as error:
@@ -128,9 +139,13 @@ def inspect_burned_in(url: str, duration_sec: int, *, deadline=None) -> dict:
                 uncertain_samples += 1
             positions.append(position)
     # Persist counts and hashes, never signed URLs, images or dialogue text.
+    if not samples:
+        raise VisualSampleTimeout("visual_subtitle_sample_timeout")
     result = classify_samples(samples)
-    if uncertain_samples and result["visual_status"] != "czech_burned_in_verified":
-        # A noisy observation must never become evidence of subtitle absence.
+    if (uncertain_samples or timeout_samples) and result["visual_status"] != "czech_burned_in_verified":
+        # A failed observation must never become evidence of subtitle absence.
         result["visual_status"] = "uncertain"
+    if timeout_samples:
+        result["visual_timeout_samples"] = timeout_samples
     return {**result, "visual_uncertain_samples": uncertain_samples,
             "visual_sample_seconds": positions, "visual_frame_sha256": hashes}
