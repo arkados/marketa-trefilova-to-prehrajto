@@ -492844,39 +492844,33 @@
           "attempted_at": "2026-12-13T04:33:31.427900+00:00"
         }
       ],
-      "last_plan": {
-        "source_id": "fastshare:33529917",
-        "display_name": "Přízrak 1080p CZ Dabing",
-        "planned_at": "2026-12-21T08:41:56.657341+00:00",
-        "selected": {
-          "source_id": "fastshare:33529917",
-          "url": "https://fastshare.cloud/33529917/prizrak.mp4",
-          "title": "Prizrak.mp4"
-        }
-      },
       "source_repair": {
         "checksum": "88d5481156f4438e47686afdf6bed6d548a50452ac1d26c18de8f8d11c148d64",
         "base_source_id": "33529917",
         "replacement_source_id": "fastshare:33529917"
       },
-      "claim": {
-        "worker_id": "eb58fa8e5540485597a8f9153bf007a7-shard-0",
-        "claimed_at": "2026-12-21T08:41:57.669761+00:00",
-        "lease_expires_at": "2026-12-21T14:41:57.669761+00:00",
-        "run_id": "forpsi-1074a461898349c4b1f5dd8481b34785-3"
-      },
       "previous_target_id": "32326943",
-      "prepared": {
+      "upload": {
         "target_video_id": "32326943",
+        "display_name": "Přízrak 1080p CZ Dabing",
+        "source_id": "fastshare:33529917",
+        "source_url": "https://fastshare.cloud/33529917/prizrak.mp4",
+        "source_filename": "Prizrak.mp4",
         "size_bytes": 2861241631,
-        "prepared_at": "2026-12-21T08:42:09.616366+00:00",
-        "relay_source_id": "fastshare:33529917",
+        "width": 1920,
+        "height": 1080,
+        "audio_language": "cs",
+        "language_probability": 0.9884981513023376,
+        "language_tier": "czech_audio",
+        "needs_czech_subtitles": false,
+        "completion_evidence": "relay_completed",
         "transfer_receipt": {
           "target_video_id": "32326943",
           "size_bytes": 2861241631,
           "source_bytes_read": 2861241631,
           "http_status": 201
-        }
+        },
+        "uploaded_at": "2026-12-21T08:42:59.695922+00:00"
       }
     },
     "33319": {
@@ -522295,5 +522289,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:42:48.418951+00:00"
+  "updated_at": "2026-12-21T08:42:59.695943+00:00"
 }
