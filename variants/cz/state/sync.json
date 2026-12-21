@@ -485190,13 +485190,6 @@
     "31654": {
       "attempts": [
         {
-          "status": "source_refresh_failed",
-          "source_id": "34714110",
-          "reason": "Request failed for https://sdilej.cz/34714110/silvestrovsky-trapas-1970-cz-dabing.mp4 (HTTP 429)",
-          "permanent": false,
-          "attempted_at": "2026-12-13T04:10:44.531926+00:00"
-        },
-        {
           "status": "target_processing",
           "source_id": "fastshare:34714110",
           "target_video_id": "32319801",
@@ -485209,12 +485202,19 @@
           "target_video_id": "32319801",
           "permanent": false,
           "attempted_at": "2026-12-21T04:38:01.444040+00:00"
+        },
+        {
+          "status": "target_processing",
+          "source_id": "fastshare:34714110",
+          "target_video_id": "32319801",
+          "permanent": false,
+          "attempted_at": "2026-12-21T05:09:26.602606+00:00"
         }
       ],
       "last_plan": {
         "source_id": "fastshare:34714110",
         "display_name": "Silvestrovský trapas 1080p CZ Dabing",
-        "planned_at": "2026-12-21T05:08:25.104698+00:00",
+        "planned_at": "2026-12-21T05:09:21.788551+00:00",
         "selected": {
           "source_id": "fastshare:34714110",
           "url": "https://fastshare.cloud/34714110/silvestrovsky-trapas-1970-cz-dabing.mp4",
@@ -487122,9 +487122,14 @@
         }
       ],
       "last_plan": {
-        "source_id": "34752824",
+        "source_id": "fastshare:34676662",
         "display_name": "Modrý závoj 1080p CZ Dabing",
-        "planned_at": "2026-12-13T04:16:47.132530+00:00"
+        "planned_at": "2026-12-21T05:09:22.324875+00:00",
+        "selected": {
+          "source_id": "fastshare:34676662",
+          "url": "https://fastshare.cloud/34676662/modry-zavoj-1941-cz.mp4",
+          "title": "Modrý závoj (1941) CZ.mp4"
+        }
       },
       "source_repair": {
         "checksum": "b72d9fd70f5cfd9e0145bb03c5071d539c3b397ae0edd78514a10fe9737048d4",
@@ -519984,5 +519989,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:09:11.032362+00:00"
+  "updated_at": "2026-12-21T05:09:26.602624+00:00"
 }
