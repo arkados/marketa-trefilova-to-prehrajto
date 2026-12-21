@@ -1145,6 +1145,10 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Rumový bulvár", 1971, "rumovy.bulvar.1971.tvrip.xvid.cz.avi", 7185),
     (Film(99031635, "", "Twisted Marriage Therapist", None, 2023, 90, None),
      "Ve spárech terapeutky", 2023, "Ve spárech terapeutky CZ dabing (2023).mkv", 4903),
+    (Film(69268523, "", "The 13th Sign", "The 13th Sign", 2000, 85, "en"),
+     "13. znamení", 2000, "13 Znameni-2000,GB-horor.avi", 4728),
+    (Film(92635389, "", "Reckless", "Reckless", 1984, 94, "en"),
+     "Lehkomyslní", 1984, "Lehkomyslní (1984) 1080p, cz.mp4", 5607),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1168,6 +1172,16 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["1"]
     assert accepted[0].match_evidence.get("edition_reference")
+
+
+def test_documented_shorter_release_keeps_original_runtime_and_rejects_an_excerpt():
+    film = Film(69268523, "", "The 13th Sign", "The 13th Sign", 2000, 85, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    assert provider._match(film, "The 13th Sign (2000).mp4", 5100).tier is MatchTier.STRONG
+    assert provider._match(film, "13 Znameni-2000.avi", 4020).tier is MatchTier.REJECT
 
 
 def test_same_series_runtime_and_year_still_require_the_right_subtitle():
