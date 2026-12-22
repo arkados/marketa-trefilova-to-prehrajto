@@ -193,3 +193,32 @@ def test_unclosed_bracket_before_year_does_not_explain_a_foreign_word() -> None:
     assert sequel.tier == MatchTier.REJECT
     one_year_off = classify_candidate(movie, "Strakonický dudák (ČSR, 1956).mp4", duration_sec=112 * 60)
     assert one_year_off.reason == "wrong_year"
+
+
+def test_film_title_that_looks_like_an_episode_number() -> None:
+    movie = Film(7245, "4x4", "4x4", "4x4", 2019, 87, "es")
+
+    assert classify_candidate(
+        movie, "4x4.2019.1080p.WEBRip.CZ.dabing.mkv", duration_sec=5299,
+    ).tier == MatchTier.STRONG
+
+    for filename in (
+        "Jak si nepodělat život 4x4 Beze stopy (2019).mp4",
+        "4x4 (2019) S01E02 CZ.mkv",
+        "4x4 (2019) 1x02 CZ.mkv",
+    ):
+        assert classify_candidate(movie, filename, duration_sec=5299).reason == "tv_episode"
+
+
+def test_compact_audio_and_codec_tags_are_not_a_film_subtitle() -> None:
+    movie = Film(90645794, "franklyn", "Franklyn", "Franklyn", 2008, 98, "en")
+
+    assert classify_candidate(
+        movie, "Franklyn.DVDRip.5.1cz.xvid.-havo.avi", duration_sec=5642,
+    ).tier == MatchTier.SOLID
+    assert classify_candidate(
+        movie, "Franklyn.The.Hidden.City.DVDRip.5.1cz.xvid.avi", duration_sec=5642,
+    ).reason == "unexpected_title_extension"
+    assert classify_candidate(
+        movie, "Franklyn.DVDRip.5.1cz.xvid.avi", duration_sec=5246,
+    ).reason == "wrong_runtime"

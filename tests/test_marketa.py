@@ -1112,6 +1112,12 @@ def test_documented_distributor_and_tv_editions_keep_full_film_identity(
      "V risi manty obrovske (2023) 2.díl.mkv", 3039, False),
     (Film(38158207, "alien-contact", "V říši manty obrovské", "Alien Contact", 2024, 51, None),
      "Alien Contact (2018).mkv", 3039, False),
+    (Film(26926, "vanoce-v-cesminove", "Vánoce v Cesmínově", "Christmas Town", 2008, 90, "en"),
+     "Vánoce v Cesmínově 2008 vánoční, komedie CZdab..mp4", 4743, True),
+    (Film(26926, "vanoce-v-cesminove", "Vánoce v Cesmínově", "Christmas Town", 2008, 90, "en"),
+     "Vánoce v Cesmínově (2008) 2.díl.mp4", 4743, False),
+    (Film(26926, "vanoce-v-cesminove", "Vánoce v Cesmínově", "Christmas Town", 2008, 90, "en"),
+     "S otevřeným srdcem (Christmas Town) (2019).mp4", 4743, False),
 ])
 def test_documented_broadcast_and_streaming_editions_match_complete_films(
         film, title, duration, accepted):
