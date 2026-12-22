@@ -1306,6 +1306,8 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Plagi Breslau", 2018, "Plagi.Breslau.2018.1080p.titulky CZ.mkv", 5589),
     (Film(25204, "", "Vánoční návštěva", "A Carol Christmas", 2003, 92, "en"),
      "Vánoční návštěva", 2003, "Vánoční návštěva (2003) CZ.mp4", 4771),
+    (Film(30795, "", "El Chicano", "El Chicano", 2018, 148, "en"),
+     "El Chicano", 2018, "El.Chicano.2018.cz.sub.1080p.DTS.x264.mkv", 6504),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1332,6 +1334,24 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["1"]
     assert accepted[0].match_evidence.get("edition_reference")
+
+
+def test_documented_pal_edition_confirms_antares_without_matching_other_releases():
+    film = Film(98857782, "", "Antares", "Antares", 2004, 105, "de")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+
+    match = provider._match(film, "Antares-2004 cz titulky.mkv", 6893)
+    assert match.tier is MatchTier.STRONG
+    assert match.evidence.get("edition_reference")
+    for title, duration in [
+        ("Antares de la Luz: La secta del fin del mundo 2024.mkv", 6893),
+        ("Antares (2004) 2.díl.mkv", 6893),
+        ("Antares (2004).mkv", 3446),
+    ]:
+        assert provider._match(film, title, duration).tier is MatchTier.REJECT
 
 
 @pytest.mark.parametrize("filename", [
@@ -1399,6 +1419,7 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
     ("Vánoční návštěva - Rod.Komedie - .avi", 4772, 1359, 1280, 720, "h264"),
     ("Vánoční návštěva (2003) CZ.mp4", 4771, 498, 716, 398, "h264"),
     ("Vánoční+návštěva+[CZ+dabing,+2003]+VÁNOČNÍ.avi", 4754, 1066, 1280, 720, "h264"),
+    ("Jake a Jake (2014) CZ Dabing.mp4", 5817, 241, 640, 360, "h264"),
 ])
 def test_documented_historical_releases_still_require_acceptable_quality(
         filename, duration, size, width, height, codec):
