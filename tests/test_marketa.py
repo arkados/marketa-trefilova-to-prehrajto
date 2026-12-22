@@ -1302,6 +1302,10 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Seven Veils", 2023, "Seven.Veils.WEB-DL.CZ.EN.2023.1080p.mkv", 6567),
     (Film(37332, "", "Nová Francie", "Battle of the Brave", 2004, 143, "fr"),
      "Nová Francie", 2004, "Nová Francie (2004).mp4", 7313),
+    (Film(19322, "", "Mory Vratislavi", "Plagi Breslau", 2018, 110, "pl"),
+     "Plagi Breslau", 2018, "Plagi.Breslau.2018.1080p.titulky CZ.mkv", 5589),
+    (Film(25204, "", "Vánoční návštěva", "A Carol Christmas", 2003, 92, "en"),
+     "Vánoční návštěva", 2003, "Vánoční návštěva (2003) CZ.mp4", 4771),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
@@ -1392,6 +1396,9 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
     ("Pokémon - První film (1998).mkv", 4466, 278, 1920, 1040, "hevc"),
     ("Vánoční vesnička (2018) CZ Dabing.mp4", 4849, 972, 1280, 720, "h264"),
     ("Earthquake Underground 2024 720p WEB-DL x264 BONE-sk tit.mkv", 4962, 701, 1280, 536, "h264"),
+    ("Vánoční návštěva - Rod.Komedie - .avi", 4772, 1359, 1280, 720, "h264"),
+    ("Vánoční návštěva (2003) CZ.mp4", 4771, 498, 716, 398, "h264"),
+    ("Vánoční+návštěva+[CZ+dabing,+2003]+VÁNOČNÍ.avi", 4754, 1066, 1280, 720, "h264"),
 ])
 def test_documented_historical_releases_still_require_acceptable_quality(
         filename, duration, size, width, height, codec):
