@@ -2,14 +2,18 @@
 
 The PC services `marketa-collect.service` and `marketa-review.service` run
 `~/.local/lib/marketa-review/review.py`. Install the checked-out version of
-`review.py` at that path. The collector adds the local findings table on first
-use and keeps existing leases and decisions.
+`review.py` at that path. On first use the script adds its local tables and
+keeps existing leases and decisions.
 
 Films that have never been assigned are picked first. Previously assigned
 films rotate by lease age across all their case sequences, including when a
-rejected answer opens a new case. Ties retain the existing priorities. A
-reported finding leaves the case eligible for future review without
-publishing a server decision.
+rejected answer opens a new case. Ties retain the existing priorities.
+Running `review.py batch BATCH` records a fingerprint of each returned
+case. Once its lease expires, an unchanged case stays pending and is
+skipped by dispatch. A changed payload, a reopened case or a new sequence
+is eligible again. Unread batches remain eligible after their lease expires.
+Reads from before this version could not be recorded and might recur once.
+A reported finding leaves the case pending without publishing a server decision.
 
 Use `review.py keep BATCH` with a JSON array on standard input. Each entry
 contains the assigned `film_id`, `seq` and a nonempty `finding`. The usual

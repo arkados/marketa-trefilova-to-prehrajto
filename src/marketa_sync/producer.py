@@ -13,7 +13,7 @@ import time
 from .catalog import EnglishTitles, FILM_EDITIONS_PATH, film_editions
 from . import source_provider
 from .film_review import RULES_PATH, FilmReview
-from .discovery import EnglishProvider, FastShareEnglishProvider, search_for_lanes, verify_for_lanes, display_name
+from .discovery import EnglishProvider, FastShareEnglishProvider, search_for_lanes, verify_for_lanes, display_name, POLICY
 from .history import VARIANTS, owns_target, source_owners
 from .media.language import WhisperLanguageDetector
 from .media.models import Candidate
@@ -89,7 +89,7 @@ def prepare_films(root, films, names, session, limit, runtime_minutes, persist=N
                       for v in VARIANTS)
         return covered, progress.get(key, {}).get("checked_at", ""), film.priority_rank or 10**9
 
-    review = FilmReview(root)
+    review = FilmReview(root, policy=POLICY)
     by_id = {film.cr_film_id: film for film in films}
     for provider in providers.values():
         provider.review = review
