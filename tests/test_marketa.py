@@ -528,6 +528,17 @@ def test_fastshare_finds_the_documented_czech_alias_and_release_year(monkeypatch
     (Film(9385, "", "Příběh koček", "猫与桃花源", 2018, 105, "zh"),
      "Příběh koček 2018", "Příběh koček 2018 CZ, SK.mkv",
      5128, "Cats (2019).mp4", 3400),
+    (Film(31607, "", "Birth of the Dragon", "Birth of the Dragon", 2017, 103, "en"),
+     "Birth of the Dragon 2016", "Birth of the Dragon_2016_HC titulky CZ_1080p.avi",
+     5736, "Birth of the Dragon 2 (2016).avi", 5010),
+    (Film(17306, "", "Harry a Meghan: Královská romance", "Harry & Meghan: A Royal Romance", 2018, 120, "en"),
+     "Harry a Meghan: Královská romance 2018", "Harry a Meghan: Královská romance (2018).mp4",
+     5993, "Harry a Meghan: Královská romance (2019).mp4", 5350),
+    (Film(18606232, "", "Jade", "Jade", 2024, 88, "en"),
+     "Jade 2025", "Jade (2025) CZ.mkv", 5098, "Jade (1995).mkv", 4420),
+    (Film(62379649, "", "Nebezpečná známost", "Swimfan", 2002, 84, "en"),
+     "Nebezpečná známost 2002", "Nebezpečná známost CZ Dabing (2002).avi",
+     4658, "Nebezpečné známosti CZ Dabing (2002).avi", 4100),
 ])
 def test_fastshare_finds_documented_editions_at_their_measured_runtime(
         monkeypatch, film, query, filename, duration, other_file, excerpt_seconds):
@@ -540,13 +551,33 @@ def test_fastshare_finds_documented_editions_at_their_measured_runtime(
         complete,
         replace(complete, source_id="fastshare:2", title=other_file),
         replace(complete, source_id="fastshare:3", duration_sec=excerpt_seconds),
-        replace(complete, source_id="fastshare:4", title=f"{filename.removesuffix('.mkv')} Part 1.mkv"),
+        replace(complete, source_id="fastshare:4", title=f"{Path(filename).stem} Part 1{Path(filename).suffix}"),
     ]
     monkeypatch.setattr(provider, "search_by_quality", lambda text: results if text == query else [])
     accepted = provider.search_candidates(film, float("inf"))
     assert [row.source_id for row in accepted] == ["fastshare:1"]
     assert accepted[0].match_evidence["edition_reference"].startswith("https://")
 
+
+
+def test_fastshare_searches_the_documented_joined_title(monkeypatch):
+    film = Film(8199, "", "Sex Appeal", "Sex Appeal", 2022, 90, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={8199: film.title},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    filename = ("Sexappeal (Mika Abdalla, Paris Jackson-2022 Komedie Drama Romantický "
+                "Bdrip.-1080p.) Cz dabing.mkv")
+    complete = replace(candidate("fastshare:34650862"), title=filename, duration_sec=5436)
+    results = [
+        complete,
+        replace(complete, source_id="fastshare:2", title="Sexappeal 2 (2022).mkv"),
+        replace(complete, source_id="fastshare:3", duration_sec=4770),
+        replace(complete, source_id="fastshare:4", title=f"{Path(filename).stem} Part 1.mkv"),
+    ]
+    monkeypatch.setattr(provider, "search_by_quality", lambda query: results if query == "Sexappeal 2022" else [])
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["fastshare:34650862"]
 
 
 def test_discovery_uses_the_czech_release_title_of_premiere_affaire(monkeypatch):
