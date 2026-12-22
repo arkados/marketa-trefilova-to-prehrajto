@@ -53,13 +53,15 @@ EDITION_GENRE_SUFFIX = re.compile(
 )
 EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
 # Some filenames put a comma-separated cast list and the release year in the same parentheses.
+EDITION_CAST_NAME = r"(?:[^\W\d_]+|(?:[^\W\d_]\.){1,4})(?:[ '’-]+[^\W\d_]+)+"
 EDITION_CAST_GROUP = re.compile(
-    rf"\s*\(\s*(?:[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*,\s*){{1,5}}"
-    rf"[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*[-–—]\s*(?P<year>\d{{4}})"
-    rf"(?:[ ._-]+(?:{EDITION_GENRES}|ak[cč]n[íi]|romantick[ýy])){{1,3}}"
+    rf"\s*\(\s*(?:{EDITION_CAST_NAME}\s*,\s*){{1,5}}"
+    rf"{EDITION_CAST_NAME}\s*[-–—]\s*(?P<year>\d{{4}})"
+    rf"(?:[ ._-]+(?:{EDITION_GENRES}|ak[cč]n[íi]|romantick[ýy]|rodinn[ýy])){{1,4}}"
     r"(?:[ ._-]+(?:hdrip|hdtv|bdrip|webrip|dvdrip))?"
     r"(?:[ ._-]+(?:480|576|720|1080|2160)p)?[ ._-]*\)", re.I,
 )
+PARENTHETICAL_EDITION_ALIASES = re.compile(r"^(.+?)\s*\(\s*([^()]+?)\s*$")
 YEAR_FIRST_EDITION_TITLE = re.compile(rf"^\s*[-–—]\s*(.+?)\s+[-–—]\s+(?:{EDITION_GENRES})\b", re.I)
 UNDATED_DISC_SUFFIX = re.compile(
     r"[ ._-]+\d{5,8}[ ._-]+vost[a-z]{2}[ ._-]+dvdrip"
@@ -325,6 +327,20 @@ class EnglishProvider(SdilejProvider):
             known_titles = {edition_title_key(alias) for alias in (*aliases, *release_aliases)}
             alias_pieces = {edition_title_key(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
             paired_aliases = len(alias_pieces) > 1 and alias_pieces <= known_titles
+            parenthetical = PARENTHETICAL_EDITION_ALIASES.fullmatch(title_prefix)
+            if parenthetical and re.match(r"\s*\)", title[release_year.end():]):
+                outer, inner = parenthetical.groups()
+                # A catalogue alias can be filed under its noun, with the article after a comma.
+                name, comma, article = inner.rpartition(",")
+                inner_variants = [inner]
+                if comma and article.strip().casefold() in {"a", "an", "the"}:
+                    inner_variants.append(f"{article.strip()} {name.strip()}")
+                outer_key = edition_title_key(outer)
+                for inner_title in inner_variants:
+                    pair = {outer_key, edition_title_key(inner_title)}
+                    if len(pair) == 2 and pair <= known_titles:
+                        alias_pieces, paired_aliases = pair, True
+                        break
             if not paired_aliases:
                 # Release filenames can join two complete aliases with dots or whitespace.
                 for separator in re.finditer(r"[-_.–—]|\s+", title_prefix):
