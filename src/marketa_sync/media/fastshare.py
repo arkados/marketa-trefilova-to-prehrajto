@@ -57,6 +57,13 @@ TITLE_SUFFIX = re.compile(r"\s+online ke zhlédnutí.*$", re.I | re.S)
 class FastShareError(SdilejError):
     """A FastShare failure; subclasses SdilejError for the shared handlers."""
 
+    def __init__(self, message: str, *, permanent: bool = False,
+                 log_reason: str | None = None, http_status: int | None = None):
+        super().__init__(message, permanent=permanent)
+        # Journal fields only accept internal reason codes and a numeric HTTP status.
+        self.log_reason = log_reason
+        self.http_status = http_status
+
 
 def source_id(file_id: int | str) -> str:
     value = str(file_id)
@@ -296,7 +303,8 @@ def session_token(session: requests.Session) -> str | None:
 def activate(session: requests.Session, token: str) -> requests.Session:
     """Authorize the session and the media tools with one login token."""
     if not TOKEN_RE.fullmatch(token or ""):
-        raise FastShareError("FastShare returned an invalid session token")
+        raise FastShareError("FastShare returned an invalid session token",
+                             log_reason="login_invalid_token")
     if os.environ.get("GITHUB_ACTIONS") == "true":
         # Keep the token out of every later log line of this job.
         print(f"::add-mask::{token}", flush=True)
@@ -312,11 +320,12 @@ def verify_account(session: requests.Session) -> bool:
     try:
         response = session.get(ACCOUNT_URL, allow_redirects=False, timeout=30)
     except requests.RequestException:
-        raise FastShareError("FastShare account check failed") from None
+        raise FastShareError("FastShare account check failed", log_reason="account_request_failed") from None
     if response.status_code == 429:
         raise SourceLoginRateLimited(retry_after_seconds(response), "FastShare")
     if response.status_code != 200:
-        raise FastShareError(f"FastShare account check returned HTTP {response.status_code}")
+        raise FastShareError(f"FastShare account check returned HTTP {response.status_code}",
+                             log_reason="account_http_error", http_status=response.status_code)
     text = visible_text(response.text)
     if LOGGED_IN_MARKER not in text:
         return False
@@ -327,7 +336,8 @@ def verify_account(session: requests.Session) -> bool:
 
 def login(email: str, password: str, *, session: requests.Session | None = None) -> requests.Session:
     if not email or not password:
-        raise FastShareError("FASTSHARE_EMAIL and FASTSHARE_PASSWORD are required")
+        raise FastShareError("FASTSHARE_EMAIL and FASTSHARE_PASSWORD are required",
+                             log_reason="login_missing_credentials")
     client = session or requests.Session()
     client.headers.update({"User-Agent": USER_AGENT})
     try:
@@ -336,23 +346,32 @@ def login(email: str, password: str, *, session: requests.Session | None = None)
         response = client.get(API_URL, params={"process": "login", "login": email, "password": password},
                               timeout=30)
     except requests.RequestException:
-        raise FastShareError("FastShare login request failed") from None
+        raise FastShareError("FastShare login request failed", log_reason="login_request_failed") from None
     if response.status_code == 429:
         raise SourceLoginRateLimited(retry_after_seconds(response), "FastShare")
     if response.status_code in {400, 401, 403}:
-        raise FastShareError("FastShare rejected the login", permanent=True)
+        try:
+            payload = response.json()
+        except ValueError:
+            payload = None
+        invalid_login = isinstance(payload, dict) and payload.get("response") == "INVALID_LOGIN"
+        raise FastShareError("FastShare rejected the login", permanent=True,
+                             log_reason="login_invalid_credentials" if invalid_login else "login_rejected",
+                             http_status=response.status_code)
     if response.status_code != 200:
-        raise FastShareError(f"FastShare login returned HTTP {response.status_code}")
+        raise FastShareError(f"FastShare login returned HTTP {response.status_code}",
+                             log_reason="login_http_error", http_status=response.status_code)
     try:
         user = response.json()["user"]
         token = str(user["hash"])
     except (ValueError, KeyError, TypeError):
-        raise FastShareError("FastShare login response is not recognized") from None
+        raise FastShareError("FastShare login response is not recognized",
+                             log_reason="login_invalid_response", http_status=response.status_code) from None
     if user.get("unlimited") is not True:
         raise PremiumRequiredError("FastShare account has no active unlimited downloads")
     activate(client, token)
     if not verify_account(client):
-        raise FastShareError("FastShare login verification failed")
+        raise FastShareError("FastShare login verification failed", log_reason="account_not_authenticated")
     return client
 
 

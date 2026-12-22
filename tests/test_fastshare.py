@@ -496,6 +496,39 @@ def test_login_transport_error_hides_the_request_url():
     assert SECRET not in str(raised.value)
 
 
+@pytest.mark.parametrize("replies, diagnostic", [
+    ([Reply(400, payload={"response": "INVALID_LOGIN"})], "login_invalid_credentials http_status=400"),
+    ([Reply(403, text=SECRET)], "login_rejected http_status=403"),
+    ([Reply(503, text=SECRET)], "login_http_error http_status=503"),
+    ([Reply(text=SECRET)], "login_invalid_response http_status=200"),
+    ([Reply(payload={"user": {"hash": SECRET, "unlimited": True}})],
+     "login_invalid_token"),
+    ([Reply(payload={"user": {"hash": TOKEN, "unlimited": True}}), Reply(503, text=SECRET)],
+     "account_http_error http_status=503"),
+    ([Reply(payload={"user": {"hash": TOKEN, "unlimited": True}}), Reply(text=SECRET)],
+     "account_not_authenticated"),
+])
+def test_command_logs_safe_fastshare_failure_reason(replies, diagnostic, monkeypatch, capsys):
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    monkeypatch.setattr(cli, "main", lambda: fastshare.login(
+        "user@example.com", SECRET, session=LoginSession(replies)))
+    with pytest.raises(SystemExit) as raised:
+        cli.run()
+    assert raised.value.code == 1
+    assert capsys.readouterr().out == f"failed=FastShareError reason={diagnostic}\n"
+
+
+def test_command_hides_unstructured_fastshare_error(monkeypatch, capsys):
+    def fail():
+        raise fastshare.FastShareError(SECRET)
+
+    monkeypatch.setattr(cli, "main", fail)
+    with pytest.raises(SystemExit) as raised:
+        cli.run()
+    assert raised.value.code == 1
+    assert capsys.readouterr().out == "failed=FastShareError\n"
+
+
 def cache(tmp_path, key=None):
     import base64
     return FastShareSessionCache(tmp_path, key or base64.urlsafe_b64encode(b"k" * 32).decode(), "user", SECRET)

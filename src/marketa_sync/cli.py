@@ -559,9 +559,18 @@ def main():
     return cycle_exit_code(counts)
 
 
-if __name__ == "__main__":
+def run():
     try:
         raise SystemExit(main())
     except Exception as error:
-        print(f"failed={type(error).__name__}", flush=True)
+        failure = f"failed={type(error).__name__}"
+        if isinstance(error, fastshare.FastShareError) and error.log_reason:
+            failure += f" reason={error.log_reason}"
+            if error.http_status is not None:
+                failure += f" http_status={error.http_status}"
+        print(failure, flush=True)
         raise SystemExit(1) from None
+
+
+if __name__ == "__main__":
+    run()
