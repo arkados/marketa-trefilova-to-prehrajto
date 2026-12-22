@@ -2950,3 +2950,34 @@ def test_reviewed_home_video_editions_find_only_the_complete_film(film, query, t
     assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
     assert provider._match(film, title, duration).evidence.get("edition_reference")
     assert provider._match(film, title, 3600).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "query", "title", "duration", "decoy"), [
+    (Film(23424, "ruby-cairo", "Ruby Cairo", "Ruby Cairo", 1992, 91, "en"),
+     "Ruby Cairo 1992", "Ruby Cairo (1992).mp4", 4905, "Ruby Cairo (1992) Part 1.mp4"),
+    (Film(28312, "aloft", "Aloft", "Aloft", 2014, 112, "en"),
+     "Aloft 2014", "Aloft (2014) CZ Titulky.mp4", 5814, "Loft (2014) CZ Titulky.mp4"),
+    (Film(34981, "the-promise", "Úpis", "The Promise", 2005, 121, "zh"),
+     "The Promise 2005", "Úpis (Promise,The 2005) Cz.avi", 5864, "Úpis (The Other Promise 2005) Cz.avi"),
+    (Film(30468, "stormageddon", "Smrtící bouře", "Stormageddon", 2015, 90, "en"),
+     "Smrtící bouře 2015", "Smrtící bouře (2015) Cz.avi", 4826, "Vražedné blesky (2015).avi"),
+    (Film(35264, "an-invisible-sign", "An Invisible Sign", "An Invisible Sign", 2010, 96, "en"),
+     "Neviditelný symbol 2010",
+     "Neviditelný symbol (Jessica Alba, J.K. Simmons, Bailee Madison-2010 Romantický-Rodinný-Komedie-Drama-Bdrip.1080p.) Cz dabing.avi",
+     5485, "Neviditelný symbol (Jessica Alba, J.K. Simmons-2010 Rodinný-Drama-Bdrip.1080p.) Part 1.avi"),
+    (Film(59881399, "bushwhacked", "Bushwhacked", "Bushwhacked", 1995, 90, "en"),
+     "Skautský výlet 1995", "Skautský Výlet (1995) HD SK Dabing!!!.mkv", 5414,
+     "Skautský výlet 2 (1995).mkv"),
+])
+def test_reviewed_short_editions_and_local_titles(film, query, title, duration, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    matching = replace(candidate("fastshare:1"), title=title, duration_sec=duration)
+    misleading = replace(matching, source_id="fastshare:2", title=decoy)
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: [matching, misleading] if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, title, duration).evidence.get("edition_reference")
+    assert provider._match(film, title, 3600).tier is MatchTier.REJECT
