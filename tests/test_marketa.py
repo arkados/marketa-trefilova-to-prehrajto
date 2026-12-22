@@ -1497,6 +1497,17 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
      "Tanec draků", "Tanec draků (2010).mp4", 5515,
      [("Tanec ohnivých draků (2010) CZ Dabing.avi", 6358),
       ("Tanec draků (2010) S01E01.mp4", 5515), ("Tanec draků (2010).mp4", 4300)]),
+    (Film(79209082, "", "The Thirteenth Year", "The Thirteenth Year", 1999, 95, "en"),
+     "Třináctý rok", "Třináctý rok - Komedie Fantasy 1999 Cz dab.avi", 5159,
+     [("Třinácté patro (1999) Cz dab.avi", 5159),
+      ("Třináctý rok (1999) S01E01.avi", 5159), ("Třináctý rok (1999).avi", 2579)]),
+    (Film(30069, "", "Biggles", "Biggles", 1986, 108, "en"),
+     "Biggles", "Biggles 1986 CZ dab 1080p.mkv", 5528,
+     [("Biggles (1986) S01E01.mkv", 5528), ("Biggles (1986).mkv", 2764)]),
+    (Film(35554, "", "Furnace", "Furnace", 2007, 90, "en"),
+     "Výheň", "Výheň - Horor Krimi Mysteriózní 2007 Cz dab.avi", 4904,
+     [("Výheň (2011) Cz dab.avi", 4904), ("Výheň (2007) Part 2.avi", 4904),
+      ("Výheň (2007).avi", 2452)]),
 ])
 def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, duration, rejected, monkeypatch):
     provider = FastShareEnglishProvider(

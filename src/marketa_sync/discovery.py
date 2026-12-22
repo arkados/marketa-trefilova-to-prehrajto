@@ -45,6 +45,10 @@ EDITION_SUBTITLE_SUFFIX = re.compile(
     re.I,
 )
 EDITION_GENRES = r"komedie|drama|thriller|krimi|horor"
+EDITION_GENRE_SUFFIX = re.compile(
+    rf"\s+[-–—]\s+(?:{EDITION_GENRES}|fantasy|mysteriózní)"
+    rf"(?:\s+(?:{EDITION_GENRES}|fantasy|mysteriózní)){{0,2}}\s*$", re.I,
+)
 EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
 # Some filenames put a comma-separated cast list and the release year in the same parentheses.
 EDITION_CAST_GROUP = re.compile(
@@ -310,6 +314,11 @@ class EnglishProvider(SdilejProvider):
             label = EDITION_LABEL.search(title_prefix)
             if label and len(YEAR_RE.findall(title)) == 1:
                 public_titles.add(edition_title_key(title_prefix[:label.start()]))
+            genre_suffix = EDITION_GENRE_SUFFIX.search(title_prefix)
+            genre_title = None
+            if genre_suffix and len(YEAR_RE.findall(title)) == 1:
+                genre_title = edition_title_key(title_prefix[:genre_suffix.start()])
+                public_titles.add(genre_title)
             # FastShare can show multiple complete aliases separated by an escaped slash.
             known_titles = {edition_title_key(alias) for alias in (*aliases, *release_aliases)}
             alias_pieces = {edition_title_key(part) for part in re.split(r"\s+(?:/|%2f)\s+", title_prefix, flags=re.I)}
@@ -333,7 +342,7 @@ class EnglishProvider(SdilejProvider):
                 elif alias_key == cast_title:
                     edition_title = f"{alias} ({year})" + title[cast_group.end():]
                 else:
-                    edition_prefix = f"{alias} " if paired_aliases else without_genre
+                    edition_prefix = f"{alias} " if paired_aliases or alias_key == genre_title else without_genre
                     edition_title = edition_prefix + title[release_year.start():]
                 match = classify_candidate(documented, edition_title, duration_sec=duration_sec)
                 if match.tier is MatchTier.STRONG and match.evidence["title_contains_alias"]:
