@@ -1536,6 +1536,28 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
     (Film(26731725, "", "Summer Lovers", "Summer Lovers", 1982, 98, "en"),
      "Letní milenci", "Letní milenci (1982) [drama].avi", 5671,
      [("Letní milenci (2021).avi", 5671), ("Letní milenci (1982) Part 2.avi", 5671)]),
+    (Film(68301566, "", "Jsou ženy vášnivější než muži?", "Do Women Have a Higher Sex Drive?", 2018, 69, "en"),
+     "Jsou ženy vášnivější než muži?", "Jsou zeny vasnivejsi nez muzi (2018)(CZ)[TvRip][1080p].mkv", 3161,
+     [("Jsou zeny vasnivejsi nez muzi (2018) S01E01.mkv", 3161),
+      ("Jsou zeny vasnivejsi nez muzi (2018) Part 2.mkv", 3161),
+      ("Jsou zeny vasnivejsi nez muzi (2018).mkv", 2400)]),
+    (Film(15377, "", "Dobrák Deeds", "Good Deeds", 2012, 129, "en"),
+     "Dobrák Deeds", "Dobrák Deeds (Thandiwe Newton, Rebecca Romijn, Tyler Perry-2012 "
+     "Komedie Drama Romantický Bdrip.-1080p.) Cz dabing.mkv", 6604,
+     [("Stvůry (All the Good Deeds 2025) 1080p h264 AC3 CZ.mkv", 6604),
+      ("Dobrák Deeds (Thandiwe Newton, Tyler Perry-2012 Komedie Romantický Bdrip) Part 2.mkv", 6604),
+      ("Dobrák Deeds 2 (Thandiwe Newton, Tyler Perry-2012 Komedie Romanticky Bdrip).mkv", 6604),
+      ("Dobrák Deeds (Thandiwe Newton, Tyler Perry-2012 Komedie Jiný film Bdrip).mkv", 6604)]),
+    (Film(30741, "", "Asher", "Asher", 2018, 117, "en"),
+     "Asher", "Asher-(Perlman)-(2018)--cz-titulky.avi", 6241,
+     [("Ashes in the Snow (2018) CZ Titulky.mp4", 6241),
+      ("Asher (2018) Part 2.mkv", 6241),
+      ("Asher (2018).mkv", 3000)]),
+    (Film(13967, "", "Romantické útočiště", "Romance Retreat", 2019, 90, "en"),
+     "Romantické útočiště", "Romantické útočiště (Amanda Schull, Morgan David Jones-2019 "
+     "Romantický Bdrip.-1080p.) Cz dabing.mkv", 4800,
+     [("Romantické útočiště (Amanda Schull, Morgan David Jones-2019 "
+       "Romantický Bdrip.-1080p.) Part 2.mkv", 4800)]),
 ])
 def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, duration, rejected, monkeypatch):
     provider = FastShareEnglishProvider(
