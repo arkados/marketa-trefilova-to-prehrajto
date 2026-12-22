@@ -518,6 +518,36 @@ def test_fastshare_finds_the_documented_czech_alias_and_release_year(monkeypatch
     assert [row.source_id for row in accepted] == ["fastshare:34776256"]
     assert accepted[0].match_evidence["edition_reference"] == "https://www.captive-entertainment.com/romeo-juliet"
 
+@pytest.mark.parametrize(("film", "query", "filename", "duration", "other_file", "excerpt_seconds"), [
+    (Film(48676592, "", "Stockholm Bloodbath", "Stockholm Bloodbath", 2024, 145, "en"),
+     "Stockholm Bloodbath 2023", "Stockholm Bloodbath (2023) 1080p Bluray x265 ⁺ odkaz na ƈƶ titulky.mkv",
+     9017, "Stockholm Bloodbath (1998).mp4", 7200),
+    (Film(24607, "", "Úkol zabít", "The Point Men", 2001, 100, "en"),
+     "Úkol zabít 2001", "Úkol zabít (Christopher Lambert, Kerry Fox-2001 Akční-Bdrip.-1080p.) Cz dabing.mkv",
+     5204, "The Point Men (2023) CZ Titulky.mp4", 3400),
+    (Film(9385, "", "Příběh koček", "猫与桃花源", 2018, 105, "zh"),
+     "Příběh koček 2018", "Příběh koček 2018 CZ, SK.mkv",
+     5128, "Cats (2019).mp4", 3400),
+])
+def test_fastshare_finds_documented_editions_at_their_measured_runtime(
+        monkeypatch, film, query, filename, duration, other_file, excerpt_seconds):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    complete = replace(candidate("fastshare:1"), title=filename, duration_sec=duration)
+    results = [
+        complete,
+        replace(complete, source_id="fastshare:2", title=other_file),
+        replace(complete, source_id="fastshare:3", duration_sec=excerpt_seconds),
+        replace(complete, source_id="fastshare:4", title=f"{filename.removesuffix('.mkv')} Part 1.mkv"),
+    ]
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: results if text == query else [])
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["fastshare:1"]
+    assert accepted[0].match_evidence["edition_reference"].startswith("https://")
+
+
 
 def test_discovery_uses_the_czech_release_title_of_premiere_affaire(monkeypatch):
     film = Film(15846, "premiere-affaire", "Première affaire", "Première affaire", 2023, 98, "fr")
