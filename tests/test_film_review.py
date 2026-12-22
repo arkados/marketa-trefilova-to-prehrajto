@@ -130,6 +130,26 @@ def test_the_near_misses_of_the_search_are_shown_to_the_reviewer(tmp_path):
         "reason": "wrong_runtime", "runtime_delta": 0.421}]
 
 
+def test_review_hints_keep_the_matching_title_after_many_fuzzy_search_results(tmp_path):
+    film = Film(1, "", "Rangoon", "रंगून", 2017, 167, "hi")
+    unrelated = [row(f"fastshare:{i}", "Rango 2011 CZ", minutes=112) for i in range(1, 21)]
+    same_title_other_year = row("fastshare:21", "Rangoon (1941)", minutes=100)
+    same_title_other_runtime = row("fastshare:22", "Rangoon (2017) CZ titulky", minutes=146)
+    found, review = provider(
+        tmp_path, {"Rangoon 2017": [*unrelated, same_title_other_year, same_title_other_runtime]},
+    )
+    found.english_titles[1] = film.title
+    found.runtime_reference = lambda _: None
+
+    assert found.search_candidates(film, float("inf")) == []
+    review.observe(film, film.title, NOT_FOUND, covered=False)
+
+    assert [(hint["source_id"], hint["reason"]) for hint in review.cases["1"]["near_misses"]] == [
+        ("fastshare:21", "wrong_year"),
+        ("fastshare:22", "wrong_runtime"),
+    ]
+
+
 def media(minutes, language="fre"):
     return {"format": {"duration": str(minutes * 60)}, "streams": [
         {"codec_type": "video", "width": 1280, "height": 720, "codec_name": "h264"},
