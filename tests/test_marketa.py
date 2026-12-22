@@ -1308,10 +1308,21 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Vánoční návštěva", 2003, "Vánoční návštěva (2003) CZ.mp4", 4771),
     (Film(30795, "", "El Chicano", "El Chicano", 2018, 148, "en"),
      "El Chicano", 2018, "El.Chicano.2018.cz.sub.1080p.DTS.x264.mkv", 6504),
+    (Film(13839, "", "Nemilosrdný střelec", "Sukiyaki Western Django", 2007, 121, "ja"),
+     "Nemilosrdný střelec", 2007, "Nemilosrdný střelec (2007) akční-western Japonsko CZdab BluRay.1080p.mkv", 5924),
+    (Film(33157, "", "Gomez a Tavaréz", "Gomez & Tavarès", 2003, 72, "fr"),
+     "Gomez a Tavaréz", 2003, "Gomez a Tavaréz (2003) CZ.mp4", 6300),
+    (Film(33136, "", "Август. Восьмого", "Август. Восьмого", 2012, 120, "ru"),
+     "Avgust Vosmogo", 2012, "Avgust. Vosmogo (2012) dvdrip-cz tit.mkv", 7930),
+    (Film(28447, "", "Oltre il guado", "Across the River", 2013, 102, "it"),
+     "Across the River", 2013, "Across the River 2013 CZ tit horor.avi", 5275),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
-    english_title = {35194: "Hooked on the Game (Na igre)"}.get(film.cr_film_id, film.original_title or film.title)
+    english_title = {
+        33136: "August Eighth (Avgust. Vos'mogo)",
+        35194: "Hooked on the Game (Na igre)",
+    }.get(film.cr_film_id, film.original_title or film.title)
     provider = FastShareEnglishProvider(
         None, None, english_titles={film.cr_film_id: english_title},
         runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
@@ -1420,6 +1431,9 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
     ("Vánoční návštěva (2003) CZ.mp4", 4771, 498, 716, 398, "h264"),
     ("Vánoční+návštěva+[CZ+dabing,+2003]+VÁNOČNÍ.avi", 4754, 1066, 1280, 720, "h264"),
     ("Jake a Jake (2014) CZ Dabing.mp4", 5817, 241, 640, 360, "h264"),
+    ("Avgust. Vosmogo (2012) dvdrip-cz tit.mkv", 7930, 971, 720, 304, "h264"),
+    ("Pokémon film: Kyurem vs. Meč spravedlnosti (2012) CZ Dabing.mp4", 6518, 285, 688, 360, "h264"),
+    ("Oltre il guado (2013).mp4", 5275, 427, 668, 316, "h264"),
 ])
 def test_documented_historical_releases_still_require_acceptable_quality(
         filename, duration, size, width, height, codec):
