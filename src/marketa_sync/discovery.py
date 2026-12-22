@@ -119,11 +119,18 @@ def numbered_edition_title(title: str, aliases, edition: dict) -> bool:
     if not release_year:
         return False
     prefix = normalize_title(title[:release_year.start()])
-    numbered = re.fullmatch(r"(.+) [1-9][0-9]?", prefix)
-    if not numbered:
+    if any(compact_title(prefix) == compact_title(alias) for alias in (*aliases, *release_aliases)):
         return False
-    return (any(numbered[1] == normalize_title(alias) for alias in release_aliases)
-            and all(prefix != normalize_title(alias) for alias in (*aliases, *release_aliases)))
+    # Fuzzy matching can accept the preceding installment when a release
+    # alias differs only by a final number. Require the documented number.
+    suffix = re.compile(r" [1-9][0-9]?$")
+    stem = suffix.sub("", prefix)
+    for alias in release_aliases:
+        name = normalize_title(alias)
+        alias_stem = suffix.sub("", name)
+        if (stem != prefix or alias_stem != name) and compact_title(stem) == compact_title(alias_stem):
+            return True
+    return False
 
 
 def audio_language(value: str | None) -> str:

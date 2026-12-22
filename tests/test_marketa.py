@@ -1454,6 +1454,13 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
      [("Finish Line (2008) Part 2.mp4", 4889),
       ("Finish Line (1989).mp4", 4889),
       ("Finish Line (2008) CZ Dabing.mp4", 3000)]),
+    (Film(11325, "", "Black Cat: Gatto nero", "Black Cat: Gatto nero", 1981, 92, "it"),
+     "Gatto nero", "Gatto nero_Cerna.kocka.1981.eng.ita.cze.1080p.brrip.x264.ac3.mkv", 5516,
+     [("Gatto nero (1934).mkv", 5516), ("Gatto nero (1981) Trailer.mkv", 90)]),
+    (Film(26630, "", "Tanec draků", "Kites", 2010, 123, "hi"),
+     "Tanec draků", "Tanec draků (2010).mp4", 5515,
+     [("Tanec ohnivých draků (2010) CZ Dabing.avi", 6358),
+      ("Tanec draků (2010) S01E01.mp4", 5515), ("Tanec draků (2010).mp4", 4300)]),
 ])
 def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, duration, rejected, monkeypatch):
     provider = FastShareEnglishProvider(
@@ -1470,6 +1477,26 @@ def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, d
 
     assert [row.source_id for row in result] == ["1"]
     assert result[0].match_evidence["edition_reference"].startswith("https://")
+
+
+def test_censored_release_search_distinguishes_numbered_installments(monkeypatch):
+    film = Film(10256, "", "Don't Fuck in the Woods 2", "Don't Fuck in the Woods 2", 2022, 87, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    filenames = (
+        "Dont F. In The Woods 2 (2022) - Legendado - 1080p.mp4",
+        "Dont F. In The Woods (2022).mp4",
+        "Dont F. In The Woods 3 (2022).mp4",
+        "Dont F. In The Woods 2 (2022) Part 2.mp4",
+    )
+    candidates = [replace(candidate(str(index)), title=filename, duration_sec=5251)
+                  for index, filename in enumerate(filenames, start=1)]
+    monkeypatch.setattr(provider, "search_by_quality",
+                        lambda terms: candidates if terms == "Don't F in the Woods 2 2022" else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["1"]
 
 
 @pytest.mark.parametrize(("filename", "duration", "size", "width", "height", "codec"), [
