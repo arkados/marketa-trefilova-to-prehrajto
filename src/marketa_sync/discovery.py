@@ -293,8 +293,10 @@ class EnglishProvider(SdilejProvider):
         # A wrong catalogue length must not hide the right film: compare with an
         # independent length (TMDB / Wikidata) when the catalogue one fails.
         if best.reason == "wrong_runtime" and film.runtime_min:
-            reference = self.runtime_reference(film)
-            if reference and reference != film.runtime_min:
+            references = self.runtime_reference(film)
+            for reference in references if isinstance(references, tuple) else (references,):
+                if not reference or reference == film.runtime_min:
+                    continue
                 checked = max((classify_candidate(replace(film, title=alias, original_title=None, runtime_min=reference),
                                                   title, duration_sec=duration_sec, known_aliases=tuple(aliases))
                                for alias in aliases), key=lambda m: (tiers[m.tier], m.score))
@@ -450,7 +452,10 @@ class EnglishProvider(SdilejProvider):
             # admitted because of a suspect index length must still match the
             # actual runtime under the same limits as an automatic result.
             if not candidate.match_evidence.get("verify_search_runtime"):
-                if not runtime_plausible(film.runtime_min, detail.duration_sec):
+                # A wrong catalogue length must not reject a file which
+                # the matcher accepts on an independent length.
+                if (not runtime_plausible(film.runtime_min, detail.duration_sec)
+                        and not (detail.duration_sec and match.tier in {MatchTier.STRONG, MatchTier.SOLID})):
                     return None
                 match = replace(match, tier=MatchTier.SOLID, score=max(match.score, 0.9))
             match = replace(match, evidence={**match.evidence, "manual_review": True})

@@ -182,6 +182,17 @@ def test_the_media_of_a_reviewed_file_is_still_verified(monkeypatch):
     assert wrong.verify_english(FILM, reviewed) is None
 
 
+def test_a_reviewed_file_survives_a_wrong_catalogue_runtime(monkeypatch):
+    # 100 of 190 catalogue minutes is under the reviewed-file bound of 60 %.
+    found, reviewed = verifier(100, monkeypatch)
+    monkeypatch.setattr(found, "detail_page", lambda c: ("", replace(
+        c, title=f"{ENGLISH} ({FILM.year}) CZ.mp4", download_url="https://data1.fastshare.cloud/d")))
+    found.runtime_reference = lambda _: (FILM.runtime_min,)
+    assert found.verify_english(FILM, reviewed) is None  # nothing supports the length
+    found.runtime_reference = lambda _: (FILM.runtime_min, 100)
+    assert found.verify_english(FILM, reviewed).match_evidence["manual_review"]
+
+
 @pytest.mark.parametrize("reviewed_file_already_pending", [False, True])
 def test_preparation_verifies_a_reviewed_file_before_the_backlog(
         tmp_path, monkeypatch, reviewed_file_already_pending):

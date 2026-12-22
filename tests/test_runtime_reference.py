@@ -78,8 +78,28 @@ def test_reference_falls_back_caches_and_survives_outages(monkeypatch):
     f = film(179, tmdb_id=78207, imdb_id="tt0458515")
     session = Session(tmdb="", wikidata=127)
     reference = RuntimeReference(session)
-    assert reference(f) == 127 and reference(f) == 127
+    assert reference(f) == (127,) and reference(f) == (127,)
     assert session.calls == 2  # tmdb + wikidata once, then cached
     down = RuntimeReference(Session(fail=True))
-    assert down(f) is None and 1 not in down.cache  # an outage is retried later
-    assert RuntimeReference(Session())(film(179)) is None  # no ids, no network
+    assert down(f) == () and 1 not in down.cache  # an outage is retried later
+    assert RuntimeReference(Session())(film(179)) == ()  # no ids, no network
+
+
+def test_a_source_repeating_the_catalogue_does_not_hide_the_next_one(monkeypatch):
+    # The catalogue copies TMDB (141 min); Wikidata knows the real 84 min.
+    monkeypatch.delenv("TMDB_API_KEY", raising=False)
+    reference = RuntimeReference(Session(tmdb='<span class="runtime">2h 21m</span>', wikidata=84))
+    f = film(141, tmdb_id=362046, imdb_id="tt4510398")
+    assert reference(f) == (141, 84)
+    match = provider(reference)._match(f, "Don Giovanni (2009) CZ.mp4", 5048)
+    assert match.tier in {MatchTier.STRONG, MatchTier.SOLID}
+    assert match.evidence["runtime_reference_min"] == 84
+
+
+@pytest.mark.parametrize(("title", "minutes"), [
+    ("Don Giovanni 2 (2009).mp4", 84),   # sequel
+    ("Don Giovanni (2010).mp4", 84),     # another year
+    ("Don Giovanni (2009).mp4", 60),     # short of every length
+])
+def test_several_lengths_never_lift_other_checks(title, minutes):
+    assert provider(lambda _: (141, 84))._match(film(141), title, minutes * 60).tier is MatchTier.REJECT
