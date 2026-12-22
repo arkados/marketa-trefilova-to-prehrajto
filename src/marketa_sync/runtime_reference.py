@@ -4,7 +4,9 @@ The site catalogue sometimes holds a wrong length (a 23 min short listed for a
 feature, a 179 min opera listed for a 127 min film).  A file that is clearly the
 right film then looks 30 % too short and is rejected.  This module asks TMDB
 (API when a key exists, public page otherwise) and Wikidata for the length, so
-the matcher can compare against a second opinion.  Failures give ``None``.
+the matcher can compare against a second opinion.  The catalogue takes most
+lengths from TMDB, so TMDB often just repeats the wrong value: every source is
+asked and every distinct length is returned.  Failures give no length.
 """
 from __future__ import annotations
 
@@ -56,7 +58,7 @@ def wikidata_runtime(imdb_id, session) -> int | None:
 
 
 class RuntimeReference:
-    """Memoised lookup of the independent runtime of a film (minutes or None)."""
+    """Memoised lookup of the independent runtimes of a film (distinct minutes)."""
 
     def __init__(self, session=None, sources=None):
         self.session = session or requests.Session()
@@ -64,20 +66,19 @@ class RuntimeReference:
             lambda film, s: tmdb_runtime(film.tmdb_id, s) if film.tmdb_id else None,
             lambda film, s: wikidata_runtime(film.imdb_id, s),
         )
-        self.cache: dict[int, int | None] = {}
+        self.cache: dict[int, tuple[int, ...]] = {}
 
-    def __call__(self, film) -> int | None:
+    def __call__(self, film) -> tuple[int, ...]:
         if film.cr_film_id in self.cache:
             return self.cache[film.cr_film_id]
-        result, complete = None, True
+        found, complete = [], True
         for source in self.sources:
             try:
-                result = source(film, self.session)
+                found.append(source(film, self.session))
             except (requests.RequestException, ValueError, KeyError):
                 complete = False
-                continue
-            if result:
-                break
-        if result or complete:
+        result = tuple(dict.fromkeys(filter(None, found)))
+        # An outage of one source is asked again, even when the other answered.
+        if complete:
             self.cache[film.cr_film_id] = result
         return result
