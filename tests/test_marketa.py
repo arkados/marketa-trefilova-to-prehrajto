@@ -3061,3 +3061,31 @@ def test_reviewed_editions_use_release_year_runtime_and_local_title(film, query,
     assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
     assert provider._match(film, files[0].title, duration).evidence.get("edition_reference")
     assert provider._match(film, files[0].title, 3600).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "english", "query", "title", "duration", "decoy"), [
+    (Film(23191, "delta-force-3", "Delta Force 3: Vražedná hra", "Delta Force 3: The Killing Game", 1991, 97, "en"),
+     "Delta Force 3: The Killing Game", "Vražedná hra 1991",
+     "Delta.F. 3 Vražedná hra (1991) akční USA Mike Norris CZdab DVD.Rip.mkv", 5636,
+     "Delta.F. 2 Vražedná hra (1991) akční USA Mike Norris CZdab DVD.Rip.mkv"),
+    (Film(19662, "foreign-exchange", "Puberťáci milují sex", "Foreign Exchange", 2008, 85, "en"),
+     "Foreign Exchange", "Puberťáci milují 2008", "Puberťáci milují...--CZ-dabing,Komedie,2008.mp4", 4870,
+     "Puberťáci milují komedie 2...--CZ-dabing,Komedie,2008.mp4"),
+    (Film(32168, "zoya", "Зоя", "Зоя", 2021, 105, "ru"),
+     "Zoya", "Zoya 2020", "Zoya.(2020).Web-Dlrip.(Avc), H264 1080p RU dub, SK subtitles.mkv", 6162,
+     "Zoya.(2020).Part 1.Web-Dlrip.1080p RU SK subtitles.mkv"),
+])
+def test_reviewed_editions_resolve_subtitles_short_names_and_festival_year(
+        film, english, query, title, duration, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: english},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    files, _ = parse_search_json({"search": {"total": 2, "file": [
+        {"id": 1, "filename": title, "duration": duration},
+        {"id": 2, "filename": decoy, "duration": duration},
+    ]}})
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: files if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, title, 3600).tier is MatchTier.REJECT

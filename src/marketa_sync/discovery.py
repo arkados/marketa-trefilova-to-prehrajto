@@ -45,6 +45,11 @@ EDITION_SUBTITLE_SUFFIX = re.compile(
     re.I,
 )
 EDITION_GENRES = r"komedie|drama|thriller|krimi|horor"
+# Some uploads replace the last title word with an ellipsis before a dubbing and genre tag.
+EDITION_TRUNCATED_DUB_SUFFIX = re.compile(
+    rf"(?:\.{{3}}|…)[ .,_-]+(?:cs|cz|sk)[ ._-]*dab(?:ing)?[ .,_-]+"
+    rf"(?:{EDITION_GENRES})[ .,_-]*$", re.I,
+)
 EDITION_RELEASE_GENRES = rf"(?:{EDITION_GENRES}|fantasy|mysteriózní|western)"
 # Compact filenames need at least two genre labels to distinguish metadata from title words.
 EDITION_GENRE_SUFFIX = re.compile(
@@ -253,6 +258,16 @@ class EnglishProvider(SdilejProvider):
                    for year in YEAR_RE.finditer(title)):
                 reason = best.reason if best.tier is MatchTier.REJECT else "partial_release"
                 return replace(best, tier=MatchTier.REJECT, reason=reason)
+        # A visible truncation can also hide a different film or sequel. Require its
+        # exact prefix to be a known name for the documented release.
+        for year in YEAR_RE.finditer(title) if editions else ():
+            truncated = EDITION_TRUNCATED_DUB_SUFFIX.search(title[:year.start()])
+            if truncated:
+                accepted_titles = (*aliases, *(alias for edition in editions
+                                                if edition["release_year"] == int(year[0])
+                                                for alias in edition.get("search_titles", ())))
+                if edition_title_key(title[:truncated.start()]) not in map(edition_title_key, accepted_titles):
+                    return replace(best, tier=MatchTier.REJECT, reason="unexpected_title_extension")
         if any(numbered_edition_title(title, aliases, edition) for edition in editions):
             return replace(best, tier=MatchTier.REJECT, reason="unexpected_title_extension")
         catalog_seconds = (film.runtime_min or 0) * 60
