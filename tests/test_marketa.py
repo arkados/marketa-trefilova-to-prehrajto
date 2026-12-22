@@ -539,6 +539,21 @@ def test_fastshare_finds_the_documented_czech_alias_and_release_year(monkeypatch
     (Film(62379649, "", "Nebezpečná známost", "Swimfan", 2002, 84, "en"),
      "Nebezpečná známost 2002", "Nebezpečná známost CZ Dabing (2002).avi",
      4658, "Nebezpečné známosti CZ Dabing (2002).avi", 4100),
+    (Film(26723, "", "Barbarossa", "Barbarossa", 2009, 139, "it"),
+     "Barbarossa 2009", "Barbarossa (2009) CZ Dabing.mp4",
+     7412, "Barbarosa (1982) CZ Dabing.mp4", 6750),
+    (Film(8822, "", "Diagnóza žárlivost", "Lovesick", 2014, 100, "en"),
+     "Diagnóza žárlivost 2014", "Diagnóza žárlivost (2014)CZdab.avi",
+     5088, "Lovesick 2 (2014).avi", 4500),
+    (Film(14267, "", "Tsunami", "해운대", 2009, 120, "ko"),
+     "Tsunami 2009", "Tsunami Tidal wave 2009 1080p CZ.mkv",
+     6412, "2022 Tsunami (2009) CZ Titulky.avi", 5370),
+    (Film(15876274, "", "Čtyři z Texasu", "4 for Texas", 1963, 124, "en"),
+     "Čtyři z Texasu 1963", "ctyri-z-texasu-western-komedie-1963-frank-sinatra-d-martin-a-ekberg-cz-sten-ok.avi",
+     6617, "Čtyři z Texasu 2 (1963).avi", 6000),
+    (Film(15876274, "", "Čtyři z Texasu", "4 for Texas", 1963, 124, "en"),
+     "4 for Texas 1963", "4 for Texas (1963) DVDRip CZ Tit.mkv",
+     6910, "4 for Texas 2 (1963).mkv", 6000),
 ])
 def test_fastshare_finds_documented_editions_at_their_measured_runtime(
         monkeypatch, film, query, filename, duration, other_file, excerpt_seconds):
@@ -558,6 +573,41 @@ def test_fastshare_finds_documented_editions_at_their_measured_runtime(
     assert [row.source_id for row in accepted] == ["fastshare:1"]
     assert accepted[0].match_evidence["edition_reference"].startswith("https://")
 
+
+
+@pytest.mark.parametrize(("filename", "expected"), [
+    ("Example-western-komedie-2009-cast.avi", MatchTier.STRONG),
+    ("Example.western.komedie.2009.cast.avi", MatchTier.STRONG),
+    ("Example 2-western-komedie-2009-cast.avi", MatchTier.REJECT),
+    ("Example-western-komedie-2009-Part-1.avi", MatchTier.REJECT),
+    ("Example-western-2009-cast.avi", MatchTier.REJECT),
+])
+def test_documented_edition_recognizes_compact_genre_metadata(filename, expected):
+    film = Film(99001, "", "Example", "Example", 2009, 124, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={99001: film.title}, runtime_reference=lambda _: None,
+        editions={"99001": [{"catalog_year": 2009, "release_year": 2009, "runtime_min": 110,
+                             "reference": "https://example.com/edition"}]},
+    )
+    assert provider._match(film, filename, 6617).tier is expected
+
+
+def test_fastshare_searches_the_documented_spoken_title(monkeypatch):
+    film = Film(6718, "", "xXx", "xXx", 2002, 124, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={6718: film.title},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    complete = replace(candidate("fastshare:33000147"), title="Triple X 2002 1080p SK.mkv", duration_sec=7449)
+    results = [
+        complete,
+        replace(complete, source_id="fastshare:2", title="Triple X 2 (2002).mkv"),
+        replace(complete, source_id="fastshare:3", title="Triple X (2002) Part 1.mkv"),
+        replace(complete, source_id="fastshare:4", duration_sec=3601),
+    ]
+    monkeypatch.setattr(provider, "search_by_quality", lambda query: results if query == "Triple X 2002" else [])
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["fastshare:33000147"]
 
 
 def test_fastshare_searches_the_documented_joined_title(monkeypatch):
