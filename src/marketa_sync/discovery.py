@@ -51,6 +51,13 @@ EDITION_TRUNCATED_DUB_SUFFIX = re.compile(
     rf"(?:{EDITION_GENRES})[ .,_-]*$", re.I,
 )
 EDITION_RELEASE_GENRES = rf"(?:{EDITION_GENRES}|fantasy|mysteriózní|western)"
+# An export can place dubbing, genre and country labels before the release year.
+EDITION_DUB_GENRE_COUNTRY_SUFFIX = re.compile(
+    rf"[ .,_-]+(?:cs|cz|sk)[ ._-]*dab(?:ing)?[ .,_-]+"
+    rf"{EDITION_RELEASE_GENRES}[ .,_-]+"
+    r"(?:[čc]esko|[čc]esk[áa][ ._-]+republika|slovensko|n[ěe]mecko|usa|francie|it[áa]lie|"
+    r"(?:velk[áa][ ._-]+)?brit[áa]nie)[ .,_-]*$", re.I,
+)
 # Compact filenames need at least two genre labels to distinguish metadata from title words.
 EDITION_GENRE_SUFFIX = re.compile(
     rf"(?:\s+[-–—]\s+{EDITION_RELEASE_GENRES}(?:\s+{EDITION_RELEASE_GENRES}){{0,2}}"
@@ -65,11 +72,11 @@ EDITION_SUBTITLE_METADATA_SUFFIX = re.compile(
 )
 EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
 # Some filenames put a comma-separated cast list and the release year in the same parentheses.
-EDITION_CAST_NAME = r"(?:[^\W\d_]+|(?:[^\W\d_]\.){1,4})(?:[ '’-]+[^\W\d_]+)+"
+EDITION_CAST_NAME = r"(?:[^\W\d_]+|(?:[^\W\d_]\.){1,4})(?:[ _'’-]+[^\W\d_]+)+"
 EDITION_CAST_GROUP = re.compile(
     rf"\s*\(\s*(?:{EDITION_CAST_NAME}\s*,\s*){{1,5}}"
     rf"{EDITION_CAST_NAME}\s*[-–—]\s*(?P<year>\d{{4}})"
-    rf"(?:[ ._-]+(?:{EDITION_GENRES}|ak[cč]n[íi]|romantick[ýy]|rodinn[ýy])){{1,4}}"
+    rf"(?:[ ._-]+(?:{EDITION_GENRES}|ak[cč]n[íi]|romantick[ýy]|rodinn[ýy]|sci[ ._-]*fi)){{1,4}}"
     r"(?:[ ._-]+(?:hdrip|hdtv|bdrip|webrip|dvdrip))?"
     r"(?:[ ._-]+(?:480|576|720|1080|2160)p)?[ ._-]*\)", re.I,
 )
@@ -343,7 +350,8 @@ class EnglishProvider(SdilejProvider):
             label = EDITION_LABEL.search(title_prefix)
             if label and len(YEAR_RE.findall(title)) == 1:
                 public_titles.add(edition_title_key(title_prefix[:label.start()]))
-            genre_suffix = EDITION_GENRE_SUFFIX.search(title_prefix)
+            genre_suffix = (EDITION_DUB_GENRE_COUNTRY_SUFFIX.search(title_prefix)
+                            or EDITION_GENRE_SUFFIX.search(title_prefix))
             genre_title = None
             if genre_suffix and len(YEAR_RE.findall(title)) == 1:
                 genre_title = edition_title_key(title_prefix[:genre_suffix.start()])
