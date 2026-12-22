@@ -54,7 +54,7 @@ EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", r
 EDITION_CAST_GROUP = re.compile(
     rf"\s*\(\s*(?:[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*,\s*){{1,5}}"
     rf"[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*[-–—]\s*(?P<year>\d{{4}})"
-    rf"(?:[ ._-]+(?:{EDITION_GENRES})){{1,3}}"
+    rf"(?:[ ._-]+(?:{EDITION_GENRES}|romantick[ýy])){{1,3}}"
     r"(?:[ ._-]+(?:hdrip|hdtv|bdrip|webrip|dvdrip))?"
     r"(?:[ ._-]+(?:480|576|720|1080|2160)p)?[ ._-]*\)", re.I,
 )
