@@ -24,7 +24,7 @@ RELEASE_NOISE_RE = re.compile(
     r"\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|4k|uhd|full[ ._-]?hd|"
     r"bluray|bdrip|webrip|web[ ._-]?dl|hdrip|dvdrip|hdtv|remux|"
     r"cz(?:ech)?|cs|sk|fra|fre|eng|dab(?:ing)?|tit(?:ulky)?|subs?|"
-    r"x26[45]|h26[45]|hevc|avc|xvid|ac3|dts|aac|mkv|mp4|avi|mpg)\b",
+    r"x26[45]|h26[45]|hevc|avc|xvid|ac3|dts|aac|mkv|mp4|avi|mpg|mpeg|m4v|m2ts|mov|webm|wmv)\b",
     re.I,
 )
 
