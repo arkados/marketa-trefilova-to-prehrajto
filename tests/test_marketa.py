@@ -1298,6 +1298,10 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Na igre", 2009, "Na.igre.2009.BDRip.MKV.-cz tit.mkv", 5647),
     (Film(33180, "", "Shootfighter 1: Smrtelný sport", "Shootfighter: Fight to the Death", 1993, 100, "en"),
      "Shootfighter Smrtelný sport", 1992, "Shootfighter - Smrtelný sport 1992 CZ dabing 1080p FHD.mkv", 5746),
+    (Film(64277421, "", "Sedm závojů", "Seven Veils", 2025, 107, "en"),
+     "Seven Veils", 2023, "Seven.Veils.WEB-DL.CZ.EN.2023.1080p.mkv", 6567),
+    (Film(37332, "", "Nová Francie", "Battle of the Brave", 2004, 143, "fr"),
+     "Nová Francie", 2004, "Nová Francie (2004).mp4", 7313),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
