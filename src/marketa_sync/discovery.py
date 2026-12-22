@@ -45,9 +45,11 @@ EDITION_SUBTITLE_SUFFIX = re.compile(
     re.I,
 )
 EDITION_GENRES = r"komedie|drama|thriller|krimi|horor"
+EDITION_RELEASE_GENRES = rf"(?:{EDITION_GENRES}|fantasy|mysteriózní|western)"
+# Compact filenames need at least two genre labels to distinguish metadata from title words.
 EDITION_GENRE_SUFFIX = re.compile(
-    rf"\s+[-–—]\s+(?:{EDITION_GENRES}|fantasy|mysteriózní)"
-    rf"(?:\s+(?:{EDITION_GENRES}|fantasy|mysteriózní)){{0,2}}\s*$", re.I,
+    rf"(?:\s+[-–—]\s+{EDITION_RELEASE_GENRES}(?:\s+{EDITION_RELEASE_GENRES}){{0,2}}"
+    rf"|[._-]{EDITION_RELEASE_GENRES}(?:[._-]{EDITION_RELEASE_GENRES}){{1,2}})[ ._-]*$", re.I,
 )
 EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
 # Some filenames put a comma-separated cast list and the release year in the same parentheses.
