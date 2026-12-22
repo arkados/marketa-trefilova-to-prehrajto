@@ -2923,3 +2923,30 @@ def test_unprovable_czech_subtitle_claim_does_not_defer_the_film(monkeypatch):
         return item
     monkeypatch.setattr(provider,"verify_english",verify)
     assert [c.source_id for c in provider.discover(film)]==["123"]
+
+@pytest.mark.parametrize(("film", "query", "title", "duration", "decoy"), [
+    (Film(16557, "halo-nightfall", "Halo - Soumrak", "Halo: Nightfall", 2014, 119, "en"),
+     "Halo: Nightfall 2014", "Halo.Nightfall.2014.1080p.BDRip.x264.CZ.mkv", 5893,
+     "Halo.Nightfall.2014.Part.1.CZ.mkv"),
+    (Film(22320251, "lord-of-misrule", "Lord of Misrule", None, 2023, 104, "en"),
+     "Lord of Misrule 2024", "Lord.of.Misrule.2024.1080p.WEBRip.x265.mkv", 6255,
+     "Lord.of.Misrule.2025.1080p.WEBRip.x265.mkv"),
+    (Film(37536, "a-very-unlucky-leprechaun", "A Very Unlucky Leprechaun", None, 1998, 85, "en"),
+     "O potrhlém skřítkovi", "O potrhlém skřítkovi 1998.mkv", 5299,
+     "O potrhlém skřítkovi 2 1998.mkv"),
+    (Film(40208288, "time-changer", "Time Changer", None, 2002, 95, "en"),
+     "Time Changer 2003", "Time Changer -2003 [ENG1080p].mp4", 5875,
+     "Time Changer -2003 Part 1 [ENG1080p].mp4"),
+])
+def test_reviewed_home_video_editions_find_only_the_complete_film(film, query, title, duration, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title or film.title},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    matching = replace(candidate("fastshare:1"), title=title, duration_sec=duration)
+    misleading = replace(matching, source_id="fastshare:2", title=decoy)
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: [matching, misleading] if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, title, duration).evidence.get("edition_reference")
+    assert provider._match(film, title, 3600).tier is MatchTier.REJECT

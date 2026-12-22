@@ -386,12 +386,14 @@ class EnglishProvider(SdilejProvider):
                   f"indexed_seconds={candidate.duration_sec} original_seconds={detail.duration_sec}", flush=True)
         match = self._match(film, detail.title, detail.duration_sec)
         if candidate.match_evidence.get("manual_review"):
-            # A reviewer identified exactly this file. Only the title identity is
-            # lifted; the length bound, audio and quality are still checked here.
-            if not runtime_plausible(film.runtime_min, detail.duration_sec):
-                return None
-            match = MatchResult(MatchTier.SOLID, max(match.score, 0.9),
-                                {**match.evidence, "manual_review": True})
+            # Reviewed IDs usually need only a broad runtime check. A source
+            # admitted because of a suspect index length must still match the
+            # actual runtime under the same limits as an automatic result.
+            if not candidate.match_evidence.get("verify_search_runtime"):
+                if not runtime_plausible(film.runtime_min, detail.duration_sec):
+                    return None
+                match = replace(match, tier=MatchTier.SOLID, score=max(match.score, 0.9))
+            match = replace(match, evidence={**match.evidence, "manual_review": True})
         detail.match_tier, detail.match_evidence = match.tier, match.evidence
         if match.tier not in {MatchTier.STRONG, MatchTier.SOLID} or not quality_acceptable(detail):
             return None
@@ -519,12 +521,16 @@ class EnglishProvider(SdilejProvider):
                 # The reviewed file is taken by its exact ID: from the query that
                 # lists it, else from its own detail page. The public index finds
                 # some files the search API does not list.
+                previous = candidates.get(source)
                 found = next((c for c in self.search_by_quality(query) if c.source_id == source), None)
                 if found is None:
-                    found = Candidate(source_id=source, url=detail_url(file_id(source), slugify(query)),
-                                      title=query, filename=query, query=query)
+                    found = previous[0] if previous else Candidate(
+                        source_id=source, url=detail_url(file_id(source), slugify(query)),
+                        title=query, filename=query, query=query,
+                    )
+                evidence = previous[1].evidence if previous else self._match_search_candidate(film, found).evidence
                 candidates[source] = (found, MatchResult(
-                    MatchTier.SOLID, 0.9, {"manual_review": True, "review_query": query}))
+                    MatchTier.SOLID, 0.9, {**evidence, "manual_review": True, "review_query": query}))
         if self.review is not None:
             self.review.note_near_misses(film.cr_film_id, near_misses)
         return [replace(candidate, match_tier=match.tier, match_evidence={
@@ -694,7 +700,17 @@ class FastShareEnglishProvider(FastShareSource, EnglishProvider):
         # FastShare can report exactly one hour in search for longer videos.
         # Admit a title and year match to the original-file check, which
         # independently establishes the duration before any selection.
-        if match.reason == "wrong_runtime" and candidate.duration_sec == 3600 and (film.runtime_min or 0) > 60:
+        if candidate.duration_sec != 3600 or (film.runtime_min or 0) <= 60:
+            return match
+        if match.reason in {"wrong_runtime", "wrong_year"}:
+            for edition in self._documented_editions(film):
+                if edition["runtime_min"] <= 60:
+                    continue
+                identity = self._match(film, candidate.title, edition["runtime_min"] * 60)
+                if identity.tier is MatchTier.STRONG and identity.evidence.get("edition_reference"):
+                    return replace(identity, tier=MatchTier.SOLID,
+                                   evidence={**identity.evidence, "verify_search_runtime": True})
+        if match.reason == "wrong_runtime":
             identity = self._match(film, candidate.title, None)
             aliases = [a for a in (film.title, film.original_title, self.english_titles[film.cr_film_id]) if a]
             # A file name without any year is admitted only when it is just the title.

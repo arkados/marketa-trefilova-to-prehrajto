@@ -115,6 +115,64 @@ def test_fastshare_one_hour_search_runtime_requires_original_file_check(
         assert selected == {}
 
 
+@pytest.mark.parametrize(("title", "indexed", "actual", "reviewed", "probe_expected", "status"), [
+    ("The Film (2001).mkv", 3600, 5875, False, True, "verified"),
+    ("The Film (2001).mkv", 3600, 3600, False, True, "not_found"),
+    ("The Film (2001).mkv", 3600, 3600, True, True, "not_found"),
+    ("The Film (2001).mkv", 3600, 5875, True, True, "verified"),
+    ("The Film (2001).mkv", 3599, 5875, False, False, "not_found"),
+    ("The Film (2002).mkv", 3600, 5875, False, False, "not_found"),
+    ("The Film (2001) Part 1.mkv", 3600, 5875, False, False, "not_found"),
+    ("The Film S01E01 (2001).mkv", 3600, 5875, False, False, "not_found"),
+    ("The Other Film (2001).mkv", 3600, 5875, False, False, "not_found"),
+])
+def test_fastshare_one_hour_release_year_requires_original_file_check(
+    tmp_path, monkeypatch, title, indexed, actual, reviewed, probe_expected, status
+):
+    film, _ = setup(tmp_path)
+    film = replace(film, runtime_min=95)
+    source = replace(candidate("fastshare:123"), title=title, duration_sec=indexed)
+    probes = []
+
+    def probe(url):
+        probes.append(url)
+        return {
+            "streams": [
+                {"codec_type": "audio", "tags": {"language": "ces"}},
+                {"codec_type": "video", "width": 1920, "height": 1080, "codec_name": "h264"},
+            ],
+            "format": {"duration": actual, "size": 5_000_000_000},
+        }
+
+    provider = FastShareEnglishProvider(
+        None, SimpleNamespace(detect_consensus=lambda *args, **kwargs: ("cs", 0.99)),
+        english_titles={1: film.title}, czech_audio=True, probe=probe,
+        editions={"1": [{"catalog_year": 2000, "release_year": 2001, "runtime_min": 95,
+                         "reference": "https://example.test/edition"}]},
+    )
+    if reviewed:
+        provider.review = SimpleNamespace(
+            suggestion=lambda _: (source.source_id, "The Film 2001"),
+            note_near_misses=lambda *_: None,
+        )
+    monkeypatch.setattr(provider, "search_by_quality", lambda _: [source])
+    monkeypatch.setattr(provider, "detail_page",
+                        lambda c: ("", replace(c, download_url="https://example.test/film.mkv")))
+    monkeypatch.setattr(provider, "refresh_approved", lambda _: pytest.fail("Must check media before selection"))
+
+    selected, statuses = discover_for_lanes(
+        film, ["cz"], {"cz": provider}, time.monotonic() + 60, single_lane="cz",
+    )
+
+    assert statuses == {"cz": status}
+    assert bool(probes) == probe_expected
+    if status == "verified":
+        assert selected["cz"].duration_sec == actual
+        assert selected["cz"].match_evidence["edition_reference"] == "https://example.test/edition"
+    else:
+        assert selected == {}
+
+
 @pytest.mark.parametrize("size,expected", [(800_000_000, "verified"), (250_000_000, "not_found")])
 @pytest.mark.parametrize("title,edition", [
     ("The Film - komedie.Fr.It.US.2000.TVRip.CZ.mkv", True),
