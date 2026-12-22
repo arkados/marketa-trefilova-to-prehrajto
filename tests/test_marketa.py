@@ -1449,6 +1449,11 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
      [("Den zlomu (2007) CZ Dabing.mp4", 5340),
       ("Den zlomu (2003) Part 2.mp4", 5452),
       ("Den zlomu (2003) CZ Dabing.avi", 3000)]),
+    (Film(34374, "", "Finish Line", "Finish Line", 2008, 93, "en"),
+     "Finish Line", "Finish Line (2008) CZ Dabing.mp4", 4889,
+     [("Finish Line (2008) Part 2.mp4", 4889),
+      ("Finish Line (1989).mp4", 4889),
+      ("Finish Line (2008) CZ Dabing.mp4", 3000)]),
 ])
 def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, duration, rejected, monkeypatch):
     provider = FastShareEnglishProvider(
