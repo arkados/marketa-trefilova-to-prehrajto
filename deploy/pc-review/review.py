@@ -7,6 +7,7 @@ queue, hands batches to the PC inbox and publishes validated answers.
 """
 import fcntl
 import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -44,6 +45,9 @@ def database(path):
             PRIMARY KEY(film, seq)
         );
         CREATE TABLE IF NOT EXISTS renewed(stamp INTEGER PRIMARY KEY, expiry INTEGER);
+        CREATE TABLE IF NOT EXISTS reviewed (
+            film INTEGER, seq INTEGER, digest TEXT, PRIMARY KEY(film, seq)
+        );
         CREATE TABLE IF NOT EXISTS findings (
             film INTEGER, seq INTEGER, finding TEXT NOT NULL,
             PRIMARY KEY(film, seq)
@@ -140,9 +144,16 @@ def collect(db, now):
                        (film, seq, case["state"], str(case.get("reason")), json.dumps(case, ensure_ascii=False), now))
             # The server closes cases (found, selected, missing) and reopens
             # rejected answers under a new sequence number.
-            db.execute("UPDATE events SET state=?, payload=? WHERE film=? AND seq=?",
-                       (case["state"], json.dumps(case, ensure_ascii=False), film, seq))
+            db.execute("UPDATE events SET state=?, reason=?, payload=? WHERE film=? AND seq=?",
+                       (case["state"], str(case.get("reason")), json.dumps(case, ensure_ascii=False), film, seq))
+            if case["state"] != "review":
+                db.execute("DELETE FROM reviewed WHERE film=? AND seq=?", (film, seq))
         db.execute("UPDATE schedule SET collected=?", (time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)),))
+
+
+def case_digest(case):
+    """Fingerprint the case payload presented to the reviewer."""
+    return hashlib.sha256(json.dumps(case, sort_keys=True).encode()).hexdigest()
 
 
 def claim(db, now):
@@ -155,7 +166,8 @@ def claim(db, now):
         # lease. Keep the older lease in the ordering so it cannot jump ahead
         # of films that have never been handed to a reviewer.
         rows = db.execute("""
-            SELECT payload FROM current_cases AS current
+            SELECT current.payload, reviewed.digest FROM current_cases AS current
+            LEFT JOIN reviewed USING (film, seq)
             WHERE state='review' AND lease<=? AND decision IS NULL
             ORDER BY max(lease, coalesce((
                 SELECT max(previous.lease) FROM events AS previous
@@ -163,10 +175,16 @@ def claim(db, now):
             ), 0)),
                      reason='suggestion_rejected' DESC,
                      count(*) OVER (PARTITION BY reason) DESC,
-                     coalesce(json_extract(payload,'$.priority_rank'), 1e9), seq
-            LIMIT ?
-        """, (now, BATCH)).fetchall()
-        cases = [json.loads(row[0]) for row in rows]
+                     coalesce(json_extract(payload,'$.priority_rank'), 1e9), current.seq
+        """, (now,))
+        cases = []
+        for payload, reviewed_digest in rows:
+            case = json.loads(payload)
+            if reviewed_digest is not None and reviewed_digest == case_digest(case):
+                continue
+            cases.append(case)
+            if len(cases) == BATCH:
+                break
         if cases:
             db.execute("UPDATE schedule SET last_run=?", (now,))
             db.executemany("UPDATE events SET lease=? WHERE film=? AND seq=?",
@@ -215,7 +233,7 @@ def dispatch(db, now):
         raise
 
 
-def batch(db, stamp, now):
+def batch(db, stamp, now, *, record_read=False):
     if stamp > now:
         return []
     with db:
@@ -229,8 +247,13 @@ def batch(db, stamp, now):
             db.execute("UPDATE events SET lease=? WHERE lease=? AND decision IS NULL", (now + LEASE, expiry))
             expiry = now + LEASE
             db.execute("INSERT INTO renewed VALUES(?, ?)", (stamp, expiry))
-        return [json.loads(row[0]) for row in db.execute("""SELECT payload FROM current_cases
-                WHERE lease=? AND decision IS NULL AND state='review'""", (expiry,))]
+        cases = [json.loads(row[0]) for row in db.execute("""SELECT payload FROM current_cases
+                 WHERE lease=? AND decision IS NULL AND state='review'""", (expiry,))]
+        if record_read:
+            db.executemany("""INSERT INTO reviewed VALUES (?, ?, ?)
+                              ON CONFLICT(film, seq) DO UPDATE SET digest=excluded.digest""",
+                           [(case["film_id"], case["seq"], case_digest(case)) for case in cases])
+        return cases
 
 
 def validate(result):
@@ -321,7 +344,7 @@ def main(mode):
     elif mode in ("batch", "decide", "keep"):
         stamp = int(sys.argv[2])
         if mode == "batch":
-            print(json.dumps(batch(db, stamp, int(time.time())), ensure_ascii=False, indent=1))
+            print(json.dumps(batch(db, stamp, int(time.time()), record_read=True), ensure_ascii=False, indent=1))
         else:
             result = json.load(sys.stdin)
             with (STATE / "agent.lock").open("a") as lock:

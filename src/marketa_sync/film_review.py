@@ -87,10 +87,11 @@ def parse_decisions(text: str | None) -> dict[str, dict]:
 class FilmReview:
     """The review cases preparation writes and the decisions it reads."""
 
-    def __init__(self, root, clock=_now):
+    def __init__(self, root, clock=_now, *, policy=None):
         self.root = Path(root)
         self.path = self.root / STATE_PATH
         self.clock = clock
+        self.policy = policy
         self.lock = threading.RLock()
         self.dirty = False
         try:
@@ -136,13 +137,10 @@ class FilmReview:
         return None
 
     def note_near_misses(self, film_id, rows) -> None:
-        """Keep the latest search's near misses for a case opened afterwards."""
+        """Keep the latest completed search's near misses."""
         rows = list({r["source_id"]: r for r in rows if r}.values())[:MAX_NEAR_MISSES]
         with self.lock:
-            if rows:
-                self.near_misses[str(film_id)] = rows
-            else:
-                self.near_misses.pop(str(film_id), None)
+            self.near_misses[str(film_id)] = sorted(rows, key=lambda row: row["source_id"])
 
     def start(self, film_id) -> bool:
         """Mark a suggestion as being verified; True when the film has one."""
@@ -183,6 +181,8 @@ class FilmReview:
             "original_language": film.original_language, "priority_rank": film.priority_rank,
             "statuses": dict(sorted(statuses.items())), "opened_at": self.clock().isoformat(),
         }
+        if self.policy is not None:
+            case["policy"] = self.policy
         if self.near_misses.get(str(film.cr_film_id)):
             case["near_misses"] = self.near_misses[str(film.cr_film_id)]
         if previous and previous.get("state") == "suggested":
@@ -226,6 +226,18 @@ class FilmReview:
                     return case["state"] if case else None
                 reason = Counter(v for v in statuses.values() if v != "not_found").most_common(1)[0][0]
             if case and case["state"] == "review":
+                if not search_failed:
+                    updated = dict(case, reason=reason, statuses=dict(sorted(statuses.items())))
+                    if self.policy is not None:
+                        updated["policy"] = self.policy
+                    if key in self.near_misses:
+                        if self.near_misses[key]:
+                            updated["near_misses"] = self.near_misses[key]
+                        else:
+                            updated.pop("near_misses", None)
+                    if updated != case:
+                        self.cases[key] = updated
+                        self.dirty = True
                 return "review"
             if case and case["state"] == "missing" and case.get("until", "") > self.clock().isoformat():
                 return "missing"

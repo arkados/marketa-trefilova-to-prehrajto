@@ -313,3 +313,35 @@ def test_a_file_queued_for_verification_closes_a_stale_review_case(tmp_path):
     # When the verification then fails, the reviewer gets a fresh case.
     assert review.observe(FILM, "x", NOT_FOUND, covered=False) == "review"
     assert review.cases["1"]["seq"] == 2
+
+
+def test_open_case_publishes_new_evidence_and_policy_without_a_new_sequence(tmp_path):
+    found, review = provider(tmp_path, {})
+    review.observe(FILM, ENGLISH, NOT_FOUND, covered=False)
+    review.publish()
+    path = tmp_path / STATE_PATH
+    before = json.loads(path.read_text())["cases"]["1"]
+
+    review = FilmReview(tmp_path, policy="new-policy")
+    found.review = review
+    found.search_by_quality = lambda _: [row("fastshare:8", "Children of Paradise 1945", minutes=110)]
+    assert found.search_candidates(FILM, time.monotonic() + 60) == []
+    review.observe(FILM, ENGLISH, NOT_FOUND, covered=False)
+    review.publish()
+    after = json.loads(path.read_text())["cases"]["1"]
+    assert after["seq"] == before["seq"]
+    assert after["opened_at"] == before["opened_at"]
+    assert after["policy"] == "new-policy"
+    assert [candidate["source_id"] for candidate in after["near_misses"]] == ["fastshare:8"]
+
+    review.observe(FILM, ENGLISH, NOT_FOUND, covered=False)
+    assert not review.dirty
+    failed = dict(NOT_FOUND, cz="SdilejError")
+    for _ in range(ERROR_STREAK):
+        review.observe(FILM, ENGLISH, failed, covered=False, search_failed=True)
+    assert review.cases["1"] == after
+
+    for _ in range(ERROR_STREAK):
+        review.observe(FILM, ENGLISH, failed, covered=False)
+    assert review.cases["1"]["reason"] == "SdilejError"
+    assert review.cases["1"]["seq"] == before["seq"]

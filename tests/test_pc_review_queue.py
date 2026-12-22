@@ -1,7 +1,9 @@
 import gzip
 import json
 import runpy
+import sys
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -155,3 +157,92 @@ def test_unavailable_catalog_keeps_the_server_snapshot(monkeypatch):
     files = {"state/english-titles.json": b'{"1": {}}', "backlog/films.jsonl.gz": b"partial"}
     monkeypatch.setitem(catalog.__globals__, "remote_file", lambda path, rev: files[path])
     assert catalog("revision") == ({}, {})
+
+
+def read_batch(db, monkeypatch, capsys, tmp_path, stamp):
+    main = review["main"]
+    with monkeypatch.context() as patch:
+        patch.setitem(main.__globals__, "STATE", tmp_path)
+        patch.setitem(main.__globals__, "database", lambda _: db)
+        patch.setitem(main.__globals__, "time", SimpleNamespace(time=lambda: stamp + 1))
+        patch.setitem(main.__globals__, "os", SimpleNamespace(umask=lambda _: None))
+        patch.setattr(sys, "argv", ["review.py", "batch", str(stamp)])
+        main("batch")
+    return json.loads(capsys.readouterr().out)
+
+
+def test_read_batch_skips_unchanged_cases_after_lease_expires(db, monkeypatch, capsys, tmp_path):
+    for film in range(1, 21):
+        add_case(db, film, "not_found")
+    start = 10_000
+    lease = review["LEASE"]
+    assert film_ids(review["claim"](db, start)) == list(range(1, 11))
+    assert film_ids(read_batch(db, monkeypatch, capsys, tmp_path, start)) == list(range(1, 11))
+    assert film_ids(review["claim"](db, start + lease)) == list(range(11, 21))
+    assert film_ids(read_batch(db, monkeypatch, capsys, tmp_path, start + lease)) == list(range(11, 21))
+    assert review["claim"](db, start + 2 * lease) == []
+
+
+def test_unread_batch_returns_after_lease_expires(db):
+    add_case(db, 1, "not_found")
+    assert film_ids(review["claim"](db, 10_000)) == [1]
+    assert film_ids(review["claim"](db, 10_000 + review["LEASE"])) == [1]
+
+
+@pytest.mark.parametrize("change", [
+    {"near_misses": [{"id": "42", "name": "New candidate"}]},
+    {"policy": "new-policy"},
+    {"reason": "suggestion_rejected"},
+    {"seq": 2},
+    {"state": "found"},
+])
+def test_changed_case_can_return_after_a_read(db, monkeypatch, capsys, tmp_path, change):
+    add_case(db, 1, "not_found")
+    add_case(db, 2, "not_found")
+    start = 10_000
+    first = {"film_id": 1, "seq": 1, "state": "review", "reason": "not_found", "priority_rank": 1}
+    unchanged = dict(first, film_id=2, priority_rank=2)
+    changed = dict(first, **change)
+    with db:
+        for case in [first, unchanged]:
+            db.execute("UPDATE events SET payload=? WHERE film=?", (json.dumps(case), case["film_id"]))
+    review["claim"](db, start)
+    assert read_batch(db, monkeypatch, capsys, tmp_path, start) == [first, unchanged]
+
+    collect = review["collect"]
+    monkeypatch.setitem(collect.__globals__, "fetch", lambda: None)
+    monkeypatch.setitem(collect.__globals__, "git", lambda *_: "snapshot")
+    snapshot = {"1": changed, "2": unchanged}
+    monkeypatch.setitem(collect.__globals__, "remote_file", lambda path, _: (
+        json.dumps({"cases": snapshot}) if path == review["CASES"] else None
+    ))
+
+    expired = start + review["LEASE"]
+    collect(db, expired)
+    if changed["state"] != "review":
+        assert review["claim"](db, expired) == []
+        # A state transition back to review can reuse the same sequence.
+        snapshot["1"] = first
+        collect(db, expired + 1)
+        assert review["claim"](db, expired + 1) == [first]
+    else:
+        assert review["claim"](db, expired) == [changed]
+        assert db.execute("SELECT reason FROM current_cases WHERE film=1").fetchone() == (changed["reason"],)
+
+
+def test_review_service_dispatches_no_batch_when_nothing_changed(db, monkeypatch, capsys, tmp_path):
+    add_case(db, 1, "not_found")
+    dispatch = review["dispatch"]
+    prompts = []
+    monkeypatch.setitem(dispatch.__globals__, "inbox_waiting", lambda: False)
+    monkeypatch.setitem(dispatch.__globals__, "subprocess", SimpleNamespace(
+        run=lambda args, **kwargs: prompts.append(kwargs["input"])
+    ))
+
+    start = 10_000
+    dispatch(db, start)
+    assert film_ids(read_batch(db, monkeypatch, capsys, tmp_path, start)) == [1]
+    dispatch(db, start + review["LEASE"])
+    dispatch(db, start + 2 * review["LEASE"])
+    assert len(prompts) == 1
+    assert db.execute("SELECT last_run FROM schedule").fetchone() == (start,)
