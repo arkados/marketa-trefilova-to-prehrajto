@@ -3172,3 +3172,40 @@ def test_documented_director_cannot_mask_another_film_or_partial_copy(filename):
         editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
     )
     assert provider._match(film, filename, 4327).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "english", "query", "filename", "seconds", "decoy"), [
+    (Film(76281300, "good-boy", "Good Boy!", "Good Boy!", 2003, 88, "en"),
+     "Good Boy! (2003)", "Pozor, hodný pes! 2003",
+     "Pozor,hodný-pes!-Good-Boy!-2003.avi", 4876, "Pozor, hodný pes! (1962).avi"),
+    (Film(20278722, "accused", "Accused", "अक्यूज़्ड", 2026, 107, "hi"),
+     "akyuj'd", "Obviněná 2026",
+     "Obviněná (2026) drama-thriler Indie CZtit 1080p.mkv", 6423,
+     "Obviněná (2026) S01E01 drama-thriler Indie CZtit 1080p.mkv"),
+    (Film(26131, "nine-dead", "Nine Dead", "Nine Dead", 2010, 98, "en"),
+     "Nine Dead", "Nine Dead 2010", "Nine Dead (2010).mp4", 5190, "Nine Dead (2010) Part 1.mp4"),
+    (Film(31631, "urban-justice", "Zákon ulice", "Urban Justice", 2007, 96, "en"),
+     "Urban Justice", "Pomsta v mene syna 2007",
+     "Pomsta v mene syna (Steven Seagal, Eddie Griffin, Danny Trejo-2007 Akční-Thriller-Bdrip.-1080p.) Cz dabing.mkv",
+     5289, "Pomsta v mene syna 2 (2007) Cz dabing.mkv"),
+    (Film(21574, "silent-star", "Mlčící hvězda", "The Silent Star", 1960, 93, "de"),
+     "First Spaceship on Venus (The Silent Star)", "Mlčící hvězda",
+     "Mlčící hvězda (1960) CZ.mp4", 4712, "Mlčící hvězda (1960) Část 1 CZ.mp4"),
+    (Film(35380, "celtic-pride", "Celtic Pride", "Celtic Pride", 1996, 91, "en"),
+     "Celtic Pride", "Blázniví fandové 1996", "Blaznivi.fandove.1996.Eridanus.dab.CZ.ENG.mkv",
+     5438, "Blaznivi fandove (2009) Fanboys CZ.mkv"),
+])
+def test_reviewed_home_video_editions_and_localized_aliases(
+        film, english, query, filename, seconds, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: english},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    files, _ = parse_search_json({"search": {"total": 2, "file": [
+        {"id": 1, "filename": filename, "duration": seconds},
+        {"id": 2, "filename": decoy, "duration": seconds},
+    ]}})
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: files if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, filename, 2400).tier is MatchTier.REJECT
