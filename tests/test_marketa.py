@@ -484,6 +484,41 @@ def test_discovery_finds_the_documented_alternate_release_year(monkeypatch):
     assert accepted[0].match_evidence["edition_reference"].startswith("https://")
 
 
+
+def test_fastshare_finds_the_documented_czech_alias_and_release_year(monkeypatch):
+    film = Film(33048, "romeo-and-juliet", "Romeo & Juliet", "Romeo & Juliet", 2013, 118, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={33048: "Romeo & Juliet (2013)"},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+
+    def search(query):
+        if query == "Romeo a Julie 2014":
+            return [
+                replace(candidate("fastshare:34776256"), title="Romeo a Julie (2014).mp4",
+                        duration_sec=7113),
+                replace(candidate("fastshare:2"), title="Romeo a Julie (2014).mp4",
+                        duration_sec=8100),
+                replace(candidate("fastshare:3"), title="Romeo a Julie (2014) Part 1.mp4",
+                        duration_sec=7113),
+            ]
+        if query == "Romeo & Juliet":
+            return [
+                replace(candidate("fastshare:34757161"), title="Romeo & Juliet (2013) SK Dabing.mp4",
+                        duration_sec=5640),
+                replace(candidate("fastshare:34720864"), title="Romeo and Juliet: A Love Song (2013) CZ Dabing.mp4",
+                        duration_sec=6240),
+                replace(candidate("fastshare:34675546"), title="Romeo a Julie (1996) CZ Dabing.mp4",
+                        duration_sec=7200),
+            ]
+        return []
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    accepted = provider.search_candidates(film, float("inf"))
+    assert [row.source_id for row in accepted] == ["fastshare:34776256"]
+    assert accepted[0].match_evidence["edition_reference"] == "https://www.captive-entertainment.com/romeo-juliet"
+
+
 def test_discovery_uses_the_czech_release_title_of_premiere_affaire(monkeypatch):
     film = Film(15846, "premiere-affaire", "Première affaire", "Première affaire", 2023, 98, "fr")
     provider = EnglishProvider(None, None, english_titles={15846: film.title},
