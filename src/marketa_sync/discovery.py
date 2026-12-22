@@ -484,6 +484,7 @@ class EnglishProvider(SdilejProvider):
         unlisted_titles = set()
         listed_titles = set()
         near_misses = []
+        review_aliases = [*titles, *(alias for edition in editions for alias in edition.get("search_titles", ()))]
         for query, base in queries:
             slug = slugify(query)
             if slug in seen_queries:
@@ -504,7 +505,10 @@ class EnglishProvider(SdilejProvider):
                 match = self._match_search_candidate(film, candidate)
                 if match.tier in {MatchTier.STRONG, MatchTier.SOLID}:
                     candidates[candidate.source_id] = (candidate, match)
-                elif match.tier is MatchTier.REJECT:
+                # The matcher checks year and duration before ruling out similar
+                # titles. Keep the review hints for files whose name supports the match.
+                elif (self.review is not None and match.tier is MatchTier.REJECT
+                      and match.score >= 0.85 and not unexplained_tokens(candidate.title, review_aliases)):
                     near_misses.append(near_miss_row(candidate, match))
         suggestion = self.review.suggestion(film.cr_film_id) if self.review is not None else None
         if suggestion:

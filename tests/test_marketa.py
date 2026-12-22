@@ -1578,6 +1578,34 @@ def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, d
     assert result[0].match_evidence["edition_reference"].startswith("https://")
 
 
+@pytest.mark.parametrize(("film", "query", "filename", "duration", "rejected"), [
+    (Film(85400747, "", "The Blackening", "The Blackening", 2023, 97, "en"),
+     "The Blackening 2022", "The.Blackening.2022.1080p.mkv", 5818,
+     "The Blackening 2 (2022).mkv"),
+    (Film(25236, "", "Ztracený ráj", "Haven", 2004, 115, "en"),
+     "Ztracený ráj 2004", "Ztracený ráj (2004) CZ.mp4", 5687,
+     "Ztracený ráj (2004) 2.díl.mp4"),
+    (Film(30493, "", "Rangoon", "रंगून", 2017, 167, "hi"),
+     "Rangoon 2017", "Rangoon (2017) CZ Titulky.mp4", 8790,
+     "Rango (2011) CZ Titulky.mp4"),
+])
+def test_documented_festival_and_local_editions_from_review(film, query, filename, duration, rejected, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    complete = replace(candidate("1"), title=filename, duration_sec=duration)
+    other_film = replace(complete, source_id="2", title=rejected)
+    excerpt = replace(complete, source_id="3", duration_sec=duration // 2)
+    monkeypatch.setattr(provider, "search_by_quality",
+                        lambda terms: [complete, other_film, excerpt] if terms == query else [])
+
+    [result] = provider.search_candidates(film, float("inf"))
+
+    assert result.source_id == "1"
+    assert result.match_evidence.get("edition_reference")
+
+
 def test_censored_release_search_distinguishes_numbered_installments(monkeypatch):
     film = Film(10256, "", "Don't Fuck in the Woods 2", "Don't Fuck in the Woods 2", 2022, 87, "en")
     provider = FastShareEnglishProvider(
