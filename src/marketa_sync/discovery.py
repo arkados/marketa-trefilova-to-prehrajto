@@ -51,6 +51,13 @@ EDITION_GENRE_SUFFIX = re.compile(
     rf"(?:\s+[-–—]\s+{EDITION_RELEASE_GENRES}(?:\s+{EDITION_RELEASE_GENRES}){{0,2}}"
     rf"|[._-]{EDITION_RELEASE_GENRES}(?:[._-]{EDITION_RELEASE_GENRES}){{1,2}})[ ._-]*$", re.I,
 )
+# Before a documented year, subtitle labels can follow an encode tag or precede a genre label.
+EDITION_SUBTITLE_METADATA_SUFFIX = re.compile(
+    r"[ ._-]+(?:(?:web[ ._-]?(?:dl|rip)|bluray|bdrip|dvdrip|hdtv)[ ._-]+"
+    r"(?:(?:full[ ._-]?)?hd|(?:480|576|720|1080|2160)p)[ ._-]+)?"
+    r"(?:cs|cz|sk)[ ._-]+(?:titulky|tit\.?[ ._-]*v[ ._-]+obraze)"
+    r"(?:[ ._-]+hororov[ýy][ ._-]+thriller)?[ ._-]*$", re.I,
+)
 EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", re.I)
 # Some filenames put a comma-separated cast list and the release year in the same parentheses.
 EDITION_CAST_NAME = r"(?:[^\W\d_]+|(?:[^\W\d_]\.){1,4})(?:[ '’-]+[^\W\d_]+)+"
@@ -294,6 +301,9 @@ class EnglishProvider(SdilejProvider):
                                                                 "edition_reference": edition["reference"]})
                 continue
             title_prefix = title[:release_year.start()]
+            # Trim the same suffix before looking for a single title or a pair of aliases.
+            # Keep the original tail after the year for the regular identity checks.
+            title_prefix = EDITION_SUBTITLE_METADATA_SUFFIX.sub(" ", title_prefix)
             year_first = YEAR_FIRST_EDITION_TITLE.match(title[release_year.end():]) if not title_prefix.strip() else None
             if year_first and EDITION_PART.search(normalize_title(title[release_year.end():])):
                 return replace(best, tier=MatchTier.REJECT, reason="partial_release")

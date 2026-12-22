@@ -3028,3 +3028,36 @@ def test_reviewed_editions_keep_distinct_same_year_releases_out(
     assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
     assert provider._match(film, matching.title, duration).evidence.get("edition_reference")
     assert provider._match(film, matching.title, 3600).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "query", "title", "duration", "decoy"), [
+    (Film(75071976, "run-sweetheart-run", "Utíkej, miláčku, utíkej", "Run Sweetheart Run", 2020, 104, "en"),
+     "Run Sweetheart Run 2022",
+     "Utikej milacku utikej - Run Sweetheart Run webrip HD cz titulky 2022.avi", 6271,
+     "Utikej milacku utikej - Run Sweetheart Run 2 webrip HD cz titulky 2022.avi"),
+    (Film(10459, "the-ninth-passenger", "The Ninth Passenger", "The Ninth Passenger", 2018, 93, "en"),
+     "The Ninth Passenger 2018", "The Ninth Passenger-cz tit.v obraze.hororový thriller 2018.avi", 4547,
+     "The Ninth Passenger 2-cz tit.v obraze.hororový thriller 2018.avi"),
+    (Film(32509, "dickie-roberts", "Dickie Roberts: Former Child Star",
+          "Dickie Roberts: Former Child Star", 2003, 98, "en"),
+     "Velké dítě Dickie Roberts 2003", "Velké dítě Dickie Roberts 2003 CZ dabing 360p LD.mp4", 5658,
+     "Velké dítě Dickie Roberts 2 2003 CZ dabing 360p LD.mp4"),
+    (Film(37128, "costa-rican-summer", "Surf, pláž a kočky", "Costa Rican Summer", 2010, 85, "en"),
+     "Surf, pláž a kočky 2009", "Surf plaz a kocky_2009.avi", 5088, "Surf plaz a kocky_2008.avi"),
+    (Film(22368, "game-of-death-ii", "Hra smrti 2", "Game of Death II", 1981, 96, "cn"),
+     "Hra smrti 2 1981", "Hra smrti 2 (1981) CZ Dabing.mp4", 5012, "Hra smrti 3 (1981) CZ Dabing.mp4"),
+])
+def test_reviewed_editions_use_release_year_runtime_and_local_title(film, query, title, duration, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    files, _ = parse_search_json({"search": {"total": 2, "file": [
+        {"id": 1, "filename": title, "duration": duration},
+        {"id": 2, "filename": decoy, "duration": duration},
+    ]}})
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: files if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, files[0].title, duration).evidence.get("edition_reference")
+    assert provider._match(film, files[0].title, 3600).tier is MatchTier.REJECT
