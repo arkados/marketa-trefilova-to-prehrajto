@@ -1292,13 +1292,18 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
      "Counterstrike", 2002, "Counterstrike (2002) CZ Dabing.mp4", 5158),
     (Film(32385, "", "Goal of the Dead", "Goal of the Dead", 2014, 140, "fr"),
      "Goal of the Dead", 2014, "Goal of the Dead (2014)-Bluray cz tit.mkv", 7265),
+    (Film(24710, "", "Quo Vadis", "Quo Vadis", 2001, 170, "pl"),
+     "Quo Vadis", 2001, "Quo Vadis (2001).mp4", 8042),
+    (Film(35194, "", "На игре", "На игре", 2009, 97, "ru"),
+     "Na igre", 2009, "Na.igre.2009.BDRip.MKV.-cz tit.mkv", 5647),
     (Film(33180, "", "Shootfighter 1: Smrtelný sport", "Shootfighter: Fight to the Death", 1993, 100, "en"),
      "Shootfighter Smrtelný sport", 1992, "Shootfighter - Smrtelný sport 1992 CZ dabing 1080p FHD.mkv", 5746),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
+    english_title = {35194: "Hooked on the Game (Na igre)"}.get(film.cr_film_id, film.original_title or film.title)
     provider = FastShareEnglishProvider(
-        None, None, english_titles={film.cr_film_id: film.original_title or film.title},
+        None, None, english_titles={film.cr_film_id: english_title},
         runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
     )
 
@@ -1312,6 +1317,7 @@ def test_documented_release_metadata_recovers_complete_review_candidates(
             replace(complete, source_id="3", title=f"{release_title} ({release_year}) 2.díl.mkv"),
             replace(complete, source_id="4", duration_sec=duration // 2),
             replace(complete, source_id="5", title=f"{release_title}.Unrelated Film.{release_year}.mkv"),
+            replace(complete, source_id="6", title=f"{release_title} 2 ({release_year}).mkv"),
         ]
 
     monkeypatch.setattr(provider, "search_by_quality", search)
