@@ -459,18 +459,22 @@ class EnglishProvider(SdilejProvider):
         self.discovery_deadline = deadline
         english_title = self.english_titles[film.cr_film_id]
         candidates = {}
-        queries = []
         titles = dict.fromkeys(title for title in (english_title, film.original_title, film.title)
                                if title and slugify(title))
         # Each query carries the title it extends, so that a title the source
         # does not list at all is not searched again with extra words.
         queries = []
+        editions = self._documented_editions(film)
+        alternate_years = dict.fromkeys(edition["release_year"] for edition in editions
+                                        if edition["release_year"] != film.year)
         for title in titles:
-            queries.extend([(f"{title} {film.year}" if film.year else title, title), (title, title)])
-        for edition in self._documented_editions(film):
+            if film.year:
+                queries.append((f"{title} {film.year}", title))
+            # The unqualified search can omit an edition that a year finds.
+            queries.extend((f"{title} {year}", title) for year in alternate_years)
+            queries.append((title, title))
+        for edition in editions:
             release_year = edition["release_year"]
-            if release_year != film.year:
-                queries.extend((f"{title} {release_year}", title) for title in titles)
             for title in edition.get("search_titles", ()):
                 queries.extend(((f"{title} {release_year}", title), (title, title)))
         if slugify(english_title):

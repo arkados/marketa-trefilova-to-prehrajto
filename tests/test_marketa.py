@@ -1519,10 +1519,29 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
     (Film(35746, "", "Inunaki Mura", "犬鳴村", 2020, 108, "ja"),
      "Howling Village 2019", "HOWLING VILLAGE [2019].mkv", 6502,
      [("HOWLING VILLAGE [2019] Part 1.mkv", 6502), ("HOWLING VILLAGE 2 [2019].mkv", 6502)]),
+    (Film(84779933, "", "Sirény", "Sirens", 1994, 94, "en"),
+     "Sirény 1993", "Sirény-1993 (Tara Fitzgerald,Hugh Grant) eng+cz dab.,multi ttl..mkv", 5415,
+     [("Siréna (1947).mkv", 5415), ("Sirény (1993) Part 2.mkv", 5415)]),
+    (Film(13496, "", "Král dobyvatel", "กบฏ ท้าวศรีสุดาจัน", 2005, 100, "th"),
+     "Král dobyvatel", "Král dobyvatel (2005).mp4", 5303,
+     [("Král a dobyvatel (2025) S01E01.mp4", 3000), ("Král dobyvatel (2005) Part 2.mp4", 5303)]),
+    (Film(23081, "", "Otčím 2", "Stepfather 2", 1989, 93, "en"),
+     "Stepfather II", "Otčím II - Stepfather II (1989).mkv", 4777,
+     [("Otčím III - Stepfather III (1992).mkv", 4777), ("Otčím II (1989) Part 1.mkv", 4777)]),
+    (Film(35735, "", "Приворот. Чёрное венчание", "Приворот. Чёрное венчание", 2021, 93, "ru"),
+     "Privorot Chernoe venchanie",
+     "Privorot.Chernoe.venchanie.2020.WEB-DL.1080p.titulky CZ.mkv", 5336,
+     [("Privorot Chernoe venchanie 2 (2020).mkv", 5336),
+      ("Privorot Chernoe venchanie (2020) Part 1.mkv", 5336)]),
+    (Film(26731725, "", "Summer Lovers", "Summer Lovers", 1982, 98, "en"),
+     "Letní milenci", "Letní milenci (1982) [drama].avi", 5671,
+     [("Letní milenci (2021).avi", 5671), ("Letní milenci (1982) Part 2.avi", 5671)]),
 ])
 def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, duration, rejected, monkeypatch):
     provider = FastShareEnglishProvider(
-        None, None, english_titles={film.cr_film_id: film.original_title},
+        None, None, english_titles={film.cr_film_id: (
+            'Dark Spell (Privorot. Chernoe venchanie)' if film.original_language == 'ru' else film.original_title
+        )},
         runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
     )
     complete = replace(candidate("1"), title=filename, duration_sec=duration)
