@@ -18,13 +18,13 @@ RUNTIME_HARD_REJECT = 0.40
 SIMILARITY_GATE = 0.58
 SHORT_CUT_TITLE_SCORE = 0.85
 INTERNAL_TITLE_SLASH = re.compile(r"(?<=[^\W\d_])/(?=[^\W\d_])")
-EPISODE_RE = re.compile(r"\bS\d{1,2}E\d{1,3}\b|\b\d{1,2}x\d{1,3}\b", re.I)
+EPISODE_RE = re.compile(r"\bS\d{1,2}E\d{1,3}\b|\b(?P<numeric>\d{1,2}x\d{1,3})\b", re.I)
 YEAR_RE = re.compile(r"(?<!\d)(19\d{2}|20\d{2})(?!\d)")
 RELEASE_NOISE_RE = re.compile(
     r"\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|4k|uhd|full[ ._-]?hd|"
     r"bluray|bdrip|webrip|web[ ._-]?dl|hdrip|dvdrip|hdtv|remux|"
     r"cz(?:ech)?|cs|sk|fra|fre|eng|dab(?:ing)?|tit(?:ulky)?|subs?|"
-    r"x26[45]|h26[45]|hevc|avc|ac3|dts|aac|mkv|mp4|avi|mpg)\b",
+    r"x26[45]|h26[45]|hevc|avc|xvid|ac3|dts|aac|mkv|mp4|avi|mpg)\b",
     re.I,
 )
 
@@ -38,8 +38,8 @@ def normalize_title(value: str) -> str:
     )
     value = value.lower().replace("&", " a ")
     value = YEAR_RE.sub(" ", value)
+    value = re.sub(r"\b(?:[57][ ._-]1(?=(?:cz(?:ech)?|cs|sk|eng)\b)|[57][ ._-]?1\b|\d+ch\b)", " ", value)
     value = RELEASE_NOISE_RE.sub(" ", value)
-    value = re.sub(r"\b(?:5[ ._-]?1|7[ ._-]?1|\d+ch)\b", " ", value)
     value = re.sub(r"[^a-z0-9]+", " ", value)
     return re.sub(r"\s+", " ", value).strip()
 
@@ -111,11 +111,17 @@ def classify_candidate(
     duration_sec: int | None = None,
     known_aliases: tuple[str, ...] = (),
 ) -> MatchResult:
-    if EPISODE_RE.search(candidate_title):
-        return MatchResult(MatchTier.REJECT, 0.0, {}, "tv_episode")
-
     aliases = [alias for alias in (film.title, film.original_title) if alias]
     normalized_candidate = normalize_title(candidate_title)
+    episode_markers = list(EPISODE_RE.finditer(candidate_title))
+    if episode_markers:
+        # A numeric marker can itself be the complete catalogue title (e.g. 4x4).
+        # Any additional marker or descriptive words still indicate an episode.
+        numeric_title = episode_markers[0].group("numeric")
+        if (len(episode_markers) != 1 or not numeric_title
+                or normalized_candidate != numeric_title.lower()
+                or not any(normalize_title(alias) == normalized_candidate for alias in aliases)):
+            return MatchResult(MatchTier.REJECT, 0.0, {}, "tv_episode")
     # The joined spelling of a title must not hide a numbered sequel.
     for alias in aliases:
         joined = INTERNAL_TITLE_SLASH.sub("", alias)
