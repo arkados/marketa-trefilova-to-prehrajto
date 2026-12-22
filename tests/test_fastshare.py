@@ -256,6 +256,31 @@ def test_discovery_finds_files_indexed_with_an_elided_apostrophe(monkeypatch, ti
     assert term in terms
 
 
+def test_discovery_finds_a_title_indexed_without_its_internal_slash(monkeypatch):
+    film = Film(31257, "slashback", "Slash/Back", "Slash/Back", 2022, 87, "en")
+    provider = FastShareEnglishProvider(None, None, english_titles={31257: "Slash/Back"})
+    filenames = (
+        "SlashBack (2022) CZ titulky -.mkv",
+        "SlashBack (2018).mkv",
+        "SlashBack 2 (2022).mkv",
+        "SlashBack (2022) S01E01.mkv",
+    )
+    rows = [api_file(34845646 + offset, name) for offset, name in enumerate(filenames)]
+    for row in rows:
+        row["duration"]["value"] = "5233"
+    terms = routed(monkeypatch, provider, {"SlashBack 2022": rows})
+
+    found = provider.search_candidates(film, time.monotonic() + 60)
+
+    assert terms[:2] == ["Slash Back 2022", "SlashBack 2022"]
+    assert [row.source_id for row in found] == ["fastshare:34845646"]
+    assert fastshare.search_terms("Romeo / Juliet 2022") == ["Romeo Juliet 2022"]
+    assert fastshare.search_terms("L’amour/Haïr 2022") == [
+        "L amour Hair 2022", "Lamour Hair 2022", "L amour Hai r 2022",
+        "Lamour Hai r 2022", "LamourHair 2022", "LamourHai r 2022",
+    ]
+
+
 def test_transfer_lookup_finds_a_split_word_upload_again(monkeypatch):
     provider, _ = provider_with(monkeypatch, [])
     row = api_file(35773650, SPLIT_NAME)

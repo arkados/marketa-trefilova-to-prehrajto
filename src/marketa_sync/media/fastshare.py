@@ -20,6 +20,7 @@ import requests
 
 from . import media_auth
 from .http_recovery import retry_after_seconds
+from .matching import INTERNAL_TITLE_SLASH
 from .models import Candidate
 from .ranking import infer_video_codec
 from .sdilej import (
@@ -120,11 +121,20 @@ def split_search_term(query: str) -> str:
 def search_terms(query: str) -> list[str]:
     """Every distinct query form of one title, the plain form first."""
     joined = re.sub(r"(?<=[^\W\d_])['’](?=[^\W\d_])", "", query or "")
-    terms: list[str] = []
-    for term in (search_term(query), search_term(joined), split_search_term(query), split_search_term(joined)):
-        if term and term.casefold() not in {item.casefold() for item in terms}:
-            terms.append(term)
-    return terms
+    terms: dict[str, str] = {}
+    forms = dict.fromkeys((query, joined))
+    for normalize in (search_term, split_search_term):
+        for form in forms:
+            term = normalize(form)
+            if term:
+                terms.setdefault(term.casefold(), term)
+    slash_joined = INTERNAL_TITLE_SLASH.sub("", joined)
+    if slash_joined != joined:
+        for normalize in (search_term, split_search_term):
+            term = normalize(slash_joined)
+            if term:
+                terms.setdefault(term.casefold(), term)
+    return list(terms.values())
 
 
 def search_url(term: str, page: int) -> str:

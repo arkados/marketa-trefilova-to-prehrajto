@@ -17,6 +17,7 @@ RUNTIME_SHORTFALL_REJECT = 0.10
 RUNTIME_HARD_REJECT = 0.40
 SIMILARITY_GATE = 0.58
 SHORT_CUT_TITLE_SCORE = 0.85
+INTERNAL_TITLE_SLASH = re.compile(r"(?<=[^\W\d_])/(?=[^\W\d_])")
 EPISODE_RE = re.compile(r"\bS\d{1,2}E\d{1,3}\b|\b\d{1,2}x\d{1,3}\b", re.I)
 YEAR_RE = re.compile(r"(?<!\d)(19\d{2}|20\d{2})(?!\d)")
 RELEASE_NOISE_RE = re.compile(
@@ -115,6 +116,11 @@ def classify_candidate(
 
     aliases = [alias for alias in (film.title, film.original_title) if alias]
     normalized_candidate = normalize_title(candidate_title)
+    # The joined spelling of a title must not hide a numbered sequel.
+    for alias in aliases:
+        joined = INTERNAL_TITLE_SLASH.sub("", alias)
+        if joined != alias and re.match(rf"{re.escape(normalize_title(joined))} [0-9]+\b", normalized_candidate):
+            return MatchResult(MatchTier.REJECT, 0.0, {}, "unexpected_title_extension")
     scores = [similarity(candidate_title, alias) for alias in aliases]
     compact_candidate = compact_title(candidate_title)
     contains = any(
