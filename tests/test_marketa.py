@@ -3127,3 +3127,48 @@ def test_reviewed_editions_use_documented_home_video_or_broadcast_runtime(
 
     assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
     assert provider._match(film, title, 3600).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "english", "query", "title", "duration", "decoy"), [
+    (Film(33958409, "deadtime-stories", "Pohádky na dobrou smrt", "Deadtime Stories", 1986, 93, "en"),
+     "Deadtime Stories", "Deadtime Stories 1986",
+     "Pohádky na dobrou smrt - Deadtime Stories (1986).mkv", 4953, "Bedtime Stories (1986).mkv"),
+    (Film(39133085, "begotten", "Jednorozený", "Begotten", 1991, 72, "en"),
+     "Begotten", "Begotten 1989",
+     "E. Elias Merhige - (1989) Begotten 1080p.mkv", 4327,
+     "E. Elias Merhige - (1989) Begotten 2 1080p.mkv"),
+    (Film(33499, "breakaway", "Отрыв", "Отрыв", 2019, 90, "ru"),
+     "Breakaway (Otryv)", "Otryv 2019",
+     "Otryv - Break 2019 - vlozene CZ titulky - kst.mkv", 5109,
+     "Otryv - Break 2 2019 - vlozene CZ titulky - kst.mkv"),
+])
+def test_reviewed_editions_use_attribution_and_verified_release_metadata(
+        film, english, query, title, duration, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: english},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    files, _ = parse_search_json({"search": {"total": 2, "file": [
+        {"id": 1, "filename": title, "duration": duration},
+        {"id": 2, "filename": decoy, "duration": duration},
+    ]}})
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: files if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, title, duration).evidence.get("edition_reference")
+    assert provider._match(film, title, 2400).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize("filename", [
+    "Someone Else - (1989) Begotten 1080p.mkv",
+    "E. Elias Merhige - (1989) Begotten Part 1 1080p.mkv",
+    "E. Elias Merhige - (1989) Begotten (2027) 1080p.mkv",
+    "E. Elias Merhige (1989) Begotten 1080p.mkv",
+])
+def test_documented_director_cannot_mask_another_film_or_partial_copy(filename):
+    film = Film(39133085, "begotten", "Jednorozený", "Begotten", 1991, 72, "en")
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: "Begotten"},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    assert provider._match(film, filename, 4327).tier is MatchTier.REJECT

@@ -82,6 +82,8 @@ EDITION_CAST_GROUP = re.compile(
 )
 PARENTHETICAL_EDITION_ALIASES = re.compile(r"^(.+?)\s*\(\s*([^()]+?)\s*$")
 YEAR_FIRST_EDITION_TITLE = re.compile(rf"^\s*[-–—]\s*(.+?)\s+[-–—]\s+(?:{EDITION_GENRES})\b", re.I)
+ATTRIBUTED_EDITION_PREFIX = re.compile(r"^(.+?)\s+[-–—]\s+\(\s*$")
+ATTRIBUTED_EDITION_TAIL = re.compile(r"^\s*\)\s+(.+)$")
 UNDATED_DISC_SUFFIX = re.compile(
     r"[ ._-]+\d{5,8}[ ._-]+vost[a-z]{2}[ ._-]+dvdrip"
     r"(?:[ ._-]+[a-z][a-z-]+\.(?:com|net|org|ws))?"
@@ -325,6 +327,13 @@ class EnglishProvider(SdilejProvider):
             title_prefix = title[:release_year.start()]
             # Trim the same suffix before looking for a single title or a pair of aliases.
             # Keep the original tail after the year for the regular identity checks.
+            attribution = ATTRIBUTED_EDITION_PREFIX.fullmatch(title_prefix)
+            attributed_title = None
+            if (attribution and edition.get("director") and len(YEAR_RE.findall(title)) == 1
+                    and normalize_title(attribution[1]) == normalize_title(edition["director"])):
+                tail = ATTRIBUTED_EDITION_TAIL.fullmatch(title[release_year.end():])
+                if tail:
+                    attributed_title = edition_title_key(tail[1])
             title_prefix = EDITION_SUBTITLE_METADATA_SUFFIX.sub(" ", title_prefix)
             year_first = YEAR_FIRST_EDITION_TITLE.match(title[release_year.end():]) if not title_prefix.strip() else None
             if year_first and EDITION_PART.search(normalize_title(title[release_year.end():])):
@@ -347,6 +356,8 @@ class EnglishProvider(SdilejProvider):
                 public_titles.add(cast_title)
             if year_first:
                 public_titles.add(edition_title_key(year_first[1]))
+            if attributed_title:
+                public_titles.add(attributed_title)
             label = EDITION_LABEL.search(title_prefix)
             if label and len(YEAR_RE.findall(title)) == 1:
                 public_titles.add(edition_title_key(title_prefix[:label.start()]))
@@ -388,7 +399,7 @@ class EnglishProvider(SdilejProvider):
                     continue
                 documented = replace(film, title=alias, original_title=None,
                                      year=year, runtime_min=minutes)
-                if year_first:
+                if year_first or alias_key == attributed_title:
                     edition_title = f"{alias} ({year})"
                 elif alias_key == cast_title:
                     edition_title = f"{alias} ({year})" + title[cast_group.end():]
