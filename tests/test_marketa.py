@@ -1508,6 +1508,17 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
      "Výheň", "Výheň - Horor Krimi Mysteriózní 2007 Cz dab.avi", 4904,
      [("Výheň (2011) Cz dab.avi", 4904), ("Výheň (2007) Part 2.avi", 4904),
       ("Výheň (2007).avi", 2452)]),
+    (Film(33140, "", "Vše o Adamovi", "About Adam", 2001, 105, "en"),
+     "Vše o Adamovi", "Vše o Adamovi (2001) CZ.mp4", 5566,
+     [("Vše o Adamovi (2001) Part 2.mp4", 5566), ("Vše o Adamovi (2012).mp4", 5566),
+      ("Vše o mé matce (2001).mp4", 5566), ("Vše o Adamovi (2001).mp4", 2783)]),
+    (Film(35746, "", "Inunaki Mura", "犬鳴村", 2020, 108, "ja"),
+     "Inunaki Mura 2019", "INUNAKI MURA [2019].mkv", 6502,
+     [("INUNAKI MURA [2019] S01E01.mkv", 6502), ("INUNAKI MURA 2 [2019].mkv", 6502),
+      ("INUNAKI MURA [2022].mkv", 6502), ("INUNAKI MURA [2019].mkv", 3251)]),
+    (Film(35746, "", "Inunaki Mura", "犬鳴村", 2020, 108, "ja"),
+     "Howling Village 2019", "HOWLING VILLAGE [2019].mkv", 6502,
+     [("HOWLING VILLAGE [2019] Part 1.mkv", 6502), ("HOWLING VILLAGE 2 [2019].mkv", 6502)]),
 ])
 def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, duration, rejected, monkeypatch):
     provider = FastShareEnglishProvider(
