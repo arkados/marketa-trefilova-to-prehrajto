@@ -1,5 +1,6 @@
 from marketa_sync.media.matching import classify_candidate
 from marketa_sync.media.models import Film, MatchTier
+from marketa_sync.media.sdilej import VIDEO_EXTENSIONS
 
 
 def film() -> Film:
@@ -222,3 +223,12 @@ def test_compact_audio_and_codec_tags_are_not_a_film_subtitle() -> None:
     assert classify_candidate(
         movie, "Franklyn.DVDRip.5.1cz.xvid.avi", duration_sec=5246,
     ).reason == "wrong_runtime"
+
+
+@pytest.mark.parametrize("extension", sorted(VIDEO_EXTENSIONS - {"ts"}))  # "ts" is also a word
+def test_a_video_extension_is_never_part_of_the_title(extension) -> None:
+    film = Film(1, "ed", "Ed", None, 1996, 94, "en")
+
+    result = classify_candidate(film, f"Ed (1996) CZ Dabing.{extension}", duration_sec=90 * 60)
+
+    assert result.tier in {MatchTier.STRONG, MatchTier.SOLID}
