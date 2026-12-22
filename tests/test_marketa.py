@@ -3089,3 +3089,41 @@ def test_reviewed_editions_resolve_subtitles_short_names_and_festival_year(
 
     assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
     assert provider._match(film, title, 3600).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "english", "query", "title", "duration", "decoy"), [
+    (Film(18956, "jarhead-3", "Mariňák 3: V obležení", "Jarhead 3: The Siege", 2016, 95, "en"),
+     "Jarhead 3: The Siege", "Jarhead 3: The Siege 2016",
+     "MARIŇÁK 3 JARHEAD 3 The Siege 2016 1080p BDRip DD5.1 EN DD2.0 SK dabing.mkv", 5340,
+     "MARIŇÁK 3 JARHEAD 2 The Siege 2016 1080p BDRip DD5.1 EN DD2.0 SK dabing.mkv"),
+    (Film(25626, "disaster-zone", "Peklo z hlubin Země", "Disaster Zone: Volcano in New York", 2006, 120, "en"),
+     "Disaster Zone: Volcano in New York", "Peklo z hlubin Země 2006",
+     "Peklo z hlubin Země (2006) CZ.mp4", 5525, "Peklo z hlubin Země (2006) Part 1 CZ.mp4"),
+    (Film(9311, "mr-bones", "Bláznivý šaman", "Mr. Bones", 2001, 110, "en"),
+     "Mr Bones (Mr. Bones)", "Bláznivý šaman 2001",
+     "Bláznivý šaman 1 (2001 Komédie) Cz dabing.mkv", 5831,
+     "Bláznivý šaman 2 (2001 Komédie) Cz dabing.mkv"),
+    (Film(17758, "harte-jungs", "Kalhoty v pozoru", "Harte Jungs", 2000, 95, "de"),
+     "Ants in the Pants (Harte Jungs)", "Kalhoty v pozoru 2000",
+     "Kalhoty-v-pozoru-CZ-dabing---Komedie,-Německo,-2000-(nejlepsi-filmy.mypage.cz).avi", 4768,
+     "Kalhoty-v-pozoru-2-CZ-dabing---Komedie,-Německo,-2000-(nejlepsi-filmy.mypage.cz).avi"),
+    (Film(35327, "kraken", "Kraken: Tentacles of the Deep", "Kraken: Tentacles of the Deep", 2006, 88, "en"),
+     "Kraken: Tentacles of the Deep", "Vražedné vody 2006",
+     "Vražedné vody (Charlie O_Connell,Victoria Pratt,Jack Scalia-2006 Horor-Sci-Fi-Thriller-Bdrip.-1080p.) Cz dabing_2.mp4", 5043,
+     "Útes smrti - Vražedné vody (Charlie O_Connell,Victoria Pratt,Jack Scalia-2006 Horor-Sci-Fi-Thriller-Bdrip.-1080p.) Cz dabing_2.mp4"),
+])
+def test_reviewed_editions_use_documented_home_video_or_broadcast_runtime(
+        film, english, query, title, duration, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: english},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    files, _ = parse_search_json({"search": {"total": 2, "file": [
+        {"id": 1, "filename": title, "duration": duration},
+        {"id": 2, "filename": decoy, "duration": duration},
+    ]}})
+    monkeypatch.setattr(provider, "search_by_quality",
+                        lambda text: files if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, title, 3600).tier is MatchTier.REJECT
