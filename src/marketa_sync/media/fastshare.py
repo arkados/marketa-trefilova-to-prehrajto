@@ -8,6 +8,7 @@ same number in manifests, ledgers or the duplicate guards built on them.
 from __future__ import annotations
 
 from dataclasses import replace
+from html import unescape
 import mimetypes
 import os
 import re
@@ -178,7 +179,7 @@ def parse_search_json(payload: object, query: str | None = None) -> tuple[list[C
         if not isinstance(item, dict) or not str(item.get("id", "")).isdigit():
             continue
         number = str(int(item["id"]))
-        filename = str(item.get("filename") or "").strip()
+        filename = unescape(str(item.get("filename") or "")).strip()
         extension = filename.rsplit(".", 1)[-1].lower() if "." in filename else ""
         if not filename or extension not in VIDEO_EXTENSIONS:
             continue
