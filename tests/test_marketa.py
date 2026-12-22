@@ -1513,7 +1513,7 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
      [("Vše o Adamovi (2001) Part 2.mp4", 5566), ("Vše o Adamovi (2012).mp4", 5566),
       ("Vše o mé matce (2001).mp4", 5566), ("Vše o Adamovi (2001).mp4", 2783)]),
     (Film(35746, "", "Inunaki Mura", "犬鳴村", 2020, 108, "ja"),
-     "Inunaki Mura 2019", "INUNAKI MURA [2019].mkv", 6502,
+     "Inunaki Mura", "INUNAKI MURA [2019].mkv", 6502,
      [("INUNAKI MURA [2019] S01E01.mkv", 6502), ("INUNAKI MURA 2 [2019].mkv", 6502),
       ("INUNAKI MURA [2022].mkv", 6502), ("INUNAKI MURA [2019].mkv", 3251)]),
     (Film(35746, "", "Inunaki Mura", "犬鳴村", 2020, 108, "ja"),
