@@ -109,6 +109,21 @@ def conflicting_edition_title_year(title: str, aliases, edition: dict) -> bool:
     return bool(expected and title_years not in expected)
 
 
+def numbered_edition_title(title: str, aliases, edition: dict) -> bool:
+    release_aliases = edition.get("search_titles", ())
+    if not release_aliases:
+        return False
+    release_year = re.search(rf"(?<!\d){edition['release_year']}(?!\d)", title)
+    if not release_year:
+        return False
+    prefix = normalize_title(title[:release_year.start()])
+    numbered = re.fullmatch(r"(.+) [1-9][0-9]?", prefix)
+    if not numbered:
+        return False
+    return (any(numbered[1] == normalize_title(alias) for alias in release_aliases)
+            and all(prefix != normalize_title(alias) for alias in (*aliases, *release_aliases)))
+
+
 def audio_language(value: str | None) -> str:
     value = (value or "").lower().split("-")[0]
     return LANGUAGE_CODES.get(value, value)
@@ -214,6 +229,8 @@ class EnglishProvider(SdilejProvider):
                    for year in YEAR_RE.finditer(title)):
                 reason = best.reason if best.tier is MatchTier.REJECT else "partial_release"
                 return replace(best, tier=MatchTier.REJECT, reason=reason)
+        if any(numbered_edition_title(title, aliases, edition) for edition in editions):
+            return replace(best, tier=MatchTier.REJECT, reason="unexpected_title_extension")
         catalog_seconds = (film.runtime_min or 0) * 60
         different_runtime = (duration_sec and catalog_seconds
                              and abs(duration_sec - catalog_seconds) > catalog_seconds * RUNTIME_TOLERANCE)
