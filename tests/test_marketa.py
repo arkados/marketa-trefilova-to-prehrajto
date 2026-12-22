@@ -279,6 +279,42 @@ def test_documented_film_edition_passes_discovery_match(film, title, duration):
     assert match.evidence["edition_reference"].startswith("https://")
 
 
+@pytest.mark.parametrize(("film", "english_title", "listing", "seconds", "different_film"), [
+    (Film(28893203, "happily-ever-after", "Sněhurka a jak to bylo dál", "Happily Ever After", 1989, 75, "en"),
+     "Happily Ever After", "Sněhurka a jak to bylo dál 1990 CZ.avi", 4271,
+     "Sněhurka (ne)šťastná až navěky 2009 CZ.mkv"),
+    (Film(57960701, "dark-horse", "Černý kůň", "Dark Horse", 2012, 85, "en"),
+     "Dark Horse", "Dark Horse 2011 720p BluRay x264-SPARKS.mkv", 5160,
+     "Dark Horse (2015).mkv"),
+    (Film(50706561, "raid-on-rommel", "Útok na Rommela", "Raid on Rommel", 1971, 99, "en"),
+     "Raid on Rommel", "Nájezd na Rommela_Raid on Rommel (1971) CZ dabing válečný_A&V.mkv", 5635,
+     "Nájezd na Rommela (1971) S01E01.mkv"),
+    (Film(17707, "island-of-fire", "Zajatec", "Huo shao dao", 1990, 125, "cn"),
+     "Island of Fire (Huo shao dao)", "Huo shao dao_Zajatec 1990 zhi ger cze 1080p bluray x265 ac3-fun.mkv", 5781,
+     "Island of Fire 2 (1990).mkv"),
+    (Film(31860, "creators-the-past", "Creators: The Past", "Creators: The Past", 2020, 114, "en"),
+     "Creators: The Past", "Creators: The Past (2020).mp4", 5619,
+     "Creators: The Past (2020) Part 1.mp4"),
+    (Film(65504332, "one-spoon-of-chocolate", "One Spoon of Chocolate", "One Spoon of Chocolate", 2026, 114, "en"),
+     "One Spoon of Chocolate", "One Spoon of Chocolate 2025 1080p SCREENER WEB-DL H264 AAC-AOC.mkv", 6856,
+     "One Spoon of Chocolate 2 (2025).mp4"),
+])
+def test_documented_fastshare_editions_match_without_accepting_other_films(
+    film, english_title, listing, seconds, different_film,
+):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: english_title},
+        editions=film_editions(Path(__file__).resolve().parents[1]),
+        runtime_reference=lambda _: None,
+    )
+
+    match = provider._match(film, listing, seconds)
+    assert match.tier is MatchTier.STRONG
+    assert match.evidence["edition_reference"].startswith("https://")
+    assert provider._match(film, different_film, seconds).tier is MatchTier.REJECT
+    assert provider._match(film, listing, seconds // 2).tier is MatchTier.REJECT
+
+
 def test_documented_miracle_dogs_edition_preserves_identity_and_quality_checks():
     film = Film(24911, "miracle-dogs", "Zázrační pejsci", "Miracle Dogs", 2003, 120, "en")
     provider = EnglishProvider(None, None, english_titles={24911: "Miracle Dogs"},
