@@ -1288,6 +1288,12 @@ def test_documented_broadcast_and_streaming_editions_match_complete_films(
     (Film(20106396, "", "Toxický mstitel 4: Masakr ve městě", "Citizen Toxie: The Toxic Avenger IV",
           2001, 109, "en"),
      "Toxický mstitel 4", 2000, "Toxický mstitel 4 2000 CZ dab°.mp4", 6271),
+    (Film(13151, "", "Counterstrike", "Counterstrike", 2002, 96, "en"),
+     "Counterstrike", 2002, "Counterstrike (2002) CZ Dabing.mp4", 5158),
+    (Film(32385, "", "Goal of the Dead", "Goal of the Dead", 2014, 140, "fr"),
+     "Goal of the Dead", 2014, "Goal of the Dead (2014)-Bluray cz tit.mkv", 7265),
+    (Film(33180, "", "Shootfighter 1: Smrtelný sport", "Shootfighter: Fight to the Death", 1993, 100, "en"),
+     "Shootfighter Smrtelný sport", 1992, "Shootfighter - Smrtelný sport 1992 CZ dabing 1080p FHD.mkv", 5746),
 ])
 def test_documented_release_metadata_recovers_complete_review_candidates(
         monkeypatch, film, release_title, release_year, filename, duration):
