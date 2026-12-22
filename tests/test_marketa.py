@@ -1424,6 +1424,54 @@ def test_documented_short_alias_recovers_miasma_when_full_titles_are_unlisted(mo
     assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["1"]
 
 
+@pytest.mark.parametrize(("film", "query", "filename", "duration", "rejected"), [
+    (Film(91915526, "", "The Pride and the Passion", "The Pride and the Passion", 1957, 132, "en"),
+     "Pýcha a vášeň", "Pýcha a vášeň 1957 CZ dabing 1080p FHD.mkv", 7910,
+     [("Pýcha a předsudek (2005) CZ dabing.mkv", 7910),
+      ("Pýcha a vášeň (1957) část 2.mkv", 7910)]),
+    (Film(32768, "", "The Last Days of Frankie the Fly", "The Last Days of Frankie the Fly", 1996, 96, "en"),
+     "Poslední dny Frankieho Flye",
+     "Poslední dny Frankieho Flye (Dennis Hopper, Daryl Hannah-1996 Krimi Drama-hdrip.-1080p.) Cz dabing.avi",
+     5765, [("Poslední dny Frankieho Flye (1996) Trailer.avi", 90),
+            ("Poslední dny Frankieho Flye (1996) S01E01.avi", 5765),
+            ("Poslední dny Frankieho Flye 2 (Dennis Hopper, Daryl Hannah-1996 Krimi HDRip.1080p).avi", 5765),
+            ("Poslední dny Frankieho Flye (Dennis Hopper, Daryl Hannah-1996 Krimi HDRip.1080p) Part 2.avi", 5765),
+            ("Poslední dny Frankieho Flye (Dennis Hopper, Daryl Hannah-1996 Krimi Unrelated Scene.1080p).avi", 5765)]),
+    (Film(31872, "", "Don't Tell Her It's Me", "Don't Tell Her It's Me", 1990, 101, "en"),
+     "The Boyfriend School", "The Boyfriend School-1990 (Jak najít přítele-Shelley Long,Steve Guttenberg) eng+cz dab..mkv",
+     6138, [("Dont Tell Her Its Me (1990) CZ Dabing.mp4", 10136),
+            ("The Boyfriend School (2019).mkv", 6138)]),
+    (Film(31872, "", "Don't Tell Her It's Me", "Don't Tell Her It's Me", 1990, 101, "en"),
+     "Neprozraď mě", "Neprozraď mě (1990) 1080p, cz.mp4", 6115,
+     [("Neprozraď mě (1990) část 1.mp4", 6115)]),
+    (Film(89162293, "", "Den zlomu", "Killer Flood: The Day the Dam Broke", 2003, 120, "en"),
+     "Den zlomu", "Den zlomu (2003 Dráma-Thriller) Cz dabing.avi", 5452,
+     [("Den zlomu (2007) CZ Dabing.mp4", 5340),
+      ("Den zlomu (2003) Part 2.mp4", 5452),
+      ("Den zlomu (2003) CZ Dabing.avi", 3000)]),
+    (Film(34374, "", "Finish Line", "Finish Line", 2008, 93, "en"),
+     "Finish Line", "Finish Line (2008) CZ Dabing.mp4", 4889,
+     [("Finish Line (2008) Part 2.mp4", 4889),
+      ("Finish Line (1989).mp4", 4889),
+      ("Finish Line (2008) CZ Dabing.mp4", 3000)]),
+])
+def test_reviewed_release_titles_and_pal_edition_search(film, query, filename, duration, rejected, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: film.original_title},
+        runtime_reference=lambda _: None, editions=film_editions(Path(__file__).resolve().parents[1]),
+    )
+    complete = replace(candidate("1"), title=filename, duration_sec=duration)
+    distractors = [replace(candidate(str(index)), title=title, duration_sec=seconds)
+                   for index, (title, seconds) in enumerate(rejected, start=2)]
+    monkeypatch.setattr(provider, "search_by_quality",
+                        lambda terms: [complete, *distractors] if terms in {query, f"{query} {film.year}"} else [])
+
+    result = provider.search_candidates(film, float("inf"))
+
+    assert [row.source_id for row in result] == ["1"]
+    assert result[0].match_evidence["edition_reference"].startswith("https://")
+
+
 @pytest.mark.parametrize(("filename", "duration", "size", "width", "height", "codec"), [
     ("Skřivánčí Ticho, Film (1989).mp4", 5495, 195, 490, 360, "h264"),
     ("Jak se zbavit Helenky 1967.mkv", 4086, 549, 640, 480, "mpeg4"),
