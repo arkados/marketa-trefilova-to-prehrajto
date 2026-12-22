@@ -54,7 +54,7 @@ EDITION_GENRE_PREFIX = re.compile(rf"^\s*[-–—]\s*(?:{EDITION_GENRES})\s+", r
 EDITION_CAST_GROUP = re.compile(
     rf"\s*\(\s*(?:[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*,\s*){{1,5}}"
     rf"[^\W\d_]+(?:[ '’-]+[^\W\d_]+)+\s*[-–—]\s*(?P<year>\d{{4}})"
-    rf"(?:[ ._-]+(?:{EDITION_GENRES}|romantick[ýy])){{1,3}}"
+    rf"(?:[ ._-]+(?:{EDITION_GENRES}|ak[cč]n[íi]|romantick[ýy])){{1,3}}"
     r"(?:[ ._-]+(?:hdrip|hdtv|bdrip|webrip|dvdrip))?"
     r"(?:[ ._-]+(?:480|576|720|1080|2160)p)?[ ._-]*\)", re.I,
 )
@@ -238,7 +238,7 @@ class EnglishProvider(SdilejProvider):
         editions = self._documented_editions(film)
         if editions:
             years = {edition["release_year"] for edition in editions}
-            if any(int(year[0]) in years and EDITION_PART.match(normalize_title(title[year.end():]))
+            if any(int(year[0]) in years and EDITION_PART.search(normalize_title(title[year.end():]))
                    for year in YEAR_RE.finditer(title)):
                 reason = best.reason if best.tier is MatchTier.REJECT else "partial_release"
                 return replace(best, tier=MatchTier.REJECT, reason=reason)
