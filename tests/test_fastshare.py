@@ -873,3 +873,15 @@ def test_non_conjunctive_source_keeps_the_full_query_list(monkeypatch):
     monkeypatch.setattr(provider, "search_by_quality", lambda query: queried.append(query) or [])
     provider.search_candidates(film, time.monotonic() + 60)
     assert len(queried) == 6
+
+
+@pytest.mark.parametrize(("filename", "decoded"), [
+    ("Harry &amp; Meghan (2019).mp4", "Harry & Meghan (2019).mp4"),
+    ("Rock &#38; Roll (2010).mkv", "Rock & Roll (2010).mkv"),
+    ("Rock & Roll (2010).mkv", "Rock & Roll (2010).mkv"),
+])
+def test_search_results_decode_html_entities_in_filenames(filename, decoded):
+    rows, _ = fastshare.parse_search_json(search_payload([api_file(4242, filename)], 1))
+
+    assert rows[0].title == rows[0].filename == decoded
+    assert fastshare.lookup_term(rows[0]) == fastshare.search_term(decoded.rsplit(".", 1)[0])

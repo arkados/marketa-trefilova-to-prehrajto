@@ -10,6 +10,7 @@ import pytest
 from marketa_sync.catalog import EnglishTitles, VariantSourceStore, combined_title, film_editions, import_sources, named_films
 from marketa_sync.cli import make_pipeline, ordered_plans, followup_report, drain_queue, checkpoint_paths, prepare, run_subtitles
 from marketa_sync.discovery import choose_english, display_name, POLICY, LEGACY_POLICY, EnglishProvider, FastShareEnglishProvider
+from marketa_sync.media.fastshare import parse_search_json
 from marketa_sync.media.models import Candidate, Film, LanguageTier, MatchTier
 from marketa_sync.media.prehrajto import _uploaded_video_id_from_html, login, PrehrajtoError
 from marketa_sync.media.ranking import quality_acceptable
@@ -2981,3 +2982,49 @@ def test_reviewed_short_editions_and_local_titles(film, query, title, duration, 
     assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
     assert provider._match(film, title, duration).evidence.get("edition_reference")
     assert provider._match(film, title, 3600).tier is MatchTier.REJECT
+
+
+@pytest.mark.parametrize(("film", "english_title", "query", "title", "duration", "decoy"), [
+    (Film(14343, "group-sex", "Skupinový sex", "Group Sex", 2010, 98, "en"),
+     "Group Sex", "Skupinový se x 2010", "Skupinový se.x =2010-CZ.avi", 5309,
+     "Skupinový se.x 2 =2010-CZ.avi"),
+    (Film(28068, "run", "Běh o život", "Run", 2013, 106, "en"),
+     "Run (2013)", "Běh o život 2013", "Běh o život (2013) CZ Dabing.mp4", 5437,
+     "Assassins-Run- 2013 -Cz-titulky----Christian-Slater,-Sofya-Skya,-Cole-Hauser.avi"),
+    (Film(32651, "lost-river", "Lost River", "Lost River", 2015, 95, "en"),
+     "Lost River", "Lost River 2014", "Lost River (2014)CZtit V OBRAZE.avi", 5698,
+     "Lost River (2014) Part II.avi"),
+    (Film(17659, "becoming-royal", "Harry & Meghan: Becoming Royal",
+          "Harry & Meghan: Becoming Royal", 2019, 120, "en"),
+     "Harry & Meghan: Becoming Royal", "Harry & Meghan: Becoming Royal 2019",
+     "Harry &amp; Meghan: Becoming Royal (2019) CZ Dabing.mp4", 4980,
+     "Harry & Meghan: A Royal Romance (2018).mp4"),
+    (Film(22852, "delta-force", "Delta Force", "The Delta Force", 1986, 129, "en"),
+     "The Delta Force", "Delta F 1986",
+     "Delta.F. (1986) akční USA-Izrael Chuck Norris, Lee Marvin CZdab 1080p.mkv", 7434,
+     "Delta.F.2 (1986) akční Chuck Norris SKdab 1080p.mkv"),
+    (Film(31777, "baba-yaga", "Яга. Кошмар тёмного леса", "Яга. Кошмар тёмного леса", 2020, 113, "ru"),
+     "Baba Yaga: Terror of the Dark Forest (Yaga. Koshmar temnogo lesa)",
+     "Baba Yaga: Terror of the Dark Forest 2020",
+     "Baba Yaga Terror of the Dark Forest (2020) cz sub RUSSIAN DD5.1 1080p.mkv", 5794,
+     "Baba Yaga Terror of the Dark Forest 2 (2020) 1080p.mkv"),
+    (Film(33422, "dread", "Dread", "Dread", 2009, 108, "en"),
+     "Dread", "Dread 2009", "Dread (2009) CZ Titulky.mp4", 5659,
+     "Dead Snow (2009) CZ Titulky.mp4"),
+])
+def test_reviewed_editions_keep_distinct_same_year_releases_out(
+        film, english_title, query, title, duration, decoy, monkeypatch):
+    provider = FastShareEnglishProvider(
+        None, None, english_titles={film.cr_film_id: english_title},
+        editions=film_editions(Path(__file__).resolve().parents[1]), runtime_reference=lambda _: None,
+    )
+    results, _ = parse_search_json({"search": {"total": 2, "file": [
+        {"id": 1, "filename": title, "duration": duration},
+        {"id": 2, "filename": decoy, "duration": duration},
+    ]}})
+    matching, _ = results
+    monkeypatch.setattr(provider, "search_by_quality", lambda text: results if text == query else [])
+
+    assert [row.source_id for row in provider.search_candidates(film, float("inf"))] == ["fastshare:1"]
+    assert provider._match(film, matching.title, duration).evidence.get("edition_reference")
+    assert provider._match(film, matching.title, 3600).tier is MatchTier.REJECT
