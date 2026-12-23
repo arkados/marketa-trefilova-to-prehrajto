@@ -5,6 +5,18 @@ The PC services `marketa-collect.service` and `marketa-review.service` run
 `review.py` at that path. On first use the script adds its local tables and
 keeps existing leases and decisions.
 
+## Pausing local review
+
+The presence of `~/.local/state/marketa-review/paused` stops collection and
+dispatch even if a service is started manually. A stale batch request returns
+an empty list. Writes are refused and the read-only report remains available.
+The marker belongs to this queue only and survives script upgrades. Existing
+cases and decisions are preserved. Keep the collector timer disabled while
+paused. Only after an explicit request to resume, remove this marker and
+enable the timer again. Server uploads are controlled separately.
+
+## Batch selection
+
 Films that have never been assigned are picked first. Previously assigned
 films rotate by lease age across all their case sequences, including when a
 rejected answer opens a new case. Ties retain the existing priorities.

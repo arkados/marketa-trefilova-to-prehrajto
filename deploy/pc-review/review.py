@@ -204,8 +204,13 @@ def inbox_waiting():
     return False
 
 
+def paused():
+    """Keep the per-account stop across service restarts and script upgrades."""
+    return (STATE / "paused").exists()
+
+
 def dispatch(db, now):
-    if inbox_waiting():
+    if paused() or inbox_waiting():
         return
     if db.execute("""SELECT 1 FROM current_cases WHERE lease>? AND decision IS NULL
                       AND state='review'""", (now,)).fetchone():
@@ -333,6 +338,13 @@ def keep(db, cases, results):
 
 def main(mode):
     os.umask(0o077)
+    if mode != "report" and paused():
+        # A stale inbox reminder must not hand out or renew a batch.
+        if mode == "batch":
+            print("[]")
+        elif mode not in ("collect", "review"):
+            raise SystemExit("Local film review is paused")
+        return
     STATE.mkdir(parents=True, exist_ok=True)
     db = database(STATE / "queue.sqlite")
     if mode == "collect":
