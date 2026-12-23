@@ -13,6 +13,11 @@ review = runpy.run_path(
 )
 
 
+@pytest.fixture(autouse=True)
+def isolated_state(monkeypatch, tmp_path):
+    monkeypatch.setitem(review["main"].__globals__, "STATE", tmp_path)
+
+
 @pytest.fixture
 def db():
     with review["database"](":memory:") as connection:
@@ -246,3 +251,40 @@ def test_review_service_dispatches_no_batch_when_nothing_changed(db, monkeypatch
     dispatch(db, start + 2 * review["LEASE"])
     assert len(prompts) == 1
     assert db.execute("SELECT last_run FROM schedule").fetchone() == (start,)
+
+
+def test_paused_queue_never_leases_or_sends_even_after_restart(db, tmp_path, monkeypatch):
+    for film in range(1, 12):
+        add_case(db, film, "not_found")
+    marker = tmp_path / "paused"
+    marker.touch()
+    prompts = []
+    dispatch = review["dispatch"]
+    monkeypatch.setitem(dispatch.__globals__, "inbox_waiting", lambda: False)
+    monkeypatch.setitem(dispatch.__globals__, "subprocess", SimpleNamespace(
+        run=lambda args, **kwargs: prompts.append(kwargs["input"])
+    ))
+
+    dispatch(db, 10_000)
+    dispatch(db, 10_000 + review["LEASE"])
+    assert not prompts
+    assert db.execute("SELECT last_run FROM schedule").fetchone() == (None,)
+    assert db.execute("SELECT count(*) FROM events WHERE lease=0").fetchone() == (11,)
+
+    marker.unlink()
+    dispatch(db, 20_000)
+    assert len(prompts) == 1
+    assert db.execute("SELECT count(*) FROM events WHERE lease>0").fetchone() == (10,)
+
+
+def test_paused_cli_skips_collection_and_hides_old_batch(tmp_path, monkeypatch, capsys):
+    (tmp_path / "paused").touch()
+    main = review["main"]
+    monkeypatch.setitem(main.__globals__, "os", SimpleNamespace(umask=lambda _: None))
+    monkeypatch.setitem(main.__globals__, "database", lambda _: pytest.fail("opened queue while paused"))
+    for mode in ("collect", "review", "batch"):
+        main(mode)
+    assert capsys.readouterr().out == "[]\n"
+    for mode in ("decide", "keep"):
+        with pytest.raises(SystemExit, match="paused"):
+            main(mode)
